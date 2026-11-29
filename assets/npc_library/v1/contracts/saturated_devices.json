@@ -1,0 +1,288 @@
+{
+ "_doc": "Saturated and banned story devices from the batch-brief lessons (batches 1-4; DECISIONS.md NPC-30, rulings on repetition NPC-27/29). Read by production_npc30.device_findings, wired into `npc_library.py validate`. Each device: id; label; severity (error: banned outright, one per profile; warning: a reviewer adjudicates, naming the matching field); max_profiles (warnings only: silent while the device is in at most this many profiles library-wide; the batch-4 rule is at most one other profile, so 2); fields (regular expression over the profile field path, e.g. personality.living.possession); window: 'sentence' (every pattern in `all` matches one sentence of one field) or 'profile' (each pattern in `all` matches somewhere in its own `fields`); all (patterns, case-insensitive; an entry may be {fields, pattern}); exclude (a sentence matching any of these is not counted); ruling (source). grandfathered: {note, ids} lists profiles approved before these checks (owner decision 2026-11-26); they are not reported for that device but still count toward its cap, so any other profile using a saturated device is flagged.",
+ "devices": [
+  {
+   "id": "ear-mark",
+   "label": "ear notch or ear mark",
+   "severity": "error",
+   "fields": "^(?:appearance\\.(?!hair)|visuals\\.variants\\[\\d+\\]\\.constraints)",
+   "window": "sentence",
+   "all": [
+    "(?:\\b(?:notch|nick|torn|ragged|split|fork|flop|droop|clipp|bitten|missing|crumpl|scar(?:s|red|ring)?\\b|tattoo|crooked|bent|lower)\\w*[^.;,]{0,40}\\bear(?:[- ]tips?)?\\b(?!s)|\\bear(?:[- ]tips?)?\\b(?!s)[^.;,]{0,40}\\b(?:notch|nick|torn|ragged|split|fork|flop|droop|clipp|bitten|missing|crumpl|scar(?:s|red|ring)?\\b|tattoo|crooked|bent|lower)\\w*|\\bear[- ]?(?:notch|mark|tag|clip|crop)\\w*)"
+   ],
+   "exclude": [
+    "\\b(?:below|behind|beside|under|beneath|above|near|round|around|over|for|between)\\s+(?:the|his|her|its|their|one|each)\\s+(?:left\\s+|right\\s+)?ear\\b",
+    "\\bpierc",
+    "\\bear-?rings?\\b",
+    "\\bear to\\b",
+    "\\b\\w+ and (?:the |an? |one )?ear\\b(?! tip)"
+   ],
+   "ruling": "batch-4 lessons: ear notches and ear marks are banned outright",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-bardun-hollowmark",
+     "npc-bennip-dewbarrow",
+     "npc-bracken",
+     "npc-drovan-mudhollow",
+     "npc-ferrath-of-the-sallowbeck",
+     "npc-gubtik-of-ashpit-row",
+     "npc-hjalma-ormsdotter",
+     "npc-mardra-kordell",
+     "npc-melis-ninebells",
+     "npc-nib-of-sluicegate",
+     "npc-odile-dunmere-of-the-lantern-line",
+     "npc-rurik-wideheath",
+     "npc-selvie-ambletoft",
+     "npc-tallow"
+    ]
+   }
+  },
+  {
+   "id": "grandparent-heirloom",
+   "label": "grandparent's heirloom as the possession",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.living\\.possession",
+   "window": "sentence",
+   "all": [
+    "(?:\\bgreat-)?\\bgrand(?:mother|father|parent|dam|sire|ma|pa)(?:s['’]|['’]s)(?![\\w])(?!\\s+(?:gang|crew|house|farm|village|time|day|people|own)\\b)|\\b(?:from|of|was|were)\\s+(?:his|her|their)\\s+(?:great-)?grand(?:mother|father|parent)s?\\b|\\b(?:made|carved|wove|woven|forged|built|given|left|begun|owned|bequeathed)\\s+by\\s+(?:his|her|their)\\s+(?:great-)?grand(?:mother|father|parent)s?\\b|\\b(?:his|her|their)\\s+(?:great-)?grand(?:mother|father|parent)s?\\s+(?:made|gave|left|wove|forged|carved|carried|found|built|owned|bequeathed|began)\\b"
+   ],
+   "ruling": "batch-1 lessons: grandmother's heirloom possessions; batch-4 rule: at most one other profile",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-barley-thistlewick",
+     "npc-brannick-stowe",
+     "npc-drovan-mudhollow",
+     "npc-gwydda-morlan",
+     "npc-hadisa-jalun",
+     "npc-hruna-of-kettlecairn",
+     "npc-khaira-basmun",
+     "npc-lissa-brackley",
+     "npc-lubor-strelany",
+     "npc-medlar-hobbledown",
+     "npc-mikoshina-sayu",
+     "npc-ostrum-haldsson-of-clan-vettrig",
+     "npc-qamsira-ruhaad",
+     "npc-selvie-ambletoft",
+     "npc-skorri-vandsson-of-clan-ulmvar",
+     "npc-tansy-goodmeadow",
+     "npc-tomrik-ostrumsson-of-clan-vettrig",
+     "npc-vannulf-yrvildsen-of-brennvik",
+     "npc-yonagase-hokuren"
+    ]
+   }
+  },
+  {
+   "id": "first-earnings-purchase",
+   "label": "possession bought with first earnings",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.living\\.possession",
+   "window": "sentence",
+   "all": [
+    "\\bfirst\\s+(?:[\\w'’-]+\\s+){0,2}?(?:wages?|pay|earnings|fees?|coins?|silver|coppers?|money|takings|profits?|purse|winnings|commission|share)\\b",
+    "\\b(?:bought|paid for|purchased|spent)\\b"
+   ],
+   "exclude": [],
+   "ruling": "batch-4 lessons: a brass hand-bell bought with first earnings; batch-4 rule: at most one other profile",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-aelsi-of-the-rushdale",
+     "npc-bendra-heddick",
+     "npc-bramble-rushbrook",
+     "npc-comfrey-tallowfield",
+     "npc-della-pennick",
+     "npc-gorn-hadley",
+     "npc-ilthea-merriott",
+     "npc-kit-rennick",
+     "npc-mabbel-marrowdale",
+     "npc-ozair-kemmun",
+     "npc-pelna-lowlark",
+     "npc-qamra-ouzan",
+     "npc-saefrel-gantry",
+     "npc-solgerd-ivarsdotter",
+     "npc-taliesse-merrimoor",
+     "npc-thrift-of-the-bloom-court",
+     "npc-tibald-tunstall",
+     "npc-treek-of-the-skua-cliff-flight",
+     "npc-turvey-bramblecote"
+    ]
+   }
+  },
+  {
+   "id": "nephew-successor",
+   "label": "nephew as rival or successor",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^(?:hooks|history\\.(?:biography|facts|problems)|personality\\.(?:living|goals|motivation|contradiction|private_self)|relationships\\.others\\[\\d+\\]\\.(?:relation|note))",
+   "window": "sentence",
+   "all": [
+    "\\bnephews?\\b",
+    "\\b(?:heir|heirs|inherit\\w*|succe(?:ed|eds|eding|ssor|ssion)|take over|takes over|taking over|in line|(?:as|is|was|her|his|their|a) rival|rival (?:for|claimant)|place went to|passed over|instead of (?:him|her|them)|step into|stepped into)\\b"
+   ],
+   "ruling": "batch-2 lessons: a nephew as rival or successor",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-gorran-pike",
+     "npc-wendel-marsh"
+    ]
+   }
+  },
+  {
+   "id": "divorced-partner-with-sibling",
+   "label": "divorced partner living with a sibling",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^(?:relationships\\.(?:family_note|others\\[\\d+\\]\\.note|availability)|history\\.(?:biography|facts)|personality\\.(?:private_self|living))",
+   "window": "sentence",
+   "all": [
+    "\\b(?:divorc\\w*|ex-wife|ex-husband|former (?:wife|husband|spouse)|estranged (?:wife|husband))\\b",
+    "\\b(?:lives?|living|moved in|went back)\\s+(?:back\\s+)?(?:in\\s+)?with\\s+(?:her|his|their)\\s+(?:own\\s+|elder\\s+|younger\\s+|older\\s+)?(?:brother|sister|sibling)s?\\b"
+   ],
+   "ruling": "batch-1 lessons: divorced partner living with a sibling"
+  },
+  {
+   "id": "shy-never-asks",
+   "label": "shy worker who never asks (for pay, a price or more)",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.",
+   "window": "profile",
+   "all": [
+    {
+     "fields": "^personality\\.(?:temperament|temperament_tags|public_face|private_self|social|living\\.everyday_flaw|living\\.significant_flaw|weaknesses)",
+     "pattern": "\\b(?:shy|shyly|timid|bashful|meek|diffident)\\b"
+    },
+    {
+     "fields": "^personality\\.(?:weaknesses|living\\.everyday_flaw|living\\.significant_flaw|flaws)",
+     "pattern": "\\b(?:never|will not|won't|does not|cannot|can't|too shy to|too timid to)\\s+asks?\\s+(?:\\w+\\s+){0,3}?(?:for\\s+)?(?:more|a raise|a rise|pay|payment|wages?|a fair price|the price|full price|what (?:she|he|they) (?:is|are) owed|anything for (?:herself|himself|themselves)|a better)\\b"
+    }
+   ],
+   "ruling": "batch-4 lessons: a 'shy worker who never asks' flaw",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-huuro-of-steepfold",
+     "npc-madrin-corsallach"
+    ]
+   }
+  },
+  {
+   "id": "gruff-secret-kindness",
+   "label": "gruff with a secret kindness",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.",
+   "window": "profile",
+   "all": [
+    {
+     "fields": "^personality\\.(?:temperament|temperament_tags|public_face)",
+     "pattern": "\\b(?:gruff\\w*|surly|brusque|growl\\w*)\\b"
+    },
+    {
+     "fields": "^personality\\.(?:temperament|private_self|contradiction)$",
+     "pattern": "^(?=.*\\b(?:tender\\w*|generous\\w*|gentle|gently|soft spot|soft-hearted|softens|kind(?:ly|ness|-hearted)?|patient|charit\\w*)\\b(?![- ]?kin))(?=.*\\b(?:denies|deny|secret\\w*|quietly|privately|in private|hidden|hides|only (?:with|to|for)|except|never admits|will not admit|won't admit|does not show)\\b)|\\b(?:hidden|hides|hide|secretly|quietly|privately|without (?:telling|letting))\\b[^.]{0,120}\\b(?:instead of|where (?:he|she|they) ordered|gives?|spares?|feeds?|pays?|helps?|forgives?|mercy|for free|free of charge)\\b"
+    }
+   ],
+   "exclude": [
+    "\\b(?:not|never|un)\\s*kind"
+   ],
+   "ruling": "batch-1 lessons: gruff-with-a-secret-kindness",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-bodrak-lednar",
+     "npc-hamon-bellweather",
+     "npc-milena-kostrany"
+    ]
+   }
+  },
+  {
+   "id": "little-finger-mark",
+   "label": "missing or crooked little finger",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^appearance\\.marks",
+   "window": "sentence",
+   "all": [
+    "\\blittle\\s+finger",
+    "\\b(?:missing|crooked|lost|short|stiff|bent|broken|ends)\\b"
+   ],
+   "ruling": "batch-2 lessons: missing or crooked little finger",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-dragomek-pashany",
+     "npc-eskil-vegsen",
+     "npc-hamon-bellweather",
+     "npc-hanagi-suzu",
+     "npc-hruna-of-kettlecairn",
+     "npc-ingerd-haldisdottir-of-clan-kerrun",
+     "npc-linna-haywick",
+     "npc-orvi-thruddsson-of-clan-galdrun",
+     "npc-osgar-wenlow",
+     "npc-rendal-hatchley",
+     "npc-sabeth-farrowick",
+     "npc-skorri-vandsson-of-clan-ulmvar",
+     "npc-tolly-pottinger",
+     "npc-trilla-sprocketmore",
+     "npc-turvey-bramblecote"
+    ]
+   }
+  },
+  {
+   "id": "counting-under-breath",
+   "label": "counting under the breath as a tic",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.(?:habits|engine\\.tic)",
+   "window": "sentence",
+   "all": [
+    "\\bcount\\w*\\b[^.;]{0,40}\\bunder\\s+(?:his|her|their|its)\\s+breath\\b"
+   ],
+   "ruling": "batch-2 lessons: counting under the breath as a tic"
+  },
+  {
+   "id": "came-west-with-drove",
+   "label": "came west with a drove",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^(?:history\\.(?:biography|facts)|personality\\.(?:motivation|private_self))",
+   "window": "sentence",
+   "all": [
+    "\\bcame\\s+west\\s+with\\s+(?:a|the|his|her|their)\\s+(?:[\\w'-]+\\s+){0,2}?(?:drove|drover|drovers)\\b"
+   ],
+   "ruling": "batch-4 lessons: came west with a drove",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-duzhar-of-the-inkmere",
+     "npc-grozhan-of-the-scorchford"
+    ]
+   }
+  },
+  {
+   "id": "hurdy-gurdy-hobby",
+   "label": "hurdy-gurdy hobby",
+   "severity": "warning",
+   "max_profiles": 2,
+   "fields": "^personality\\.living\\.hobby",
+   "window": "sentence",
+   "all": [
+    "\\bhurdy[- ]gurdy\\b"
+   ],
+   "ruling": "batch-2 lessons: hurdy-gurdy or song-collecting hobbies",
+   "grandfathered": {
+    "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+    "ids": [
+     "npc-grusha-wellock",
+     "npc-rurik-wideheath"
+    ]
+   }
+  }
+ ]
+}

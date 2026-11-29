@@ -1,0 +1,67 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s08-arranged-marriage-royal-fianc",
+   "source_digest": "6f468c86440279b1f395a3e5ded4c52732f9cd371f2a6e34025255db16617451",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:08:37+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "male",
+      "man"
+     ]
+    },
+    {
+     "field": "relationships.availability.status",
+     "op": "eq",
+     "value": "engaged"
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      35
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s08-arranged-marriage-royal-fianc (4 people): \"Adult-only political engagement; consent, agency, family pressure and possible refusal; no guaranteed player relationship.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row), fixed gender, marital status); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 4).",
+    "demographics_and_maturity": "Category 08: canonical adulthood; explicit minor roles PG-only; mixed-age roles declare exact age and life stage; adult beauty/handsomeness targets are hard minimums (NPC-18 'Target') and never apply to older monarchs or minors. Plain range '20\u201335' compiled as hard bracket (20, 35); meets the NPC-19 adult floor of 20. Fixed gender ('male', 'man') from the gendered title (NPC-18 fixed gender). Marital status eq engaged from the title wording.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, drakekin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; family/marriage/succession links are household evidence checked at character and household review (RELATIONSHIP_STANDARDS reciprocity), not a pair contract.",
+    "naming_visuals_and_safety": "Category 08: original names, houses, heraldry and clothing, no franchise copying; minors PG with no adult-coded visuals or hooks; adult visual rules otherwise. Role-specific exclusion: 'no guaranteed player relationship.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [
+    {
+     "id": "fiance-male",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Fixed male gender rests on the masculine spelling 'Fianc\u00e9' used in both the role name and motif ('reluctant adult fianc\u00e9'); accepted as a title-fixed gender (NPC-18). Engaged status and 20-35 bracket match 'Adult-only political engagement'."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5976ee68a47ad990fe5430ebe6b1ed0a880285761237867764fc70874af4ea33",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

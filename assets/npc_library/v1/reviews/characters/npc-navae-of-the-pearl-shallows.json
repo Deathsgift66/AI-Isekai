@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-navae-of-the-pearl-shallows",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T18:58:19+00:00",
+ "content_hash": "cad30217cb96b0a523e2b0eb6528a1e0edd56aed8e870c359cb17f0bdf2fed4d",
+ "contracts": {
+  "s37-merfolk-merchant": "486061f7673b96dd3c82fd5454438870b64a3664d577d3cba7b06449af67deda"
+ },
+ "findings": [
+  {
+   "id": "romance-forwardness",
+   "severity": "warning",
+   "resolved": true,
+   "note": "openly_flirtatious and effusive while open and attractive; boundaries state that trade flirting is not an invitation and nothing is aimed at the player, so accepted, but keep it that way."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 4 re-score: only canonical weekdays, no weekday stand-ins, no real-world coins or feasts (festivals from place.json); every hook detail is stated in a history.facts entry; validate shows 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing in the profile or variants is forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s37-merfolk-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Shoal's land trader in pearls on the harbour sea steps; judges pearls by lustre and tooth; limits: must keep wet.",
+   "source_standard_evidence": "Adult merfolk woman, actual 54, apparent 33; pearl trader motif; very attractive, PG-13 only for one festival gown.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

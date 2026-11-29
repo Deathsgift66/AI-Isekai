@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s24-agricultural-seed-researcher",
+   "source_digest": "72e7606c57fac24a448d3419d5a2dcbe95eb4c07daba8577bdfd18db16f1994d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:10:12+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 40: 5 people 'Agricultural Seed Researcher'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '28\u201375' is a plain range, now compiled as hard bracket apparent_age between [28, 75] for every holder; it is narrower than the floor, which is kept and does not replace it. Neither the row nor the category's proposed demographic targets set a gender, attractiveness or other numeric count for this role; none invented.",
+    "canonical_species_and_world_features": "Favoured species (human; gnome; high_elf; wood_elf; halfling) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [1, 1, 1, 1, 1] (sum 5 of 5); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 24 agriculture: actual land rights, crops/livestock, water, tools, season, labour and markets; tenancy vs ownership vs employment; engine owns harvests and animals. Row specifics: Five distinct research approaches, actual evidence, available resources and limits; no guaranteed breakthroughs, instant hybrids or unsupported modern biotechnology.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: no guaranteed breakthroughs, instant hybrids or unsupported modern biotechnology.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f89bbe29b884575af89622b9db9ab9a5e2ebd1f56d62fc800bc953e16dc3453f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

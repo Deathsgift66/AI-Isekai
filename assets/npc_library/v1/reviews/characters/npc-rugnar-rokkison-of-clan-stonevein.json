@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-rugnar-rokkison-of-clan-stonevein",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:07:25+00:00",
+ "content_hash": "d1c969057e5d7bc394554b49010982cce5509ec8638669ea77fd877f3ca3cf72",
+ "contracts": {
+  "s19-master-stonemason": "d575b39ca96b28c29cc362e205f722b01ba2b994c21ff6a763383dfc861762c1",
+  "s33-elderly-married-couple": "345b849bf97b51885415b542e136d6679b9ecdfa98df502d43beda511d93e3ae"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted overlap: the ageing-craftsman-who-will-not-retire beat echoes npc-hanazuke-ronji, but it is the planned brief; failing eye, hidden lintel and sample-panel refusal are distinct."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-master-stonemason": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Stonevein yard on Chisel Stair; raised five of Skarnhald's nine gate arches, mark in all five keystones (facts[0]); dressing, setting and repointing; distinguishes his masonry from the engineers' design (limits).",
+   "source_standard_evidence": "Motif 'gruff dwarf fortress mason': proud, terse gate mason; demonstrated achievement (Ninth Gate); apparent 70 within 35-80.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-elderly-married-couple": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married to npc-ragga-valdottir-of-clan-keldmoor 160 years, reciprocal spouse links, household hh-keldmoor-house; married/unavailable; apparent 70.",
+   "source_standard_evidence": "Motif 'independent elderly partners with shared traditions': separate clans and workshops by old custom, supper every evening, Restday pegstones, Thaw Day gate walk (facts[4]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

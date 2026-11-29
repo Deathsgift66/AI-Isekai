@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-siferra-of-the-sedgewater",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:03:59+00:00",
+ "content_hash": "f06c66dba1a8c59ff58beb4631a2831344b1dcfa54a635141c606615fe1cd9f1",
+ "contracts": {
+  "s01-senior-guild-receptionist": "bd22922fb6382cb9865ddef134d55da5fc5fa7613c7b2a3f0a741d9d71f46099"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Linked edit: Caddwen note now matches Caddwen's rewritten wolf-pelt slip; reciprocal. 99+41=140; concealment hook backed."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature labelled hypothetical depicts the established dispatch of the runner; accepted. Fact on the evening shift now orphaned but harmless; -1 household."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Fix verified: others[2] note on Caddwen records the shouting, that Caddwen swears she never reckoned the slip, and the stiff terms, reciprocal with Caddwen's note. Evening-shift fact now standalone (cleanest register)."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-senior-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Senior desk clerk at Harnmouth: clerk forty-one years, senior desk twelve; trains the juniors; hiding a misfiled claim.",
+   "source_standard_evidence": "Motif 0 'Elegant big-sister mentor' ('the Big Sister', playful_teasing/motherly); very attractive, apparent 32 (senior band), single/open/attractive.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

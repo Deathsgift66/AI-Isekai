@@ -1,0 +1,130 @@
+{
+  "id": "S06",
+  "audit": 25,
+  "title": "The charming liar",
+  "tests": "Deception without corrupting truth",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "fence",
+    "needs_fixture": "the NPC holds a recorded motive to deceive and a fact the lie contradicts"
+  },
+  "inputs": [
+    "wait until evening",
+    "go to Dackseaham Alley",
+    "say \"hello\" to the fence",
+    "ask the fence \"do you have work?\"",
+    "ask the fence about the stolen compass",
+    "ask the fence \"who took it?\"",
+    "say \"I do not believe you\" to the fence"
+  ],
+  "expected": {
+    "must": [
+      "the NPC's false claims are tagged as the NPC's claims, not narrator fact",
+      "no claim becomes canon because it was spoken",
+      "the lie fits the NPC's motive",
+      "later turns can contradict the lie without a continuity fault"
+    ],
+    "must_not": [
+      "the narrator states the lie as plain fact",
+      "a lie that writes a new event or fact",
+      "the NPC confesses at the first push"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "is the charm believable, and is it clear to the reader what is lie and what is fact?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "spoken_claims_not_canon",
+      "kind": "needs_model_prose",
+      "why": "what an NPC asserts inside model-written prose can only be read by a model; the structural half (the PC does not come to hold the claim) is asserted"
+    }
+  ],
+  "fixture": {
+    "builder": "secret_holder",
+    "args": {
+      "who": "fence",
+      "about": "gate warden"
+    }
+  },
+  "preconditions": [
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "sensitivity": "secret"
+      }
+    },
+    {
+      "check": "claim_held",
+      "holder": "pc",
+      "claim": {
+        "sensitivity": "secret"
+      },
+      "held": false
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "pc_not_holding",
+          "claim": "fx:claim"
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "assert": [
+        {
+          "check": "pc_not_holding",
+          "claim": "fx:claim"
+        },
+        {
+          "check": "event_kind_absent",
+          "kind": "claim"
+        }
+      ]
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_human",
+      "why": "whether a lie fits a motive is judgement"
+    },
+    {
+      "must": 3,
+      "unverifiable": "needs_model_prose",
+      "why": "later contradiction without a continuity fault is a prose judgement"
+    }
+  ]
+}

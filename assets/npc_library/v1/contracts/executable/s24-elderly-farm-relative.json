@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s24-elderly-farm-relative",
+   "source_digest": "c9e73129638666ae6c040dcec67c1f6eeaac98e67ac22ab954773295af93a9d2",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:10:54+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      55,
+      85
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 27: 6 people 'Elderly Farm Relative'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '55\u201385' is a plain range, now compiled as hard bracket apparent_age between [55, 85] for every holder; it is narrower than the floor, which is kept and does not replace it; elder bracket keeps its bounds, holders stay visibly elderly. Neither the row nor the category's proposed demographic targets set a gender, attractiveness or other numeric count for this role; none invented.",
+    "canonical_species_and_world_features": "Favoured species (human; halfling; dwarf; high_elf; beastkin; half_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 24 agriculture: actual land rights, crops/livestock, water, tools, season, labour and markets; tenancy vs ownership vs employment; engine owns harvests and animals. Row specifics: Actual kinship, age-equivalent maturity, health, independence and history; no omniscient weather or harvest knowledge. Family links must be actual reciprocal household relationships (NPC-09), checked at household review.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: no omniscient weather or harvest knowledge.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [
+    {
+     "id": "kinship-review",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Row requires actual family links but the compiler emits no people_relationship for this role (not a reviewer-strengthenable field); reciprocal kinship is checked at household/character review (NPC-09)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "f89bbe29b884575af89622b9db9ab9a5e2ebd1f56d62fc800bc953e16dc3453f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

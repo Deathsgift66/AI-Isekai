@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-shorvara-zolkarith",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:37:16+00:00",
+ "content_hash": "ee6c714ca312aa690540328a6d2f2c4ce6de6d7eb53dcab88e2076940c39ed45",
+ "contracts": {
+  "s40-immortal-conspirator": "b3e0c3165320e5c137f1328e64c35dc5bc13fb4968e87fac0601e18b3dc37df3"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "unit-secret-ruling",
+   "severity": "warning",
+   "resolved": true,
+   "note": "u00806 secret-fact breach ruled; Shorvara's secret plan is intrinsic to the conspirator role and is kept; fixes assigned to Helrid and Boarun."
+  },
+  {
+   "id": "premise-maerwen",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-maerwen-tanniford (0.048, vote/quorum concepts): unrelated premise. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-immortal-conspirator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ruled House Zolkarith for two centuries, voted out a hundred years ago; has placed seven protégés in the Lirrowmere treasury, four in the Bond Office that recommends calling her old house's bond (facts[0-4]).",
+   "source_standard_evidence": "Long-lived dark elf (430 of a 500-year span), not claimed immortal, so no ageless classification is needed; former ruler motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

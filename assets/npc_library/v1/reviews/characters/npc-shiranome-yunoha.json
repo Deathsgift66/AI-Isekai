@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-shiranome-yunoha",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:25:32+00:00",
+ "content_hash": "e1f8ef2073ef6cea8de6f0e8f788cd7a0aa5793f733b475839b3eedf8a0355ac",
+ "contracts": {
+  "s08-younger-princess": "bef50c301975d701d148606fd380ab5de2dd796af47376fb7ea2b6a14d128213"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defects fixed: facts[2] and [3] now private (u00801 secret cap); Odaku's revised sample ('We will tell your mother when we have something to tell') presents no adult instructing her to hide it; her own rule 'you do not tell on your grandfather' is the child's principle, as allowed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-younger-princess": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The queen's youngest child, nine, with lessons, guards and palace bounds (facts[0], abilities.limits).",
+   "source_standard_evidence": "Minor handled as a minor: no romance, no attractiveness, no adult variant; adventurous royal child motif (the tunnel with her grandfather, the roofs).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-merla-thorpe",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:56:51+00:00",
+ "content_hash": "85564a04f5175492e76918d44dd3c941d907e67f4bc5ecb1aca35eb16204d88d",
+ "contracts": {
+  "s24-dairy-farmer": "173fbc3afec15bdcd0102723044174365bf8777a06322d7fe2726c80cb920e91"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix round: hurdy-gurdy hobby replaced by growing wild roses from Hazelmere cuttings (ties to her mother and her plan to leave), personal_hobby variant updated; dairymaid renamed Brinet Garr (no clash with Hennet Ayles)."
+  },
+  {
+   "id": "rename-haldon",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Brother renamed Aldo to Haldon (clash with npc-aldo-fenwright) in fact, family note, others and hook; no other change; no other profile uses Haldon."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-dairy-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dairy farmer of the Thorpe dairy, twenty cows, butter, cream and cheese for the Marrowby cooks (facts[0], skills).",
+   "source_standard_evidence": "Half-elf woman apparent 42 (src_women); wood elf or half-elf regional dairy farmer motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

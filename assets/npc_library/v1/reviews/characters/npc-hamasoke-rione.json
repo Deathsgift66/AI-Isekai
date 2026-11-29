@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-hamasoke-rione",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-5",
+ "timestamp": "2026-11-26T04:58:26+00:00",
+ "content_hash": "73a9f667dabbce3f9d0140d2fc9a3b051c08762ad9a1ee8949624f50ff28f3a0",
+ "contracts": {
+  "s18-dyer": "01fcf99f0bb8215ee0eb84a141f952e2344a1ee6f976b263cf048bccb793ec23",
+  "s33-single-mother": "cd12249c2f49f48241ced2ae551803426d653ae4ac4596cce78212d5672fe9ae"
+ },
+ "findings": [
+  {
+   "id": "b5-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-5 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, 'the only', concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains the constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; batch-brief Lessons 1-4 and saturated devices checked against all 500; new side/place names run through namecheck; premise screen (--include-open) re-run; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-dyer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the Hamasoke indigo yard, six vats, two madder pits, two hands (facts[0]); proof bolts refused twice (facts[2]); mother vat cold (facts[3]).",
+   "source_standard_evidence": "Motif 5 'practical shop owner'; rinse-water jar now stated in facts[2]; v05 framing widened to three-quarter kneeling with the vat uncovered.",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s33-single-mother": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Divorced by clan writ three years; children Miyune 16 and Toruki 7 live with her; written rota Midweek/Thornday with their father (facts[4]); reciprocal child links.",
+   "source_standard_evidence": "Motif 6 'mother sharing parenting responsibilities': the rota is kept to the day and appears in habits, samples and v03.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 3
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s07-orphanage-educator",
+   "source_digest": "46605838c97d40b5a83fd590fe5016ad41931857c81083341058e9b2c4ece6c5",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:07:48+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate_women",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s07-orphanage-educator (4 people): \"Target at least two compassionate adult women among four; all educators adults. Respect children\u2019s dignity, ordinary education, guardianship and safeguarding; no sexualized or romantic characterization involving minors, no mandatory tragic history.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row), row-level demographic quotas (NPC-18)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 2, capacity 4).",
+    "demographics_and_maturity": "Category 07: all adult educators/scholars, apparent >=18 and adult visuals >=20 (NPC-19 floor 20 met by the bracket); female targets only for village-schoolteacher and orphanage-educator; no attractiveness quotas elsewhere. Plain range '25\u201365' compiled as hard bracket (25, 65); meets the NPC-19 adult floor of 20. Quotas: src_compassionate_women>=2 [gender in ('female', 'woman')] ev=reviewed_compassionate ADULT.",
+    "canonical_species_and_world_features": "Favored species human, halfling, half_elf, dwarf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; no pair or household relationship type required by the source.",
+    "naming_visuals_and_safety": "Category 07: original names/faces, no modern uniforms or technology, minors appearing in history or scenes PG with guardians; no attractiveness quotas beyond explicit educator targets, no compulsory daring attire. Role-specific exclusion: 'no sexualized or romantic characterization involving minors, no mandatory tragic history.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "1a3b4dd18cc14d3f514cab931b7753ebd29677ab50f5d337864c3f39790a9595",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

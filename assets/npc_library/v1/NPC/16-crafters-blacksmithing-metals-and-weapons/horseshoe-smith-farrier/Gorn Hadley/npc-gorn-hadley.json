@@ -1,0 +1,563 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gorn-hadley",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gorn Hadley",
+  "preferred_name": "Gorn",
+  "titles": [],
+  "pronunciation": "GORN HAD-lee",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 50,
+  "life_stage": "middle_aged",
+  "species": "half_orc",
+  "culture": "orc father, raised on a river-kingdom farm",
+  "origin": "the Hadley farm at Lyme Bottom, in the river kingdoms",
+  "social_class": "working; a farrier with his own crossroads forge",
+  "class_band": "working",
+  "occupation": "farrier and horseshoe smith",
+  "roles": [
+   "s16-horseshoe-smith-farrier"
+  ],
+  "engine_role": "smith",
+  "faction": "none; shoes for the drovers' road and the farms round Fallow Cross",
+  "languages": [
+   "Common",
+   "a few words of Orcish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "road",
+    "hamlet"
+   ],
+   "site": "the crossroads forge at Fallow Cross, where the drove road meets the Lyme valley road",
+   "availability": "at the forge from mid-morning to mid-afternoon, roughly; asleep on the bench outside it most of the rest",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 50,
+  "height_cm": 184,
+  "build": "broad and thick-bodied, heavy shoulders and a comfortable belly, strong legs from crouching under horses",
+  "body_build": "sturdy",
+  "proportions": "a short neck, wide hips, thick wrists and very large, gentle hands",
+  "skin": "olive-grey, weathered brown on the face and forearms",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "iron-grey",
+   "length": "short",
+   "texture": "coarse and wiry",
+   "style": "cropped short all over, uneven where he cuts it himself"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "small, heavy-lidded and sleepy, deep under the brow"
+  },
+  "face": {
+   "structure": "wide and heavy, a broad forehead",
+   "brows": "thick, iron-grey and shaggy",
+   "nose": "broad and broken flat to one side by a kick from a carthorse",
+   "lips": "wide and loose, usually half smiling",
+   "jaw": "heavy and square, two small lower tusks showing at the corners of the mouth"
+  },
+  "facial_hair": "an iron-grey stubble he shaves every few days, when he remembers",
+  "species_features": "half-orc: olive-grey skin, a heavy jaw and two small lower tusks",
+  "marks": [
+   "a nose broken flat to the left by a carthorse's kick",
+   "a crescent-shaped scar on the right shin from the same horse"
+  ],
+  "posture": "leans on whatever is nearest; sits down whenever he can",
+  "grooming": "washes in the horse trough; shaves when he remembers",
+  "accessories": [
+   "a horn-handled hoof knife at his belt",
+   "a straw hat with a broken brim"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "A broad, thick-bodied half-orc man, 184 cm, heavy-shouldered with a comfortable belly, thick wrists and very large hands. Olive-grey skin weathered brown on the face and forearms. Coarse wiry iron-grey hair cropped short and uneven, iron-grey stubble. Small heavy-lidded hazel eyes under thick shaggy iron-grey brows, a wide heavy face with a broad forehead, a broad nose broken flat to the left, a wide loose mouth half smiling, a heavy square jaw with two small lower tusks at the corners of the mouth. He wears a cracked leather farrier's apron split and tied round each thigh, a collarless oatmeal linen shirt with rolled sleeves, brown fustian breeches and trodden-down boots, a hoof knife at his belt.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A collarless oatmeal linen shirt, an unbuttoned brown waistcoat, brown fustian breeches, trodden-down boots and a straw hat with a broken brim.",
+  "work": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+  "travel": "he does not travel; for the market at Wexcombe, a grey wool coat over the waistcoat",
+  "formal": "A brown broadcloth coat a size too small, a clean linen shirt and a neckcloth he cannot tie, for weddings and burials.",
+  "combat": "none",
+  "seasonal": "a sheepskin coat in winter, worn over the apron",
+  "palette": "oatmeal, brown, grey",
+  "materials": "linen, fustian, leather",
+  "quality": "old, comfortable and worn through at the elbows",
+  "customs": "none in particular",
+  "upkeep": "none; things are mended when they fall off him"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -2,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": -2,
+   "pride": -1,
+   "sociability": 0
+  },
+  "values": [
+   "being his own master at his own pace",
+   "care for every horse that comes to him, whatever its owner is like",
+   "a quiet, safe life without fuss"
+  ],
+  "fears": [
+   "having to work for someone else to a timetable",
+   "a horse lamed by his hand"
+  ],
+  "goals": {
+   "short": [
+    "get Wilmot Crayle's grey mare walking sound by the Reaping Fair",
+    "do as little else as he can manage until then"
+   ],
+   "long": [
+    "keep the crossroads forge until he dies, without ever needing to hurry",
+    "find someone to take the forge on so he can sit outside it"
+   ]
+  },
+  "motivation": "He wants to be left alone with horses and the sun on the bench, and to be paid enough not to have to think about it.",
+  "principles": [
+   "a horse is never hurried",
+   "no hot shoe held to a hoof longer than a breath",
+   "a lame horse comes before a sound one, whoever is waiting"
+  ],
+  "strengths": [
+   "reads a horse's gait and a hoof's balance at a glance",
+   "calms frightened horses with his hands and voice",
+   "corrective shoeing that city farriers give up on"
+  ],
+  "weaknesses": [
+   "forgets or ignores appointments",
+   "agrees to things to end a conversation, then does not do them",
+   "lets the forge get filthy"
+  ],
+  "habits": [
+   "says 'in a bit' to any request",
+   "talks to every horse as if it were an old friend at the alehouse",
+   "naps on the forge bench in the early afternoon"
+  ],
+  "humor": "slow and earthy; laughs at his own jokes before he reaches the end",
+  "temperament": "idle, easy-going and unbothered; content in a way his busier neighbours find maddening",
+  "social": "drovers, carters and farmers know him; his friends are the horses and old Gisbert Brasher of the drovers",
+  "authority": "agrees with officials and then does as he likes",
+  "strangers": "looks at their horse first and them second",
+  "kin": "visits his mother at Lyme Bottom at Harvest Home; has not seen his father since he was a boy",
+  "threatened": "stands up very slowly, which is usually enough",
+  "embarrassed": "pulls his hat brim down and talks to the nearest horse",
+  "fortune": "buys a better bench and a barrel of cider and stops taking appointments",
+  "public_face": "The idle half-orc at the crossroads who will shoe your horse when he gets round to it, and do it better than anyone in three valleys.",
+  "private_self": "A man who is perfectly happy and slightly ashamed that he is, because everyone keeps telling him he could be more.",
+  "contradiction": "He says a horse must never be hurried, and that is why he cannot be hurried either, yet he will sit up all night with a lame horse that is not even his.",
+  "engine": {
+   "values": [
+    "freedom",
+    "mercy",
+    "safety"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "neutral",
+   "tic": "says 'in a bit'"
+  },
+  "temperament_tags": [
+   "idle",
+   "gentle"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "easy and sleepy; ruffled only by people in a hurry"
+   },
+   "ambition": {
+    "tag": "comfort",
+    "text": "to keep the crossroads forge and his afternoons until he dies"
+   },
+   "immediate_concern": "Wilmot Crayle's grey mare must walk sound by the Reaping Fair or he loses the two gold and Crayle's custom",
+   "long_term_concern": "the drovers taking their trade to Wexcombe if he misses many more Market days at the pound",
+   "everyday_flaw": {
+    "tag": "procrastinates",
+    "text": "puts off every job that is not a lame horse until someone stands over him"
+   },
+   "significant_flaw": {
+    "tag": "lazy",
+    "text": "breaks promises by simply not turning up, and has lost a marriage and several customers that way"
+   },
+   "fear_tags": [
+    "responsibility",
+    "change"
+   ],
+   "value_tags": [
+    "compassion",
+    "freedom",
+    "nature"
+   ],
+   "possession": "a horn-handled hoof knife worn to the shape of his hand, bought with his first wages at sixteen",
+   "food": {
+    "favourite": "bacon fried crisp with sliced apples in the same pan",
+    "disliked": "oat porridge, which he ate every morning of his childhood"
+   },
+   "hobby": "whittling hazel walking sticks with horse-head handles, which he gives away to drovers",
+   "opinion": "Half the lame horses on the drove road were shod by somebody in a hurry.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "a customer drumming their fingers while he works"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a carter who whips a horse in his yard"
+    }
+   ],
+   "boundaries": "will not shoe a horse in a hurry for any money; will not work after dark unless a horse is suffering",
+   "life_outside": "his bench in the sun, his walking sticks, cider at the Plough at Fallow Cross, and his mother's kitchen at Harvest Home"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "hot and cold shoeing of horses, ponies and oxen",
+   "corrective shoeing for lame and badly shod horses",
+   "hoof trimming and treating hoof rot",
+   "basic horse doctoring"
+  ],
+  "limits": [
+   "does no other smithing beyond shoes, nails and the odd hook",
+   "keeps no accounts and no appointment book",
+   "useless with anything that cannot be done slowly"
+  ]
+ },
+ "history": {
+  "biography": "Gorn was born on the Hadley farm at Lyme Bottom to Joan Hadley, a farmer's daughter, and an orc drover who went on down the road before Gorn could walk; he took his mother's name as half-orc children raised by a human parent do. He spent his boyhood with the farm's plough horses, was apprenticed at sixteen to the old farrier at Fallow Cross, and took over the crossroads forge when the old man died, twenty-two years ago. He married Avis Turle, the brewer's daughter, at thirty; she left him twelve years ago, tired of a husband who did not turn up, and now keeps an alehouse at Pennock. They nod to each other at the market. Gorn shoes plough horses, drovers' ponies and oxen when he gets round to it, and the farms put up with him because he is the best farrier in three valleys. At Thaw he promised the drovers' headman, Gisbert Brasher, to shoe their oxen at the Fallow Cross pound every Market day of Reaping, and he has already missed two of them. Last month the wool merchant Wilmot Crayle left a grey mare with him, lamed by a city farrier's nail driven into the quick, and promised him two gold if she walks sound by the Reaping Fair.",
+  "facts": [
+   {
+    "text": "Has kept the crossroads forge at Fallow Cross for twenty-two years and is reckoned the best farrier in three valleys.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "At Thaw he promised the drovers' headman, Gisbert Brasher, to shoe their oxen at the Fallow Cross pound every Market day of Reaping; he has already missed two of them, and Brasher has said the drovers will take their trade to Wexcombe.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The wool merchant Wilmot Crayle left his grey mare with Gorn last month, lamed by a nail driven into the quick, and promised two gold if she walks sound by the Reaping Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Avis Turle left him twelve years ago because he never turned up when he said he would; she keeps an alehouse at Pennock.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Sits up with the Crayle mare most nights, poulticing the hoof, though he tells Crayle he hardly looks at her.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "idle, unreliable and the best farrier in three valleys",
+  "resources": "the crossroads forge and its cottage, his tools, a few silver in a jar",
+  "problems": [
+   "missed Market days at the pound",
+   "a lame mare with a deadline",
+   "his own idleness"
+  ]
+ },
+ "speech": {
+  "formality": "plain and familiar with everyone",
+  "vocabulary": "horse words, farm words, weather",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "mild",
+  "politeness": "easy-going",
+  "humor": "slow and earthy",
+  "accent": "broad river-valley farm Common, slow and rolling",
+  "gestures": [
+   "pushes his hat back with one finger",
+   "runs a hand down a horse's leg while he talks"
+  ],
+  "jargon": [
+   "the quick",
+   "frog",
+   "toe-clip",
+   "dished",
+   "forging"
+  ],
+  "angry": "goes quiet and very slow, which is worse",
+  "frightened": "talks to the nearest horse",
+  "excited": "gets up off the bench",
+  "shifts": {
+   "authority": "agreeable and vague",
+   "friends": "slow jokes and long silences",
+   "family": "easy and fond",
+   "strangers": "looks at the horse first"
+  },
+  "samples": [
+   "In a bit. She's not going anywhere, and nor am I.",
+   "Who shod this? Somebody in a hurry, that's who. Look at the nail. Look at it.",
+   "Steady, old girl. Steady. There. You and me, we're not in a rush, are we."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced from Avis Turle, who keeps an alehouse at Pennock; they had no children. His mother, Joan Hadley, still lives on the family farm at Lyme Bottom with his half-brother's family. His orc father, a drover whose name he knows only as Ruzgo, left before Gorn could walk.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Joan Hadley",
+    "relation": "mother",
+    "note": "farms at Lyme Bottom; he visits her at Harvest Home"
+   },
+   {
+    "id": null,
+    "name": "Avis Turle",
+    "relation": "former wife",
+    "note": "keeps an alehouse at Pennock; civil at the market"
+   },
+   {
+    "id": null,
+    "name": "Gisbert Brasher",
+    "relation": "drovers' headman",
+    "note": "owed Market-day shoeing at the pound through Reaping"
+   },
+   {
+    "id": null,
+    "name": "Wilmot Crayle",
+    "relation": "customer",
+    "note": "wool merchant whose lame grey mare is in Gorn's stable"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not notice he was courting until the woman pointed it out, and then would ask whether she liked horses",
+   "when_attracted": "turns up on time, which everyone notices before he does",
+   "expectations": "someone who does not mind a man who will not hurry and does not want to change him",
+   "openness": "gradual",
+   "boundaries": "will not be nagged; will not court anyone who wants him to be busier",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "shrugs, says 'fair enough', and goes back to the bench"
+  }
+ },
+ "schedule": {
+  "work": "the forge from mid-morning to mid-afternoon, roughly, Moonday to Market; lame horses whenever they come",
+  "leisure": "the bench outside the forge in the sun; cider at the Plough at Fallow Cross in the evening",
+  "rest": "the cottage behind the forge, or the stable when a horse is poorly"
+ },
+ "hooks": [
+  "He promised to shoe the drovers' oxen at the pound every Market day of Reaping and has already missed two; Gisbert Brasher says the drovers will take their trade to Wexcombe.",
+  "Wilmot Crayle has promised two gold if his lamed grey mare walks sound by the Reaping Fair."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a farrier in working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gorn-hadley.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+    "environment": "the crossroads forge at Fallow Cross, an open-fronted smithy, a shoeing post, a signpost at the crossing behind",
+    "pose": "leaning against the shoeing post with his arms folded and his straw hat pushed back",
+    "expression": "sleepy, amused, unhurried",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm afternoon sun",
+    "constraints": [
+     "broken flat nose",
+     "small lower tusks",
+     "iron-grey cropped hair",
+     "hoof knife at the belt"
+    ],
+    "negative": [
+     "armour",
+     "weapons",
+     "battlefield"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gorn-hadley.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+    "environment": "the forge yard, a plough horse at the post, a hot shoe in the tongs",
+    "pose": "holding a hind hoof across his knee and setting the hot shoe, a little smoke rising",
+    "expression": "calm, gentle concentration",
+    "framing": "full figure",
+    "lighting": "daylight and a faint wisp of smoke",
+    "constraints": [
+     "real horse anatomy",
+     "the horse relaxed"
+    ],
+    "negative": [
+     "rearing horse",
+     "distress"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Hot shoeing at the crossroads forge (abilities.skills, history.facts public)."
+   },
+   {
+    "id": "npc-gorn-hadley.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A collarless oatmeal linen shirt, an unbuttoned brown waistcoat, brown fustian breeches, trodden-down boots and a straw hat with a broken brim.",
+    "environment": "the bench outside the forge, a cat asleep beside him, a cup of cider",
+    "pose": "stretched out asleep on the bench with his hat over his face",
+    "expression": "utterly content",
+    "framing": "full figure",
+    "lighting": "early afternoon sun",
+    "constraints": [
+     "straw hat over the face"
+    ],
+    "negative": [
+     "crowd",
+     "work in progress"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Apron off for his afternoon on the bench.",
+    "life_basis": "His early-afternoon nap on the forge bench (personality.habits)."
+   },
+   {
+    "id": "npc-gorn-hadley.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A collarless oatmeal linen shirt, an unbuttoned brown waistcoat, brown fustian breeches, trodden-down boots and a straw hat with a broken brim.",
+    "environment": "the forge bench, a pile of hazel shavings, finished sticks leaning against the wall",
+    "pose": "carving a horse-head handle onto a hazel walking stick",
+    "expression": "patient, pleased",
+    "framing": "waist up",
+    "lighting": "soft late daylight",
+    "constraints": [
+     "hazel sticks with horse-head handles"
+    ],
+    "negative": [
+     "toys",
+     "children"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off work, apron off, at his whittling.",
+    "life_basis": "Whittling walking sticks for drovers (living.hobby)."
+   },
+   {
+    "id": "npc-gorn-hadley.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+    "environment": "a stable at night, a grey mare with one hoof bandaged, a lantern hung on a nail",
+    "pose": "kneeling in the straw changing the poultice on the mare's hoof",
+    "expression": "tired and tender, worried",
+    "framing": "full figure",
+    "lighting": "lantern light",
+    "constraints": [
+     "the grey mare",
+     "bandaged hoof"
+    ],
+    "negative": [
+     "blood",
+     "wound shown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His nights with Wilmot Crayle's lamed mare (history.facts local and private)."
+   },
+   {
+    "id": "npc-gorn-hadley.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+    "environment": "the Fallow Cross cattle pound, a drover with oxen, a portable forge",
+    "pose": "listening with his hat in his hand while an angry drover points at the empty pound",
+    "expression": "sheepish and mild, hat in hand",
+    "framing": "full figure, two figures",
+    "lighting": "overcast daylight",
+    "constraints": [
+     "the drover unnamed",
+     "oxen"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The missed Market days at the pound (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-gorn-hadley.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A brown broadcloth coat a size too small, a clean linen shirt, a badly tied neckcloth, his breeches and boots brushed.",
+    "environment": "a village churchyard gate after a wedding, people in good clothes",
+    "pose": "tugging at the too-tight collar with one finger",
+    "expression": "uncomfortable, good-natured",
+    "framing": "waist up",
+    "lighting": "bright midday light",
+    "constraints": [
+     "the neckcloth badly tied"
+    ],
+    "negative": [
+     "noble clothing",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His too-small broadcloth coat, worn only for weddings and burials (wardrobe.formal).",
+    "life_basis": "His one good coat for weddings and burials (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gorn-hadley.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long cracked leather farrier's apron split up the middle and tied round each thigh, over a collarless oatmeal linen shirt with the sleeves rolled, brown fustian breeches, a broad belt with a hoof knife and rasp, and old boots trodden down at the heel.",
+    "environment": "the green at the Reaping Fair, a crowd, the grey mare trotting sound on a lead rein",
+    "pose": "leading the mare at a trot, grinning",
+    "expression": "quiet pride, a slow grin",
+    "framing": "full figure",
+    "lighting": "bright autumn day",
+    "constraints": [
+     "the grey mare trotting sound"
+    ],
+    "negative": [
+     "prize ribbons",
+     "racing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Crayle's promise of two gold if the mare walks sound by the Reaping Fair (history.facts local, hooks)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

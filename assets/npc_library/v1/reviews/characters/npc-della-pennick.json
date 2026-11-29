@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-della-pennick",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:46:43+00:00",
+ "content_hash": "f8856fa1b8b67729f28cce85abfe0a80d19b1d930e0d61acaa10e3acc2752a31",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 4 re-score: only canonical weekdays, no weekday stand-ins, no real-world coins or feasts (festivals from place.json); every hook detail is stated in a history.facts entry; validate shows 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing in the profile or variants is forward toward the player."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Premise rewrite clean: speech samples 1 and 3 rewritten, no residue of graded-rookie or overdue-party devices in goals, fears, limits, others[] or Vlasna's reciprocal link; second independent stake added (records-room post on Vlasna's word) and backed by facts[4] and facts[6]. Timeline 14 months at window vs brothers lost 13 months ago agrees."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Rookie-window clerk at the Ostrey hall: registration, reading names back, rank-plate checks and the overdue board; slow with the bounty schedule, so competence is shown honestly (skills, limits, schedule, v02).",
+   "source_standard_evidence": "Adult woman, apparent 22 (inside 20-28); very attractive master description in the fitted slate-blue guild jacket; warm cheerful attendant carried by voice, principles and the overdue-board habit, not by looks. Brown hair/hazel eyes, distinct from Gwennol.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

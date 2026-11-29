@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-lothwen-of-the-rushwater",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:43+00:00",
+ "content_hash": "87ff41d4f90ee89a53c3221c6ae3fc7bf576f0d1f361ec1a7b48b1b128ba00bf",
+ "contracts": {
+  "s13-gate-guard": "0607ee5bd845139612ac629199a82e35a11dd795c8a28d9d603f5e4dc40452d0"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Engine tic 'repeats your words back' sits beside two identical batch-3 tics (Branwedd Cerrigan, Jaharun al-Merhani) (-1 originality; accepted as cross-role flag)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s13-gate-guard": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Guard at Caddersby's River Gate for six years: barge papers, wharfage and the gate book (facts[0]); memory for faces (facts[1]).",
+   "source_standard_evidence": "Wood elf woman 120, apparent 30; elven city gate guard motif; House Velmarath and the band runner (facts[2], facts[3]); Wymond's two names (facts[4]). Single, open, attractive, reserved_slow, not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    11
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

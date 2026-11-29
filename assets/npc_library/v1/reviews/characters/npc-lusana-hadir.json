@@ -1,0 +1,72 @@
+{
+ "character_id": "npc-lusana-hadir",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:56:14+00:00",
+ "content_hash": "e5c2391a3efdd69f4b0b7b475de2666fcd6dc56f9eb05aa7974b51bbfd940647",
+ "contracts": {
+  "s21-street-food-vendor": "f5d1cbb8fbdd8f156a91afd0926070ccb8aa8e9c5b2e2449363691c0460c7065"
+ },
+ "findings": [
+  {
+   "id": "father-trade",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Values cite her father's 'honest skewers', but her father fries fish in Qarsun; align."
+  },
+  {
+   "id": "qarsun-overlap",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Shares Qarsun origin and 'brothers on the Qarsun docks' with Qamsira (same author); vary one."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure seated'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s21-street-food-vendor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Handcart and brazier at the north end of Tallow Bridge, Corrow: lamb skewer three coppers, flatbread one, both with sauce four; lamb bought at dawn at the Corrow meat market; own spice grind.",
+   "source_standard_evidence": "Apparent 25 in 22-35; attractive (stated attractiveness attractive) cheerful young female vendor (motif 0); open, playful_teasing, not forward.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

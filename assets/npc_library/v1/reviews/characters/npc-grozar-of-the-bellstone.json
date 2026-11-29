@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-grozar-of-the-bellstone",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:48:18+00:00",
+ "content_hash": "2ea9f7108736742bc30a7f13724162dd59307adf875dccf34896e4ae9fbbf941",
+ "contracts": {
+  "s16-general-blacksmith": "6bd22d3e2437b833a5e2797c400c4d18359b52fb14953590dbb2ff58c7a736cb"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. Speech samples 1-2 rewritten; no load-test, Ketch-credit or forge-sign residue in facts, hooks, goals, others[] or visuals; ages hold (19 + 14 = 33). v08 is the established dare scene."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-general-blacksmith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Journeyman heavy-work smith at Ketch's forge for fourteen years: axles, plough chain, cart tyres (facts[0], skills).",
+   "source_standard_evidence": "Adult orc man apparent 35, body_build muscular, 198 cm and massive (reviewed_sturdy_or_muscular for heavy_forge_men/rugged/src_sturdy); orc heavy-work smith motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

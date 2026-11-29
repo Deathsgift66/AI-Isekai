@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-bror-ulmsson-of-clan-haddrek",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:13:53+00:00",
+ "content_hash": "d8f6edd38dcf015bd2fbf46d2fce67a8e60688d4226da48670d7e6eb5c5e27de",
+ "contracts": {
+  "s14-funeral-priest": "e082cafd3ba1d7aa4ad4d7bfb262bc82e4b714d257da0f502dbbf939cdff3990"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Mark changed to a crescent chip scar from a stone flake (marks, look, prompts); no longer duplicates Orvi. Resolved."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-funeral-priest": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Varrowby dwarven ancestor hall for sixty-five years; rites of entering; six hundred and eleven names carved.",
+   "source_standard_evidence": "Motif 1 'dwarf ancestral rites keeper'; Makers Below faith and clan ledgers canon-consistent.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-mabbel-marrowdale",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:53:10+00:00",
+ "content_hash": "0319b825d70e8f8740d0411eb16c5c246edeea2e8a856465958ada61b4729cd8",
+ "contracts": {
+  "s06-academy-cook": "272d9006e6749049d71a9841688ee93f519154716d6e7a3c676a62cd6a793f00"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "appearance.master uses 'large round wide-set' eyes, a phrase AUTHORING.md asks authors not to reuse (-1 appearance)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Skittles league hobby overlaps npc-barley-thistlewick and Mipel Dunthorpe's nine-pins (-1 originality; accepted as an ordinary alehouse pastime with different personalities and motives)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head cook of the Carrowmede kitchens for nine years after five as under-cook (facts[0]); one bread oven for four hundred (facts[1]).",
+   "source_standard_evidence": "Hare beastkin woman 47; beastkin regional-food specialist motif: the meadow stews of Clovercombe, the oven petition through the dean (facts[2]) and the bursar's poison against Moth (facts[3]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

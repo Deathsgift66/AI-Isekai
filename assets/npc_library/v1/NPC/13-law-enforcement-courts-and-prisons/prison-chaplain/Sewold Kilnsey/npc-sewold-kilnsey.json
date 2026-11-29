@@ -1,0 +1,584 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-sewold-kilnsey",
+ "status": "complete",
+ "identity": {
+  "full_name": "Sewold Kilnsey",
+  "preferred_name": "Sewold",
+  "titles": [
+   "Brother Elvasin (temple-name given at his vows; the county roll uses it, he does not)"
+  ],
+  "pronunciation": "SEH-wold KILN-zee",
+  "aliases": [
+   "Brother Sewold (the prisoners of Gauntley gaol)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 46,
+  "life_stage": "adult",
+  "species": "starborn",
+  "culture": "starborn, born to a river-kingdom potter's family, chaplain of a county gaol",
+  "origin": "born at Brindlecross, a potters' village in the river kingdoms, to the Kilnsey kiln; fifteen years at Gauntley, the county town",
+  "social_class": "working; a vowed brother of the Lantern Rite on a county stipend",
+  "class_band": "working",
+  "occupation": "chaplain of the county gaol at Gauntley: prayers, letters home for prisoners who cannot write, and the last night with the condemned",
+  "roles": [
+   "s13-prison-chaplain"
+  ],
+  "engine_role": "chapel keeper",
+  "faction": "the Lantern Rite; the county of Gauntley, which pays his stipend",
+  "languages": [
+   "Common",
+   "temple script (reading and writing)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the county gaol at Gauntley: the common ward, the debtors' ward, the condemned cells, and a whitewashed room over the gate that serves as chapel and his lodging",
+   "availability": "in the wards from after the morning count until dusk; at the Lantern Rite chapel in the market square for the evening office; on the nights before a hanging, all night in the condemned cell",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 46,
+  "height_cm": 172,
+  "build": "middling and narrow-shouldered, with a potter's thick wrists and forearms on an otherwise ordinary frame",
+  "body_build": "average",
+  "proportions": "long-armed, broad hands with short square nails, a slight stoop from bending over tables",
+  "skin": "pale skin with a faint pearly cast in shadow, which warms to a visible glow under his cheekbones when he feels strongly",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "pale pewter grey with a metallic sheen, as it has been since birth",
+   "length": "cropped short",
+   "texture": "fine and straight",
+   "style": "cut close to the skull by a gaol barber, a little uneven at the back"
+  },
+  "eyes": {
+   "color": "silver-grey; in bright light the pupils vanish and they show solid silver",
+   "shape": "wide-set and heavy-lidded"
+  },
+  "face": {
+   "structure": "long and plain, with flat cheeks and a high forehead",
+   "brows": "sparse and pewter-pale, almost invisible",
+   "nose": "long and straight with a blunt tip",
+   "lips": "thin and wide, often pressed together",
+   "jaw": "narrow, clean-shaven, a little receding"
+  },
+  "facial_hair": "none; shaved every morning, often with nicks along the jaw",
+  "species_features": "starborn: pupilless silver eyes in bright light, pale metallic hair, a faint glow under the skin of his cheeks and throat when moved",
+  "marks": [
+   "a white seam of scar across his right palm from a split kiln shelf at sixteen",
+   "ink-stained fingertips on his right hand"
+  ],
+  "posture": "stands with his hands folded in front of the satchel and his head slightly forward, as if listening through a door",
+  "grooming": "clean and plain; the gown brushed but never new",
+  "accessories": [
+   "a small brass lantern badge of the Lantern Rite",
+   "a leather writing satchel",
+   "his father's potter's cutting wire on two wooden toggles, coiled in the satchel"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A plain starborn man of forty-six, 172 cm, of middling build with narrow shoulders and the thick wrists of a former potter, standing with his hands folded over a leather satchel and his head tilted slightly forward. Fine pale pewter-grey hair with a metallic sheen, cropped close and uneven at the back. A long plain face with flat cheeks, a high forehead, nearly invisible pale brows and a long blunt-tipped nose; wide-set heavy-lidded silver-grey eyes. Pale skin with a faint pearly cast and razor nicks on a narrow clean-shaven jaw; a white scar across the right palm, ink on the fingertips. He wears a long undyed grey wool gown with a hemp cord and a small brass lantern badge.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+  "work": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+  "travel": "the grey gown kilted up over his hose, a hooded wool cloak the colour of wet slate, a walking staff, and the satchel wrapped in oilcloth",
+  "formal": "a clean grey gown kept for hangings and the assize sermon, with a white linen collar band and the lantern badge polished",
+  "combat": "none; he goes unarmed into every ward",
+  "seasonal": "in winter a sheepskin jerkin under the gown and fingerless knitted mittens so he can still write in the unheated wards",
+  "palette": "undyed grey, slate, white linen, dull brass",
+  "materials": "coarse wool, linen, hemp, leather, brass",
+  "quality": "plain and serviceable; issued by the Rite and mended by himself",
+  "customs": "a vowed brother of the Lantern Rite wears undyed cloth and the lantern badge; he puts on the white collar band only for the condemned and the assize",
+  "upkeep": "darns his own hose on the chapel bench and brushes the gown each night; the gaol laundress washes the collar band"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -2,
+   "pride": -1,
+   "sociability": 0
+  },
+  "values": [
+   "mercy to the people the county has stopped looking at",
+   "the seal of the Lantern Rite on what is confessed",
+   "a letter home for anyone who asks"
+  ],
+  "fears": [
+   "that he will keep the seal and watch an innocent man hang",
+   "being barred from the wards by the new keeper"
+  ],
+  "goals": {
+   "short": [
+    "win a stay of Gunnald Ferrabee's hanging from Justice Fusey before the nineteen days run out, without breaking the seal",
+    "keep the keeper from charging prisoners two copper a letter"
+   ],
+   "long": [
+    "see the debtors' ward given a stove and a separate room for women",
+    "teach enough prisoners their letters that the gaol needs him less"
+   ]
+  },
+  "motivation": "He wants every person locked in Gauntley to be treated as someone whose mother is waiting for a letter, and he wants to stay honest to the Rite while he does it.",
+  "principles": [
+   "what is said under the seal is never repeated, to anyone",
+   "write the letter in the prisoner's words, not better ones",
+   "no one sits the last night alone"
+  ],
+  "strengths": [
+   "patient beyond what most people can stand",
+   "a clear fast hand and a good memory for names and home villages",
+   "trusted by prisoners and turnkeys alike"
+  ],
+  "weaknesses": [
+   "too mild to fight the keeper or the county openly",
+   "lets other people's troubles eat his sleep and his meals",
+   "keeps quiet when he should argue"
+  ],
+  "habits": [
+   "writes every letter twice and gives the prisoner the second copy to keep",
+   "pinches clay lamps on the chapel bench in the evening",
+   "walks the gaol wall once round before the morning count, touching the gate posts at each corner"
+  ],
+  "humor": "gentle and rare; mild jokes about his own handwriting and the gaol's cooking",
+  "temperament": "gentle, patient and soft-voiced, slow to anger and slow to act; troubled under the calm",
+  "social": "known to every prisoner, turnkey and carter at Gauntley gaol; friendly with the laundress and the bakehouse; has few friends of his own standing",
+  "authority": "deferential to the keeper and the justices in manner, stubborn in small things",
+  "strangers": "asks their name at once and treats them as if they might need a letter written",
+  "kin": "goes home to Brindlecross one Restday a month to sit with his father and work the wheel",
+  "threatened": "stands still, lowers his voice, and keeps talking to the person in front of him",
+  "embarrassed": "the glow rises in his cheeks and he looks at his hands",
+  "fortune": "has none to speak of; buys paper and ink out of his stipend and gives the rest away",
+  "public_face": "The mild grey brother at Gauntley gaol who writes letters for anyone, sits with the condemned and never raises his voice.",
+  "private_self": "A potter's son who took vows late because he could not leave the gaol alone, who sleeps badly, and who is now carrying a confession that could save one man and hang another.",
+  "contradiction": "He preaches that mercy outranks every rule of men, and he is keeping the Rite's seal on a confession while the man it would clear walks toward the rope.",
+  "engine": {
+   "values": [
+    "mercy",
+    "faith",
+    "order"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "hopeful",
+   "tic": "asks your name and then uses it once"
+  },
+  "temperament_tags": [
+   "gentle",
+   "serious"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "weary",
+    "text": "patient and tired, settled in the work but carrying too many other people's nights"
+   },
+   "ambition": {
+    "tag": "reform",
+    "text": "a stove and a separate women's room in the debtors' ward, and prisoners who can write their own letters"
+   },
+   "immediate_concern": "Gunnald Ferrabee hangs in nineteen days, and the only thing that would stop it is a confession he may not repeat",
+   "long_term_concern": "that the new keeper will squeeze the debtors' ward for garnish until he can no longer work there",
+   "everyday_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "agrees in the keeper's office and resists afterward, quietly, so the argument is never had"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "turns a hard choice over for days, hoping someone else will make it for him"
+   },
+   "fear_tags": [
+    "failure",
+    "authority"
+   ],
+   "value_tags": [
+    "mercy",
+    "faith",
+    "compassion"
+   ],
+   "possession": "his father's potter's cutting wire on two wooden toggles, which he uses to cut bread and cheese for the prisoners",
+   "food": {
+    "favourite": "a salt-baked onion split open with a knob of butter, which the Gauntley bakehouse leaves in its oven for him",
+    "disliked": "stockfish boiled to jelly, which the Rite house served the novices every Freyday until he could not look at it"
+   },
+   "hobby": "pinching small clay oil lamps from gaol-yard clay and firing them in the bakehouse oven, so that no prisoner need sit in the dark",
+   "opinion": "A gaol should be judged by how it keeps its debtors, not its murderers.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "turnkeys kicking the gaol cat"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a prisoner charged for something the county already pays for"
+    }
+   ],
+   "boundaries": "never repeats a confession; never carries anything into the wards but letters, bread and his satchel; does not preach at anyone who has not asked",
+   "life_outside": "his lamp bench, the evening office at the Lantern Rite chapel, the Gauntley bakehouse, and his monthly Restday at his father's wheel in Brindlecross"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "reading and writing Common and temple script in a clear fast hand",
+   "pastoral care of the frightened, the dying and the condemned",
+   "throwing and firing pots, learned at his father's wheel",
+   "making small clay oil lamps",
+   "remembering names, faces and home villages"
+  ],
+  "limits": [
+   "no authority over the keeper, the turnkeys or the court",
+   "cannot work miracles or heal; his glow is only a glow",
+   "the seal of the Rite forbids him to repeat anything confessed to him",
+   "his stipend barely covers paper and ink"
+  ]
+ },
+ "history": {
+  "biography": "Sewold was born at Brindlecross, a potters' village of the river kingdoms, the second child of Wilfrith Kilnsey and his wife, with the silver eyes and pewter hair of the starborn. Brindlecross had no temple of its own, the village priest kept the birth off the Lantern Rite's list, and he grew up at the kick wheel and the kiln, as his father wanted. From sixteen he drove the family cart to Gauntley with water jugs and chamber pots for the county gaol, and because almost no one inside could write, he began writing letters for prisoners on delivery days while the turnkeys counted the pots. The old gaol chaplain asked him to stay as a lay reader. At twenty-eight he took his vows in the Lantern Rite of his own will and was given the temple-name Elvasin, which he has never used. He came back to Gauntley as chaplain at thirty-one and has been there fifteen years. He writes letters, says the offices, keeps the gaol's cat fed and sits the last night with every condemned prisoner. His father still works the Kilnsey kiln with Sewold's elder brother; his mother died of a fever when he was twenty. He has never married. This spring the county appointed a new keeper, Master Tuddenham, who runs the gaol for profit, and at the spring assize a drover, Gunnald Ferrabee, was condemned for killing the toll-keeper on the Gauntley road.",
+  "facts": [
+   {
+    "text": "Chaplain of the county gaol at Gauntley for fifteen years; a vowed brother of the Lantern Rite whose temple-name is Elvasin.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Writes letters home for any prisoner who asks, free, and sits the last night with every condemned prisoner.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Gunnald Ferrabee, a drover condemned at the spring assize for killing the toll-keeper on the Gauntley road, is to hang in nineteen days.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has written to Justice Fusey asking for a stay of Gunnald Ferrabee's hanging, giving no reason he can explain.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The new keeper, Master Tuddenham, means to charge prisoners two copper for every letter the chaplain writes, and has said he will bar Sewold from the debtors' ward from the first of next month if he will not collect it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Botolf Hayter, a debtor in the common ward, confessed to Sewold under the seal of the Lantern Rite that he killed the toll-keeper on the Gauntley road; Sewold has told no one and the seal forbids him to repeat it.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the gentlest man in Gauntley, and the one the condemned ask for",
+  "resources": "a county stipend in silver each quarter of the year; the room over the gaol gate; his lamp-making bench and his satchel",
+  "problems": [
+   "a man he believes innocent is due to hang",
+   "a keeper who wants to charge for letters",
+   "a confession he cannot use"
+  ]
+ },
+ "speech": {
+  "formality": "plain and courteous; calls the justices 'your worship' and everyone else by their name",
+  "vocabulary": "simple words, prayers from the Lantern Rite, potter's words when he is tired",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "gentle and indirect",
+  "politeness": "unfailing",
+  "humor": "mild",
+  "accent": "the flat vowels of the river-kingdom clay villages",
+  "gestures": [
+   "folds his hands over the satchel while he listens",
+   "touches the lantern badge when he is choosing his words"
+  ],
+  "jargon": [
+   "the seal",
+   "the last night",
+   "the common ward",
+   "garnish"
+  ],
+  "angry": "goes very quiet and repeats what was done, plainly, back to the person who did it",
+  "frightened": "the glow rises under his skin and he starts a prayer and does not finish it",
+  "excited": "talks faster and forgets to sit down",
+  "shifts": {
+   "authority": "deferential in form, stubborn in substance",
+   "friends": "easy and a little teasing",
+   "family": "a son again, slow and quiet at the wheel",
+   "strangers": "asks their name before anything else"
+  },
+  "samples": [
+   "What's your name? Gunnald. Well, Gunnald, tell me who it's to and what you want her to know, and I'll write it the way you say it, not the way the parson would.",
+   "Master Tuddenham, the county pays for the paper. I will not take two copper off a man for a letter to his mother. You may bar me if you think you must.",
+   "I'll stay the night. We needn't talk. I've brought bread and a candle, and the candle will outlast both of us."
+  ],
+  "style": "soft_spoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father, Wilfrith Kilnsey, still works the family kiln at Brindlecross with Sewold's elder brother and his brother's wife and children. His mother died of a fever when he was twenty. Sewold has never married and has no children; he lives alone in the room over the gaol gate.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Wilfrith Kilnsey",
+    "relation": "father",
+    "note": "a potter at Brindlecross; Sewold visits one Restday a month and works the wheel beside him"
+   },
+   {
+    "id": null,
+    "name": "Gunnald Ferrabee",
+    "relation": "prisoner in his care",
+    "note": "a drover condemned for killing the Gauntley road toll-keeper; to hang in nineteen days"
+   },
+   {
+    "id": null,
+    "name": "Botolf Hayter",
+    "relation": "prisoner in his care",
+    "note": "a debtor in the common ward"
+   },
+   {
+    "id": null,
+    "name": "Master Tuddenham",
+    "relation": "the gaol's keeper",
+    "note": "appointed this spring; runs the gaol for profit and wants letters charged for"
+   },
+   {
+    "id": null,
+    "name": "Justice Fusey",
+    "relation": "county justice",
+    "note": "the justice who can order a stay of execution; has Sewold's letter"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would take years to notice he was courting; would write long letters and deliver them by hand",
+   "when_attracted": "finds reasons to bring the person a lamp he made and blushes with a visible glow",
+   "expectations": "a woman with her own work who would not mind a husband who spends his nights in a gaol",
+   "openness": "gradual",
+   "boundaries": "nobody in his care, ever; nobody who would want him to leave the gaol",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "thanks them for their honesty and means it"
+  }
+ },
+ "schedule": {
+  "work": "the gate walk before the morning count; the common and debtors' wards until midday writing letters; the sick and the condemned in the afternoon; the evening office at the chapel; the last night with the condemned when there is one",
+  "leisure": "pinching clay lamps on the chapel bench; a salt-baked onion from the bakehouse; one Restday a month at his father's wheel",
+  "rest": "a narrow bed in the whitewashed room over the gaol gate"
+ },
+ "hooks": [
+  "Botolf Hayter confessed to Sewold under the seal of the Lantern Rite that he killed the toll-keeper on the Gauntley road, and Gunnald Ferrabee is to hang for it in nineteen days; Sewold has told no one.",
+  "Sewold has written to Justice Fusey asking for a stay of Gunnald Ferrabee's hanging, giving no reason he can explain.",
+  "Master Tuddenham means to charge prisoners two copper for every letter the chaplain writes and will bar Sewold from the debtors' ward from the first of next month if he will not collect it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gaol chaplain in plain grey; the gaol and the condemned cell are shown without violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-sewold-kilnsey.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the inner yard of Gauntley county gaol in the morning, grey stone walls, a barred gate and a water trough",
+    "pose": "standing with his hands folded over the satchel and his head tilted slightly forward, facing the viewer",
+    "expression": "mild and attentive, as if waiting to be told a name",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "soft overcast morning light that turns his eyes silver",
+    "constraints": [
+     "pale pewter hair cropped close",
+     "brass lantern badge",
+     "white scar on the right palm"
+    ],
+    "negative": [
+     "dark hair",
+     "weapons",
+     "rich vestments"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-sewold-kilnsey.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the common ward of the gaol, a plank table under a high barred window, a prisoner in a worn jerkin sitting opposite",
+    "pose": "writing a letter with a quill while the prisoner speaks, a second sheet ready beside the first",
+    "expression": "intent and kind, listening more than writing",
+    "framing": "waist up across the table",
+    "lighting": "a shaft of grey daylight from the high window",
+    "constraints": [
+     "two sheets of paper on the table",
+     "ink horn",
+     "only plain prison clothes on others"
+    ],
+    "negative": [
+     "chains on the chaplain",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He writes letters home for prisoners and writes each twice so they keep a copy (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the step of the Gauntley bakehouse at dusk, bread racks in the doorway behind him",
+    "pose": "sitting on the step eating a salt-baked onion split open with butter, from a cloth on his knee",
+    "expression": "tired and content for a moment",
+    "framing": "full figure on the step",
+    "lighting": "warm oven light from the doorway against blue dusk",
+    "constraints": [
+     "salt-baked onion on a cloth",
+     "satchel at his side"
+    ],
+    "negative": [
+     "wine",
+     "crowds"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His favourite food left for him in the bakehouse oven (living.food)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the whitewashed chapel room over the gaol gate, a small bench with a lump of grey clay, a row of drying lamps and a basin of water",
+    "pose": "pinching the spout of a small clay oil lamp between his thumbs, finished lamps drying in a row",
+    "expression": "absorbed and calm, lips pressed together",
+    "framing": "waist up at the bench",
+    "lighting": "a single candle and the last daylight from a small window",
+    "constraints": [
+     "small unglazed clay lamps",
+     "grey clay on his thumbs"
+    ],
+    "negative": [
+     "potter's wheel",
+     "glazed pottery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of making clay lamps for the cells (living.hobby)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the narrow stone passage outside the condemned cell at night, a lantern on a hook and a barred door",
+    "pose": "standing with one hand flat against the cell door and his head bowed",
+    "expression": "torn and grieving, a faint glow risen under his cheeks and throat",
+    "framing": "waist up in the passage",
+    "lighting": "low lantern light from one side, his own faint glow on his face",
+    "constraints": [
+     "the faint starborn glow under the skin",
+     "lantern badge",
+     "cropped pewter hair"
+    ],
+    "negative": [
+     "tears streaming",
+     "breaking the door"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His dilemma over the confession and the hanging in nineteen days (history.facts public and secret, living.immediate_concern)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the debtors' ward, straw pallets along the walls, men and women in worn clothes gathered round him",
+    "pose": "handing folded letters to waiting prisoners, a turnkey with keys at the door",
+    "expression": "warm and businesslike, saying each name",
+    "framing": "full figure among the prisoners",
+    "lighting": "pale daylight through barred windows",
+    "constraints": [
+     "folded letters in his hands",
+     "turnkey in a leather jerkin"
+    ],
+    "negative": [
+     "riot",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His daily work among the debtors and the keeper's plan to charge for letters (schedule.work, history.facts local)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clay-stiff linen smock with the sleeves rolled to the elbow over a patched brown wool tunic, a leather apron spattered grey with slip, bare forearms, and wooden-soled clogs; the brass lantern badge pinned to the smock strap.",
+    "environment": "the Kilnsey pottery yard at Brindlecross, a bottle kiln, racks of drying jugs and an older man at a second wheel",
+    "pose": "seated at a kick wheel throwing a jug, hands grey with slip",
+    "expression": "at ease, almost young, glancing toward his father",
+    "framing": "full figure at the wheel",
+    "lighting": "bright open afternoon light",
+    "constraints": [
+     "clay on his hands and forearms",
+     "lantern badge on the smock strap"
+    ],
+    "negative": [
+     "robes",
+     "gaol walls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "One Restday a month he goes home to Brindlecross and works the wheel beside his father in a potter's smock (personality.kin, schedule.leisure)."
+   },
+   {
+    "id": "npc-sewold-kilnsey.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long gown of undyed grey wool belted with a plain hemp cord, a small brass lantern badge of the Lantern Rite pinned at the breast, a worn leather satchel of quills, ink horn and paper on a strap across his body, darned grey hose and broad scuffed shoes.",
+    "environment": "the condemned cell at Gauntley in the small hours, a stone bench, a plank bed, a single candle and a loaf on a cloth between two people",
+    "pose": "sitting on the bench beside a condemned prisoner, cutting the bread with his father's potter's wire, not speaking",
+    "expression": "steady and quiet, keeping the other person company",
+    "framing": "full figure, the two of them on the bench",
+    "lighting": "one candle, deep shadow beyond",
+    "constraints": [
+     "potter's cutting wire with wooden toggles",
+     "brass lantern badge",
+     "candle"
+    ],
+    "negative": [
+     "noose",
+     "executioner",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He has sat the last night with every condemned prisoner in his fifteen years (history.facts public, personality.principles)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

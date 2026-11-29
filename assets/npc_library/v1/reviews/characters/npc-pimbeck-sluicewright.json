@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-pimbeck-sluicewright",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-5",
+ "timestamp": "2026-11-26T05:00:21+00:00",
+ "content_hash": "c7c91f3005b817c897eeb44aba081ac5044b1c16b69a2d552e01f99b9ba9f151",
+ "contracts": {
+  "s11-sanitation-commissioner": "6583d752683c4abd8524842d80bfeefddea017bd325e7c4b94fcfc648fdab3d9"
+ },
+ "findings": [
+  {
+   "id": "b5-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-5 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, 'the only', concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains the constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; batch-brief Lessons 1-4 and saturated devices checked against all 500; new side/place names run through namecheck; premise screen (--include-open) re-run; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-sanitation-commissioner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Commissioner of drains, twenty-two privies and nine cesspit carts for nine years (facts[0]).",
+   "source_standard_evidence": "Motif 3 'gnome water-and-waste systems steward'; premise rewritten to flood relief for the Fishmarket cellars (facts[1]-[2]) with the millers' sluice-key price and Marrask's vaults as obstacles (facts[3]-[4]); no flux/tanner residue in any field; no longer flagged against Maerwen or Mistan.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

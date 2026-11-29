@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-maelu-of-the-driftice",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:45:43+00:00",
+ "content_hash": "9f8059a6e27ba919df5faf483ccc8a29117dd2194be2b060d456d12ce3c9bd55",
+ "contracts": {
+  "s46-arctic-settlement-leader": "ef229ce2f0af2a72e6657c4eb86bb050da5436392274e8361d3c303ebae284f4"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Tide-counting tic sits beside npc-gremot-halstock's high-water dating; different in kind (-1 originality)."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 02 adds a smock in constraints (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-arctic-settlement-leader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Leads Frostharrow of about ninety humans and fifty merfolk nineteen years (facts[0]); forty spring stones show the early break-up (facts[1]); the move south (facts[2]); the untested cod bank (facts[3]).",
+   "source_standard_evidence": "Hunting community leader motif; merfolk man 70, apparent 45; widowed, not seeking.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

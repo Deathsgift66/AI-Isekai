@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-merdal-coldmarsh",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:32:21+00:00",
+ "content_hash": "46b20c12aabec5a34835d864a4a835dcd528c2be13d002b3db87d165b163e508",
+ "contracts": {
+  "s40-forbidden-alchemist": "c7aa3704bc9869e71b40acf4bb79332664cf874e29ead1ba6a564b549d94f262"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-karveth",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-karveth-of-the-clinker-line (unlicensed healer of a poor quarter): Merdal's defining device is the grave-earth draught for his own lycanthropy and the sexton's watch, not the unlicensed practice; hooks, motives and history differ. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-forbidden-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Unlicensed Limeworks dispenser who brews a forbidden grave-earth draught to hold back his own change, digging paupers' graves for it (facts[0],[1],[2]).",
+   "source_standard_evidence": "Desperate healer: fictional recipe (grave earth, greyfennel, wake-candle wax) with no real procedure; the sexton's count, the failing brew and a bitten child he may have harmed are documented stakes (facts[3],[4],[5]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

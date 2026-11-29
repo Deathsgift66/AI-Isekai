@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ilsasel-fenander",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:38:10+00:00",
+ "content_hash": "d69b453f196a337a731ba68410d2770a1b23b6ac949105fca89051fa7a6b4190",
+ "contracts": {
+  "s46-dungeon-safety-inspector": "00d52aa999e08c0805e24fa4f2dbd8752f95c558a44598aee63fdeae06307e32"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "starborn-temple",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The family-refused-the-temple beat for a starborn child now appears in many profiles (Ymaria, Delbet, Aldith, Ferdo, Gaspen, Tamrot, Ilsasel); the plan required 'born to her own family'. Accepted as species lore here, originality deduction; recommend future starborn simply be born to their families without a temple scene."
+  },
+  {
+   "id": "premise-korzhava",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-korzhava-of-the-gypsum-line: different device (findings challenged for a conflict of interest vs. a famous level reopened). Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-dungeon-safety-inspector": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reviewer of Incidents to the Delving Guild of Ferrimond for four years, whose finding decides the death-price (facts[0]).",
+   "source_standard_evidence": "Incident reviewer with actual standards and jurisdiction, no safe certification: three rope findings sent to a panel, her undisclosed family interest raised by the guild master's clerk (facts[1],[2],[3],[4]).",
+   "motif_indices": [
+    8
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

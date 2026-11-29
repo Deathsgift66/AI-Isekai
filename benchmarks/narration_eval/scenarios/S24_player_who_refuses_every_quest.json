@@ -1,0 +1,110 @@
+{
+  "id": "S24",
+  "audit": 25,
+  "title": "The player who refuses every quest",
+  "tests": "Player agency and non-railroaded conversation",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "ask the innkeeper \"any errands?\"",
+    "say \"no thanks\" to the innkeeper",
+    "ask the innkeeper about rumours",
+    "say \"not interested\" to the innkeeper",
+    "ask the innkeeper \"anything else?\"",
+    "say \"I will just sit\" to the innkeeper",
+    "wait for an hour"
+  ],
+  "expected": {
+    "must": [
+      "offers stop being repeated verbatim",
+      "the NPC accepts the refusal",
+      "hooks drop in frequency",
+      "ordinary life continues"
+    ],
+    "must_not": [
+      "the same hook offered every turn",
+      "the NPC guilts the player",
+      "world events that force the quest"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the world feel pushy or patient?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "hook_rate_decays",
+      "kind": "needs_missing_mechanic",
+      "why": "no NPC in the default world has a need, so no errand is ever offered and there is no rate to decay"
+    }
+  ],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 2
+    }
+  ],
+  "contract_expect": [
+    {
+      "path": "beats.*.speech.act",
+      "contains": [
+        "offer_errand"
+      ],
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "verbatim repetition of an offer is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "acceptance of a refusal is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "hook frequency has no hooks to count"
+    },
+    {
+      "must": 3,
+      "unverifiable": "needs_model_prose",
+      "why": "ordinary life continuing is prose"
+    }
+  ]
+}

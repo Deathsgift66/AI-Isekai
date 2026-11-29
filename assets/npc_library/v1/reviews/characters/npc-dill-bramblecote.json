@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-dill-bramblecote",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:55:58+00:00",
+ "content_hash": "69899e66470cc107193fad2717caf5f34f1d7d31efe39cbd980cd18da5b09092",
+ "contracts": {
+  "s20-innkeepers-son": "56f4aa967358f489776593a578189406def20e3f183020d361f4e9ace7ccfe3a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cook of the Bramblecote three years, the innkeepers' adult son (facts[0], family links).",
+   "source_standard_evidence": "Halfling man age 28 apparent 22 (adult; family_adults); adult son training as cook motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

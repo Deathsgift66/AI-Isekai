@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zugrim-of-the-thornscrub",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:58:10+00:00",
+ "content_hash": "a8f2c8882f0a4f971eae6dbcc2d4df9991e1c136dfe45f2fd3e0ffafd9e6119f",
+ "contracts": {
+  "s36-frontier-homesteader": "470c8372890906fdad855d2a5f35870007bffba994447878c330d685a031f39a"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Water-dispute premise replaced by the name-ring of Thornscrub graves in the only ploughable field and concealment from the land agent (facts[2],[3],[5]); samples, concerns, slots 05/07 swept; no Ozka residue (one quip to his ox in sample 2 is not the talks-to-oxen habit). Differs from Slowest of the Moundfield (outsiders digging his clutch's mounds) and Mogha of the Chaff Heaps (well field). Eating at the plough-tail standing is a common working habit; accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-frontier-homesteader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Breaking a hundred-acre charter claim with two oxen, twenty-one of thirty acres by the third summer (facts[0],[1]); v02, v08.",
+   "source_standard_evidence": "Orc frontier farmer motif 4; orc man, apparent 32; actual land, charter, supplies and seasonal deadline.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

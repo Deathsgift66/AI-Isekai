@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "duration_minutes": {"instant": 0, "short": 5, "scene": 30, "hours": 180, "days": 1440},
+  "difficulty": {"easy": 6, "standard": 10, "hard": 14, "extreme": 18},
+  "mod_total_clamp": 4,
+  "relationship": {"axes": ["affection", "trust", "respect", "fear", "resentment"], "clamp": 3, "recovery_window_events": 50, "reasons_kept": 3},
+  "develop_cap_per_chapter": 1,
+  "hp_floor": 0,
+  "economy_bounds": {"copper": 2000, "goods": 200},
+  "alter": {"_note": "Bounds of the alter kind (project._h_alter): what may change on a thing (an item entity) and to what. Hashed: replay reads it.", "conditions": ["intact", "damaged", "broken"], "state": {"held": ["fast", "loose"], "use": ["wedge", "bar", "prop"]}, "parts_max": 12}
+}

@@ -1,0 +1,39 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s06-commoner-academy-student",
+   "source_digest": "ffb6da60e379e8c3819fa8a3c988574f19cead27b4adda7b5bb1f5334f1732b1",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g1",
+   "reviewed_at": "2026-11-25T15:07:55+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 49: Commoner Academy Student, 5 people. Standard: \"Varied family resources; no automatic poverty or virtue; age-appropriate clothing.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Row says explicit student/former student age, minor or adult; compiled age_policy 'mixed_age' requires a canonical adult or a PG minor (child/adolescent) per character, matching section 06's rule that minors are PG in every field and visual with no romance hooks or adult-coded styling and are never made adult to fill quotas",
+    "canonical_species_and_world_features": "Favored species 'human; beastkin; dwarf; halfling; half_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "5 motifs (Hardworking rural pupil; ambitious urban pupil; practical craft-family student; shy newcomer; confident working-class student) each minimum 1; sum 5 <= qty 5, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational academy role as primary; faculty teaching duties, student roles and non-academic staff kept distinct (gate 3); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 06: late-medieval age-appropriate uniforms, no modern school outfits; adult faculty/student boundaries; minors PG in every field and visual; row adds: 'age-appropriate clothing'",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no automatic poverty or virtue' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "eb24ea9a1f6e2a41d3d2155717d67db3822da9c912af85850b8f6e7def60e95b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,1154 @@
+{
+  "version": 1,
+  "player_acts": {
+    "greet": "^(?:hi|hello|hey|greetings|good (?:morning|afternoon|evening|day)|well met|morning|evening|afternoon|g'day|ho there|howdy|(?:it'?s |it is )?(?:good|nice|great|lovely|glad|pleased|a pleasure) to (?:see|meet) you)\\b",
+    "farewell": "\\b(?:goodbye|farewell|bye|(?<!to )see you|good night|take care|i'll be going|i must be going|i'll be off|be seeing you|so long|safe road)\\b",
+    "thanks": "(?<!\\bno\\s)(?<!\\bno,\\s)(?<!\\bnah\\s)(?<!\\bnah,\\s)(?<!\\bnope\\s)(?<!\\bnope,\\s)(?<!\\bnot\\s)(?<!\\bnay\\s)(?<!\\bnay,\\s)\\b(?:thank you|thanks|much obliged|grateful|cheers|ta)\\b",
+    "condolence": "\\b(?:condolences|my sympathies|deepest sympath(?:y|ies)|sorry (?:for|about) your (?:loss|\\w+(?:'s)? (?:death|passing))|sorry (?:for|about) (?:the )?(?:loss|death|passing)|sorry to hear (?:about|of) (?:your|the) (?:loss|\\w+ (?:death|passing))|my heart goes out|sorry (?:that )?(?:he|she|they) (?:is|are|was|were) gone|sorry .{0,24}(?:passed away|passed on|died|is dead))",
+    "forgive": "\\b(?:i forgive you|you(?:'re| are) forgiven|all is forgiven|i don't blame you|i do not blame you|no hard feelings|water under the bridge|let us put it behind us|let's put it behind us)\\b",
+    "apology": "\\b(?:sorry|apologi[sz]e|my fault|forgive me)\\b",
+    "request": "\\b(?:can you|could you|would you|will you|please|i need|i want|give me|sell me|show me|tell me|help me|let me)\\b",
+    "offer": "\\b(?:i (?:can|could)(?:\\s+\\w+)??\\s+(?:help|give|pay|fetch|carry|bring|offer|show|take|fix|buy|get|do that|do it|lend|spare)\\b|i'll give|i will give|take this|i'll pay|i will pay|i'll help|let me help)\\b",
+    "ask_name": "\\b(?:your name|who are you|what are you called|what do they call you|and you are)\\b",
+    "ask_where": "\\b(?:where is|where's|where can i find|how do i get to|which way|how far)\\b",
+    "ask_price": "\\b(?:how much(?![\\s?.!]*$)(?!\\s+(?:is|are|does|do|will|would|can|could|did)\\s+(?:it|that|this|they|those|these)\\b)(?!\\s+(?:do|did|does|are|is|will|would|have|has|can|could)\\s+(?:you|i|we|he|she|they|it|that|this)\\s+(?:owe|think|know|care|trust|earn|make|love|hate|need me|miss|mean)\\b)|what does .* cost|(?<!not the )(?<!not )(?<!no )price|what do i owe)\\b",
+    "ask_memory": "\\b(?:remember|recall|last time|have we met|do you know me|did i ever|you told me|did i (?:ever )?(?:tell|say|mention)|what did i (?:tell|mention)|have i (?:ever )?(?:told|mentioned))\\b"
+  },
+  "question_words": [
+    "who",
+    "what",
+    "where",
+    "when",
+    "why",
+    "how",
+    "which",
+    "is",
+    "are",
+    "do",
+    "does",
+    "did",
+    "can",
+    "could",
+    "would",
+    "will",
+    "have",
+    "has"
+  ],
+  "sentence_len_words": {
+    "short": 6,
+    "medium": 11,
+    "long": 17
+  },
+  "max_words_by_act": {
+    "fine_paid": 14,
+    "teach_language": 16,
+    "expose_scheme": 18,
+    "welcome": 14,
+    "explain_custom": 22,
+    "not_understood": 8,
+    "report_taken": 16,
+    "report_known": 12,
+    "charge_dropped": 16,
+    "charge_stands": 18,
+    "bribe_taken": 12,
+    "bribe_refused": 16,
+    "arrest": 16,
+    "notice_keepsake": 18,
+    "share_clue": 30,
+    "verdict_solved": 24,
+    "verdict_unproven": 20,
+    "verdict_wrong": 18,
+    "share_news": 24,
+    "offer_errand": 32,
+    "accept_errand": 18,
+    "greet": 14,
+    "farewell": 12,
+    "answer": 30,
+    "dont_know": 16,
+    "deflect": 18,
+    "refuse": 16,
+    "introduce": 18,
+    "reveal": 40,
+    "small_talk": 22,
+    "ask": 18,
+    "thank": 12,
+    "warn": 20,
+    "leave": 14,
+    "acknowledge": 14,
+    "decide": 20,
+    "placate": 18,
+    "deny": 14,
+    "doubt": 18,
+    "confront": 16,
+    "not_here": 14,
+    "rebuke": 14,
+    "share_rumour": 26,
+    "accept_comfort": 14,
+    "receive_forgiveness": 16,
+    "recap": 22
+  },
+  "trust_to_reveal_secret": 2,
+  "trust_to_introduce": -1,
+  "loop": {
+    "same_act_topic_limit": 2,
+    "window_minutes": 120,
+    "breakers": [
+      "refuse",
+      "leave",
+      "decide"
+    ],
+    "cooldown_minutes": 30
+  },
+  "history_lines": 6,
+  "repeat_line_overlap": 0.6,
+  "name_address_every_lines": 5,
+  "closing_question_streak": 2,
+  "fingerprint": {
+    "tolerance": {
+      "sent_len": 0.6,
+      "question": 0.5
+    },
+    "max_distance": 2.5
+  },
+  "distinctive_word_min_len": 5,
+  "public_tags": [
+    "crowd",
+    "gossip",
+    "announcements",
+    "trade",
+    "lodging",
+    "food"
+  ],
+  "trust_to_reveal_other": 3,
+  "retired_tics": [
+    "ends sentences with questions"
+  ],
+  "subjects": {
+    "recap_first": "\\b(?:what did i (?:ask|say)(?!(?: you)? about)(?: first)?|what i (?:asked|said) first|my first question)\\b",
+    "recap_last": "\\b(?:what did you (?:just )?(?:say|tell)|say that again|repeat that|what was that|come again)\\b",
+    "hiding": "\\b(?:(?:are|were) you (?:\\w+ )?(?:hiding|keeping (?:something|anything|secrets?)|holding (?:something |anything )?back)|(?:do|have) you (?:got |have )?(?:any |a )?(?:secrets?|something to hide|anything to hide)|you(?:'re| are) (?:hiding|keeping something|holding (?:something )?back)|what (?:aren't|are) you (?:not )?(?:telling|saying)|what are you hiding|hide anything|anything to hide|something to hide|(?:not|aren't|are not) telling me)\\b",
+    "doings": "\\b(?:how have you been|what have you been (?:up to|doing)|what are you (?:up to|doing)|what(?:'s| is) keeping you busy|how(?:'s| is| are) (?:business|trade|work|life|things|your day)|how is the (?:inn|forge|stall|shop)|been busy)\\b",
+    "want": "\\b(?:what do you (?:want|need|hope|wish|dream)|what are you (?:after|looking for|hoping)|what would you (?:like|want)|your (?:hopes?|dreams?|goals?|ambitions?)|what matters (?:to you|most))\\b",
+    "feelings": "\\b(?:how are you|how do you feel|how are you feeling|are you (?:ok|okay|well|alright|all right|sad|angry|upset|afraid|scared|troubled|worried|nervous)|why (?:are you|do you look|do you seem)|you (?:look|seem|sound) (?:\\w+ )?(?:worried|sad|tired|upset|troubled|nervous|afraid|angry|low|distant|different|pale)|what(?:'s| is) wrong|what are you (?:afraid|scared|frightened) of|what (?:frightens|scares) you|afraid of anything|do you fear|what do you fear|what troubles you|something (?:wrong|bothering)|anything (?:wrong|bothering))\\b",
+    "reputation": "\\b(?:(?:say|said|saying|think|thinks|heard|hear|talk) (?:about|of) me|what do (?:people|folk|they|others) (?:say|think)(?: of me| about me)?|my (?:reputation|name around here)|what am i known for)\\b",
+    "ruler": "\\b(?:who (?:runs|rules|governs|leads|owns|holds) (?:this|the) (?:town|village|city|place)|who(?:'s| is) in charge|who (?:has|holds) the say here|who keeps order)\\b",
+    "weather": "\\b(?:the weather|weather|is it going to rain|will it rain|looks like rain)\\b",
+    "rumour": "\\b(?:rumou?rs?|gossip|news|anything new|what(?:'s| is) (?:happening|going on|new)|heard anything|any word|word (?:around|on the street)|talk of the town|what are people saying|goings.on|what have you heard)\\b",
+    "town": "\\b(?:the town|this town|the village|this village|this place|around here|hereabouts|the city|the war|the harvest|the folk here|the people (?:here|around)|the lord|the king)\\b"
+  },
+  "follow_up": {
+    "lead": "^(?:and|what about|how about|what of|but|how much)\\b",
+    "pronoun": "\\b(?:he|she|him|her|his|hers|they|them|their)\\b",
+    "opinion": "\\b(?:honest|trust|trustworthy|good|bad|kind|fair|cruel|dangerous|like|think of|reliable|decent|lying|liar|straight)\\b",
+    "place": "\\bthere\\b"
+  },
+  "topic_stop_names": [
+    "the",
+    "a",
+    "an",
+    "this",
+    "that",
+    "there",
+    "here",
+    "some",
+    "any",
+    "one",
+    "old",
+    "new",
+    "north",
+    "south",
+    "east",
+    "west"
+  ],
+  "agenda_lines": {
+    "save_for": "is saving up for {thing}",
+    "open_stall": "is saving to open a stall of their own",
+    "court": "has been courting {target}",
+    "feud": "is not on speaking terms with {target}",
+    "mend": "is trying to make peace with {target}",
+    "partner": "is courting {partner}, and it has gone well",
+    "improved": "has lately got {thing}"
+  },
+  "goal_lines": {
+    "livelihood": "to keep their trade steady",
+    "safety": "to keep clear of trouble",
+    "keep_secret": "to keep some things private",
+    "belonging": "to stand well with their own people",
+    "duty": "to see that things are done properly",
+    "kindness": "to do right by people",
+    "standing": "to be respected here",
+    "independence": "to answer to no one",
+    "curiosity": "to learn how things really are"
+  },
+  "fear_lines": {
+    "being found out": "being found out",
+    "poverty": "ending up poor",
+    "the river rising": "the river rising",
+    "losing standing": "losing their standing",
+    "dying unremembered": "dying and being forgotten",
+    "the guild assessor": "the guild assessor"
+  },
+  "masked_behaviour": {
+    "anger": "polite but clipped; answers the question asked and offers nothing more",
+    "resentment": "civil on the surface, withholds small courtesies",
+    "contempt": "correct and cool, a little too patient",
+    "fear": "overly careful, watches the door and the PC's hands",
+    "suspicion": "pleasant, but asks small questions back",
+    "grief": "carries on with the work, a half-beat slow to answer",
+    "shame": "avoids the PC's eye, answers briefly",
+    "unease": "a little too brisk, glances away"
+  },
+  "dont_know_reasons": [
+    "has never had cause to hear of it",
+    "keeps to their own work and hears little",
+    "has been too busy to ask around",
+    "would only be guessing",
+    "has heard nothing worth repeating"
+  ],
+  "conformity": {
+    "price_claim": "\\ban?\\s+(?:copper|silver|penny|gold)\\b|\\b(?:\\d+|one|two|three|four|five|six|seven|eight|nine|ten|twenty|fifty|hundred)\\s+(?:copper|coppers|coins?|silver|pennies|penny|gold)\\b|\\bfree of charge\\b|\\bon the house\\b|\\bfor free\\b|\\bis free\\b|\\bare free\\b|\\bno charge\\b",
+    "claimless_acts": [
+      "dont_know",
+      "deflect",
+      "refuse",
+      "leave",
+      "deny",
+      "confront",
+      "not_here",
+      "acknowledge",
+      "accept_comfort",
+      "receive_forgiveness"
+    ],
+    "number_words": {
+      "one": 1,
+      "two": 2,
+      "three": 3,
+      "four": 4,
+      "five": 5,
+      "six": 6,
+      "seven": 7,
+      "eight": 8,
+      "nine": 9,
+      "ten": 10,
+      "twenty": 20,
+      "fifty": 50,
+      "hundred": 100
+    }
+  },
+  "voice": {
+    "register_base": 0.4,
+    "register_jitter": 0.9,
+    "registers": {
+      "curt": {
+        "assertiveness": 1.0,
+        "sociability": -1.0,
+        "warmth": -0.4,
+        "len": -0.8
+      },
+      "plain": {
+        "honesty": 0.5,
+        "caution": 0.3,
+        "temper": -0.3
+      },
+      "formal": {
+        "pride": 0.7,
+        "caution": 0.5,
+        "rank": 0.8,
+        "len": 0.5,
+        "temper": -0.3
+      },
+      "warm": {
+        "warmth": 1.0,
+        "sociability": 0.8,
+        "temper": -0.2
+      },
+      "rough": {
+        "rank": -0.8,
+        "temper": 0.6,
+        "assertiveness": 0.4,
+        "caution": -0.5
+      },
+      "wry": {
+        "curiosity": 0.8,
+        "honesty": -0.5,
+        "pride": 0.2,
+        "sociability": 0.3
+      }
+    },
+    "lexicon": {
+      "steward": [
+        "accounts",
+        "the lord's due",
+        "dues",
+        "the roll",
+        "tally"
+      ],
+      "guild clerk": [
+        "ledger",
+        "the guild",
+        "fees",
+        "a stamp",
+        "filing"
+      ],
+      "chapel keeper": [
+        "the chapel",
+        "vigil",
+        "candles",
+        "the blessing",
+        "alms"
+      ],
+      "gate warden": [
+        "the gate",
+        "tolls",
+        "the watch",
+        "passes",
+        "the bar"
+      ],
+      "night watchman": [
+        "the rounds",
+        "lamps",
+        "the dark hours",
+        "a lantern",
+        "curfew"
+      ],
+      "smith": [
+        "iron",
+        "the forge",
+        "a hammer",
+        "coals",
+        "the anvil"
+      ],
+      "innkeeper": [
+        "a bed",
+        "the hearth",
+        "ale",
+        "the cellar",
+        "a bowl of stew"
+      ],
+      "stallholder": [
+        "the stall",
+        "a fair price",
+        "stock",
+        "market day",
+        "weights"
+      ],
+      "scribe": [
+        "ink",
+        "a fair copy",
+        "vellum",
+        "the record",
+        "a seal"
+      ],
+      "midwife": [
+        "the birthing",
+        "herbs",
+        "a clean cloth",
+        "the cradle",
+        "a steady hand"
+      ],
+      "ferryman": [
+        "the crossing",
+        "the pole",
+        "the current",
+        "the far bank",
+        "the river"
+      ],
+      "attendant": [
+        "the door",
+        "the hall",
+        "a tray",
+        "errands",
+        "the bell"
+      ],
+      "sexton": [
+        "the yard",
+        "the spade",
+        "the bell rope",
+        "the vault",
+        "the stones"
+      ],
+      "crier": [
+        "the square",
+        "the bell",
+        "a proclamation",
+        "the crowd",
+        "news"
+      ],
+      "water carrier": [
+        "the well",
+        "a yoke",
+        "two buckets",
+        "the pump",
+        "a dipper"
+      ],
+      "fence": [
+        "no questions",
+        "a fair cut",
+        "the back room",
+        "a quiet price",
+        "things that turn up"
+      ],
+      "fiddler": [
+        "a tune",
+        "the strings",
+        "the bow",
+        "a reel",
+        "the crowd"
+      ],
+      "drover": [
+        "the herd",
+        "the road",
+        "fodder",
+        "the tolls",
+        "the drove"
+      ],
+      "porter": [
+        "a load",
+        "the barrow",
+        "the crates",
+        "the dock",
+        "a strong back"
+      ],
+      "apprentice": [
+        "the master",
+        "chores",
+        "the bench",
+        "the sweeping",
+        "learning"
+      ],
+      "widow": [
+        "the old days",
+        "the house",
+        "the garden",
+        "the neighbours",
+        "the long evenings"
+      ],
+      "beggar": [
+        "a coin",
+        "the corner",
+        "the cold",
+        "a crust",
+        "kindness"
+      ]
+    },
+    "lexicon_default": [
+      "the work",
+      "the day",
+      "the road",
+      "the town",
+      "the weather"
+    ],
+    "examples": {
+      "curt": [
+        "Aye. {W}. That's the whole of it.",
+        "Can't stop. {W} won't wait.",
+        "Say what you want and be done."
+      ],
+      "plain": [
+        "Straight enough: {w} is what I know.",
+        "I'll tell it how it is. {W} first.",
+        "No trouble in that. Ask on."
+      ],
+      "formal": [
+        "I would not presume to say more than {w} allows.",
+        "As matters stand, {w} is my concern.",
+        "You will forgive me if I am precise."
+      ],
+      "warm": [
+        "Ah, well, come now, sit a while. There's always {w}.",
+        "Bless you for asking. {W}, you know how it goes.",
+        "Take your time, friend, no rush on my account."
+      ],
+      "rough": [
+        "Hah. {W}, that's what I've got.",
+        "Don't mind the muck. Ask your piece.",
+        "Out with it, then, I've {w} to see to."
+      ],
+      "wry": [
+        "Well now. {W}, and a long story about it.",
+        "You do ask. I could say {w}, and who'd check?",
+        "Curious thing, that. Go on."
+      ]
+    },
+    "stances": [
+      [
+        "wary",
+        "wary of strangers; watches before answering"
+      ],
+      [
+        "open",
+        "open with strangers; settles in quickly"
+      ],
+      [
+        "proud",
+        "measures strangers against their own standing"
+      ],
+      [
+        "curious",
+        "curious about strangers; asks as much as they answer"
+      ],
+      [
+        "blunt",
+        "plain with strangers; says what they think"
+      ],
+      [
+        "civil",
+        "civil with strangers, neither warm nor cold"
+      ]
+    ],
+    "familiar": {
+      "friend": "at ease with the PC now; speaks freely",
+      "close friend": "close to the PC now; speaks freely and warmly",
+      "enemy": "hostile to the PC now",
+      "rival": "guarded and competitive with the PC now"
+    },
+    "tic_chance": 0.28,
+    "signature_chance": 0.3,
+    "wants": {
+      "farewell": "get back to what they were doing",
+      "introduce": "size up the stranger before saying more",
+      "threat": "not be pushed around",
+      "fear": "get away from this",
+      "anger": "be left alone",
+      "grief": "be left alone with the loss",
+      "secret": "keep the talk away from their own affairs",
+      "price": "make the sale and move on",
+      "boost": 2.5
+    }
+  },
+  "threat_reading": {
+    "_doc": "RV6-05: word classes for social.threat_read, which reads a threat from clause structure (who does what to whom, with what modality, as the price of what ultimatum). Each list is a meaning class, not a phrase; idioms are the few fixed threats with no predicate to read.",
+    "harm": ["kill", "hurt", "harm", "burn", "break", "cut", "ruin", "destroy", "hang", "beat", "strangle", "stab", "crush", "smash", "slit", "drown", "bury", "maim", "choke", "whip", "flog", "gut", "skin", "flay", "drag", "cripple", "blind", "wreck", "torch", "finish", "snap", "throttle", "gouge", "shoot", "sink", "starve", "end"],
+    "fate": ["pay", "suffer", "regret", "sorry", "bleed", "burn", "hang", "die", "rot", "hurt", "sink", "starve", "wish", "pick", "lose", "fall", "drown"],
+    "life": ["live", "walk", "see", "wake", "speak", "work", "breathe", "talk", "stand"],
+    "horizon": ["again", "morning", "tomorrow", "dawn", "sunrise", "another", "harvest", "spring", "winter", "night", "day", "week"],
+    "seize": ["take", "have", "cut", "pull", "rip", "tear"],
+    "body": ["tongue", "eye", "eyes", "teeth", "tooth", "ear", "ears", "hand", "hands", "finger", "fingers", "nose", "head", "throat", "neck", "arm", "leg", "knee", "knees", "skin", "heart", "wrist", "jaw", "ribs"],
+    "disclose": ["hear", "learn", "know", "find", "tell"],
+    "saying": ["swear", "promise", "say", "tell", "warn", "bet", "think", "know", "guarantee", "mean", "reckon", "vow"],
+    "property": ["place", "house", "home", "inn", "stall", "shop", "mill", "farm", "chapel", "boat", "cart", "barn", "forge", "tavern", "business", "land", "field", "family", "children", "child", "wife", "husband", "daughter", "son", "mother", "father", "brother", "sister", "guests"],
+    "adversity": ["hard", "difficult", "unpleasant", "bad", "worse", "short"],
+    "pity": ["shame", "pity", "terrible", "awful"],
+    "ruin": ["flames", "fire", "smoke", "ashes", "ruin", "ruins", "pieces"],
+    "idioms": ["or else", "watch your back", "this is a threat", "i threaten you"]
+  },
+  "insult_reading": {
+    "_doc": "RV6-06: for social.insult_read. The slurs themselves are social.json insults/insult_predicates; an accusation used as a bare vocative ('Stop, thief!') is only a low-confidence reading.",
+    "accusations": ["thief", "liar", "cheat", "murderer"]
+  },
+  "veiled_threat": {
+    "_doc": "A hint that leans on a secret (CNV-02). Never an act of its own: it only probes the listener's own secret through the secret scorer, and is plain talk when they hold none.",
+    "re": "\\b(?:i know what you (?:did|do|have done|said|are)|i know your secret|i know about (?:you|your|the|what)|(?:would|will) be (?:very |most |quite )?interested (?:in|to hear|to know)|you wouldn'?t want .{0,60}(?:hear|know|find out|learn|see)|(?:if|when) (?:someone|somebody|word|anyone|people|folk|the \\w+) (?:found|finds|heard|hears|learned|learns|knew|knows|got|gets) (?:out|wind)|long memories|think of your (?:family|children|wife|husband|home|inn|life)|accidents happen|what the (?:watch|guard|magistrate|reeve|law) (?:would|will) (?:say|think|make)|i'?m not saying i (?:will|would)|if you take my meaning|quiet word with)\\b"
+  },
+  "secret_kinds": {
+    "debt": [
+      "debt",
+      "owe",
+      "borrow",
+      "lend",
+      "lent",
+      "loan",
+      "money",
+      "pawn",
+      "pay back",
+      "repay"
+    ],
+    "fear": [
+      "afraid",
+      "fear",
+      "frighten",
+      "scared",
+      "dread",
+      "nightmare",
+      "terrif",
+      "haunt",
+      "witness",
+      "saw"
+    ],
+    "guilt": [
+      "wrong",
+      "guilt",
+      "crime",
+      "stole",
+      "stolen",
+      "theft",
+      "cheat",
+      "debt",
+      "pawn",
+      "lied",
+      "blame",
+      "sin"
+    ],
+    "betrayal": [
+      "betray",
+      "traitor",
+      "sold out",
+      "turned on",
+      "informer",
+      "spy",
+      "backstab"
+    ],
+    "shame": [
+      "shame",
+      "disgrace",
+      "humiliat",
+      "scandal",
+      "embarrass",
+      "ashamed"
+    ],
+    "tender": [
+      "love",
+      "lover",
+      "affair",
+      "heart",
+      "sweetheart",
+      "courting",
+      "romance",
+      "tender"
+    ]
+  },
+  "self_question": {
+    "_doc": "A question to the NPC about themself (RV5-06): answered from role, workplace, age and their own doings.",
+    "re": "\\b(?:have you (?:lived|been|worked|stayed) (?:here|in)|how long have you|where do you (?:live|come from|hail from)|are you (?:married|wed|from)|do you have (?:a |any )?(?:family|children|kin|husband|wife)|what do you do|who are you|tell me about you|your (?:work|trade|job|life|story|past|family|home))\\b"
+  },
+  "interjection": {
+    "_doc": "A bare word or two said aloud with no act of its own (RV5-08): speech to whoever the PC is with.",
+    "re": "^(?:aye|yes|yeah|yep|no|nay|nope|hm+|mm+|ah|oh|well|right|fine|sure|ok|okay|indeed|ha|huh|eh|true|quite|alas)(?:[,.!?]*\\s*(?:aye|yes|then|so|well|indeed|mm+|hm+))?[.!?]*$"
+  },
+  "conversation": {
+    "_doc": "R6A (CNV-08, PIPE-05): the conversation is the run of lines between the pair at this place with no gap longer than gap_minutes, newest within gap_minutes of now; at most cap lines. Older lines are memories, with their dates. RF1 (RV6-14): cap covers the longest sitting patience allows (about 21 questions plus courtesies, both sides), so patience reads the whole sitting in play, not only its newest 12 questions.",
+    "gap_minutes": 120,
+    "cap": 64,
+    "referents": 3
+  },
+  "question_kinds": {
+    "_doc": "R6A (CNV-09): an entity topic is keyed by what is asked about it, so where / who / what-do-you-think about one person are three questions, not one repeated.",
+    "where": "\\b(?:where|whereabouts|how far|which way|how do i get|find (?:him|her|them)|live|lives|living|stay|stays)\\b",
+    "price": "\\b(?:how much|cost|costs|price|sell|selling)\\b",
+    "opinion": "\\b(?:honest|trust|trustworthy|good|bad|kind|fair|cruel|dangerous|like|think of|think about|reliable|decent|lying|liar|straight|opinion|make of)\\b",
+    "alive": "\\b(?:dead|died|alive|living|gone|passed|killed|buried)\\b"
+  },
+  "follow_up_people": {
+    "_doc": "R6A (CNV-10): words that point back at a person, with the pronoun they need ('' = anyone).",
+    "he": "\\b(?:he|him|his|that man|the man|that fellow|that lad|that boy)\\b",
+    "she": "\\b(?:she|her|hers|that woman|the woman|that lass|that girl)\\b",
+    "": "\\b(?:they|them|their|that person|the person|that one)\\b"
+  },
+  "relations": {
+    "_doc": "R6A (CRED-02): relation words ('your husband', 'her late husband') name the NPC's own kin by their recorded links; the gender word picks among several.",
+    "re": "\\b(?:your|her|his|their)\\s+(?:late\\s+|dead\\s+|poor\\s+|dear\\s+)?(husband|wife|spouse|partner|son|daughter|child|children|boy|girl|father|mother|parents?|da|ma|brother|sister|master|apprentice)\\b",
+    "groups": {"husband": "spouse", "wife": "spouse", "spouse": "spouse", "partner": "spouse", "son": "child", "daughter": "child",
+               "child": "child", "children": "child", "boy": "child", "girl": "child", "father": "parent", "mother": "parent",
+               "parent": "parent", "parents": "parent", "da": "parent", "ma": "parent", "brother": "sibling", "sister": "sibling",
+               "master": "master", "apprentice": "apprentice"},
+    "gender": {"husband": "he", "son": "he", "boy": "he", "father": "he", "da": "he", "brother": "he",
+               "wife": "she", "daughter": "she", "girl": "she", "mother": "she", "ma": "she", "sister": "she"},
+    "words": {"spouse": {"he": "husband", "she": "wife", "": "spouse"}, "child": {"he": "son", "she": "daughter", "": "child"},
+              "parent": {"he": "father", "she": "mother", "": "parent"}, "sibling": {"he": "brother", "she": "sister", "": "sibling"},
+              "master": {"": "master"}, "apprentice": {"": "apprentice"}}
+  },
+  "spoken_memory": {
+    "_doc": "W1-RC: how the offline (scripted) line says a memory answer in the speaker's own words, not the plan's brief. Each speaker keeps one way of putting each kind of knowing (chosen by their id), so two people sound different and one person sounds like themself. W1-RC2: each speaker owns `forms_per_speaker` of each pool (chosen by their id) and the memory picks among those, so one speaker does not say every answer the same way; `overheard` is a line they heard said, `reversed` leads a who-did-what put the right way round. `voice` turns the brief's third person into the speaker's first.",
+    "lived": ["{body}.", "I remember it well. {body}.", "Aye. {body}.", "That I recall: {body}.", "I mind it. {body}."],
+    "saw": ["I saw it myself: {body}.", "{body}. Saw it with my own eyes.", "With my own eyes: {body}.", "I was right there. {body}."],
+    "heard": ["Word is, {body}. {how}.", "{body}, so I hear. {how}.", "I heard {body}. {how}.", "So they say: {body}. {how}."],
+    "now": ["Just now: {body}.", "You saw it too. {body}.", "{body}, just now."],
+    "overheard": ["I heard it myself: {body}.", "{body}. I was standing right there.", "I was there when it was said. {body}.", "Heard it with my own ears: {body}."],
+    "source": ["{how}. That's where I had it: {body}.", "{how}: {body}.", "{body}. {how}, that's who.", "Had it from there: {how}. {body}."],
+    "correct": ["No, not quite.", "Not any more.", "That's changed."],
+    "reversed": ["No, the other way about.", "Other way round, friend.", "That's backwards.", "You have it turned about."],
+    "forms_per_speaker": 2,
+    "voice": {"told them": "told me", "they saw it themself": "I saw it myself", "they cannot swear to it": "I can't swear to it",
+              "it is talk about town": "it's talk about town", "they have put it together themselves": "I put it together myself",
+              "they do not know": "I don't know", "as far as they know": "as far as I know", "though they cannot": "though I cannot"}
+  },
+  "memory_answer": {
+    "_doc": "W1-RC: a cue's `also` lists further classes it may be (a fight is a blow or a quarrel); `passive` lists the participles whose subject, after a copula or 'get', is the one it was done to ('was Mel hurt?': Mel is the target). R6A (PIPE-01, HUM-15), RF1 (RV6-02): a question about the past states a premise, and only a remembered event that meets it answers. A cue word (stemmed) names a class of event (read from the event's kind, act and payload tag: a debt, coin, a gift, a promise kept or broken, an insult) and, used as a verb, the role its subject played in it ('you lent me': the listener is the lender). 'weak' frames (something was said) need the content to match too. A general word stands for the specific words it covers. A false premise finds nothing.",
+    "k": 4,
+    "shared": 40,
+    "past_question": "\\b(?:did you|why did you|when did you|have you ever|you (?:told|said|promised|lent|gave|swore)|did i (?:ever )?(?:tell|say|mention|lend|give|pay)|back then|years ago|that time)\\b",
+    "cues": [
+      {"words": ["lend", "lent", "loan", "loaned"], "class": "debt", "role": "lender"},
+      {"words": ["borrow", "borrowed", "debt", "owe", "owed", "owing"], "class": "debt", "role": "borrower"},
+      {"words": ["repay", "repaid", "repayment"], "class": "repaid", "role": "borrower"},
+      {"words": ["pay", "paid", "payment"], "class": "coin", "role": "payer"},
+      {"words": ["money", "coin", "coins", "copper", "silver", "gold", "purse"], "class": "coin"},
+      {"words": ["help", "helped", "favour", "favor", "aid", "kindness"], "class": "aid", "role": "helper"},
+      {"words": ["gift", "gifts", "present"], "class": "gift", "role": "giver"},
+      {"words": ["give", "gave", "given", "hand", "handed", "serve", "served", "pour", "poured"], "class": "handover", "role": "giver"},
+      {"words": ["buy", "bought", "purchase", "purchased"], "class": "sale", "role": "buyer"},
+      {"words": ["sell", "sold"], "class": "sale", "role": "seller"},
+      {"words": ["promise", "promised", "swore", "swear", "sworn", "vow", "vowed", "oath", "word"], "class": "promise", "role": "promiser"},
+      {"words": ["kept"], "class": "kept", "role": "promiser"},
+      {"words": ["broke", "broken"], "class": "broke", "role": "promiser"},
+      {"words": ["argue", "argued", "argument", "quarrel", "quarrelled", "row"], "class": "quarrel"},
+      {"words": ["fight", "fought", "fighting", "brawl", "brawled", "scuffle"], "class": "violence", "also": ["quarrel"]},
+      {"words": ["insult", "insulted", "rude", "shouted", "called", "calling", "cursed"], "class": "insult", "role": "speaker", "adjective": true, "passive": ["insulted", "cursed", "called", "shouted"]},
+      {"words": ["threat", "threaten", "threatened"], "class": "threat", "role": "speaker", "passive": ["threatened"]},
+      {"words": ["sorry", "apology", "apologise", "apologize", "apologised", "apologized"], "class": "apology", "role": "speaker", "adjective": true},
+      {"words": ["thank", "thanked", "thanks", "grateful"], "class": "thanks", "role": "speaker", "adjective": true},
+      {"words": ["lie", "lied", "lying", "liar", "deny", "denied"], "class": "lie", "role": "speaker"},
+      {"words": ["met", "meet", "meeting", "introduced"], "class": "meeting"},
+      {"words": ["tell", "told", "telling", "spread", "gossip", "mention", "mentioned", "talk", "talked", "spoke", "chat", "chatted", "say", "said", "says"], "class": "said", "role": "speaker", "weak": true},
+      {"words": ["hurt", "struck", "strike", "hit", "wound", "wounded", "beat", "attacked", "punch", "punched"], "class": "violence", "role": "actor", "passive": ["hurt", "struck", "hit", "wounded", "beat", "beaten", "attacked", "punched"]},
+      {"words": ["steal", "stole", "stolen", "stealing", "rob", "robbed", "robbing", "thief", "theft", "pickpocket", "pickpocketed", "filch", "filched"], "class": "theft", "role": "actor", "passive": ["stolen", "robbed", "pickpocketed"]},
+      {"words": ["generous", "generosity"], "class": "handover", "also": ["gift"], "role": "giver", "adjective": true}
+    ],
+    "days_ago": {"_doc": "W1-RC2: how many days back a question places what it asks about, as (fewest, most) days before today by the calendar. `phrases` are whole phrases; `units` count '<quantity> <unit>s ago|back' ('three days ago', 'a month or so back'), with half a unit of slack; `quantities` are the words for a vague count (a range).",
+                 "phrases": {"today": [0, 0], "earlier today": [0, 0], "this morning": [0, 0], "this afternoon": [0, 0], "this evening": [0, 0],
+                             "just now": [0, 0], "earlier on": [0, 0], "tonight": [0, 0], "last night": [0, 1], "yesterday": [1, 1],
+                             "the day before yesterday": [2, 2], "the other day": [1, 6], "last week": [4, 10], "this week": [0, 6],
+                             "last month": [20, 45], "weeks ago": [10, 70], "weeks back": [10, 70], "months ago": [40, 400], "months back": [40, 400],
+                             "a long while back": [10, 4000], "long ago": [10, 4000], "ages ago": [10, 4000], "ages back": [10, 4000],
+                             "years ago": [300, 40000], "years back": [300, 40000], "a month or so": [15, 45], "a week or so": [4, 10],
+                             "a while back": [1, 40000], "a while ago": [1, 40000]},
+                 "units": {"day": 1, "week": 7, "month": 30, "year": 365},
+                 "quantities": {"a": 1, "an": 1, "one": 1, "a few": [2, 4], "a couple of": [2, 2], "few": [2, 4], "some": [2, 6], "several": [3, 7]}},
+    "phrasal": {"_doc": "W1-RC2: English multi-word deed verbs and nouns, read as the one-word cue they mean before a question is parsed (typed grammar of the deed classes above, not of any question). Each key is replaced as a whole phrase.",
+                "lay into": "attack", "lays into": "attacks", "laid into": "attacked", "laying into": "attacking",
+                "set upon": "attacked", "beat up": "beat", "beaten up": "beaten", "knocked down": "struck", "took a swing at": "struck",
+                "take a swing at": "strike", "swung at": "struck", "had words with": "argued with", "have words with": "argue with",
+                "had words": "argued", "bad words": "argument", "harsh words": "argument", "hard words": "argument", "cross words": "argument",
+                "fell out with": "quarrelled with", "falling out": "quarrel", "fell out": "quarrelled", "picked a fight with": "fought",
+                "made off with": "stole", "run off with": "stolen", "handed over": "handed", "paid back": "repaid", "pay back": "repay",
+                "called names": "insulted", "call names": "insult", "calling names": "insulting", "called him names": "insulted him",
+                "called her names": "insulted her", "called them names": "insulted them", "called you names": "insulted you",
+                "call you names": "insult you", "call me names": "insult me", "called me names": "insulted me"},
+    "acts": {"insult": ["quarrel", "insult"], "threat": ["quarrel", "threat"], "rebuke": ["quarrel"], "warn": ["quarrel"],
+             "apology": ["apology"], "thanks": ["thanks"], "deny": ["lie"], "greet": ["meeting"], "introduce": ["meeting"]},
+    "kinds": {"damage": ["violence"], "heal": ["aid"], "theft": ["theft"]},
+    "parts": {"night": ["evening", "night", "deep night"], "tonight": ["evening", "night", "deep night"], "midnight": ["deep night", "night"],
+              "evening": ["evening", "night"], "dusk": ["evening"], "morning": ["dawn", "morning"], "dawn": ["dawn"],
+              "noon": ["midday"], "midday": ["midday"], "afternoon": ["afternoon"]},
+    "generic": ["came", "come", "coming", "went", "go", "going", "here", "there", "other", "again", "happened", "happen", "moment",
+                "occasion", "place", "while", "time", "remember", "enough", "name"],
+    "expand": {
+      "family": ["brother", "sister", "mother", "father", "son", "daughter", "wife", "husband", "child", "kin", "parents", "family"],
+      "kin": ["brother", "sister", "mother", "father", "son", "daughter", "wife", "husband", "child", "kin", "family"]
+    }
+  },
+  "wronged": {
+    "_doc": "R6A (PIPE-02/03): what the NPC itself did to the PC, read from state (its own broken promises, what it told others about the PC).",
+    "forgive_honest": "is relieved and ashamed in the same breath, and accepts it without excuses",
+    "forgive_proud": "accepts it stiffly, still half-defending what they did",
+    "forgive_nothing": "there is nothing to forgive between them, and says so plainly",
+    "admit": "owns to it: {what}",
+    "deny": "denies having done it"
+  },
+  "feeling_behaviour": {
+    "_doc": "R6A (LIT-05): a feeling the plan carries is worded as what the person does, never as the feeling's name or its strength.",
+    "grief": "speaks of {who} only as far as the question goes, then looks away",
+    "anger": "answers sharply and does not explain why",
+    "resentment": "answers civilly and gives nothing extra",
+    "contempt": "answers as if the question were beneath them",
+    "fear": "glances about before answering and keeps it short",
+    "suspicion": "answers with a question of their own",
+    "shame": "will not meet the PC's eye while answering",
+    "unease": "answers, but keeps glancing away",
+    "gratitude": "answers warmly and asks after the PC in turn",
+    "warmth": "answers easily, glad of the company",
+    "relief": "answers more freely than usual",
+    "pride": "answers with a lift of the chin",
+    "_default": "lets it show in how they answer, not in what they say"
+  },
+  "debt": {
+    "_doc": "R6 integration: a lender the PC owes past due (a 'Repay N copper' promise broken or overdue, less what the PC has paid them since) brings it up the first time they speak in a sitting, when their temperament (assertiveness + temper) reaches raise_at; a meeker one keeps it to their manner. Read-side: nothing is stored.",
+    "raise_at": 0,
+    "say": "brings up the debt: the PC still owes them {qty} copper, {when}",
+    "when": {"0": "now past due", "1": "a day past due", "n": "{days} days past due"},
+    "plain": "{Name} reminds you that you still owe {qty} copper.",
+    "subtext": "thinks of the {qty} copper debt the PC has not repaid and says nothing of it; it shows in a cooler manner"
+  },
+  "willing": {
+    "_doc": "Round 6 B (HUM-01/02/03/04, PIPE-08, CNV-07/11): read-side willingness, patience, secret gate and conversation arc (runtime/willing.py). Nothing is stored. R7 batch B (BEH7-02..12): one willingness score from the five axes (axis_weights), a ramped grudge, one definition of a sitting (conversation.gap_minutes), heat that resets once a sitting, a secret gate that reads the person and the secret (confide, earned). CALIBRATION: every magnitude in this block (stage_score, axis_weights, trait_weights, slant_score, value_terms, bar, guarded_band, grudge_at/grudge_cost_max, clock_trust_cap, confide_min_affection, earned.min_hold_days, confide.*, patience.*, heat thresholds, night_factor) is a hand-set default with no telemetry or human rating behind it; how sharp one insult should be for a friend, the patience base and night factor, how often a stranger says how they feel, the trust a small loan earns and how plausible a refusal sounds are deferred to live/human evaluation. What IS fixed by tests (tests/test_round7_behaviour_invariants.py) is calibration-free: willingness never falls when a good axis rises, is continuous in grudge intensity, a threat never buys, and no constant here may be dead.",
+    "grudge_at": 20,
+    "grudge_cost_max": 2.5,
+    "stage_score": {
+      "_doc": "Only stages the relationship axes do not already say (kin and partners, a broken promise, a regular customer, a face seen before). Every axis-derived stage (friend, estranged, rival, enemy, wary, fond...) is scored from the axes alone, so no axis is counted twice and a rise in a good axis never lowers the score (R7 BEH7-07).",
+      "partner": 2.5,
+      "family": 2.5,
+      "customer": 0.4,
+      "acquaintance": 0.2,
+      "betrayed": -1.5
+    },
+    "axis_weights": {
+      "_doc": "Score per axis step (R7 BEH7-07/03/04): the score is one piecewise-linear function of the five axes, each counted once. Trust lost weighs more than trust gained; respect is read; resentment and fear count only above 0. Magnitudes are hand-set defaults, deferred to live/human evaluation.",
+      "affection": 0.9,
+      "trust": 0.9,
+      "trust_loss": 1.2,
+      "respect": 0.2,
+      "resentment": 1.5,
+      "fear": 1.0
+    },
+    "trait_weights": {
+      "sociability": 0.3,
+      "caution": -0.3,
+      "warmth": 0.15
+    },
+    "slant_score": {
+      "suspicious": -0.8,
+      "bitter": -0.4,
+      "hopeful": 0.2
+    },
+    "value_terms": {
+      "loyalty": {
+        "score": 0.5,
+        "stages": [
+          "friend",
+          "close friend",
+          "partner",
+          "family"
+        ]
+      },
+      "family": {
+        "score": 0.5,
+        "stages": [
+          "family",
+          "partner"
+        ]
+      },
+      "mercy": {
+        "score": 0.2
+      },
+      "pride": {
+        "score": -0.3
+      },
+      "safety": {
+        "score": -0.2
+      }
+    },
+    "bar": {
+      "fear": 0.8,
+      "feelings": 0.0,
+      "want": -0.6,
+      "doings": -0.9,
+      "self": -1.4,
+      "introduce": -1.0
+    },
+    "guarded_band": 1.5,
+    "guarded_answer": {
+      "want": "wants to keep their trade steady and says no more than that",
+      "doings": "has been about the usual work, the {role} at {work}; says nothing of their own affairs",
+      "self": "is the {role} at {work}, and leaves it there"
+    },
+    "hostile_stages": [
+      "enemy"
+    ],
+    "cool_stages": [
+      "rival",
+      "betrayed",
+      "estranged",
+      "wary"
+    ],
+    "warm_stages": [
+      "friend",
+      "close friend",
+      "partner",
+      "family",
+      "fond"
+    ],
+    "decline_reasons": {
+      "enemy": "not to someone they count an enemy",
+      "cool": "not to the PC, not now",
+      "stranger": "that is not for a stranger's ears",
+      "private": "keeps that to themself"
+    },
+    "subject_words": {
+      "fear": "what frightens them",
+      "feelings": "how they feel",
+      "want": "what they are after",
+      "doings": "their own affairs",
+      "self": "themself"
+    },
+    "clock_trust_cap": 1,
+    "confide_min_affection": 1,
+    "earned": {
+      "_doc": "R7 BEH7-02/10: trust counts toward a secret as earned only through deeds: a promise to this NPC that was held at least min_hold_days and then kept (willing.earned_deeds, read from the open item and its status atom). A loan repaid at once, or a relate that merely follows some other event, buys nothing beyond clock_trust_cap; trust the NPC started with (kin, old friends) is not touched. Never read from the kind of whichever event came before a relate. min_hold_days is a hand-set default, deferred to live/human evaluation.",
+      "min_hold_days": 1,
+      "max_deeds": 3,
+      "_deeds_doc": "R7 D9 (trust): earned trust is read from the event log and the index (event class = index.memory_class, who acted), not from the 3 reasons per axis the state keeps. A deed is one of: a promise kept after min_hold_days (reliability); a rescue (classes, the PC the actor on the NPC); real help (a loan the PC made to the NPC, which costs them); sustained kindness (`kindness.days` distinct days on which the PC thanked, consoled, forgave or gave to the NPC); a confided secret kept `secret.hold_days` (never passed on). Anti-exploit: at most one deed per game day across all kinds (cheap deeds the same day earn nothing beyond it), the total is capped at max_deeds, there is no wording or reroll in it, and coercion never builds trust: each day the PC threatened the NPC cancels `cancel.threat_day` deed. Unreliability costs: each broken promise cancels `cancel.broken` deeds and each secret passed on `cancel.spread`. A promise made impossible by the death of either party is not broken (the item is closed by the death rule, D1). Every magnitude is hand-set and deferred to live/human evaluation.",
+      "rescue": {"classes": ["heal"]},
+      "help": {"classes": ["transfer:loan"]},
+      "kindness": {"classes": ["utterance:thanks", "utterance:condolence", "utterance:forgive", "transfer:gift"], "days": 5},
+      "secret": {"hold_days": 3, "window_days": 14},
+      "threat_classes": ["utterance:threat"],
+      "cancel": {"broken": 1, "spread": 1, "threat_day": 1}
+    },
+    "confide": {
+      "_doc": "R7 BEH7-09: the trust a secret needs is the base (trust_to_reveal_secret / _other) plus what this person and this secret add: the careful and the close-mouthed need more, the talkative less; a held value, a fear the secret would touch, and the secret's own kind (shame, guilt, betrayal weigh more than a fright or a debt). Never below clock_trust_cap + 1 (the clock alone can never open any secret, HUM-04), never above the top of the trust axis (cap). All magnitudes are hand-set defaults, deferred to live/human evaluation.",
+      "cap": 3,
+      "traits": {
+        "caution": 0.25,
+        "sociability": -0.25
+      },
+      "values": {
+        "pride": 0.25,
+        "mercy": -0.25
+      },
+      "kind": {
+        "shame": 0.25,
+        "guilt": 0.25,
+        "betrayal": 0.25
+      },
+      "fear_step": 0.25,
+      "fears": {
+        "being found out": [
+          "guilt",
+          "betrayal",
+          "shame",
+          "debt"
+        ],
+        "losing standing": [
+          "shame",
+          "guilt"
+        ],
+        "the guild assessor": [
+          "guilt",
+          "debt"
+        ],
+        "poverty": [
+          "debt"
+        ],
+        "dying unremembered": [
+          "tender"
+        ],
+        "the river rising": [
+          "fear"
+        ]
+      }
+    },
+    "blunt_assertiveness": 1,
+    "patience": {
+      "_sell_doc": "R7 D9 (accepted by the owner): selling is not gated by patience. A shopkeeper takes money however many questions the customer has asked (HUM-02, speech.plan skips the patience check when the decision's request is `sell`); loans, help, secrets, rent, treat and teach are favours and are limited.",
+      "statement_cost": 0.5,
+      "monologue_step": 0.5,
+      "_close_doc": "S25 (W7/R7 integration): the telling line that wears patience out is still answered when the reply responds to its content (act `answer`), with say.answer_then_close added; every later line is refused or left. A line with nothing to answer ends the talk at once, as before.",
+      "_monologue_doc": "R7-F1 (S25): in an unbroken run of the PC telling (statements, nothing asked of the listener, no courtesy between), each further line costs monologue_step more than the one before (0.5, 1, 1.5, ...): a monologue wears patience in steps, where varied long lines once never added up. Hand-set; deferred to live/human evaluation.",
+      "_doc": "Questions an NPC takes in one sitting, read over the whole conversation: the run of lines with no pause over conversation.gap_minutes, the same definition speech.conversation uses (R7 BEH7-12; no sliding window, so asking and waiting does not reset the count; a request counts like any question). base + traits + tone + slant - rank + mood, times night_factor at night for anyone whose role's timetable (place.json) has them resting at that hour; at least min. A statement costs half a question; a courtesy gives one back, once a sitting (RF1, RV6-14). Calibrated on that window: a neutral NPC answers eleven questions in a sitting, a surly one two, a sociable warm one seventeen (R5's 17-line DLG-D replay must not end before its repeated price question).",
+      "base": 11,
+      "sociability": 2.0,
+      "warmth": 1.0,
+      "temper": 1.5,
+      "tone": {
+        "warm": 3,
+        "cool": -2,
+        "hostile": -4
+      },
+      "slant": {
+        "suspicious": -2,
+        "bitter": -2
+      },
+      "rank": 1.0,
+      "mood": {
+        "negative": -3,
+        "positive": 1
+      },
+      "night_factor": 0.4,
+      "min": 2,
+      "say": {
+        "busy": "has work to do and turns back to it",
+        "tired": "is tired and wants their rest; ends the talk",
+        "weary": "has had enough questions for now and turns back to their work",
+        "wary": "has answered enough questions; says no more",
+        "listened": "has listened long enough and turns back to their work",
+        "answer_then_close": "then makes it plain they have listened long enough and turns back to their work"
+      }
+    },
+    "tone_tendency": {
+      "cool": "cool toward the PC; short answers and no warmth",
+      "hostile": "hostile toward the PC; curt, ready to end it"
+    },
+    "feelings": {
+      "masked": "says it is nothing, in a tone that says otherwise",
+      "grudge": "makes no secret of {feeling} toward the PC",
+      "sore": "is still sore with the PC and does not pretend otherwise"
+    },
+    "apology": {
+      "again": "has heard the apology already; it does not need saying again",
+      "after_quarrel": "is still sore but lets it go",
+      "grudge": "hears the apology out; it is a start, not the end of it",
+      "nothing": "accepts it briefly"
+    },
+    "heat": {
+      "2": [
+        "warn",
+        "warns the PC: one more word like that and they are done talking"
+      ],
+      "3": [
+        "leave",
+        "has had enough of being insulted and ends the conversation"
+      ]
+    },
+    "repair": {
+      "_doc": "The PC's repair moves (CNV-07): a correction re-targets the question, the rest are acknowledged.",
+      "meant": "^\\s*(?:no[,.!]?\\s*)?(?:i|what i) meant\\s+(.+)$",
+      "restart": "\\b(?:start (?:again|over)|begin again)\\b[?.!,]*",
+      "misread": "\\b(?:not what i (?:asked|meant|said)|talking past each other|you(?:'ve| have)? misunderstood|that's not what i)\\b",
+      "drop": "\\b(?:let's not talk about (?:that|it)|let us not talk about (?:that|it)|never mind|forget (?:it|i asked|that))\\b|^\\W*(?:no|nah|nope|nay),?\\s+(?:thanks|thank you|ta|cheers)\\b(?!\\s+(?:to|for)\\b)"
+    },
+    "coerced_say": "hears the threat in it and will not be pushed into talking about that",
+    "repair_say": {
+      "misread": "sees they took the PC wrongly and waits for them to say it plainly",
+      "drop": "lets the subject drop",
+      "restart": "is willing to start over"
+    },
+    "knowledge_ask": "\\b(?:what do you know (?:of|about)|have you (?:ever )?heard (?:of|about)|do you know (?:of|about|anything about)|ever heard of|who (?:is|was) |where (?:is|are) )",
+    "dont_know_reason": [
+      [
+        "curiosity",
+        -1,
+        "keeps to their own work and hears little"
+      ],
+      [
+        "sociability",
+        -1,
+        "has never had cause to hear of it"
+      ],
+      [
+        "honesty",
+        1,
+        "would only be guessing"
+      ],
+      [
+        "curiosity",
+        1,
+        "has asked around and heard nothing"
+      ]
+    ],
+    "dont_know_default": "has heard nothing worth repeating",
+    "role_answer": "answers from what {a} {role} here would know; names, prices and events only from the plan"
+  },
+  "expression": {
+    "_doc": "How a strong feeling shows, by temperament (HUM-08, HUM-11; voice.expression). Weights read traits plus masked/public/threat; the highest score wins, ties by order. Not replay-hashed (affect.json keeps the stock tendency). R7 BEH7-04/07: `threat` (the fear is of a threat the PC made) now leans the timid to going quiet or placating; `masked` and `public` now shape anger (a hidden anger goes cold and formal, a public one is swallowed by the meek and bitten back less by the quick-tempered); an insult is answered by the style's own act (the withdrawn stop answering, the rest rebuke). Every weight, base and cap here is a hand-set default, deferred to live/human evaluation; the invariant is only that no declared input is dead and every style is reachable.",
+    "fear": {
+      "order": [
+        "quiet",
+        "compliant",
+        "talkative",
+        "irritable",
+        "steady",
+        "concealing"
+      ],
+      "styles": {
+        "quiet": {
+          "base": 0.5,
+          "weights": {
+            "sociability": -1.0,
+            "caution": 0.6,
+            "threat": 0.4
+          },
+          "tendency": "goes quiet and still; looks for a way out",
+          "act": "leave",
+          "say": "goes quiet and backs away from the conversation"
+        },
+        "compliant": {
+          "weights": {
+            "assertiveness": -1.0,
+            "pride": -0.6,
+            "warmth": 0.3,
+            "threat": 0.6
+          },
+          "tendency": "anxious to please and keep the peace; gives ground in manner, never in goods",
+          "act": "placate",
+          "say": "tries to calm things, eager to please, without handing anything over"
+        },
+        "talkative": {
+          "weights": {
+            "sociability": 1.0,
+            "caution": -0.3
+          },
+          "tendency": "talks too much and too fast when frightened",
+          "act": "placate",
+          "say": "talks too fast, trying to talk the PC down without giving anything up"
+        },
+        "irritable": {
+          "weights": {
+            "temper": 1.0,
+            "assertiveness": 0.4
+          },
+          "tendency": "fear comes out as temper; prickly and short",
+          "act": "warn",
+          "say": "snaps back, fear turned to temper; gives nothing up"
+        },
+        "steady": {
+          "weights": {
+            "assertiveness": 1.0,
+            "caution": -0.7,
+            "pride": 0.3
+          },
+          "tendency": "frightened, but holds their ground and will not be pushed",
+          "act": "warn",
+          "say": "holds their ground though afraid; will not be pushed into anything"
+        },
+        "concealing": {
+          "weights": {
+            "masked": 2.0,
+            "pride": 0.5,
+            "public": 0.5
+          },
+          "tendency": "hides how frightened they are behind a still face",
+          "act": "warn",
+          "say": "keeps a still face and answers evenly, hiding the fear; gives nothing up"
+        }
+      }
+    },
+    "anger": {
+      "order": [
+        "withdrawn",
+        "cold",
+        "snappish",
+        "meek"
+      ],
+      "styles": {
+        "withdrawn": {
+          "base": 0.3,
+          "weights": {
+            "sociability": -1.0,
+            "assertiveness": -0.4
+          },
+          "tendency": "goes quiet and withholds; offers nothing",
+          "say": "goes quiet and cold at the insult and says only what they must",
+          "cap": 0.7,
+          "act": "refuse"
+        },
+        "cold": {
+          "weights": {
+            "caution": 0.6,
+            "pride": 0.6,
+            "temper": -0.6,
+            "masked": 0.8,
+            "public": 0.3
+          },
+          "tendency": "goes cold and formal; answers less, not louder",
+          "say": "goes cold and makes clear they will not be spoken to like that",
+          "cap": 0.9,
+          "act": "rebuke"
+        },
+        "snappish": {
+          "weights": {
+            "temper": 1.0,
+            "assertiveness": 0.5,
+            "public": -0.4
+          },
+          "tendency": "curt and sharp; quick to snap back",
+          "say": "snaps back at the insult, sharp and quick",
+          "cap": 0.8,
+          "act": "rebuke"
+        },
+        "meek": {
+          "weights": {
+            "pride": -1.0,
+            "temper": -0.8,
+            "assertiveness": -0.5,
+            "public": 0.6
+          },
+          "tendency": "swallows it and stays polite to keep the peace",
+          "say": "is stung, and rebukes it mildly; more hurt than angry",
+          "cap": 1.0,
+          "act": "rebuke"
+        }
+      }
+    }
+  },
+  "rumour_leads": {"factual": "tells what they saw themself", "alleged": "passes on what they have heard", "speculative": "passes on a suspicion", "mistaken": "passes on what they have heard"}
+}

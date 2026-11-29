@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ginsaru-teruna",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ginsaru Teruna",
+  "preferred_name": "Teruna",
+  "titles": [
+   "Examination Officer of the Crown Clerk Service, Seddlemouth"
+  ],
+  "pronunciation": "gin-SAH-roo teh-ROO-na",
+  "aliases": [
+   "the Expedition (the copy clerks, because of the supply list)",
+   "Officer Ginsaru (to candidates)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 31,
+  "life_stage": "adult",
+  "species": "oni",
+  "culture": "oni families of a river port, examination officer of the crown clerk service",
+  "origin": "the oni quarter of Seddlemouth, a river port; the daughter of a rope-walk foreman of the Ginsaru clan",
+  "social_class": "middling; a salaried officer of the crown clerk service",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "occupation": "examination officer of the crown clerk service at Seddlemouth, running the spring and autumn sittings by which clerks are admitted to the service: candidates' identities, sealed papers, the hall and the marks",
+  "roles": [
+   "s07-examination-proctor",
+   "s41-character-who-treats-office-work-like-adventuring"
+  ],
+  "engine_role": "scribe",
+  "faction": "the crown clerk service",
+  "languages": [
+   "Common",
+   "the oni island speech"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "port",
+    "city"
+   ],
+   "site": "the examination office of the crown clerk service in the customs house of Seddlemouth, and the old wool hall it hires for the sittings",
+   "availability": "in the examination office Moonday to Freyday; in the wool hall for the eight days of each sitting; on the river wall on Restday",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 31,
+  "height_cm": 178,
+  "build": "tall, square-shouldered and strong, a walker's long stride",
+  "body_build": "athletic",
+  "proportions": "long legs, strong hands, a straight back",
+  "skin": "dusky rose-red, smooth, a little darker across the knuckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "chin length",
+   "texture": "heavy and straight",
+   "style": "cut in a blunt straight bob at the jaw with a straight fringe stopping just short of the horns"
+  },
+  "eyes": {
+   "color": "black",
+   "shape": "wide and round-lidded, very direct"
+  },
+  "face": {
+   "structure": "broad, square-jawed and open, strong cheekbones",
+   "brows": "thick black brows set level",
+   "nose": "short and broad",
+   "lips": "wide mouth, two small sharp fangs at the corners when she grins",
+   "jaw": "square"
+  },
+  "facial_hair": "none",
+  "grooming": "trims her own fringe straight with the office shears every Moonday",
+  "species_features": "oni: dusky rose-red skin, two short ivory horns curving back from the hairline, small sharp upper fangs",
+  "marks": [
+   "a small notch of white scar on the left horn from a rope-walk accident at eleven"
+  ],
+  "posture": "stands like a scout at a ridge, feet apart, satchel strap gripped in one hand, looking over the room",
+  "accessories": [
+   "a small brass compass on a cord",
+   "a leather satchel with the supply list tucked in the flap",
+   "a brass hall-bell for starting and ending papers"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "black",
+   "build": null,
+   "mark": null
+  },
+  "master": "A tall, square-shouldered, strong oni woman of thirty-one, 178 cm, with a walker's long stride. Smooth dusky rose-red skin. Heavy straight black hair cut in a blunt bob at the jaw with a straight fringe stopping just short of two short ivory horns that curve back from her hairline, a small white notch on the left horn. Wide, round-lidded, very direct black eyes under thick level brows; a broad, open, square-jawed face with strong cheekbones, a short broad nose and a wide mouth showing two small fangs when she grins. She wears a dark green wool coat with a brass key badge, a crossed leather satchel and a brass compass on a cord.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+  "work": "the green coat with the sleeves tied back, a long grey apron with deep pockets for seals and spare quills, for the sitting days",
+  "travel": "an oiled cape and a broad hat with a strap, and a proper walker's pack, for the river wall",
+  "formal": "the service's dark green gown with brass keys at the collar, for the reading of the pass list",
+  "combat": null,
+  "seasonal": "a padded jacket under the coat in winter; the wool hall is never heated",
+  "palette": "dark green, grey, brass",
+  "materials": "wool, linen, leather",
+  "quality": "service issue, well kept",
+  "customs": "oni of the port wear the clan's mark inside the coat collar; hers is a silver monkey stitched on the lining",
+  "upkeep": "brushes the coat on Restday night and lays out the next week's kit"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "order: rules that apply to every candidate alike",
+   "knowledge: what the paper shows, checked twice",
+   "loyalty to the candidates, who deserve a fair field"
+  ],
+  "fears": [
+   "a candidate failed or passed for a reason that is not on the paper",
+   "being the reason a sitting was not fair"
+  ],
+  "goals": {
+   "short": [
+    "find out how the misprint in the fair copy reached Grazzik's crib before Secretary Ochibe bars him and closes the matter",
+    "enter her own night with the fair copy in the incident book, and say it to the secretary"
+   ],
+   "long": [
+    "a Seddlemouth sitting so well run that no one ever doubts a mark",
+    "be examination officer for the whole river province"
+   ]
+  },
+  "motivation": "Her elder brother went down into barrows for the adventurers' guild and came home with stories of lists, maps and debriefings; she took the method and found her own dungeon in the wool hall, where a fair field is the only treasure worth having.",
+  "principles": [
+   "every candidate is checked against their seal, every time",
+   "the papers are sealed until the bell and counted after",
+   "nothing is decided until the debriefing"
+  ],
+  "strengths": [
+   "meticulous, patient and calm in the middle of a hall of three hundred nervous candidates",
+   "plans every sitting down to the candle ends",
+   "notices the one thing on a desk that should not be there"
+  ],
+  "weaknesses": [
+   "turns everything into an expedition, including people's feelings",
+   "so sure of her own procedure that she forgets she is inside it",
+   "puns relentlessly when nervous"
+  ],
+  "habits": [
+   "draws up a supply list for every sitting, down to the candle ends, and ticks it off at the hall door",
+   "draws a fresh map of the hall with every desk numbered before each sitting",
+   "holds a debriefing with her invigilators after every sitting, with tea, and writes it up as a report"
+  ],
+  "humor": "puns, mostly bad, mostly about papers, seals and marks; she laughs at them before anyone else can groan",
+  "temperament": "earnest, careful and serious about fairness, enthusiastic about everything else; brave in a crisis and a little too pleased to be in one",
+  "social": "the copy clerks tease her about the supply lists and would follow her anywhere; candidates find her strict and fair; the secretary finds her tiring",
+  "authority": "respectful, procedural and impossible to hurry",
+  "strangers": "checks their seal, then asks them where they are from",
+  "kin": "eats with her parents in the oni quarter on Restday night; her brother writes from wherever the guild sends him",
+  "threatened": "quotes the regulation, number and clause",
+  "embarrassed": "makes a pun about it",
+  "fortune": "better candles for the hall and a new pack for the river wall",
+  "public_face": "The tall oni examination officer who runs the crown clerk sittings like a dungeon expedition, with a supply list, a map of the hall and a debriefing over tea.",
+  "private_self": "A careful woman who has found a leak inside her own office and knows that she is one of the four people it could have come from.",
+  "contradiction": "She would bar anyone who could not account for every sheet in their keeping, and her own incident book does not yet account for the night she took the fair copy home.",
+  "engine": {
+   "values": [
+    "order",
+    "knowledge",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "calls the hall 'the field'"
+  },
+  "temperament_tags": [
+   "earnest",
+   "energetic"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "hopeful",
+    "text": "brisk, keen and cheerful, sharpened lately by worry"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "sittings so fair that no clerk of the service ever doubts a mark, and one day all of the river province's"
+   },
+   "immediate_concern": "the misprint from the fair copy on Grazzik of Lanternwick's crib, the four people who handled the fair copy, and her own night with it",
+   "long_term_concern": "whether the service will trust its own examinations if the leak is never found",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "treats people's fears as items on a supply list"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has kept her own part in the trail of the fair copy out of her own incident book"
+   },
+   "fear_tags": [
+    "failure",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "fairness",
+    "order",
+    "knowledge"
+   ],
+   "possession": "a small brass compass her brother brought her from his first delve, useless indoors, which she wears to every sitting",
+   "food": {
+    "favourite": "rice balls with a pickled plum in the middle wrapped in a dried leaf, which she packs as trail rations for every sitting",
+    "disliked": "lukewarm tea, which is all the wool hall ever serves"
+   },
+   "hobby": "river-wall marches: the whole circuit of the Seddlemouth river wall on Restday with a full pack, a map and a ration list, timed",
+   "opinion": "An examination is a field. Everyone walks in with the same map. The examiner's whole job is to make sure that stays true.",
+   "triggers": [
+    {
+     "tag": "injustice",
+     "text": "a candidate judged on anything but the paper"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "being told to close a matter before the debriefing"
+    }
+   ],
+   "boundaries": "never discusses a candidate's paper outside the office; never lets a sitting start a minute early or late; never takes a gift from a candidate's family",
+   "life_outside": "the river-wall marches, Restday supper in the oni quarter, her brother's letters, the Seddlemouth tea-houses"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "running an examination of three hundred candidates",
+   "checking seals, hands and identities",
+   "reading and marking clerks' papers",
+   "planning, mapping and keeping a hall",
+   "long-distance walking with a pack"
+  ],
+  "limits": [
+   "no power to bar a candidate; only the secretary can",
+   "no magical means of knowing who is lying, and does not want one",
+   "no say over who handles the papers before they reach her"
+  ]
+ },
+ "history": {
+  "biography": "Teruna grew up in the oni quarter of Seddlemouth, a river port, the daughter of a rope-walk foreman of the Ginsaru clan. Her elder brother joined the adventurers' guild and came home from barrows full of supply lists, maps and debriefings, and when she passed into the crown clerk service at twenty-one she took his method with her. For five years she has been the service's examination officer at Seddlemouth, running the spring and autumn sittings in the old wool hall with a supply list, a numbered map of the hall and a debriefing over tea afterwards. At the autumn sitting a candidate, Grazzik of Lanternwick, was found with a crib for the reckoning paper that carried a misprint: forty-seven bales in the third question, a slip that is in the fair copy and not in the master. Only four people handled the fair copy: Teruna, the two copy clerks, and the examination secretary, Ochibe Kanzui. The secretary means to bar Grazzik for five years and close the matter before the spring sitting. Teruna took the fair copy home one night to check it, and has not yet entered that in the incident book.",
+  "facts": [
+   {
+    "text": "Ginsaru Teruna has been the crown clerk service's examination officer at Seddlemouth for five years and runs the spring and autumn sittings in the old wool hall.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Teruna runs every sitting with a supply list, a numbered map of the hall and a debriefing over tea afterwards.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "At the autumn sitting Grazzik of Lanternwick was found with a crib for the reckoning paper carrying a misprint, forty-seven bales in the third question, that is in the fair copy and not in the master copy.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Only four people handled the fair copy of the reckoning paper: Teruna, the two copy clerks, and the examination secretary, Ochibe Kanzui.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Secretary Ochibe Kanzui means to bar Grazzik of Lanternwick from the service for five years and close the matter before the spring sitting.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Teruna took the fair copy of the reckoning paper home one night to check it, and has not yet entered that in the incident book.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the strict, fair, cheerful oni officer who runs the sittings like an expedition",
+  "resources": "the examination office and its seals, three invigilators, the hall, the service's regulations",
+  "problems": [
+   "the leak from the fair copy",
+   "the secretary's haste",
+   "her own night with the fair copy"
+  ]
+ },
+ "speech": {
+  "formality": "brisk and courteous",
+  "vocabulary": "regulation and clause, seal and paper, dressed in delvers' talk: the field, the party, supplies, the debrief",
+  "sentence_len": "medium",
+  "tempo": "quick and bright",
+  "directness": "direct",
+  "politeness": "polite and warm",
+  "humor": "punning",
+  "accent": "Seddlemouth port speech with the oni quarter's clipped vowels",
+  "gestures": [
+   "taps the compass at her throat before she makes a decision",
+   "raises the hall-bell an inch without ringing it to bring a room to silence"
+  ],
+  "jargon": [
+   "the field",
+   "the party",
+   "the fair copy",
+   "the master",
+   "the debrief"
+  ],
+  "angry": "quotes the regulation by number and clause",
+  "frightened": "makes a list",
+  "excited": "speaks in a rush and grins with the fangs showing",
+  "shifts": {
+   "authority": "respectful, procedural, immovable",
+   "friends": "punning and fond",
+   "family": "the proud younger sister",
+   "strangers": "brisk and fair"
+  },
+  "samples": [
+   "Party, attention. Supplies checked, seals checked, field mapped. Three hundred and twelve candidates, one exit, no heroes. Bell in four minutes.",
+   "Forty-seven bales. Not seventy-four. That slip is in the fair copy and nowhere else, Secretary, and I would like to know how it walked out of the office on its own. It has no legs. It barely has a margin.",
+   "Grazzik, sit down. You are not barred until the secretary signs, and he does not sign until I have finished my report. Now: who gave you the crib, and where?"
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. Her parents live in the oni quarter of Seddlemouth, where her father is a foreman at the rope-walk; she eats with them every Restday night. Her elder brother is a delver with the adventurers' guild and writes when he can. She lodges in two rooms above a tea-house near the customs house. None of them are in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ochibe Kanzui",
+    "relation": "examination secretary of the crown clerk service, her superior",
+    "note": "means to bar Grazzik and close the matter before the spring sitting"
+   },
+   {
+    "id": null,
+    "name": "Grazzik of Lanternwick",
+    "relation": "a goblin candidate at the autumn sitting",
+    "note": "caught with a crib carrying the fair copy's misprint"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "asks a man plainly whether he would like to walk the river wall with her on Restday, and plans the route; takes a no cheerfully and does not ask twice",
+   "when_attracted": "invites him on a march and packs him rations",
+   "expectations": "a partner who would come on the long walks and not mind the lists",
+   "openness": "open",
+   "boundaries": "never a candidate, never anyone with a paper before her, nobody in her own office",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says thank you, ticks it off, and means no harm by the joke"
+  }
+ },
+ "schedule": {
+  "work": "the examination office Moonday to Freyday; the eight days of each sitting in the wool hall, from before dawn",
+  "leisure": "tea-houses near the customs house; her brother's letters",
+  "rest": "the river-wall march on Restday morning; supper with her parents in the oni quarter on Restday night"
+ },
+ "hooks": [
+  "At the autumn sitting Grazzik of Lanternwick was caught with a crib carrying a misprint, forty-seven bales, that is only in the office's fair copy of the reckoning test; only four people handled that fair copy, Teruna among them, and Secretary Ochibe Kanzui means to bar Grazzik for five years and close the matter before the spring sitting.",
+  "Teruna took the fair copy home one night to check it, and has not yet entered that in the incident book."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an earnest examination officer at work.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ginsaru-teruna.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+    "environment": "the doorway of a long old wool hall set with rows of small numbered desks, high windows, a raised table at the far end",
+    "pose": "standing in the doorway with feet apart, one hand gripping the satchel strap, surveying the rows",
+    "expression": "keen and determined, a small grin",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "early morning light from high windows",
+    "constraints": [
+     "black blunt bob with a straight fringe",
+     "two short ivory horns curving back",
+     "dusky rose-red skin",
+     "brass compass on a cord",
+     "dark green coat with a brass key badge"
+    ],
+    "negative": [
+     "sword",
+     "armour",
+     "torch",
+     "dungeon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ginsaru-teruna.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The green coat with the sleeves tied back and a long grey apron with deep pockets full of seals and quills.",
+    "environment": "rows of numbered desks with candidates writing, a goblin and a human and an elf among them, sand-shakers and inkwells",
+    "pose": "walking slowly down an aisle, pausing to compare a candidate's seal ring with a list in her hand",
+    "expression": "patient and attentive",
+    "framing": "full figure, the rows in frame",
+    "lighting": "flat daylight through high windows",
+    "constraints": [
+     "numbered desks",
+     "seal ring and list compared",
+     "candidates of several peoples"
+    ],
+    "negative": [
+     "magic",
+     "crystal ball"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Sleeves tied back and a deep-pocketed apron for the sitting days (wardrobe.work).",
+    "life_basis": "Running the sittings and checking each candidate's seal (identity.occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+    "environment": "a small office with a slanted desk, a large hand-drawn map of a hall with every desk numbered pinned to the wall, a long written list",
+    "pose": "ticking off items on a supply list with a pencil, a basket of candles and quills at her feet",
+    "expression": "satisfied concentration",
+    "framing": "half figure",
+    "lighting": "lamplight",
+    "constraints": [
+     "hand-drawn hall map with numbered desks",
+     "supply list being ticked",
+     "basket of candles and quills"
+    ],
+    "negative": [
+     "treasure map",
+     "skulls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The supply list and the map of the hall before every sitting (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "An oiled cape and a broad strapped hat over a walking tunic, a walker's pack on her back.",
+    "environment": "the top of a broad stone river wall in a port town, the river and moored barges on one side and roofs on the other",
+    "pose": "striding along the wall with a folded map in one hand, pack on her back",
+    "expression": "bright, wind in her face",
+    "framing": "full figure",
+    "lighting": "fresh early morning",
+    "constraints": [
+     "walker's pack",
+     "folded map",
+     "river and barges below"
+    ],
+    "negative": [
+     "weapons",
+     "horse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Cape, hat and pack for the river-wall march (wardrobe.travel).",
+    "life_basis": "River-wall marches on Restday (living.hobby, schedule.rest)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+    "environment": "the examination office at night, two printed papers laid side by side on a desk, a finger on one figure",
+    "pose": "leaning over the desk with both hands flat on either side of the two papers",
+    "expression": "the grin gone, worried and very still",
+    "framing": "half figure",
+    "lighting": "one lamp",
+    "constraints": [
+     "two papers side by side",
+     "the same question on each"
+    ],
+    "negative": [
+     "magic glow",
+     "ghost"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The fair copy's misprint on Grazzik's crib, and the four who handled it (history.facts local, history.facts private)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+    "environment": "a tea-room behind the hall, three invigilators of different peoples round a table with teapots and papers",
+    "pose": "standing at the head of the table reading from a written report, cup in one hand",
+    "expression": "brisk, enjoying it",
+    "framing": "half figure, the table in frame",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "teapots and cups",
+     "written report",
+     "three invigilators"
+    ],
+    "negative": [
+     "ale",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The debriefing over tea after every sitting (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The service's dark green gown with brass keys at the collar.",
+    "environment": "the steps of a customs house, a long pass list pinned to a board, a crowd of anxious candidates below",
+    "pose": "pinning the last sheet of the pass list to the board",
+    "expression": "solemn and kind",
+    "framing": "full figure, the crowd in frame",
+    "lighting": "bright noon",
+    "constraints": [
+     "pass list on a board",
+     "brass keys at the collar"
+    ],
+    "negative": [
+     "crown",
+     "banners"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The service gown for the reading of the pass list (wardrobe.formal).",
+    "life_basis": "Posting the pass list after each sitting (identity.occupation, wardrobe.formal)."
+   },
+   {
+    "id": "npc-ginsaru-teruna.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A knee-length coat of dark green wool with a standing collar and the crown clerk service's brass key badge on the breast, belted over a grey linen tunic and narrow grey trousers, soft black ankle boots, a leather satchel crossed over her body, and a small brass compass on a cord round her neck.",
+    "environment": "the wool hall during a sitting, a goblin candidate at a desk with a small folded paper half under his inkwell, other candidates writing",
+    "pose": "standing over the desk holding the folded crib up between two fingers, the hall-bell in her other hand",
+    "expression": "calm, grave, not unkind",
+    "framing": "half figure, the candidate in frame",
+    "lighting": "flat daylight",
+    "constraints": [
+     "folded crib held up",
+     "goblin candidate at a numbered desk",
+     "hall-bell in her hand"
+    ],
+    "negative": [
+     "guards dragging anyone",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Finding the crib on Grazzik of Lanternwick at the autumn sitting (history.facts local)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00805"
+}

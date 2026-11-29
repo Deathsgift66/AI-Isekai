@@ -1,0 +1,48 @@
+{
+ "character_id": "npc-vashri-kozhessar",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:34:52+00:00",
+ "content_hash": "796ff222c3df5377c089b09d91167d0f80116783d83f828a836591dcda0aa8f2",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. 'Secretly' hook backed by the secret fact; Saefrel Gantry link reciprocal. Signature scene hypothetical."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Disputes-desk receptionist at the Kesmere hall, lent by House Kozhessar for seven years (four served); reads every quest notice twice.",
+   "source_standard_evidence": "Motif 6 'cool reserved dark elf': attractive, apparent 26 (20-28), single/open/attractive; professional_reserved; War of Leaf and Ash enmity is canon (rules/species.json).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

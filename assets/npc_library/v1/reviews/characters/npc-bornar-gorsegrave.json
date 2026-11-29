@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-bornar-gorsegrave",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:36:05+00:00",
+ "content_hash": "f04100421c15a471ce0e0d56d828639b2ad4b5e453d63b3779773db70b43025c",
+ "contracts": {
+  "s04-druid": "dee2e9ba77a13a5b53fae8f025b7fc85b90c87dc0163769473d383dced842e2f"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ages: to the hut at 15, twelve years trained, nineteen as druid, 46."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Secret fact counted in the u00812 ruling."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-druid": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Druid of the Wyrling for nineteen years keeping the rites of five villages and the wolf-deer balance (facts[0], facts[1], facts[2]).",
+   "source_standard_evidence": "Motif 2 beastkin ecological adept: wolf-kindred senses, offal trails leading the pack, the Hollowmoon choice (facts[5]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

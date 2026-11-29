@@ -1,0 +1,1747 @@
+{
+ "version": 1,
+ "_doc": "Conversation realism, lane A (MA-013, MA-014, MA-023): how one person says a planned act. The plan (speech.plan) decides WHAT and WHY; voice.realise decides HOW this speaker says it, in the first person, from the plan's slots and the speaker's idiolect (voice.idiolect). Presentation only: never read by replay. Tables are keyed by act, then cause (the plan's typed reason), then register; '_' is any register. Each speaker owns `own_per_pool` entries of a pool (their way of saying it) and the moment picks among them (contextual variation). Lines for plans that do not agree to anything carry no assent wording (narration.plan_checks assent lexicon).",
+ "own_per_pool": 2,
+ "rates": {
+  "opener": 0.5,
+  "address": 0.3,
+  "habit": 0.35,
+  "aside": 0.25,
+  "question_back": 0.2,
+  "reason_open": 0.85,
+  "reason_measured": 0.5,
+  "filler": 0.4
+ },
+ "openers": {
+  "curt": [
+   "Look.",
+   "Right.",
+   "Listen.",
+   "So.",
+   "Well.",
+   "Here's the thing."
+  ],
+  "plain": [
+   "Well,",
+   "Now,",
+   "Truth is,",
+   "See,",
+   "Thing is,",
+   "Honestly,"
+  ],
+  "formal": [
+   "I must say,",
+   "Indeed,",
+   "If I may,",
+   "In truth,",
+   "Forgive me,",
+   "To be plain,"
+  ],
+  "warm": [
+   "Oh,",
+   "Ah,",
+   "Well now,",
+   "Bless you,",
+   "Oh, now,",
+   "Goodness,"
+  ],
+  "rough": [
+   "Hah.",
+   "Eh,",
+   "Listen here,",
+   "Right, so,",
+   "Ach,",
+   "Oi,"
+  ],
+  "wry": [
+   "Well, well.",
+   "Funny thing,",
+   "Mind you,",
+   "Now then,",
+   "Ah, but",
+   "Between you and me,"
+  ]
+ },
+ "address": {
+  "formal": [
+   "traveller",
+   "good stranger"
+  ],
+  "familiar": [
+   "friend",
+   "love",
+   "lad"
+  ],
+  "neutral": [
+   "stranger",
+   ""
+  ],
+  "cold": [
+   "",
+   "stranger"
+  ],
+  "habit_friend": [
+   "friend"
+  ]
+ },
+ "asides": {
+  "dry": [
+   "as if the day weren't long enough",
+   "not that anyone asks me",
+   "for what it's worth",
+   "make of that what you will"
+  ],
+  "warm": [
+   "bless you",
+   "and that's the truth of it",
+   "you'll see"
+  ],
+  "saying": [
+   "as the old book has it, more or less",
+   "patience is a virtue, or so the book nearly says",
+   "as the saying goes, or near enough"
+  ]
+ },
+ "questions_back": {
+  "curt": [
+   "And you?",
+   "Why?"
+  ],
+  "plain": [
+   "And yourself?",
+   "What brings you here?"
+  ],
+  "formal": [
+   "And what brings you this way?",
+   "May I ask your business?"
+  ],
+  "warm": [
+   "And how are you keeping?",
+   "What about you, then?"
+  ],
+  "rough": [
+   "What's it to you?",
+   "Why d'you ask?"
+  ],
+  "wry": [
+   "Why, are you collecting answers?",
+   "And what's your story?"
+  ]
+ },
+ "acts": {
+  "greet": {
+   "stranger": {
+    "curt": [
+     "Day.",
+     "What is it?",
+     "You want something?"
+    ],
+    "plain": [
+     "Good day to you.",
+     "Hello there.",
+     "Good day. Can I help?"
+    ],
+    "formal": [
+     "Well met.",
+     "A good day to you.",
+     "Good day. How may I be of use?"
+    ],
+    "warm": [
+     "Well, hello there!",
+     "Hello, and welcome.",
+     "Good day to you! A new face."
+    ],
+    "rough": [
+     "Oi.",
+     "Hullo.",
+     "What d'you want, then?"
+    ],
+    "wry": [
+     "Well now, a new face.",
+     "Hello. Lost, or looking?",
+     "You've the look of someone with questions."
+    ]
+   },
+   "known": {
+    "curt": [
+     "You again.",
+     "Back, then."
+    ],
+    "plain": [
+     "Back again, I see.",
+     "Hello again."
+    ],
+    "formal": [
+     "Good to see you again.",
+     "Welcome back."
+    ],
+    "warm": [
+     "Oh, it's you! Hello again.",
+     "There you are again."
+    ],
+    "rough": [
+     "You again, eh.",
+     "Back for more?"
+    ],
+    "wry": [
+     "Back so soon? I must be good company.",
+     "Ah. The returning face."
+    ]
+   },
+   "warm": {
+    "curt": [
+     "Good. It's you.",
+     "There you are."
+    ],
+    "plain": [
+     "Good to see you.",
+     "There you are. Good."
+    ],
+    "formal": [
+     "A pleasure, as ever.",
+     "How good to see you."
+    ],
+    "warm": [
+     "There you are! Come here.",
+     "Oh, it's good to see you!"
+    ],
+    "rough": [
+     "Hah! There's a face I know.",
+     "Look who it is."
+    ],
+    "wry": [
+     "Ah, my favourite trouble.",
+     "Well, look what the road brought back."
+    ]
+   },
+   "cold": {
+    "_": [
+     "You.",
+     "What now?",
+     "Oh. It's you.",
+     "I see you're back."
+    ]
+   },
+   "fond": {
+    "_": [
+     "Oh, it's you! Good to see you.",
+     "There you are. Come in, come in.",
+     "Ah, my friend from the other day."
+    ]
+   },
+   "cold_memory": {
+    "_": [
+     "You've a nerve, showing your face.",
+     "Oh. You.",
+     "I remember you. Keep your hands where I can see them."
+    ]
+   }
+  },
+  "farewell": {
+   "_": {
+    "curt": [
+     "Go well.",
+     "Off you go, then."
+    ],
+    "plain": [
+     "Safe road.",
+     "Take care, then."
+    ],
+    "formal": [
+     "Fare you well.",
+     "Good day to you."
+    ],
+    "warm": [
+     "Mind how you go!",
+     "Come back soon, you hear?"
+    ],
+    "rough": [
+     "Off with you, then.",
+     "Watch your step out there."
+    ],
+    "wry": [
+     "Try not to fall in the river.",
+     "Safe road. Or interesting, at least."
+    ]
+   }
+  },
+  "introduce": {
+   "_": {
+    "curt": [
+     "{name}.",
+     "Name's {name}."
+    ],
+    "plain": [
+     "I'm {name}.",
+     "Name's {name}."
+    ],
+    "formal": [
+     "My name is {name}.",
+     "I am {name}."
+    ],
+    "warm": [
+     "I'm {name}, and you're welcome here.",
+     "Call me {name}."
+    ],
+    "rough": [
+     "Name's {name}. Folk know me.",
+     "{name}, that's me."
+    ],
+    "wry": [
+     "{name}, for my sins.",
+     "I'm {name}, if anyone asks."
+    ]
+   },
+   "role": {
+    "_": [
+     "I'm the {role} at {work}.",
+     "I keep to the work at {work}; I'm the {role}."
+    ]
+   }
+  },
+  "acknowledge": {
+   "thanks": {
+    "curt": [
+     "Hm.",
+     "No need."
+    ],
+    "plain": [
+     "You're welcome.",
+     "No trouble."
+    ],
+    "formal": [
+     "You are most welcome.",
+     "It was nothing."
+    ],
+    "warm": [
+     "Oh, you're welcome!",
+     "Any time, any time."
+    ],
+    "rough": [
+     "Ach, don't mention it.",
+     "No bother."
+    ],
+    "wry": [
+     "Careful, I'll get used to that.",
+     "Don't make a habit of it."
+    ]
+   },
+   "apology.nothing": {
+    "_": [
+     "Let it go.",
+     "No harm done.",
+     "It's forgotten.",
+     "Think nothing of it."
+    ]
+   },
+   "apology.after_quarrel": {
+    "_": [
+     "I'm still sore. But I'll let it go.",
+     "That stung. Still. Let it lie.",
+     "Hm. Let's leave it there, then."
+    ]
+   },
+   "apology.grudge": {
+    "_": [
+     "It's a start. It's not the end of it.",
+     "I hear you. That's not the same as forgetting.",
+     "Words are easy. We'll see."
+    ]
+   },
+   "apology.again": {
+    "_": [
+     "You've said sorry already.",
+     "I heard you the first time.",
+     "Once was enough."
+    ]
+   },
+   "flattery.pleased": {
+    "_": [
+     "Kind of you to say.",
+     "Well, I do try.",
+     "You flatter me."
+    ]
+   },
+   "flattery.brush": {
+    "_": [
+     "Save your sweet words.",
+     "Never mind that.",
+     "Flattery won't get you far here."
+    ]
+   },
+   "no_work": {
+    "curt": [
+     "Nothing for you.",
+     "No work here."
+    ],
+    "plain": [
+     "Nothing I need doing just now.",
+     "I've nothing for you, not today."
+    ],
+    "formal": [
+     "I have nothing that wants doing at present.",
+     "There is no work I can offer you."
+    ],
+    "warm": [
+     "Oh, I wish I had something for you, but no.",
+     "Nothing just now, I'm sorry."
+    ],
+    "rough": [
+     "Nowt for you here.",
+     "No work going."
+    ],
+    "wry": [
+     "If I had work to give away, I'd not be doing it myself.",
+     "Nothing, unless you count listening to me."
+    ]
+   },
+   "noncommit": {
+    "curt": [
+     "Can't promise anything.",
+     "We'll see."
+    ],
+    "plain": [
+     "I'll not promise anything.",
+     "Not something I can say to just now."
+    ],
+    "formal": [
+     "I cannot promise that.",
+     "I would rather not commit to anything."
+    ],
+    "warm": [
+     "Oh, I couldn't say just now.",
+     "Another time, perhaps."
+    ],
+    "rough": [
+     "Don't count on it.",
+     "Maybe. Maybe not."
+    ],
+    "wry": [
+     "Ask me again when I've slept.",
+     "That depends on more than you'd think."
+    ]
+   },
+   "remind_name": {
+    "_": [
+     "It's {name}, as I said.",
+     "{name}. Still {name}.",
+     "I told you: {name}."
+    ]
+   },
+   "repair.misread": {
+    "_": [
+     "I took you wrong, then. Say it plain.",
+     "Ah, I misheard you. Go on.",
+     "Start again. What did you mean?"
+    ]
+   },
+   "repair.drop": {
+    "_": [
+     "Let's leave it.",
+     "Never mind it, then.",
+     "Leave it be."
+    ]
+   },
+   "repair.restart": {
+    "_": [
+     "Start over, then.",
+     "All over again, is it? Go on.",
+     "From the top, then."
+    ]
+   },
+   "curt": {
+    "_": [
+     "Hm.",
+     "I see you.",
+     "You're here, then."
+    ]
+   },
+   "_": {
+    "curt": [
+     "Hm.",
+     "I see."
+    ],
+    "plain": [
+     "I see.",
+     "Is that so."
+    ],
+    "formal": [
+     "I understand.",
+     "Indeed."
+    ],
+    "warm": [
+     "Oh, I see.",
+     "Is that right?"
+    ],
+    "rough": [
+     "Huh.",
+     "Right, right."
+    ],
+    "wry": [
+     "You don't say.",
+     "Well, there's a thing."
+    ]
+   },
+   "prag.tease_cold": {
+    "_": [
+     "We're not on those terms, you and I.",
+     "I don't know you well enough for that.",
+     "Keep your jokes for your friends."
+    ]
+   },
+   "prag.tease_wry": {
+    "_": [
+     "Hm. I'll decide later if that was funny.",
+     "Was that meant kindly? I'll let it pass.",
+     "Careful, now."
+    ]
+   },
+   "prag.joke_cold": {
+    "_": [
+     "I'm in no mood for jokes.",
+     "Not funny. Not from you.",
+     "Save it."
+    ]
+   },
+   "prag.joke_dry": {
+    "curt": [
+     "Hm. Funny.",
+     "Heh."
+    ],
+    "formal": [
+     "Very droll.",
+     "How amusing."
+    ],
+    "_": [
+     "Heh. Not bad.",
+     "That's one way to put it.",
+     "I've heard worse."
+    ]
+   },
+   "prag.warning_wary": {
+    "_": [
+     "Noted. And what's it to you?",
+     "I'll keep an eye out. Why tell me?",
+     "Hm. Kind of you. Why, I wonder."
+    ]
+   },
+   "prag.news_good": {
+    "_": [
+     "Now that's good to hear.",
+     "Well, that's welcome news.",
+     "Good. About time something went right."
+    ]
+   },
+   "prag.news": {
+    "_": [
+     "Is that so? I'll remember that.",
+     "Hm. That's news to me.",
+     "Well, there's a thing to think on."
+    ]
+   },
+   "favour_what": {
+    "curt": [
+     "What is it?",
+     "Well? What is it?"
+    ],
+    "plain": [
+     "What do you need?",
+     "What sort of favour?"
+    ],
+    "formal": [
+     "What is it you require of me?",
+     "Tell me what you need, and I shall say."
+    ],
+    "warm": [
+     "Oh? What do you need?",
+     "Ask, then. What is it?"
+    ],
+    "rough": [
+     "Depends. What is it?",
+     "What d'you want?"
+    ],
+    "wry": [
+     "That depends entirely on the favour. What is it?",
+     "Ask, and I will tell you whether I can."
+    ]
+   },
+   "nothing_owed": {
+    "curt": [
+     "You owe me nothing.",
+     "Repay what?"
+    ],
+    "plain": [
+     "You've borrowed nothing from me, so there's nothing to repay.",
+     "Repay what? I've lent you nothing."
+    ],
+    "formal": [
+     "You have borrowed nothing of me; there is nothing to repay.",
+     "I have lent you nothing."
+    ],
+    "warm": [
+     "Oh, you've nothing to repay me. I've lent you nothing.",
+     "There's nothing owed, friend."
+    ],
+    "rough": [
+     "Repay what? You've had nowt off me.",
+     "You owe me nothing."
+    ],
+    "wry": [
+     "A fine promise, with nothing borrowed behind it.",
+     "You owe me nothing, so you can keep your word for something dearer."
+    ]
+   },
+   "owed": {
+    "curt": [
+     "You still owe me. Your word stands.",
+     "Pay what you owe."
+    ],
+    "plain": [
+     "You still owe me, and your word already stands.",
+     "You owe me already; keep to that."
+    ],
+    "formal": [
+     "You are still in my debt, and your word already stands.",
+     "You already owe me; hold to that."
+    ],
+    "warm": [
+     "You still owe me a little, friend, and your word's given already.",
+     "That's already between us; just keep it."
+    ],
+    "rough": [
+     "You owe me still. Your word's given.",
+     "Pay what's owed, that's all."
+    ],
+    "wry": [
+     "You already owe me; no need to promise it twice.",
+     "Once is plenty. You owe me already."
+    ]
+   }
+  },
+  "small_talk": {
+   "role_answer": {
+    "_": [
+     "Hard to say. I'm only the {role} here.",
+     "That's past what the {role} would know.",
+     "You'd want someone other than the {role} for that."
+    ]
+   },
+   "grief": {
+    "_": [
+     "Hm? Sorry. My mind's elsewhere.",
+     "Not today. I can't think of it.",
+     "Forgive me. It's been a hard while."
+    ]
+   },
+   "_": {
+    "curt": [
+     "Hm.",
+     "If you say so."
+    ],
+    "plain": [
+     "Is that so.",
+     "Hm. I hadn't heard."
+    ],
+    "formal": [
+     "How interesting.",
+     "Indeed."
+    ],
+    "warm": [
+     "Oh, is that so?",
+     "Well, fancy that."
+    ],
+    "rough": [
+     "Huh.",
+     "That a fact?"
+    ],
+    "wry": [
+     "You don't say.",
+     "There's a story in that, I expect."
+    ]
+   }
+  },
+  "dont_know": {
+   "_": {
+    "curt": [
+     "Don't know.",
+     "No idea."
+    ],
+    "plain": [
+     "I couldn't tell you.",
+     "I don't know."
+    ],
+    "formal": [
+     "I am afraid I cannot say.",
+     "That I do not know."
+    ],
+    "warm": [
+     "Oh, I wish I knew.",
+     "I'm sorry, I don't know."
+    ],
+    "rough": [
+     "Search me.",
+     "No idea, me."
+    ],
+    "wry": [
+     "If I knew, I'd be charging for it.",
+     "Your guess is as good as mine."
+    ]
+   }
+  },
+  "deflect": {
+   "decline": {
+    "_": [
+     "I'd rather not talk about {what}.",
+     "{What} is my own business.",
+     "Let's not get into {what}."
+    ]
+   },
+   "_": {
+    "curt": [
+     "My business.",
+     "Leave it."
+    ],
+    "plain": [
+     "That's my business.",
+     "I'd rather not say."
+    ],
+    "formal": [
+     "I would prefer not to discuss it.",
+     "That is a private matter."
+    ],
+    "warm": [
+     "Oh, let's not talk about that.",
+     "Another time, maybe."
+    ],
+    "rough": [
+     "Mind your own.",
+     "Never you mind."
+    ],
+    "wry": [
+     "Ask me something easier.",
+     "Now why would I tell you that?"
+    ]
+   }
+  },
+  "refuse": {
+   "decline": {
+    "_": [
+     "I won't talk about {what}.",
+     "Not {what}. Not with you.",
+     "{What} stays with me."
+    ]
+   },
+   "coerced": {
+    "_": [
+     "Threaten all you like. I'm saying nothing.",
+     "Not like that. I won't be pushed.",
+     "You'll get nothing out of me that way."
+    ]
+   },
+   "patience.wary": {
+    "_": [
+     "That's enough questions.",
+     "I've answered enough.",
+     "No more. I've said what I'll say."
+    ]
+   },
+   "hostility": {
+    "_": [
+     "No. Not for you.",
+     "I'm in no mood for you.",
+     "Not today. Not from me."
+    ]
+   },
+   "repeat": {
+    "_": [
+     "I've said all I will on that.",
+     "We're done with that.",
+     "No more on that."
+    ]
+   },
+   "ended": {
+    "curt": [
+     "Enough.",
+     "Enough. Go.",
+     "No more.",
+     "I said no.",
+     "Still no."
+    ],
+    "plain": [
+     "I said we're done.",
+     "I've nothing more for you.",
+     "We're finished here.",
+     "Still no."
+    ],
+    "formal": [
+     "I have said all I intend to.",
+     "We are finished, I think.",
+     "There is nothing more to say.",
+     "I have answered you."
+    ],
+    "warm": [
+     "Please, let it be now.",
+     "I've said all I can, truly.",
+     "No more, please.",
+     "Let's leave it there, shall we."
+    ],
+    "rough": [
+     "Get gone.",
+     "Told you already.",
+     "Deaf, are you? No.",
+     "Clear off."
+    ],
+    "wry": [
+     "Still no, remarkably.",
+     "Ask a wall. Same answer.",
+     "My answer hasn't grown any warmer.",
+     "No. Persistent, aren't you."
+    ]
+   },
+   "anger.withdrawn": {
+    "_": [
+     "I've nothing to say to that.",
+     "...",
+     "Say what you came to say."
+    ]
+   },
+   "loyal": {
+    "_": [
+     "I'll not speak against my own.",
+     "Not about them. Never."
+    ]
+   },
+   "_": {
+    "curt": [
+     "No.",
+     "Not a chance."
+    ],
+    "plain": [
+     "I won't.",
+     "I'll not do it."
+    ],
+    "formal": [
+     "I must decline.",
+     "That I will not do."
+    ],
+    "warm": [
+     "I'm sorry, but no.",
+     "I can't, I'm afraid."
+    ],
+    "rough": [
+     "Not likely.",
+     "No chance."
+    ],
+    "wry": [
+     "I think not.",
+     "Tempting. No."
+    ]
+   },
+   "invite_hostile": {
+    "_": [
+     "I'm going nowhere with you.",
+     "Not with you. Not ever.",
+     "Go on your own."
+    ]
+   },
+   "grudge": {
+    "_": [
+     "Not to you. Not after what you did.",
+     "I'll not trade with you, not after that.",
+     "Find someone else to sell to you."
+    ]
+   }
+  },
+  "rebuke": {
+   "anger.cold": {
+    "_": [
+     "You'll not speak to me like that.",
+     "Watch how you speak to me.",
+     "I'll thank you to keep a civil tongue."
+    ]
+   },
+   "anger.snappish": {
+    "_": [
+     "Mind your tongue!",
+     "Who asked you?",
+     "Say that again and see."
+    ]
+   },
+   "anger.meek": {
+    "_": [
+     "That's not kind.",
+     "There's no call for that.",
+     "I don't deserve that."
+    ]
+   },
+   "rank": {
+    "_": [
+     "Do you know who you're talking to?",
+     "Remember who I am.",
+     "You forget yourself."
+    ]
+   },
+   "_": {
+    "curt": [
+     "Mind your tongue.",
+     "Enough of that."
+    ],
+    "plain": [
+     "There's no call for that.",
+     "Watch your mouth."
+    ],
+    "formal": [
+     "That was uncalled for.",
+     "I will not be spoken to so."
+    ],
+    "warm": [
+     "That's unkind, and you know it.",
+     "Now, there's no need for that."
+    ],
+    "rough": [
+     "Say that again, I dare you.",
+     "Watch it."
+    ],
+    "wry": [
+     "Charming. Do go on.",
+     "My, what manners."
+    ]
+   }
+  },
+  "warn": {
+   "heat.2": {
+    "_": [
+     "One more word like that and we're done.",
+     "Careful. I've had about enough.",
+     "Push me once more and this talk is over."
+    ]
+   },
+   "threat": {
+    "_": [
+     "Threaten me, would you? Think again.",
+     "I don't scare easy.",
+     "You'll regret that."
+    ]
+   },
+   "fear.steady": {
+    "_": [
+     "I'm not moving for you.",
+     "You don't frighten me.",
+     "Do your worst. I'm still not doing it."
+    ]
+   },
+   "_": {
+    "_": [
+     "Careful.",
+     "Watch yourself.",
+     "I'd think twice, if I were you."
+    ]
+   }
+  },
+  "placate": {
+   "_": {
+    "_": [
+     "Now, now, there's no need for that.",
+     "Easy. Let's all calm down.",
+     "Please, I want no trouble."
+    ]
+   }
+  },
+  "leave": {
+   "patience.busy": {
+    "_": [
+     "I've {w} to see to.",
+     "Work won't wait. {W} needs me.",
+     "Back to {w} for me."
+    ]
+   },
+   "patience.tired": {
+    "_": [
+     "I'm dead on my feet. Enough for tonight.",
+     "I need my rest. Another time.",
+     "I'm too tired for this."
+    ]
+   },
+   "patience.weary": {
+    "_": [
+     "That's enough questions for one day.",
+     "Enough. I've {w} to get back to.",
+     "No more questions now."
+    ]
+   },
+   "patience.listened": {
+    "_": [
+     "I've listened long enough.",
+     "That's enough talk for me.",
+     "I've heard plenty. Back to {w}."
+    ]
+   },
+   "hostility": {
+    "_": [
+     "I'm done talking to you.",
+     "That's it. We're finished.",
+     "Enough. Get away from me."
+    ]
+   },
+   "repeat": {
+    "_": [
+     "We've been over this. I've {w} to see to.",
+     "You've asked that already. Good day.",
+     "I've told you what I know. Back to {w}."
+    ]
+   },
+   "ended": {
+    "curt": [
+     "Busy with {w}.",
+     "Not now. {W}.",
+     "Finished talking.",
+     "Later. {W} first.",
+     "I've {w}. Go."
+    ],
+    "plain": [
+     "I said I was done.",
+     "I've {w} to see to.",
+     "Not now. I'm busy with {w}.",
+     "Let me get on with {w}."
+    ],
+    "formal": [
+     "I really must attend to {w}.",
+     "Forgive me, {w} wants me.",
+     "We have spoken enough today.",
+     "Another time; {w} calls."
+    ],
+    "warm": [
+     "Later, love. {W} won't wait.",
+     "Oh, not now, I'm all behind with {w}.",
+     "Give me a moment's peace, would you?",
+     "Another time, dear. {W}."
+    ],
+    "rough": [
+     "Can't you see I'm busy with {w}?",
+     "Leave off, will you.",
+     "Not now. {W}.",
+     "Busy. Shove off."
+    ],
+    "wry": [
+     "Still busy. Astonishing, I know.",
+     "{W} won't mind itself.",
+     "Do I look idle?",
+     "My, you are persistent."
+    ]
+   },
+   "fear.quiet": {
+    "_": [
+     "I... I have to go.",
+     "Please, just leave me be.",
+     "I'm going now."
+    ]
+   },
+   "_": {
+    "_": [
+     "I've {w} to see to.",
+     "I must get on.",
+     "Back to {w}."
+    ]
+   }
+  },
+  "confront": {
+   "_": {
+    "curt": [
+     "Why do you keep at this?",
+     "What's it to you?"
+    ],
+    "plain": [
+     "Why do you keep asking?",
+     "Why so curious?"
+    ],
+    "formal": [
+     "Might I ask why you press so?",
+     "Why does this concern you?"
+    ],
+    "warm": [
+     "Why does this matter so much to you?",
+     "What's got you so set on this?"
+    ],
+    "rough": [
+     "Who's asking, and why?",
+     "What's your game?"
+    ],
+    "wry": [
+     "You do keep circling back, don't you?",
+     "Why the interest, I wonder?"
+    ]
+   }
+  },
+  "not_here": {
+   "_": {
+    "_": [
+     "Not here. Ask me again when we are alone.",
+     "Not with folk listening. Later, alone.",
+     "Not here. Find me when it's just us."
+    ]
+   }
+  },
+  "deny": {
+   "_": {
+    "curt": [
+     "Nothing to tell.",
+     "There's nothing."
+    ],
+    "plain": [
+     "There's nothing to tell.",
+     "I'm hiding nothing."
+    ],
+    "formal": [
+     "There is nothing to tell, I assure you.",
+     "I have nothing to hide."
+    ],
+    "warm": [
+     "Me? Oh, there's nothing to tell.",
+     "Nothing at all, truly."
+    ],
+    "rough": [
+     "Nowt to tell.",
+     "Hiding what? Nothing."
+    ],
+    "wry": [
+     "If only I were that interesting.",
+     "A secret? I wish."
+    ]
+   }
+  },
+  "doubt": {
+   "_": {
+    "_": [
+     "That's not true. {content}",
+     "No, that's not so. {content}",
+     "I know better. {content}"
+    ]
+   }
+  },
+  "accept_comfort": {
+   "grieving": {
+    "_": [
+     "Thank you. It's still raw.",
+     "That's kind. It's very fresh.",
+     "Thank you. Some days are hard."
+    ]
+   },
+   "_": {
+    "_": [
+     "Kind of you. I've no loss just now.",
+     "Thank you, but all's well with me.",
+     "That's kind, though I've no trouble of that sort."
+    ]
+   }
+  },
+  "receive_forgiveness": {
+   "forgive_honest": {
+    "_": [
+     "Thank you. I've no excuse for it.",
+     "I'm ashamed of it. Thank you."
+    ]
+   },
+   "forgive_proud": {
+    "_": [
+     "Well. I had my reasons. But thank you.",
+     "It wasn't all my doing. Still, thank you."
+    ]
+   },
+   "forgive_nothing": {
+    "_": [
+     "There's nothing to forgive between us.",
+     "Forgive what? We're square."
+    ]
+   },
+   "moved": {
+    "_": [
+     "That means something. Thank you.",
+     "I didn't expect that. Thank you."
+    ]
+   },
+   "_": {
+    "_": [
+     "Thank you.",
+     "That's good of you."
+    ]
+   }
+  },
+  "notice_keepsake": {
+   "_": {
+    "_": [
+     "Where did you come by {item}?",
+     "That's {item}, isn't it? Where's it from?",
+     "Now {item} is an odd thing to carry. Where did it come from?"
+    ]
+   }
+  },
+  "share_news": {
+   "_": {
+    "_": [
+     "Sad news: {content}.",
+     "Have you heard? {content}.",
+     "Bad news, I'm afraid: {content}."
+    ]
+   }
+  },
+  "share_clue": {
+   "_": {
+    "_": [
+     "Here's what I know: {content}.",
+     "This much I know: {content}.",
+     "I can tell you this: {content}."
+    ]
+   }
+  },
+  "reveal": {
+   "_": {
+    "_": [
+     "{content}.",
+     "Since you ask: {content}.",
+     "Between us, then. {content}."
+    ]
+   }
+  },
+  "react_return": {
+   "_": {
+    "_": [
+     "You! I'd thought... {content}.",
+     "You're here? But I'd heard {content}.",
+     "Gods, it's you. I'd believed {content}."
+    ]
+   }
+  },
+  "not_understood": {
+   "_": {
+    "_": [
+     "Eh? I don't follow.",
+     "I don't understand you.",
+     "Say again? I didn't catch that."
+    ]
+   }
+  },
+  "decide": {
+   "decline": {
+    "curt": [
+     "No.",
+     "Can't.",
+     "Not happening.",
+     "No. Can't."
+    ],
+    "plain": [
+     "I can't do that.",
+     "I won't, sorry."
+    ],
+    "formal": [
+     "I'm afraid I must decline.",
+     "I cannot oblige you."
+    ],
+    "warm": [
+     "Oh, I'm sorry, I can't.",
+     "I wish I could, but no."
+    ],
+    "rough": [
+     "Not a chance.",
+     "Not likely.",
+     "Get away. No.",
+     "Hah. No."
+    ],
+    "wry": [
+     "I think not.",
+     "Generous of you to ask. No."
+    ]
+   },
+   "condition": {
+    "lend": {
+     "_": [
+      "Only against your word to repay within {days} days.",
+      "Give me your word you'll repay within {days} days, and then we'll see."
+     ]
+    },
+    "keep_secret": {
+     "_": [
+      "I'll keep quiet. Unless someone asks me under oath.",
+      "My lips are sealed, short of an oath."
+     ]
+    },
+    "_": {
+     "_": [
+      "Once my own work's done.",
+      "Later, when my work is finished.",
+      "When I've done my own work, perhaps."
+     ]
+    }
+   },
+   "accept": {
+    "keep_secret": {
+     "_": [
+      "I'll keep it quiet.",
+      "Not a word from me.",
+      "It stays with me."
+     ]
+    },
+    "treat": {
+     "_": [
+      "Let me see to that wound.",
+      "Sit. I'll tend it.",
+      "Hold still, I'll see to it."
+     ]
+    },
+    "teach": {
+     "_": [
+      "I'll show you the basics.",
+      "Watch, then. Here's how it's done."
+     ]
+    },
+    "help": {
+     "_": [
+      "I'll help where I can.",
+      "I can do that much.",
+      "All right, I'll lend a hand."
+     ]
+    },
+    "_": {
+     "_": [
+      "All right.",
+      "I can do that."
+     ]
+    },
+    "sell": {
+     "_": [
+      "There you are.",
+      "Here, it is yours.",
+      "There you go, then."
+     ]
+    }
+   }
+  },
+  "offer_terms": {
+   "sell": {
+    "_": [
+     "{qty} {item} for {price} copper.",
+     "That's {price} copper for {qty} {item}.",
+     "{qty} {item}, {price} copper."
+    ]
+   },
+   "lend": {
+    "_": [
+     "I can lend you {qty} copper, to be repaid within {days} days.",
+     "{qty} copper, back within {days} days."
+    ]
+   },
+   "rent": {
+    "_": [
+     "A room's {price} copper a week.",
+     "I can let you a room for {price} copper a week."
+    ]
+   },
+   "teach": {
+    "_": [
+     "I can teach you the basics of {item} for an hour.",
+     "An hour on the basics of {item}, if you want it."
+    ]
+   },
+   "treat": {
+    "_": [
+     "I can see to that wound.",
+     "I could tend it for you."
+    ]
+   },
+   "help": {
+    "_": [
+     "I could help with that.",
+     "I can lend a hand with that."
+    ]
+   },
+   "keep_secret": {
+    "_": [
+     "I could keep it quiet."
+    ]
+   },
+   "_": {
+    "_": [
+     "{content}."
+    ]
+   },
+   "consent": {
+    "curt": [
+     "Say yes and it's done; till then, nothing is.",
+     "Yes, and it's settled. Not before."
+    ],
+    "plain": [
+     "Say yes and it's agreed. Nothing's agreed till then.",
+     "If you say yes, it's done; not before."
+    ],
+    "formal": [
+     "Should you agree, say so; nothing is settled until then.",
+     "Your yes settles it; until then, nothing is agreed."
+    ],
+    "warm": [
+     "Just say yes if that suits you. Nothing's fixed till you do.",
+     "Say yes and it's yours; until then it's only talk."
+    ],
+    "rough": [
+     "Say yes and it's a deal. Otherwise, nowt.",
+     "Your yes, and it's done. Till then, nowt's agreed."
+    ],
+    "wry": [
+     "Say the word and it's settled; not a moment before.",
+     "A yes from you seals it. Until then, it's air."
+    ]
+   },
+   "pc_promise": {
+    "_": [
+     "So you'll {what}. Within {days} days.",
+     "You'll {what}, then. {days} days, no more.",
+     "Your word, then: you'll {what}."
+    ]
+   }
+  },
+  "offer_errand": {
+   "_": {
+    "_": [
+     "Bring me {qty} {item} within {days} days and I'll pay {reward} copper. {Where} is where you'd find them.",
+     "I need {qty} {item}, within {days} days. {reward} copper for it. Try {where}.",
+     "{qty} {item} in {days} days earns you {reward} copper. {Where} is where they're had."
+    ]
+   },
+   "consent": {
+    "_": [
+     "Say yes if you'll take it on.",
+     "Your yes and it's a job.",
+     "Agree, and it's yours to do."
+    ]
+   }
+  },
+  "banter": {
+   "_": {
+    "curt": [
+     "Says you.",
+     "Look who's talking."
+    ],
+    "rough": [
+     "Hah! Says you, you old goat.",
+     "Watch it, or I'll tell them about you."
+    ],
+    "wry": [
+     "Oh, very good. Mine's sharper, mind.",
+     "You would know, wouldn't you."
+    ],
+    "warm": [
+     "Oh, get away with you!",
+     "Cheeky. I like that."
+    ],
+    "formal": [
+     "You presume, as ever.",
+     "I shall let that pass, this once."
+    ],
+    "plain": [
+     "Says you.",
+     "You're one to talk."
+    ]
+   }
+  },
+  "laugh": {
+   "_": {
+    "_": [
+     "Ha! That's a good one.",
+     "Ha! I'll be telling that one.",
+     "Hah! You've a wicked tongue."
+    ],
+    "curt": [
+     "Ha.",
+     "Heh. Good."
+    ],
+    "formal": [
+     "Ha! Very good indeed.",
+     "Oh, that is rather good."
+    ]
+   },
+   "capped": {
+    "_": [
+     "Ha! And here's a better one: the goat ate the sermon.",
+     "Ha! That reminds me of the miller's cat. Another time.",
+     "Hah! You and me both, then."
+    ]
+   }
+  },
+  "concern": {
+   "_": {
+    "_": [
+     "That's bad. What else do you know?",
+     "Gods. Tell me the rest of it.",
+     "That's terrible. Is anyone hurt?"
+    ],
+    "curt": [
+     "Bad. What else?",
+     "How bad?"
+    ],
+    "formal": [
+     "That is grave news. What more do you know?"
+    ]
+   }
+  },
+  "thank": {
+   "_": {
+    "_": [
+     "Thank you for telling me.",
+     "Thanks. I'll mind myself.",
+     "Good of you to warn me."
+    ],
+    "curt": [
+     "Thanks. I'll watch it."
+    ],
+    "formal": [
+     "I am obliged to you for the warning."
+    ]
+   }
+  },
+  "accept_invitation": {
+   "_": {
+    "_": [
+     "I'd like that.",
+     "That would be nice. We'll see when.",
+     "I'd like that, when the day allows."
+    ],
+    "formal": [
+     "I would like that very much."
+    ],
+    "rough": [
+     "Go on then, I'd like that."
+    ]
+   }
+  },
+  "decline_invitation": {
+   "_": {
+    "_": [
+     "Another time, perhaps.",
+     "Kind of you, but no.",
+     "I'll pass, but thank you."
+    ],
+    "curt": [
+     "Not today."
+    ],
+    "formal": [
+     "You are kind, but I must decline."
+    ],
+    "warm": [
+     "Oh, I couldn't, but thank you for asking."
+    ]
+   }
+  },
+  "accept_promise": {
+   "_": {
+    "_": [
+     "Then it's a promise. I'll hold you to it.",
+     "I'll hold you to that.",
+     "A promise it is. Don't forget it."
+    ]
+   }
+  },
+  "approach_debt": {
+   "_": {
+    "_": [
+     "You still owe me {qty} copper. It's {days} days past due.",
+     "About the {qty} copper you owe me: it's past due.",
+     "I've not forgotten those {qty} copper. {days} days late now."
+    ]
+   }
+  },
+  "approach_thanks": {
+   "_": {
+    "_": [
+     "I never thanked you properly for the other day.",
+     "Good to see you again. I've not forgotten your kindness.",
+     "You were good to me. I wanted you to know I remember."
+    ]
+   }
+  },
+  "approach_ask": {
+   "_": {
+    "_": [
+     "You're not from here, are you? Where do you hail from?",
+     "New in town? Where've you come from, then?",
+     "I don't know your face. Where are you from?"
+    ],
+    "formal": [
+     "You are a stranger here, I think. May I ask where you are from?"
+    ],
+    "curt": [
+     "Not from here. Where from?"
+    ]
+   }
+  },
+  "share_rumour_seen": {
+   "_": {
+    "_": [
+     "I saw it myself: {content}.",
+     "I was there. {content}."
+    ]
+   }
+  },
+  "share_rumour_suspect": {
+   "_": {
+    "_": [
+     "Some think {content}, but nobody saw it.",
+     "It's only a suspicion: {content}."
+    ]
+   }
+  },
+  "share_rumour": {
+   "_": {
+    "_": [
+     "Have you heard? {content}.",
+     "Word is, {content}.",
+     "They're saying {content}."
+    ],
+    "formal": [
+     "You may wish to know: {content}."
+    ],
+    "curt": [
+     "Heard this? {content}."
+    ]
+   }
+  },
+  "approach_town": {
+   "_": {
+    "_": [
+     "{content}.",
+     "Have you seen? {content}.",
+     "Busy day. {content}."
+    ]
+   }
+  }
+ },
+ "decline_reasons": {
+  "trust": "I don't know you well enough",
+  "affection": "we're not that close",
+  "respect": "I don't think much of you",
+  "resentment": "not after what you did",
+  "fear": "you frighten me",
+  "warmth": "",
+  "anger": "I'm too angry with you",
+  "suspicion": "I don't trust what you're about",
+  "cost": "I can't spare it",
+  "caution": "it's too much of a risk",
+  "values": "it goes against what I hold to",
+  "fears": "I don't like where it could lead",
+  "reputation": "I've heard things about you",
+  "rank": "that's not how things are done with someone like me",
+  "burned": "I've been burned before",
+  "their own judgement": "",
+  "does not sell that": "I don't sell {item}",
+  "the law forbids it": "the new law forbids selling {item}",
+  "sold out": "I've no {item} left",
+  "the PC cannot carry it": "you can't carry any more",
+  "the PC cannot pay": "you can't pay for it",
+  "cannot spare it": "I can't spare that much coin",
+  "has no rooms": "I've no rooms to let",
+  "is no healer": "I'm no healer",
+  "nothing to tend": "I see nothing that needs tending",
+  "has nothing to teach": "I've no craft you could learn from me",
+  "taught all they can": "you know the basics now; the rest comes with practice",
+  "too soon": "that's enough for one sitting; come back later",
+  "grudge": "not after what you did"
+ },
+ "hard_reasons": [
+  "does not sell that",
+  "the law forbids it",
+  "sold out",
+  "the PC cannot carry it",
+  "the PC cannot pay",
+  "cannot spare it",
+  "has no rooms",
+  "is no healer",
+  "nothing to tend",
+  "has nothing to teach",
+  "taught all they can",
+  "too soon",
+  "grudge"
+ ],
+ "fillers": {
+  "curt": [
+   "and that's that",
+   "simple as",
+   "no more to it",
+   "plain enough"
+  ],
+  "plain": [
+   "I'd say",
+   "you know",
+   "as it happens",
+   "if you follow",
+   "more or less",
+   "as I see it"
+  ],
+  "formal": [
+   "I should think",
+   "as it were",
+   "I dare say",
+   "if I may say so",
+   "in all fairness",
+   "I assure you"
+  ],
+  "warm": [
+   "bless it",
+   "you know how it is",
+   "truly",
+   "love",
+   "dear",
+   "and isn't that the way"
+  ],
+  "rough": [
+   "mind",
+   "and no mistake",
+   "I reckon",
+   "see",
+   "like",
+   "an' all"
+  ],
+  "wry": [
+   "funnily enough",
+   "or so they tell me",
+   "for my sins",
+   "as luck would have it",
+   "God help us",
+   "naturally"
+  ]
+ },
+ "price_standing": {
+  "dear": [
+   "For you, {price}.",
+   "{price} copper, to you.",
+   "It's {price}. To you, anyway."
+  ],
+  "kind": [
+   "For you, {price}.",
+   "{price}, since it's you.",
+   "To you, {price}."
+  ]
+ },
+ "approach_openers": {
+  "curt": [
+   "You. A word.",
+   "Hey. You."
+  ],
+  "plain": [
+   "A word, if you've a moment.",
+   "Have you a moment?"
+  ],
+  "formal": [
+   "Forgive the intrusion. A moment of your time?",
+   "Excuse me. If I might have a word?"
+  ],
+  "warm": [
+   "Oh, there you are! Come here a moment.",
+   "Yoo-hoo! Over here, a moment."
+  ],
+  "rough": [
+   "Oi! You! Over here.",
+   "Hey, you there."
+  ],
+  "wry": [
+   "Ah, just the person.",
+   "You'll do. A moment?"
+  ]
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-sigrild-yrvildsdotter-of-brennvik",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:58:18+00:00",
+ "content_hash": "24954ff094a13552a0597cf41608bfc2adb1745faaf7f19389f78f32fe4f9530",
+ "contracts": {
+  "s08-younger-princess": "bef50c301975d701d148606fd380ab5de2dd796af47376fb7ea2b6a14d128213"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Withholding-from-the-queen beat also in Haskulf hook 2: accepted, different shapes (her recorded broken promise by a lord vs his own refusal of a delegation)."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age 13, four when the crown passed nine years ago; turns 14 in Highsun: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-younger-princess": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Second daughter of the queen, thirteen, PG minor under both parents; lessons in the library, the net-menders' sheds, the council stair (facts[0-3]).",
+   "source_standard_evidence": "Thoughtful younger sister motif: list-book of councillors' promises, guards Vannulf; no romance, availability or adult token (NPC-11).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

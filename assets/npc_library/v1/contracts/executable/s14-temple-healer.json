@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s14-temple-healer",
+   "source_digest": "f00f70826c489ca0163feb02184cb7ca5fdab952ccbe66d6be097c711a2a7759",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:19:39+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate_women_apparent_22_45",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        45
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Temple Healer: 8 people, source line 43; specific standard binds the occupation as described; draft carries qty, 8 motifs and source digest.",
+    "demographics_and_maturity": "Section 14 context: all templates adults incl. apprentices, candidates and novices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '22\u201365' is a plain range: compiled as hard bracket apparent_age between 22/65 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): src_compassionate_women_apparent_22_45 >= 6 [gender in female/woman; apparent_age 22\u201345] token reviewed_compassionate.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; half_elf; dwarf; beastkin; halfling': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "8 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 8 <= qty 8).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Temple Healer', unit people, no pair relationship types. Source: \"Target at least 6/8 compassionate adult women apparent 22\u201345 where feasible. Clinical or canonical healing competence, triage, actual supplies and patient dignity. No automatic cure or resurrection.\" Needs canonical faith or tradition, institution/vocation, doctrine, duties and limits; claims vs verified divine power kept separate.",
+    "naming_visuals_and_safety": "Section 14: modest functional vestments, no sexualized religious clothing; appearance preferences are not proof of virtue or availability; no real-world extremist propaganda or coercive practice; no invented gods or miracles. Role-specific: No automatic cure or resurrection.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"Target at least 6/8 compassionate adult women apparent 22\u201345 where feasible.\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "note: the apparent 22\u201345 band is qualified 'where feasible' and is left as guidance, not a predicate."
+    },
+    {
+     "severity": "note",
+     "text": "note: the 22\u201345 band, qualified 'where feasible' in the source, is now a hard predicate on the 6 compassionate women; stronger than the earlier guidance-only reading and feasible inside the 22\u201365 bracket; accepted."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "a883a07fd05bc29304366440549c927236548842ddb9af511b7f824101c9c41b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

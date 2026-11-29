@@ -1,0 +1,64 @@
+{
+ "character_id": "npc-kaiska-of-the-saltcliff-flight",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:02:34+00:00",
+ "content_hash": "bda9e6bbd4aee2cb55e4a6bbe2bf63062deb4af376598f99a2ea3a34edc16b41",
+ "contracts": {
+  "s20-tavern-waiter-waitress": "80c6310beb7021e1e197e2c850355271d5de71204be9d466a7d068d1823592da"
+ },
+ "findings": [
+  {
+   "id": "hook-duration",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook says she stays on the roof 'for hours'; fact 1 says 'an hour or more'. Align wording."
+  },
+  {
+   "id": "birdwatching",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Watching birds from a roof repeats Hroan's dawn birds (same author)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s20-tavern-waiter-waitress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Waits at the Weir House in Tollerby five nights in seven; order slate; packed harvest-fair taproom.",
+   "source_standard_evidence": "Shy professional waitress (motif 2); attractive supports the presentation quota; not_seeking, no implied attraction.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

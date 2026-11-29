@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-moth",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:54:00+00:00",
+ "content_hash": "1db565f8b84619d89dd65a0a5e332e18ecc8afaca462b1c21c85cc349a0795e2",
+ "contracts": {
+  "s43-academy-mascot": "86ecba345ea1b9b3268734a24b476d6357a6dd41b9ee4c2abe3aa214805402a4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close to approved npc-lantern (barn owl hen, 34 cm, heart-shaped disc, keeps a grain store clear of mice). Accepted: the species and job are inherent to the academy-owl motif, while bond (the night porter), threat (the bursar's poisoned bait) and history differ (-2 originality, -1 appearance)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "hooks[1] (who may scratch her head) carries little at stake (-1 hooks)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-academy-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The academy barn owl in the bell tower for four years, hunting the grain loft over the kitchen (facts[0]); nature block with behaviour, routine and bond.",
+   "source_standard_evidence": "kind:owl from packs.json (animal, library-only, never deployable); academy owl motif; PG, no romance, availability, attractiveness or orientation.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-teshan-graylatch",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:51:11+00:00",
+ "content_hash": "0422c3faa930b5a3b2ec8fdf9f55e4d4c29632eb42f8f0e56ce7140ec7eef858",
+ "contracts": {
+  "s03-scout": "7984b5043040b154ae8c32bcff379b0bc37b02aeedc5e9faa983fcd38f214c39"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "absent-father",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Father who left when the child was ten also in Velisse; accepted as ordinary circumstance, not a hook."
+  },
+  {
+   "id": "name",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Reserved name kept; the near-identical side name Teshal in Vashri was renamed Hethrel, so no one-letter neighbour remains. Resolved."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in mud-brown cloak, hood back."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-scout": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Scout for hire out of Kestermouth for eight years; exact written reports; failed the guides' oral last year.",
+   "source_standard_evidence": "Motif 2 'cat beastkin quiet observer'; mixed_men.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

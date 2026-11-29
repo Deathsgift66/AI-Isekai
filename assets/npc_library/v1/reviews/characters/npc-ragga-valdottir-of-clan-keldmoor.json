@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-ragga-valdottir-of-clan-keldmoor",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:25:55+00:00",
+ "content_hash": "67d03094e325f475e0e72459d349ad492d1d0db1e9d1f7018bea519e4edf4365",
+ "contracts": {
+  "s37-dwarven-clan-elder": "46130e6c2f5e04383016f47dfb5f49fea614c2f5cae661d47b74191608040e33",
+  "s33-elderly-married-couple": "345b849bf97b51885415b542e136d6679b9ecdfa98df502d43beda511d93e3ae"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature scene (writing the Askrund entry) is an established defining moment; slot 05 head-and-shoulders at the slanted desk holds the open volumes in frame."
+  },
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: v05 framing now 'half figure, seated at the desk, both hands, the keys and both ledgers in frame'. Ages agree (234; married at 74, 160 years; ledger-keeper at 144, 90 years). Possession bronze rule, agate hobby, wild-garlic food unique."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-dwarven-clan-elder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keldmoor ledger-keeper ninety years and elder of the Skarnhald bench thirty-one (facts[0]); carries or calls entries at the Midwinter Feast reading (facts[2]).",
+   "source_standard_evidence": "Motif 'grudge-ledger keeper': writes the Askrund wrong against her husband's clan (facts[1]) and finds Keldmoor's own scraped entry (facts[3]); woman, counts toward balanced_women.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s33-elderly-married-couple": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married to npc-rugnar-rokkison-of-clan-stonevein 160 years, reciprocal spouse links, household hh-keldmoor-house; married/unavailable; apparent 68.",
+   "source_standard_evidence": "Motif 'independent elderly partners with shared traditions': separate clans and work, nightly supper she sets, pegstones, Thaw Day gate walk (facts[4]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

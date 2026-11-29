@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-nolsa-brightrow",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:49:43+00:00",
+ "content_hash": "51b6b77b30d8ec75b7690b74676e06435f2126e060189d93a63824a1dae90930",
+ "contracts": {
+  "s22-general-store-assistant": "d6012bbcc16b284ea08faa531fddc0bf69e9ca921b97d72ebfa2bd8df50b5121"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Text fix verified (public_face 'young woman'); 'cat-kindred girl' in biography is past framing at seventeen. Timeline 17+5=22 agrees. Hooks backed; second hook thin."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. 'shop girls' fixed to 'shopwomen' and public_face 'young woman'; 'cat-kindred girl' in biography is past framing at seventeen; wardrobe custom about girls is a general custom."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-general-store-assistant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Counter assistant at Prout's general store five years: weighing, serving, stock counts (facts[0], skills).",
+   "source_standard_evidence": "Cat beastkin woman apparent 22 (src_women, src_women_apparent_20_32); beastkin customer assistant motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

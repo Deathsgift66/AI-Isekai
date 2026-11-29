@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-lantern",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:07:09+00:00",
+ "content_hash": "b155d05d8a1987e1cc981d669c9ba2bcb33780e49603ef950166008c3fcdca0b",
+ "contracts": {
+  "s43-inn-mascot": "7eaaea5942ba1cffd745f697ec2590fcbe2d2c582ca13af59df30b25c1276680"
+ },
+ "findings": [
+  {
+   "id": "library-only-kind",
+   "severity": "warning",
+   "resolved": true,
+   "note": "kind:owl is a packs.json kind: library content, never deployable (NPC-13). Informational: library-only packs.json kind, never deployable (NPC-13); no action needed."
+  },
+  {
+   "id": "fact-grammar",
+   "severity": "warning",
+   "resolved": true,
+   "note": "history.facts[0] reads 'keeps clear of mice the grain store that sells oats...'; reword at the next revision (technical 4). Fixed: fact 1 now reads cleanly."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-inn-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The Painted Axle coaching inn's courtyard barn owl, keeping the grain store clear of mice; fed by the cook from the scullery sill; ignores the innkeeper who claims her.",
+   "source_standard_evidence": "kind:owl (animal, library-only, PG); ordinary wild barn owl, no speech, training or magic; courtyard bird motif; nature block covers behaviour, routine, bond, territory and communication.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

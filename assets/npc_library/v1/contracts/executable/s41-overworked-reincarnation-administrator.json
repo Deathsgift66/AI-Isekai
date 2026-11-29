@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-overworked-reincarnation-administrator",
+   "source_digest": "c2adf836d7d061b65ddbe43a6b53610120948582e0dc03490650c24edbecbdce",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:17:49+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Overworked Reincarnation Administrator: 8 people. Source: 'Actual office; no automatic deity status; comedy through workload'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '22\u201365' is a plain range, now a hard bracket appearance.apparent_age between 22/65 (NPC-18/19), with the gte 20 adult floor. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species mapping 'supported reincarnation administrator' is favoured guidance, not a hard rule; actual canonical species/kindred required. Requires reincarnation carried as role requires (placement.requires must include them); gated library content, not deployable until the mechanic exists (NPC-12/13).",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 8) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

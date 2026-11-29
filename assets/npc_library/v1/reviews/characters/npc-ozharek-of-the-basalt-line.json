@@ -1,0 +1,72 @@
+{
+ "character_id": "npc-ozharek-of-the-basalt-line",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:49:57+00:00",
+ "content_hash": "5f06ff464f3f4693b0a23637d18f06c126dfc16df687054b4ed1b7ae8d74abd7",
+ "contracts": {
+  "s03-shield-warrior-shielder": "145f5df605cfb3db57270b6e55349890246abc424b9d0958a98a3c77053b6bfc",
+  "s05-adventurer-trying-to-retire": "f4804897f400cd6bc136c20fddea414b05dd994c4c9e14202cb3d3c4e9bb4f10"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: facts[2] states the Basalt Line custom that only the one sworn to may release the oath, backing hook 2."
+  },
+  {
+   "id": "b3-4-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Device repetition resolved: Ulvik's hook was reshaped (six-guard condition and forbidden notebook), so Ozharek keeps the festival-deadline shop."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in plate coat and helm 'from the road', shield on his back."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-shield-warrior-shielder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank shield-bearer of the Tessering guild for twenty-two years, in four parties. (facts[0])",
+   "source_standard_evidence": "Motif 'drakekin disciplined shield bearer'; Shield technique and protection are primary. Include different shield sizes, armor and responsibilities; distinguish shielder from supernatural or party-role tank.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s05-adventurer-trying-to-retire": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank shield-bearer of the Tessering guild for twenty-two years, in four parties. (facts[0])",
+   "source_standard_evidence": "Motif 'aspiring shopkeeper'; Retirement goal and unresolved obligations",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s31-criminal-family-member",
+   "source_digest": "76fe2edaf3b9683b657336ee36647bf07c7134cb827ddddc178b33a725f37bd1",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:14+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      80
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s31-criminal-family-member (Criminal Family Member): 8 people, 8 motifs, requires none; standard opens 'Adults only, actual reciprocal kinship'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual reciprocal kinship) is checked per character.",
+    "demographics_and_maturity": "Apparent-age column '20\u201380' compiled as hard bracket apparent_age between 20/80 for every holder (NPC-18/19); matches the column. Adult floor apparent_age gte 20 kept. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; halfling; dwarf; beastkin; half_elf; orc' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1, 1, 1, 1], sum 8 of 8); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational people-unit role. Row 'Adults only, actual reciprocal kinship' now compiles Contract.people_relationship: allowed reciprocal kin pairs (parent/child, sibling, spouse, partner, grandparent/grandchild, aunt_uncle/niece_nephew, cousin, in_law, guardian/ward), same_role false (the kin is the criminal in another role), adult_counterpart true. Matches the row; enforced in validate, verify_unit_rows and close_linked. No guilt by association, automatic loyalty or romantic availability. [RF] people_relationship: reciprocal link of any kin type, same_role False, adult_counterpart False.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: no guilt by association, automatic loyalty, exploitation or romantic availability.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "b26168b485db0221fc6623a4432d01c8566443e833e4b18439277f7ac00566b6",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-thorvi-eldsen",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:52:14+00:00",
+ "content_hash": "1f04d653e51c1ddc92e9d3534804aed7871a5b3c550ee4af111fe39f0a2a1845",
+ "contracts": {
+  "s45-village-games-organizer": "2b37af79a68c4e1c53d4464417833dd8e2757479587609c1fe889cfa844e121e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: daughter renamed Sigrunn Thorvisdotter."
+  },
+  {
+   "id": "b3-4-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted: second northern fjord-valley origin in batch 3, farmland not herring."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 red sash constraint removed; accessories match the primary."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-village-games-organizer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Games-warden of Hvitdal for twenty-two years, running the plough match, the heaviest-turnip table and the shearing race at the hold's Harvest Home. (facts[0])",
+   "source_standard_evidence": "Motif 'agricultural contest organizer'; Two per motif; age-appropriate supervised games for minors, no adult contest assignments to children. Existing prerequisites: none.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

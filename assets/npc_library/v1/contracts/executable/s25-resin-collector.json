@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s25-resin-collector",
+   "source_digest": "5f5476224f67fbc88937a4f27db5f67fb37887f5048684d54efa720889c9441c",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:17:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 33: 5 people 'Resin Collector'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201370' is a plain range, now compiled as hard bracket apparent_age between [22, 70] for every holder; it is narrower than the floor, which is kept and does not replace it. Neither the row nor the category's proposed demographic targets set a gender, attractiveness or other numeric count for this role; none invented.",
+    "canonical_species_and_world_features": "Favoured species (wood_elf; human; halfling; beastkin; high_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [1, 1, 1, 1, 1] (sum 5 of 5); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 25 resource gathering: actual rights, deposits/ecology, season, equipment, hazards and buyers; extraction vs processing/trade/combat; engine owns discoveries and yields. Row specifics: Five distinct traditions, actual tree species, season, rights and buyers; no unsupported supernatural resin effects.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: no unsupported supernatural resin effects.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "be3ab0447a994bb63d4f643ae4dc21f400b8ff979947cb105aed302ce1079698",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

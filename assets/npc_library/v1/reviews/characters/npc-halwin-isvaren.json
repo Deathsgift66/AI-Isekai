@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-halwin-isvaren",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:47:57+00:00",
+ "content_hash": "947d7d0fc5c6ff0528187444a30ccf9602e1565e8684cb0d045a9c624d25956a",
+ "contracts": {
+  "s10-royal-census-officer": "4cb986ea6a6d5d5f9cb86c3c54712baba0452817226dc748a26f2306997cd097"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Shy-official-who-sees-lies is close to the brief; well particularised (-1 originality)."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Reputation 'census boy' fixed to 'census clerk'; no other present juvenile term."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s10-royal-census-officer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Enumerator of the crown's Hearth Roll for the Chandry and Gimlet wards for a year (facts[0]); the twelve-and-thirty-one count (facts[1]).",
+   "source_standard_evidence": "Half-elf man 29, apparent 27 (bracket 25-60); half-elf multilingual enumerator motif; records are incomplete observations (hollow circles, facts[3]; the blank line, facts[2]). Single, open, attractive, shy_flustered, not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

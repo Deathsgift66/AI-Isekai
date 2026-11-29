@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-alys-northam",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:37:39+00:00",
+ "content_hash": "d69677d319569cdb114d3776c13437d816aa6c4879cc87b5da9d778e7389cf0b",
+ "contracts": {
+  "s13-town-guard": "ff3af675aa12f09a06dcd6eab2ac08a6523e04d460dc796aac3c86b3ef89fc89"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Witnessed sergeant's bribe and the six-month review are both in facts[1-2]. Differs from Tolman Oakhurst in device."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-town-guard": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Recruit of the Kettlebridge watch for six months, forty-two articles by number (facts[0]).",
+   "source_standard_evidence": "Earnest adult recruit motif; adult apparent 26; described in adult terms.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

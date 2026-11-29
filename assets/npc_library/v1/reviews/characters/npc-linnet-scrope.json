@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-linnet-scrope",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:57:43+00:00",
+ "content_hash": "6216d59368f7ca7ee6e9d75d21dca4e7176a81b3347f68bee5853d792e3493f9",
+ "contracts": {
+  "s22-potion-shop-owner": "289d86fc6e5b7c8bb532c40c793b0a91ca99bb1280d60b2f71a46b07d2039f4b"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s22-potion-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Scrope's on Glasswright Lane: willow-bark tincture, horehound syrup, chamomile-hop draughts, cordials and waters; stronger stock bought sealed and labelled from the Company; inspection due.",
+   "source_standard_evidence": "Beautiful young female proprietor (motif 0); very_attractive supports attractive presentation; retail distinct from alchemy; open, cautious_guarded.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

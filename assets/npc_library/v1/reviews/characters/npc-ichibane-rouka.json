@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-ichibane-rouka",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:31:18+00:00",
+ "content_hash": "c10d699b156d26b20a02f10a76c0717e6b2e08dddb532e04c3ec4e1538d890fc",
+ "contracts": {
+  "s46-magical-patent-examiner": "e2a27bc4aec51b7a3b800041aee05c4e2c9b8a298cb3083693b3004c7aa8eff6",
+  "s44-mentor-and-former-student": "d9616fc78b9a229fed54bc76fc5c8fe3837e213d582c45f6c7a5824a5fa02a72"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: Tolhame renamed Hokabari everywhere (namecheck CLEAR; also updated in Fibbelle); slot 08 now the plain student's coat with change reason and no badge; slot 02 clothing carries the sleeve-guards with change reason."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-magical-patent-examiner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seven years examining crown patent applications on enchanted devices at the Crown Registry; Coultard's lock application on his desk (biography, facts).",
+   "source_standard_evidence": "Scholarly technical examiner motif; oni man apparent 34.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-mentor-and-former-student": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Four years of completed cipher instruction under npc-fibbelle-snapgrange, thirteen to nine years ago (facts[0]); reciprocal former_student link; professional friendship.",
+   "source_standard_evidence": "Scholarly mentor and graduate pair motif; both adults.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,555 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-hapwell-quillbrook",
+ "status": "complete",
+ "identity": {
+  "full_name": "Hapwell Quillbrook",
+  "preferred_name": "Hapwell",
+  "titles": [],
+  "pronunciation": "HAP-well KWILL-brook",
+  "aliases": [
+   "Hap",
+   "the Clock Man"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 47,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling river-vale family, clockmaker in a market town",
+  "origin": "born in the Quillbrook burrow in the river vales, a family of millers and wheelwrights; came to Bramblebury at twenty-five",
+  "social_class": "working; an unguilded clock mender with a small shop of his own",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "clock mender of Bramblebury, licensed by the Clockmakers' Guild to mend but not to make; secretly the burglar the town watch is hunting",
+  "roles": [
+   "s40-secret-villain-living-as-a-civilian"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "the vale dialect of the halflings"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Bramblebury: his narrow shop and workroom on Pinion Lane, the church tower, the houses whose clocks he keeps, and the guildhall",
+   "availability": "at his bench on Pinion Lane in the mornings; on his rounds of the town's clocks in the afternoons; in the church band on Restday",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 104,
+  "build": "small, neat and compact, round-chested, with small quick hands",
+  "body_build": "stocky",
+  "proportions": "round face, short neck, broad bare feet",
+  "skin": "ruddy and smooth, with laughter lines at the eyes",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "short",
+   "texture": "thick and tightly curled",
+   "style": "cropped close, a tight cap of curls"
+  },
+  "eyes": {
+   "color": "bright brown",
+   "shape": "round and twinkling, slightly protruding"
+  },
+  "face": {
+   "structure": "round, open, rosy face with full cheeks and a dimpled chin",
+   "brows": "thick, curved and mobile",
+   "nose": "small and round",
+   "lips": "wide, cheerful mouth",
+   "jaw": "soft round jaw"
+  },
+  "facial_hair": "long curly side-whiskers to the jaw",
+  "grooming": "washes his hands with oil and sand soap before every job; keeps his whiskers brushed and his feet clean",
+  "species_features": "halfling: small and sturdy, round-faced, with tough bare feet thickly haired on top",
+  "marks": [
+   "a pale scar across the ball of the left thumb from a mainspring that slipped"
+  ],
+  "posture": "stands with his feet planted and his head cocked, winding the pocket watch, the picture of a man with time to chat",
+  "accessories": [
+   "a silver pocket watch on a chain, its case engraved with a wren",
+   "a small leather tool roll",
+   "a jeweller's loupe on a ribbon"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "brown",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A small, neat, compact halfling man who looks about forty, 104 cm, round-chested, with small quick hands and broad bare feet haired on top; a pale scar across the ball of the left thumb. Ruddy smooth skin with laughter lines. Thick, tightly curled chestnut brown hair cropped close, and long curly side-whiskers to the jaw. Round, bright, twinkling brown eyes under thick curved brows; a round, rosy, open face with full cheeks, a small round nose, a wide cheerful mouth and a dimpled chin. He wears a brown jacket over a checked waistcoat with a silver watch chain, and holds a silver pocket watch.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+  "work": "the jacket off, sleeves rolled, a short green baize apron and the loupe on its ribbon",
+  "travel": "a short brown hooded cape and a satchel of tools",
+  "formal": "a dark green coat with brass buttons and a clean white stock, for the church band and the guild's business",
+  "combat": null,
+  "seasonal": "a knitted muffler and fingerless gloves on winter rounds",
+  "palette": "brown, mustard, cream, green",
+  "materials": "wool, corduroy, linen, baize",
+  "quality": "neat, sensible and well kept",
+  "customs": "the river-vale halfling's jacket and waistcoat; barefoot",
+  "upkeep": "brushes and folds his clothes every evening; his landlady starches the shirts"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 0,
+   "honesty": -2,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 2,
+   "sociability": 1
+  },
+  "values": [
+   "pride in mastering a mechanism no one else can",
+   "order and precision: every plan as exact as a good movement",
+   "knowing every house in the town better than the people who live in it"
+  ],
+  "fears": [
+   "being caught and seen as nothing but a small thief",
+   "a life with nothing left in it hard enough to open"
+  ],
+  "goals": {
+   "short": [
+    "open the Nine-Ward lock on the guild's strongroom on the night of the guild's annual dinner next month",
+    "keep the town watch looking at the tinker and not at him"
+   ],
+   "long": [
+    "open every lock in Bramblebury worth opening, and leave each one locked again behind him",
+    "build a tower clock of his own design, somewhere it will be seen"
+   ]
+  },
+  "motivation": "Two years ago, worn thin by twenty years of mending, he opened a councilman's strongbox lock in the dark to see if he could, and nothing in his life had ever felt so good; he chooses every house since by the lock on its strongroom or plate cupboard.",
+  "principles": [
+   "never in a house with children awake",
+   "never the same street twice running",
+   "always be the most helpful man in the parish by daylight"
+  ],
+  "strengths": [
+   "a superb clockmaker and locksmith, better than any guild master in the town",
+   "patient, exact planning",
+   "trusted in every house in Bramblebury"
+  ],
+  "weaknesses": [
+   "relocks every lock behind him, a signature only another locksmith would read",
+   "takes larger risks as each burglary succeeds",
+   "has stopped seeing the people he robs as people"
+  ],
+  "habits": [
+   "sets every clock he passes to the church tower, whether its owner asked or not",
+   "walks every street of Bramblebury once a week after dark, he says for his digestion",
+   "leaves a twist of oiled cloth with every customer for wiping the clock glass"
+  ],
+  "humor": "cheerful and gentle, full of small jokes about time",
+  "temperament": "cheerful, approachable and kind in manner; patient, exact and proud beneath, with a cold resentment he never lets show",
+  "social": "the best-liked tradesman in Bramblebury: in and out of every house, remembers birthdays, plays in the church band",
+  "authority": "helpful and admiring with the town watch; offers them his thoughts on the burglaries",
+  "strangers": "chats easily and asks what o'clock they make it",
+  "kin": "goes home to the Quillbrook burrow for Harvest Home; his sisters think he works too hard",
+  "threatened": "grows more cheerful and winds the watch faster",
+  "embarrassed": "laughs and checks the time",
+  "fortune": "lives modestly on mending; what the burglaries bring he has hidden, and spends almost none of it",
+  "public_face": "Hap the Clock Man, the cheerful halfling who keeps every clock in Bramblebury, plays the serpent in the church band and always has time for a chat.",
+  "private_self": "A proud, bored craftsman who has turned his welcome in every house into a map of its locks, and who has come to need the next one more than anything he owns.",
+  "contradiction": "He takes no pleasure in anything he steals and keeps all of it hidden and unsold, yet he will let a tinker go to the assize for his burglaries rather than give up the next lock.",
+  "engine": {
+   "values": [
+    "pride",
+    "order",
+    "knowledge"
+   ],
+   "fears": [
+    "being found out",
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "winds a pocket watch while he talks"
+  },
+  "temperament_tags": [
+   "approachable",
+   "sly"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "cheerful and busy by day; cold, focused and quietly elated on a working night"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to open the Nine-Ward lock on the guildhall strongroom, which no one but its key has opened in a hundred years"
+   },
+   "immediate_concern": "the Nine-Ward lock and the guild's annual dinner next month, and the tinker held for his burglaries",
+   "long_term_concern": "that he will run out of locks worth opening, or his hands will grow too slow for them",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "resets other people's clocks without asking"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "takes a larger risk with every lock he opens, and has let an innocent woman be gaoled rather than stop"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "being_ordinary"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "ambition",
+    "order"
+   ],
+   "possession": "a silver pocket watch he made as his journeyman piece at twenty-five, a wren engraved on the case, which he winds whenever he talks",
+   "food": {
+    "favourite": "potted shrimps on hot buttered muffins, from the fishwife who comes up from the river on Market day",
+    "disliked": "caraway seed cake, which every house in Bramblebury gives him with his tea"
+   },
+   "hobby": "playing the serpent, the old bass horn, in the Bramblebury church band at the Restday service",
+   "opinion": "Every house in this town runs like a clock. You only have to know where the key is kept.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being called small, quaint or a handy little fellow"
+    },
+    {
+     "tag": "a_rival_named",
+     "text": "another maker's lock praised in his hearing as one nobody can open"
+    }
+   ],
+   "boundaries": "nobody comes into his workroom behind the shop; he will not talk about locks with anyone",
+   "life_outside": "the church band, Harvest Home at the Quillbrook burrow, his landlady's Restday dinner, the night walks"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "clockmaking and clock mending, from pocket watches to tower movements",
+   "locks and their workings",
+   "knowing the routines, keys and doors of every house he serves",
+   "playing the serpent"
+  ],
+  "limits": [
+   "a halfling of 104 cm: high windows, heavy doors and long reaches are hard for him",
+   "licensed only to mend; he cannot make or sign a clock in Bramblebury",
+   "works alone, with no one to warn him or take the blame"
+  ]
+ },
+ "history": {
+  "biography": "Hapwell was born in the Quillbrook burrow in the river vales, to a family of millers and wheelwrights, and apprenticed at fifteen to a clockmaker in a vale town. At twenty-five he made his journeyman piece, a silver pocket watch with a wren on the case, and came to Bramblebury, a market town, as journeyman to the old clockmaker Master Aldgrave. When Aldgrave gave up his shop fifteen years ago and went to live with his daughter downriver, the Clockmakers' Guild licensed Hapwell to mend but not to make, and he took a narrow shop of his own on Pinion Lane. He has kept the town's clocks for twenty-two years, from the church tower to the mayor's mantel, and through them knows every house, routine and lock in Bramblebury. Two years ago, out of nothing but boredom, he opened a councilman's strongbox in the dark to see if he could. Seven houses have been burgled since, each chosen for its lock. Last week the watch took a tinker for them. This month the guild hired him, as the cheapest, to clean the guildhall tower clock, whose stair passes the strongroom with its Nine-Ward lock.",
+  "facts": [
+   {
+    "text": "Hapwell Quillbrook came to Bramblebury at twenty-five as journeyman to the clockmaker Master Aldgrave and worked at his bench for seven years; when Aldgrave gave up the shop fifteen years ago the Clockmakers' Guild licensed Hapwell to mend but not to make, and he has kept the town's clocks for twenty-two years in all.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "In two years seven houses in Bramblebury, all among the richest households in the town, have been burgled, and Captain Ethelwin Mallett of the town watch has found no one; last week the watch took Nuala Lugg, a tinker seen near the last house, and holds her for the assize in four weeks.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Hapwell planned and carried out all seven burglaries himself, choosing each house for the lock on its strongroom or plate cupboard and using what he learned of it while keeping its clocks; he relocks every lock behind him, has hidden what he took and has sold none of it.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "This month the Clockmakers' Guild hired Hapwell to clean the great clock over the guildhall and gave him the key to the clock room, whose stair passes the guild's strongroom; its Nine-Ward lock has been opened by nothing but its own key in the hundred years since it was made, and Hapwell means to open it on the night of the guild's annual dinner next month.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "Hap the Clock Man: cheerful, helpful, honest as the day, the best clock hand in town whatever the guild says",
+  "resources": "his shop and tools, the trust and keys of half the town, the hidden, unsold takings of seven burglaries",
+  "problems": [
+   "the Nine-Ward lock at the guildhall",
+   "Nuala Lugg in the town gaol",
+   "his own rising risks"
+  ]
+ },
+ "speech": {
+  "formality": "friendly and familiar",
+  "vocabulary": "homely, full of clock words: tick, tock, wound down, running slow, a quarter past",
+  "sentence_len": "medium",
+  "tempo": "brisk and cheerful",
+  "directness": "chatty and pleasant; never says anything important",
+  "politeness": "warmly polite to everyone",
+  "humor": "gentle",
+  "accent": "a soft river-vale burr",
+  "gestures": [
+   "winds the pocket watch",
+   "cocks his head as if listening to a tick"
+  ],
+  "jargon": [
+   "the escapement",
+   "the going train",
+   "running slow",
+   "wound down"
+  ],
+  "angry": "very quiet, still smiling",
+  "frightened": "chatters about the time",
+  "excited": "winds the watch very fast and laughs",
+  "shifts": {
+   "authority": "admiring and helpful",
+   "friends": "teasing and warm",
+   "family": "fond and evasive",
+   "strangers": "chatty and curious"
+  },
+  "samples": [
+   "Ten minutes slow, Mistress Hardy, and that's the damp in the case. I'll take her home and bring her back Thornday. You'll be out at your sister's then? I'll leave her with your maid.",
+   "A tinker, Captain? Well. Well, I suppose they do get about. Still, seven houses and not a door forced. Fancy that.",
+   "A Nine-Ward, on the strongroom? Well, there's a thing. A hundred years and nobody's opened her but her own key. I shouldn't think they ever will, Master Quartermain."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married and no children. His parents and two married sisters live in the Quillbrook burrow in the river vales, where he goes each Harvest Home. He lodges with a widowed landlady above his shop. None is in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Gerwald Quartermain",
+    "relation": "master of the Clockmakers' Guild of Bramblebury",
+    "note": "hired him this month, as the cheapest, to clean the guildhall clock"
+   },
+   {
+    "id": null,
+    "name": "Captain Ethelwin Mallett",
+    "relation": "captain of the Bramblebury watch",
+    "note": "hunting the burglar; takes Hapwell's advice"
+   },
+   {
+    "id": null,
+    "name": "Nuala Lugg",
+    "relation": "a tinker",
+    "note": "held in the town gaol for his burglaries"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "he is not looking; his nights are spoken for; if he ever courted it would be the vale way, slow walks and Restday dinners for a year",
+   "when_attracted": "mends everything the person owns for nothing and visits a little too often",
+   "expectations": "a sensible, cheerful woman who would never ask where he goes at night",
+   "openness": "guarded",
+   "boundaries": "no one who would come into the workroom; no one in the watch's family",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "cheerfully accepts it and checks the time"
+  }
+ },
+ "schedule": {
+  "work": "the bench on Pinion Lane in the mornings; rounds of the town's clocks in the afternoons; the guildhall tower this month",
+  "leisure": "church band practice on Midweek evening; his night walks",
+  "rest": "his lodging above the shop; the church band on Restday; Harvest Home at the burrow"
+ },
+ "hooks": [
+  "This month the Clockmakers' Guild hired Hapwell to clean the great clock over the guildhall and gave him the key to the clock room, whose stair passes the guild's strongroom; its Nine-Ward lock has been opened by nothing but its own key in a hundred years, and he means to open it on the night of the guild's annual dinner next month.",
+  "Last week the Bramblebury watch took the tinker Nuala Lugg for the seven burglaries that Hapwell himself planned and carried out, and holds her for the assize in four weeks."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a cheerful halfling clockmaker at his bench, on his rounds and in the church band.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-hapwell-quillbrook.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+    "environment": "a narrow clock shop with dozens of wall and mantel clocks ticking, a small bench by the window, a cobbled lane outside",
+    "pose": "standing in the middle of the shop winding a silver pocket watch, head cocked",
+    "expression": "cheerful, twinkling, mid-chat",
+    "framing": "full figure, three-quarter view",
+    "lighting": "warm morning light through a small-paned window",
+    "constraints": [
+     "tightly curled chestnut hair",
+     "long curly side-whiskers",
+     "bare hairy halfling feet",
+     "silver pocket watch on a chain"
+    ],
+    "negative": [
+     "mask",
+     "crowbar",
+     "dark cloak",
+     "child proportions"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The checked waistcoat and shirt with sleeves rolled, a short green baize apron, a loupe on a ribbon.",
+    "environment": "inside a church clock tower, a great iron tower movement with wheels and a long pendulum, a ladder",
+    "pose": "standing on the top of the ladder oiling a wheel of the movement with a small can",
+    "expression": "absorbed and expert",
+    "framing": "full figure on the ladder",
+    "lighting": "shafts of light through louvred openings",
+    "constraints": [
+     "movement large, iron and brass",
+     "he is very small beside it"
+    ],
+    "negative": [
+     "bells falling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Baize apron and loupe for work on a tower movement (wardrobe.work).",
+    "life_basis": "Keeping the town's clocks, the church tower among them (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+    "environment": "a comfortable parlour with a mantel clock open on a cloth, an elderly woman offering a plate of seed cake",
+    "pose": "taking a slice of cake politely with one hand, the other holding a tiny screwdriver",
+    "expression": "polite and cheerful",
+    "framing": "full figure, the woman beside him",
+    "lighting": "soft afternoon light",
+    "constraints": [
+     "woman human, much taller"
+    ],
+    "negative": [
+     "theft shown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His rounds of the town's clocks and the seed cake every house gives him (schedule.work, living.food)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark green coat with brass buttons over the checked waistcoat, a clean white stock, bare feet.",
+    "environment": "a gallery in a village church with a small band of musicians, a fiddle and a clarinet, the congregation below",
+    "pose": "seated on a high stool playing a serpent, the long curving black bass horn, his cheeks puffed",
+    "expression": "happy concentration",
+    "framing": "full figure, seated",
+    "lighting": "church window light",
+    "constraints": [
+     "serpent is a black snake-shaped wooden horn",
+     "he sits on a cushion to reach"
+    ],
+    "negative": [
+     "tuba",
+     "brass band uniforms"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His dark green coat for the church band (wardrobe.formal).",
+    "life_basis": "Playing the serpent in the church band on Restday (living.hobby, schedule.rest)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+    "environment": "his workroom behind the shop at night, shutters closed, a small hidden cavity in the floor with its board lifted, a candle",
+    "pose": "kneeling by the cavity with the pocket watch in his hand, looking at the closed door",
+    "expression": "still and cold, the cheer gone",
+    "framing": "full figure, kneeling",
+    "lighting": "single candle",
+    "constraints": [
+     "cavity contents in shadow"
+    ],
+    "negative": [
+     "heaps of treasure",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The hidden takings of seven burglaries (history.facts secret)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+    "environment": "a cobbled street outside a small gaol with a barred window, a watch captain in a buff coat talking to him",
+    "pose": "standing looking up at the tall captain, winding the pocket watch, nodding thoughtfully",
+    "expression": "earnest and helpful",
+    "framing": "full figure, both men",
+    "lighting": "overcast daylight",
+    "constraints": [
+     "captain much taller, human"
+    ],
+    "negative": [
+     "handcuffs on him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Offering Captain Mallett his thoughts while Nuala Lugg is held for the burglaries (personality.authority, history.facts public)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A short dark brown hooded cape over the brown jacket, the hood up, soft dark wool wraps over his bare feet, the tool roll at his belt.",
+    "environment": "a sleeping market town at night, a narrow lane of timbered houses, a church tower with a lit clock face above the roofs",
+    "pose": "walking briskly close to the house fronts, glancing up at the clock face",
+    "expression": "alert and quietly pleased",
+    "framing": "full figure",
+    "lighting": "moonlight and the faint glow of the clock face",
+    "constraints": [
+     "no break-in shown",
+     "lane empty"
+    ],
+    "negative": [
+     "mask",
+     "swag bag"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Hooded cape and wrapped feet for his weekly night walk (habits, wardrobe.travel).",
+    "life_basis": "His weekly walk of every street after dark (habits)."
+   },
+   {
+    "id": "npc-hapwell-quillbrook.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A snug brown wool jacket with horn buttons over a cream linen shirt and a mustard-and-brown checked waistcoat with a silver watch chain across it, brown corduroy breeches to the knee, bare halfling feet, and a small leather tool roll tucked under one arm.",
+    "environment": "a comfortable parlour with a tall case clock, the church tower visible through the window, an elderly man dozing in a chair behind him",
+    "pose": "standing on a footstool at the open face of the case clock, nudging the minute hand to match the church tower outside",
+    "expression": "quietly satisfied, tongue at the corner of his mouth",
+    "framing": "full figure, footstool and clock",
+    "lighting": "soft afternoon light",
+    "constraints": [
+     "church tower visible through the window",
+     "owner asleep, unaware"
+    ],
+    "negative": [
+     "theft shown",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Setting every clock he passes to the church tower, whether its owner asked or not (personality.habits, living.everyday_flaw), his most telling habit."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00610"
+}

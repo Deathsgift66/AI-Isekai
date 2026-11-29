@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zorenka-zelvany",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:37:14+00:00",
+ "content_hash": "2b8e92e9a3e0653d369d54838022db2fe8ec7d6d24326e632e50687eb66f17fe",
+ "contracts": {
+  "s38-monster-human-trade-negotiator": "84eaca8a185736bc0b55ee77f5147285ca097676b0e6991de891a3f1b76a838b"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise pair with Gamrok of the Woolgates (0.14) shares only the role. 'next year' in hook 2 is in fact 2. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-monster-human-trade-negotiator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Interpreter for the Redwillows clan and three march towns for fourteen years, fee from each side; actual delegations and goods (wool, salt) in facts 0-3.",
+   "source_standard_evidence": "Adult east-march human woman apparent 36; east-march naming. Motif 'bilingual intermediary' (index 3).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

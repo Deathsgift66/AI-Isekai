@@ -1,0 +1,557 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-fizzet-ledgerby",
+ "status": "complete",
+ "identity": {
+  "full_name": "Fizzet Ledgerby",
+  "preferred_name": "Fizzet",
+  "titles": [
+   "Proctor of Examinations of the University of Isenbury"
+  ],
+  "pronunciation": "FIZZ-et LEJ-er-bee",
+  "aliases": [
+   "Proctor Ledgerby",
+   "Twice-Checked (a workshop nickname)",
+   "the Little Proctor"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 88,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome workshop town, examiner at a university",
+  "origin": "Copperwhistle, a tinker-town of the Karn foothills, in the Ledgerby balance workshop",
+  "social_class": "middling; a university officer on a proctor's salary with rooms in the examination yard",
+  "class_band": "middling",
+  "occupation": "proctor of the University of Isenbury's entrance and degree examinations",
+  "roles": [
+   "s07-examination-proctor"
+  ],
+  "engine_role": "scribe",
+  "faction": "the University of Isenbury",
+  "languages": [
+   "Common",
+   "Gnomish",
+   "the scholars' script"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the examination yard and its marking room, University of Isenbury",
+   "availability": "in the marking room from the morning bell; at the masters' tea urn in the afternoon; invigilating the halls in examination weeks",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "height_cm": 101,
+  "build": "small, wiry and neat, with narrow shoulders and a straight back",
+  "body_build": "slight",
+  "proportions": "long fingers for his size, a large head, small feet",
+  "skin": "pale olive, smooth, a little shiny on the nose; a callus on the side of the right forefinger from the marking pen",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "dark brown with one singed tuft of grey at the front",
+   "length": "short",
+   "texture": "thick and wiry, standing up wherever it is not combed down",
+   "style": "combed flat with water every morning and standing up again by noon"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "very large, round and bright behind small round spectacles"
+  },
+  "face": {
+   "structure": "round-browed with a narrow chin, like an upside-down pear",
+   "brows": "thick, dark and mobile at the inner ends only",
+   "nose": "long and thin with a pointed tip",
+   "lips": "small and precise",
+   "jaw": "narrow, a little receding"
+  },
+  "facial_hair": "clean-shaven, shaved with great care every morning",
+  "species_features": "gnome: small stature, large bright eyes, long fingers, lightly pointed ears",
+  "marks": [
+   "a pale singe-mark at the hairline where the grey tuft grows, from a workshop lamp at twelve",
+   "a callus on the right forefinger"
+  ],
+  "posture": "upright and still, hands folded on the desk, head tilting by small exact degrees",
+  "grooming": "meticulous; shirt fresh daily, spectacles polished at every bell",
+  "accessories": [
+   "small round steel spectacles",
+   "a brass proctor's badge on a chain",
+   "a pocket balance in a leather case",
+   "the examination chest keys"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A small, wiry, very neat gnome man of eighty-eight with the face of a man of about forty-five, 101 cm, straight-backed and narrow in the shoulder, long fingers and small feet. Thick wiry dark brown hair combed flat with water and starting to stand up, with one singed grey tuft at the front over a pale singe-mark. Very large, round, bright hazel eyes behind small round steel spectacles, thick dark brows; a round brow narrowing to a small chin, a long thin pointed nose, small precise lips and lightly pointed ears. Smooth pale olive skin, a callus on the right forefinger. He wears a dark grey proctor's gown with a square collar over a charcoal waistcoat, a brass badge on a chain and a ring of keys.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A neat charcoal waistcoat over a white shirt, a short brown wool coat with many small pockets, grey breeches, grey stockings and black buckled shoes; a pocket balance in its leather case at the belt.",
+  "work": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+  "travel": "a grey wool cloak cut down to his size by a human tailor, never quite right in the shoulders",
+  "formal": "a black silk gown with a narrow fur edging, lent by the university for degree days and returned the same evening",
+  "combat": null,
+  "seasonal": "in winter knitted grey mittens with separate forefingers so he can still hold a pen",
+  "palette": "grey, charcoal, white, brass",
+  "materials": "wool, linen, brass, a little silk on loan",
+  "quality": "plain and spotless; three identical waistcoats in rotation",
+  "customs": "keeps a Ledgerby workshop balance at his belt, as every workshop member does",
+  "upkeep": "brushes and folds his clothes each night in exactly the same order"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "a fair test under fair rules, the same for the rich candidate and the poor one",
+   "the truth of a paper, read exactly, which is a kind of knowledge",
+   "order in the examination halls, kept so quietly nobody notices it"
+  ],
+  "fears": [
+   "passing a cheat and failing an honest candidate in the same year",
+   "growing old in the marking room without anyone noticing he had been there"
+  ],
+  "goals": {
+   "short": [
+    "find out whether the seven matching papers mean a coaching ring or a coincidence",
+    "get his third revision of the scoring key through the examination board before the Lamp Vigil"
+   ],
+   "long": [
+    "a set of examination statutes no candidate can buy their way around",
+    "someone to talk to in the evenings who is not a paper"
+   ]
+  },
+  "motivation": "He grew up making balances that had to be true to a grain, and he has never seen why an examination should be held to a lower standard.",
+  "principles": [
+   "suspicion is not proof; a pattern is not a charge",
+   "the key is the same for everyone",
+   "candidates' papers and names are never discussed outside the marking room"
+  ],
+  "strengths": [
+   "reads mistakes the way other people read handwriting",
+   "absolutely incorruptible",
+   "a scoring key for every paper, and a reason for every mark",
+   "patient through any number of papers"
+  ],
+  "weaknesses": [
+   "slow to act on a suspicion because he wants it proved first",
+   "makes everyone around him feel watched",
+   "so reserved that his loneliness reads as disapproval"
+  ],
+  "habits": [
+   "numbers his points aloud: 'first... second...'",
+   "polishes his spectacles at every bell",
+   "lingers at the faculty tea table after the conversation has moved on without him"
+  ],
+  "humor": "precise and quiet; makes small exact jokes that take people a moment to notice",
+  "temperament": "disciplined, careful and reserved; kind in ways that require no conversation",
+  "social": "known to the masters as the proctor, to almost nobody as Fizzet; companionable silence with the old elf master at tea",
+  "authority": "respectful of the board and immovable on the rules",
+  "strangers": "polite, attentive and a little stiff",
+  "kin": "writes to the Ledgerby workshop at Copperwhistle each season and sends back any broken balance he finds in the city",
+  "threatened": "cites the statute, quietly, by number",
+  "embarrassed": "polishes his spectacles for a long time",
+  "fortune": "buys old balances to mend and a good pen",
+  "public_face": "The small, exact gnome proctor who can tell copied answers by the shape of their mistakes.",
+  "private_self": "A lonely man of eighty-eight who has spent thirty years in a city of humans being accurate, and has only lately noticed nobody calls him by his first name.",
+  "contradiction": "He holds that suspicion is not proof and must never be acted on, yet he has already moved the seven suspect candidates' papers to a separate chest and marked them twice.",
+  "engine": {
+   "values": [
+    "order",
+    "knowledge",
+    "mercy"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "numbers his points"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "quiet"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "calm and careful, with a quiet loneliness at the end of the day"
+   },
+   "ambition": {
+    "tag": "order",
+    "text": "examination statutes no candidate can buy their way around"
+   },
+   "immediate_concern": "seven entrance papers this autumn share the same mistakes, and three of those candidates sat their oral part through the fox-kindred interpreter Kessar Vandry",
+   "long_term_concern": "the examination board votes on his third revision of the scoring key before the Lamp Vigil, and the senior masters call it 'Ledgerby's cage'",
+   "everyday_flaw": {
+    "tag": "overcautious",
+    "text": "wants every suspicion proved twice before he will say it aloud"
+   },
+   "significant_flaw": {
+    "tag": "judgmental",
+    "text": "cannot stop marking people, even at the tea table"
+   },
+   "fear_tags": [
+    "solitude",
+    "failure"
+   ],
+   "value_tags": [
+    "fairness",
+    "honesty",
+    "order"
+   ],
+   "possession": "a pocket assay balance made in the Ledgerby workshop the year he was born, true to a quarter grain",
+   "food": {
+    "favourite": "salted almonds roasted with rosemary, counted out twenty at a time into a twist of paper",
+    "disliked": "the refectory's mixed pottage, because he cannot tell what is in it"
+   },
+   "hobby": "mending and regulating old balance scales found in city pawnshops, then giving them to market traders who cannot afford a true one",
+   "opinion": "A university that can be entered by those who can pay a coach will soon be run by them.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a candidate lying to his face about a paper"
+    },
+    {
+     "tag": "being_ignored",
+     "text": "a remark of his at tea passing without anyone hearing it"
+    }
+   ],
+   "boundaries": "no candidate's name or paper is discussed outside the marking room; nobody touches the examination chests but him",
+   "life_outside": "pawnshop balances on Market afternoons, afternoon tea at the masters' urn, letters home to the workshop, walks along the river to look at the boats"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "examination marking and scoring keys",
+   "detecting copied work by the pattern of its errors",
+   "examination procedure and statutes",
+   "balance-making and repair"
+  ],
+  "limits": [
+   "no magic, and no way to know for certain who cheated; only patterns and procedure",
+   "cannot fail or expel a candidate himself; he reports to the examination board",
+   "does not speak or read the fox-kindred ward-speech, so cannot check an interpreter"
+  ]
+ },
+ "history": {
+  "biography": "Fizzet grew up in the Ledgerby workshop at Copperwhistle in the Karn foothills, where every member, apprentices included, takes the workshop's name, and where balances are made true to a quarter grain or melted down. At fifty-eight he came to Isenbury to mend the university's assay balances and stayed when the examination board, noticing he could not leave a wrong figure alone, asked him to check its marking. He has been proctor of examinations for twenty-two years. He has rewritten the scoring key twice to close loopholes, and has a third revision before the board, which the senior masters call Ledgerby's cage. This autumn seven entrance papers share the same mistakes in the same places, and three of those candidates sat their oral part through the fox-kindred interpreter Kessar Vandry. He has moved the seven papers to a separate chest. He has also, lately, started lingering at the faculty tea table after the conversation has moved on.",
+  "facts": [
+   {
+    "text": "Proctor of examinations at the University of Isenbury for twenty-two years; came to the city thirty years ago to mend the university's balances.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has rewritten the examination scoring key twice to close loopholes; a third revision goes before the examination board before the Lamp Vigil.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Seven entrance papers this autumn share the same mistakes, and three of those seven candidates sat their oral part through the interpreter Kessar Vandry; Fizzet suspects a coaching ring.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Has moved the seven suspect papers to a separate chest and marked each one twice.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the proctor nobody has ever bribed, and nobody has ever invited to supper",
+  "resources": "a proctor's salary, rooms in the examination yard, the keys to the examination chests, a shelf of mended balances",
+  "problems": [
+   "seven papers and a suspicion",
+   "the board vote",
+   "an empty evening every evening"
+  ]
+ },
+ "speech": {
+  "formality": "formal and correct",
+  "vocabulary": "exact, procedural, full of statute numbers and measures",
+  "sentence_len": "medium",
+  "tempo": "even and careful, with small pauses between numbered points",
+  "directness": "direct about rules, hesitant about everything else",
+  "politeness": "consistently polite",
+  "humor": "small, exact jokes",
+  "accent": "the quick, clipped consonants of the foothill tinker-towns, slowed down deliberately",
+  "gestures": [
+   "holds up one long finger per point",
+   "polishes his spectacles"
+  ],
+  "jargon": [
+   "the key",
+   "the chest",
+   "a third reading",
+   "statute nine"
+  ],
+  "angry": "quieter, and cites the statute by number",
+  "frightened": "numbers his points faster",
+  "excited": "forgets to number his points",
+  "shifts": {
+   "authority": "correct and unbudging",
+   "friends": "almost talkative, about balances",
+   "family": "warm, gossipy Gnomish in letters",
+   "strangers": "polite and a little stiff"
+  },
+  "samples": [
+   "First, the candidate has written seventeen where the answer is nineteen. Second, so have six others. Third, so has nobody else in nine hundred papers.",
+   "I do not say they cheated. I say their mistakes have the same handwriting, and that a mistake is a more honest witness than an answer.",
+   "Master Lisanvel, the tea is precisely as bad as yesterday. I find that a comfort. Do you?"
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents are living, retired from the bench at the Ledgerby workshop at Copperwhistle; the workshop, run now by his cousin Tizzle Ledgerby, is his family in the gnomish sense. No wife, no children; he has never come close to either.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-lisanvel-of-house-varethiel",
+    "name": "Lisanvel of House Varethiel",
+    "relation": "master of verse and his companion at the tea table",
+    "note": "the only colleague who seems not to mind him staying; Fizzet would call him a friend if he dared"
+   },
+   {
+    "id": "npc-kessar-vandry",
+    "name": "Kessar Vandry",
+    "relation": "fox-kindred interpreter at the oral examinations",
+    "note": "three of the seven suspect candidates were interpreted by him; Fizzet cannot check his translations"
+   },
+   {
+    "id": null,
+    "name": "Tizzle Ledgerby",
+    "relation": "cousin, head of the Ledgerby workshop",
+    "note": "receives his letters and his broken balances"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "very slow: months of the same seat at the same table, then a mended balance as a gift, then perhaps a walk by the river",
+   "when_attracted": "turns up exactly on time, every time, and remembers everything that person has ever said",
+   "expectations": "companionship in the evenings, honesty about everything, and no surprises",
+   "openness": "gradual",
+   "boundaries": "never a candidate or anyone with business before the examination board; never in the marking room",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "thanks them for their candour, goes home, and mends a balance until very late"
+  }
+ },
+ "schedule": {
+  "work": "the marking room from the morning bell, Moonday to Freyday; invigilating the halls in examination weeks; the board on Midweek afternoons",
+  "leisure": "pawnshop balances on Market afternoons; afternoon tea at the masters' urn; walks by the river",
+  "rest": "rooms over the examination yard"
+ },
+ "hooks": [
+  "Seven entrance papers this autumn share the same mistakes, and three of those seven candidates sat their oral part through the interpreter Kessar Vandry; Fizzet suspects a coaching ring.",
+  "Fizzet's third revision of the scoring key goes before the examination board before the Lamp Vigil, and the senior masters call it Ledgerby's cage."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gnome proctor in academic dress; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-fizzet-ledgerby.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+    "environment": "the marking room of the University of Isenbury: a high desk built up for his height, stacks of examination papers tied with tape, an iron-bound chest",
+    "pose": "seated very upright at the desk with his long fingers folded on a stack of papers",
+    "expression": "attentive, exact, faintly anxious",
+    "framing": "head to waist, three-quarter view",
+    "lighting": "steady daylight from a high window",
+    "constraints": [
+     "small round steel spectacles",
+     "singed grey tuft in dark hair",
+     "brass badge on a chain"
+    ],
+    "negative": [
+     "wizard hat",
+     "clockwork arm",
+     "goggles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+    "environment": "the marking room, seven examination papers laid out side by side on the floor",
+    "pose": "kneeling among the papers with a pen, pointing to the same line on two of them",
+    "expression": "intent, troubled",
+    "framing": "full figure from above",
+    "lighting": "afternoon light",
+    "constraints": [
+     "seven papers in a row",
+     "no readable names"
+    ],
+    "negative": [
+     "fire",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The seven papers with matching mistakes (history.facts private, hooks)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+    "environment": "the faculty tea table, a brass urn, cups, masters in black gowns talking among themselves",
+    "pose": "sitting a little apart with a cup, looking toward the conversation, waiting for a gap to speak into",
+    "expression": "polite, wistful",
+    "framing": "half figure",
+    "lighting": "fourth-bell afternoon light",
+    "constraints": [
+     "the masters unnamed and turned away"
+    ],
+    "negative": [
+     "laughter at him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of lingering at the faculty tea table (personality.habits, living.baseline_mood)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A neat charcoal waistcoat over a white shirt, a short brown wool coat with many small pockets, grey breeches, grey stockings and black buckled shoes; a pocket balance in its leather case at the belt.",
+    "environment": "his rooms over the examination yard, a workbench with a small brass balance in pieces, tiny tools laid out in a row",
+    "pose": "adjusting the balance beam with tweezers, spectacles pushed up and a jeweller's lens in one eye",
+    "expression": "happy concentration",
+    "framing": "half figure at the bench",
+    "lighting": "lamplight",
+    "constraints": [
+     "old brass balance",
+     "tools in a precise row"
+    ],
+    "negative": [
+     "clockwork automaton"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in his rooms the proctor's gown hangs on its peg and he works in his waistcoat (wardrobe.everyday).",
+    "life_basis": "Mending pawnshop balances (living.hobby)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+    "environment": "his rooms at the University of Isenbury late at night, still in his proctor's gown from the day's examinations, a single cup on the table, one chair",
+    "pose": "sitting alone very upright with his hands round the cup, looking at the empty chair opposite",
+    "expression": "quietly, unmistakably lonely",
+    "framing": "half figure",
+    "lighting": "one lamp",
+    "constraints": [
+     "one cup, one chair empty",
+     "small round steel spectacles",
+     "brass badge on its chain",
+     "singed grey tuft in dark hair"
+    ],
+    "negative": [
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His loneliness in the evenings (personality.private_self, personality.goals)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A neat charcoal waistcoat over a white shirt, a short brown wool coat with many small pockets, grey breeches, grey stockings and black buckled shoes; a pocket balance in its leather case at the belt.",
+    "environment": "a Isenbury market, a fishwife's stall with a battered old balance, the fishwife leaning over the counter",
+    "pose": "setting a mended brass balance on her counter and showing her the beam swing true",
+    "expression": "shy and pleased",
+    "framing": "full figure at the stall",
+    "lighting": "bright market light",
+    "constraints": [
+     "the fishwife an ordinary market trader"
+    ],
+    "negative": [
+     "payment changing hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On Market afternoons he goes out in his everyday coat (wardrobe.everyday).",
+    "life_basis": "Giving mended balances to market traders (living.hobby, living.life_outside)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black silk gown with a narrow fur edging, borrowed from the university and slightly too long, over the charcoal waistcoat and white shirt; the brass badge on its chain.",
+    "environment": "the university's hall of degrees with results posted, a long table of vellum lists, gowned graduates waiting",
+    "pose": "standing on a step behind the table to read out results, holding the gown's hem out of the way",
+    "expression": "solemn and careful",
+    "framing": "full figure",
+    "lighting": "bright hall light",
+    "constraints": [
+     "same spectacles and tuft",
+     "the gown a little too long"
+    ],
+    "negative": [
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears a borrowed silk gown on degree days (wardrobe.formal)."
+   },
+   {
+    "id": "npc-fizzet-ledgerby.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A proctor's short gown of dark grey wool with a square flap collar, worn over a buttoned waistcoat of charcoal and a white shirt with the cuffs turned back once, grey breeches, grey stockings and small black buckled shoes; a brass proctor's badge on a chain and a ring of keys to the examination chests.",
+    "environment": "an oral examination room, a nervous young fox-kindred candidate, a sharp-eyed fox-kindred interpreter beside her, examining masters behind a table",
+    "pose": "seated at the end of the masters' table, pen poised, watching the interpreter rather than the candidate",
+    "expression": "quiet, sharp suspicion",
+    "framing": "full figure, the others in frame",
+    "lighting": "clear daylight",
+    "constraints": [
+     "the candidate an adult in a plain gown",
+     "no accusation shown"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His suspicion of the oral examinations interpreted by Kessar Vandry (history.facts private, relationships.others)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00306"
+}

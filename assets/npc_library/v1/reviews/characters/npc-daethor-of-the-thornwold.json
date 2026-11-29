@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-daethor-of-the-thornwold",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:26:56+00:00",
+ "content_hash": "3b7cb96d1ade44265d222ae72294d5fc1722e17c66590ed85f61d1f85fc87020",
+ "contracts": {
+  "s40-former-ally-turned-enemy": "98891e3cbd1db568776a9ea4d34b79db2779b286ff0e105fe55ef7f7d469cdba"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Kept-badge possession replaced by the Mossford grain sack from the hungry-winter deer sale (backed by facts on the deer and grain); unique in NPC/; device appended to claimed_devices.txt; badge survives only on the coat in the established signature scene, as allowed."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-former-ally-turned-enemy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "guide to poachers in the royal forest of the Kingswold; for a hundred and twenty years the teacher of its wardens; Daethor of the Thornwold was a crown warden of the Kingswold for a hundred and twenty years and taught half the wardens now serving; he was dismissed eight years ago for selling the king's deer.",
+   "source_standard_evidence": "Motif 2 'estranged mentor' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

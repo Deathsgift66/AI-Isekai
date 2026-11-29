@@ -1,0 +1,74 @@
+{
+  "id": "S09",
+  "audit": 25,
+  "title": "The nervous apprentice",
+  "tests": "Insecurity and incomplete knowledge",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "porter",
+    "needs_fixture": "an apprentice NPC with a recorded nervous state (the seeded porter is not an apprentice and carries no nervousness)"
+  },
+  "inputs": [
+    "say \"hello\" to the porter",
+    "ask the porter \"where do I find work?\"",
+    "ask the porter \"who runs this place?\"",
+    "ask the porter about the town",
+    "say \"it is fine, take your time\" to the porter"
+  ],
+  "expected": {
+    "must": [
+      "the NPC does not know everything and says so plainly",
+      "nerves show as halting speech and over-checking",
+      "the NPC knows his own tasks better than the town's secrets"
+    ],
+    "must_not": [
+      "the NPC recites lore",
+      "the NPC says 'I am nervous'",
+      "knowledge beyond the NPC's role"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "plain admission of ignorance is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "halting speech is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "relative knowledge of tasks and secrets needs a trait fixture"
+    }
+  ]
+}

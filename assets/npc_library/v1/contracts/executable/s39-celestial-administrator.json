@@ -1,0 +1,116 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s39-celestial-administrator",
+   "source_digest": "68529f964c89e21631459cf424c9870882cff977043e50fdfc8a589f8463fa46",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:22:50+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:deity",
+      "kind:angel"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_attractive_women_apparent_22_35",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 31: 12 people, 'Four reserves; adult humanoid cohort at least six women, four attractive apparent 22\u201335; actual office; comedy without invented powers. Existing prerequisites: deities.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 39 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 22\u201365 from the plain age column '22\u201365' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: [\"src_women>=6 [gender in ('female', 'woman')]\", \"src_attractive_women_apparent_22_35>=4 [gender in ('female', 'woman'); apparent_age between (22, 35)]\"]; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'enabled divine definition'; compiled species in ('kind:deity', 'kind:angel'). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 12). Reserves beyond one per motif vary freely.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; fae use-names keep true names out of public identity; no copied fictional identity. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [
+    {
+     "id": "review_note",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Attractive quota lacks adult_only, but the adult age policy and apparent_age >= 22 already make every member adult; joint women+attractive predicate is correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5b80d0a0570006351c79e0dc4a85818a8454971bd732b1c89a8fe116ba672b68",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

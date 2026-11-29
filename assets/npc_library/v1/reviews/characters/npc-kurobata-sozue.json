@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kurobata-sozue",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:26:53+00:00",
+ "content_hash": "9a4de535102162d5c8110cd7f1ab015d9c16efa7a8ec850455af528cfcac4a41",
+ "contracts": {
+  "s31-gambling-cheat": "b09f44f42a031acf2bbd66fa2bd5945ba5eaf1711adf24b2db671a77347fdc90"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-5 defect fixed: wardrobe.formal and wardrobe.customs now document the one clan day he keeps in Neathway (the Kazahaya's launch day, crested jacket worn alone before dawn at the wharf's end, off before the porters come), consistent with his shame and 'never noticed'; slot 06 scene, reason and life_basis match; no packet/sailor residue in visuals. Accepted: slot 08 uses his hand-washing habit rather than the Kozuhara quay loss because the quay dice loss would repeat slot 05's dice-table loss; label honest. Big hunched labourer silhouette vs Dagun Redbrake accepted earlier (different backstory and hooks)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gambling-cheat": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Salt-wharf porter by day, dice and card cheat in the Cresset Row houses by night (occupation, facts[0], facts[3]).",
+   "source_standard_evidence": "Financially distressed adult: the clan boat loan made his debt (facts[1]-[2]); the lost season's gold and the house-owners' slate backed by facts[4]-[5].",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

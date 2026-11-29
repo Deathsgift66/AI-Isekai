@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-vezhan-askoreth",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:58:57+00:00",
+ "content_hash": "72564ea9cdcc371868c80c47337166cfd0d92a2515a843145c62ac7528862ba3",
+ "contracts": {
+  "s32-political-prisoner": "039ab521c3ec0d828885435ab1a5a2d332caff3f45edcaec05c09c2a18c19b44"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Warden's name Crumhorn is an instrument word; accepted with a deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-political-prisoner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Held four years without sentence in the Gullstone tower on an unproved charge he denies; fifth-year petition at the Lamp Vigil; confession offer (facts[0-3]).",
+   "source_standard_evidence": "Political detainee with contested accusations motif: the court never proved or dropped the charge, his house wants a convenient confession.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

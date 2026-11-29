@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-qamra-ouzan",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:57:03+00:00",
+ "content_hash": "070b1918eff408dc9b922b5516c3593b2dbd9c8b9e9ed74288f8d7f37fe9c673",
+ "contracts": {
+  "s13-jail-keeper": "22d0f1b079e2a1edc3e3944e1cc48b78441c69698902715ddebd5aaa2908303a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Significant flaw 'has asked politely for eight years instead of fighting the council once' nearly repeats Zdirma Hrovany's; 'Mother Keys' follows the same alias pattern as Comfrey Tallowfield's 'Mother Badge' (-2 originality; accepted as brief-driven, reword at next revision)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-jail-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Tazzura jail, six cells under the customs house, for sixteen years (facts[0]); quarterly debtor-cell requests (facts[1]).",
+   "source_standard_evidence": "Human woman 49 (sun coast); experienced female jail administrator motif: the sick debtor (facts[2], facts[3]) and the bailiff's dredging order (facts[4]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

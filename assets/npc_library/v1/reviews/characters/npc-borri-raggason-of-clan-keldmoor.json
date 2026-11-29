@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-borri-raggason-of-clan-keldmoor",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:08:02+00:00",
+ "content_hash": "af4844f5bff00add9499e63017bc9e2940b3e18b8eec0ff5e3afab2c77b24143",
+ "contracts": {
+  "s26-tunnel-builder": "195ae4111fe45face618ce03185206c349c65c78fa1844070afd860fcf0f98c5",
+  "s33-adult-son": "cfaf1c5eac6d41aa9100dac0f62d7508bf423d6a75d2a36466cbc1d513d7bfa9"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-tunnel-builder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Heading-man on Skarnhald's drainage crews fifty years; Brine Drain holing-through (facts[0]); wet-seam adit and shoring (facts[3]).",
+   "source_standard_evidence": "Motif 'veteran dwarf tunnel builder': fifty years hand-driving tunnels, reads bad ground, sets shoring; no licence to lay out (limits).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-adult-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Only son of Rugnar and Ragga, reciprocal parent/child links, lives in hh-keldmoor-house paying board; takes his mother's clan and matronymic as the note requires.",
+   "source_standard_evidence": "Motif 'ambitious son pursuing new career': surveyor's examination third sitting on Thaw Day against his foreman's advice (facts[1-2]) and his father's contempt for surveyors.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

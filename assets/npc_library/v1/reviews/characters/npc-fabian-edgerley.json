@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-fabian-edgerley",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:58:59+00:00",
+ "content_hash": "4f0037b7c5940742815032b115842068fcc468676e6b27a3dc2542980c5fa999",
+ "contracts": {
+  "s29-astronomer": "de71e007428ff056dc91d190614d115ca3b6f89471411cc70a52307a57370293",
+  "s41-catastrophically-clumsy-genius": "9b5f8a092e443aaed68410a349c288330469f18ce1370620bf87a79ef4469c20"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Lens-grinder mother hook replaced: Aerinwe is now a dial-setter, hook 3 is the sealed darkening figure worked from memory after the chart burned (facts[4],[5]); contradiction, sample 3 and resources swept; no Arethion/Lirasse device left. Comet now in facts[1]. Slot 07 'hair cut short' versus chin-length primary is a minor variant (-1 technical). Eating standing at the stove: common, accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-astronomer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Calculator of the kingdom's almanac at the Gildersby observatory for fourteen years; moon tables, sunrise and festival days (facts[0],[3],[4]); v02.",
+   "source_standard_evidence": "Half-elf calendrical astronomer motif 4; apparent 39; calculation, not divination (abilities.limits).",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s41-catastrophically-clumsy-genius": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dropped the refractor, toppled the comet-seeker and burned the star chart this year; the Guild has forbidden him the lenses (facts[1],[2]); v05, v08.",
+   "source_standard_evidence": "Accident-prone researcher motif 4; real strengths (tables never wrong by more than a minute) and real limits; slapstick grounded in facts.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

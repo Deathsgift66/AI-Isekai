@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-aurelle-brightwater",
+ "status": "complete",
+ "identity": {
+  "full_name": "Aurelle Brightwater",
+  "preferred_name": "Aurelle",
+  "titles": [],
+  "pronunciation": "oh-REL BRITE-wah-ter",
+  "aliases": [
+   "Mistress Brightwater"
+  ],
+  "pronoun": "she",
+  "culture": "wood elf mother and human father, wedding planner in a trading city",
+  "origin": "Port Ivel, a river-mouth trading city; born and raised on Saddlers' Steps",
+  "social_class": "middling; a planner with her own small house and a good name among the city's guild families",
+  "occupation": "wedding planner specialising in ceremonies between different peoples and rites",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Ysmeran (her mother's wood elven)",
+   "halfling household speech",
+   "enough Dwarvish and orc steppe speech for a toast"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "port"
+   ],
+   "site": "her front room on Saddlers' Steps, Port Ivel, where families come to argue over agreements",
+   "availability": "receives families by appointment, Moonday to Freyday; at the halls and temples on wedding days",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 41,
+  "life_stage": "adult",
+  "species": "half_elf",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "roles": [
+   "s45-wedding-planner",
+   "s44-adult-who-does-not-want-a-romantic-relationship"
+  ]
+ },
+ "appearance": {
+  "height_cm": 170,
+  "build": "slender and light on her feet, a dancer's carriage",
+  "body_build": "slender",
+  "proportions": "long neck, long hands, a small waist",
+  "skin": "warm light bronze, smooth, a little darker at the hands",
+  "skin_tone": "tan",
+  "hair": {
+   "color": "honey brown",
+   "length": "long, to the middle of the back",
+   "texture": "fine and wavy",
+   "style": "a crown of braids pinned at the back of the head, a single loose wave at each temple"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "long and tilted at the outer corners, under lightly arched brows"
+  },
+  "face": {
+   "structure": "narrowing from fine high cheekbones to a small chin",
+   "brows": "light brown, lightly arched",
+   "nose": "straight and fine",
+   "lips": "full, mobile, nearly always about to speak",
+   "jaw": "delicate, a small pointed chin"
+  },
+  "facial_hair": "none",
+  "grooming": "neat and quick; braids her hair herself each morning in the window light",
+  "species_features": "half-elf: ear tips that come to a light point, her mother's fine bones in a human face, and a slow-ageing look that puts her nearer thirty than forty",
+  "marks": [
+   "a thin white line on the right thumb, left by a cake knife that slipped at her first wedding"
+  ],
+  "posture": "upright and easy, weight balanced as though about to step into a dance",
+  "accessories": [
+   "a silver chatelaine with keys, notebook and pencil case",
+   "a measuring cord at her belt",
+   "a plain gold pin"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A slender half-elf woman who looks about thirty-three, 170 cm, light on her feet, with a long neck and long hands. Warm light bronze skin. Fine wavy honey brown hair, long, braided into a crown at the back of the head with a single loose wave at each temple. Long green eyes tilted at the outer corners under lightly arched brows; her face narrows from fine high cheekbones to a small chin, with a straight fine nose and a full, mobile mouth; the tips of her ears come to a light point. A thin pale scar crosses the right thumb. She wears a dove-grey wool gown, its plum velvet bodice laced at the front, and a silver chatelaine.",
+  "apparent_age": 33,
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A loose moss-green linen dress, sleeves shoved to the elbow, a cream knitted shawl tied behind, bare feet or soft slippers at home, her hair let down and tied back with a ribbon.",
+  "work": "A tailored dove-grey wool gown with a plum velvet bodice laced at the front and close sleeves, a white linen partlet at the neck, a silver chatelaine at the waist hung with keys, a notebook and a pencil case, and a measuring cord looped at her belt; low grey leather shoes.",
+  "travel": "a hooded plum wool cloak over the work gown and stout boots, a satchel of agreements and samples",
+  "formal": "A sober dark green silk gown with long sleeves and a high neckline, a silver chatelaine, a plain gold pin, and her hair braided and pinned close, chosen so she never outshines a bride.",
+  "combat": null,
+  "seasonal": "a fur-lined grey over-gown in winter and a broad straw hat for summer weddings out of doors",
+  "palette": "dove grey, plum, moss green and dark green",
+  "materials": "wool, velvet, linen, a little silk",
+  "quality": "good, tailored and plain enough to sit in any family's front room",
+  "customs": "never wears white, cream or any colour of a bride's people to a wedding; keeps one braid of her mother's band style under the crown",
+  "upkeep": "brushes and airs the work gowns every evening; mends her own hems"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "a proper agreement, written down, so both families know what they promised before anyone eats",
+   "kindness to whichever family feels like the guest at someone else's wedding",
+   "her own freedom to live as she likes without explaining it"
+  ],
+  "fears": [
+   "a feast that ends in a fight because she missed something in the agreement",
+   "outliving her father and her friends' first marriages, as half-elves do"
+  ],
+  "goals": {
+   "short": [
+    "a form of words the Ambrells and the Goodfoots can both sign at Long Light",
+    "stop the rumour that an unwed planner brings bad luck"
+   ],
+   "long": [
+    "turn her concordance of wedding customs into a book other planners can use",
+    "train someone to take the cross-people weddings when she cannot"
+   ]
+  },
+  "motivation": "She loves the work: two families who share nothing sitting at one table and finding that they can.",
+  "principles": [
+   "both families sign every item",
+   "no wedding where either party is being pushed",
+   "the poorer family never pays the fee alone"
+  ],
+  "strengths": [
+   "knows the marriage customs of eleven peoples and where they will collide",
+   "calms a quarrelling room",
+   "keeps every cost and promise in writing"
+  ],
+  "weaknesses": [
+   "will not change her own running order for anyone",
+   "takes on more weddings in summer than she can sleep through",
+   "refuses to explain her own life, even when a word would end a rumour"
+  ],
+  "habits": [
+   "says 'both of you' to two families as though they were one",
+   "writes every promise down the moment it is spoken",
+   "practises the dances for each wedding in her kitchen"
+  ],
+  "humor": "teasing and warm; jokes the two families can laugh at together",
+  "temperament": "friendly, quick and steady; warm with everyone, firm about the paperwork",
+  "social": "known to half the guild families of Port Ivel, friends with the city's notaries and witness-house clerks, close to her parents",
+  "authority": "cheerful and businesslike with temple clergy and guild masters alike",
+  "strangers": "asks their names, their people and who is marrying whom",
+  "kin": "devoted to her parents; has supper with them every Thornday",
+  "threatened": "steps between the families and talks low and fast",
+  "embarrassed": "laughs and changes the subject to the cake",
+  "fortune": "buys books of other peoples' customs and pays for a translator when a family cannot",
+  "public_face": "The planner Port Ivel sends for when the bride's family and the groom's share no language, calendar or god.",
+  "private_self": "A woman entirely content with her own life, mildly worn down by being told, at every wedding, that her turn will come.",
+  "contradiction": "She tells every couple that a good wedding is made of compromise, yet she will not give up a single item of her own running order to anyone, family or clergy.",
+  "engine": {
+   "values": [
+    "order",
+    "mercy",
+    "freedom"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "says 'both of you'"
+  },
+  "temperament_tags": [
+   "friendly",
+   "professional"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "busy and cheerful, frayed only at the height of the summer weddings"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "to turn her concordance of wedding customs into a book other planners can use"
+   },
+   "immediate_concern": "the Ambrells and the Goodfoots have not agreed whose name the couple takes, and the signing is at Long Light",
+   "long_term_concern": "outliving her father and most of the couples she marries, as half-elves do",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "will not let anyone move a single item in her running order"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "refuses to explain her own choices to anyone, even when a short explanation would end a rumour"
+   },
+   "fear_tags": [
+    "losing_family",
+    "failure"
+   ],
+   "value_tags": [
+    "hospitality",
+    "fairness",
+    "freedom"
+   ],
+   "possession": "her concordance: a fat ledger of the wedding customs of eleven peoples, in three hands and two alphabets",
+   "food": {
+    "favourite": "orc steppe flatbread with sour cheese, first eaten at a wedding in her second year of planning",
+    "disliked": "almond paste, which makes her lips swell and which she has had to refuse at three hundred feasts"
+   },
+   "hobby": "rehearsing the wedding dances of every people she plans for, alone in her kitchen, badly at first and then properly",
+   "opinion": "A marriage is an agreement between two families about what to do when they disagree. The love is the couple's business, not mine.",
+   "triggers": [
+    {
+     "tag": "pity",
+     "text": "clients pitying her for being unmarried"
+    },
+    {
+     "tag": "broken_promises",
+     "text": "a family going back on an agreed item the week before the wedding"
+    }
+   ],
+   "boundaries": "does not discuss her private life with clients; will not plan a wedding either party is being pushed into; takes no gifts from one family that the other cannot see",
+   "life_outside": "her own small house on Saddlers' Steps, dancing in her kitchen, supper at her parents' every Thornday, a reading circle of notaries and witness-house clerks"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "marriage agreements and customs of many peoples",
+   "negotiation between families",
+   "costing and supplying a feast",
+   "half a dozen languages for courtesies",
+   "dancing"
+  ],
+  "limits": [
+   "no legal standing: a notary or temple must witness the agreements",
+   "cannot make a family agree, only help them to",
+   "no authority over temples or guild halls"
+  ]
+ },
+ "history": {
+  "biography": "Aurelle grew up on Saddlers' Steps in Port Ivel, the daughter of Emmott Brightwater, a river pilot, and Faela, a wood elf herbalist whose band struck her name from its roll when she married a human. Both are alive and still bicker happily about whose festivals the household keeps. At twenty-four Aurelle stood up for a friend, a human glazier marrying into a halfling family, and watched the feast nearly turn into a brawl over who sat where; she spent the next month writing the families' customs down side by side, and the next wedding she was asked to arrange went off without a raised voice. In seventeen years since she has married dwarves to humans, halflings to orcs and an orc steppe family to a river guild house, without a single fight at the feast. She charges one gold for the planning, writes every cost down, and keeps a concordance of eleven peoples' customs that has grown to three volumes. She has never wanted a wedding of her own and does not expect to.",
+  "facts": [
+   {
+    "text": "Has planned weddings in Port Ivel for seventeen years, most of them between families of different peoples, languages or rites; she charges one gold for the planning and keeps every cost in writing.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Is planning the wedding of a son of the Ambrell glovers, who are human, and a daughter of the Goodfoot bakers, who are halflings, to be signed at Long Light; the families have not agreed whose name the couple will take, and both mothers have said they will not come if they lose.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ninian Dowsett, who coordinates weddings at the city's Lantern temple, has been telling clients that an unwed planner brings a marriage bad luck; two couples have cancelled with Aurelle this season.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Does not wish to marry or to court anyone, and says so plainly when she is asked.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "the planner who gets dwarves and humans through a feast without a fight; cheerful, exact and impossible to rush",
+  "resources": "her fees, a small house of her own, the concordance, friends among the notaries and halls",
+  "problems": [
+   "a name dispute before Long Light",
+   "a rival spreading a bad-luck rumour",
+   "too many summer weddings"
+  ]
+ },
+ "speech": {
+  "formality": "warmly polite; formal at signings",
+  "vocabulary": "agreements, courses, rites and seating; courtesies in several languages",
+  "sentence_len": "medium",
+  "tempo": "quick and even",
+  "directness": "direct about agreements, light about herself",
+  "politeness": "courteous to everyone, firm with the rude",
+  "humor": "teasing that both families can laugh at",
+  "accent": "Port Ivel city speech with her mother's soft wood elven vowels",
+  "gestures": [
+   "taps the agreement with her pencil",
+   "spreads both hands toward both families at once"
+  ],
+  "jargon": [
+   "the agreement",
+   "the running order",
+   "the signing",
+   "the bride's table",
+   "the toast-round"
+  ],
+  "angry": "lowers her voice and reads the agreement aloud, line by line",
+  "frightened": "talks faster and smiles harder",
+  "excited": "switches languages without noticing",
+  "shifts": {
+   "authority": "brisk and businesslike",
+   "friends": "teasing and easy",
+   "family": "affectionate, half in Ysmeran",
+   "strangers": "warm and curious"
+  },
+  "samples": [
+   "Both of you, listen. The Goodfoots eat the bread first and the Ambrells pour the wine first, and nobody is insulted, because both happen at once. I have written it down.",
+   "Lonely? I have three weddings this month and a kitchen to dance in. Now, your seating. Who will not sit next to whom?",
+   "If either of you is being pushed into this, tell me now, in this room, and I will tear up the agreement myself and charge nobody."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her father, Emmott Brightwater, a river pilot, and her mother, Faela, a wood elf herbalist whose band struck her from its roll when she married, live two streets away; both are alive and well. She is an only child, has never married, and has no wish to.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Emmott Brightwater",
+    "relation": "father",
+    "note": "river pilot of Port Ivel; supper every Thornday"
+   },
+   {
+    "id": null,
+    "name": "Faela",
+    "relation": "mother",
+    "note": "wood elf herbalist, struck from her band's roll when she married; teaches Aurelle the forest wedding rites"
+   },
+   {
+    "id": null,
+    "name": "Ninian Dowsett",
+    "relation": "rival",
+    "note": "Lantern temple wedding coordinator spreading the bad-luck rumour"
+   }
+  ],
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "none; she does not court and has no wish to be courted",
+   "when_attracted": "romance is not part of her life; her warmth goes into friendships she keeps for decades",
+   "expectations": "that friends and clients take her at her word that she is content unmarried",
+   "openness": "closed",
+   "boundaries": "turns aside every advance at a wedding, and any client's matchmaking, at once",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "she is the one who declines, kindly, once and plainly, and expects that to be the end of it"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "attractive"
+  }
+ },
+ "schedule": {
+  "work": "families by appointment in her front room, Moonday to Freyday; halls, temples and kitchens on wedding days",
+  "leisure": "dancing practice at home, her parents' table on Thornday, the notaries' reading circle",
+  "rest": "her own small house on Saddlers' Steps"
+ },
+ "hooks": [
+  "The Ambrell and Goodfoot families have not agreed whose name the couple will take after the signing at Long Light, and both mothers have told Aurelle they will not come if they lose; she needs a form of words both can live with.",
+  "Ninian Dowsett has been telling clients that an unwed planner brings a marriage bad luck, and two couples have cancelled with Aurelle this season; she wants it stopped without having to explain her own life to anyone."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: tailored work gowns and wedding-feast scenes; she is not seeking romance and nothing about her is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-aurelle-brightwater.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A tailored dove-grey wool gown with a plum velvet bodice laced at the front and close sleeves, a white linen partlet at the neck, a silver chatelaine at the waist hung with keys, a notebook and a pencil case, and a measuring cord looped at her belt; low grey leather shoes.",
+    "environment": "her front room on Saddlers' Steps, a round table with two empty chairs on each side, an open ledger, sample ribbons and a seating plan pinned to the wall",
+    "pose": "standing at the table with her pencil resting on the open ledger, the other hand open toward the empty chairs",
+    "expression": "warm, welcoming and businesslike",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft daylight from a bow window",
+    "constraints": [
+     "crown of honey brown braids",
+     "pale scar across the right thumb",
+     "silver chatelaine"
+    ],
+    "negative": [
+     "wedding dress",
+     "bridal veil",
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-aurelle-brightwater.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A tailored dove-grey wool gown with a plum velvet bodice laced at the front and close sleeves, a white linen partlet at the neck, a silver chatelaine at the waist hung with keys, a notebook and a pencil case, and a measuring cord looped at her belt; low grey leather shoes.",
+    "environment": "the same front room, a human family on one side of the table and a halfling family on the other, an agreement between them",
+    "pose": "leaning over the agreement, pencil pointing at one line, looking from one family to the other",
+    "expression": "patient and steady, eyebrows lifted in a question",
+    "framing": "waist up, both families in frame",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "humans and halflings at one table",
+     "a written agreement"
+    ],
+    "negative": [
+     "shouting",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her work negotiating agreements between families of different peoples (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-aurelle-brightwater.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose moss-green linen dress, sleeves shoved to the elbow, a cream knitted shawl tied behind, bare feet or soft slippers at home, her hair let down and tied back with a ribbon.",
+    "environment": "her small kitchen in the morning, a window over the river roofs, a teapot and a ledger open beside a plate",
+    "pose": "seated at the kitchen table braiding her hair with quick hands, the ledger propped against the teapot",
+    "expression": "calm and contented",
+    "framing": "waist up at the table",
+    "lighting": "clear morning light",
+    "constraints": [
+     "hair being braided, half done",
+     "ledger open"
+    ],
+    "negative": [
+     "luxury",
+     "romantic company"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her morning routine in her own house before appointments (appearance.grooming, living.life_outside).",
+    "wardrobe_change_reason": "At home before work she is in her loose everyday dress (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-aurelle-brightwater.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose moss-green linen dress, sleeves shoved to the elbow, a cream knitted shawl tied behind, bare feet or soft slippers at home, her hair let down and tied back with a ribbon.",
+    "environment": "her kitchen in the evening, the table pushed back, a dance step chalked on the floor, a book of customs open on a chair",
+    "pose": "mid-step in a halfling ring dance, skirt held in one hand, counting the beat with the other",
+    "expression": "laughing at herself, concentrating",
+    "framing": "full figure",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "chalked dance steps on the floor",
+     "book of customs open"
+    ],
+    "negative": [
+     "ballroom",
+     "partner"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of learning each people's wedding dances at home (living.hobby, personality.habits).",
+    "wardrobe_change_reason": "Kitchen rehearsals happen after the day's appointments, in the loose dress she wears at home (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-aurelle-brightwater.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A tailored dove-grey wool gown with a plum velvet bodice laced at the front and close sleeves, a white linen partlet at the neck, a silver chatelaine at the waist hung with keys, a notebook and a pencil case, and a measuring cord looped at her belt; low grey leather shoes.",
+    "environment": "a temple porch where a well-dressed matron is pressing her hand and nodding sympathetically",
+    "pose": "her hand held between the matron's hands, her smile still in place, her other hand tightening on the notebook",
+    "expression": "polite smile over visible weariness, jaw set",
+    "framing": "waist up, the matron partly in frame",
+    "lighting": "soft overcast light",
+    "constraints": [
+     "no romantic framing",
+     "same gown and braids"
+    ],
+    "negative": [
+     "tears",
+     "anger"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-aurelle-brightwater.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A loose moss-green linen dress, sleeves shoved to the elbow, a cream knitted shawl tied behind, bare feet or soft slippers at home, her hair let down and tied back with a ribbon.",
+    "environment": "her parents' small house two streets away on a Thornday evening, a table with bread and a stew pot, a white-haired human man and a wood elf woman with braid tokens",
+    "pose": "sitting between her parents at the table, laughing at something her father has said, passing the bread",
+    "expression": "relaxed and fond",
+    "framing": "wide view of the table",
+    "lighting": "warm hearth light",
+    "constraints": [
+     "father human and white-haired, mother a wood elf with tokens braided into her hair",
+     "plain family meal"
+    ],
+    "negative": [
+     "feast",
+     "wedding"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her Thornday supper with her parents (schedule.leisure, personality.kin).",
+    "wardrobe_change_reason": "Supper at her parents' house in her everyday dress (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-aurelle-brightwater.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sober dark green silk gown with long sleeves and a high neckline, a silver chatelaine, a plain gold pin, and her hair braided and pinned close, chosen so she never outshines a bride.",
+    "environment": "a guild hall decorated for a wedding feast, long tables with dwarves and humans side by side, garlands and lamps",
+    "pose": "standing by a pillar at the side of the hall with her notebook, watching the toast-round, one hand raised to cue the musicians",
+    "expression": "alert and quietly delighted",
+    "framing": "full figure at the side of the hall",
+    "lighting": "warm lamp and candle light",
+    "constraints": [
+     "dark green gown, not white or cream",
+     "braids pinned close"
+    ],
+    "negative": [
+     "bridal gown",
+     "jewels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On wedding days she wears a sober dark green gown so she never outshines a bride (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-aurelle-brightwater.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A sober dark green silk gown with long sleeves and a high neckline, a silver chatelaine, a plain gold pin, and her hair braided and pinned close, chosen so she never outshines a bride.",
+    "environment": "the high table of a wedding feast, a stout dwarf father and a tall human mother half risen from their seats, a spilled cup between them",
+    "pose": "stepping between them with a hand on each table edge, speaking low and fast",
+    "expression": "calm, warm and absolutely firm",
+    "framing": "waist up, the two parents in frame",
+    "lighting": "bright candlelight",
+    "constraints": [
+     "no violence",
+     "same braids and green gown"
+    ],
+    "negative": [
+     "fight",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her record of weddings between different peoples without a fight at the feast (history.biography, abilities.skills).",
+    "wardrobe_change_reason": "A wedding feast, so she is in the dark green gown she keeps for wedding days (wardrobe.formal)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00305"
+}

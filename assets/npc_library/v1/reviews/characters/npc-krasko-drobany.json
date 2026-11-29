@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-krasko-drobany",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:11:50+00:00",
+ "content_hash": "9e84b0e5f5f28124d5075af7d141159c0c750018d30afe8b3f61673a3ebe0529",
+ "contracts": {
+  "s18-barber": "2c04ebb865db3a3e0a2e109db4738fbfac58626d413a2d478680d4af5aab6ea3"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: late wife renamed Libena throughout; uncollected-credit flaw replaced by razor superstition; timeline (chair at 18 fifty years ago, married 37 years, widowed nine) sums to 68."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-barber": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has shaved the men of Svodek for fifty years, in a chair outside his door in summer and by his hearth in winter, and draws teeth for anyone who needs it. (facts[0])",
+   "source_standard_evidence": "Motif 'elderly village barber'; 16 slots two per motif; no automatic access to gossip.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

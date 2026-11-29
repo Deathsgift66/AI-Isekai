@@ -1,0 +1,582 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-thalren-wharley",
+ "status": "complete",
+ "identity": {
+  "full_name": "Thalren Wharley",
+  "preferred_name": "Thalren",
+  "titles": [
+   "Harbour Master of the Free Port of Ellastre"
+  ],
+  "pronunciation": "THAL-ren WHAR-lee",
+  "aliases": [
+   "the Master",
+   "Six-Faces (said behind his back by a southern captain, who meant it kindly)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 70,
+  "life_stage": "middle_aged",
+  "species": "half_elf",
+  "culture": "high elf father and a human shipwright mother, harbour master of a free port",
+  "origin": "born in the shipyards of Ellastre to a human shipwright, Hesta Wharley, and Ithrendal, a high elf secretary at the spire city's envoy house in Ellastre, who never married her but never left the city; raised by his mother in the yards",
+  "social_class": "prosperous; an appointed officer of the free port's merchant council with a house on the harbour office steps",
+  "class_band": "prosperous",
+  "occupation": "harbour master of the free port of Ellastre: assigns berths, sets and collects mooring fees, commands the pilots and harbour watch, and settles quarrels between captains of six nations",
+  "roles": [
+   "s28-harbor-master"
+  ],
+  "engine_role": null,
+  "faction": "the merchant council of Ellastre",
+  "languages": [
+   "Common",
+   "High Elven",
+   "the southern trade tongue",
+   "harbour cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "port"
+   ],
+   "site": "the harbour office on the Long Quay of Ellastre, the berths of the inner and outer harbour, and the pilot boats",
+   "availability": "in the harbour office from dawn; on the quays at every high water; at the council's table on Midweek",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 181,
+  "build": "tall and spare, long-backed, with a slight stoop from bending to talk to shorter captains",
+  "body_build": "slender",
+  "proportions": "long arms and long narrow hands, long legs",
+  "skin": "pale olive gone leathery across the cheekbones and knuckles from wind and salt",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "black with grey at the temples",
+   "length": "to the collar",
+   "texture": "straight and fine",
+   "style": "drawn straight back off the brow into a short black-ribboned tail, so the ear tips show"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "narrow and tilted, with a fan of squint-lines from forty years of reading the water"
+  },
+  "face": {
+   "structure": "long and angular, with high cheekbones and hollow temples",
+   "brows": "black and fine; the right habitually cocked above the left",
+   "nose": "long and aquiline",
+   "lips": "thin, wide mouth with a crooked half-smile",
+   "jaw": "long jaw with a sparse, neatly trimmed black-and-grey beard along it"
+  },
+  "facial_hair": "a sparse trimmed beard along the jaw, as half-elves can grow",
+  "species_features": "half-elf: ears that end in a small point, a narrower, finer face than his mother's people, and only a thin beard",
+  "marks": [
+   "a white line through the left eyebrow from a boarding hook at nineteen"
+  ],
+  "posture": "hip-shot, hands clasped at the small of his back, head tipped as though he is following two conversations at once",
+  "grooming": "beard trimmed every Moonday; boots blacked daily by the office runner",
+  "accessories": [
+   "a brass speaking-trumpet on a shoulder cord",
+   "a felt hat with a curled brim",
+   "a ring of berth tallies on a hook at his belt"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A tall, spare half-elf man who looks about forty-eight, 181 cm, long-backed with a slight stoop. Fine straight black hair, grey over the temples, drawn back off the brow into a short ribboned tail that bares the small points of his ears. Narrow tilted hazel eyes creased at the corners under fine black brows, the right cocked and the left cut by a thin white line; a long angular face, a long aquiline nose, a crooked half-smile and a sparse trimmed beard along the jaw. Weathered pale olive skin. He wears an open dark blue double-breasted coat with pewter buttons, a grey waistcoat, sea boots, a curled felt hat and a brass speaking-trumpet on a cord.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The grey waistcoat and white linen shirt with the sleeves pushed up, dark breeches and soft shoes, the felt hat.",
+  "work": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+  "travel": "a hooded oilskin over the work coat on the pilot boats",
+  "formal": "a coat of black broadcloth with silver buttons and the port's chain of office, a silver anchor on a blue ribbon, for council sittings and treaty business",
+  "combat": null,
+  "seasonal": "a heavy grey watch-coat with a fleece collar over everything in winter",
+  "palette": "dark blue, grey, black",
+  "materials": "good wool, linen, oilskin, leather",
+  "quality": "well made and well kept, nothing showy",
+  "customs": "wears no nation's colours; dresses so that no captain can say he favours their flag",
+  "upkeep": "the office runner brushes the coat each evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": -2,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "order in the harbour: no burned ships, no knives on the quay, no nation leaving in a temper",
+   "the profit of the port, which pays his salary and feeds the town",
+   "his pride in being the one man six nations will all drink with"
+  ],
+  "fears": [
+   "the day every captain reads the same fee list at once",
+   "a fight between two nations' crews on his quay that he could have stopped"
+  ],
+  "goals": {
+   "short": [
+    "find a way to publish a true fee list by the Reaping Fair without six nations' captains finding out what each other pay",
+    "keep Murro Danquist quiet without making him deputy"
+   ],
+   "long": [
+    "hand the port to a successor in peace after thirty years",
+    "never have a ship burn in his harbour"
+   ]
+  },
+  "motivation": "He believes a port of six nations stays at peace only while each of them thinks it is winning, and he has spent twenty-three years making sure each one does.",
+  "principles": [
+   "a happy captain does not draw a knife",
+   "never tell two people the same lie",
+   "every ship is a lady and is spoken of as one"
+  ],
+  "strengths": [
+   "remembers every captain, their ship, their cabin wine and their grudge",
+   "talks four languages and the harbour cant",
+   "can calm a quay brawl with a joke and a better berth",
+   "reads weather and water like a pilot"
+  ],
+  "weaknesses": [
+   "lies as easily as he breathes and has stopped noticing",
+   "cannot bear to give anyone bad news",
+   "keeps too much in his own head"
+  ],
+  "habits": [
+   "chalks a pun of the day on the board outside the harbour office before dawn",
+   "lifts his hat to every ship as she clears the harbour mouth",
+   "sends a bottle of each captain's own cabin wine aboard on their first night in port"
+  ],
+  "humor": "punning and sly; his chalkboard puns are the most-read writing in Ellastre",
+  "temperament": "sly, sociable and easy; never visibly worried, often privately so",
+  "social": "drinks with every nation's captains in turn, never two nations the same night; trusted by everyone and confided in by none",
+  "authority": "bows to the merchant council and runs the harbour as he likes",
+  "strangers": "charming, curious and already working out what they want",
+  "kin": "visits his mother's grave in the shipwrights' yard every Long Light; eats with his father Ithrendal at the envoy house every Restday evening and tells him the harbour is quiet",
+  "threatened": "smiles wider and offers a better berth",
+  "embarrassed": "makes a worse pun",
+  "fortune": "lives well and saves for a cottage on the headland",
+  "public_face": "The easy, punning harbour master who knows every captain's name and keeps the peace between six flags.",
+  "private_self": "A careful liar who has held six nations together with six different stories and lies awake now the stories have to become one.",
+  "contradiction": "He tells every new clerk that a free port runs on trust and plain dealing, yet he has run Ellastre for twenty-three years on six different fee books that no two captains have ever compared.",
+  "engine": {
+   "values": [
+    "order",
+    "profit",
+    "pride"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "hopeful",
+   "tic": "speaks of ships as 'she'"
+  },
+  "temperament_tags": [
+   "sly",
+   "friendly"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "easy and smiling on the quay, watchful underneath"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to hand on a harbour in which no ship has burned and no two nations have fought"
+   },
+   "immediate_concern": "the new customs treaty requires him to post every mooring fee on the harbour office door by the Reaping Fair, which will show each nation's captains what the others pay",
+   "long_term_concern": "once the fees are public, the peace he has kept by six private bargains will have to be kept some other way",
+   "everyday_flaw": {
+    "tag": "liar",
+    "text": "tells each person the version that will please them best"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps the real state of the port in his own head and two ledgers nobody else may read"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "order",
+    "community",
+    "loyalty"
+   ],
+   "possession": "his mother's shipwright's bevel, a brass-hinged boxwood bevel stamped with her mark, which he uses to set the angle of his chalkboard every morning",
+   "food": {
+    "favourite": "whitebait tossed in flour and fried in a hot pan at the quay stall, eaten with his fingers from a paper",
+    "disliked": "the clove-heavy elven festival bread his father brings him every Midwinter Feast; he eats one slice in front of him, praises it, and gives the rest to the pilots"
+   },
+   "hobby": "inventing a fresh pun each night and setting it up in chalk on the board outside the harbour office before dawn, for captains of six nations to groan at",
+   "opinion": "A treaty that makes every captain read the same list is written by people who have never had to keep two crews off each other at midnight.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a captain lying about his cargo, which he takes as an insult to his craft"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a ship's cat or dog mistreated on his quay"
+    }
+   ],
+   "boundaries": "nobody reads his fee books but Murro Danquist; no weapons drawn on the quay; he will not let his father see the fee books",
+   "life_outside": "his chalkboard puns, the quay stall's whitebait, his mother's grave at Long Light, Restday supper with his father, evenings drinking with a different crew each night"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "harbour management: berths, tides, pilotage and dues",
+   "four languages and the harbour cant",
+   "reading weather and water",
+   "defusing quarrels between crews",
+   "keeping two sets of accounts in his head"
+  ],
+  "limits": [
+   "appointed by and answerable to the merchant council of Ellastre, who may dismiss him",
+   "has authority only inside the harbour moles; none at sea or in the town streets",
+   "commands two pilot boats, a chief clerk, an office runner and twelve harbour watchmen, no soldiers",
+   "cannot refuse a berth to any ship of the six treaty nations"
+  ]
+ },
+ "history": {
+  "biography": "Thalren is the son of Hesta Wharley, a human shipwright of Ellastre, and Ithrendal, a high elf secretary at the spire city's envoy house in Ellastre, who never married Hesta but stayed in the city and came to the yards every Restday. He grew up in the shipyards, went to sea as a boy, was a pilot by thirty and became harbour master of the free port of Ellastre twenty-three years ago, at forty-seven. Ships of six nations berth there. Early on he found that no two nations would accept the same mooring fee, and since then he has kept six fee books, one for each nation, and told each nation's captains privately that they have the best moorings in the port. Only his chief clerk, Murro Danquist, has seen all six. This spring the six nations signed a new customs treaty that requires every mooring fee to be posted on the harbour office door by the Reaping Fair. He was married to Brisande, a sailmaker, for twenty years; they divorced fifteen years ago.",
+  "facts": [
+   {
+    "text": "Harbour master of the free port of Ellastre for twenty-three years, appointed by its merchant council; ships of six nations berth there.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "He keeps six separate fee books, one for each nation's ships, each with different mooring fees, and has told each nation's captains privately that they have the best moorings in the port.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "The new customs treaty signed by the six nations this spring requires him to post every mooring fee on the harbour office door by the Reaping Fair; the treaty commissioner Imbrecht will come to see it posted.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "His chief clerk Murro Danquist keeps the six fee books with him and has asked to be named deputy harbour master before the fees are posted.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Divorced from Brisande, a sailmaker of Ellastre, fifteen years ago; she says he could never tell her the same thing twice.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the best harbour master on the coast, whom every captain believes is on their side",
+  "resources": "a harbour master's salary and house, the pilot boats and the harbour watch, the goodwill of six nations' captains",
+  "problems": [
+   "six fee books that must become one list",
+   "a clerk who knows everything and wants promotion",
+   "a treaty commissioner coming to watch"
+  ]
+ },
+ "speech": {
+  "formality": "easy and courteous; switches to each captain's own language and manners",
+  "vocabulary": "harbour words, tide words and puns in four languages",
+  "sentence_len": "medium",
+  "tempo": "relaxed, with a well-timed pause before the pun",
+  "directness": "indirect; tells you what you want to hear and lets you work out the rest",
+  "politeness": "very polite, warm and unreadable",
+  "humor": "puns, often bad, always deliberate",
+  "accent": "Ellastre quayside with an elven lilt he puts on for the spire ships",
+  "gestures": [
+   "lifts one eyebrow higher than the other when a captain says something interesting",
+   "taps the speaking-trumpet against his palm while he thinks"
+  ],
+  "jargon": [
+   "she's making her number",
+   "the outer mole",
+   "a lie in the berth (a bad mooring)",
+   "slack water"
+  ],
+  "angry": "becomes very formal and gives the offender the worst berth in the harbour",
+  "frightened": "jokes more and sleeps less",
+  "excited": "talks to the ships themselves",
+  "shifts": {
+   "authority": "deferential and immovable",
+   "friends": "teasing and generous",
+   "family": "fond and evasive",
+   "strangers": "charming and watchful"
+  },
+  "samples": [
+   "Captain, she's a lovely ship and she deserves the inner berth. Don't tell the southern lads, mind. They think they have it.",
+   "The board today? 'A harbour master who cannot moor is at a loss for quays.' I know. I've been told. Twice before breakfast.",
+   "Murro, a deputy needs a clean ledger. Bring me a clean ledger and we'll talk about deputies."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced from Brisande, a sailmaker of Ellastre, fifteen years ago after twenty years of marriage; no children. His mother Hesta Wharley died twelve years ago and lies in the shipwrights' yard. His father Ithrendal, a high elf secretary at the spire city's envoy house, is alive and still in Ellastre; they eat together every Restday evening. He lives alone in the harbour master's house.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Murro Danquist",
+    "relation": "chief clerk of the harbour office",
+    "note": "keeps the six fee books; wants to be deputy"
+   },
+   {
+    "id": null,
+    "name": "Brisande",
+    "relation": "former wife, a sailmaker",
+    "note": "divorced fifteen years; civil when they meet on the quay"
+   },
+   {
+    "id": null,
+    "name": "Ithrendal",
+    "relation": "father, a high elf secretary at the spire city's envoy house",
+    "note": "Restday supper every week; never married Thalren's mother; is shown nothing of the fee books"
+   },
+   {
+    "id": null,
+    "name": "Imbrecht",
+    "relation": "treaty commissioner",
+    "note": "will come to see the fees posted by the Reaping Fair"
+   },
+   {
+    "id": null,
+    "name": "the captains of six nations",
+    "relation": "the port's regulars",
+    "note": "each believes they have the best moorings"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would be slow, courteous and full of jokes, and would never say anything he meant",
+   "when_attracted": "buys the person a drink every night for a month and tells them nothing true",
+   "expectations": "someone who does not need to know everything",
+   "openness": "closed",
+   "boundaries": "not looking; will not court anyone who works in the harbour or captains a ship in it",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "makes a pun, bows and means it when he says no harm done"
+  }
+ },
+ "schedule": {
+  "work": "the harbour office from dawn; the quays at every high water; the merchant council on Midweek; the pilot boats in bad weather",
+  "leisure": "drinking with a different nation's captains each evening; the whitebait stall",
+  "rest": "Restday mornings in his house on the office steps with the shutters closed; Restday evenings at supper with his father"
+ },
+ "hooks": [
+  "The new customs treaty requires Thalren to post every mooring fee on the harbour office door of Ellastre by the Reaping Fair, which would show each of the six nations' captains what the others pay.",
+  "Murro Danquist, who keeps the six fee books with Thalren, has asked to be named deputy harbour master before the fees are posted."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a harbour master in a sea coat on the quays; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-thalren-wharley.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+    "environment": "the Long Quay of Ellastre in the morning, tall ships of different rigs and flags moored behind, cranes and barrels, the harbour office with its chalkboard",
+    "pose": "hip-shot on the quay with his hands clasped at the small of his back, head tipped",
+    "expression": "a crooked knowing half-smile, one brow raised",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright morning harbour light",
+    "constraints": [
+     "black hair grey at the temples, tied back",
+     "lightly pointed ears",
+     "white line through the left eyebrow",
+     "brass speaking-trumpet on a cord"
+    ],
+    "negative": [
+     "pirate costume",
+     "cutlass",
+     "tricorn hat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-thalren-wharley.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+    "environment": "the bow of a pilot boat in the harbour mouth, a big merchant ship looming behind, oarsmen at the sweeps",
+    "pose": "standing braced in the bow and calling through the brass trumpet to the ship's deck",
+    "expression": "commanding and cheerful",
+    "framing": "half figure",
+    "lighting": "windy grey sea light",
+    "constraints": [
+     "spray",
+     "the merchant ship's side towering"
+    ],
+    "negative": [
+     "cannon fire",
+     "storm wreck"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His command of the pilot boats and the berths (identity.occupation, abilities.limits)."
+   },
+   {
+    "id": "npc-thalren-wharley.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The grey waistcoat and white linen shirt with the sleeves pushed up, dark breeches and soft shoes, the felt hat.",
+    "environment": "the whitebait stall on the quay at noon, a hot pan, a cook in a striped apron, gulls",
+    "pose": "leaning on the stall eating fried whitebait from a paper with his fingers",
+    "expression": "contented, licking salt from a thumb",
+    "framing": "half figure",
+    "lighting": "bright noon light",
+    "constraints": [
+     "paper of small fried fish",
+     "gulls waiting"
+    ],
+    "negative": [
+     "banquet",
+     "wine goblet"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He leaves the heavy coat in the office at noon (wardrobe.everyday).",
+    "life_basis": "His favourite whitebait from the quay stall (living.food.favourite)."
+   },
+   {
+    "id": "npc-thalren-wharley.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+    "environment": "the outside wall of the harbour office before dawn, a big slate board on an easel, a lantern hung beside it",
+    "pose": "chalking words on the board with one hand, a brass-hinged boxwood bevel held to the slate edge with the other",
+    "expression": "sly amusement at his own pun",
+    "framing": "half figure",
+    "lighting": "lantern light and blue pre-dawn",
+    "constraints": [
+     "the chalk words illegible from this angle",
+     "the boxwood bevel"
+    ],
+    "negative": [
+     "legible modern lettering",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His daily chalkboard pun and his mother's bevel (living.hobby, living.possession)."
+   },
+   {
+    "id": "npc-thalren-wharley.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+    "environment": "the inner room of the harbour office at night, six ledgers laid side by side on a table, a single candle",
+    "pose": "standing over the six open ledgers with both hands flat on the table edge, looking from one to the next",
+    "expression": "the smile gone, tired and afraid",
+    "framing": "half figure",
+    "lighting": "single candle, deep shadow",
+    "constraints": [
+     "six ledgers in a row",
+     "a treaty paper with a seal beside them"
+    ],
+    "negative": [
+     "blood",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His six secret fee books and the treaty that requires one posted list (history.facts secret, history.facts public)."
+   },
+   {
+    "id": "npc-thalren-wharley.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "The grey waistcoat and white linen shirt with the sleeves pushed up, dark breeches and soft shoes, the felt hat.",
+    "environment": "a crowded quayside tavern at evening, sailors of two different nations at one long table, cups and a lantern",
+    "pose": "sitting between two captains with a cup raised, one hand on each of their shoulders",
+    "expression": "easy laughter, eyes watchful",
+    "framing": "half figure, the captains in frame",
+    "lighting": "warm lantern light",
+    "constraints": [
+     "the captains in clearly different national dress",
+     "no weapons drawn"
+    ],
+    "negative": [
+     "brawl",
+     "romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He drinks with the crews in his waistcoat and shirtsleeves (wardrobe.everyday).",
+    "life_basis": "His evenings drinking with a different nation's captains (personality.social, schedule.leisure)."
+   },
+   {
+    "id": "npc-thalren-wharley.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A coat of black broadcloth with silver buttons over a grey waistcoat and white stock, dark breeches, polished shoes, and the port's chain of office with a silver anchor on a blue ribbon.",
+    "environment": "the council chamber of Ellastre's merchant council, a horseshoe table of merchants in fur-trimmed gowns, tall windows over the harbour",
+    "pose": "standing to report with a sheaf of papers, bowing slightly to the chair",
+    "expression": "smooth deference",
+    "framing": "half figure",
+    "lighting": "clear window light",
+    "constraints": [
+     "the chain of office",
+     "harbour visible through the window"
+    ],
+    "negative": [
+     "throne",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his black coat and chain of office at council sittings (wardrobe.formal)."
+   },
+   {
+    "id": "npc-thalren-wharley.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long double-breasted coat of dark blue wool with pewter buttons and turned-back cuffs, worn open over a grey waistcoat and a white linen shirt with a plain stock, dark breeches, black sea boots to the knee, a low felt hat with a curled brim, and a brass speaking-trumpet hung from a shoulder cord.",
+    "environment": "the harbour mouth at sunset, a tall ship clearing the outer mole under sail, the mole lamp lit",
+    "pose": "standing at the end of the mole lifting his hat high to the departing ship",
+    "expression": "real fondness, half-smile",
+    "framing": "full figure",
+    "lighting": "golden sunset backlight",
+    "constraints": [
+     "the ship under sail",
+     "his hat raised"
+    ],
+    "negative": [
+     "wreck",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of lifting his hat to every ship as she clears the harbour mouth (personality.habits, personality.engine.tic)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00808"
+}

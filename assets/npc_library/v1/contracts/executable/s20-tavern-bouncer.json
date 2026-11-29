@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s20-tavern-bouncer",
+   "source_digest": "38784cbeca8ad32aa6128d9d3577f5428a7629917bfe1ec83370f3d87e256808",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:25:00+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      55
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_sturdy_or_muscular_men",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 20 (inns, taverns, hospitality): 39 roles; adults except the mixed-age daughter/son roles; rooms, stock, prices, guests engine-owned; service never implies attraction, romance or consent. Row: Tavern Bouncer.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 25\u201355 is a plain range, now compiled as hard mandatory apparent_age between 25\u201355 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): men>=6 with token reviewed_sturdy_or_muscular.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, orc, beastkin, giantkin, half_orc are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "8 motifs (muscular human bouncer; gruff dwarf guard; imposing but gentle orc; alert beastkin bouncer; capable female bouncer; experienced retired adventurer; giantkin doorkeeper where supported; calm de-escalation specialist); minimums [1, 1, 1, 1, 1, 1, 1, 1], sum 8 <= qty 8; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 8 (source line 34). Row standard: 'Target 6/8 sturdy or muscular men. Actual employer, house rules and limited authority; no automatic violence, rank or invulnerability.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: adult bath roles non-explicit, ordinarily clothed, no sexual acts, erotic imagery, solicitation or minors; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: no automatic violence, rank or invulnerability."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "'giantkin doorkeeper where supported': giantkin is canonical; category allows equivalent substitution if unavailable."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 25\u201355 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "538b7755948540d16e3da5136c77486395bca6f761258e365598376e0a158b5a",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

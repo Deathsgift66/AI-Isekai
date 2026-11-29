@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s11-port-authority-official",
+   "source_digest": "3b6be8ae0b93dcc6afa20ffc55e3aa450509fcecb1a50d7ad2ed072de94e3635",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:23:28+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s11-port-authority-official (5 people): \"Only settlements with relevant ports and supported species. Assign actual shipping, berth and cargo oversight; no automatic control of naval forces or smuggling detection.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 5).",
+    "demographics_and_maturity": "Category 11: all adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); no universal beauty quota; clerk demographic is a stated preference only. Plain range '28\u201365' compiled as hard bracket (28, 65); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, merfolk, lizardfolk, beastkin, half_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate). World-conditional clause 'Only settlements with relevant ports and supported species' is a world, institution or engine-support condition checked at character review and campaign activation (NPC-13), not a contract rule; authorable as library content.",
+    "motif_minimums_and_distinctness": "5 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1] (sum 5 <= qty 5). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; reporting lines and delegation are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 11: original names, appearances and histories, no franchise copying; practical professional attire, no universal beauty quota; adult visual rules. Role-specific exclusion: 'no automatic control of naval forces or smuggling detection.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9d948252f85e1ed5203ff3cc49d5d06555b3fc5fd50e874b5314accb8956fa1e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

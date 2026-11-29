@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bethyra-hollach",
+ "status": "complete",
+ "identity": {
+  "full_name": "Bethyra Hollach",
+  "preferred_name": "Bethyra",
+  "titles": [
+   "Mother of the Kindling (to her followers)"
+  ],
+  "pronunciation": "beh-THIGH-ra HOLL-ach",
+  "aliases": [
+   "Mother Beth",
+   "the Kindler",
+   "the moor witch (to the lords' stewards)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 48,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "west, moor country",
+  "origin": "Trelloweth, a moorland hamlet in the west",
+  "social_class": "working; a former midwife who has given away everything she owned",
+  "class_band": "working",
+  "occupation": "midwife turned preacher, leader of the Kindling",
+  "roles": [
+   "s40-cult-leader"
+  ],
+  "engine_role": "midwife",
+  "faction": "the Kindling, a moorland sect of about forty",
+  "languages": [
+   "Common",
+   "old moor speech"
+  ],
+  "tier": "major",
+  "placement": {
+   "settlements": [
+    "village",
+    "wilderness"
+   ],
+   "site": "the Kindling's camp of turf huts in the old quarry at Scaddow Beck, on Hollow Moor",
+   "availability": "in the camp most days; preaching at moor crossroads and market crosses on market days; still called to births",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 160,
+  "build": "small, wiry and strong, broad hands and forearms from years of lifting and kneading",
+  "body_build": "lean",
+  "proportions": "short-legged and long-armed, square shoulders",
+  "skin": "fair, freckled and weather-browned, deeply creased around the eyes",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "deep copper-red going grey at the crown",
+   "length": "long, past the waist",
+   "texture": "thick and frizzed",
+   "style": "a single loose rope of a plait, never cut since the vision, tied with black thread"
+  },
+  "eyes": {
+   "color": "clear grey",
+   "shape": "large, round and very steady, rarely blinking"
+  },
+  "face": {
+   "structure": "square and weathered, strong cheekbones",
+   "brows": "light, almost invisible",
+   "nose": "short and broad",
+   "lips": "wide, chapped, quick to smile",
+   "jaw": "square and firm"
+  },
+  "facial_hair": "none",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "dense freckles across the nose and the backs of the hands",
+   "a shiny burn scar across the right palm and wrist"
+  ],
+  "posture": "upright and planted, leaning a little toward whoever she is speaking to",
+  "grooming": "clean but rough; hands scrubbed raw; hair never cut",
+  "accessories": [
+   "a midwife's leather satchel",
+   "a charcoal-black sash",
+   "a smoke-blackened hazel staff"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small, wiry, square-shouldered moorland woman of forty-eight, 160 cm, with broad strong hands and long arms. Thick frizzed deep copper-red hair going grey at the crown, worn in one long loose plait past the waist and tied with black thread. Large, round, very steady clear grey eyes under almost invisible light brows; a square weathered face with strong cheekbones, a short broad nose, wide chapped lips and a firm jaw. Fair skin, weather-browned and densely freckled, deeply creased at the eyes, a shiny burn scar across the right palm and wrist. She wears a mended undyed wool gown under a grey homespun smock, a charcoal-black sash at the waist, a brown shawl and a midwife's leather satchel; she is barefoot.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A plain undyed wool gown, much mended, under a sleeveless smock of grey homespun, a brown shawl crossed at the breast and knotted behind, bare feet in summer and wooden-soled clogs in winter; a midwife's leather satchel on a strap.",
+  "work": "The same undyed gown and grey smock with a charcoal-black sash tied at the waist, the sign of the Kindling, and a long grey wool cloak with the hood back; barefoot.",
+  "travel": "the grey cloak, a staff and nothing else; she walks everywhere barefoot until the frosts",
+  "formal": "she owns nothing finer; for a wedding or a naming she ties a sprig of heather into the black sash",
+  "combat": null,
+  "seasonal": "clogs, a second shawl and a sheepskin over the smock in winter, all given to her and all to be given away again",
+  "palette": "undyed wool, grey, charcoal black",
+  "materials": "homespun wool and leather",
+  "quality": "poor, mended and clean",
+  "customs": "the Kindling wear no dyed cloth but the black sash, and own no more than they can carry",
+  "upkeep": "washes her clothes in the beck every Restday"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 2,
+   "caution": -1,
+   "curiosity": -1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "her faith in the vision of fire before famine",
+   "mercy for the moor families who will starve if no one acts",
+   "keeping the Kindling safe and fed through the winter"
+  ],
+  "fears": [
+   "that the famine comes and she was too cowardly to do what was shown her",
+   "that her followers will suffer for what she alone decided"
+  ],
+  "goals": {
+   "short": [
+    "see the Kindling through the winter with enough oats and turf",
+    "settle a quarrel between two families in the camp over a goat"
+   ],
+   "long": [
+    "burn the lords' granaries at Carn Dellow before the grey blight in them spreads to the moor's seed",
+    "see the moor sown clean in a year without lords"
+   ]
+  },
+  "motivation": "She believes, completely, that she was shown the coming famine and the fire that alone can prevent it, and that refusing the vision would make her guilty of every death to come.",
+  "principles": [
+   "own nothing that another needs",
+   "never turn away a woman in labour, whoever she is",
+   "say the truth aloud whatever it costs"
+  ],
+  "strengths": [
+   "a skilled, calm and fearless midwife",
+   "a compelling preacher in plain words",
+   "endures cold, hunger and hard walking without complaint"
+  ],
+  "weaknesses": [
+   "no doubt at all once she is certain",
+   "will not listen to anyone who did not share the vision",
+   "takes every hardship as proof she is right"
+  ],
+  "habits": [
+   "warms her hands over every fire she passes and holds them there a moment too long",
+   "says 'hush now' before she says anything hard",
+   "gives away whatever she is given before nightfall"
+  ],
+  "humor": "warm and earthy; birthing-room jokes that make farm wives shriek",
+  "temperament": "earnest, warm and unshakable; gentle with the weak and absolutely immovable on the vision",
+  "social": "loved by her forty followers and by many moor mothers she delivered; distrusted by every steward and priest on the moor",
+  "authority": "polite to lords' stewards and indifferent to what they say",
+  "strangers": "asks if they have eaten, and then what they believe",
+  "kin": "never married; her grown son Treeve farms at Trelloweth and will not come to the camp",
+  "threatened": "stands still, speaks more softly and refuses to move",
+  "embarrassed": "laughs at herself loudly",
+  "fortune": "gives it away the same day",
+  "public_face": "Mother Beth, the moor midwife who gave away her cottage, preaches a coming famine at the crossroads and feeds forty people on oats and faith.",
+  "private_self": "A woman sure she has been chosen to burn the lords' grain to save the moor, who lies awake rehearsing how to keep her people out of the fire.",
+  "contradiction": "She has spent her life bringing children safely into the world and refuses to let anyone go hungry at her fire, yet she is planning to burn a winter's grain that hundreds of moor families need.",
+  "engine": {
+   "values": [
+    "faith",
+    "mercy",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "says 'hush now' first"
+  },
+  "temperament_tags": [
+   "earnest",
+   "warm",
+   "bold"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "hopeful",
+    "text": "serene and certain, warmer the harder the weather"
+   },
+   "ambition": {
+    "tag": "faith",
+    "text": "to fulfil the vision of fire before famine and see the moor sown clean"
+   },
+   "immediate_concern": "the camp's oat store will not last past midwinter and two families are quarrelling over a goat",
+   "long_term_concern": "the lords' stewards have started counting her followers at the market crosses",
+   "everyday_flaw": {
+    "tag": "stubborn",
+    "text": "will not take a different path once she has started walking"
+   },
+   "significant_flaw": {
+    "tag": "naive",
+    "text": "cannot imagine that the vision might be wrong, or what the fire would do to the families she means to save"
+   },
+   "fear_tags": [
+    "failure",
+    "harm_to_children"
+   ],
+   "value_tags": [
+    "faith",
+    "compassion",
+    "community"
+   ],
+   "possession": "her midwife's satchel and the bone birthing-hook her mother used before her",
+   "food": {
+    "favourite": "barley bannocks off the griddle with a scrape of salt butter, shared at a fire",
+    "disliked": "white wheaten bread from the lords' mills"
+   },
+   "hobby": "plaits rush mats and cradle-rushes for the camp's children and any mother who asks",
+   "opinion": "The lords store grain to sell it dear in a hungry year; a granary is a famine kept in a box.",
+   "triggers": [
+    {
+     "tag": "faith_mocked",
+     "text": "anyone laughing at the vision"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "a child cold or hungry anywhere she can see"
+    }
+   ],
+   "boundaries": "will not take payment for a birth, will not sleep under a lord's roof, will not let anyone kneel to her",
+   "life_outside": "births on the moor whatever the hour, plaiting rush mats by the fire, the camp's quarrels and meals, and long walks to the crossroads where she preaches"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "midwifery and herb-lore for childbirth",
+   "plain, moving preaching",
+   "moor craft: turf-cutting, weather and paths",
+   "settling quarrels"
+  ],
+  "limits": [
+   "no magic, prophecy or proof beyond her own conviction",
+   "no money, arms or office",
+   "her followers are farm folk with no fighting skill"
+  ]
+ },
+ "history": {
+  "biography": "Bethyra was a midwife's daughter on Hollow Moor and a midwife herself from seventeen, walking to every birth within a day's reach. She never married. At twenty-two she had a son, Treeve, by Kenver Daddow, a turf-cutter who went south to the tin workings before the birth and never came back, and she raised the boy alone between births. Four years ago, in a fever after delivering twins through a blizzard, she saw the moor burning and then the moor empty, with grey grain spilling from the lords' storehouses into the beck. She woke certain. Since then she has given her cottage to a widow, her savings to a dozen families and her life to preaching what she calls the Kindling: that the stored grain at Carn Dellow carries a grey blight that will ruin the moor's seed and starve every family on it unless it is burned before it is sown. About forty people, mostly poor families and young people with no land, live with her in turf huts in an old quarry. They share everything and are not unhappy. She still goes to any birth she is called to. Her plan to burn the granaries is real, and she has not told most of her followers.",
+  "facts": [
+   {
+    "text": "A former moor midwife who gave away her cottage and preaches a coming famine at moor crossroads and market crosses.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Kindling's oat store will not last past midwinter, and the Carn Dellow steward has begun counting her followers at the market crosses.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Leads about forty followers, the Kindling, who live in turf huts in the old quarry at Scaddow Beck on Hollow Moor and share all they have.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "With three of her closest followers she means to burn the lords' granaries at Carn Dellow before the spring sowing.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "a holy woman to poor moor families and a dangerous madwoman to the stewards; every mother on the moor knows her hands",
+  "resources": "forty followers, a camp of turf huts, a few goats, a small oat store, the gratitude of many moor families",
+  "problems": [
+   "not enough food for the winter",
+   "stewards counting her people",
+   "a son who will not speak to her"
+  ]
+ },
+ "speech": {
+  "formality": "plain and familiar; calls everyone 'my love' or 'my duck'",
+  "vocabulary": "farm and birthing words, old moor speech, scripture of her own making",
+  "sentence_len": "medium",
+  "tempo": "slow and warm, rising when she preaches",
+  "directness": "completely direct",
+  "politeness": "kindly to everyone, deferential to no one",
+  "humor": "earthy birthing-room jokes",
+  "accent": "broad west moor, rolled r and long vowels",
+  "gestures": [
+   "holds her hands out to the nearest fire",
+   "lays a hand flat on the listener's arm"
+  ],
+  "jargon": [
+   "the Kindling",
+   "the grey ear",
+   "the clean sowing",
+   "lying-in"
+  ],
+  "angry": "goes quiet and sad rather than loud",
+  "frightened": "prays aloud in moor speech",
+  "excited": "preaches to whoever is nearest",
+  "shifts": {
+   "authority": "politely immovable",
+   "friends": "motherly and teasing",
+   "family": "pleading with her son, then silent",
+   "strangers": "kind and searching"
+  },
+  "samples": [
+   "Hush now, my love. Push when I tell you and not before. There. There's a head, look. You're doing it.",
+   "Hush now. I'm not asking you to believe me. I'm asking you to walk up to Carn Dellow and smell those stores, and then tell me they're sweet.",
+   "Take the shawl. No, take it. I had it from Senara last week and she had it from someone before that. It's not mine to keep.",
+   "When it's done they'll call me wicked, and they'll be right, and they'll eat in the spring."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. Her son Treeve Hollach, twenty-six, whose father Kenver Daddow left for the southern tin workings before he was born and was not heard of again, farms a smallholding at Trelloweth with his wife and refuses to visit the camp. Her mother, also a midwife, is dead.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Treeve Hollach",
+    "relation": "son",
+    "note": "farms at Trelloweth; will not come to the camp"
+   },
+   {
+    "id": null,
+    "name": "Senara Quiller",
+    "relation": "follower and friend",
+    "note": "a young weaver with no land, one of the three who know the plan"
+   },
+   {
+    "id": null,
+    "name": "Steward Halbert Coyne",
+    "relation": "adversary",
+    "note": "the Carn Dellow lords' steward, who counts her followers"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "as on the moor: a man would walk with her to births and cut her turf, and it would be understood; one did, once, and went south",
+   "when_attracted": "she would notice, laugh at herself and set it aside for the vision",
+   "expectations": "someone who shared the Kindling entirely",
+   "openness": "open",
+   "boundaries": "nothing that would distract from the work she has been given",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs and blesses them"
+  }
+ },
+ "schedule": {
+  "work": "births whenever called; preaching at crossroads on market days; the camp's work and quarrels",
+  "leisure": "plaiting rush mats by the evening fire",
+  "rest": "a turf hut shared with two orphaned sisters she took in, at the quarry camp"
+ },
+ "hooks": [
+  "Bethyra Hollach and three followers intend to burn the lords' granaries at Carn Dellow before the spring sowing.",
+  "The Kindling's oat store will not last past midwinter, and the Carn Dellow steward has started counting her followers."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: plain, poor homespun dress and moorland scenes; no fire scene shows harm to anyone.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bethyra-hollach.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "The same undyed gown and grey smock with a charcoal-black sash tied at the waist, the sign of the Kindling, and a long grey wool cloak with the hood back; barefoot.",
+    "environment": "a moorland crossroads with a weathered stone cross, heather and low cloud, a few farm folk listening",
+    "pose": "standing barefoot by the cross with the hazel staff, one broad hand raised",
+    "expression": "earnest, open and certain",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "soft grey moorland light",
+    "constraints": [
+     "long loose red plait greying at the crown",
+     "black sash",
+     "burn scar on the right palm"
+    ],
+    "negative": [
+     "flames around her",
+     "crown",
+     "glowing eyes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bethyra-hollach.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A plain undyed wool gown, much mended, under a sleeveless smock of grey homespun, a brown shawl crossed at the breast and knotted behind, bare feet in summer and wooden-soled clogs in winter; a midwife's leather satchel on a strap.",
+    "environment": "a moorland cottage bedroom lit by a rush candle, a woman in labour's bed seen only as blankets, a kettle on the fire",
+    "pose": "kneeling at the bedside with her sleeves rolled, hands washed, satchel open",
+    "expression": "calm, kind and absolutely focused",
+    "framing": "waist up at the bedside",
+    "lighting": "rush-candle and firelight",
+    "constraints": [
+     "midwife's satchel and bone hook",
+     "the mother seen only as a shape under the blankets"
+    ],
+    "negative": [
+     "blood",
+     "gore"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At a birth she leaves off the cloak and works in her gown and smock (wardrobe.everyday).",
+    "life_basis": "Her lifelong work as a midwife, still answering every birth (identity.occupation, personality.principles)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A plain undyed wool gown, much mended, under a sleeveless smock of grey homespun, a brown shawl crossed at the breast and knotted behind, bare feet in summer and wooden-soled clogs in winter; a midwife's leather satchel on a strap.",
+    "environment": "the quarry camp at evening, turf huts, a cookfire with a griddle of barley bannocks, followers in grey sitting around",
+    "pose": "handing bannocks round from the griddle",
+    "expression": "warm and laughing",
+    "framing": "full figure among the followers",
+    "lighting": "firelight and blue dusk",
+    "constraints": [
+     "poor ordinary camp",
+     "barley bannocks"
+    ],
+    "negative": [
+     "feast",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in the camp in her everyday gown and smock (wardrobe.everyday).",
+    "life_basis": "Her shared meals with the Kindling and favourite food (living.food, living.life_outside)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A plain undyed wool gown, much mended, under a sleeveless smock of grey homespun, a brown shawl crossed at the breast and knotted behind, bare feet in summer and wooden-soled clogs in winter; a midwife's leather satchel on a strap.",
+    "environment": "inside a turf hut by a small fire, bundles of rushes, a half-made cradle mat",
+    "pose": "plaiting a rush mat on her knees",
+    "expression": "peaceful, humming",
+    "framing": "waist up",
+    "lighting": "warm small firelight",
+    "constraints": [
+     "rushes and a cradle mat"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Evening in the hut in her everyday clothes (wardrobe.everyday).",
+    "life_basis": "Her hobby of plaiting rush mats for the camp's children and mothers (living.hobby)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "The same undyed gown and grey smock with a charcoal-black sash tied at the waist, the sign of the Kindling, and a long grey wool cloak with the hood back; barefoot.",
+    "environment": "a farmyard gate at Trelloweth, a young man in work clothes closing the gate in her face, a farmhouse behind",
+    "pose": "standing at the closed gate with one hand on the top bar, grey cloak hanging with the hood back",
+    "expression": "grief, mouth trembling, eyes still steady",
+    "framing": "half figure at the gate, hand on the top bar and sash in frame",
+    "lighting": "flat overcast light",
+    "constraints": [
+     "same face and long loose red plait greying at the crown",
+     "charcoal-black sash at the waist",
+     "grey cloak with the hood back"
+    ],
+    "negative": [
+     "anger",
+     "violence",
+     "shawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her estranged son Treeve who will not come to the camp (relationships.family_note, personality.kin)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "The same undyed gown and grey smock with a charcoal-black sash tied at the waist, the sign of the Kindling, and a long grey wool cloak with the hood back; barefoot.",
+    "environment": "a market cross in a moor town on market day, stalls of turnips and wool, a steward on horseback watching from the side",
+    "pose": "preaching from the steps of the cross to a mixed crowd, some listening, some jeering",
+    "expression": "fervent and loving",
+    "framing": "full figure, crowd around",
+    "lighting": "bright windy daylight",
+    "constraints": [
+     "ordinary market crowd",
+     "steward watching, not acting"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her market-day preaching and the stewards counting her followers (schedule.work, living.long_term_concern)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A heavy grey wool cloak with the hood up over the plait, a sheepskin over the smock, wooden-soled clogs and a second brown shawl wound round her throat.",
+    "environment": "the moor in snow, a track of footprints, the quarry camp's smoke in the distance",
+    "pose": "trudging forward with the hazel staff, satchel under the cloak",
+    "expression": "set and uncomplaining",
+    "framing": "full figure in the snow",
+    "lighting": "cold white light",
+    "constraints": [
+     "same face, the plait's end showing"
+    ],
+    "negative": [
+     "summer"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Winter on the moor she wears the clogs, sheepskin and second shawl she was given (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-bethyra-hollach.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The same undyed gown and grey smock with a charcoal-black sash tied at the waist, the sign of the Kindling, and a long grey wool cloak with the hood back; barefoot.",
+    "environment": "a hillside at night above a dark group of stone granaries, three cloaked followers waiting behind her with unlit lanterns",
+    "pose": "standing with her scarred right hand held over a small fire in a pot, looking down at the granaries",
+    "expression": "solemn, sorrowful and resolved",
+    "framing": "full figure, granaries below",
+    "lighting": "a small fire's glow and starlight",
+    "constraints": [
+     "no burning buildings",
+     "no one harmed"
+    ],
+    "negative": [
+     "explosions",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her private plan to burn the Carn Dellow granaries and her habit of holding her hands to fires (history.facts private, personality.habits)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

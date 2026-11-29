@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s01-adventurer-magic-instructor",
+   "source_digest": "86ad17d5eab5c3aef59aaa2d38e1af83967b45296b8050907eae9a8f5b429baf",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:07:40+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 27: Adventurer Magic Instructor, 8 people. Standard: \"One per discipline; spell traditions must exist in the world pack; substitute canonical equivalent if necessary. No unlimited magic.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 01: all guild staff adults (actual age >= max(18, species adult_at)); apparent-age column '30\u201365' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 65] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'high_elf; human; gnome; dwarf; wood_elf; dark_elf; half_elf; demonkin' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('spell traditions must exist in the world pack'; 'substitute canonical equivalent if necessary') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "8 motifs (High elf formal arcane scholar; human elemental battlemage; gnome experimental artificer; dwarf rune teacher; wood elf nature-magic mentor; dark elf wards/illusion specialist; support/healing magic teacher; eccentric magical theory lecturer) each minimum 1; sum 8 <= qty 8, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational); guild staff role boundaries stated by the row; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 01: original culturally differentiated names, no repeated first names within role, late-medieval uniforms, no scandalous workplace clothing; master NPC-10 image rules apply unchanged",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'No unlimited magic' are qualitative character-review checks, not typed predicates. Conditional wording flagged (conditional_language) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "7236f9010ca58115fab12fa844533de9b3f059ade347ca49c4bac033c29aacbe",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

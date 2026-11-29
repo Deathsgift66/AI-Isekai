@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s44-supportive-parent",
+   "source_digest": "508a651107aae1187195f17b516be13324e829d1d4baec924d34c13a4fa531f3",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:31:05+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      85
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "gendered_motif_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Supportive Parent: 24 people. Source: 'Four per motif; actual family links and resources'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened. Strengthened here: gendered_motif_women >= 4 from gendered motif(s) 'encouraging mother' at their motif minimums (gendered titles preserve role meaning); gendered_motif_men >= 4 from gendered motif(s) 'encouraging father' at their motif minimums (gendered titles preserve role meaning).",
+    "demographics_and_maturity": "Apparent-age column '30\u201385' is a plain range, now a hard bracket appearance.apparent_age between 30/85 (NPC-18/19), with the gte 20 adult floor. Quotas: gendered_motif_women >= 4 [identity.gender in female/woman]; gendered_motif_men >= 4 [identity.gender in male/man].",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [4, 4, 4, 4, 4, 4] (sum 24 of 24) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Relationship overlay on an occupational primary; actual NPC links, one-sided feelings not mirrored, no automatic romance or outcome; relationship standards inherited.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 4 from gendered motif(s) 'encouraging mother' at their motif minimums (gendered titles preserve role meaning)."
+    },
+    {
+     "id": "r9-strengthen-2",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_men >= 4 from gendered motif(s) 'encouraging father' at their motif minimums (gendered titles preserve role meaning)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "71ffe1281c7bd4ea7c4d16a096da34537f81ae4a9f7ce971950adb2ed5a2dc7b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

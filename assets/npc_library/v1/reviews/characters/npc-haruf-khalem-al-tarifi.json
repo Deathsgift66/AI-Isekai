@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-haruf-khalem-al-tarifi",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:10:49+00:00",
+ "content_hash": "60bc4ac094be51d2fd537ffb4127d713bdc27f53949bca05cfc3a3a37e72e2ce",
+ "contracts": {
+  "s10-royal-chef": "7a833c18c836c4c12ce57e306cbd778987a96dc3280917db3d2ed4addf2d8c4b",
+  "s42-royal-chef-who-cannot-cook-ordinary-food": "8f3597c0e6a4d4ad604de3925b699cbd7c03306df2a033284649b8d8e90c6cf3"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sugar-glass birds as a signature also belong to Teekra of the Fulmar Skerry flight (batch 3, sugar-bird seller); two profiles, within the one-other limit, and the settings differ (palace banquet vs fair handcart); originality scored down. 'Scraped from the bottom of the pan' food shared with Toruki in batch 5 (two profiles). Slot 08 shows the established dawn walk to the Blue Step (fact 5) rather than his banquet accomplishment; defensible as the defining moment of the s42 premise, scored down slightly."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s10-royal-chef": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nineteen years master of the Sayyar banquet kitchen: thirty cooks, provisioning at the dawn spice market, cold store and hygiene, state banquets for a hundred.",
+   "source_standard_evidence": "Adult man, apparent 50 (28-65); master human banquet chef; court menus, real ingredients (saffron, lamb, sugar-glass), no species diets.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s42-royal-chef-who-cannot-cook-ordinary-food": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "His first plain lentil dinner for the prince went up with nine components and gold leaf; one more and the dock-raised under-cook takes the prince's table.",
+   "source_standard_evidence": "Adult, apparent 50 (25-70); banquet specialist; narrow skill, not compulsory failure (he could, and walks to his ex-wife's lentil house twice without going in).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 3
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-randar-raunsen",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:30:22+00:00",
+ "content_hash": "ed6bfe7cf81ad8d74aba76133550be50372d6fdc9bf352205edda81e279d5cff",
+ "contracts": {
+  "s12-heavy-cavalry-knight": "61c9f046f632179395246b1f0a92d3e360e7e7655bbf0c71aa1caacea6b7082f",
+  "s42-knight-who-is-afraid-of-horses": "8efa9cce0d45159f90d8ca2fa86ed17d431815e26ffb6b8bd2560d552f01e64e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-premise-velenka",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: the ageing-mount-at-a-muster device is gone (no Dunbelle, inspection or farrier anywhere). New obstacle: the marshal's order that every knight remount alone and his request for the captaincy, against Randar's established mounting from above (facts[2],[5],[6]); distinct from npc-velenka-dolany and npc-zhavorak-of-the-ironstone-line."
+  },
+  {
+   "id": "fix1-spurs",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: slot 08 (nine years ago, before knighthood) has 'no spurs' in clothing and constraints."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-heavy-cavalry-knight": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Knight of the Duke of Frosthelm's heavy horse, captain of the Twelve four years; full plate, lance, barded destrier, tilt-yard drill (facts[0], wardrobe.work).",
+   "source_standard_evidence": "Noble human heavy knight: eldest son of the holder of Ormsgard, knighted in the yard at twenty-four; noble human heavy knight motif.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s42-knight-who-is-afraid-of-horses": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cannot approach a horse on the ground since being dragged at fourteen; mounts from above; tells every new man of his fear (facts[1-4]).",
+   "source_standard_evidence": "Horse-wary guard: the fear is open and costs him (marshal's remount order, captaincy at stake); horse-wary guard motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

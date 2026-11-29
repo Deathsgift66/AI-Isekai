@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-smudge",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T21:13:02+00:00",
+ "content_hash": "b995faad2632849890efbcf2c175481b8903b2ab6701c9d5be05f28c0ab07b31",
+ "contracts": {
+  "s43-inn-mascot": "7eaaea5942ba1cffd745f697ec2590fcbe2d2c582ca13af59df30b25c1276680"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix round: the regulars' cup bet now stated in facts[1], so hook 1 is fully backed (NPC-27 resolved)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-inn-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Tavern cat and cellar mouser of the Hammered Cup seven years (facts[0], nature).",
+   "source_standard_evidence": "kind:cat, animal class, library-only (never deployable); ordinary cat, no speech or magic; PG only; inn cat motif; reciprocal link with npc-zarifa-oudaan.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

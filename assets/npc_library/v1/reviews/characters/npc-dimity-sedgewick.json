@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-dimity-sedgewick",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:58:38+00:00",
+ "content_hash": "641b44a4655a98bc34543c7842e804d6b166370cbfe16455ba1f111ad0f1e6b8",
+ "contracts": {
+  "s19-bookbinder": "569e760a650c6fbc0e13257c4eed855c0d1d43d3c29729224c381613330518f2"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "cross-profile-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Anonymous-satire device also appears in Grisold Pilsworth (different role, shape and stakes); two profiles, accepted as a natural overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-bookbinder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Rebinds ledgers, prayer books and spellbooks in the Gap, Ambleby, for twelve years (facts[0]).",
+   "source_standard_evidence": "Halfling practical book artisan who reads what she binds; secret knowledge of the Gooseberry Letters is one secret fact; shy_flustered, open, ordinary presentation.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

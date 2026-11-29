@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-ingvar-kolbeinsen",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:55:42+00:00",
+ "content_hash": "3b73d28dc2429fbe4cb5c585c0fc57f1ec20269ea2ee644cd6aa1862c210017e",
+ "contracts": {
+  "s09-baron-baroness": "96dbcea092c185ec1d3b44a644e42cfba89defdba9cf30f5e1cf06a889a7d09c"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 'whets every scythe ... on Restday evenings' is unique; schedule.leisure and life_outside updated, no boundary-walk residue. 35 at father's death nine years ago = 44; twelve-year mortgage, thirty gold interest consistent."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s09-baron-baroness": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Baron of Lidstad for nine years, works his own home farm, holds three farms and a hamlet of the crown under a mortgage; v02, v07.",
+   "source_standard_evidence": "Human man, apparent 44, attractive (src_attractive met); impoverished small-estate baron motif; crown service, cannot sell land without leave.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-gimbelle-wheelbrook",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:27:56+00:00",
+ "content_hash": "6d12cef7bfba995d6251ee95eeae99cd056078f523e3b81f5444d3c87c6a12f1",
+ "contracts": {
+  "s34-ordinary-village-resident": "6780f41ea6613d7337fd04ce05b37463fae7ee90f2027a8073ff8c1327686bba"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Pemberly renamed Furlowe in facts, hook, others and sample; no trace of Pemberly in NPC/; Furlowe CLEAR and unique."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-ordinary-village-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "smallholder: grows vegetables and prize onions on an acre at the end of Garthby and sells the surplus at the village gate; Gimbelle Wheelbrook came to Garthby from the Wheelbrook pump-and-sluice workshop four years ago and bought a cottage and an acre at the far end of the village; her onions have been the biggest in Garthby for three summers.",
+   "source_standard_evidence": "Motif 6 'rural newcomer' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

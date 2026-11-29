@@ -1,0 +1,263 @@
+{
+  "version": 1,
+  "_doc": "Phase 50, scene craft (docs/systems/50_scene_craft.md). PRESENTATION ONLY: every switch here shapes what the narrator is shown or how its text is tidied; none writes an event, and the file is a presentation input (narration.PRESENTATION_INPUTS), never a replay rule. Each piece has its own `enabled` switch; off means the engine behaves as before phase 50.",
+  "establishing": {
+    "enabled": true,
+    "_doc": "Idea 2 of the film research: one arrival line from three code-picked slots (light and weather from the clock, one concrete detail from the place's own canon, one thing a present person is doing from the timetable; nobody present: a stillness detail). A first visit and a return after a day or more get the fuller forms; a return inside the day keeps its short 'Back at' line and only swaps the bare 'X is here' for what X is doing.",
+    "variety_window": 3,
+    "wake_minutes": 360,
+    "forms": {"first_visit": "full", "return_after_absence": "mid", "familiar": "short"},
+    "classes": {"clear": "fair", "hazy": "fair", "wind": "fair", "overcast": "grey", "drizzle": "grey", "fog": "grey", "snow": "grey",
+                "sleet": "grey", "rain": "dark", "thunderstorm": "dark", "blizzard": "dark"},
+    "light": {
+      "fair": {
+        "deep night": ["a few stars over the roofs", "the moon laying pale edges on everything"],
+        "dawn": ["the first light thin and cold", "a pale line of sun at the roof edges"],
+        "morning": ["low sun slanting down the lane", "clear light on every wall"],
+        "midday": ["the sun straight overhead, shadows pulled small", "hard white light on the stones"],
+        "afternoon": ["long warm light across the yards", "the sun well past its height"],
+        "evening": ["the light going amber", "long shadows reaching east"],
+        "night": ["lamplight in the windows and stars above", "the last glow gone from the sky"]
+      },
+      "grey": {
+        "deep night": ["a dark sky with no stars", "a heavy, starless dark"],
+        "dawn": ["a grey light coming up slowly", "the first light arriving without colour"],
+        "morning": ["flat grey light with no shadows in it", "a colourless, even light"],
+        "midday": ["a dull light that never gets brighter", "the day stuck at one grey"],
+        "afternoon": ["a flat light under a low sky", "the sky low and the light dull"],
+        "evening": ["the grey light fading early", "dusk coming on without a sunset"],
+        "night": ["darkness settling under the cloud", "no moon showing through the cloud"]
+      },
+      "dark": {
+        "deep night": ["a black dark and the sound of water", "a dark so deep the lanes are only sounds"],
+        "dawn": ["a light so dim it could be night", "grey seeping up behind the weather"],
+        "morning": ["a light as dim as dusk", "daylight barely getting through"],
+        "midday": ["a gloom like evening", "heavy cloud taking the day"],
+        "afternoon": ["a gloom gathering under the weather", "the light failing early"],
+        "evening": ["dusk coming early and wet", "the dark arriving before its time"],
+        "night": ["a wet black dark", "the few lamps smeared in the wet"]
+      }
+    },
+    "full": [
+      "You come to {place} {part_at}, {wx_under}, with {light}.",
+      "The way brings you to {place} {part_at}, {wx_under}: {light}.",
+      "Reaching {place} {part_at} {wx_under}, you find {light}.",
+      "{light_cap}, and {place} comes into view {wx_under}.",
+      "You reach {place} {part_at}, {wx_under}; {light}."
+    ],
+    "mid": [
+      "You are back at {place} {part_at}, {wx_under}, with {light}.",
+      "{place} again {part_at}, {wx_under}: {light}.",
+      "Back again at {place} {part_at}, {wx_under}; {light}.",
+      "Once more {place}, {part_at}, {wx_under}, with {light}."
+    ],
+    "indoor": [
+      "You step into {place} {part_at}; outside it is {wx_is}.",
+      "{place}, {part_at}, and outside it is {wx_is}.",
+      "{place} {part_at}. Outside it is {wx_is}."
+    ],
+    "wake": [
+      "Outside, the day goes on {wx_under}, with {light}.",
+      "All around, it is {wx_is}, with {light}.",
+      "It is {wx_is} now, with {light}.",
+      "The sky shows {light}, and it is {wx_is}."
+    ],
+    "detail": [
+      "{detail_cap}.",
+      "Here, {detail}.",
+      "You notice {detail}.",
+      "Your eye goes to {detail}.",
+      "Nearby, {detail}."
+    ],
+    "doing": [
+      "{who} is {doing}.",
+      "Close by, {who} is {doing}.",
+      "{who} is {doing} nearby.",
+      "You see {who} {doing}.",
+      "Not far off, {who} is {doing}."
+    ],
+    "still": [
+      "No one is about; there is only {sound}.",
+      "Nobody is in sight, and {sound} is all you hear.",
+      "It is empty of people, and {sound} fills the quiet.",
+      "You have the place to yourself, with {sound} for company."
+    ],
+    "sounds": {
+      "clear": "a bird somewhere out of sight", "hazy": "the far murmur of the town", "wind": "the wind worrying a loose shutter",
+      "overcast": "the damp hush of the low cloud", "drizzle": "the drip from the eaves", "fog": "the muffled quiet of the fog",
+      "snow": "the soft creak of settling snow", "sleet": "the tick of sleet on the roofs", "rain": "the rain on the roofs",
+      "thunderstorm": "thunder rolling over the roofs", "blizzard": "the howl of the wind in the lanes"
+    },
+    "activity": {
+      "post": {
+        "smith": ["hammering iron on the anvil", "working the bellows", "turning a blade in the coals"],
+        "stallholder": ["setting out goods", "calling prices over the stall", "straightening a tray of wares"],
+        "innkeeper": ["wiping down the counter", "drawing ale", "stacking cups behind the bar"],
+        "gate warden": ["watching who comes and goes", "checking a cart at the gate"],
+        "night watchman": ["trimming a lantern", "walking the beat"],
+        "chapel keeper": ["trimming candles", "sweeping the threshold"],
+        "sexton": ["clearing leaves from between the markers", "leaning on a spade"],
+        "crier": ["rehearsing the day's news under their breath", "ringing a hand bell"],
+        "ferryman": ["coiling rope", "checking the mooring"],
+        "water carrier": ["hauling a full yoke", "filling a pail"],
+        "guild clerk": ["writing in a ledger", "sorting papers"],
+        "scribe": ["copying out a page", "sanding fresh ink"],
+        "fence": ["watching the street from a doorway", "turning a coin over"],
+        "beggar": ["sitting with a cup held out", "watching the passers-by"],
+        "porter": ["shifting a load", "waiting by a barrow"],
+        "widow": ["sweeping her step", "mending by the door"],
+        "apprentice": ["running an errand", "sweeping up"],
+        "drover": ["checking a halter", "keeping a tired animal still"],
+        "fiddler": ["tuning a string", "playing a few idle bars"],
+        "midwife": ["packing a basket", "stopping to talk low with a neighbour"],
+        "herbalist": ["sorting bundles of leaves", "bruising something green in a bowl"],
+        "default": ["going about their work", "busy with the day's work"]
+      },
+      "inn": ["sitting over a cup", "taking their ease", "talking low over a drink"],
+      "rest": ["resting where they sit", "easing tired feet", "keeping to themselves"],
+      "away": ["passing through", "stopping only a moment on the way elsewhere"]
+    }
+  },
+  "bridge": {
+    "enabled": true,
+    "_doc": "Idea 3 of the film research: a 2-4 line engine-written bridge, built by code from the chronicle (the PC's own perceived events) and the threads the PC knows of (open promises and debts, clues of an open mystery they hold). Printed before the prompt when a campaign is reopened; the lead of the next scene after a turn that passed more than `skip_minutes` (a season's rest, a long journey, a multi-day wait). Never a hidden thread: nothing the PC did not perceive or learn appears.",
+    "skip_minutes": 2880,
+    "window_days": 3,
+    "max_events": 2,
+    "max_threads": 2,
+    "max_lines": 4,
+    "event_skip_prefixes": ["You came to"],
+    "labels": {"where": "You are at {place}, {part_at}, {outside}.", "events": "Lately: {events}", "skip_events": "While time passed: {events}",
+               "quiet": "Not much has happened yet.", "skip_quiet": "The days passed quietly.", "threads": "Still hanging: {threads}",
+               "item": "{wording}", "due": " (due {when})", "clue": "you are still working out what is behind this: {clue}"},
+    "indoor_outside": "outside it is {wx_is}",
+    "outdoor_outside": "{wx_under}"
+  },
+  "ending": {
+    "enabled": true,
+    "_doc": "Idea 3 (hook-first and a deliberate ending, OpenArt practice): each model-written scene records its ending type (hook, payoff, quiet, cliffhanger-question, last-words) in its metadata, and the same type does not run more than `max_run` scenes in a row where pacing allows it (not just after something hard, and not on a compressed stretch).",
+    "max_run": 3,
+    "free_modes": ["aftermath", "compress"],
+    "kinds": {"action": "payoff", "place": "quiet", "turns_away": "quiet", "silence": "quiet", "last_words": "last-words"},
+    "types": ["hook", "payoff", "quiet", "cliffhanger-question", "last-words"]
+  },
+  "one_action": {
+    "enabled": true,
+    "_doc": "Idea 1 of the film research: one action and one focus per beat. Engine side, before the model is called: an engine sentence that carries two actions by different subjects is split into two sentences, and past `max_beats` beats in one call the scenery beats (a person coming or going, a plain observation) beyond the cap become optional, never a speech or the stop beat. Output side, never a regeneration: a model sentence that crams two actions by different subjects is split in code at the join.",
+    "max_beats": 4,
+    "optional_kinds": ["change", "observe"],
+    "joins": [", and then ", ", and ", " and ", ", then ", ", while ", ", as ", "; and "],
+    "min_clause_words": 3
+  },
+  "rhythm": {
+    "enabled": true,
+    "_doc": "Idea 4 of the film research: cut rhythm. Pacing and variety track scene TYPE and closings but not scene LENGTH, so a quiet stretch can run at one length. When the last `run` model-written scenes (of the last `window`) all sit within `same_band` of one length, the next word target is moved out of that band by a bounded, hash-chosen amount (at most `jitter` of the run's length) inside the pacing band (the floor and the lane ceiling). A weighty moment may only be lengthened, an aftermath only shortened, a compressed stretch and the reflex lane are left alone. The player's length setting still multiplies the result.",
+    "window": 10,
+    "run": 3,
+    "same_band": 0.15,
+    "jitter": 0.35,
+    "free_modes": ["compress"]
+  },
+  "style_bible": {
+    "enabled": true,
+    "_doc": "Idea 7 of the film research: a locked style block per campaign, derived once from the brief's tone by this table (the preset whose keywords the tone matches most; the default when none does), written into the cached campaign block of the narrator's prompt. A pure function of the tone text, so it is identical on every turn of the campaign.",
+    "default": "plain",
+    "lead": "STYLE BIBLE (locked for this campaign; every scene keeps it). Tone: {words}. Never write in the register of: {banned}. Rhythm: {rhythm}",
+    "presets": {
+      "plain": {"match": [], "words": ["plain", "specific", "grounded"],
+                "banned": ["purple prose", "stock fantasy epithets", "modern slang", "winking jokes", "melodrama"],
+                "rhythm": "mostly short and medium sentences, one long one at a high point, endings that stop plainly."},
+      "grounded": {"match": ["grounded", "low fantasy", "gritty", "realistic", "hopeful", "quiet", "weight", "down-to-earth"],
+                   "words": ["grounded", "plain", "weighty", "quietly hopeful"],
+                   "banned": ["purple prose", "tapestry or symphony metaphors", "grimdark relish", "quips", "modern slang"],
+                   "rhythm": "short and medium sentences; violence short and heavy; one long sentence only at a peak; endings that stop plainly."},
+      "gothic": {"match": ["gothic", "dark", "grim", "horror", "dread", "haunted", "bleak", "macabre", "eerie"],
+                 "words": ["gloomy", "restrained", "uneasy", "close"],
+                 "banned": ["jump-scare shouting", "gore for its own sake", "cheerful quips", "modern slang", "stock vampire phrases"],
+                 "rhythm": "long, slow sentences that tighten into short ones at a fright; silence left in; endings that leave a chill, not an explanation."},
+      "pastoral": {"match": ["cozy", "cosy", "gentle", "pastoral", "gentle", "warm", "slice of life", "wholesome", "soft"],
+                   "words": ["warm", "unhurried", "kind", "small"],
+                   "banned": ["cruelty for effect", "sarcasm", "modern slang", "grand destiny talk", "sugary gush"],
+                   "rhythm": "easy medium sentences with room for small things; few sharp turns; endings that settle."},
+      "heroic": {"match": ["epic", "heroic", "high fantasy", "adventure", "legend", "swashbuckling", "grand", "mythic"],
+                 "words": ["bold", "clear", "rising", "vivid"],
+                 "banned": ["overwrought prophecy", "chosen-one cliches", "modern slang", "pastiche of famous lines", "sneering"],
+                 "rhythm": "clean sentences that gather speed in action and breathe after it; one long rolling sentence at a climax."},
+      "wry": {"match": ["wry", "comic", "comedy", "funny", "humor", "humour", "satire", "satirical", "witty", "farce", "light-hearted"],
+              "words": ["dry", "quick", "light", "observant"],
+              "banned": ["explaining the joke", "modern slang", "pop-culture references", "mean-spirited mockery", "constant quips"],
+              "rhythm": "short sentences with a dry turn at the end; no more than one joke to a scene; plain endings."}
+    }
+  },
+  "look": {
+    "enabled": true,
+    "_doc": "Idea 8 of the film research: a fixed two-detail look for every person and place, so a second telling never changes it. Chosen from these tables by a hash of (seed, entity id) alone, from the role's table (and the species' when the entity records one), so it never drifts and never writes an event. People: two of hair, eyes, build, mark. Places: a door-or-sign colour and one finish, from the kind's table. Shown in the reference sheet (a person's 'visibly') and the scene card (a place); a model sentence that says otherwise of the one person it names is dropped. Colours and builds are grouped: 'fair' and 'blond' agree, 'fair' and 'black' do not.",
+    "ambiguous": {"build": ["slight", "stout", "squat", "rangy"]},
+    "pairs": [["hair", "eyes"], ["hair", "build"], ["build", "mark"], ["eyes", "mark"], ["hair", "mark"], ["build", "eyes"]],
+    "hair": {
+      "groups": {"dark": ["black", "dark", "raven"], "brown": ["brown", "chestnut"], "red": ["red", "auburn", "ginger"],
+                 "fair": ["fair", "blond", "blonde", "flaxen", "sandy"], "grey": ["grey", "gray", "silver", "white"]},
+      "nouns": ["hair", "beard", "locks", "braid", "braids", "curls"],
+      "show": {"dark": "black", "brown": "brown", "red": "auburn", "fair": "fair", "grey": "grey"}
+    },
+    "eyes": {
+      "groups": {"green": ["green"], "blue": ["blue"], "brown": ["brown"], "grey": ["grey", "gray"], "hazel": ["hazel"], "amber": ["amber", "yellow"], "black": ["black"]},
+      "show": {"green": "green", "blue": "blue", "brown": "brown", "grey": "grey", "hazel": "hazel", "amber": "amber", "black": "black"}
+    },
+    "build": {
+      "groups": {"heavy": ["stocky", "stout", "burly", "heavy-set", "squat", "thickset"], "lean": ["wiry", "lanky", "slender", "gaunt", "willowy", "rangy", "slight"]},
+      "show": {"heavy": ["stocky", "burly", "heavy-set", "stout"], "lean": ["wiry", "lanky", "slender", "slight"]}
+    },
+    "mark": {
+      "show": {"scar": "a scar across the chin", "tooth": "a missing front tooth", "freckles": "freckles across the nose",
+               "nose": "a crooked nose", "birthmark": "a birthmark at the temple", "ear": "a notched ear", "fingers": "ink-stained fingers"},
+      "negations": ["no", "without", "unmarked", "unscarred", "smooth"]
+    },
+    "default": {"hair": ["dark", "brown", "red", "fair", "grey"], "eyes": ["green", "blue", "brown", "grey", "hazel"],
+                "build": ["heavy", "lean"], "mark": ["scar", "tooth", "freckles", "nose", "birthmark", "ear"]},
+    "roles": {
+      "smith": {"build": ["heavy"], "mark": ["scar", "fingers"]},
+      "scribe": {"build": ["lean"], "mark": ["fingers"]},
+      "guild clerk": {"build": ["lean"], "mark": ["fingers"]},
+      "innkeeper": {"build": ["heavy"]},
+      "stallholder": {"mark": ["freckles", "tooth", "nose"]},
+      "gate warden": {"build": ["heavy"], "mark": ["scar", "ear"]},
+      "night watchman": {"build": ["heavy", "lean"], "mark": ["scar", "ear"]},
+      "beggar": {"build": ["lean"], "mark": ["tooth", "scar"]},
+      "fiddler": {"build": ["lean"], "mark": ["fingers", "freckles"]},
+      "ferryman": {"build": ["heavy"], "hair": ["grey", "dark", "brown"]},
+      "sexton": {"build": ["lean"], "hair": ["grey", "dark"]},
+      "crier": {"mark": ["tooth", "nose", "birthmark"]}
+    },
+    "species": {
+      "dwarf": {"build": ["heavy"], "hair": ["dark", "brown", "red", "grey"], "mark": ["scar", "nose"]},
+      "halfling": {"build": ["lean"], "hair": ["brown", "fair", "red"], "mark": ["freckles", "ear"]},
+      "orc": {"build": ["heavy"], "hair": ["dark", "brown"], "eyes": ["amber", "black", "brown"], "mark": ["scar", "ear", "tooth"]},
+      "high_elf": {"build": ["lean"], "hair": ["fair", "grey", "dark"], "eyes": ["green", "blue", "grey"]},
+      "wood_elf": {"build": ["lean"], "hair": ["brown", "dark", "red"], "eyes": ["green", "amber", "hazel"]},
+      "dark_elf": {"build": ["lean"], "hair": ["grey", "dark"], "eyes": ["amber", "grey", "black"]},
+      "gnome": {"build": ["lean"], "hair": ["red", "fair", "brown"], "mark": ["nose", "freckles"]},
+      "goblin": {"build": ["lean"], "eyes": ["amber", "black"], "mark": ["ear", "tooth"]}
+    },
+    "place": {
+      "_doc": "Two details per place: the colour of a door, shutter or sign, and one finish, by the place's kind.",
+      "colours": ["green", "red", "blue", "yellow", "white", "black", "grey", "brown"],
+      "accents": {
+        "inn": ["a {c} door", "{c} shutters", "a {c} painted sign"],
+        "market": ["{c} awnings", "a {c} painted post", "{c} stall boards"],
+        "forge": ["a {c} door", "{c} shutters"],
+        "temple": ["a {c} door", "a {c} painted lintel"],
+        "gate": ["a {c} painted bar", "a {c} lantern"],
+        "default": ["a {c} door", "{c} shutters", "a {c} painted sign"]
+      },
+      "finishes": {
+        "inn": ["a worn threshold", "a low doorway", "a deep step"],
+        "market": ["trodden ground", "a scatter of straw"],
+        "forge": ["a sooty lintel", "a soot-black floor"],
+        "temple": ["a worn threshold", "a swept step"],
+        "gate": ["a worn gatepost", "a deep-rutted way"],
+        "default": ["a worn threshold", "a swept step", "a low doorway"]
+      }
+    }
+  }
+}

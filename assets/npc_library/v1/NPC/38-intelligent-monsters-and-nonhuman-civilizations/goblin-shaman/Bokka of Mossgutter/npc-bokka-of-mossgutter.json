@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bokka-of-mossgutter",
+ "status": "complete",
+ "identity": {
+  "full_name": "Bokka of Mossgutter",
+  "preferred_name": "Bokka",
+  "titles": [
+   "Lamp-mother of Mossgutter"
+  ],
+  "pronunciation": "BOK-ah of MOSS-gutter",
+  "aliases": [
+   "the lamp-mother",
+   "Muckfingers (the warren cooks, not kindly)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 26,
+  "life_stage": "young_adult",
+  "species": "goblin",
+  "culture": "goblin warren of Mossgutter in the vaults under Corlhythe's old wharf; lamp-rite leader and gardener",
+  "origin": "born in Mossgutter, the warren in the brick vaults under the old wharf of Corlhythe, a river town that moved its quay downstream two generations ago",
+  "social_class": "poor; fed from the warren pot like everyone, with first pick of the lamp fat",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "lamp-mother of Mossgutter: leads the dusk lamp-rite of the Mother of Leftovers and keeps the three lamp-gardens that grow the warren's mushrooms, cress and fever-moss",
+  "roles": [
+   "s38-goblin-shaman"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "goblin warren-speech",
+   "Common, learned from the boatmen overhead and mostly rude"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the three lamp-gardens of Mossgutter: low brick vaults under Corlhythe's old wharf, lit day and night by fat lamps, with mushroom beds, wet sacking sown with cress and fever-moss on the damp walls",
+   "availability": "the lamp-gardens most of the day; the warren's great vault at dusk for the lamp-rite; the wharf steps before dawn when the dung barrows come in",
+   "requires": []
+  },
+  "orientation": "attracted to men"
+ },
+ "appearance": {
+  "apparent_age": 26,
+  "height_cm": 104,
+  "build": "short and wiry, narrow-shouldered, with long strong forearms from hauling barrows",
+  "body_build": "lean",
+  "proportions": "long arms, long flat feet, a short neck",
+  "skin": "deep moss-green, paler at the throat, the knuckles and fingertips grained with soil",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "to the jaw",
+   "texture": "coarse and straight",
+   "style": "hacked short to the jaw with a knife and pushed back behind her ears"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "large night-eyes, heavy-lidded, with a sceptical squint"
+  },
+  "face": {
+   "structure": "a flat broad face with a short square chin",
+   "brows": "thick straight black brows, usually lowered",
+   "nose": "short and upturned, wide at the nostrils",
+   "lips": "wide and thin, one corner pulled down",
+   "jaw": "square for a goblin, with a row of small sharp teeth"
+  },
+  "facial_hair": "none",
+  "species_features": "goblin: long tapering ears that droop at the tips, large amber night-eyes, small sharp teeth, green skin",
+  "marks": [
+   "a shiny pink splash of old burn over the knuckles of her left hand, from a lamp of hot fat she knocked over at fourteen"
+  ],
+  "posture": "squats on her heels rather than sit, and leans in to look at things very close",
+  "grooming": "lamp-soot smeared under her eyes against the glare; smells of wet earth, tallow and cress",
+  "accessories": [
+   "a horn spoon and a twine bag on a knotted rope belt"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "Bokka is a goblin woman of twenty-six, 104 cm tall, wiry, narrow-shouldered, with long strong forearms, long flat feet and a short neck. Deep moss-green skin, paler at the throat, the knuckles grained with soil. Coarse straight black hair hacked off at the jaw and pushed behind long drooping ears. Large heavy-lidded amber night-eyes in a sceptical squint, soot smeared beneath them, under thick lowered black brows. A flat broad face, short upturned nose, wide thin mouth pulled down at one corner, square chin. Shiny pink old burn splashed over her left knuckles. Soot-dark sailcloth jerkin over a moss-green shift, rope belt with a horn spoon, bare feet.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+  "work": "The moss-green wool shift kirtled up to the thigh over dark leggings, a sacking apron caked with mushroom compost, the rope belt with a horn spoon and a twine bag, and bare feet.",
+  "travel": "an oiled sack worn as a hood when she goes up onto the wharf in rain",
+  "formal": "a long tabard of patched yellow cloth, the colour of lamp-flame, worn only for the dusk rite",
+  "combat": null,
+  "seasonal": "in winter a sheepskin vest worn fleece-in and two pairs of leggings",
+  "palette": "moss green, soot black, lamp yellow",
+  "materials": "sailcloth, wool, rope, sacking",
+  "quality": "patched and filthy, mended with sail twine",
+  "customs": "the lamp-mother wears the flame-yellow tabard to light the rite lamps and takes it off before she touches dung",
+  "upkeep": "scrubs the yellow tabard in the river once a month and nothing else"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "faith in the Mother of Leftovers, kept by lighting the lamps every dusk",
+   "the gardens that feed and dose the warren and its children",
+   "her standing as lamp-mother, and being seen to be right"
+  ],
+  "fears": [
+   "the lamp-gardens dug up and the lamps put out",
+   "being the lamp-mother who let the rite lapse"
+  ],
+  "goals": {
+   "short": [
+    "keep all three lamp-gardens through the winter",
+    "win back the dawn dung barrows from the cooks"
+   ],
+   "long": [
+    "grow enough fever-moss to dose every cough in Mossgutter without buying a single human remedy"
+   ]
+  },
+  "motivation": "She believes the Mother of Leftovers lives in what the warren grows out of what the town throws away, and the lamp-gardens are the proof of it she can put her hands in.",
+  "principles": [
+   "the lamps are lit at dusk, every dusk",
+   "nothing the town throws out is waste until a goblin has looked at it",
+   "say it to their face"
+  ],
+  "strengths": [
+   "grows food out of dung, dark and damp better than anyone on the river",
+   "knows which moulds will feed and which will poison",
+   "will not be talked out of anything by a louder voice"
+  ],
+  "weaknesses": [
+   "sarcastic to people she needs on her side",
+   "treats every request for space in the gardens as an attack",
+   "would rather be right than fed"
+  ],
+  "habits": [
+   "sleeps in the warmest lamp-garden on a bed of old sacking between the mushroom beds",
+   "smears lamp-soot under her eyes before she goes up into daylight",
+   "scratches small scowling faces into the soft brick of the vaults where no one else looks"
+  ],
+  "humor": "sarcastic and quick; she praises things in a tone that makes them wilt",
+  "temperament": "prickly, stubborn and proud, devoted to her gardens and impatient with everyone who is not",
+  "social": "respected for the rite and the fever-moss and avoided otherwise; the cooks are her open enemies and the old lamp-mother Krabbet her only regular company",
+  "authority": "obeys the warren boss in everything except the gardens, and lets him know the price",
+  "strangers": "looks at their boots for what they have trodden in",
+  "kin": "the warren is her only kin, and she treats the children who carry her barrows as her own crew",
+  "threatened": "stands in the vault doorway with the lamp-pole across it and talks very fast and very rudely",
+  "embarrassed": "insults the nearest plant at length",
+  "fortune": "would buy the wharf's whole butcher's tallow every week and light a fourth garden",
+  "public_face": "The sharp-tongued lamp-mother of Mossgutter, who lights the dusk lamps, keeps the coughs down with her fever-moss and fights the cooks over every barrow of dung.",
+  "private_self": "A young keeper who took the lamps four years ago, still hears old Krabbet's voice in every rite, and is afraid that if she gives up one garden she will be the lamp-mother who let them all go.",
+  "contradiction": "She preaches that the Mother of Leftovers turns nothing away, yet she is turning thirty-four drowned-out goblins away from the warmest vaults in the warren to keep her mushroom beds.",
+  "engine": {
+   "values": [
+    "faith",
+    "pride",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "insults plants fondly"
+  },
+  "temperament_tags": [
+   "sarcastic",
+   "proud"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "busy, scratchy and short with everyone, softest when she is alone with the beds"
+   },
+   "ambition": {
+    "tag": "faith",
+    "text": "a warren that doses its own coughs and eats its own greens, lit by lamps that never go out"
+   },
+   "immediate_concern": "Gozzap the boss wants all three lamp-gardens cleared by the first frost so the thirty-four goblins from flooded Silthole can sleep there",
+   "long_term_concern": "that the warren will come to see the gardens as a lamp-mother's fancy rather than its food and medicine",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "says the cutting thing first and the useful thing later, if at all"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "would let a family sleep in a wet passage rather than give up a mushroom bed"
+   },
+   "fear_tags": [
+    "failure",
+    "public_humiliation",
+    "illness"
+   ],
+   "value_tags": [
+    "faith",
+    "nature",
+    "community"
+   ],
+   "possession": "a long brass-tipped lamp-pole from the old wharf's customs house, its hook worn bright, with which she lights and trims the high vault lamps",
+   "food": {
+    "favourite": "pig's ears from the butchers' scraps, singed crisp over a rite lamp and eaten with a pinch of her own cress",
+    "disliked": "mushrooms of any kind, which she has grown by the barrow-load since she was twelve and can smell on her own hands"
+   },
+   "hobby": "brick faces: small scowling faces scratched into the soft brick of the vaults with a bent nail, each one somewhere only a goblin crawling on her belly would see it",
+   "opinion": "Big folk throw away the best things. Goblins just have to stoop for them.",
+   "triggers": [
+    {
+     "tag": "faith_mocked",
+     "text": "anyone calling the lamp-rite candle-wasting"
+    },
+    {
+     "tag": "waste",
+     "text": "dung burned under a cook-pot that could have fed a mushroom bed"
+    }
+   ],
+   "boundaries": "will not miss the dusk rite for anyone; will not let anyone but herself and the barrow children walk the beds; will not dose a cough she has not heard",
+   "life_outside": "her brick faces, the boatmen's quarrels heard through the wharf planks, long evenings in the gardens with old Krabbet complaining beside her"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "growing mushrooms on dung beds, cress on wet sacking and fever-moss on damp brick",
+   "brewing fever-moss into a cough syrup that works",
+   "leading the dusk lamp-rite and keeping the lamps trimmed",
+   "rendering butchers' scrap into lamp fat"
+  ],
+  "limits": [
+   "no magic; the rite is prayer and lamplight, and the fever-moss is a plant",
+   "cannot read",
+   "knows nothing of the world above the wharf beyond what boatmen shout"
+  ]
+ },
+ "history": {
+  "biography": "Bokka was born in Mossgutter, the brick vaults where some hundred and twenty goblins live under the old wharf of Corlhythe, which the town gave up when it built a new quay downstream. At twelve she began pushing dung barrows for old Krabbet, the lamp-mother, who kept the warren's three lamp-gardens: low vaults where the rite lamps of the Mother of Leftovers burn day and night, and where their warmth grows mushrooms on dung beds, cress on wet sacking and fever-moss on the damp walls. When Krabbet's eyes failed four years ago, Bokka took the lamps, and she has not missed a dusk rite since. She is good at it: the fever-moss syrup has kept the winter coughs down for three winters running. She is also rude to nearly everyone, and she and Snoppa, the head cook, have fought for years over the dawn dung barrows, which the cooks dry and burn under the pots. This spring Silthole, a smaller warren downriver, flooded, and thirty-four of its goblins came up the bank with their boss Zabnok and nothing else. They sleep in Mossgutter's wet back passages, and Gozzap, Mossgutter's boss, wants the warm lamp-gardens for them.",
+  "facts": [
+   {
+    "text": "Has led Mossgutter's dusk lamp-rite and kept its three lamp-gardens for four years, since old Krabbet's eyes failed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Thirty-four goblins of flooded Silthole have slept in Mossgutter's wet back passages since spring.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Gozzap the boss has told her to clear all three lamp-gardens by the first frost so Silthole's thirty-four can sleep there.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Snoppa the head cook sends the cook-children to take the dung barrows at the wharf steps before dawn, before Bokka's barrow children get there, and burns the dung dry under the pots.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Her fever-moss syrup has kept the winter coughs down in Mossgutter for three winters running.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "in Mossgutter, the lamp-mother with the sour tongue and the good syrup; to the Silthole newcomers, the one who keeps the warm vaults for mushrooms",
+  "resources": "the three lamp-gardens, a crew of barrow children, the lamp fat and the warren's respect for the rite",
+  "problems": [
+   "the gardens wanted for sleeping by the first frost",
+   "the cooks taking the dung",
+   "a warren that is starting to side with Silthole"
+  ]
+ },
+ "speech": {
+  "formality": "none",
+  "vocabulary": "plant, rot and lamp words, and every boatman's insult she has heard through the planks",
+  "sentence_len": "short",
+  "tempo": "fast, with sharp stops",
+  "directness": "very direct",
+  "politeness": "rude",
+  "humor": "sarcastic",
+  "accent": "warren-speech; Common with a boatman's swearing",
+  "gestures": [
+   "jabs the lamp-pole at whatever she is talking about",
+   "rubs soil between finger and thumb while she listens"
+  ],
+  "jargon": [
+   "a bed (a mushroom bed)",
+   "the Mother's fat",
+   "dusk-light",
+   "fever-moss",
+   "a sour bed (one gone to the wrong mould)"
+  ],
+  "angry": "goes very quiet and starts scratching at the nearest brick",
+  "frightened": "talks to the plants instead of the people",
+  "excited": "grabs a fistful of something growing and shoves it under your nose",
+  "shifts": {
+   "authority": "says yes and then the price",
+   "friends": "insults them more gently",
+   "family": "bossy and protective with the barrow children",
+   "strangers": "curt and suspicious"
+  },
+  "samples": [
+   "Look at you, you lazy grey lump. Three days and not a cap on you. I've seen better growth on a boatman's boot. ...There. There you are, you ugly thing.",
+   "Sleep in my beds? They can sleep in my beds when the cooks sleep in their pots, Gozzap. Shall I ask Snoppa?",
+   "Fever-moss. Steep it, don't boil it, and if you boil it don't come back to me coughing."
+  ],
+  "style": "sardonic"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Mossgutter, like every warren, rears its young together and keeps no count of mothers and fathers, so Bokka has no family but the warren. Old Krabbet, the former lamp-mother who trained her, is nearly blind and still sits in the lamp-gardens every day. Bokka has no mate and no young of her own.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Krabbet of Mossgutter",
+    "relation": "the old lamp-mother who trained her",
+    "note": "nearly blind; criticises every rite from her stool in the first garden"
+   },
+   {
+    "id": null,
+    "name": "Gozzap of Mossgutter",
+    "relation": "the warren boss",
+    "note": "wants the lamp-gardens cleared for the Silthole newcomers"
+   },
+   {
+    "id": null,
+    "name": "Snoppa of Mossgutter",
+    "relation": "the head cook",
+    "note": "takes the dawn dung barrows for the cook-fires"
+   },
+   {
+    "id": null,
+    "name": "Zabnok of Silthole",
+    "relation": "boss of the flooded Silthole goblins",
+    "note": "polite to her, which she distrusts"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "slow and suspicious; whoever wants her attention has to carry barrows for a season first",
+   "when_attracted": "becomes ruder to them than to anyone else, and then saves them the crispest pig's ear",
+   "expectations": "a mate who leaves the gardens to her and does not ask her to miss a rite",
+   "openness": "guarded",
+   "boundaries": "no one walks the beds; no one comes between her and the lamps",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "says she never asked, and scratches a particularly ugly face that night"
+  }
+ },
+ "schedule": {
+  "work": "the dawn dung barrows at the wharf steps; the lamp-gardens all day; the lamp-rite in the great vault at dusk",
+  "leisure": "scratching faces in the far vaults, listening to the boatmen through the planks",
+  "rest": "a bed of old sacking between the mushroom beds in the warmest garden"
+ },
+ "hooks": [
+  "Gozzap has told Bokka to clear all three lamp-gardens by the first frost so that the thirty-four goblins of flooded Silthole can sleep there; she has not said whether she will obey.",
+  "Snoppa the head cook sends the cook-children to take the dung barrows at the wharf steps before dawn, and Bokka needs those barrows for her mushroom beds."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a grubby goblin gardener-priestess in patched work clothes; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bokka-of-mossgutter.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "the first lamp-garden in Mossgutter: a low brick vault lit by a row of fat lamps, dark mushroom beds on the floor, wet sacking green with cress, fever-moss on the walls",
+    "pose": "squatting on her heels beside a mushroom bed, peering at it from very close",
+    "expression": "sceptical squint, one corner of her mouth pulled down",
+    "framing": "full figure, three-quarter view",
+    "lighting": "warm yellow lamplight in a dark vault",
+    "constraints": [
+     "black hair hacked to the jaw",
+     "soot under the eyes",
+     "pink burn splash over the left knuckles",
+     "bare feet"
+    ],
+    "negative": [
+     "glowing magic",
+     "torches",
+     "long hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The moss-green wool shift kirtled up to the thigh over dark leggings, a sacking apron caked with mushroom compost, the rope belt with a horn spoon and a twine bag, and bare feet.",
+    "environment": "a lamp-garden vault, a barrow of steaming dung tipped beside a half-built mushroom bed",
+    "pose": "forking dung into the bed, her shift kirtled up and her forearms filthy",
+    "expression": "grim satisfaction",
+    "framing": "full figure",
+    "lighting": "lamplight and rising steam",
+    "constraints": [
+     "sacking apron caked with compost",
+     "real mushroom beds"
+    ],
+    "negative": [
+     "magic glow",
+     "clean hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Building beds, she kirtles her shift up and wears the sacking apron (wardrobe.work).",
+    "life_basis": "Keeping the three lamp-gardens (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "the wharf steps at the water's edge before dawn, a line of handcarts and barrows on the cobbles above",
+    "pose": "standing on a step with her lamp-pole planted, glaring up at a cook-child with a barrow",
+    "expression": "a scowl that dares him to take it",
+    "framing": "full figure, the cook-child small at the top of the steps",
+    "lighting": "grey pre-dawn light with a lantern",
+    "constraints": [
+     "brass-tipped lamp-pole",
+     "ordinary unnamed goblin child"
+    ],
+    "negative": [
+     "fighting",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The dawn dung barrows fought over with the cooks (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "a far, low vault of Mossgutter, the brick walls crowded with small scratched scowling faces",
+    "pose": "lying on her side in the crawl-space, scratching a face into the brick with a nail",
+    "expression": "absorbed, tongue between her teeth",
+    "framing": "full figure, low angle along the floor",
+    "lighting": "one small lamp beside her",
+    "constraints": [
+     "many small scratched faces",
+     "a bent nail as the tool"
+    ],
+    "negative": [
+     "paint",
+     "mural"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of scratching faces in the vaults (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "the doorway of a lamp-garden, wet back passages behind her where goblin families sit on bundles",
+    "pose": "standing in the doorway holding the lamp-pole across it, looking back at the families",
+    "expression": "defiance that is starting to crack, jaw set",
+    "framing": "waist up",
+    "lighting": "lamplight from behind, the passage dim",
+    "constraints": [
+     "same hacked black hair and soot",
+     "lamp-pole across the doorway",
+     "ordinary unnamed goblin families"
+    ],
+    "negative": [
+     "crying",
+     "apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Silthole newcomers and the order to clear the gardens (living.immediate_concern, history.facts local)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "the warren's cook-vault, big iron pots over fires of dried dung, a broad goblin cook with a ladle",
+    "pose": "standing at the fire pointing the lamp-pole at the burning dung, mid-argument",
+    "expression": "outraged, mouth wide",
+    "framing": "full figure, the cook across the fire",
+    "lighting": "red firelight",
+    "constraints": [
+     "dried dung cakes burning",
+     "the cook an ordinary goblin"
+    ],
+    "negative": [
+     "fighting",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her long fight with Snoppa the head cook (relationships.others, living.triggers)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long tabard of patched flame-yellow cloth over the moss-green shift, the rope belt with the horn spoon, and bare feet.",
+    "environment": "the great vault of Mossgutter at dusk, the whole warren gathered, a long shelf of fat lamps waiting",
+    "pose": "raising the lamp-pole to light the first lamp on the shelf",
+    "expression": "solemn and for once unguarded",
+    "framing": "full figure from behind the crowd",
+    "lighting": "the first small flame against dusk gloom",
+    "constraints": [
+     "flame-yellow patched tabard",
+     "ordinary unnamed goblins"
+    ],
+    "negative": [
+     "magic fire",
+     "demon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears the flame-yellow tabard only to light the dusk rite (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-bokka-of-mossgutter.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A jerkin of soot-darkened sailcloth with the sleeves cut away over a moss-green wool shift cut off at the knee, a broad belt of knotted rope hung with a horn spoon and a twine bag, dark wool leggings, and bare feet.",
+    "environment": "the second lamp-garden, a stone cup of dark fever-moss syrup steaming on a lamp, a coughing goblin child on a stool",
+    "pose": "holding the cup out to the child at arm's length",
+    "expression": "brusque, eyes on the child's chest as it breathes",
+    "framing": "waist up, the child partly in frame",
+    "lighting": "lamplight",
+    "constraints": [
+     "fever-moss on the wall behind",
+     "plain stone cup"
+    ],
+    "negative": [
+     "potion glow",
+     "sickbed death"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Three winters of fever-moss syrup keeping the coughs down (history.facts public, abilities.skills)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00811"
+}

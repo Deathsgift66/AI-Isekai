@@ -1,0 +1,394 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gargoyle",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gargoyle",
+  "preferred_name": "Gargoyle",
+  "titles": [],
+  "pronunciation": "GAR-goyl",
+  "aliases": [
+   "the Tallach owl",
+   "the hedge-mage's owl"
+  ],
+  "pronoun": "he",
+  "origin": "hatched on a ledge of the old slate quarry above Pennfoel in the west hills; picked up as a fallen owlet by the hedge-mage Emrin Tallach",
+  "occupation": "none now; for twenty years the hedge-mage Emrin Tallach's familiar and companion, kept at his elbow",
+  "engine_role": null,
+  "faction": null,
+  "languages": [],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village"
+   ],
+   "site": "the ruined chimney of Emrin Tallach's empty cottage on the hill above Pennfoel, and the chapel yard below it",
+   "availability": "asleep in the cottage chimney by day; on the chimney top at dusk waiting for Gwenfrewi Tallach; in the chapel yard by night",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 22,
+  "life_stage": "elder",
+  "species": "kind:owl",
+  "entity_class": "animal",
+  "roles": [
+   "s43-long-lived-companion-mourning-former-owners"
+  ]
+ },
+ "appearance": {
+  "height_cm": 68,
+  "build": "huge and heavy for an owl, broad-shouldered, his feathers a little thin and loose with age",
+  "body_build": "heavy",
+  "proportions": "a barrel body, a big round head, thick feathered legs and great black talons",
+  "skin": "grey-black cere and feet showing through the thinning feathers on his toes",
+  "skin_tone": "species_specific",
+  "species_features": "eagle owl: tawny-brown plumage streaked and barred with black, long ear tufts, a pale throat, deep orange eyes and a black hooked beak",
+  "marks": [
+   "the left eye clouded milky-grey with age",
+   "a gap in the left wing where three flight feathers have not grown back"
+  ],
+  "posture": "sits hunched and upright on the chimney's broken lip with his feathers fluffed out and his head drawn down",
+  "accessories": [],
+  "look": {
+   "hair": null,
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": null
+  },
+  "master": "A very old male eagle owl of twenty-two, 68 cm tall, huge and heavy with a barrel body and a big round head. Tawny-brown plumage streaked and barred with black, gone thin and loose with age, a pale throat and thick feathered legs over great black talons. Long ear tufts; a gap in the left wing where three flight feathers are missing. Deep orange eyes, the left one clouded milky-grey. A black hooked beak. No jesses or ring. He sits hunched and upright on the broken lip of a ruined stone chimney, feathers fluffed, head drawn down into his shoulders, staring at nothing.",
+  "apparent_age": 70,
+  "physical_form": "beast"
+ },
+ "nature": {
+  "behaviour": "Roosts in the chimney of the empty cottage where he lived twenty years at Emrin Tallach's elbow; comes up onto the chimney lip at dusk and waits for Gwenfrewi Tallach, the only person he will take food from; after dark he drops down to the chapel yard and hunts its walls and yews, and leaves what he catches untouched on the flat slate over Emrin's grave; sits through the night on the lychgate roof; hisses and clacks his beak at anyone else who climbs to the cottage.",
+  "temperament": "gloomy, slow and withdrawn; patient, set in his ways, and quick to hiss",
+  "routine": "Sleeps in the chimney flue through the day; comes up onto the chimney lip at dusk; takes a strip of mutton or a dead mouse from Gwenfrewi's glove; drops to the chapel yard at full dark and hunts the walls; lays any kill on the slate over Emrin's grave; sits on the lychgate roof until the sky greys, then flies heavily back up the hill.",
+  "bond": "Bonded to Emrin Tallach, the hedge-mage who raised him, now dead; still went to Emrin's apprentice Llio Bryngwell for scraps while she lived; now takes food only from Emrin's sister Gwenfrewi Tallach, and only from her gloved hand.",
+  "diet": "mice, voles and rats from the chapel yard when he can catch them; strips of raw mutton and dead mice from Gwenfrewi's glove; he no longer eats what he catches himself",
+  "territory": "the cottage chimney, the hill between, and the chapel yard and lychgate of Pennfoel",
+  "intelligence": "animal",
+  "communication": "a deep double hoot at dusk, a hiss and a clack of the beak at intruders, and a low growl in the throat when Gwenfrewi is late"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 0,
+   "honesty": 0,
+   "caution": 1,
+   "curiosity": -2,
+   "temper": 1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "the chimney flue",
+   "Gwenfrewi's glove at dusk",
+   "the slate over Emrin's grave"
+  ],
+  "fears": [
+   "the warrener's nets and dogs",
+   "fire in the chimney",
+   "being caught in the open by daylight crows"
+  ],
+  "habits": [
+   "lays every kill on the slate over Emrin Tallach's grave and does not eat it",
+   "growls low in his throat when Gwenfrewi is late up the hill",
+   "turns his head right round to bring his good right eye to bear on anything new"
+  ],
+  "temperament": "gloomy, slow and solitary; he does what he did yesterday and hisses at any change",
+  "temperament_tags": [
+   "gloomy",
+   "aloof"
+  ]
+ },
+ "abilities": {
+  "skills": [
+   "silent flight",
+   "hearing a vole under leaf litter",
+   "finding his way in the dark from the chimney to the chapel yard and back"
+  ],
+  "limits": [
+   "an old eagle owl with no magic, whatever the village says of a hedge-mage's familiar",
+   "his left eye is clouded and he misses most of what he strikes at",
+   "will take food from nobody but Gwenfrewi Tallach"
+  ]
+ },
+ "history": {
+  "biography": "Gargoyle fell from a ledge of the old slate quarry above Pennfoel as an owlet twenty-two years ago, and the hedge-mage Emrin Tallach picked him up, raised him on minced mutton, and named him for the way he sat on the chimney like a carved thing on a chapel gutter. For twenty years he lived at Emrin's elbow in the cottage on the hill, on the back of his chair while he mixed salves and on the gatepost when the farmers came for charms, and Emrin called him his familiar, though what was between them beyond habit nobody can say. Emrin's apprentice, Llio Bryngwell, drowned at the Pennfoel ford in the spring flood three years ago; Emrin died the next winter, and on the frosty night he was buried in the chapel yard Gargoyle came down from the chimney and sat on the head of the fresh grave until morning, after the mourners had gone; this spring the cottage roof fell in. Gargoyle stayed. He sleeps in the chimney, which still stands, and takes food from nobody but Emrin's sister, Gwenfrewi Tallach, who is seventy-four and climbs the hill with a strip of mutton every evening. At night he hunts the chapel yard and lays what he catches on the slate over Emrin's grave, uneaten. His left eye has clouded and he misses most of what he strikes at. Gwenfrewi is going to live with her daughter in Treganol by Harvest Home, and the chapel warden says the dead rats on the grave are a curse and has asked the warrener to net the owl before the Lamp Vigil.",
+  "facts": [
+   {
+    "text": "The hedge-mage Emrin Tallach's eagle owl, raised by him from a fallen owlet; he lived twenty years at Emrin's elbow in the cottage above Pennfoel and still roosts in its chimney.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Emrin's apprentice Llio Bryngwell drowned at the Pennfoel ford in the spring flood three years ago; Emrin died the next winter; the cottage roof fell in this spring.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "On the night Emrin Tallach was buried in the Pennfoel chapel yard, two winters ago, the owl came down from the cottage chimney after the mourners had gone and sat on the head of the fresh grave in the frost until morning.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Takes food from nobody but Emrin's sister Gwenfrewi Tallach, seventy-four, who climbs the hill with a strip of mutton every evening; she is going to live with her daughter in Treganol by Harvest Home.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Hunts the Pennfoel chapel yard at night and lays every kill, uneaten, on the slate over Emrin Tallach's grave; the chapel warden calls it a curse and has asked the warrener to net the owl before the Lamp Vigil.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His left eye has clouded with age and he misses most of what he strikes at; without Gwenfrewi's mutton he would not be fed.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the dead hedge-mage's owl, who sits on the ruined chimney and puts rats on his master's grave",
+  "resources": "a chimney, a chapel yard to hunt, and an old woman's glove",
+  "problems": [
+   "the one person he takes food from is leaving",
+   "a warden who wants him netted",
+   "a clouded eye"
+  ]
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Wild-hatched; he never knew his parents or nest-mates. His companions were the hedge-mage Emrin Tallach and Emrin's apprentice Llio Bryngwell, both now dead.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Emrin Tallach",
+    "relation": "hedge-mage of Pennfoel; raised him and kept him twenty years; died two winters ago",
+    "note": "called him his familiar"
+   },
+   {
+    "id": null,
+    "name": "Llio Bryngwell",
+    "relation": "Emrin's apprentice; drowned at the Pennfoel ford three years ago",
+    "note": "used to feed him scraps from the kitchen"
+   },
+   {
+    "id": null,
+    "name": "Gwenfrewi Tallach",
+    "relation": "Emrin's sister, seventy-four",
+    "note": "the only person he takes food from; leaving for Treganol by Harvest Home"
+   },
+   {
+    "id": null,
+    "name": "the chapel warden of Pennfoel",
+    "relation": "keeper of the chapel yard",
+    "note": "calls the rats on the grave a curse; has asked the warrener to net the owl"
+   }
+  ]
+ },
+ "schedule": {
+  "work": "none; hunts the chapel yard by night",
+  "leisure": "sitting on the chimney lip at dusk waiting for Gwenfrewi",
+  "rest": "the chimney flue of the empty cottage through the day"
+ },
+ "hooks": [
+  "Gwenfrewi Tallach, the only person the old owl takes food from, is going to live with her daughter in Treganol by Harvest Home, and his clouded eye means he misses most of what he strikes at.",
+  "The chapel warden of Pennfoel calls the dead rats the owl lays on Emrin Tallach's grave a curse, and has asked the warrener to net him before the Lamp Vigil."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an old owl; all eight variants are PG, as for any animal (NPC-12). The graveyard scenes are quiet and show no gore.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gargoyle.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "the ruined stone chimney of a roofless hill cottage, fallen slates and rafters below, bare hills behind",
+    "pose": "sitting hunched upright on the broken lip of the chimney, feathers fluffed, head drawn in",
+    "expression": "brooding and still, the good eye half closed",
+    "framing": "whole bird and the top of the chimney",
+    "lighting": "flat grey afternoon light",
+    "constraints": [
+     "clouded left eye",
+     "gap of missing flight feathers in the left wing",
+     "ruined chimney"
+    ],
+    "negative": [
+     "magic glow",
+     "spell book",
+     "jesses",
+     "flying"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gargoyle.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "the inside of a hedge-mage's cottage some years ago, a hearth, bunches of herbs, a lean grey-bearded man at a table grinding salve in a mortar",
+    "pose": "perched on the high back of the man's chair at his elbow, watching the mortar",
+    "expression": "attentive and calm, both eyes still clear",
+    "framing": "the owl and the chair back, the man from the chest up beside him",
+    "lighting": "warm firelight",
+    "constraints": [
+     "both eyes clear in this scene",
+     "the mage at his elbow",
+     "the mortar"
+    ],
+    "negative": [
+     "glowing potion",
+     "sparks",
+     "wand"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His twenty years at Emrin Tallach's elbow as the hedge-mage's familiar (history.facts public, history.biography)."
+   },
+   {
+    "id": "npc-gargoyle.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "the chimney top at dusk, a stooped old woman in a dark shawl on a stone at its foot, a leather glove held up with a strip of meat",
+    "pose": "leaning down from the chimney lip to take the meat from the gloved hand",
+    "expression": "wary and grudging, then intent",
+    "framing": "the owl from above and the woman's raised glove and shawled head",
+    "lighting": "fading dusk light",
+    "constraints": [
+     "leather glove",
+     "old woman in a dark shawl"
+    ],
+    "negative": [
+     "owl on the woman's shoulder",
+     "smiling owl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He takes food only from Gwenfrewi Tallach's glove each evening (history.facts local, nature.routine)."
+   },
+   {
+    "id": "npc-gargoyle.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "a small walled chapel yard at night, old yews, slate headstones, a flat slate over one grave",
+    "pose": "standing on the flat grave slate beside a dead rat laid at its head, looking at it and not eating",
+    "expression": "grave and fixed",
+    "framing": "whole bird on the slate, low angle",
+    "lighting": "cold moonlight",
+    "constraints": [
+     "dead rat laid on the slate",
+     "headstones and yews"
+    ],
+    "negative": [
+     "blood",
+     "open grave",
+     "ghost"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He lays every kill, uneaten, on the slate over Emrin's grave (personality.habits, history.facts local)."
+   },
+   {
+    "id": "npc-gargoyle.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "the chimney lip at full dark, the hill path below empty, no lantern coming",
+    "pose": "hunched forward with his head turned right round toward the path, beak a little open",
+    "expression": "anxious and sullen, growling low",
+    "framing": "whole bird on the chimney top, the empty path below",
+    "lighting": "deep blue last light",
+    "constraints": [
+     "empty hill path",
+     "head turned to bring the good eye to bear"
+    ],
+    "negative": [
+     "people on the path",
+     "lantern"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He growls low when Gwenfrewi is late up the hill (personality.habits, nature.communication)."
+   },
+   {
+    "id": "npc-gargoyle.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "the chapel lychgate at night, its slate roof, a lantern carried by a heavy man in a leather coat with a folded net over his shoulder below",
+    "pose": "sitting on the lychgate roof with his wings half raised and beak open, hissing down at the man",
+    "expression": "defiant and frightened",
+    "framing": "the owl on the roof and the man from the waist up below",
+    "lighting": "moonlight and lantern light",
+    "constraints": [
+     "folded net on the man's shoulder",
+     "wings half raised"
+    ],
+    "negative": [
+     "net thrown over him",
+     "gun",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The chapel warden has asked the warrener to net him (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-gargoyle.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; his old feathers sleeked flat and dark with rain, the ear tufts plastered down.",
+    "environment": "the roofless cottage in heavy autumn rain, water pouring off broken rafters into the chimney's foot",
+    "pose": "sitting in the mouth of the flue, soaked and sleeked thin, half his size",
+    "expression": "miserable and stubborn",
+    "framing": "whole bird in the chimney mouth",
+    "lighting": "dull grey rain light",
+    "constraints": [
+     "rain-soaked plumage",
+     "same clouded left eye",
+     "ear tufts flattened"
+    ],
+    "negative": [
+     "sunshine",
+     "dry fluffed feathers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "With the roof gone the rain drives into the flue and soaks him, sleeking his feathers flat."
+   },
+   {
+    "id": "npc-gargoyle.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "No jesses, hood or ring; a very old eagle owl in his own feathers.",
+    "environment": "a frosty night in the chapel yard two winters ago, a fresh-turned grave, a small group of villagers with lanterns walking away down the path",
+    "pose": "sitting on the head of the fresh grave in the frost after the mourners have gone",
+    "expression": "utterly still, unblinking",
+    "framing": "whole bird on the grave, the departing lanterns small in the background",
+    "lighting": "moonlight on frost and distant lanterns",
+    "constraints": [
+     "fresh grave mound",
+     "mourners leaving"
+    ],
+    "negative": [
+     "coffin",
+     "corpse",
+     "crying people close up"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The night Emrin Tallach was buried, when he sat on the fresh grave in the frost until morning after the mourners had gone (history.facts local, history.biography); his defining established moment."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00614"
+}

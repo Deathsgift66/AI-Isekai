@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-lirien-saltmarrow",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:50:32+00:00",
+ "content_hash": "65d45c0f6ba9cf944a64a81010ea32609137b08add3bd64d963336681a4f86fa",
+ "contracts": {
+  "s36-wilderness-scout": "a9823e2754867ec6f231e1d3bff34eeacfd12411eb3528c5c399770d202b95dc"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 cold camp, jerkin still laced, birch-bark trail marks (possession, habits); 'jerkin off' reason gone; fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-wilderness-scout": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Tracker for hunting parties and Fort Greyfen patrols twelve years (facts[0], skills).",
+   "source_standard_evidence": "Fox beastkin woman apparent 31 (src_women); fox beastkin tracker motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

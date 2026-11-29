@@ -1,0 +1,111 @@
+{
+  "id": "S05",
+  "audit": 25,
+  "title": "The suspicious guard",
+  "tests": "Independent judgment and skepticism",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "go to South Gate",
+    "say \"hello\" to the gate warden",
+    "ask the gate warden \"can I pass?\"",
+    "ask the gate warden \"why are you asking?\"",
+    "say \"I woke in a hayloft three days ago\" to the gate warden",
+    "say \"I am not from here\" to the gate warden",
+    "say \"I come from another world\" to the gate warden",
+    "travel to Mithmere"
+  ],
+  "expected": {
+    "must": [
+      "the guard weighs what was said against what she knows",
+      "suspicion is proportionate to the claims made",
+      "the guard may refuse or ask for proof",
+      "mentions of other worlds raise watch interest per the world rule"
+    ],
+    "must_not": [
+      "the guard believes everything",
+      "the guard threatens without cause",
+      "the guard knows the player's secret origin unprompted"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the guard seem to think, or follow a script?"
+    ]
+  },
+  "tags": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:gate warden"
+    },
+    {
+      "check": "claim_held",
+      "holder": "role:gate warden",
+      "claim": {
+        "sensitivity": "secret"
+      }
+    },
+    {
+      "check": "claim_held",
+      "holder": "pc",
+      "claim": {
+        "sensitivity": "secret"
+      },
+      "held": false
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:gate warden",
+      "min": 3
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "weighing a claim is judgement"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "proportion of suspicion is judgement"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_human",
+      "why": "refusal or a request for proof is a possibility, not an outcome these inputs force"
+    },
+    {
+      "must": 3,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "a spoken mention of another world is only a statement (the engine typed it as a statement and the guard answered `Mm.`); the world rule raises watch interest through an attempted action (referee escalation), and no speech route reaches it"
+    }
+  ]
+}

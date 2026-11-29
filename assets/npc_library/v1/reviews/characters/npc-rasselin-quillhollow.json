@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-rasselin-quillhollow",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:51:01+00:00",
+ "content_hash": "370d53ed767bfc3b46a7a099aefa26256a62fba63dfd86b0736ecf7a3f7fe1e7",
+ "contracts": {
+  "s37-beastkin-artisan": "21458d28ee03abf09b62e95d68390673d96cb6c764b36f97aba296502ed47213"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Surname origin rewritten (a Hall-moot clerk registered Quill Lane's freed families), no longer Selvie's chosen-name device; mother renamed Rinsa."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing is forward toward the player."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s37-beastkin-artisan": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Jeweller on the row: stone-setting, filigree, weighs metal before the buyer, secretly sells another man's filigree as his own.",
+   "source_standard_evidence": "Adult fox-kindred beastkin man, kindred exactly 'fox' (kindred_fox); fox jeweler motif; open and attractive, counter flirting is trade and not aimed at the player.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

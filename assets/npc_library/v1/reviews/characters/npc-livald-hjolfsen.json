@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-livald-hjolfsen",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:57:26+00:00",
+ "content_hash": "98a3f467f7c1e3f198e6d46eef5c90e665158d5ad37dc12754927fb8cd7fd5e7",
+ "contracts": {
+  "s16-general-blacksmith": "6bd22d3e2437b833a5e2797c400c4d18359b52fb14953590dbb2ff58c7a736cb"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "reviewer-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Dried stockfish as a dislike is shared with Vigra Ormbarn for a different reason; ordinary northern food. Minus one originality."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-general-blacksmith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Smith of Skornes in a rented forge for eight years after training from sixteen (facts[0]).",
+   "source_standard_evidence": "Rugged village smith, muscular build: the chain trial at the Thaw Day moot, the public boast, the apprentice's burn (facts[1],[2],[3],[4]).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95
+}

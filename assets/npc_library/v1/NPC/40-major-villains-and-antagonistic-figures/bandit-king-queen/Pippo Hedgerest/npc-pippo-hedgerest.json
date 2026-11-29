@@ -1,0 +1,582 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pippo-hedgerest",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pippo Hedgerest",
+  "preferred_name": "Pippo",
+  "titles": [],
+  "pronunciation": "PIP-oh HEDGE-rest",
+  "aliases": [
+   "Pippo Hedgerest of the Hare-kindred (formal)",
+   "the Hare of Hartsmere (the foresters' notices)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 36,
+  "life_stage": "adult",
+  "species": "beastkin",
+  "kindred": "hare",
+  "culture": "hare-kindred, leader of a band of hungry outlaws on the forest roads",
+  "origin": "the hedge warren at Withymead, a mixed hare-kindred and human village on the edge of the Rushmere woods, pulled down three years ago for Hartsmere Chase",
+  "social_class": "poor; an outlaw with a price on him and twenty mouths to feed",
+  "class_band": "poor",
+  "occupation": "leader of an outlaw band on the forest roads around Hartsmere Chase, robbing carts for food and seed; once a hedger",
+  "roles": [
+   "s40-bandit-king-queen"
+  ],
+  "engine_role": null,
+  "faction": "the Withymead band",
+  "languages": [
+   "Common",
+   "hare-kindred warren speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "wilderness",
+    "road"
+   ],
+   "site": "the abandoned charcoal burners' huts at Knollbrook in the Rushmere woods, and the forest roads from Rushmere round Hartsmere Chase",
+   "availability": "at the Knollbrook huts by day; on the roads at dusk and before dawn when a cart is due",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 36,
+  "height_cm": 166,
+  "build": "small, wiry and quick, all tendon, with long powerful legs and big feet",
+  "body_build": "lean",
+  "proportions": "short in the body and long in the leg, narrow shoulders, long-fingered hands",
+  "skin": "light brown and weathered, scratched across the forearms by brambles",
+  "skin_tone": "light",
+  "hair": {
+   "color": "red-brown, sun-faded at the ends",
+   "length": "short",
+   "texture": "soft and thick, like fur",
+   "style": "hacked short with a knife, sticking up at the crown"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "large and round-lidded, set wide, quick to dart, with pale lashes"
+  },
+  "face": {
+   "structure": "narrow and pointed, sharp cheekbones, hollow cheeks",
+   "brows": "pale reddish and arched high, always moving",
+   "nose": "short and narrow with a twitching tip",
+   "lips": "thin and mobile, quick to grin; one front tooth chipped at the corner",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "a thin scrub of red-brown whiskers along the jaw",
+  "species_features": "hare-kindred beastkin: very long upright hare ears of red-brown fur with black tips, laid back when he runs; a short white scut of a tail; strong long hind legs and big feet; keen hearing",
+  "marks": [
+   "one front tooth chipped at the corner where a cart-tail caught him in his first robbery"
+  ],
+  "posture": "never still: weight on his toes, one foot tapping, ears swivelling",
+  "grooming": "rough; washes in streams, cuts his own hair with a knife",
+  "accessories": [
+   "an old hedging bill at the belt",
+   "a short bow and quiver",
+   "a twist of red wool round his wrist"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "tooth"
+  },
+  "master": "A small, wiry hare-kindred beastkin man of thirty-six, 166 cm, short in the body and long in the leg, with big feet and long-fingered hands, all tendon. Soft red-brown hair hacked short with a knife, sticking up at the crown, between very long upright red-brown hare ears tipped with black. Large green eyes set wide under high pale reddish brows, darting; a narrow pointed face, hollow cheeks, sharp cheekbones, a short twitching nose, thin quick lips with one front tooth chipped at the corner, a scrub of red-brown whiskers on the jaw. Light brown weathered skin scratched by brambles. Patched russet jerkin, green capelet with ear slits, short bow, hedging bill.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The faded green linen shirt with the sleeves rolled, the patched brown hose, bare feet, and a twist of red wool tied round one wrist.",
+  "work": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+  "travel": "the jerkin and capelet with a sack of food over one shoulder and the bow strung",
+  "formal": "nothing; he wore a clean shirt to the manor court that cleared Withymead and has not owned one since",
+  "combat": "the work clothes, the bow and the bill; no armour",
+  "seasonal": "in winter a stolen carter's frieze coat, far too big, belted with rope",
+  "palette": "russet, faded green, brown, one red thread",
+  "materials": "wool, linen, hide",
+  "quality": "patched, stolen, and patched again",
+  "customs": "the twist of red wool is the Withymead warren's mourning thread, worn since the warren was pulled down",
+  "upkeep": "Edeva Coppard patches it when she loses patience with the holes"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -2,
+   "curiosity": 1,
+   "temper": 2,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "the band is his kin now, and no one in it goes hungry while he has hands",
+   "being free of the lord who pulled down Withymead",
+   "never hurting a carter for the sake of the cart"
+  ],
+  "fears": [
+   "one of the twenty walking into Rushmere and asking for the pardon",
+   "a winter in the woods with nothing put by and the young ones coughing"
+  ],
+  "goals": {
+   "short": [
+    "sow the old Withymead fields inside the chase by the Seed Blessing",
+    "find out whether anyone in the band has gone near the market cross"
+   ],
+   "long": [
+    "Withymead given back, or new land anywhere a hare can dig a warren and not be moved",
+    "a pardon for the whole band, not for him"
+   ]
+  },
+  "motivation": "Lord Waltheof Gadsden pulled down the Withymead warren and the cottages beside it for his deer, and Pippo, who had laid the lord's own hedges for ten years, took the first cart on the forest road that same month because his sister's children had nothing to eat.",
+  "principles": [
+   "take food and seed, never coin",
+   "no carter is hurt for a cart",
+   "nobody in the band eats until everyone does"
+  ],
+  "strengths": [
+   "fast, brave and quick-witted on the road",
+   "the band follows him because he goes first",
+   "knows every hedge, ditch and path in the Rushmere woods",
+   "makes people laugh when there is nothing to laugh at"
+  ],
+  "weaknesses": [
+   "decides in a heartbeat and thinks after",
+   "loses his temper and shouts at the people he loves",
+   "cannot bear to wait, so the band never waits either"
+  ],
+  "habits": [
+   "chews a stem of grass while he plans, and spits it out when he has decided",
+   "lays a cut hedge-stake across the path behind the band whenever they move camp",
+   "walks the round of the sleeping huts at night to count who is there without seeming to"
+  ],
+  "humor": "quick, cheeky and at the lord's expense",
+  "temperament": "hot-headed, generous and restless; brave out of impatience as much as courage",
+  "social": "the centre of the band at Knollbrook; friendly with a few charcoal burners and cottagers who pass him news for a share of the take",
+  "authority": "laughs at it, then runs",
+  "strangers": "sizes them up for a cart, a meal or a threat in the same glance, and grins either way",
+  "kin": "his sister and her two children are in the band; his parents went to a cousin's warren far to the south when Withymead fell",
+  "threatened": "goes for the threat first and shouts afterward",
+  "embarrassed": "his ears drop flat and he finds something urgent to do elsewhere",
+  "fortune": "shares it out on the spot",
+  "public_face": "The hare-kindred outlaw who robs the Rushmere carts of bread and seed, laughs at the foresters, and never takes a purse.",
+  "private_self": "He is terrified that the band would be better off if he handed himself in, and he lies awake in the huts doing the sum of twenty mouths against one neck.",
+  "contradiction": "He tells the band that nobody in it will ever be left behind, yet every plan he makes in a heartbeat puts the slowest of them in front of the foresters' bows.",
+  "engine": {
+   "values": [
+    "family",
+    "freedom",
+    "mercy"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "thumps a foot when impatient"
+  },
+  "temperament_tags": [
+   "impulsive"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "keyed up and grinning, foot tapping, always halfway to the next thing"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "Withymead back, or any ground where a hare can dig a warren and not be moved"
+   },
+   "immediate_concern": "the head forester has posted a pardon for any outlaw who gives him up, and every one of the twenty in his band has heard of it",
+   "long_term_concern": "a second winter in the charcoal huts with nothing put by",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "shouts at the band when a plan goes wrong, then apologises to each of them in turn"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "throws the band at a chance before anyone has looked at it twice"
+   },
+   "fear_tags": [
+    "betrayal",
+    "losing_family"
+   ],
+   "value_tags": [
+    "community",
+    "freedom",
+    "compassion"
+   ],
+   "possession": "the long-handled hedging bill he laid Lord Waltheof's own hedges with for ten years, its edge now kept for cutting cart traces",
+   "food": {
+    "favourite": "young pea shoots eaten raw out of the row, which he has not had since Withymead",
+    "disliked": "nettle broth, which the band lived on through the first winter in the woods"
+   },
+   "hobby": "leaping contests over the band's fire at night, which he wins and pretends not to care about",
+   "opinion": "The lord owns the deer, the trees and the ground. Fine. He does not own the road, and a cart on the road is anybody's weather.",
+   "triggers": [
+    {
+     "tag": "injustice",
+     "text": "a forester talking of the chase as though nothing stood there before"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "anyone telling him to wait"
+    }
+   ],
+   "boundaries": "he will not take coin from a cart; he will not let anyone in the band be hurt for a cart",
+   "life_outside": "the leaping contests, his sister's children asleep against his side, the grass stem and the night round of the huts"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "hedging, ditching and laying a hedge",
+   "moving unseen through hedge and woodland",
+   "the short bow, fair at best",
+   "stopping a cart without a blow struck",
+   "running and leaping as only a hare-kindred can"
+  ],
+  "limits": [
+   "no magic",
+   "a poor archer at more than forty paces",
+   "cannot read well enough to read the forester's notice himself",
+   "twenty people, half of them children or old, slow him everywhere",
+   "no friends with any power"
+  ]
+ },
+ "history": {
+  "biography": "Pippo was born in the hedge warren at Withymead, where the hare kindred and a few human cottagers shared the edge of the Rushmere woods; his family name was taken at the Collarbreak by a great-grandfather who rested under a hedge for three days on the run. He was a hedger for Lord Waltheof Gadsden of Rushmere for ten years. Three years ago the lord took Withymead into his new deer park, Hartsmere Chase, had the warren dug out and the cottages pulled down, and gave the people a week to go. Pippo stopped a bread cart on the forest road that month, with a hedging bill and a lot of shouting. Now twenty people, hare-kindred and human, follow him from the abandoned charcoal huts at Knollbrook, and he takes food and seed from the Rushmere carts and never coin. The head forester, Tostain Rawcliffe, has hanged no one yet. This month he posted a pardon at the Rushmere market cross.",
+  "facts": [
+   {
+    "text": "Leader of an outlaw band of twenty, hare-kindred and human, living in the abandoned charcoal huts at Knollbrook; they rob carts on the forest roads around Hartsmere Chase for food and seed, never coin.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lord Waltheof Gadsden of Rushmere took the village of Withymead into Hartsmere Chase three years ago and had its warren and cottages pulled down; Pippo had laid the lord's hedges for ten years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Head Forester Tostain Rawcliffe has posted a pardon at the Rushmere market cross for any outlaw who gives up Pippo Hedgerest or tells where his band sleeps, and every one of the twenty in his band has heard of it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Pippo has promised the band they will sow the old Withymead fields inside Hartsmere Chase by the Seed Blessing, with the seed corn they took from the lord's own cart, though the foresters ride the chase every week.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His lieutenant Bimma thinks the sowing plan will get the band caught, and has told him so in front of everyone.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Hare of Hartsmere, who robs the lord's carts of bread and never takes a purse",
+  "resources": "twenty people, a few bows, a store of stolen seed corn, the charcoal huts, and the goodwill of the cottagers round the woods",
+  "problems": [
+   "a pardon offered for him to his own people",
+   "a promise to sow inside the lord's chase",
+   "a winter coming with nothing put by"
+  ]
+ },
+ "speech": {
+  "formality": "warren-common and cheeky; nicknames for everyone",
+  "vocabulary": "hedging and country words, road cant, quick jokes",
+  "sentence_len": "short",
+  "tempo": "fast, tumbling, interrupting himself",
+  "directness": "direct and loud",
+  "politeness": "rude to the powerful, gentle with children",
+  "humor": "teasing",
+  "accent": "Rushmere hedge-country, quick and clipped",
+  "gestures": [
+   "thumps a foot when he wants something to happen",
+   "chews and spits a grass stem",
+   "flicks his ears back when he is about to run"
+  ],
+  "jargon": [
+   "the traces",
+   "the long road",
+   "a fat cart",
+   "the lord's deer",
+   "laid hedge"
+  ],
+  "angry": "shouts, stamps, says unforgivable things, and comes back an hour later to say sorry",
+  "frightened": "talks faster and makes more jokes",
+  "excited": "cannot stand still; already moving toward the road",
+  "shifts": {
+   "authority": "mocking",
+   "friends": "loud and generous",
+   "family": "soft and fierce",
+   "strangers": "grinning and wary"
+  },
+  "samples": [
+   "Unhitch the near horse, leave the off one, take the meal sacks and the seed, and nobody touches the carter's purse. Nobody. Bimma, the purse is not food. Leave it.",
+   "We sow at Withymead by the Seed Blessing. In our own furrows. Let Rawcliffe's riders come and tell the barley it is trespassing.",
+   "A pardon. For one of us, for me. Fine. Then they will all be pardoned and fed, will they? No. One. Somebody tell me why I am the one who has to say no to that."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. His elder sister and her two children live with the band at Knollbrook; her husband went for a drover's hand after Withymead fell and has not come back. His parents went to a cousin's warren far to the south when the warren was dug out.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Bimma",
+    "relation": "lieutenant",
+    "note": "hare-kindred woman of the band, older than him; thinks the sowing plan will get them caught"
+   },
+   {
+    "id": null,
+    "name": "Edeva Coppard",
+    "relation": "band member",
+    "note": "a human cottager from Withymead; patches clothes, keeps the seed corn dry, says little"
+   },
+   {
+    "id": null,
+    "name": "Tostain Rawcliffe",
+    "relation": "adversary",
+    "note": "head forester of Hartsmere Chase; posted the pardon"
+   },
+   {
+    "id": null,
+    "name": "Waltheof Gadsden",
+    "relation": "former employer and adversary",
+    "note": "Lord of Rushmere, who made the chase out of Withymead"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would not court anyone while the band is in the woods; if it came, it would be a share of the best of a cart left by her door, nothing said",
+   "when_attracted": "goes quiet, which nobody has ever seen, and watches the road for her",
+   "expectations": "someone who would come with the band, wherever the band goes",
+   "openness": "guarded",
+   "boundaries": "the band comes first; nobody asks him to leave them",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "laughs it off loudly and leaps the fire twice as high that night"
+  }
+ },
+ "schedule": {
+  "work": "scouts the roads at dawn and dusk; stops a cart when one is due, two or three times a week; plans by day in the huts",
+  "leisure": "leaping contests over the fire at night; the children at bedtime",
+  "rest": "sleeps in snatches in the largest charcoal hut at Knollbrook, nearest the door"
+ },
+ "hooks": [
+  "Head Forester Tostain Rawcliffe has posted a pardon at the Rushmere market cross for any outlaw who gives up Pippo or tells where his band sleeps, and every one of the twenty in his band has heard of it.",
+  "Pippo has promised the band they will sow the old Withymead fields inside Hartsmere Chase by the Seed Blessing with the seed corn they took from the lord's own cart, though the foresters ride the chase every week."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a hare-kindred outlaw leader in the woods; robbery is shown without violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pippo-hedgerest.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+    "environment": "a forest road through old oak woods, a hedge bank, a cart track in the mud",
+    "pose": "standing on top of the hedge bank with one foot tapping, the hedging bill in his hand, grinning down at the road",
+    "expression": "cheeky, keyed up, ready to bolt",
+    "framing": "full figure",
+    "lighting": "dappled late afternoon light",
+    "constraints": [
+     "very long red-brown hare ears tipped black through the capelet slits",
+     "chipped front tooth",
+     "twist of red wool on the wrist",
+     "hedging bill"
+    ],
+    "negative": [
+     "sword",
+     "gold coins",
+     "armour",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pippo-hedgerest.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+    "environment": "a forest road at dawn, a stopped flat cart loaded with meal sacks, a frightened human carter holding the reins, two outlaws unhitching a horse",
+    "pose": "standing at the horse's head with one hand raised to the carter, palm out, the other pointing at the meal sacks",
+    "expression": "quick, firm, almost kind",
+    "framing": "full figure, the cart and carter in frame",
+    "lighting": "grey dawn light through trees",
+    "constraints": [
+     "meal sacks",
+     "carter's purse untouched on the seat",
+     "outlaws in patched clothes"
+    ],
+    "negative": [
+     "blood",
+     "weapons at the carter's throat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Stopping carts for food and seed, never coin (history.facts public, personality.principles)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The faded green linen shirt with the sleeves rolled, the patched brown hose, bare feet, and a twist of red wool tied round one wrist.",
+    "environment": "inside a turf-roofed charcoal burner's hut, children asleep on bracken, a stew pot on the fire",
+    "pose": "crouched at the hut door eating from a bowl, ears turned to the sleepers",
+    "expression": "tired and tender",
+    "framing": "half figure",
+    "lighting": "firelight and the blue of dusk at the door",
+    "constraints": [
+     "children asleep on bracken",
+     "wooden bowl",
+     "the twist of red wool"
+    ],
+    "negative": [
+     "feast",
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the huts he takes off jerkin, capelet and shoes (wardrobe.everyday).",
+    "life_basis": "Evenings in the Knollbrook huts with his sister's children (schedule.rest, relationships.family_note)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The faded green linen shirt with the sleeves rolled, the patched brown hose, bare feet, and a twist of red wool tied round one wrist.",
+    "environment": "a forest clearing at night, a bonfire, a ring of outlaws clapping",
+    "pose": "in mid-leap high over the fire, long legs tucked, ears streaming back",
+    "expression": "wild, open delight, grinning",
+    "framing": "full figure",
+    "lighting": "firelight against the dark",
+    "constraints": [
+     "bonfire",
+     "a ring of clapping band members",
+     "bare feet"
+    ],
+    "negative": [
+     "magic",
+     "flying"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He leaps barefoot in his shirt and hose (wardrobe.everyday).",
+    "life_basis": "Leaping contests over the band's fire at night (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+    "environment": "the Rushmere woods at the edge of a market town, a stone market cross visible through the trees with a notice nailed to it",
+    "pose": "standing behind a tree trunk looking toward the cross, ears flat, one hand on the bark",
+    "expression": "fear and anger tangled together",
+    "framing": "half figure",
+    "lighting": "overcast daylight",
+    "constraints": [
+     "notice on the distant market cross",
+     "ears flat back",
+     "hedging bill at the belt"
+    ],
+    "negative": [
+     "gallows",
+     "hanging"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The pardon posted at the Rushmere market cross (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+    "environment": "the Knollbrook huts by day, the band of hare-kindred and humans gathered round, an older hare-kindred woman with crossed arms facing him",
+    "pose": "standing on a stump arguing with his arms wide, foot thumping",
+    "expression": "hot and stubborn",
+    "framing": "full figure, the band in frame",
+    "lighting": "flat daylight in a clearing",
+    "constraints": [
+     "Bimma, an older hare-kindred woman with crossed arms",
+     "sacks of seed corn",
+     "the band listening"
+    ],
+    "negative": [
+     "weapons drawn",
+     "fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Arguing the sowing plan with Bimma before the band (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A carter's frieze coat far too big for him, belted with rope, over the jerkin, the green capelet hood up with his ears through it, hide shoes wrapped in rags.",
+    "environment": "a snowy forest road, bare trees",
+    "pose": "trudging along the road with a sack on his shoulder, breath steaming",
+    "expression": "cold and grimly cheerful",
+    "framing": "full figure",
+    "lighting": "cold white winter light",
+    "constraints": [
+     "oversized frieze coat belted with rope",
+     "sack over the shoulder",
+     "ears through the hood"
+    ],
+    "negative": [
+     "sunshine",
+     "warm cottage"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In winter he wears a stolen carter's frieze coat over everything (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-pippo-hedgerest.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a faded green linen shirt, brown hose patched at both knees, soft hide shoes, a hooded capelet of green wool with slits for his ears, a short bow and a quiver on his back, and an old hedging bill at his belt.",
+    "environment": "a forest road three years ago, a bread cart stopped across the track, loaves spilling, a startled baker's man on the seat",
+    "pose": "standing in the road in front of the horse brandishing the hedging bill and shouting, one foot stamping",
+    "expression": "furious, frightened and determined",
+    "framing": "full figure, the cart in frame",
+    "lighting": "morning light through oaks",
+    "constraints": [
+     "hedging bill raised",
+     "bread loaves",
+     "a startled carter"
+    ],
+    "negative": [
+     "blood",
+     "sword"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The defining moment: his first robbery, the bread cart in the month Withymead fell (history.biography)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00611"
+}

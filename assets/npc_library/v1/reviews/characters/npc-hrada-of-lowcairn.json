@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-hrada-of-lowcairn",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:53:19+00:00",
+ "content_hash": "da21645dfa272ef9c85bf341eb4c616528e9eea950207ffbf3588f94a52006a0",
+ "contracts": {
+  "s40-tragic-antagonist": "40c8e885a8ec659203362e5e089d33076eb415b28bcc606c596583151abce91a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "final-fix-round-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 defects fixed: slot 05 is now Hrada over Toagar's fresh-cut cudgels at dusk in a hollow (backed by facts[6], immediate_concern), no water lighting and no pointing/naming pose; speech sample 1 replaced with a line of the wall premise; disliked food now boiled kale (unique in NPC/), unrelated to the fort. No 'water', 'drown', 'dam', 'reservoir', 'present tense', 'wheaten' or 'charity' remains. The gesture of pointing at the valley floor while speaking is an ordinary speech gesture, not the removed field-naming habit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-tragic-antagonist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elder of the twelve families of Lowcairn, put off the valley floor sold to the crown nine years ago, holding a boulder wall across the king's road at the Gullet since Thaw Day (facts[0]-[3]).",
+   "source_standard_evidence": "Tragedy grounded in established facts (the sale, the eviction, the shearers without wage); no automatic forgiveness. Displaced leader motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

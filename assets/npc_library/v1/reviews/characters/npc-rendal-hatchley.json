@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-rendal-hatchley",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:52:00+00:00",
+ "content_hash": "68433ad9ee6a4281b987168fe91bca224a64f8253056060e2d5cc7bf2a2b4f2a",
+ "contracts": {
+  "s01-guild-equipment-manager": "90d028fb25847085cdd719819bf3bbec19edd1a30c2bbfc0500fff5856b45386",
+  "s44-former-party-members-with-unresolved-conflict": "20ed9c7bfab52404e0ac1177509ddf0621344eed1a9b0bdecbec32ddcd8b9d66"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 rooms at night in fitter's apron and green doublet, Lampwick ledger from the locked box (possession); felt-hat outfit and reason gone; fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s01-guild-equipment-manager": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of stores: fits armour, keeps the issue ledger, charges for damage, refuses failing mail; v02 and v08 show the fitting and the split ring.",
+   "source_standard_evidence": "Adult human man, apparent 46; human general equipment fitter motif; sturdy build, plain working dress.",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s44-former-party-members-with-unresolved-conflict": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "former_party_member link to Ruzha Mattock; sold the reliquary and split by charter shares (facts[1]); secretly knows it was resold for four times the price (facts[3]); avoids her street.",
+   "source_standard_evidence": "Actual party and actual conflict; chronology agrees with Ruzha's file; divorced and not seeking.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

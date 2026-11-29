@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-fizzet-ledgerby",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:48:03+00:00",
+ "content_hash": "09f028b53b86dffa3868196474f564ea15660179fef87cd6c220ab6d0de4da93",
+ "contracts": {
+  "s07-examination-proctor": "b1a91e0f94256bda279fb91ee8b8e9f8d50d63fa42ca1194265204149612923c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "appearance.master uses 'very large, round' eyes, close to the discouraged 'large round eyes' (-1 appearance)."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s07-examination-proctor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Proctor of examinations at Isenbury for twenty-two years; came thirty years ago to mend the balances (facts[0]); scoring key rewritten twice (facts[1]).",
+   "source_standard_evidence": "Gnome man 88, apparent 45; meticulous scoring specialist motif: seven papers with the same mistakes and the separate chest (facts[2], facts[3]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-pravon-vodrany",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:43:01+00:00",
+ "content_hash": "2fb0f09d241e2658f5a5625b7dfe29dd0da7e4aa87ea27d33cb1ff7ff144ce49",
+ "contracts": {
+  "s45-professional-duelist": "8850b7a8ec437a3add0ca9af742f3e64b39edd79766c9388dfaed4af8b81e97a"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-faelis-kilnroad (batch 6, same role, 0.27): both duellists are offered gold, but Faelis is bribed to lose while Pravon must fight on a full moon; distinct (-1 originality)."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open attractive adult reviewed as a credible romance candidate, reserved_slow, never forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s45-professional-duelist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed champion of the Ostraby Lists eight years, never near a full moon (facts[0]); the Bricemont bout drawn on the full moon (facts[1-2]); the broadsheet record (facts[3]); werewolf (facts[4]).",
+   "source_standard_evidence": "Disciplined swordsman motif; werewolf man 33, human-looking; PG, no change scenes.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "traits": {
+    "warmth":        {"low": "cold", "high": "warm"},
+    "assertiveness": {"low": "yielding", "high": "blunt"},
+    "honesty":       {"low": "slippery", "high": "plain-dealing"},
+    "caution":       {"low": "reckless", "high": "careful"},
+    "curiosity":     {"low": "incurious", "high": "inquisitive"},
+    "temper":        {"low": "even-tempered", "high": "quick to anger"},
+    "pride":         {"low": "humble", "high": "proud"},
+    "sociability":   {"low": "taciturn", "high": "talkative"}
+  },
+  "range": [-2, 2],
+  "role_priors": {
+    "innkeeper": {"sociability": 1, "warmth": 1}, "stallholder": {"sociability": 1, "assertiveness": 1},
+    "smith": {"assertiveness": 1, "sociability": -1}, "gate warden": {"caution": 1, "assertiveness": 1},
+    "chapel keeper": {"honesty": 1, "caution": 1}, "guild clerk": {"caution": 1, "pride": 1}, "steward": {"pride": 1, "caution": 1},
+    "fence": {"honesty": -1, "caution": 1}, "night watchman": {"caution": 1}, "attendant": {"warmth": 1},
+    "sexton": {"sociability": -1}, "crier": {"sociability": 2, "assertiveness": 1}, "ferryman": {"sociability": -1},
+    "water carrier": {"sociability": 1}, "fiddler": {"sociability": 1, "warmth": 1}, "beggar": {"pride": -1},
+    "scribe": {"curiosity": 1, "caution": 1}, "midwife": {"warmth": 1, "caution": 1}, "drover": {"temper": 1},
+    "porter": {"assertiveness": -1}, "widow": {"caution": 1}, "apprentice": {"curiosity": 1, "pride": -1}
+  },
+  "slant_priors": {"suspicious": {"caution": 1, "warmth": -1}, "hopeful": {"warmth": 1}, "bitter": {"temper": 1, "warmth": -1}},
+  "appraisal_scale": {"anger": ["temper", 0.25], "resentment": ["temper", 0.15], "fear": ["caution", 0.2], "unease": ["caution", 0.15],
+                      "gratitude": ["warmth", 0.2], "warmth": ["warmth", 0.2], "shame": ["pride", 0.2], "contempt": ["pride", 0.2],
+                      "suspicion": ["caution", 0.2]},
+  "sentence_shift": {"sociability": 1.5, "assertiveness": -1.0},
+  "min_distance": 3,
+  "signature_gestures": ["drums their fingers", "squints", "tugs an ear", "rolls a coin across the knuckles", "hums under the breath",
+                         "taps the counter twice", "wipes the hands on an apron", "pushes back the sleeves", "rubs the jaw",
+                         "straightens whatever is nearest"]
+}

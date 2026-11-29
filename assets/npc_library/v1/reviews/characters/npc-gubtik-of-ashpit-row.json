@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-gubtik-of-ashpit-row",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:06:58+00:00",
+ "content_hash": "7c563111e8bbb1e89a738c98caaf3b6aeefebeacba1f3873f53975a1ae6aa2fd",
+ "contracts": {
+  "s38-goblin-shaman": "3c9d989d8fcbc0f06a9cc7bb7ac00433b7509a0191cd5b708bdff16301ea9af8"
+ },
+ "findings": [
+  {
+   "id": "side-name-hessa",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Former wife 'Hessa of Ropewalk Steps' shares the given name of library character npc-hessa-kemp; prefer another warren name at the next revision (naming 9). Resolved in final cleanup."
+  },
+  {
+   "id": "copies-out-prayers",
+   "severity": "warning",
+   "resolved": true,
+   "note": "living.hobby says he 'copies out' street preachers' prayers by ear, but abilities.limits says he cannot read beyond his own name; 'learns by heart' would agree (historical 9). Fixed: hobby now says he learns the prayers by heart."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/NPC-29 re-checked after final cleanup: canonical weekdays, hook specifics in facts, canonical coins, no real-world feasts."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-shaman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Smoke-keeper of Ashpit Row for nineteen years: naming, mending and smoke rites to the Mother of Leftovers; sits with the sick and smokes out the dead; paid in pot-shares.",
+   "source_standard_evidence": "Motif 5 'skeptical ritualist': performs every rite while saying openly no spirit listens; no magic of any kind (limits); cultural custom (barefoot rites, soot lines) documented; timeline with Ressa and Kibbet's naming consistent.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

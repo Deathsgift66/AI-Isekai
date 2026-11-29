@@ -1,0 +1,48 @@
+{
+ "character_id": "npc-eydis-arnbjornsdotter",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:39:15+00:00",
+ "content_hash": "b3a2a0f9ad4e1535172ff83bf3d2546d13a2c45e7d153364d9c686f57a9299b3",
+ "contracts": {
+  "s36-frontier-innkeeper": "95ee1e03cdf62455991115ef289390de7d0b624fc9ee252ba3c83427ab1abdcf"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s36-frontier-innkeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Kaldskar lodge on the high pass for four years, three generations on lease (facts[0]); signal fire and dog team (facts[2]).",
+   "source_standard_evidence": "Resourceful isolated lodge keeper; counts toward src_women and src_attractive_women_apparent_25_40 (attractive, apparent 36); open adult reviewed as a credible romance candidate and not forward; toll and Ulfkell hooks backed by facts[1], [3]-[5].",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

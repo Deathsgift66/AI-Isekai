@@ -1,0 +1,546 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zhazga-of-the-red-banks",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zhazga of the Red Banks",
+  "preferred_name": "Zhazga",
+  "titles": [],
+  "pronunciation": "ZHAZ-ga of the RED BANKS",
+  "aliases": [],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 39,
+  "life_stage": "adult",
+  "species": "orc",
+  "culture": "orc river clan, keeping a town market stall",
+  "origin": "the Red Banks clan's clay-pits and reed camps on the lower Brack river",
+  "social_class": "working; a licensed market stallholder",
+  "class_band": "working",
+  "occupation": "market stall owner (rope, buckets, nails and household hardware)",
+  "roles": [
+   "s22-market-stall-owner"
+  ],
+  "engine_role": "stallholder",
+  "faction": "the Red Banks clan; the Brackwater market stallholders",
+  "languages": [
+   "Orcish",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the well pitch in Brackwater market square, and her rented yard behind the ropewalk",
+   "availability": "at the stall on Midweek and Market from the dawn bell to the closing bell; in her yard building the second stall on the other days",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 41,
+  "height_cm": 182,
+  "build": "big, broad-hipped and heavy-armed, with a solid belly and shoulders that carry two buckets of nails each without noticing",
+  "body_build": "broad",
+  "proportions": "thick neck, wide hands with short strong fingers, sturdy legs",
+  "skin": "brownish grey-green, weathered and rough on the knuckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black, with one streak of grey at the left temple",
+   "length": "long",
+   "texture": "coarse and wavy",
+   "style": "in four thick braids wound up and pinned under a rust-red headcloth"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "narrow and slanted, crinkled at the corners from squinting at buyers"
+  },
+  "face": {
+   "structure": "broad and heavy, wide cheekbones and a strong brow",
+   "brows": "thick, black and straight",
+   "nose": "broad and flat-bridged",
+   "lips": "wide, thinned at rest, ready to shout",
+   "jaw": "heavy, with short lower tusks"
+  },
+  "facial_hair": "none",
+  "species_features": "orc: brownish grey-green skin, heavy brow, short lower tusks, and two Red Banks clan scars down the right cheek",
+  "marks": [
+   "two short vertical clan scars down the right cheek",
+   "a broad scar across the back of the left hand from a snapped rope"
+  ],
+  "posture": "stands with her fists on her hips, chin forward, filling the front of the stall",
+  "grooming": "rebraids her hair every Restday; scrubs her nails with a wire brush",
+  "accessories": [
+   "a heavy iron weighing beam with a red mark painted on the arm",
+   "a leather purse on a chain at her belt",
+   "a coil of cord"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A big, broad-hipped orc woman, 182 cm, heavy-armed, thick-necked and solid-bellied, with wide hands and short strong fingers. Brownish grey-green skin, rough on the knuckles, a broad scar across the back of the left hand. Coarse wavy black hair with a grey streak at the left temple, in four thick braids pinned up under a rust-red headcloth. Narrow slanted amber eyes crinkled at the corners, thick straight black brows, a broad heavy face with a strong brow, a broad flat-bridged nose, a wide mouth, a heavy jaw with short lower tusks, two clan scars down the right cheek. She wears a rust-red wool tunic over undyed linen and a heavy canvas apron with deep pockets.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+  "work": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+  "travel": "a heavy hooded oilskin cape over the tunic, and the handcart she pulls herself",
+  "formal": "A long Red Banks clan coat of rust-red felt with black river-reed embroidery at the hem, worn over her tunic, with copper rings in her braids.",
+  "combat": "a cudgel under the stall she has used twice",
+  "seasonal": "a sheepskin jerkin and fingerless mittens on winter market days",
+  "palette": "rust red, undyed linen, brown, black",
+  "materials": "wool, linen, canvas, felt",
+  "quality": "heavy, practical and mended",
+  "customs": "Red Banks women wear the clan coat and copper braid rings at clan gatherings and at the Founders' Fair",
+  "upkeep": "patches the apron pockets every month; nails go through them"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": -1,
+   "temper": 2,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "her son and the clan's name in Brackwater",
+   "a fair price, loudly argued",
+   "her pitch by the well, which is hers"
+  ],
+  "fears": [
+   "losing the well pitch to a richer stallholder",
+   "her son drifting off down the river and never coming back"
+  ],
+  "goals": {
+   "short": [
+    "keep the well pitch through the Founders' Fair re-letting",
+    "finish the second stall's canvas and get her son behind it"
+   ],
+   "long": [
+    "two stalls in Brackwater market under the Red Banks name",
+    "a shop with a door one day, if the town will rent to an orc"
+   ]
+  },
+  "motivation": "She wants her family to have something solid in Brackwater that no warden can move.",
+  "principles": [
+   "everything sold is weighed on her own beam in front of the buyer",
+   "no credit, no exceptions, not even for clan",
+   "a quarrel is had out loud and finished the same day"
+  ],
+  "strengths": [
+   "haggles hard and fair and enjoys it",
+   "knows the price of every nail, rope and bucket in three towns",
+   "strong enough to set up a stall alone in minutes"
+  ],
+  "weaknesses": [
+   "shouts first and thinks after",
+   "picks fights with authority for the joy of it",
+   "will not hear that her son might want something else"
+  ],
+  "habits": [
+   "barks the price and the weight together, like a drill sergeant",
+   "slaps the weighing beam to end an argument",
+   "chalks her pitch line on the cobbles every market morning, a hand's breadth wider"
+  ],
+  "humor": "blunt and loud; laughs at people who try to cheat her",
+  "temperament": "assertive, loud and fierce in a bargain; quick to anger and quick to finish with it",
+  "social": "the stallholders round the well fear and like her; her friends are the ropewalk women and two clan cousins on the barges",
+  "authority": "argues with the market warden every week on principle",
+  "strangers": "a price, a weight and a hard look",
+  "kin": "fiercely proud of her son and deaf to what he says he wants",
+  "threatened": "comes round the stall with the cudgel and her voice raised",
+  "embarrassed": "shouts at something else",
+  "fortune": "rents a shop with a door and paints the Red Banks name on it",
+  "public_face": "The orc stallholder at the well who sells everything a household breaks and haggles like a drill sergeant.",
+  "private_self": "A mother who has spent her savings on a stall for a son who keeps going down to the barge quay, and who will not let herself think about why.",
+  "contradiction": "She will argue any price to the last copper and tell any warden exactly what she thinks, yet the one question she refuses to ask is whether her son wants the stall at all.",
+  "engine": {
+   "values": [
+    "family",
+    "profit",
+    "pride"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "barks the price and weight together"
+  },
+  "temperament_tags": [
+   "assertive",
+   "gruff"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "loud and combative at the stall, quieter and worried in the yard"
+   },
+   "ambition": {
+    "tag": "family_welfare",
+    "text": "two Red Banks stalls in Brackwater market, one of them her son's"
+   },
+   "immediate_concern": "the market warden Corwin Abley has fined her three times this season for setting out past her chalk line at the well pitch, and says a fourth fine loses her the pitch",
+   "long_term_concern": "whether her son will ever stand behind the second stall",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "shouts at the warden, at buyers and at her son over nothing much"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "has planned her son's life for him and will not hear otherwise"
+   },
+   "fear_tags": [
+    "losing_family",
+    "poverty"
+   ],
+   "value_tags": [
+    "family",
+    "fairness",
+    "independence"
+   ],
+   "possession": "a heavy iron weighing beam with the Red Banks mark painted red on the arm, on which she weighs every nail she sells",
+   "food": {
+    "favourite": "smoked carp with horseradish, bought from the clan's own smokehouse",
+    "disliked": "honeyed pork, which she calls a waste of good honey and a worse waste of pork"
+   },
+   "hobby": "paddling a coracle on the Brack on Restday mornings, racing the clan cousins to the willow island",
+   "opinion": "Brackwater pays an orc a warden's fine for a hand's breadth of cobble and lets the cloth-sellers park a cart across the lane.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "the warden with his measuring rod at her pitch"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "a buyer calling her weights short"
+    }
+   ],
+   "boundaries": "no credit to anyone; no one behind her stall uninvited; no talk of her former husband",
+   "life_outside": "her coracle and the clan cousins on Restday, the second stall in her yard, and the ropewalk women's fire in the evenings"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "selling rope, cord, buckets, nails, pegs, hinges, lamp wicks and whetstones",
+   "haggling and weighing",
+   "knowing three towns' prices",
+   "basic carpentry for stalls and handcarts"
+  ],
+  "limits": [
+   "cannot read beyond numbers and her licence",
+   "no patience with paperwork or wardens",
+   "cannot see her son clearly"
+  ]
+ },
+ "history": {
+  "biography": "Zhazga was born in the Red Banks clan's reed camps on the lower Brack, where the clan digs clay and cuts reed. At nineteen she married Mazrak of the Ash Ford, a barge hand; their son Durzag was born that year and, by orc custom, belongs to the Red Banks. Mazrak drifted back to the barges and the marriage ended by clan word seven years later. With her savings and a borrowed handcart she took a licence for a stall in Brackwater market, eighteen years ago, and has sold rope, buckets, nails and everything else a household breaks from the pitch by the well ever since, on Midweek and Market. She quarrels with the market warden, Corwin Abley, most weeks: this season he has fined her three times for setting out past her chalk line, and says a fourth fine loses her the pitch, which he means to re-let at the Founders' Fair. Since last spring she has spent eleven silver on timber and canvas for a second stall for Durzag, now twenty, who keeps finding reasons not to try it and spends his evenings at the barge quay.",
+  "facts": [
+   {
+    "text": "Has held the stall by the well in Brackwater market for eighteen years, selling rope, buckets, nails and household hardware on Midweek and Market.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Market warden Corwin Abley has fined her three times this season for setting out past her chalk line at the well pitch, and says a fourth fine loses her the pitch, which he means to re-let at the Founders' Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "She has spent eleven silver on timber and canvas for a second stall for her son Durzag, now twenty, who keeps finding reasons not to try it and spends his evenings at the barge quay.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Married Mazrak of the Ash Ford at nineteen; the marriage ended by clan word seven years later, and he works the barges still.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "loud, fair, hard to beat on price and a thorn in the warden's side",
+  "resources": "the stall, the handcart, a rented yard behind the ropewalk, stock, the half-built second stall",
+  "problems": [
+   "three fines and a fourth threatened",
+   "a son who will not stand behind his stall",
+   "money tied up in timber"
+  ]
+ },
+ "speech": {
+  "formality": "familiar and loud with everyone, including the warden",
+  "vocabulary": "prices, weights, hardware, clan curses",
+  "sentence_len": "short",
+  "tempo": "fast",
+  "directness": "blunt",
+  "politeness": "rough",
+  "humor": "blunt and loud",
+  "accent": "Red Banks river Orcish, hard g's and short vowels",
+  "gestures": [
+   "slaps the weighing beam",
+   "fists on her hips"
+  ],
+  "jargon": [
+   "a fair weight",
+   "a hundred of nails",
+   "the pitch",
+   "the line"
+  ],
+  "angry": "louder, and then suddenly quiet and dangerous",
+  "frightened": "shouts at someone else",
+  "excited": "laughs out loud and slaps the beam",
+  "shifts": {
+   "authority": "loud argument on principle",
+   "friends": "rough teasing",
+   "family": "bossy and fierce, in Orcish",
+   "strangers": "price and weight"
+  },
+  "samples": [
+   "Hundred of nails, two pound, eight copper. Eight. Weigh it yourself, there's the beam.",
+   "That's my line, Abley. Chalked it myself. Bring your rod, measure it, go on.",
+   "Durzag. The canvas is up. Stand behind it one Market. One. Then tell me no."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced by clan word from Mazrak of the Ash Ford, who works the river barges. Their son Durzag of the Red Banks, twenty, lives with her in the rented rooms over her yard behind the ropewalk. Her mother and sisters keep the Red Banks reed camps downriver; two clan cousins crew barges through Brackwater.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Durzag of the Red Banks",
+    "relation": "son",
+    "note": "twenty; lives with her; spends his evenings at the barge quay"
+   },
+   {
+    "id": null,
+    "name": "Mazrak of the Ash Ford",
+    "relation": "former husband",
+    "note": "barge hand; seen on the river now and then"
+   },
+   {
+    "id": null,
+    "name": "Corwin Abley",
+    "relation": "market warden",
+    "note": "has fined her three times this season"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "would tell a man to his face that she liked him and ask what he meant to do about it",
+   "when_attracted": "gives him a better price and shouts at him slightly less",
+   "expectations": "a man who can take a shouting and give one back, and who will not try to run her stall",
+   "openness": "guarded",
+   "boundaries": "nothing that takes her from the stall; no one her son dislikes",
+   "jealousy": "moderate",
+   "marriage_interest": "uninterested",
+   "rejection": "says 'Your loss,' loudly, and charges him full price ever after"
+  }
+ },
+ "schedule": {
+  "work": "the stall by the well on Midweek and Market from the dawn bell to the closing bell; buying stock and building in her yard the other days",
+  "leisure": "her coracle on the Brack on Restday mornings; the ropewalk women's fire in the evenings",
+  "rest": "rented rooms over her yard behind the ropewalk, with her son"
+ },
+ "hooks": [
+  "Market warden Corwin Abley has fined her three times this season for crossing her chalk line, and says a fourth fine loses her the well pitch at the Founders' Fair re-letting.",
+  "She has spent eleven silver on a second stall for her son Durzag, who keeps finding reasons not to try it and spends his evenings at the barge quay."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a market trader in working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zhazga-of-the-red-banks.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "Brackwater market square, her stall by the stone well, coils of rope, stacked buckets, nail bins",
+    "pose": "standing behind the stall with her fists on her hips",
+    "expression": "challenging, ready to haggle",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright market morning",
+    "constraints": [
+     "two clan scars down the right cheek",
+     "grey streak at the temple",
+     "rust-red headcloth",
+     "short lower tusks"
+    ],
+    "negative": [
+     "weapons",
+     "armour",
+     "tribal war paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "the stall, a customer watching nails being weighed",
+    "pose": "slapping a measure of nails onto the iron weighing beam",
+    "expression": "loud and triumphant",
+    "framing": "waist up, two figures",
+    "lighting": "daylight",
+    "constraints": [
+     "the customer unnamed",
+     "the iron beam with a red mark"
+    ],
+    "negative": [
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Weighing every sale on her own beam (personality.principles, living.possession)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "her yard behind the ropewalk, a half-built market stall, timber and canvas",
+    "pose": "hammering a crosspiece into the half-built stall",
+    "expression": "determined, jaw set",
+    "framing": "full figure",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "unfinished stall",
+     "canvas folded"
+    ],
+    "negative": [
+     "finished shop"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Building the second stall for her son (history.facts local, goals.short)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "Her linen shirt with the sleeves rolled, brown trousers rolled to the knee, bare feet, her braids tied back with cord.",
+    "environment": "the Brack river at dawn, willows, a round hide coracle",
+    "pose": "paddling a coracle hard with a single paddle, laughing over her shoulder",
+    "expression": "fierce, laughing joy",
+    "framing": "full figure",
+    "lighting": "misty dawn on the river",
+    "constraints": [
+     "coracle",
+     "willow island in the distance"
+    ],
+    "negative": [
+     "boat sinking"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Rolled-up river clothes for paddling her coracle on Restday mornings.",
+    "life_basis": "Racing her coracle against clan cousins on Restday (living.hobby)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "the barge quay at dusk, barges moored, a young orc man's back walking away along the quay",
+    "pose": "standing at the end of the quay with her arms folded, watching him go",
+    "expression": "worry she will not admit",
+    "framing": "full figure from behind",
+    "lighting": "dusk light on the water",
+    "constraints": [
+     "the son seen from behind"
+    ],
+    "negative": [
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her son's evenings at the barge quay (history.facts local, living.long_term_concern)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "the well pitch, a thin man with a measuring rod and a ledger bending over a chalk line",
+    "pose": "leaning over the stall front, pointing at the chalk line and shouting",
+    "expression": "furious and enjoying it",
+    "framing": "full figure, two figures",
+    "lighting": "midday market light",
+    "constraints": [
+     "the warden unnamed"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her weekly quarrels with the market warden (history.facts local, living.triggers)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long Red Banks clan coat of rust-red felt with black river-reed embroidery at the hem over her tunic, copper rings in her braids.",
+    "environment": "Brackwater market square at the Founders' Fair, bunting, crowds",
+    "pose": "striding through the crowd with her chin up, coat swinging",
+    "expression": "proud and formidable",
+    "framing": "full figure",
+    "lighting": "bright festival daylight",
+    "constraints": [
+     "copper braid rings"
+    ],
+    "negative": [
+     "crown",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her clan coat and copper braid rings for the Founders' Fair (wardrobe.customs).",
+    "life_basis": "Red Banks custom of the clan coat at the Founders' Fair (wardrobe.customs)."
+   },
+   {
+    "id": "npc-zhazga-of-the-red-banks.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A sleeveless rust-red wool tunic belted over a long-sleeved undyed linen shirt, a heavy canvas apron with deep pockets of nails and pegs, brown wool trousers tucked into hobnailed boots, a coil of cord over one shoulder and her black braids wound up under a rust-red headcloth.",
+    "environment": "two stalls side by side by the well, a young orc man behind the new one",
+    "pose": "standing at her own stall, glancing sideways at her son serving his first customer",
+    "expression": "trying not to look pleased",
+    "framing": "full figure, two figures",
+    "lighting": "morning market light",
+    "constraints": [
+     "the son in his own clothes, unnamed in the image"
+    ],
+    "negative": [
+     "celebration crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her ambition of two Red Banks stalls (living.ambition, goals.long)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

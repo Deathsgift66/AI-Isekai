@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-lyura-velenek",
+ "status": "complete",
+ "identity": {
+  "full_name": "Lyura Velenek",
+  "preferred_name": "Lyura",
+  "titles": [],
+  "pronunciation": "LYOO-ra VEH-leh-nek",
+  "aliases": [
+   "Mistress Velenek",
+   "the label-drawer of Strelonec"
+  ],
+  "pronoun": "she",
+  "culture": "east march, a market town below the forts, dispensary keeper",
+  "origin": "born in Strelonec, a market town below the Brodecz forts on the east march, to a cobbler and his wife",
+  "social_class": "working; owns a dispensary on borrowed money and lives in the room behind it",
+  "occupation": "keeper of the dispensary on the Strelonec market square that was her master's, selling made-up powders, pills and draughts to the town and the fort garrison",
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the east march speech",
+   "the apothecaries' shop marks for drugs and doses, read and written"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "frontier"
+   ],
+   "site": "the Pernac dispensary on the market square of Strelonec, below the Brodecz forts",
+   "availability": "behind her counter from the morning bell to dusk; at her parents' table on Restday; at the fort gate on pay day with a basket",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 25,
+  "life_stage": "young_adult",
+  "species": "human",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "roles": [
+   "s15-apothecary"
+  ]
+ },
+ "appearance": {
+  "height_cm": 160,
+  "build": "small and quick, narrow-waisted, light on her feet",
+  "body_build": "slender",
+  "proportions": "narrow shoulders, small deft hands with short nails, a long neck",
+  "skin": "fair with a warm flush across the cheekbones, a small mole at the left corner of the mouth, fingertips stained yellow from turmeric and rhubarb root",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "dark brown",
+   "length": "long",
+   "texture": "thick and wavy",
+   "style": "twisted up at the back of the head and held with a horn spatula pushed through the knot, loose strands at the temples"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "long, tilted up at the outer corners, usually narrowed in amusement"
+  },
+  "face": {
+   "structure": "a heart-shaped face with a sharp little chin",
+   "brows": "dark, arched and very mobile at one end",
+   "nose": "short and straight",
+   "lips": "full, often pressed together to keep from laughing",
+   "jaw": "narrow"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs her hands with soft soap after every making-up and never gets the yellow out of the fingertips",
+  "species_features": "human of the east march",
+  "marks": [
+   "a small mole at the left corner of the mouth",
+   "yellow-stained fingertips"
+  ],
+  "posture": "leans on her counter on both forearms with her chin forward, as though everything you say is interesting and costs extra",
+  "accessories": [
+   "a black velvet ribbon at the throat",
+   "a horn spatula through her hair"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "birthmark"
+  },
+  "master": "A small, quick young woman of twenty-five, 160 cm, slender and narrow-waisted, with a long neck and small deft hands, the fingertips stained yellow. Fair skin with a warm flush across the cheekbones and a small mole at the left corner of her full mouth. Thick wavy dark brown hair twisted up at the back of her head and held with a horn spatula, loose strands at the temples. Long hazel eyes tilted up at the outer corners under dark arched brows, one end of which lifts when she is amused; a heart-shaped face with a sharp little chin. A black velvet ribbon at her throat, a red bodice and a stained apron.",
+  "apparent_age": 25,
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+  "work": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+  "travel": "The red bodice and cream blouse under a short brown wool jacket, the long skirt hitched for the road, stout ankle boots, a basket over one arm covered with a cloth.",
+  "formal": "A dark green wool gown with a narrow collar of bobbin lace and the black velvet ribbon at the throat, her hair pinned up with two bone pins instead of the spatula.",
+  "combat": null,
+  "seasonal": "a short coat of brown wool lined with sheepskin, red wool mittens and a knitted red hood in the winter months",
+  "palette": "dark red, cream, brown, black",
+  "materials": "wool, linen, velvet ribbon, horn",
+  "quality": "cheap and well kept; the velvet ribbon is the one piece of finery and she wears it every day",
+  "customs": "east march shopwomen wear a coloured bodice and an apron behind the counter; a green gown for the temple and a wedding",
+  "upkeep": "mends her own stockings at the counter between customers"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "profit enough to keep the shop and pay the moneylender",
+   "being her own mistress behind her own counter, free of any master",
+   "her name and her shop's standing on the square"
+  ],
+  "fears": [
+   "losing the shop to Vojmir Morazek",
+   "going back to working for someone else"
+  ],
+  "goals": {
+   "short": [
+    "find a gold piece for the first of the month without the garrison's custom",
+    "sell the bitters without the commander finding out what is in them"
+   ],
+   "long": [
+    "pay off the loan and own the dispensary outright within the year"
+   ]
+  },
+  "motivation": "She wants the shop to be hers, debt and all, and she will charge whoever can pay to keep it.",
+  "principles": [
+   "the soldiers can afford it and the widows cannot",
+   "never sell a dose that will hurt",
+   "never admit you are worried in front of a customer"
+  ],
+  "strengths": [
+   "makes up a clean, exact powder or pill",
+   "remembers every customer's complaint and what they bought for it",
+   "can sell anything to anybody who is already laughing"
+  ],
+  "weaknesses": [
+   "prices by the customer, not the goods",
+   "takes a risk sooner than a loss",
+   "cannot leave a joke unmade even when it costs her"
+  ],
+  "habits": [
+   "draws a quick ink caricature of each regular customer on the label of the jar she makes up for them",
+   "answers any question about a price with a question about the customer's health",
+   "keeps the bitters on the top shelf behind the rhubarb root, where the commander's people would have to climb to see"
+  ],
+  "humor": "wry and quick; she laughs at herself and her debt before anyone else can",
+  "temperament": "sly, sociable and cheerful under pressure; quick to charm, quick to bend a rule, never quite honest about prices",
+  "social": "liked on the square, a favourite with the garrison, watched by the older shopkeepers",
+  "authority": "polite to the commander's officers and laughs at them afterwards",
+  "strangers": "asks what ails them before they have said good day",
+  "kin": "eats at her parents' table every Restday and lies to them about the loan",
+  "threatened": "smiles more and talks faster",
+  "embarrassed": "pulls the spatula out of her hair and puts it back",
+  "fortune": "puts it straight into the moneylender's next payment, then buys a ribbon",
+  "public_face": "The young mistress of the Pernac dispensary, quick-tongued and pretty, who always has something for what ails you and a joke for the price of it.",
+  "private_self": "A woman who lies awake over seven gold owed and a garrison that has stopped coming, and who would rather go to the bitters than tell her parents what the shop is costing.",
+  "contradiction": "She swore when she took the shop that she would never sell anything that did harm, and she is now selling soldiers plum brandy as a stomach bitters behind a commander's back.",
+  "engine": {
+   "values": [
+    "profit",
+    "freedom",
+    "pride"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "hopeful",
+   "tic": "recommends something for it"
+  },
+  "temperament_tags": [
+   "sly",
+   "cheerful"
+  ],
+  "humor_style": "wry",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "bright on the surface, counting the days to the first of the month underneath"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to own the dispensary outright, with no moneylender and no master, within the year"
+   },
+   "immediate_concern": "the gold piece due to Vojmir Morazek on the first of the month, with the garrison's custom gone since the drink ban",
+   "long_term_concern": "that the shop will be the moneylender's before it is hers",
+   "everyday_flaw": {
+    "tag": "greedy",
+    "text": "charges a soldier double and a widow half, and calls it fair"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "will take a risk with the law sooner than take a loss on the books"
+   },
+   "fear_tags": [
+    "debt",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "independence",
+    "ambition",
+    "pleasure"
+   ],
+   "possession": "the chipped white marble pill tile on which her master Budivek Pernac taught her to roll pills, which she bought back from his heirs separately because it was not in the sale",
+   "food": {
+    "favourite": "fried rye bread rubbed with raw garlic and salt, from the stall by the fort gate, eaten walking",
+    "disliked": "aniseed in anything, because she puts it in every cough syrup she sells and smells it in her sleep"
+   },
+   "hobby": "caricatures in ink of her regular customers, on the labels of their jars: the cooper with his nose, the sergeant with his chins; some customers come back for the label",
+   "opinion": "A garrison that cannot drink will fight, and a garrison that fights will need me anyway.",
+   "triggers": [
+    {
+     "tag": "debts",
+     "text": "the moneylender's name, or the first of the month"
+    },
+    {
+     "tag": "condescension",
+     "text": "being talked down to by shopkeepers who knew her as an apprentice"
+    }
+   ],
+   "boundaries": "will not sell a poison or a draught to end a pregnancy; will not take a customer upstairs; will not tell her parents about the loan",
+   "life_outside": "Restday dinner at her parents' table, her caricature labels, gossip on the square, the room behind the shop"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "making up powders, pills, syrups and draughts to a written or remembered receipt",
+   "weighing and measuring doses exactly",
+   "remembering every customer's complaints",
+   "selling"
+  ],
+  "limits": [
+   "dispenses, does not diagnose: she sends anything serious to the fort surgeon",
+   "no alchemy, no magic",
+   "no head for long accounts; she keeps the loan in her head and the shop's books badly"
+  ]
+ },
+ "history": {
+  "biography": "Lyura was born in Strelonec, a market town under the Brodecz forts on the east march, to a cobbler and his wife, and at fourteen was apprenticed to the apothecary Budivek Pernac on the market square. She served him nine years, learned to make up a clean powder and roll a true pill, and was known to the whole square as Pernac's apprentice. When he died two years ago his heirs sold the dispensary, and she bought it with thirty gold borrowed from the moneylender Vojmir Morazek, to be repaid at a gold piece on the first of every month; she still owes him seven. Her best customers were the fort garrison, to whom she sold hangover powders at four copper, twice what she charges in town. At Harvest the new commander of the forts, Zlatuse Vosecka, banned drink for the garrison and posted that any trader who sells drink to her soldiers will be fined two gold and barred from the forts. The soldiers stopped needing powders, and her takings have halved. Since Reaping she has been selling a stomach bitters at four copper a dram that is mostly plum brandy with gentian in it, and the fort quartermaster Hrbacek has bought a bottle. She has told no one what is in it, and her parents do not know about the loan.",
+  "facts": [
+   {
+    "text": "Apprenticed at fourteen to the apothecary Budivek Pernac on the Strelonec market square and served him nine years; bought the dispensary from his heirs when he died two years ago.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Borrowed thirty gold from the moneylender Vojmir Morazek to buy the dispensary, to be repaid at a gold piece on the first of every month; she still owes him seven gold, and has not told her parents about the loan.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Sold hangover powders to the Brodecz garrison at four copper, twice what she charges in town.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "At Harvest the new commander of the Brodecz forts, Zlatuse Vosecka, banned drink for the garrison and posted that any trader who sells drink to her soldiers will be fined two gold and barred from the forts; since then Lyura's takings have halved.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Since Reaping she has sold the soldiers a stomach bitters at four copper a dram that is mostly plum brandy with gentian in it; she has told no one what is in it, and the fort quartermaster Hrbacek has bought a bottle.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the quick-tongued young mistress of the Pernac dispensary, who has a powder for everything and a price for everyone",
+  "resources": "the dispensary and its stock, a good hand at making up, her customers' goodwill, and seven gold of debt",
+  "problems": [
+   "a gold piece due every month to a moneylender",
+   "a garrison's custom gone with the drink ban",
+   "a bitters that is brandy"
+  ]
+ },
+ "speech": {
+  "formality": "familiar and quick; a shop voice for strangers",
+  "vocabulary": "dispensary words, market slang, the garrison's jokes",
+  "sentence_len": "short",
+  "tempo": "quick and bright",
+  "directness": "indirect when selling, very direct when teasing",
+  "politeness": "charming, with a sting at the end",
+  "humor": "wry",
+  "accent": "the clipped east march town speech, softened for customers",
+  "gestures": [
+   "pulls the horn spatula out of her hair and points with it",
+   "slides a twist of paper across the counter with one finger and leaves the finger on it until she is paid"
+  ],
+  "jargon": [
+   "a dram",
+   "a scruple",
+   "made up",
+   "a twist",
+   "the receipt",
+   "bitters"
+  ],
+  "angry": "smiles wider and names a higher price",
+  "frightened": "goes very businesslike and counts things",
+  "excited": "talks to everyone on the square at once",
+  "shifts": {
+   "authority": "sweet and careful",
+   "friends": "teasing and loose",
+   "family": "cheerful and full of small lies",
+   "strangers": "what ails you, and here is something for it"
+  },
+  "samples": [
+   "Headache? I have something for it. Four copper. No, the town price is two, Sergeant. You don't live in town, you live up the hill on the commander's water.",
+   "It's a bitters. For the stomach. Gentian, very bitter, you'll hate it. Four copper a dram. Don't drink it on the parade ground.",
+   "Seven gold, Mother. No, I mean seven customers today. A good day. Pass the bread."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents keep a cobbler's stall in Strelonec and are both alive; she eats with them every Restday. She has three younger brothers, two apprenticed to their father. She has never married. Her parents do not know about the loan.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Vojmir Morazek",
+    "relation": "moneylender of Strelonec",
+    "note": "is owed seven gold, a gold piece on the first of each month"
+   },
+   {
+    "id": null,
+    "name": "Zlatuse Vosecka",
+    "relation": "commander of the Brodecz forts",
+    "note": "banned drink for the garrison at Harvest"
+   },
+   {
+    "id": null,
+    "name": "Hrbacek",
+    "relation": "quartermaster of the Brodecz forts",
+    "note": "has bought a bottle of her bitters"
+   },
+   {
+    "id": null,
+    "name": "Budivek Pernac",
+    "relation": "her late master, the apothecary",
+    "note": "taught her nine years; died two years ago"
+   }
+  ],
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "teases first and watches how it lands; likes someone who teases back and pays for their powders",
+   "when_attracted": "finds reasons to recommend them something, draws them on a label and teases them about it",
+   "expectations": "an equal who leaves her the shop and the counter; no one who tells her how to run either",
+   "openness": "gradual",
+   "boundaries": "does not mix the shop's money with anyone else's; will not be hurried; nothing upstairs until she says",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "laughs, says it was only a joke anyway, and draws a very unflattering label"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  }
+ },
+ "schedule": {
+  "work": "behind the dispensary counter from the morning bell to dusk, Moonday to Market; making up at night when the stock is low",
+  "leisure": "drawing labels by candle after closing; gossip on the square",
+  "rest": "the room behind the shop; her parents' table on Restday"
+ },
+ "hooks": [
+  "Lyura still owes the moneylender Vojmir Morazek seven gold for the Pernac dispensary at a gold piece on the first of every month, and since the commander Zlatuse Vosecka banned drink for the Brodecz garrison at Harvest her takings have halved; her parents do not know about the loan.",
+  "Since Reaping Lyura has sold the soldiers a stomach bitters at four copper a dram that is mostly plum brandy, and has told no one what is in it; the commander's notice says a trader who sells drink to her soldiers will be fined two gold and barred from the forts, and the quartermaster Hrbacek has bought a bottle."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a young shopkeeper in ordinary working dress.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-lyura-velenek.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+    "environment": "a small dispensary: a worn counter, shelves of labelled jars and drawers to the ceiling, a brass balance, bunches of root hanging from a beam, the market square through the window",
+    "pose": "leaning on the counter on both forearms with her chin forward, a twist of paper under one finger",
+    "expression": "amused and calculating, one brow lifted",
+    "framing": "head to mid-thigh behind the counter",
+    "lighting": "warm morning light from the shop window",
+    "constraints": [
+     "dark brown hair twisted up with a horn spatula",
+     "mole at the left corner of the mouth",
+     "black velvet ribbon at the throat",
+     "yellow-stained fingertips"
+    ],
+    "negative": [
+     "glowing potions",
+     "cauldron",
+     "skulls",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-lyura-velenek.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+    "environment": "the back of the dispensary at the making-up bench, a chipped white marble pill tile, a bowl of pill mass, a brass balance and small weights",
+    "pose": "rolling pills on the marble tile with the flat of a pill board, eyes on the work",
+    "expression": "concentrated and exact, lips pressed together",
+    "framing": "half figure at the bench",
+    "lighting": "lamplight on the marble",
+    "constraints": [
+     "chipped marble pill tile",
+     "small round pills in rows"
+    ],
+    "negative": [
+     "bubbling flasks",
+     "magic smoke"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She makes up pills and powders to a receipt on the marble tile Pernac taught her on (abilities.skills, living.possession)."
+   },
+   {
+    "id": "npc-lyura-velenek.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The red bodice and cream blouse under a short brown wool jacket, the long skirt hitched for the road, stout ankle boots, a basket over one arm covered with a cloth.",
+    "environment": "the market square of an east march town in the morning, stalls going up, a fort on the hill above the roofs",
+    "pose": "walking across the square with a covered basket on her arm, calling something over her shoulder to a stallholder",
+    "expression": "bright and teasing",
+    "framing": "full figure crossing the square",
+    "lighting": "fresh morning light",
+    "constraints": [
+     "fort on the hill behind",
+     "covered basket"
+    ],
+    "negative": [
+     "city towers",
+     "carriage"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She is known to everyone on the Strelonec square and goes up to the fort gate with a basket (identity.placement, personality.social).",
+    "wardrobe_change_reason": "Out on the square and the fort road she puts on her short jacket and boots and leaves the apron behind (wardrobe.travel)."
+   },
+   {
+    "id": "npc-lyura-velenek.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+    "environment": "the dispensary counter after closing, a single candle, a pot of ink, a row of blank jar labels, one finished label showing a cartoon face with an enormous nose",
+    "pose": "bent over a jar label with a fine pen, the tip of her tongue between her teeth",
+    "expression": "wicked delight, the tip of her tongue showing",
+    "framing": "half figure at the counter",
+    "lighting": "single candle in a dark shop",
+    "constraints": [
+     "ink caricature on a jar label, no readable words",
+     "candle"
+    ],
+    "negative": [
+     "readable lettering",
+     "painting easel"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She draws caricatures of her regular customers on their jar labels after closing (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-lyura-velenek.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+    "environment": "the dispensary at dusk, a small wooden till box open on the counter with only a few copper coins in it, the shop empty",
+    "pose": "leaning on the counter on both forearms over the open till, chin forward, very still",
+    "expression": "the smile gone for once, worried and tight-lipped",
+    "framing": "head to mid-thigh behind the counter",
+    "lighting": "fading dusk light, one lamp not yet lit",
+    "constraints": [
+     "few coins",
+     "empty shop"
+    ],
+    "negative": [
+     "crying",
+     "gold coins piled high"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her takings have halved since the drink ban, and she owes a gold piece on the first of the month (history.facts public, history.facts private)."
+   },
+   {
+    "id": "npc-lyura-velenek.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A dark red wool bodice laced over a cream linen blouse with the sleeves rolled to the elbow, a long brown wool skirt, a stained linen apron with deep pockets full of twists of paper, a black velvet ribbon at the throat and soft black shoes.",
+    "environment": "the dispensary counter in the afternoon, three soldiers in plain grey garrison coats leaning on it laughing, a small brown bottle and a dram cup",
+    "pose": "pouring a measure from the brown bottle into a dram cup for a soldier, her other hand held out flat for the coin",
+    "expression": "sweet and innocent, eyes sliding sideways",
+    "framing": "waist up, the soldiers from the side",
+    "lighting": "warm afternoon light",
+    "constraints": [
+     "soldiers unnamed",
+     "plain brown bottle without a label"
+    ],
+    "negative": [
+     "tavern",
+     "drunken brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Since Reaping she has sold the soldiers a stomach bitters that is mostly plum brandy, at four copper a dram (history.facts secret)."
+   },
+   {
+    "id": "npc-lyura-velenek.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A short coat of brown wool lined with sheepskin over the red bodice and long brown skirt, red wool mittens, a knitted red hood over her pinned-up hair, stout ankle boots.",
+    "environment": "the fort gate on a snowy hill, a sentry box, the town roofs below white with snow",
+    "pose": "standing at the gate with a covered basket on her arm and her chin tucked into the hood, waiting to be let in",
+    "expression": "cold, cheerful and impatient",
+    "framing": "full figure at the gate",
+    "lighting": "cold bright winter light",
+    "constraints": [
+     "same mole and hazel eyes",
+     "red hood"
+    ],
+    "negative": [
+     "armour",
+     "weapons on her"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the winter months she wears a sheepskin-lined coat and a red hood (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-lyura-velenek.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A dark green wool gown with a narrow collar of bobbin lace and the black velvet ribbon at the throat, her hair pinned up with two bone pins.",
+    "environment": "the doorway of a small dispensary on a market square, a new key in her hand, a moneylender in a fur-trimmed coat walking away across the square",
+    "pose": "standing in the doorway holding up a heavy iron key and looking at it",
+    "expression": "fierce, frightened joy",
+    "framing": "full figure in the doorway",
+    "lighting": "early spring sunlight",
+    "constraints": [
+     "iron key",
+     "moneylender unnamed and seen from behind"
+    ],
+    "negative": [
+     "crowd cheering",
+     "sign with readable words"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Two years ago she bought the dispensary from Pernac's heirs with thirty gold borrowed from Vojmir Morazek (history.facts public, history.facts private).",
+    "wardrobe_change_reason": "She wore her one good gown to sign for the shop (wardrobe.formal)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00813"
+}

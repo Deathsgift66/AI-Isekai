@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ymaria-scrivelsby",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:59:23+00:00",
+ "content_hash": "d6d82ff9bf49c8617d38f90dfaabf69dff286c8eb3113964bcb5db2c710442b8",
+ "contracts": {
+  "s06-academy-dean": "d974f2ee9e3d06051d36a18db16b582b9d302241df2a566c2c0d933fedc2977a"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Courtship now ends the year she became dean (three years ago), agreeing with facts[0]. Tic replaced by the one-sentence objection, distinct from Naqira Bahaun's note-taking; gestures, samples 1 and 4 and slot 02 swept. 'Written hearing' values remain as character, not the mannerism. Slot 08 pen-case scene is honest (-1 technical, the temple refusal is the earlier defining moment but involves her as a child)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-dean": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dean of the Lyceum at Wychcombe for three years; built the town practicum, faces the masters' letter and the board (facts[0],[2],[3]); v02, v03.",
+   "source_standard_evidence": "Innovative curriculum reformer motif 2; starborn woman, apparent 50; faculty and programmes, not generic school management.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

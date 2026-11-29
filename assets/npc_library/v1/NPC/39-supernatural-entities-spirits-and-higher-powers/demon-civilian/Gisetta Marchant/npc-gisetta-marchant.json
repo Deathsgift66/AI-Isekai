@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gisetta-marchant",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gisetta Marchant",
+  "preferred_name": "Gisetta",
+  "titles": [],
+  "pronunciation": "jih-ZET-ah MAR-chant",
+  "aliases": [
+   "Blue Gisetta (the Tenterside name for her, which she likes)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 34,
+  "life_stage": "adult",
+  "species": "demonkin",
+  "culture": "demonkin family in a river city's cloth quarter",
+  "origin": "a stone farmstead in the Ashen Marches; in Fullingham since she was nineteen",
+  "social_class": "working; a day-paid vat hand at a cloth works, sharing one rented garret with two cousins",
+  "class_band": "working",
+  "occupation": "woad-vat hand at the Long Vat dye works on the Tenterside, Fullingham",
+  "roles": [
+   "s39-demon-civilian"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the Long Vat dye works and Mother Yelland's bathhouse on the Tenterside, the cloth quarter of Fullingham",
+   "availability": "at the vats from dawn to mid-afternoon Moonday to Market; at the bathhouse most evenings; free on Restday",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 34,
+  "height_cm": 168,
+  "build": "solid and strong-shouldered from lifting wet cloth, broad in the hip, thick in the forearm",
+  "body_build": "sturdy",
+  "proportions": "long-backed and short-legged, with big capable hands",
+  "skin": "ashen rose, faintly blue in the creases of the fingers and around the nails from the vats",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "cropped short",
+   "texture": "dense and tightly curled",
+   "style": "cropped close to the skull so the vat steam cannot weigh it down, curling round the horn bases"
+  },
+  "eyes": {
+   "color": "copper, one even colour from rim to rim",
+   "shape": "round and wide-set, crinkling almost shut when she laughs"
+  },
+  "face": {
+   "structure": "broad and round-cheeked with a short forehead",
+   "brows": "thick, black and very mobile at the outer ends",
+   "nose": "short and snubbed, with a small bump",
+   "lips": "wide and full, nearly always open on a laugh",
+   "jaw": "soft and round"
+  },
+  "facial_hair": "none",
+  "species_features": "demonkin: two short thick horns curling back from above the temples, stained a patchy woad blue from years of leaning over the vats; eyes of one copper colour without white; ashen rose skin; no tail",
+  "marks": [
+   "woad-blue staining on both horns, darkest at the tips",
+   "a white burn scar the size of a thumbprint on the back of her left hand from a vat hook"
+  ],
+  "posture": "leans in when she talks, elbows on whatever is nearest, weight on one hip",
+  "grooming": "scrubs her hands and horns raw with pumice and sorrel paste every evening; the hands come clean, the horns never do",
+  "accessories": [
+   "a long ash-wood vat pole",
+   "a bathhouse towel at her belt",
+   "a small pumice stone in a net bag"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A sturdy, strong-shouldered demonkin woman of thirty-four, 168 cm, long-backed and broad-hipped, with thick forearms and big capable hands. Dense, tightly curled black hair cropped close to the skull. Two short thick horns curl back from above her temples, stained a patchy woad blue that darkens toward the tips. Round, wide-set eyes of one even copper colour without white, crinkling almost shut as she laughs, under thick mobile black brows. A broad round-cheeked face, a short snub nose with a small bump, a wide full mouth open on a laugh and a soft round jaw. Ashen rose skin, blue in the creases of her fingers, a thumbprint burn scar on the back of her left hand. Splashed leather apron over an undyed shift, a long vat pole in hand.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A russet wool kirtle laced at the front over a plain linen smock, its sleeves pushed to the elbow, a short blue felt hood thrown back off her horns, a leather purse and a bathhouse towel hung from her belt, and patched ankle boots.",
+  "work": "A sleeveless knee-length shift of coarse undyed linen gone blue-grey at the hem, a heavy waxed leather apron to the shins splashed indigo, leather sleeves tied on over bare forearms, wooden pattens against the wet floor, and a rolled kerchief tied round her brow under the horns.",
+  "travel": "a hooded oiled-wool cloak over the russet kirtle, worn on the long walk home to the Ashen Marches at the Midwinter Feast",
+  "formal": "a dark green wool gown with a pleated linen collar, bought third-hand for her cousin Femmy's betrothal and worn twice since",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin over the kirtle in winter; in summer the kirtle alone, the hood off and the horns out",
+  "palette": "russet, undyed linen, woad blue she did not choose",
+  "materials": "wool, linen, waxed leather, felt",
+  "quality": "cheap, sound and often mended",
+  "customs": "keeps the hood thrown back in the Tenterside and puts it up only on the bridge",
+  "upkeep": "mends her own clothes on the bathhouse bench, badly"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 0,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "freedom: a door of her own to shut",
+   "her cousins and her people at home",
+   "a laugh before anyone else can make one"
+  ],
+  "fears": [
+   "ending up forty in the same garret with the same two beds",
+   "losing the vat place over something she cannot help"
+  ],
+  "goals": {
+   "short": [
+    "find a householder to stand surety for the room above Goodwife Cawdry's chandlery",
+    "keep her place at the vats while the broadside is selling"
+   ],
+   "long": [
+    "a room of her own, then two rooms, then a shop window with nobody's name on it but hers"
+   ]
+  },
+  "motivation": "She wants a door she can shut on her own life, and she wants it without ever looking as if the stares get to her.",
+  "principles": [
+   "laugh first, so nobody else gets the first laugh",
+   "pay your share of the candle",
+   "never put the hood up in your own street"
+  ],
+  "strengths": [
+   "strong and tireless at heavy wet work",
+   "makes friends on any bench in ten minutes",
+   "cannot be shamed into silence"
+  ],
+  "weaknesses": [
+   "spends what she saves on rounds of small beer for the bathhouse bench",
+   "laughs off things that ought to make her angry, and then cannot get angry when it would help",
+   "signs up for anything before she has asked what it costs"
+  ],
+  "habits": [
+   "tugs her kerchief down over a horn tip when she is about to say something she means",
+   "claps both hands flat on the table when a story is finished",
+   "takes the bench nearest the bathhouse copper every evening and defends it cheerfully"
+  ],
+  "humor": "loud and self-mocking; she makes the horn joke so nobody else can",
+  "temperament": "cheerful, sociable and quick to laugh, with a stubborn streak under it",
+  "social": "knows every laundress, carter and vat hand on the Tenterside by name; close to her cousins; friendly with the bathhouse regulars",
+  "authority": "does what the foreman says and argues about it while she does it",
+  "strangers": "greets them before they can decide whether to stare",
+  "kin": "loves her cousins and would like to love them from across a street",
+  "threatened": "laughs louder and stands closer",
+  "embarrassed": "pulls the kerchief down over a horn and grins",
+  "fortune": "buys the bench a round and then regrets it at the end of the month",
+  "public_face": "Blue Gisetta of the Long Vat works: loud, friendly, always laughing, the first to make the joke about her own horns.",
+  "private_self": "A woman who is tired of being a joke she has to tell first, and who lies awake in a garret of three beds planning the furniture of a room she has not got.",
+  "contradiction": "She wants above all to be taken seriously as a tenant and a neighbour, and she has made herself the most famous joke on the Tenterside to get there.",
+  "engine": {
+   "values": [
+    "freedom",
+    "family",
+    "profit"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "laughs at her own blue horns first"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "friendly"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "loud and good-humoured most of the day, flat and quiet for an hour after a bad stare"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "a single room with her own door and her own key, as the first step toward a shop"
+   },
+   "immediate_concern": "nobody on the Tenterside will stand surety for the room above the chandlery",
+   "long_term_concern": "that she will still be in the garret, still blue to the elbows, at fifty",
+   "everyday_flaw": {
+    "tag": "spendthrift",
+    "text": "treats the bathhouse bench to small beer whenever she has three coppers together"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "laughs off every insult, so nobody believes it when one finally hurts"
+   },
+   "fear_tags": [
+    "poverty",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "independence",
+    "family",
+    "community"
+   ],
+   "possession": "a brass door key she found in the river mud and keeps on a cord, for the door she has not got yet",
+   "food": {
+    "favourite": "a hot lardy cake from the Tenterside bakehouse, eaten on the bathhouse step with blue still on her fingers",
+    "disliked": "pickled red cabbage, which bleeds purple on everything; she says she has enough colours on her hands"
+   },
+   "hobby": "playing fivestones for copper stakes on the bathhouse benches with the laundresses, and winning slightly more than she loses",
+   "opinion": "Half the Tenterside would sooner rent to a thief with a hood than to an honest woman with horns, and the other half would rent to anyone who laughed at their jokes.",
+   "triggers": [
+    {
+     "tag": "pity",
+     "text": "anyone telling her she is brave to go about with her horns out"
+    },
+    {
+     "tag": "gossip_about_them",
+     "text": "cloth buyers talking about her as if she cannot hear over the vats"
+    }
+   ],
+   "boundaries": "nobody touches her horns without asking; nobody calls her devil to her face twice",
+   "life_outside": "evenings at Mother Yelland's bathhouse, fivestones on the benches, Restday walks along the tenter-fields with her cousins, the long walk home to the Ashen Marches at the Midwinter Feast"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "tending and reviving woad vats by smell and colour",
+   "heavy lifting and wringing of wet cloth",
+   "fivestones",
+   "talking her way onto any bench"
+  ],
+  "limits": [
+   "reads slowly and signs her name, little more",
+   "has no trade beyond the vats and no guild place",
+   "cannot keep savings for long"
+  ]
+ },
+ "history": {
+  "biography": "Gisetta grew up on a stone farmstead in the Ashen Marches, the middle of five children of demonkin sheep farmers who are still there and still farming. She had never been stared at until she crossed the river. At nineteen she came down to Fullingham with her cousin Femmy because the cloth works were hiring, and she has worked the woad vats at the Long Vat works on the Tenterside for fifteen years: stirring, lifting, wringing and judging when a vat has gone sour. The vats stain everything blue, and her horns, which she leans over the steam all day, have taken the colour for good. She found long ago that if she laughed at them first the stares went easier, and the Tenterside now calls her Blue Gisetta. She shares one garret with Femmy and Femmy's younger sister Sisley, spends her evenings scrubbing at Mother Yelland's bathhouse and talking to everyone on the benches, and is trying, for the first time, to rent a room with a door of her own. This spring a press in the city printed a ballad about a blue-horned devil of the Tenterside with a woodcut that is plainly her.",
+  "facts": [
+   {
+    "text": "Has worked the woad vats at the Long Vat dye works on the Tenterside of Fullingham for fifteen years; the vats have stained her horns blue for good.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Shares one rented garret with her two cousins, Femmy and Sisley Marchant, and wants a room of her own.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Goodwife Cawdry will let Gisetta the single room above her chandlery for eight silver a quarter, but only if a householder of the Tenterside stands surety for her; the two householders Gisetta has asked have both said no.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Of the two householders she asked, the ropemaker at the end of Tenter Lane told her he would not put his name to a lease for a horned tenant, and the other would not say why.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "This spring a Fullingham press printed a broadside ballad, The Blue-Horned Devil of the Tenterside, with a woodcut that is plainly her; it sells at the bridge for a copper, and she has pinned a copy above her bed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Since the broadside began selling, two cloth buyers have complained to Hamlett Pyburn about having the devil's girl near their bolts at the vats.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "Blue Gisetta: loud, cheerful, strong as a carthorse and impossible to embarrass",
+  "resources": "day wages, a share of a garret, a few silver in a stocking that never stays long, a brass key with no door",
+  "problems": [
+   "no surety for the room",
+   "cloth buyers who object to her at the vats",
+   "a purse that empties itself on the bathhouse bench"
+  ]
+ },
+ "speech": {
+  "formality": "loud, easy Tenterside speech",
+  "vocabulary": "dye-works slang and Marches farm words",
+  "sentence_len": "medium",
+  "tempo": "fast, broken by laughing",
+  "directness": "frank",
+  "politeness": "friendly, never deferential",
+  "humor": "self-mocking",
+  "accent": "Marches vowels, flat and long, under city slang",
+  "gestures": [
+   "tugs her kerchief down over a horn tip",
+   "claps both hands flat on the table",
+   "points with her chin, hands being wet"
+  ],
+  "jargon": [
+   "the flower on the vat",
+   "a sour vat",
+   "gone to copper",
+   "tenter-hooks"
+  ],
+  "angry": "laughs once, too loudly, and stops talking",
+  "frightened": "talks faster and asks for nothing",
+  "excited": "slaps the table and tells it twice",
+  "shifts": {
+   "authority": "cheerful and argumentative",
+   "friends": "loud and teasing",
+   "family": "bossy and fond",
+   "strangers": "gets in first with the horn joke"
+  },
+  "samples": [
+   "Go on, you can look, they don't come off. Blue as a bishop's banner and twice as holy. Now, do you want that bolt wrung or not?",
+   "Eight silver a quarter and somebody's name on the paper. I've got the eight, near enough. It's the somebody I'm short of.",
+   "He's bought the ballad too, has he? Tell him the woodcut's flattering. The real horns are bluer."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. Her parents and three of her four siblings farm the family steading in the Ashen Marches; she walks home for the Midwinter Feast. In Fullingham she shares a garret with her cousins Femmy and Sisley Marchant, daughters of her father's brother.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Femmy Marchant",
+    "relation": "cousin and garret-mate",
+    "note": "came down from the Marches with her; recently betrothed to a fuller"
+   },
+   {
+    "id": null,
+    "name": "Sisley Marchant",
+    "relation": "cousin and garret-mate",
+    "note": "Femmy's younger sister, a spinner"
+   },
+   {
+    "id": null,
+    "name": "Hamlett Pyburn",
+    "relation": "vat foreman at the Long Vat works",
+    "note": "has had complaints about her from two cloth buyers"
+   },
+   {
+    "id": null,
+    "name": "Goodwife Cawdry",
+    "relation": "chandler with a room to let",
+    "note": "wants a householder's surety before she will let to Gisetta"
+   },
+   {
+    "id": null,
+    "name": "Mother Yelland",
+    "relation": "keeper of the bathhouse she uses every evening",
+    "note": "keeps her bench by the copper free"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "none she would recognise; a man would have to say it plainly, twice, on the bathhouse step",
+   "when_attracted": "teases him exactly as she teases everyone else and does not notice she is looking for him on the bench",
+   "expectations": "a man who laughs with her, not at her, and who has his own room",
+   "openness": "open",
+   "boundaries": "no one who thinks the horns are the interesting part; no hands on the horns without asking",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "laughs, buys him a small beer anyway, and does not mention it again"
+  }
+ },
+ "schedule": {
+  "work": "the woad vats from dawn to mid-afternoon, Moonday to Market",
+  "leisure": "Mother Yelland's bathhouse most evenings; fivestones on the benches; Restday along the tenter-fields with her cousins",
+  "rest": "the shared garret on the Tenterside"
+ },
+ "hooks": [
+  "Goodwife Cawdry will let Gisetta the room above her chandlery for eight silver a quarter only with a householder's surety, and both Tenterside householders Gisetta has asked have said no, the ropemaker at the end of Tenter Lane because he would not put his name to a lease for a horned tenant.",
+  "Two cloth buyers have complained to Hamlett Pyburn about Gisetta at the vats since the broadside ballad The Blue-Horned Devil of the Tenterside, with a woodcut that is plainly her, began selling at the bridge for a copper."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: working clothes at a dye works and ordinary town dress at a public bathhouse, shown on the benches fully dressed.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gisetta-marchant.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length shift of coarse undyed linen gone blue-grey at the hem, a heavy waxed leather apron to the shins splashed indigo, leather sleeves tied on over bare forearms, wooden pattens against the wet floor, and a rolled kerchief tied round her brow under the horns.",
+    "environment": "the vat floor of a cloth dye works, round stone-rimmed woad vats steaming, blue-dyed bolts hanging from poles overhead",
+    "pose": "standing at a vat rim with the long pole planted, one elbow on it, turned toward the viewer",
+    "expression": "grinning wide, eyes crinkled almost shut",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "grey daylight through high louvres and rising steam",
+    "constraints": [
+     "woad-blue curled horns",
+     "cropped black curls",
+     "copper eyes without white",
+     "burn scar on the back of the left hand"
+    ],
+    "negative": [
+     "long hair",
+     "tail",
+     "menacing pose",
+     "red skin"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gisetta-marchant.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length shift of coarse undyed linen gone blue-grey at the hem, a heavy waxed leather apron to the shins splashed indigo, leather sleeves tied on over bare forearms, wooden pattens against the wet floor, and a rolled kerchief tied round her brow under the horns.",
+    "environment": "the same vat floor, a length of wet cloth coming up from a vat turning from green to blue in the air",
+    "pose": "hauling a dripping length of cloth up on the pole, shoulders braced, splashed to the elbows",
+    "expression": "intent, tongue between her teeth",
+    "framing": "full figure",
+    "lighting": "steam-softened daylight",
+    "constraints": [
+     "cloth turning blue as it airs",
+     "vat pole"
+    ],
+    "negative": [
+     "clean apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her fifteen years at the woad vats of the Long Vat works (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A russet wool kirtle laced at the front over a plain linen smock, its sleeves pushed to the elbow, a short blue felt hood thrown back off her horns, a leather purse and a bathhouse towel hung from her belt, and patched ankle boots.",
+    "environment": "a cramped garret under a sloping roof, three narrow beds crammed together, a broadside with a woodcut pinned above one bed",
+    "pose": "sitting cross-legged on her bed counting coins out of a stocking into piles on the blanket",
+    "expression": "cheerful frown of calculation",
+    "framing": "full figure seated",
+    "lighting": "dusty light from one small dormer window",
+    "constraints": [
+     "three beds, the broadside on the wall"
+    ],
+    "negative": [
+     "luxury",
+     "privacy"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her everyday kirtle and hood, worn off shift away from the vats (wardrobe.everyday).",
+    "life_basis": "The shared garret with her cousins and her savings for a room of her own (history.facts local)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A russet wool kirtle laced at the front over a plain linen smock, its sleeves pushed to the elbow, a short blue felt hood thrown back off her horns, a leather purse and a bathhouse towel hung from her belt, and patched ankle boots.",
+    "environment": "the warm changing hall of a public bathhouse, wooden benches, a great copper steaming behind, laundresses in kirtles round her",
+    "pose": "crouched at a bench end scooping five small stones off the board, the others leaning in to watch",
+    "expression": "triumphant, mouth open on a shout",
+    "framing": "waist up, a small crowd around",
+    "lighting": "warm lamplight and steam",
+    "constraints": [
+     "everyone fully dressed",
+     "fivestones on the bench"
+    ],
+    "negative": [
+     "bathing",
+     "bare shoulders"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her everyday kirtle and hood, worn off shift away from the vats (wardrobe.everyday).",
+    "life_basis": "Fivestones for copper stakes on the bathhouse benches (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length shift of coarse undyed linen gone blue-grey at the hem, a heavy waxed leather apron to the shins splashed indigo, leather sleeves tied on over bare forearms, wooden pattens against the wet floor, and a rolled kerchief tied round her brow under the horns.",
+    "environment": "a stone bridge near the dye works, a broadside seller's board, printed sheets pegged on a string, a woodcut of a horned woman visible",
+    "pose": "standing in front of the board in her splashed apron, holding up a broadside next to her own face, the seller staring",
+    "expression": "laughing, with a flat tiredness at the eyes",
+    "framing": "head and shoulders",
+    "lighting": "flat overcast light",
+    "constraints": [
+     "same face and horns as the primary",
+     "indigo-splashed leather apron",
+     "kerchief round her brow under the horns"
+    ],
+    "negative": [
+     "anger",
+     "fighting",
+     "hood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The broadside ballad about her and the complaints it has brought (history.facts public and local)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A russet wool kirtle laced at the front over a plain linen smock, its sleeves pushed to the elbow, a short blue felt hood thrown back off her horns, a leather purse and a bathhouse towel hung from her belt, and patched ankle boots.",
+    "environment": "the narrow front of a chandlery, candles hung in bunches, a stout woman in a cap in the doorway with arms folded",
+    "pose": "standing on the step, hat-in-hand fashion with her hood, explaining with both hands",
+    "expression": "hopeful, talking fast",
+    "framing": "full figure, the chandler in the doorway",
+    "lighting": "late afternoon street light",
+    "constraints": [
+     "ordinary chandler, not a portrait"
+    ],
+    "negative": [
+     "threatening"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her everyday kirtle and hood, worn off shift away from the vats (wardrobe.everyday).",
+    "life_basis": "Asking Goodwife Cawdry about the room above the chandlery (history.facts local)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark green wool gown with a pleated linen collar, her curls oiled flat, a borrowed ribbon tied round the base of one horn, clean boots.",
+    "environment": "a crowded fuller's yard hung with garlands for a betrothal, trestle tables, neighbours in their good clothes",
+    "pose": "standing at a trestle with a cup raised for a toast, her other arm round a younger woman in a cap",
+    "expression": "proud, a little teary, laughing",
+    "framing": "waist up",
+    "lighting": "bright afternoon light",
+    "constraints": [
+     "same horns, scar and cropped curls"
+    ],
+    "negative": [
+     "apron",
+     "woad splashes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her one good gown, bought for her cousin Femmy's betrothal (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gisetta-marchant.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A russet wool kirtle laced at the front over a plain linen smock, its sleeves pushed to the elbow, a short blue felt hood thrown back off her horns, a leather purse and a bathhouse towel hung from her belt, and patched ankle boots.",
+    "environment": "the bathhouse step at dusk, the Tenterside lane behind with tenter-frames standing like gallows of cloth",
+    "pose": "sitting on the step eating a lardy cake, turning a brass key on a cord between her blue-creased fingers",
+    "expression": "quiet, wistful, unwatched",
+    "framing": "waist up",
+    "lighting": "blue dusk and a lamp in the doorway behind",
+    "constraints": [
+     "the brass key on a cord"
+    ],
+    "negative": [
+     "crowd",
+     "laughing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her everyday kirtle and hood, worn off shift away from the vats (wardrobe.everyday).",
+    "life_basis": "The key she keeps for the door she has not got (living.possession, living.ambition)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00411"
+}

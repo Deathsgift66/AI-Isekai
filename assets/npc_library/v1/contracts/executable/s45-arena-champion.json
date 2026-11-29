@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s45-arena-champion",
+   "source_digest": "c7d6706fefe7e02f0d5616a87db97cb1b862df448d20df29816607e524744db3",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:31:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "balanced_women",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "balanced_men",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Arena Champion: 24 people. Source: 'Three per motif; actual documented achievements, rank and supported skills; balanced adult genders'. Re-review of the recompiled contract: changes apparent-age bracket (column or row), row-level demographic quotas (NPC-18) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '20\u201360' is a plain range, now a hard bracket appearance.apparent_age between 20/60 (NPC-18/19), with the gte 20 adult floor. Quotas: balanced_women >= 10 [identity.gender in female/woman]; balanced_men >= 10 [identity.gender in male/man].",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [3, 3, 3, 3, 3, 3, 3, 3] (sum 24 of 24) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "ebff58eedae6913840b61b0da5db9aa2c5e03c14519a0624b689373243ab5f76",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

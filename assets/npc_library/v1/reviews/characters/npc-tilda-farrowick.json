@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tilda-farrowick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:38:03+00:00",
+ "content_hash": "39bfa2abbbb9eae4df440058c6ce41e5729bad5274458dc84ea6b86313495459",
+ "contracts": {
+  "s35-town-child": "361001c87f6d9c4a35d496dd08a3a0dc23326269461f4a23a77b333724e3ed95"
+ },
+ "findings": [
+  {
+   "id": "single-hook",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Single low-stakes hook (honey-ring race), backed by fact 0; fine for a child."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "humour-cohort",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4: humour changed from slapstick to teasing for the s35-town-child cohort quota (slapstick now 2/4, within the 30% rule; validate 0 warnings). personality.humor, humor_style and speech.humor agree; it fits her as the bossy, score-shouting ringleader (sample 1 crows over the score) and no prank/slapstick wording remains anywhere. Rest of profile unchanged since the prior approval; prior evidence and scores kept."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-town-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seven-year-old in the temple little-ones class; runs the Cobble Rise hoop races; chores limited to carrying buns with her father.",
+   "source_standard_evidence": "Minor 7 (motif 6), PG, both guardians in household, family likeness (father's brown hair, mother's grey eyes).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 8,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

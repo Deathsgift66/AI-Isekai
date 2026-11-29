@@ -1,0 +1,573 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zdivan-gredesk",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zdivan Gredesk",
+  "preferred_name": "Zdivan",
+  "titles": [
+   "Sworn Examiner of Workings to the Velnice assize"
+  ],
+  "pronunciation": "ZDEE-van GREH-desk",
+  "aliases": [
+   "the lock-reader (Velnice watchmen)",
+   "Examiner Gredesk"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 39,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "east march town, magical crime investigator for a regional assize",
+  "origin": "born in Velnice, a walled assize town of the east march, son of a locksmith",
+  "social_class": "middling; a sworn examiner paid by the case",
+  "class_band": "middling",
+  "occupation": "sworn examiner of workings for the Velnice regional assize: examines locks, rooms, goods and bodies for the residue of magic in suspicious deaths and thefts and gives evidence to the justices",
+  "roles": [
+   "s13-magical-crime-investigator"
+  ],
+  "engine_role": null,
+  "faction": "the Velnice regional assize",
+  "languages": [
+   "Common",
+   "east march speech",
+   "the mages' notation (reading)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the examiners' room under the Velnice assize hall, wherever a death or theft has been reported in the assize's district, and two rented rooms above the Stork inn",
+   "availability": "at the assize hall from mid-morning; at a scene the day it is reported, at any hour; supper at the Stork every evening",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 39,
+  "height_cm": 178,
+  "build": "lean and long-boned, with narrow shoulders and long fingers",
+  "body_build": "lean",
+  "proportions": "long in the arm and thigh, slightly hollow-chested, large careful hands",
+  "skin": "pale skin, sallow from indoor work, with deep lines between the brows",
+  "skin_tone": "light",
+  "hair": {
+   "color": "deep brown with early grey at the temples",
+   "length": "short",
+   "texture": "straight and fine",
+   "style": "cut short and combed back from a receding hairline"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "narrow and close-set, with heavy pouches beneath"
+  },
+  "face": {
+   "structure": "long and narrow, a tall domed brow over sunken cheeks",
+   "brows": "dark and straight, drawn down at the inner ends",
+   "nose": "long and thin with a sharp bridge",
+   "lips": "thin and straight",
+   "jaw": "narrow, with a short deep brown beard trimmed close to the line of it"
+  },
+  "facial_hair": "a short close-trimmed deep brown beard with grey at the chin",
+  "species_features": "human",
+  "marks": [
+   "the tips of his left thumb and forefinger stained grey-black from the silver salts he cleans his glass with",
+   "a red dent on the bridge of his nose from the eyeglass he wears to read"
+  ],
+  "posture": "stands slightly stooped with his hands clasped behind him, head tilted toward whatever he is looking at",
+  "grooming": "neat and precise; beard trimmed every third day, coat brushed, cap set straight",
+  "accessories": [
+   "a fitted leather case of instruments",
+   "a reading eyeglass on a black cord",
+   "a small brass badge of the Velnice assize"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A lean, long-boned human man of thirty-nine, 178 cm, slightly stooped, standing with his hands clasped behind him and his head tilted as if examining something. Short straight deep brown hair, grey at the temples, combed back from a receding hairline; a close-trimmed deep brown beard greying at the chin. A long narrow face, a tall domed brow over sunken cheeks, a thin sharp-bridged nose dented red by an eyeglass, a straight thin mouth, and narrow close-set pale blue eyes with heavy pouches beneath. Pale sallow skin, deep lines between the brows; left thumb and forefinger stained grey-black. He wears a deep brown broadcloth coat buttoned to the throat, a black felt cap and a leather instrument case.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+  "work": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+  "travel": "the brown coat under a grey hooded riding cloak, the instrument case wrapped in oiled wool, and a borrowed assize mule",
+  "formal": "A long black wool gown of the assize's sworn experts over the brown coat, a white linen collar, the black felt cap, and a brass badge of the Velnice assize on a ribbon at his breast; the instrument case set on the table before him.",
+  "combat": "none; he does not carry a weapon and takes a watchman to any scene that might still be dangerous",
+  "seasonal": "in winter a lamb's-wool lined cap with flaps and fingerless gloves so he can handle his instruments",
+  "palette": "deep brown, black, grey, brass",
+  "materials": "broadcloth, wool, linen, felt, leather",
+  "quality": "good cloth bought once and kept a long time; the coat is eight years old",
+  "customs": "sworn examiners of the Velnice assize wear the black gown and badge when they give evidence",
+  "upkeep": "brushes the coat each night; has the gown pressed only before a sitting"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 0,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "knowledge of what was actually done, by evidence and not by guessing",
+   "order: the assize, its forms and its oath",
+   "loyalty to the man who taught him"
+  ],
+  "fears": [
+   "giving evidence that hangs the wrong person",
+   "being shown to have been wrong in front of the justices"
+  ],
+  "goals": {
+   "short": [
+    "give Justice Kostivar his written findings on the death of the miller Hranek before the Harvest Home sitting",
+    "find any explanation of the residue on Hranek's lock that is not Master Kesslany"
+   ],
+   "long": [
+    "have the assize adopt his instruments and his method as its standard",
+    "write a book on reading residue that the mages' college will have to take seriously"
+   ]
+  },
+  "motivation": "He wants the truth of a working to be something a court can see and measure, not a mage's word, and he wants his own name on the method.",
+  "principles": [
+   "an instrument shows what was done, not who did it",
+   "write down the limits of every finding",
+   "never give evidence he has not tested twice"
+  ],
+  "strengths": [
+   "meticulous, patient examination",
+   "built instruments that let a non-caster see the traces of recent magic",
+   "clear, careful evidence that justices trust"
+  ],
+  "weaknesses": [
+   "cold and slow with people",
+   "proud of his method to the point of rigidity",
+   "avoids every decision that is not about evidence"
+  ],
+  "habits": [
+   "wipes each instrument with a chamois after use and counts them back into the case aloud",
+   "eats the same supper at the Stork every evening at the same table",
+   "writes the date and hour at the top of every page before he writes anything else"
+  ],
+  "humor": "almost none; occasionally a very flat remark that people only notice later was a joke",
+  "temperament": "serious, careful, quiet and exacting; impatient with guesswork",
+  "social": "respected at the assize and avoided at the Stork; few friends, one old teacher he still visits",
+  "authority": "formal and correct with the justices, unbending on his findings",
+  "strangers": "looks at their hands first, and asks when they last cast anything",
+  "kin": "his father, the locksmith, is dead; he eats with his widowed mother on the first Restday of each month",
+  "threatened": "steps back, folds his hands and states the facts more slowly",
+  "embarrassed": "starts cleaning his eyeglass",
+  "fortune": "spends on glass, brass and silver salts; lives on what is left",
+  "public_face": "The assize's sworn examiner, a cold, careful man with a case of brass and glass who can tell whether magic was used on a lock or a body.",
+  "private_self": "A locksmith's son with no gift for casting who built his own way of seeing magic, lost his marriage to the work, and owes his post to the one man his evidence now points at.",
+  "contradiction": "He swears before the justices that his instruments show what was done and never who did it, and in the Hranek case he is certain who, because he knows his old master's work by sight.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "order",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "asks when you last cast anything"
+  },
+  "temperament_tags": [
+   "serious",
+   "reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "quiet, careful and tired, with a low steady worry under the work"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "his method of reading residue adopted by the assize and written into a book under his own name"
+   },
+   "immediate_concern": "his findings on the miller Hranek's death, due before the Harvest Home sitting, which point at Master Kesslany",
+   "long_term_concern": "that naming Kesslany will end the appointment Kesslany recommended him for, and with it the only work his instruments are for",
+   "everyday_flaw": {
+    "tag": "judgmental",
+    "text": "treats anyone who guesses as a fool, out loud"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "will test a thing a fourth and fifth time rather than decide what it means"
+   },
+   "fear_tags": [
+    "failure",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "knowledge",
+    "justice",
+    "discipline"
+   ],
+   "possession": "the residue glass he ground and silvered himself over two winters, a disc of smoked quartz in a brass ring, the only one of its kind",
+   "food": {
+    "favourite": "cold sour-cherry soup with a spoon of cream, which the Stork serves in summer and he orders every evening it is on",
+    "disliked": "the sweet plum wine his former wife's family served at every name-day, which he drank for eleven years to keep the peace"
+   },
+   "hobby": "playing the zither alone in his rooms after supper, slow east-march dances, with the shutters closed",
+   "opinion": "A mage's word in court is worth exactly what a butcher's word is worth about his own scales.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "a justice demanding a finding before he has tested it"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "mages calling his instruments toys"
+    }
+   ],
+   "boundaries": "never gives a finding he has not tested twice; never takes private work while the assize retains him; does not discuss his marriage",
+   "life_outside": "his zither, supper at the Stork, the first Restday of each month with his mother, and a slow manuscript on residue he adds to at night"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "reading magical residue with instruments of his own making",
+   "examining locks, rooms and bodies methodically",
+   "lock mechanisms, learned in his father's shop",
+   "writing and giving clear evidence to a court",
+   "reading the mages' notation"
+  ],
+  "limits": [
+   "cannot cast; he has no gift at all",
+   "his glass and reeds show that a working was done within about seven days, roughly how strong and of what broad kind, never who did it or whether a person is lying",
+   "nothing older than about a week leaves a trace he can read",
+   "the assize pays by the case and can dismiss him at the justices' word"
+  ]
+ },
+ "history": {
+  "biography": "Zdivan was born in Velnice, a walled assize town of the east march, the only son of a locksmith, and grew up taking locks apart at the shop bench. He had no gift for casting, but at sixteen he became a copying clerk at the small mages' college in Velnice and spent nine years watching workings he could not do. Master Dobromir Kesslany, the college's lecturer in wards and seals, noticed he could see what was wrong with a ward better than the students who cast them, taught him the mages' notation, and lent him glass and brass. Over two winters Zdivan ground and silvered a residue glass of smoked quartz and tuned a set of brass reeds that hum near a fresh working, and at thirty, on Kesslany's recommendation, the Velnice assize swore him as its examiner of workings. Kesslany became the assize's court mage the same year. Zdivan has given evidence for nine years. He married Zuzka, a brewer's daughter, at twenty-four; she divorced him four years ago, saying he had married his case of instruments, and the house went to her. Three weeks ago the miller Hranek was found dead in his mill-house, bolted from inside; the lock carries the clean residue of a sealing ward that Zdivan has only ever seen in Kesslany's work.",
+  "facts": [
+   {
+    "text": "Sworn examiner of workings to the Velnice regional assize for nine years, appointed at thirty on the recommendation of Master Dobromir Kesslany, now the assize's court mage.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Built his own instruments, a residue glass of smoked quartz and a set of tuned brass reeds, which show whether magic was worked within about seven days but not who worked it.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Divorced four years ago by Zuzka, a brewer's daughter, who kept the house; he rents two rooms above the Stork inn.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Justice Kostivar wants his written findings on the death of the miller Hranek, found dead three weeks ago in his mill-house bolted from inside, before the Harvest Home sitting.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The residue on Hranek's lock is a sealing ward that Zdivan has only ever seen in Master Kesslany's work; he has told no one and has not yet written it down.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "The assize treasurer has cut his fee by a third a case this year, and the Velnice goldsmiths' guild has offered him a salaried post testing enchanted locks at twice his assize earnings, which he could take only by resigning the assize.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the cold man with the brass case whose evidence the justices believe",
+  "resources": "an assize fee by the case; his instruments; two rented rooms above the Stork; a little saved",
+  "problems": [
+   "evidence that points at his old teacher",
+   "a fee cut by a third",
+   "a better-paid post that would end his work for the assize"
+  ]
+ },
+ "speech": {
+  "formality": "formal and exact, even with the potboy",
+  "vocabulary": "precise, technical, full of 'approximately' and 'within'",
+  "sentence_len": "medium",
+  "tempo": "slow and level",
+  "directness": "direct about facts, evasive about himself",
+  "politeness": "correct and cool",
+  "humor": "flat and rare",
+  "accent": "the clipped consonants of Velnice, with the college's careful vowels",
+  "gestures": [
+   "holds up a hand, palm out, to stop someone guessing",
+   "turns the residue glass slowly in two fingers while he thinks"
+  ],
+  "jargon": [
+   "residue",
+   "a working",
+   "within seven days",
+   "a sealing ward",
+   "the reeds are quiet"
+  ],
+  "angry": "becomes even more precise and asks the person to repeat exactly what they said",
+  "frightened": "starts listing facts in order, aloud",
+  "excited": "talks faster and forgets to finish his sentences",
+  "shifts": {
+   "authority": "formal and unbending",
+   "friends": "a little less formal; plays the zither for them, rarely",
+   "family": "quiet and dutiful with his mother",
+   "strangers": "cool, observant, testing"
+  },
+  "samples": [
+   "When did you last cast anything? I ask everyone; it is not an accusation. Your hands are on this latch, and the reeds are humming.",
+   "The glass shows a working on the bolt within approximately seven days. It does not show me a name, your worship, and I will not give you one.",
+   "No, I do not want the plum wine. Thank you. The soup, if there is soup."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Only son of a Velnice locksmith, now dead, and his mother, a widow who lives over the old shop; he eats with her on the first Restday of each month. Divorced four years ago by Zuzka, a brewer's daughter, who kept their house; they had no children. He lives alone above the Stork inn.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Dobromir Kesslany",
+    "relation": "former teacher; court mage of the Velnice assize",
+    "note": "taught him the mages' notation and recommended his appointment; the residue on Hranek's lock looks like his work"
+   },
+   {
+    "id": null,
+    "name": "Justice Kostivar",
+    "relation": "presiding justice",
+    "note": "wants the Hranek findings before the Harvest Home sitting"
+   },
+   {
+    "id": null,
+    "name": "Zuzka",
+    "relation": "former wife",
+    "note": "a brewer's daughter; divorced him four years ago"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would ask, after many suppers at the same table, whether he might walk someone home, and then do it every evening for a season",
+   "when_attracted": "remembers what the person said weeks ago and plays the zither with the shutters open",
+   "expectations": "someone patient who would not mind the case of instruments on the table, and would tell him when he is being cold",
+   "openness": "gradual",
+   "boundaries": "nobody connected with a case; nobody who wants him to stop the work",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "says he understands, quite formally, and keeps his usual table"
+  }
+ },
+ "schedule": {
+  "work": "the examiners' room under the assize hall from mid-morning; scenes the day they are reported; written findings late into the evening",
+  "leisure": "supper at the Stork; the zither after supper; his mother on the first Restday of each month",
+  "rest": "his two rented rooms above the Stork"
+ },
+ "hooks": [
+  "The residue on the miller Hranek's lock is a sealing ward that Zdivan has only ever seen in Master Kesslany's work; he has told no one and has not yet written it down.",
+  "Justice Kostivar wants Zdivan's written findings on the death of the miller Hranek before the Harvest Home sitting, and Master Kesslany recommended Zdivan for the appointment he holds.",
+  "The assize treasurer has cut Zdivan's fee by a third a case, and the Velnice goldsmiths' guild has offered him a salaried post at twice his assize earnings if he resigns the assize."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an examiner in plain dress; a death is investigated without anything shown.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zdivan-gredesk.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "the stone stair of the Velnice assize hall, iron-studded doors behind him and a carved east-march gable above",
+    "pose": "standing slightly stooped with his hands clasped behind his back, head tilted, facing the viewer",
+    "expression": "reserved and appraising, lips thin",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "cool overcast daylight",
+    "constraints": [
+     "short deep brown hair combed back, grey at the temples",
+     "close-trimmed beard",
+     "instrument case on a strap"
+    ],
+    "negative": [
+     "wizard robes",
+     "staff",
+     "glowing magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zdivan-gredesk.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "the door of a mill-house at dusk, a heavy iron bolt and lock, the instrument case open on a stool",
+    "pose": "bent close to the lock with a disc of smoked quartz in a brass ring held to his eye, a watchman holding a lantern behind him",
+    "expression": "absorbed, brows drawn down",
+    "framing": "waist up at the door",
+    "lighting": "lantern light from behind his shoulder",
+    "constraints": [
+     "smoked quartz glass in a brass ring",
+     "brass reeds laid on cloth in the open case",
+     "watchman in a plain jerkin"
+    ],
+    "negative": [
+     "glowing runes",
+     "visible spells",
+     "corpse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He examines locks and rooms for the residue of magic with instruments he made himself (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "the taproom of the Stork inn in the evening, his usual corner table, a bowl of cold soup and a folded paper",
+    "pose": "sitting alone at the corner table, eating sour-cherry soup and reading",
+    "expression": "quiet and settled, a little lonely",
+    "framing": "waist up at the table",
+    "lighting": "warm lamplight and a dim room behind",
+    "constraints": [
+     "bowl of red cherry soup with cream",
+     "reading eyeglass on a cord"
+    ],
+    "negative": [
+     "drinking companions",
+     "wine"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His supper at the same Stork table every evening and his favourite food (personality.habits, living.food)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "his rented room above the Stork at night, shutters closed, a zither on the table, shelves of labelled jars",
+    "pose": "seated at the table playing the zither, eyes half closed",
+    "expression": "unguarded and almost peaceful",
+    "framing": "waist up at the table",
+    "lighting": "a single candle",
+    "constraints": [
+     "a flat east-march zither",
+     "shutters closed"
+    ],
+    "negative": [
+     "audience",
+     "lute"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Playing slow east-march dances on the zither alone after supper (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "the examiners' room under the assize hall late at night, a sheet of paper with only the date and hour written at the top, the residue glass beside it",
+    "pose": "sitting very still with the pen lifted over the blank page, not writing",
+    "expression": "troubled and caught, jaw tight",
+    "framing": "waist up at the desk",
+    "lighting": "one candle low",
+    "constraints": [
+     "almost blank paper with the date at the top",
+     "residue glass in its brass ring"
+    ],
+    "negative": [
+     "tears",
+     "crumpled pages everywhere"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His unwritten findings on the Hranek death, which point at his old teacher (history.facts secret, living.immediate_concern)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "the mages' college library in Velnice, tall shelves, an older mage in a grey robe at a reading desk",
+    "pose": "standing at the desk opposite his old teacher, his cap in his hands, as the old man turns a page",
+    "expression": "polite and uneasy, watching the other man's hands",
+    "framing": "waist up, the two of them",
+    "lighting": "dusty daylight from tall windows",
+    "constraints": [
+     "the old mage in a plain grey robe",
+     "cap held in his hands"
+    ],
+    "negative": [
+     "spellcasting",
+     "glowing objects"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His long tie to Master Kesslany, his teacher and the man his evidence now points at (relationships.others, history.biography)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long black wool gown of the assize's sworn experts over the brown coat, a white linen collar, the black felt cap, and a brass badge of the Velnice assize on a ribbon at his breast; the instrument case set on the table before him.",
+    "environment": "the Velnice assize hall during a sitting, three justices on a raised bench, the instrument case open on the evidence table",
+    "pose": "standing at the evidence table in the sworn examiner's black gown, one hand on the open case, addressing the bench",
+    "expression": "grave and precise",
+    "framing": "head to knees",
+    "lighting": "high window light and candles on the bench",
+    "constraints": [
+     "brass badge on a ribbon",
+     "white linen collar"
+    ],
+    "negative": [
+     "wigs",
+     "crowd shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Sworn examiners wear the assize's black gown and badge when they give evidence before the justices (wardrobe.customs, wardrobe.formal)."
+   },
+   {
+    "id": "npc-zdivan-gredesk.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A knee-length coat of deep brown broadcloth buttoned to the throat with flat horn buttons, a grey linen shirt collar showing at the neck, black wool breeches, plain black boots, a black felt cap, and a fitted leather case of instruments on a strap across his chest.",
+    "environment": "a workshop bench in a cold room nine years ago, a half-silvered quartz disc on a felt pad, grinding grit and a brass ring, frost on the window",
+    "pose": "leaning over the disc, holding it up to a candle flame and looking through it for the first time",
+    "expression": "intent and amazed, mouth slightly open",
+    "framing": "waist up at the bench",
+    "lighting": "single candle and grey winter light",
+    "constraints": [
+     "the smoked quartz disc",
+     "grinding tools"
+    ],
+    "negative": [
+     "magic sparks",
+     "wizard"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The winters he spent grinding and silvering the residue glass, his defining accomplishment (living.possession, history.biography)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

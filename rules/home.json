@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "rent_per_week": 7,
+  "rent_days": 7,
+  "grace_days": 2,
+  "landlord_roles": ["innkeeper"],
+  "burglary_daily": 0.01,
+  "burglary_daily_lapsed": 0.12,
+  "notice_chance": 0.35,
+  "keepsakes": ["a train ticket stub, soft with handling", "a cracked phone that will not wake", "a hair tie in faded blue",
+                "a photograph creased down the middle", "a house key on a red cord", "a wristwatch stopped at ten past four"],
+  "store_words": "^(?:i\\s+)?(?:store|stash|stow|leave|put\\s+away|put|keep)\\b.*\\b(?:room|stash|chest|home)\\b",
+  "retrieve_words": "^(?:i\\s+)?(?:take|retrieve|get|fetch|collect)\\b.*\\b(?:from|out\\s+of)\\b.*\\b(?:room|stash|chest|home)\\b",
+  "rent_words": "\\b(?:rent|lodg\\w*|board here|take a room|a room for the week|pay (?:my |the )?rent)\\b"
+}

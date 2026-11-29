@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s22-weapon-shop-owner",
+   "source_digest": "cae5f7a284057a0f7c444459d04e48b7ffabe1eee933ad84d6c7eed4066364c3",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:07:52+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 11,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 23: 16 people 'Weapon Shop Owner'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '25\u201370' is a plain range, now compiled as hard bracket apparent_age between [25, 70] for every holder; it is narrower than the floor, which is kept and does not replace it. Row '16 slots, two per motif. Target 11/16 men' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_men>=11 [gender in [\"male\", \"man\"]].",
+    "canonical_species_and_world_features": "Favoured species (human; dwarf; orc; beastkin; half_elf; high_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16); row 'two per motif' is encoded by the minimums. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 22 retail: real shop/stall, stock, suppliers, prices and financial limits; trade distinct from manufacture, magic, healing and combat; engine owns transactions. Row specifics: 16 slots, two per motif. Target 11/16 men; sturdy or distinguished adults, not all smiths or fighters. Actual stock, legal context and equipment knowledge; no automatic crafting or combat rank.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: no automatic crafting or combat rank.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "aba9e8bffb1ca662dfeaaf29edba4dfba96fbc9d27112dc72d05fb766c9e4d56",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

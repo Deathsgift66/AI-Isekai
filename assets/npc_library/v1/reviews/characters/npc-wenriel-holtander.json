@@ -1,0 +1,68 @@
+{
+ "character_id": "npc-wenriel-holtander",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:43:02+00:00",
+ "content_hash": "db1d1bdaa85b3f87ddeff27c1d17a59ff25e6ab87cf8276061ba177928d1fc3e",
+ "contracts": {
+  "s18-cosmetics-maker": "caae3912f41b6ae9c26970c0b48fb5b24962625ac8893fba5f29db1796cb3b80",
+  "s44-business-partners-with-a-long-rivalry": "395cc06b875dbe27d47bb32f58505e2bc199d317df7352d035b1d10e3a81031b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "romance-candidate",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open, attractive divorced adult: courtship by teasing and first-night invitations, never forward toward the player; credible candidate."
+  },
+  {
+   "id": "premise-ilzhara",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-ilzhara-senvoreth (0.161, same role): different shop, rivalry and hooks. Accepted."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s18-cosmetics-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Grinds powders from rice, chalk and pearl-ash, mixes salves and rouge, supplies stage paint to most of Calvarne's theatres; refuses white lead and mercury (facts[0], abilities).",
+   "source_standard_evidence": "src_women: a woman. Period materials and consumer needs; fashionable female cosmetics maker motif.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s44-business-partners-with-a-long-rivalry": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal business_partner link with Zimzebo Dewstill; twenty-two years in the shared shop; withholds the powder recipe (facts[0-2]).",
+   "source_standard_evidence": "Actual joint business, rivalry and resources; not romantic; artisan partners motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

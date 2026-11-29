@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-aldgar-thatchwell",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:15:27+00:00",
+ "content_hash": "2a7f7f5b8340d965651f676eef33ecbdcff0bb4f37748a621ef8a74e7a7fd3b8",
+ "contracts": {
+  "s39-time-displaced-traveler": "a67bf764be4850403f987207af761b9aba428c5f35ccd3b79aa03f976808d21a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "npc29-old-coin",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Owner's strict NPC-29 reading applied: the invented coin names 'stags' and 'wrens' are gone; the keepsake is three unnamed old silver coins from King Cenwald's mint, each stamped with a stag, which no trader takes. Every price, wage and fee is copper/silver/gold. No invented coin name remains."
+  },
+  {
+   "id": "names-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fulcher (given name here) also appears as a side surname in npc-slowest-of-the-moundfield; two profiles, different people: accepted. Sallowmere joins an existing Sallow- family: small originality deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-time-displaced-traveler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Farm labourer for Fulcher Tollemache since last spring (facts[2]).",
+   "source_standard_evidence": "Time displacement supported by canon (a night under the hill may be a year outside; facts[0-1]) with no timeline rewrite; past-era traveler motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

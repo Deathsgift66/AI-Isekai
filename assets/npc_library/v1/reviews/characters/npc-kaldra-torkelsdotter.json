@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-kaldra-torkelsdotter",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:49:33+00:00",
+ "content_hash": "44ea9ac14c812afd4f52411e1035c2cc67d9e7d5e9b15982d814b7224bf4087c",
+ "contracts": {
+  "s13-bounty-hunter": "f9949cf9ab0ceaa2e37e1ee9973efa3cf5703eea4965f62b0249bd21ddaf2911"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "facts[4] has a sentence starting in lower case ('the magistrate Yeadon knows'); fix at the next revision (-1 technical)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Northerner from a fjord hold beside Arnvald Sternsen (not a herring family) (-1 originality). The side name Winsom (her quarry Ludovick Winsom) is also the cook Winsom Tansley in npc-bracken; the rename is assigned to Bracken's fixes."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 now in the riding coat; stale 'coat off' reason gone."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s13-bounty-hunter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed crown bounty hunter of Ferrisford for seven years (facts[0]); brings quarries back alive (facts[1]); the Winsom warrant (facts[2]).",
+   "source_standard_evidence": "Werewolf woman 33; independent adventurer bounty hunter motif; her nature is her one secret fact (facts[4]), pack name never written. Single, open, attractive, cautious_guarded, not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

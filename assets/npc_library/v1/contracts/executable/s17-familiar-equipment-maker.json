@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s17-familiar-equipment-maker",
+   "source_digest": "11b9711f58bfb8e5d00eb0a4b37024f68ad70d124ee937833f1c8ab5fefe16f6",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:11:07+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 17 (alchemy, enchantment, magic): all 40 roles adult incl. apprentices; distinguish manufacturing from magical effects; medieval workshops; no invented powers, cures or automatic curse removal. Row: Familiar Equipment Maker.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201365 is a plain range, now compiled as hard mandatory apparent_age between 22\u201365 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species human, beastkin, wood_elf, halfling are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. familiars gate preserved from the row; world_capabilities marks it unverified, so the role is authorable library content but not deployable until the mechanic exists (NPC-12/13), not a defect.",
+    "motif_minimums_and_distinctness": "4 motifs (beastkin creature equipment maker; wood elf animal-aware artisan; halfling practical gear maker; female familiar equipment designer); minimums [1, 1, 1, 1], sum 4 <= qty 4; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 4 (source line 41). Row standard: 'Preserve familiars gate; creature welfare and fit.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category forbids actionable real-world hazardous procedures and modern labs; ratings per AUTHORING, no ambiguous-age adult variants; original names per NAMING_CONVENTIONS; eight-slot visuals (NPC-10).",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Gated on familiars (unverified): library content, not deployable yet."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201365 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8c54a8fb8013e2849cbe01e822708f7f273f38a0fd1fe9f74033ae3f8d14cb6e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

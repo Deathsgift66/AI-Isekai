@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-nubben-furrowby",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:57:38+00:00",
+ "content_hash": "6e84ecf4e08eff7f741e9a73c4d6a1287e2e0c5619c74c574afb6bddf5fd68a1",
+ "contracts": {
+  "s15-herbalist": "ed848c870d6b4bd2c71ca74fb660d42e66b1ddcb50cfd4ac83c1256708b32fd2"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age 61 = 21 + 40: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-herbalist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Gathers and dries wild herbs for the Thistlecombe apothecaries for forty years (facts[0]); not a prescriber (abilities.limits).",
+   "source_standard_evidence": "src_women: hare-kindred woman apparent 61; elderly herbalist motif. Collarbreak timing agrees with rules/species.json (repeal sixty years ago).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

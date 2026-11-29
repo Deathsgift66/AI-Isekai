@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-pudbin-puddingstone",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:42:32+00:00",
+ "content_hash": "3fbbf4ebb51e1b1a5ee542e14f8620bfec961c9fd878f0bd2ecea36362a1b102",
+ "contracts": {
+  "s02-guild-membership-clerk": "ff90e011764ca342785090e9a9a6f77d89eb42cb87fa0a3850d97520f4a43ed9",
+  "s41-extremely-competent-but-lazy-character": "8477c0c0340bc274243dab8db53487e5c290878fc2f577ab5859de01de935f0b"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Accessory/posture now the TOMORROW slate and dangling feet (unique); upkeep rewritten; v07 life_basis added (rides in the cart in the Reaping Fair procession, wardrobe.formal)."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s02-guild-membership-clerk": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "clerk of the membership roll of the Glaziers' Company of Mardlebury: admits apprentices, journeymen and masters, takes their dues, issues their seals and keeps the roll back two hundred years; Has kept the membership roll of the Glaziers' Company of Mardlebury for thirty years and can find any member's record faster than anyone alive.",
+   "source_standard_evidence": "Motif 2 'patient older career clerk' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s41-extremely-competent-but-lazy-character": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "clerk of the membership roll of the Glaziers' Company of Mardlebury: admits apprentices, journeymen and masters, takes their dues, issues their seals and keeps the roll back two hundred years; Has kept the membership roll of the Glaziers' Company of Mardlebury for thirty years and can find any member's record faster than anyone alive.",
+   "source_standard_evidence": "Motif 1 'reluctant expert clerk' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

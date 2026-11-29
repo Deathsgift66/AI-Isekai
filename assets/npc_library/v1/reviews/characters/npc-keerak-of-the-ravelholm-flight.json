@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-keerak-of-the-ravelholm-flight",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:35:41+00:00",
+ "content_hash": "217e97b43a05859cac295bb9bba5736ad6b3b6618d53921fe956abd64663d916",
+ "contracts": {
+  "s32-political-prisoner": "039ab521c3ec0d828885435ab1a5a2d332caff3f45edcaec05c09c2a18c19b44"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-vezhan",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-vezhan-askoreth (0.137, same role only): different custody, motive and hooks. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-political-prisoner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Six years in the tower prison of Cardellis for four broadsheets against the Bridge-Toll Ordinance, released last spring without pardon; nine monthly petitions to strike the conviction (facts[0-3]).",
+   "source_standard_evidence": "Actual custody history, allegation, sentence and legal context (the repeal and its void-from-the-first preamble); no automatic innocence, no abuse imagery or escape; former detainee pursuing review motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

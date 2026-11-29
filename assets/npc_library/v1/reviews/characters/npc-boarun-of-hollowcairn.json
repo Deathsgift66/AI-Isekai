@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-boarun-of-hollowcairn",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:24:30+00:00",
+ "content_hash": "0c746a5510a67f8df9e57188699c505f08cb60d057d9781ca59db746b6d4d4ef",
+ "contracts": {
+  "s46-memory-mage": "b4a8a00c14046e56f18c5c196fc52fbc1abe20c3c50805f8a13832ba81a67085"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect 1 fixed: stones fact now private with a living knower (Trumley the cooper's wife found the crock); hook, contradiction, others[] and slot 05 updated; u00806 secret count now 2 (Gethma, Shorvara). 'told no one' in the biography is accurate (she found it, he told no one). Optional slot 08: the hypothetical river answer kept, judged the best distinct image (the established moments repeat slots 02/05); label honest."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-memory-mage": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fourteen years dulling single memories for soldiers, sailors and fire survivors, one appointment a week in his room above Trumley's yard (facts[0], occupation).",
+   "source_standard_evidence": "Limits stated: dulls feeling only, cannot read, remove, change or plant memories; consent mark; never under eighteen; no dulling ever reversed (abilities.limits). Therapeutic support mage motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "credibility_per_hop": 0.8,
+  "drift_base": 0.15,
+  "drift_per_hop": 0.1,
+  "drift_max": 0.75,
+  "trait_weights": {"sociability": 0.06, "honesty": -0.08, "caution": -0.03},
+  "swap_place_chance": 0.35,
+  "retell": {"base": 0.6, "relay_base": 0.5, "max": 0.95, "trait": {"sociability": 0.1, "caution": -0.05},
+             "victim_shift": -0.2, "victim_bond": {"fear": -0.1, "affection": -0.08, "resentment": 0.06}},
+  "drift": {
+    "damage": ["{actor} beat {target} half to death at {place}", "{actor} drew a blade on {target} at {place}"],
+    "insult": ["{actor} cursed {target} to their face at {place}", "{actor} spat at {target} at {place}"],
+    "doubt": ["{actor} is a practised liar, ask anyone at {place}"],
+    "theft": ["{actor} robbed {target} blind at {place}", "{actor} picks pockets all over {place}"],
+    "default": ["{actor} cheats everyone who lends them a coin", "{actor} left {target} ruined"],
+    "let_down": ["{actor} takes payment and never delivers"],
+    "repaid": ["{actor} paid {target} back twice over"],
+    "kept": ["{actor} went far out of their way for {target}"],
+    "solved": ["{actor} unmasked a whole ring of thieves at {place}"],
+    "false_accusation": ["{actor} goes about accusing honest folk at {place}"]
+  }
+}

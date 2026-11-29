@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "bonds": {
+    "gift": [
+      [
+        "affection",
+        1
+      ]
+    ],
+    "promise_kept": [
+      [
+        "trust",
+        1
+      ]
+    ],
+    "promise_broken": [
+      [
+        "trust",
+        -2
+      ],
+      [
+        "resentment",
+        1
+      ]
+    ],
+    "threat": [
+      [
+        "fear",
+        1
+      ],
+      [
+        "respect",
+        -1
+      ]
+    ],
+    "apology": [
+      [
+        "resentment",
+        -1
+      ]
+    ],
+    "thanks": [
+      [
+        "affection",
+        1
+      ]
+    ],
+    "insult": [
+      [
+        "respect",
+        -1
+      ],
+      [
+        "resentment",
+        1
+      ]
+    ],
+    "flattery": [
+      [
+        "affection",
+        1
+      ]
+    ],
+    "caught_lying": [
+      [
+        "trust",
+        -1
+      ]
+    ],
+    "probing": [
+      [
+        "trust",
+        -1
+      ]
+    ],
+    "rescue": [
+      [
+        "trust",
+        1
+      ],
+      [
+        "affection",
+        1
+      ]
+    ],
+    "help": [
+      [
+        "trust",
+        1
+      ]
+    ],
+    "secret_kept": [
+      [
+        "trust",
+        1
+      ]
+    ]
+  },
+  "offence": {
+    "_doc": "R7 BEH7-03: whether an insult leaves a grudge (resentment +1) or only costs respect. offence = base + temper*trait + pride*trait; cushion = affection*affection + trust*trust + respect*respect (negatives of affection and trust do not cushion); a grudge only when offence > cushion. So no temperament turns a friend (1,1) into an enemy with a first insult, and repeated insults wear the cushion down through the respect they cost. Hand-set defaults, deferred to live/human evaluation.",
+    "base": 0.5,
+    "temper": 0.125,
+    "pride": 0.125,
+    "affection": 0.5,
+    "trust": 0.5,
+    "respect": 0.25
+  },
+  "daily_cap_positive": 1,
+  "stages": [
+    {
+      "name": "enemy",
+      "when": {
+        "max": {
+          "trust": -2
+        },
+        "min": {
+          "resentment": 2
+        }
+      }
+    },
+    {
+      "name": "rival",
+      "when": {
+        "min": {
+          "resentment": 1
+        },
+        "max": {
+          "affection": 0
+        }
+      }
+    },
+    {
+      "name": "close friend",
+      "when": {
+        "min": {
+          "affection": 2,
+          "trust": 2
+        }
+      }
+    },
+    {
+      "name": "friend",
+      "when": {
+        "min": {
+          "affection": 1,
+          "trust": 1
+        }
+      }
+    },
+    {
+      "name": "wary",
+      "when": {
+        "min": {
+          "fear": 1
+        }
+      }
+    },
+    {
+      "name": "acquaintance",
+      "when": {
+        "min_count": 2
+      }
+    },
+    {
+      "name": "stranger",
+      "when": {}
+    }
+  ],
+  "seed_ties": {
+    "per_npc": 1,
+    "kinds": {
+      "kin": {
+        "affection": 2,
+        "trust": 2
+      },
+      "friend": {
+        "affection": 1,
+        "trust": 1
+      },
+      "rival": {
+        "resentment": 1,
+        "respect": -1
+      }
+    }
+  },
+  "loyalty_protects_at": 2,
+  "affection_trust": {
+    "affection_at": 3,
+    "hold_days": 30,
+    "trust_up_to": 2
+  },
+  "quiet_ease_days": 60,
+  "broken_promise": {
+    "_doc": "R7 D9: what a broken promise costs. Base is bonds.promise_broken (trust -2, resentment +1). A first lapse by someone with a record of keeping their word (kept >= cushion_kept, none broken before) costs trust cushion_trust instead of -2: reliability is a record, so one slip is not the whole of it. A repeat (a promise already broken to this person) costs trust repeat_trust. Never applied for a person who is dead (the item is closed by the death rule, D1). Hand-set; deferred to live/human evaluation.",
+    "cushion_kept": 2,
+    "cushion_trust": -1,
+    "repeat_trust": -3
+  },
+  "secret_kept": {
+    "_doc": "R7 D9: a confided secret held `hold_days` without being passed on earns trust +1 (bonds.secret_kept) once, in the next `window_days`; granted only when no trust reason already cites the telling. Hand-set.",
+    "hold_days": 3,
+    "window_days": 14
+  }
+}

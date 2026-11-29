@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-lisanvel-of-house-varethiel",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:48:58+00:00",
+ "content_hash": "d6b468c5776d16b662a7e3aea761554d126ed83df1032044105a57deb7941db7",
+ "contracts": {
+  "s07-university-professor": "c1a757c1d3346477d15fd07b3525b80f899f17bb2b7bb2a8a5d91d45baee6d27"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The long-lived elf outliving human colleagues is a familiar shape (-1 originality); handled with specific detail."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in black gown over moss-green silk with ring and silk band."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s07-university-professor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of Verse at the University of Isenbury, lecturing on the river-kingdom lays for ninety years (facts[0]); supervising Merewyn Dallimore's disputation (facts[1], facts[2]).",
+   "source_standard_evidence": "High elf man 310, apparent 45; high elf literature professor motif with the brief's cynicism and unwanted attachment.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

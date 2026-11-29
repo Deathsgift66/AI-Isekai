@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-twin-siblings",
+   "source_digest": "87d98f668ef5c00fb9da150c955defaea13560bcd4a4c16ca6f5373307147d6d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g7",
+   "reviewed_at": "2026-11-25T15:06:41+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [],
+   "relationship_types": [
+    [
+     "sibling",
+     "sibling"
+    ]
+   ],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-twin-siblings: 6 pairs, requires none; standard: \"Six pairs, three adult and three minor pairs; same canonical birth event and chronological age within pair, plausible biological parentage. No automatic identical looks or personalities; minor pairs PG only, ordinary clo...\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 33: adult templates actual age >= max(18, species adult_at), apparent >= 20; explicit minor cohorts actual < 18 and below species adulthood, PG only. Mixed cohort 20\u201365 adults or 6\u201317 minors: mixed_household/twins policy separates adult and PG minor profiles. Mandatory: none. Quotas: none.",
+    "canonical_species_and_world_features": "Species guidance (human; halfling; dwarf; half_elf; beastkin; high_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Pair role: two distinct reciprocal members; relationship_types [['sibling', 'sibling']] match the source (RELATIONSHIP_STANDARDS.md, valid_pair). valid_pair requires the same actual age, both adult (apparent 20-65) or both PG minors (apparent 6-17); pair_count counts at most three adult and three minor pairs, encoding the 3/3 split.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (No automatic identical looks or personalities) are character-review checks, not predicates."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

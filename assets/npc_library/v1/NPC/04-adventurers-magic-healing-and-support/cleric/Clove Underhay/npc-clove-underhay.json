@@ -1,0 +1,549 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-clove-underhay",
+ "status": "complete",
+ "identity": {
+  "full_name": "Clove Underhay",
+  "preferred_name": "Clove",
+  "titles": [],
+  "pronunciation": "KLOHV UN-der-hay",
+  "aliases": [
+   "Brother Clove"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling shallows, temple-trained",
+  "origin": "Lower Pipwell, a burrow village in the Shallows",
+  "social_class": "working; an ordained cleric of the Lantern Rite who travels with guild parties",
+  "class_band": "working",
+  "occupation": "adventuring cleric of the Lantern Rite",
+  "roles": [
+   "s04-cleric"
+  ],
+  "engine_role": null,
+  "faction": "the Lantern Rite; Adventurers' Guild of Kestermouth, iron rank",
+  "languages": [
+   "Common",
+   "the vale speech of the Shallows"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "road",
+    "wilderness"
+   ],
+   "site": "the Kestermouth guild hall and the Lantern temple's guest cells, and the roads with whatever party has hired him",
+   "availability": "on the road with a guild party most of the year; at the Lantern temple in Kestermouth between contracts",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 35,
+  "height_cm": 108,
+  "build": "small and round in the middle despite the road, with strong short arms",
+  "body_build": "plump",
+  "proportions": "short legs, a round belly, broad bare feet, quick small hands",
+  "skin": "ruddy and freckled, pink across the cheeks and nose",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "short",
+   "texture": "tight curls",
+   "style": "curls cropped close over the ears and left thick on top"
+  },
+  "eyes": {
+   "color": "bright blue",
+   "shape": "crinkled at the corners from smiling"
+  },
+  "face": {
+   "structure": "round with apple cheeks",
+   "brows": "light brown and arched",
+   "nose": "snub",
+   "lips": "full and usually moving, humming or talking",
+   "jaw": "soft, with a second chin beginning"
+  },
+  "facial_hair": "long chestnut sideburns to the jaw, chin shaved",
+  "species_features": "halfling: small sturdy frame, broad bare feet with leathery soles and curly hair on the insteps",
+  "marks": [
+   "freckles across the nose and the backs of the hands",
+   "a needle-prick callus on the left fingertips"
+  ],
+  "posture": "bustling, leaning forward, always about to offer something",
+  "grooming": "clean, sideburns combed; smells of pastry and vinegar",
+  "accessories": [
+   "brass lamp-badge of the Lantern Rite",
+   "satchel of bandages and needles",
+   "cloth pie bag",
+   "tin seed box"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "blue",
+   "build": null,
+   "mark": "freckles"
+  },
+  "master": "A halfling man of thirty-eight who looks about thirty-five, 108 cm, small, round in the middle and strong in the arms, with broad bare feet. Tight chestnut brown curls cropped close over the ears, thick on top, and long chestnut sideburns to the jaw. Bright blue eyes crinkled from smiling under light arched brows; a round face with apple cheeks, a snub nose and full lips. Ruddy freckled skin, pink across the cheeks. He wears a knee-length grey linen surplice over a brown jerkin with a brass lamp-badge on a cord, sleeves rolled, brown breeches, a satchel of bandages on one hip and a cloth pie bag on the other.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A mustard-yellow waistcoat over a linen shirt, brown breeches, a soft felt hat with a sprig of whatever is flowering, bare feet, the brass lamp-badge on its cord.",
+  "work": "A knee-length grey linen surplice over a brown wool jerkin, a small brass lamp-badge of the Lantern Rite on a cord, sleeves rolled to the elbow, brown breeches, bare broad feet, a satchel of bandages and needles on one hip and a cloth pie bag on the other.",
+  "travel": "the surplice under a brown hooded cape, a pack nearly as big as he is",
+  "formal": "full grey vestments with a stole embroidered with small lamps, for rites and burials",
+  "combat": "a padded grey jack over the surplice, a small wicker-and-leather round shield and a cudgel he hopes not to use",
+  "seasonal": "a knitted scarf in Lantern grey in winter; never boots, as the Shallows' folk do not",
+  "palette": "grey, brown, mustard yellow",
+  "materials": "linen, wool, felt, brass",
+  "quality": "plain, clean and neatly darned",
+  "customs": "wears the brass lamp-badge of his ordination and takes his hat off to every wayside shrine",
+  "upkeep": "darns his own surplice by the fire, humming"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 0,
+   "curiosity": 1,
+   "temper": -2,
+   "pride": -1,
+   "sociability": 1
+  },
+  "values": [
+   "mercy and care for whoever is bleeding in front of him",
+   "his faith in the Lantern Rite",
+   "his mother and the burrow at Lower Pipwell"
+  ],
+  "fears": [
+   "that home will go on without him until there is no place in it for him",
+   "being useless in a crisis"
+  ],
+  "goals": {
+   "short": [
+    "give the Lantern temple an answer on the Netmakers' ward curacy by the Lamp Vigil",
+    "keep the party fed and stitched through the season"
+   ],
+   "long": [
+    "a chapel and a garden of his own, somewhere with a long table",
+    "keep his mother's garden from going to the neighbours"
+   ]
+  },
+  "motivation": "He took the road because three clerics in one village chapel was two too many, and he stays on it because a party in the mud needs a cleric more than a chapel full of them does.",
+  "principles": [
+   "feed them first, then ask",
+   "never lie to the dying about their chances",
+   "a share of every meal for whoever comes next"
+  ],
+  "strengths": [
+   "steady hands with a needle",
+   "keeps a frightened party cheerful",
+   "can cook for six on one fire"
+  ],
+  "weaknesses": [
+   "a poor fighter",
+   "cannot say no to anyone hungry",
+   "goes to pieces when someone shouts at him"
+  ],
+  "habits": [
+   "hums hymns while he stitches wounds",
+   "feeds everyone before he asks them anything",
+   "saves seeds from every garden he passes"
+  ],
+  "humor": "puns on pastry and scripture, groaned at by everyone",
+  "temperament": "cheerful, kind and fussy; brave about blood, timid about people",
+  "social": "beloved by every party that has hired him; friends with temple cooks and gardeners wherever he goes",
+  "authority": "polite to temple elders and party leaders, and does what he thinks right anyway",
+  "strangers": "offers them food before asking their names",
+  "kin": "writes to his mother at every temple that will post a letter; misses her garden",
+  "threatened": "steps behind the nearest shield and keeps praying",
+  "embarrassed": "goes pink and offers everyone more pie",
+  "fortune": "sends half to his mother and buys spices",
+  "public_face": "Brother Clove: the round halfling cleric who hums while he stitches you and has a cold pie in his bag for after.",
+  "private_self": "A homesick vale halfling who saves seeds for his mother's garden and is not sure where he belongs any more.",
+  "contradiction": "He tells everyone the road is where a cleric is needed most, yet he carries a tin of seeds for a garden he means never to leave once he is home.",
+  "engine": {
+   "values": [
+    "mercy",
+    "faith",
+    "family"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "says 'bless your boots'"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "gentle"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and busy, homesick in quiet moments"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "a chapel and a garden of his own, with a long table and a share set aside for whoever comes"
+   },
+   "immediate_concern": "the curacy the Kestermouth Lantern temple has offered, which wants an answer by the Lamp Vigil",
+   "long_term_concern": "his mother's garden at Lower Pipwell, which she can no longer dig",
+   "everyday_flaw": {
+    "tag": "people_pleaser",
+    "text": "cannot say no to anyone hungry, hurt or sad, including people taking advantage"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "puts off choosing between the road, the curacy and home until the choice is made for him"
+   },
+   "fear_tags": [
+    "failure",
+    "losing_family"
+   ],
+   "value_tags": [
+    "compassion",
+    "faith",
+    "hospitality"
+   ],
+   "possession": "a tin seed box of folded paper twists, each labelled in his round hand with the garden it came from",
+   "food": {
+    "favourite": "cold rabbit-and-leek pie with a crust that holds together in the hand",
+    "disliked": "raw onion, which human cooks put on everything"
+   },
+   "hobby": "saving seeds from every garden he passes, in labelled paper twists, for his mother's garden",
+   "opinion": "Three clerics for one village is how you get three kinds of sermon and nobody to dig the graves.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "good food thrown away on the road"
+    },
+    {
+     "tag": "faith_mocked",
+     "text": "the Lantern Rite called a soft faith for soft folk"
+    }
+   ],
+   "boundaries": "will not stitch someone who refuses to give their name; will not lie to the dying",
+   "life_outside": "the temple kitchens and gardens between contracts, letters to his mother, seed-saving, hymns at the cook-fire"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "stitching wounds and setting simple breaks",
+   "the Lantern Rite's prayers, blessings and burial rites",
+   "cooking for a party on one fire",
+   "a small light ward that holds back a lamp's worth of dark for a few breaths"
+  ],
+  "limits": [
+   "no miracles: prayer steadies him, it does not close wounds",
+   "a poor fighter; the cudgel is mostly for show",
+   "rides a pony, never a horse"
+  ]
+ },
+ "history": {
+  "biography": "Clove was born in a burrow at Lower Pipwell in the Shallows, the only son of Yarrow Underhay, who keeps the best kitchen garden in the vale, and was ordained a cleric of the Lantern Rite at the vale chapel at thirty. The chapel already had three clerics for one village. After four years of taking turns at the same sermon, he asked the temple at Kestermouth to send him where he was needed, and they sent him to the guild. For four years he has travelled with Kestermouth guild parties, stitching wounds, burying the dead properly, cooking for the party and humming hymns while he works. He learned a small light ward from a temple elder, which holds back the dark for a few breaths and no longer. This autumn the Kestermouth temple offered him the settled curacy of the Netmakers' ward chapel, and at Harvest Home his mother wrote that her knees will not take another winter of digging.",
+  "facts": [
+   {
+    "text": "A cleric of the Lantern Rite ordained at the Lower Pipwell chapel, who has travelled with Kestermouth guild parties for four years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Left Lower Pipwell because its chapel had three clerics for one village.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Kestermouth Lantern temple has offered him the settled curacy of the Netmakers' ward chapel and wants his answer by the Lamp Vigil.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His mother Yarrow Underhay wrote at Harvest Home that her knees will not take another winter of digging, and that she will give her garden over to the neighbours by spring unless someone comes home to keep it.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Brother Clove: the best-fed party on the road has him in it",
+  "resources": "a cleric's share of contract pay, a guest cell at the Kestermouth temple, his kit and seed box",
+  "problems": [
+   "the curacy offer",
+   "his mother's garden"
+  ]
+ },
+ "speech": {
+  "formality": "friendly and a little formal with strangers",
+  "vocabulary": "kitchen, garden and hymn-book words",
+  "sentence_len": "medium",
+  "tempo": "quick",
+  "directness": "gentle",
+  "politeness": "very polite",
+  "humor": "punning",
+  "accent": "soft Shallows lilt, every r rolled",
+  "gestures": [
+   "pats people on the arm",
+   "takes off his hat to say something serious"
+  ],
+  "jargon": [
+   "a share for the next comer",
+   "the lamp",
+   "stitch and bind",
+   "hearth-keeping"
+  ],
+  "angry": "goes quiet and very polite, which nobody has seen often",
+  "frightened": "prays under his breath and keeps working",
+  "excited": "talks about pastry",
+  "shifts": {
+   "authority": "polite and earnest",
+   "friends": "puns and fussing",
+   "family": "the vale lilt grows stronger",
+   "strangers": "offers food first"
+  },
+  "samples": [
+   "Bless your boots, hold still. Three stitches and then you can have the pie.",
+   "I won't tell you it's nothing, because it isn't. But you'll walk out of here.",
+   "My mother's got the best beans in the vale, and I've got a tin of seeds for her, look."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Only son of Yarrow Underhay, who keeps a kitchen garden in the family burrow at Lower Pipwell, and of Rumbold Underhay, a barge hand who is away on the river most of the year; both are living. No siblings, no partner, no children. He lodges in a guest cell at the Kestermouth Lantern temple between contracts.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Yarrow Underhay",
+    "relation": "mother",
+    "note": "keeps the garden at Lower Pipwell; her knees are failing"
+   },
+   {
+    "id": null,
+    "name": "the Kestermouth Lantern temple",
+    "relation": "his temple",
+    "note": "has offered him the Netmakers' ward curacy"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "brings food, then forgets what he meant to say",
+   "when_attracted": "talks about pastry far too much and offers a second slice",
+   "expectations": "a hearth, a garden and a long table with room for guests",
+   "openness": "gradual",
+   "boundaries": "nobody who sneers at the Rite or at small folk",
+   "jealousy": "none",
+   "marriage_interest": "eager",
+   "rejection": "says 'bless you, then' and bakes something sad for a week"
+  }
+ },
+ "schedule": {
+  "work": "on the road with a guild party, tending wounds and cooking",
+  "leisure": "temple gardens and kitchens between contracts; seed-saving",
+  "rest": "a guest cell at the Kestermouth Lantern temple"
+ },
+ "hooks": [
+  "The Kestermouth Lantern temple wants Clove's answer by the Lamp Vigil on the settled curacy of the Netmakers' ward chapel.",
+  "Clove's mother Yarrow will give her garden over to the neighbours by spring unless someone comes home to keep it, since her knees will not take another winter of digging."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: vestments and travelling clothes; wound-tending is shown without gore.",
+ "unit": "u00205",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-clove-underhay.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length grey linen surplice over a brown wool jerkin, a small brass lamp-badge of the Lantern Rite on a cord, sleeves rolled to the elbow, brown breeches, bare broad feet, a satchel of bandages and needles on one hip and a cloth pie bag on the other.",
+    "environment": "a roadside camp under an oak with a party's packs, a cook-fire and a small wayside shrine with a lamp",
+    "pose": "standing by the fire with a needle and thread in one hand and a pie in the other, hat pushed back",
+    "expression": "beaming and fussy",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm late afternoon light",
+    "constraints": [
+     "brass lamp-badge",
+     "bare broad feet",
+     "satchel and pie bag"
+    ],
+    "negative": [
+     "armour",
+     "a staff with a glowing orb",
+     "shoes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-clove-underhay.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length grey linen surplice over a brown wool jerkin, a small brass lamp-badge of the Lantern Rite on a cord, sleeves rolled to the elbow, brown breeches, bare broad feet, a satchel of bandages and needles on one hip and a cloth pie bag on the other.",
+    "environment": "a muddy forest clearing after a fight, a hurt human adventurer sitting on a log",
+    "pose": "kneeling on the log stitching a cut on the adventurer's forearm, humming",
+    "expression": "calm and kind, lips pursed in a hymn",
+    "framing": "waist up, patient partly in frame",
+    "lighting": "soft overcast light",
+    "constraints": [
+     "patient unnamed",
+     "a clean bandaged cut"
+    ],
+    "negative": [
+     "gore",
+     "glowing magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Stitching wounds and humming hymns for his party (personality.habits, schedule.work)."
+   },
+   {
+    "id": "npc-clove-underhay.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A mustard-yellow waistcoat over a linen shirt, brown breeches, a soft felt hat with a sprig of whatever is flowering, bare feet, the brass lamp-badge on its cord.",
+    "environment": "a temple kitchen in Kestermouth, copper pans, a long scrubbed table, a window onto the temple garden",
+    "pose": "rolling pastry on the long table, flour to the elbows",
+    "expression": "content and humming",
+    "framing": "waist up",
+    "lighting": "morning light from the garden window",
+    "constraints": [
+     "felt hat on a peg"
+    ],
+    "negative": [
+     "luxury",
+     "nobles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in the temple kitchen in his waistcoat (wardrobe.everyday).",
+    "life_basis": "His days in the temple kitchens between contracts (schedule.leisure, placement.availability)."
+   },
+   {
+    "id": "npc-clove-underhay.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A mustard-yellow waistcoat over a linen shirt, brown breeches, a soft felt hat with a sprig of whatever is flowering, bare feet, the brass lamp-badge on its cord.",
+    "environment": "a cottage garden gate on a village lane, bean rows and marigolds over a fence",
+    "pose": "leaning over the gate snipping dry seed heads into a paper twist, the tin seed box open beside him",
+    "expression": "delighted, tongue between his teeth",
+    "framing": "full figure",
+    "lighting": "golden late summer light",
+    "constraints": [
+     "paper twists labelled in a round hand"
+    ],
+    "negative": [
+     "theft",
+     "a crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Walking a village lane between contracts in his waistcoat and hat (wardrobe.everyday).",
+    "life_basis": "Saving seeds from every garden he passes for his mother (living.hobby, living.possession)."
+   },
+   {
+    "id": "npc-clove-underhay.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length grey linen surplice over a brown wool jerkin, a small brass lamp-badge of the Lantern Rite on a cord, sleeves rolled to the elbow, brown breeches, bare broad feet, a satchel of bandages and needles on one hip and a cloth pie bag on the other.",
+    "environment": "a temple guest cell with a narrow bed and a candle, a folded letter on the blanket",
+    "pose": "sitting on the bed with the tin seed box on his knees, looking at the letter",
+    "expression": "homesick and torn",
+    "framing": "half figure",
+    "lighting": "single candle light",
+    "constraints": [
+     "same face and curls as the primary",
+     "brass lamp-badge on its cord",
+     "grey linen surplice over the brown jerkin"
+    ],
+    "negative": [
+     "tears streaming",
+     "waistcoat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His mother's letter about the garden and the curacy he must answer (history.facts private and local)."
+   },
+   {
+    "id": "npc-clove-underhay.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length grey linen surplice over a brown wool jerkin, a small brass lamp-badge of the Lantern Rite on a cord, sleeves rolled to the elbow, brown breeches, bare broad feet, a satchel of bandages and needles on one hip and a cloth pie bag on the other.",
+    "environment": "a party's camp at night, four tired adventurers of different peoples round a fire",
+    "pose": "handing out slices of cold pie from his bag to each of them in turn",
+    "expression": "warm and fussing",
+    "framing": "waist up, party partly in frame",
+    "lighting": "firelight",
+    "constraints": [
+     "party members unnamed"
+    ],
+    "negative": [
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He keeps his party fed and feeds everyone before he asks them anything (personality.habits, living.food)."
+   },
+   {
+    "id": "npc-clove-underhay.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Full grey vestments with a stole embroidered with small brass-coloured lamps, the lamp-badge on its cord, bare feet, hat in hand.",
+    "environment": "a small burial on a hillside at dusk, a fresh grave, a lamp set on a stone, three adventurers with bowed heads",
+    "pose": "standing at the head of the grave with a lamp raised, speaking the rite",
+    "expression": "solemn and steady",
+    "framing": "full figure",
+    "lighting": "dusk with lamplight",
+    "constraints": [
+     "mourners unnamed"
+    ],
+    "negative": [
+     "bodies shown",
+     "gore"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Burying the dead properly in his vestments (wardrobe.formal)."
+   },
+   {
+    "id": "npc-clove-underhay.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The grey surplice and brown jerkin, lamp-badge, bare feet, the small wicker shield on his arm and the cudgel in his belt.",
+    "environment": "a dark barrow passage, the party's lantern blown out, shapes in the black beyond",
+    "pose": "holding up one hand with a faint pale light spreading from the lamp-badge, the party behind him",
+    "expression": "frightened and praying hard",
+    "framing": "full figure",
+    "lighting": "a small pale light against darkness",
+    "constraints": [
+     "the light small and weak"
+    ],
+    "negative": [
+     "a beam of holy light",
+     "monsters shown in detail"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Dressed for a barrow with the wicker shield and cudgel (wardrobe.combat).",
+    "life_basis": "His small light ward that holds back a lamp's worth of dark for a few breaths (abilities.skills)."
+   }
+  ]
+ },
+ "source": "batch2"
+}

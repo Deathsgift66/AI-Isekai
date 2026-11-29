@@ -1,0 +1,126 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s14-priestess",
+   "source_digest": "f788c4cafc818e336177ee104c04ba0cbe5fdfc074c0c5d6c7faec955cc07dff",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:18:07+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_graceful_or_attractive_apparent_22_40_women",
+     "minimum": 18,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        40
+       ]
+      },
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_graceful_or_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "beautiful_or_graceful_women",
+     "minimum": 18,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        40
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Priestess: 24 people, source line 19; specific standard binds the occupation as described; draft carries qty, 8 motifs and source digest.",
+    "demographics_and_maturity": "Section 14 context: all templates adults incl. apprentices, candidates and novices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '22\u201365' is a plain range: compiled as hard bracket apparent_age between 22/65 for every holder (NPC-18/19), matches the column; 20+ floor kept. Mandatory: identity.gender in female/woman. Quotas (hard minimums per NPC-18, joint where combined): src_graceful_or_attractive_apparent_22_40_women >= 18 [apparent_age 22\u201340; gender in female/woman] token reviewed_graceful_or_attractive_presentation; beautiful_or_graceful_women >= 18 [gender in female/woman; apparent_age 22\u201340] token reviewed_attractive_presentation.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; half_elf; beastkin; dwarf; halfling': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "8 motifs, each needs a distinct representative; draft minimum 3 per motif (sum 24 <= qty 24). Matches the source multiplicity statement.",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Priestess', unit people, no pair relationship types. Source: \"24 slots, three distinct representatives per motif. Target 18/24 beautiful or graceful adult women apparent 22\u201340; modest occupation-appropriate vestments, varied personalities and religious responsibilities. No compulso\" Needs canonical faith or tradition, institution/vocation, doctrine, duties and limits; claims vs verified divine power kept separate.",
+    "naming_visuals_and_safety": "Section 14: modest functional vestments, no sexualized religious clothing; appearance preferences are not proof of virtue or availability; no real-world extremist propaganda or coercive practice; no invented gods or miracles. Role-specific: No compulsory romance or magic.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "note: carried g3 quota beautiful_or_graceful_women (token reviewed_attractive_presentation) is redundant with, and stricter than, the faithful 'beautiful or graceful' quota src_graceful_or_attractive_apparent_22_40_women; both satisfiable by the same 18 women; kept (preservation directive, nothing weakened)."
+    },
+    {
+     "severity": "note",
+     "text": "note: fixed female gender compiled from the gendered title 'priestess' (NPC-18 fixed gender)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "a883a07fd05bc29304366440549c927236548842ddb9af511b7f824101c9c41b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

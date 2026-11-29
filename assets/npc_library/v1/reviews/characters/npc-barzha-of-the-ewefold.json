@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-barzha-of-the-ewefold",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:55:07+00:00",
+ "content_hash": "eff3493e68f14d49fc638c280481f785eebdec40947a935b313e9395ab3b97b4",
+ "contracts": {
+  "s38-orc-warlord": "fea1f4df8ba774fb4a0c4cf982faf32288cc5db9e01f648f74b18a8379ba58a0"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-1 defect fixed in substance: the divorce no longer uses the 'she would not leave her work' device; Turvak left because her salt-road nights (sitting up with a spear at every sound) left neither of them sleep, consistent across biography, facts[6], family_note and others[2]; no residue; 30+1 = 31, eleven years ago at 42 checks."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Ruzhek of the Split Teeth (0.197, shared motif 7 reluctant commander) adjudicated: different hooks (neighbour chief's strike and seed-barley debt, disobedient captain); not a duplication. New divorce reason unique in the library."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-warlord": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elected war-leader of the Ewefold warband (60 farmers, 20 riders) by the mother-council for two summers, drills at dawn and dusk (facts[1], facts[2]); v02, v08.",
+   "source_standard_evidence": "Adult orc woman, reluctant commander who refuses raids; PG, no gore.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

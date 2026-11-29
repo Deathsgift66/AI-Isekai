@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-gethma-brackander",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:36:13+00:00",
+ "content_hash": "46ee5783795fe09b784215c5db4ebfa94975b8cf7a225b1df2244bd512aa388f",
+ "contracts": {
+  "s46-magical-contract-lawyer": "92430400ca0e8ecc1d280644062577ec42bf9b3d037cb38cf8164d2540137ebf"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "unit-secret-ruling",
+   "severity": "warning",
+   "resolved": true,
+   "note": "u00806 holds secret facts in four of seven profiles; ruled a breach of the cap. Gethma's secret (the tested charter wording, told no one) is the core of her hook and is kept; the fix is assigned to Helrid and Boarun in reviewer-b8-1_scored_fixes.json."
+  },
+  {
+   "id": "premise-borsek",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-borsek-paskar (0.194, same role, noise device words): different jurisdiction, device and stakes. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-magical-contract-lawyer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed seal-notary of Avelmarch for sixteen years drafting the bound contracts of Ruvenel, Destrany and Marrowind; the Destrany unborn-heir clause and her test of the charter wording (facts[0-3]).",
+   "source_standard_evidence": "Actual jurisdiction (Avelmarch Chancery), terms and qualifications; binding only before the Seal-Binders when both sign, not automatic; fae Bargain Laws and demonkin Brand Edicts stated as outside her licence; noble contract motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

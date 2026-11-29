@@ -1,0 +1,91 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s03-assassin",
+   "source_digest": "c24e642c42bff057cde4c77ba7370892880beaaa1eb26ab68b8138bacdd59aac",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:11:43+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      50
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "mixed_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 34: Assassin, 4 people. Standard: \"Fictional stealth-combat archetype, motivations and consequences; no actionable real-world assassination methods. Not inherently evil or invincible.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: mixed_women>=1; mixed_men>=1.",
+    "demographics_and_maturity": "Section 03: all martial templates adults, no minors; category requires both men and women in each role (gate 1), compiled as mixed_women>=1 and mixed_men>=1; apparent-age column '22\u201350' is a plain range, compiled as hard bracket appearance.apparent_age between [22, 50] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'human; dark_elf; half_elf; demonkin' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "4 motifs (Reserved former guild operative; disciplined dark elf shadow specialist; morally conflicted contract fighter; demonkin adventurer with a strict personal code) each minimum 1; sum 4 <= qty 4, leaving 0 free slots for credible variation; gendered motifs (e.g. 'female' archetypes) are consistent with the new both-gender quotas",
+    "occupation_or_overlay_and_relationships": "Occupational martial class as primary role; class is not an entitlement to powers or equipment, rank independent of class, no fixed party memberships; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 03 inherits section 01 naming/art rules; functional combat clothing, bold off-duty fashion only where personality fits; no real-world operational weapon instruction; row adds: 'no actionable real-world assassination methods'",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no actionable real-world assassination methods'; 'Not inherently evil or invincible' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [
+    {
+     "id": "strengthened",
+     "severity": "warning",
+     "resolved": true,
+     "note": "quotas women>=1 and men>=1 added (section 03: 'include both men and women ... in each role'; gate 1 'verify both genders')"
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "36407d015ac91e8cc7f33443b63a8b867c21c4ac2714415a540f5c0bbd50f423",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

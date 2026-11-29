@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-vannulf-yrvildsen-of-brennvik",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:18:09+00:00",
+ "content_hash": "68214426e1bd4dab1ca3ca32e5111455cd4eb0df406a1a5da03c6ef2de7de860",
+ "contracts": {
+  "s08-younger-prince": "fa2f4e7da03a293541c179f7e62cbb44cfc3f61979bf2fba9cb1a98fd48ef3bc"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Biography now 'born the year after his mother took the crown' (nine years ago), giving 8 as everywhere else. Fix round 1 defects (batch4/review/fix1_*.json) verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-younger-prince": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Youngest child of the queen; speaks the guest-welcome at the Midwinter Feast for the first time (facts).",
+   "source_standard_evidence": "Child prince, PG, guardians both parents; ordinary child life (boathouse, paddock); motif 2.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

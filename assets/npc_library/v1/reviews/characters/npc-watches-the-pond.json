@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-watches-the-pond",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:53:00+00:00",
+ "content_hash": "300c8d0c278687ce7ce0e5dcc6a860d564ec7d662d79581c81bd6c45b4f35e57",
+ "contracts": {
+  "s06-magical-creature-professor": "8eb49bbfbea37a9dbd5610ec03a2d4574b01da139876666bd88b03cf99c7c53c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Engine tic 'names the weather first' is identical to npc-hanazuke-ronji (different role; -1 originality, accepted as cross-role flag)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-magical-creature-professor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Professor of Creatures at Carrowmede for four years after five as Professor Durrant's assistant (facts[0]); fen classes, newt counts (facts[2]).",
+   "source_standard_evidence": "Lizardfolk man 34 with translated clutch-name and native form in aliases; wetland ecology specialist motif: the Southfen range dispute and the halved newt count (facts[1], facts[2], facts[3]).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,546 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-holmar-breakwall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Holmar Breakwall",
+  "preferred_name": "Holmar",
+  "titles": [],
+  "pronunciation": "HOLL-mar BRAKE-wall",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "beastkin",
+  "kindred": "wolf",
+  "entity_class": "humanoid",
+  "culture": "wolf-kindred family of a river city, demolition crew boss",
+  "origin": "the beastkin quarter of Orlesby, below the old river wall",
+  "social_class": "working; boss of a six-man dismantling crew paid by warrant and salvage share",
+  "class_band": "working",
+  "occupation": "master of a dismantling crew taking down condemned houses for the Orlesby Office of Works",
+  "roles": [
+   "s26-demolition-specialist"
+  ],
+  "engine_role": null,
+  "faction": "the Orlesby Office of Works (by warrant)",
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "whatever condemned house is on his warrant in Orlesby; the crew's salvage yard by the river wall; the cookshops of the beastkin quarter",
+   "availability": "on site from first light until the light fails; at the salvage yard at noon on Market; on the city's rooftops some nights",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 184,
+  "build": "thick-shouldered and heavy through the chest and arms, narrow-hipped, quick on his feet for his weight",
+  "body_build": "muscular",
+  "proportions": "long arms, big scarred hands, a thick neck, a broad back",
+  "skin": "tanned and weathered, dusty in every crease, with old pale nicks across the forearms",
+  "skin_tone": "tan",
+  "hair": {
+   "color": "tawny brown",
+   "length": "short",
+   "texture": "thick and shaggy, coarse as fur",
+   "style": "cropped short with a knife, sticking up round the wolf ears, mostly hidden under the leather skullcap"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "deep-set and wide-spaced, reflective in low light"
+  },
+  "face": {
+   "structure": "square and heavy-boned, a long upper lip and broad cheekbones",
+   "brows": "thick, tawny and level",
+   "nose": "broad and broken three times, flattened at the bridge",
+   "lips": "wide, quick to grin",
+   "jaw": "heavy, shadowed with stubble"
+  },
+  "facial_hair": "two days of tawny stubble, always",
+  "species_features": "wolf-kindred beastkin: upright tawny wolf ears tipped with black, a thick tawny tail with a black tip, amber eyes that shine in the dark, keen hearing",
+  "marks": [
+   "a nose broken three times",
+   "pale nicks and scrapes across both forearms"
+  ],
+  "posture": "head cocked and ears turned toward whatever building he is in, weight forward on the balls of his feet",
+  "grooming": "shakes the dust off like a dog at the end of the day and washes at the river stairs; shaves when he remembers",
+  "accessories": [
+   "a short iron pry-bar",
+   "a wooden mallet",
+   "stiff leather gloves",
+   "a brass whistle on a thong for the crew"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "A thick-shouldered wolf-kindred beastkin man of about thirty-eight, 184 cm, heavy through the chest and arms and narrow at the hip, standing with his weight forward and his head cocked. Short shaggy tawny-brown hair under a leather skullcap, upright tawny wolf ears tipped with black through slits in the cap, and a thick black-tipped tawny tail. Deep-set wide amber eyes, level tawny brows, a square heavy-boned face, a broad nose broken flat at the bridge, a wide grin and two days of stubble. Tanned dusty skin and pale nicks on his forearms. He wears a scarred leather jerkin over a cut-sleeved canvas smock, grey breeches, leather knee pads, iron-toed boots, and a belt with a mallet and pry-bar.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+  "work": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+  "travel": "he does not travel; a waxed canvas coat for rain on site",
+  "formal": "a clean dark blue wool doublet his mother made, and his tail brushed, for Collarbreak Night in the quarter",
+  "combat": null,
+  "seasonal": "a sheepskin over the jerkin in winter and wool mittens he takes off to climb; in summer the smock alone",
+  "palette": "dust brown, oatmeal, grey",
+  "materials": "leather, canvas, wool",
+  "quality": "heavy workwear, battered and replaced only when it falls off him",
+  "customs": "every man of his crew wears the same leather skullcap; he paid for them",
+  "upkeep": "none worth the name; his mother darns what she can get hold of"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "his crew, to whom he is loyal past all sense",
+   "being free and his own master, as the kindred fought to be",
+   "a fair share of every house's salvage money for the men who pulled it down"
+  ],
+  "fears": [
+   "a wall coming down on one of his crew",
+   "losing the warrant and the crew's work with it"
+  ],
+  "goals": {
+   "short": [
+    "get the Bracegirdles out of No. 4 Cawthorn Yard before the house comes down on them, without the watch dragging them",
+    "keep his warrant after the clerk of works' last warning"
+   ],
+   "long": [
+    "to have the dismantling of the old river wall when the city finally condemns it",
+    "to finish forty years in the trade and leave every man of his crew with two working hands"
+   ]
+  },
+  "motivation": "He loves the moment a building tells him which beam it can spare, and he would rather break his own neck than hear a wall come down on someone else.",
+  "principles": [
+   "nobody under a beam I have not listened to",
+   "the crew goes home whole; I am not the crew",
+   "a warrant is a warrant, but people are not rubble"
+  ],
+  "strengths": [
+   "hears a building settle and knows which beam to pull next",
+   "keeps a crew safe on the worst sites in Orlesby",
+   "quick, decisive, steady in a falling house"
+  ],
+  "weaknesses": [
+   "goes alone into places he would never send his men",
+   "decides first and thinks about it on the way down",
+   "treats every warning about his own safety as a dare"
+  ],
+  "habits": [
+   "shouts \"clear\" before every decision, even what to eat",
+   "lays his ear flat against a wall and listens before anyone touches it",
+   "climbs the tallest thing on any site to look at the roof line before work starts"
+  ],
+  "humor": "loud, rough, about himself and the city's builders",
+  "temperament": "reckless, cheerful and quick; hard on himself, careful only with other people",
+  "social": "his crew are his friends; he drinks with them in the beastkin quarter and eats at his mother's table on Restday",
+  "authority": "respects the clerk of works' warrants and argues every word of them",
+  "strangers": "grins, sizes them up and tells them to stand back from the wall",
+  "kin": "eats at his parents' table every Restday and listens to his father's advice without taking it",
+  "threatened": "grins wider and steps in",
+  "embarrassed": "laughs and finds something to pull down",
+  "fortune": "stands the crew a round, sends his parents a share, and loses the rest somewhere",
+  "public_face": "Holmar Breakwall, the wolf who takes the city's condemned houses apart with his ears and never loses a man.",
+  "private_self": "A man who has been afraid of falling walls since he was seventeen and walks into them alone so no one else ever has to.",
+  "contradiction": "He will not let a single man of his crew under a beam he has not listened to, and he climbs alone into roofs his own rules forbid.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "freedom",
+    "profit"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "shouts 'clear' before every decision"
+  },
+  "temperament_tags": [
+   "reckless",
+   "impulsive"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "loud, quick and itching to be on a roof; never quite still"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to take down the old river wall of Orlesby, stone by stone, when the city condemns it"
+   },
+   "immediate_concern": "the Bracegirdles will not leave No. 4 Cawthorn Yard and his warrant for it runs from the first of next month",
+   "long_term_concern": "losing the warrant over his own climbing and putting six men out of work",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "decides before anyone has finished telling him the problem"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "takes risks with his own neck that he would sack any of his men for taking"
+   },
+   "fear_tags": [
+    "harm_to_children",
+    "failure"
+   ],
+   "value_tags": [
+    "loyalty",
+    "freedom",
+    "courage"
+   ],
+   "possession": "a split oak lintel from the leash-house wall his grandmother's gang pulled down at the Collarbreak, nailed over his door",
+   "food": {
+    "favourite": "pork and onion faggots in gravy from the night stall at the quarter gate, eaten standing",
+    "disliked": "turnip mash, which his grandmother was fed for nine years in the collar-house and never let into her kitchen"
+   },
+   "hobby": "night-climbing the old church towers of Orlesby by their outside stonework, to see the roofs by moonlight",
+   "opinion": "Every house in this city was built by someone in a hurry, and I am the one who finds out where.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "children near a weak wall"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "the watch dragging people out of houses"
+    }
+   ],
+   "boundaries": "nobody under a beam he has not listened to; no one tells his crew what to do but him; no dragging people out of their homes",
+   "life_outside": "the crew and their alehouse, Restday at his parents' table, the night towers, and the salvage yard by the river wall"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "dismantling houses top-down by hand: roofs, floors, walls, in the right order",
+   "judging which timbers carry load by sound and eye",
+   "shoring and propping a failing structure",
+   "running a crew and sorting salvage for sale",
+   "climbing"
+  ],
+  "limits": [
+   "works only under a written warrant from the Office of Works, for the house named on it",
+   "no say over which houses are condemned",
+   "no right to remove anyone from a house; that is the watch",
+   "reads warrants slowly and signs his name"
+  ]
+ },
+ "history": {
+  "biography": "Holmar was born in the beastkin quarter of Orlesby, in a family that took its name at the Collarbreak, when his grandmother's gang pulled down the wall of the leash-house that held them. His father pulled down houses for the city, and Holmar carried his tools from twelve. At seventeen he was on the site when a party wall came down on his father's crew; his father lived with a crushed foot, and Holmar has never let a man under a beam he has not listened to since. He took the crew over at twenty-six and has run it for twelve years, six men and a cart, dismantling condemned houses for the Office of Works by warrant and selling the timber, lead and stone for the city and a share. He has never lost a man. He has also gone alone into more falling roofs than the clerk of works likes, and the next house on his warrant still has a family living in it.",
+  "facts": [
+   {
+    "text": "Has run a six-man dismantling crew for the Orlesby Office of Works for twelve years, taking down condemned houses by written warrant and selling the salvage for the city and a share; he has never lost a man.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "At seventeen he saw a party wall come down on his father's crew; his father lived, with a crushed foot.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "No. 4 Cawthorn Yard was condemned after the spring flood cracked its footings, and his warrant to take it down runs from the first of next month; the Bracegirdles, a carter, his wife, their three children and her old father, refuse to leave, and the clerk of works, Gaskarth, says the watch will put them out that morning.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Last month he climbed alone into the half-fallen roof of a condemned malt-house to free a jammed beam; Gaskarth has written to him that one more solo entry will cost him his warrant.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the wolf of the condemned houses: never lost a man, takes mad chances with his own neck",
+  "resources": "a crew of six, a cart and tools, a salvage share, a rented room in the beastkin quarter",
+  "problems": [
+   "the Bracegirdles and the Cawthorn Yard warrant",
+   "Gaskarth's written warning",
+   "his own climbing"
+  ]
+ },
+ "speech": {
+  "formality": "rough and casual",
+  "vocabulary": "builders' slang and quarter talk",
+  "sentence_len": "short",
+  "tempo": "quick, loud bursts",
+  "directness": "blunt",
+  "politeness": "cheerfully rude",
+  "humor": "earthy",
+  "accent": "Orlesby river-quarter, clipped and growly",
+  "gestures": [
+   "lays his ear to the wall",
+   "jabs the pry-bar at the beam he means",
+   "flicks his tail when he has decided"
+  ],
+  "jargon": [
+   "a party wall",
+   "carrying timber",
+   "shore it",
+   "she is talking",
+   "clear"
+  ],
+  "angry": "shouts once, then goes very quiet and very polite",
+  "frightened": "makes a joke and moves faster",
+  "excited": "talks with his hands and his tail at once",
+  "shifts": {
+   "authority": "polite enough, argues every clause",
+   "friends": "loud, rude, generous",
+   "family": "quieter; lets his father talk",
+   "strangers": "grin, then \"stand back from the wall\""
+  },
+  "samples": [
+   "Clear! Right. The ridge first, then the back slope. Nobody on the ladder till I say. She is talking, hear that? The purlin on the left.",
+   "I will not take that house down with children in it, Gaskarth. And I will not let the watch drag them out either. Give me three days.",
+   "You stay on the ground. I am going up. No, I am not the crew. Clear!",
+   "Mistress Bracegirdle, listen. Put your ear here. Hear that tick? That is your back wall deciding when."
+  ],
+  "style": "blunt"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. His parents live in the beastkin quarter of Orlesby: his father, a retired demolition man lamed by a falling wall, and his mother, who darns for the quarter; he eats with them every Restday. His two sisters are married and live in the quarter. None of them is in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Gaskarth",
+    "relation": "clerk of works of the Orlesby Office of Works",
+    "note": "issues his warrants and has warned him in writing"
+   },
+   {
+    "id": null,
+    "name": "the Bracegirdles",
+    "relation": "the family in No. 4 Cawthorn Yard",
+    "note": "refuse to leave the condemned house"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "he is not looking for anyone just now; if he were, he would say so to her face over a cookshop counter and take the answer",
+   "when_attracted": "tells her straight out, grinning, and asks her up a tower to see the roofs",
+   "expectations": "a woman who will not ask him to stop climbing and will tell him when he is a fool",
+   "openness": "open",
+   "boundaries": "no one tells him to leave the trade",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "shrugs, says \"clear\", and means it"
+  }
+ },
+ "schedule": {
+  "work": "on site from first light until the light fails; salvage sold at the yard at noon on Market",
+  "leisure": "the crew's alehouse; night towers when the moon is up",
+  "rest": "his rented room in the quarter; Restday at his parents'"
+ },
+ "hooks": [
+  "The Bracegirdles refuse to leave No. 4 Cawthorn Yard, condemned after the spring flood cracked its footings; Holmar's warrant to take it down runs from the first of next month, and Gaskarth says the watch will put them out that morning.",
+  "Gaskarth has written to Holmar that one more solo entry into a condemned roof, like his climb into the malt-house last month, will cost him his warrant."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a demolition boss in working clothes on a building site; no collapse injuries shown.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-holmar-breakwall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "a half-dismantled timber-framed house in a narrow Orlesby street, roof stripped to the rafters, a cart of sorted tiles and timber below",
+    "pose": "standing on the ground with one hand on a corner post, ears turned to the building, pry-bar in the other hand",
+    "expression": "listening with a crooked grin",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "clear morning with dust in the air",
+    "constraints": [
+     "tawny wolf ears with black tips through the cap",
+     "black-tipped tail",
+     "nose broken flat",
+     "pry-bar and mallet"
+    ],
+    "negative": [
+     "explosions",
+     "fire",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-holmar-breakwall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "inside a gutted upper floor, bare joists and lath, daylight through missing tiles, two crewmen on the ground floor below",
+    "pose": "crouched on a joist with his ear pressed against a post, one hand raised to stop the crew",
+    "expression": "utter concentration",
+    "framing": "full figure",
+    "lighting": "shafts of dusty daylight",
+    "constraints": [
+     "crew below wearing the same skullcaps",
+     "hand dismantling only"
+    ],
+    "negative": [
+     "collapsing walls",
+     "injuries",
+     "explosives"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Listening to a building before pulling a beam (personality.habits, identity.occupation)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "a night stall at the gate of the beastkin quarter, a brazier, a pan of faggots in gravy, other beastkin workers eating",
+    "pose": "eating standing at the counter, plate in one hand, talking with his mouth full",
+    "expression": "cheerful and loud",
+    "framing": "waist up",
+    "lighting": "brazier glow and lantern",
+    "constraints": [
+     "ordinary city cookstall"
+    ],
+    "negative": [
+     "brawling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Faggots at the quarter gate night stall (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "the outside of an old church tower above the moonlit roofs of Orlesby, carved stone corners and ledges",
+    "pose": "clinging to the corner stonework high up, looking out over the roofs, tail out for balance",
+    "expression": "wild delight, ears forward",
+    "framing": "full figure against the city",
+    "lighting": "moonlight",
+    "constraints": [
+     "real stonework handholds"
+    ],
+    "negative": [
+     "falling",
+     "ropes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Night-climbing the church towers (living.hobby)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "a muddy courtyard before a cracked old house, a woman holding a small child in the doorway, a written warrant in his hand",
+    "pose": "standing at the foot of the step with the warrant held down at his side, ears back",
+    "expression": "troubled, grin gone, ears flattened",
+    "framing": "head and shoulders",
+    "lighting": "overcast afternoon",
+    "constraints": [
+     "same skullcap, jerkin and smock as the primary"
+    ],
+    "negative": [
+     "watchmen",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Bracegirdles refusing to leave No. 4 Cawthorn Yard (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "the crew's salvage yard by the old river wall, stacks of sorted timber, lead and roof tiles, five crewmen of mixed peoples",
+    "pose": "standing on a stack of beams, arm outstretched, giving out the day's jobs",
+    "expression": "commanding and cheerful",
+    "framing": "group, full figures",
+    "lighting": "bright noon",
+    "constraints": [
+     "crew in matching leather skullcaps"
+    ],
+    "negative": [
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Running his six-man crew and the salvage yard (history.facts public, wardrobe.customs)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean dark blue wool doublet with plain pewter buttons, grey breeches, polished boots, no cap, his hair flattened and his tail brushed.",
+    "environment": "the beastkin quarter on Collarbreak Night, a bonfire in the square, families of many kindreds, a broken chain hung on a post",
+    "pose": "standing by the bonfire with a cup raised, one arm round his father's shoulders",
+    "expression": "proud, unusually quiet",
+    "framing": "full figure with his father",
+    "lighting": "bonfire glow",
+    "constraints": [
+     "his father leaning on a stick"
+    ],
+    "negative": [
+     "work tools"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His good doublet for Collarbreak Night (wardrobe.formal)."
+   },
+   {
+    "id": "npc-holmar-breakwall.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A sleeveless jerkin of scarred brown leather over an oatmeal canvas smock with the sleeves cut off at the elbow, a felt-lined leather skullcap with slits for his ears, heavy grey wool breeches tied at the knee, thick leather knee pads, iron-toed boots, a broad belt with a mallet and a short iron pry-bar, and stiff leather gloves tucked into it.",
+    "environment": "a condemned malt-house roof half fallen in, a jammed main beam, broken rafters, a gap down to darkness",
+    "pose": "alone on a rafter, leaning out to lever the jammed beam free with the pry-bar",
+    "expression": "grinning through gritted teeth",
+    "framing": "full figure",
+    "lighting": "grey light through the broken roof",
+    "constraints": [
+     "no one else on the roof"
+    ],
+    "negative": [
+     "falling",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His solo climb into the malt-house roof last month (history.facts local)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00511"
+}

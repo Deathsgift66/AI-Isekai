@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-nimi-larkhallow",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:30:19+00:00",
+ "content_hash": "f681f3d02d63e0dffa350d17a02562dad1ee58bcfcc52b6623bcda2ae7aa4f89",
+ "contracts": {
+  "s46-dungeon-loot-appraiser": "edfcc89ed97ea9f822d0e56384f2e09f1dfc7ea4bdd509418693710d16f4feca"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: v07 life_basis now the guild sittings and suppers she attends (wardrobe.formal), scene consistent with established canon."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  },
+  {
+   "id": "premise",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag 0.13 with npc-brekild-hraldsdottir-of-clan-durnhalt: same role only; no shared device."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s46-dungeon-loot-appraiser": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "dungeon loot appraiser: appraises relics and plate brought up from the registered dungeons for the Tollhithe exchange, telling true temple work from tomb-robbers' copies, and certifies age, make and value; Nimi Larkhallow has appraised relics brought up from the registered dungeons for the Tollhithe exchange for seven years and certifies each with her own seal.",
+   "source_standard_evidence": "Motif 3 'relic appraiser' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

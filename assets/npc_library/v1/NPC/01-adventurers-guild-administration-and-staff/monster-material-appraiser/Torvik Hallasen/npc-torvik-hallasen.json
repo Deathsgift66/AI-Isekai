@@ -1,0 +1,546 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-torvik-hallasen",
+ "status": "complete",
+ "identity": {
+  "full_name": "Torvik Hallasen",
+  "preferred_name": "Torvik",
+  "titles": [],
+  "pronunciation": "TOR-vik HAL-la-sen",
+  "aliases": [
+   "Knockdown Torvik"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 58,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "culture": "north, fjord trading post, now in a guild city",
+  "origin": "the fjord trading post of Skelvik; at the guild counter twenty-two years",
+  "social_class": "middling; salaried guild appraiser, rents a small house, keeps his own tools",
+  "class_band": "middling",
+  "occupation": "monster material appraiser",
+  "roles": [
+   "s01-monster-material-appraiser"
+  ],
+  "engine_role": null,
+  "faction": "Adventurers' Guild",
+  "languages": [
+   "Common",
+   "Fjord northern"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the materials counter and cold-room behind the Adventurers' Guild hall",
+   "availability": "at the counter from the morning bell until the cold-room is shut at dusk; closed on Restdays",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 58,
+  "height_cm": 180,
+  "attractiveness": "plain",
+  "build": "big-framed and heavy, thick in the chest and gut, strong forearms",
+  "body_build": "heavy",
+  "proportions": "huge red hands, a short thick neck, slightly bowed legs",
+  "skin": "fair, wind-reddened across the cheeks and nose, freckled on the forearms",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "faded straw fair, thinning",
+   "length": "short",
+   "texture": "fine and flyaway",
+   "style": "cut short with shears, receding to a high bare crown"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "small and close-set under swollen lids"
+  },
+  "face": {
+   "structure": "broad and fleshy with a heavy brow ridge",
+   "brows": "pale, almost invisible",
+   "nose": "wide, pitted at the tip, broken flat across the bridge",
+   "lips": "thin and pale",
+   "jaw": "heavy, with jowls"
+  },
+  "facial_hair": "a short fair beard clipped close so it will not catch in hides",
+  "species_features": "none",
+  "marks": [
+   "a pale acid burn mottling the left forearm",
+   "the right thumbnail split and grown back ridged"
+  ],
+  "posture": "leans both forearms on the counter and looks at the goods before the seller",
+  "grooming": "scrubs his hands and forearms with lye soap until they are raw; smells of it",
+  "accessories": [
+   "a steel probe and a horn-handled skinning knife in a belt roll",
+   "a leather mask with glass eyepieces",
+   "a brass-weighted measuring cord"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "blue",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A big heavy human man of fifty-eight from the northern fjords, 180 cm, thick in the chest and gut with strong forearms and huge red hands. Fine flyaway faded straw-fair hair cut short and receding to a bare crown, a short fair beard clipped close. Small close-set pale blue eyes under swollen lids and almost invisible brows, a broad fleshy face with a heavy brow ridge, a wide nose broken flat across the bridge, thin pale lips and a jowly jaw. Fair wind-reddened skin, freckled forearms, a mottled acid burn on the left forearm. He wears a heavy oxblood leather apron over a grey wool jerkin and linen shirt, boiled-leather gauntlets, canvas breeches and iron-toed boots, a glass-eyed leather mask pushed up on his forehead."
+ },
+ "wardrobe": {
+  "everyday": "An undyed linen shirt, a grey wool jerkin, canvas breeches and plain boots; smells of lye.",
+  "work": "A heavy oxblood leather apron to the shins over a sleeveless grey wool jerkin and an undyed linen shirt, elbow-length boiled-leather gauntlets, thick canvas breeches and iron-toed boots; a leather mask with glass eyepieces pushed up on his forehead.",
+  "travel": "a sealskin coat from home, a wool cap with ear flaps and the tool roll over one shoulder",
+  "formal": "a dark blue wool coat with pewter buttons, bought for his wedding and let out twice since",
+  "combat": null,
+  "seasonal": "a fleece-lined vest under the apron in winter; the cold-room is never warm",
+  "palette": "oxblood, grey, undyed, dark blue",
+  "materials": "boiled leather, canvas, wool, linen",
+  "quality": "hard-wearing working gear, the gauntlets replaced every two years at the guild's cost",
+  "customs": "fjord men keep a beard; he keeps his as short as the trade allows",
+  "upkeep": "oils the apron and gauntlets himself every week; nothing else gets much care"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "a fair grade that pays the guild's profit and no more to the seller",
+   "the counter rules kept: provenance, condition, weight, in that order",
+   "his name for never having been fooled by a forged trophy"
+  ],
+  "fears": [
+   "missing a cursed or diseased part that poisons a buyer",
+   "being shown up as wrong about a seller in front of the whole counter"
+  ],
+  "goals": {
+   "short": [
+    "catch whoever has been selling glued-together wyvern horns at the river markets",
+    "get the guild to buy a second cold-room before summer"
+   ],
+   "long": [
+    "retire with the guild pension to a fjord-side house with a smokehouse",
+    "write down his grading rules so the next appraiser does not have to learn them by being cheated"
+   ]
+  },
+  "motivation": "He believes every forged trophy that gets past him robs the guild and makes fools of honest hunters, and he takes it personally.",
+  "principles": [
+   "no provenance, no price",
+   "grade the part, not the story",
+   "never handle a core bare-handed"
+  ],
+  "strengths": [
+   "can tell forged, stitched or spoiled material by smell and touch",
+   "knows monster anatomy across thirty species",
+   "cannot be argued up once he has named a grade"
+  ],
+  "weaknesses": [
+   "assumes every seller is lying",
+   "no tact at all",
+   "dismisses young hunters' honest finds as luck or theft"
+  ],
+  "habits": [
+   "names a flaw before he names a price",
+   "sniffs every hide",
+   "wipes the probe on his apron between every lot"
+  ],
+  "humor": "sarcastic and grudging, at the seller's expense",
+  "temperament": "gruff, suspicious and unsentimental; respected at the counter and avoided everywhere else",
+  "social": "eats alone, drinks one ale at a fjord men's tavern, speaks to his daughter twice a year",
+  "authority": "does what the guild master asks if it is in writing and argues if it touches his grades",
+  "strangers": "looks at what they carry and ignores their faces",
+  "kin": "awkward; writes to his daughter at midwinter and does not know what to say",
+  "threatened": "puts the skinning knife on the counter, handle toward himself, and keeps talking",
+  "embarrassed": "goes stiff and silent and finds a hide to scrape",
+  "fortune": "puts it straight into his retirement purse",
+  "public_face": "A sour, lye-smelling appraiser who knocks down every price, insults every trophy and has never yet been fooled.",
+  "private_self": "A lonely man who lost his marriage to the cold-room hours, who is proud of his skill to the point of vanity, and who has no one to tell when he catches a forger.",
+  "contradiction": "He tells everyone he does not care what the town thinks of him, yet he cuts every market notice that quotes his grades and pins them in a row above his bed.",
+  "engine": {
+   "values": [
+    "profit",
+    "order",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "names a flaw before a price"
+  },
+  "temperament_tags": [
+   "gruff"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "a standing irritation with sellers, the cold and the city"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "never to be fooled once in his working life, and a fjord-side house at the end of it"
+   },
+   "immediate_concern": "glued and stitched wyvern horns have been appearing at the river markets and he wants to know who is making them",
+   "long_term_concern": "his pension depends on a guild council vote to fund retired staff, and he has not one friend on the council",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells a hunter their prize is worthless while they are still telling him how they took it"
+   },
+   "significant_flaw": {
+    "tag": "judgmental",
+    "text": "has turned away honest young hunters as thieves and refused to reconsider"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "poverty"
+   ],
+   "value_tags": [
+    "fairness",
+    "craftsmanship",
+    "honesty"
+   ],
+   "possession": "his father's steel probe from the Skelvik whaling station, the handle wrapped in tarred whale-line where the horn split",
+   "food": {
+    "favourite": "smoked herring with rye bread and sour cream, as it is eaten at home",
+    "disliked": "anything with a sweet sauce on meat"
+   },
+   "hobby": "smoking fish in a barrel smoker in his yard and arguing with no one about the wood",
+   "opinion": "Half the monster trade in this city is glue, dye and stories, and the markets let it go because it sells.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a seller who swears a stitched hide is whole"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "anyone saying appraising is just looking at things"
+    }
+   ],
+   "boundaries": "no one behind the counter or in the cold-room without gauntlets; he does not haggle after naming a grade",
+   "life_outside": "his yard smoker, one ale at the fjord men's tavern, and a midwinter letter to his daughter"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "grading hides, horns, teeth, scales and cores",
+   "detecting forged, stitched or dyed trophies",
+   "monster anatomy and spoilage",
+   "safe handling of venom and tainted parts"
+  ],
+  "limits": [
+   "cannot identify magical properties beyond the obvious; sends cores to the guild mage",
+   "no fighter",
+   "his grading notes are illegible to anyone but himself"
+  ]
+ },
+ "history": {
+  "biography": "Torvik grew up flensing whales at the Skelvik station, where his father taught him to judge blubber, bone and baleen by smell before price. He worked the station until thirty-six, came south with a trading crew and took a job at the guild's materials counter because it paid in coin, and he has stood at it for twenty-two years. He has seen every trick: dyed wolf hides sold as winter-wolf, cow horn ground and set into wyvern bases, glass beads passed off as minor cores. His knockdowns are famous and his grades stand in every market in the region. His wife left him eleven years ago, tired of a husband who came home smelling of lye and rot and said less each year; their daughter married a cooper in the next town.",
+  "facts": [
+   {
+    "text": "Has graded monster material at the guild counter for twenty-two years; his grades are accepted at every market in the region.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Is quietly tracking a run of glued and stitched wyvern horns sold at the river markets.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Suspects the forged horns come from Jaska Vellan, a young hunter he turned away as a thief three years ago who later proved honest, and has told no one.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "His guild pension depends on a council vote to fund retired staff, due next spring.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the hardest grader in the region and the least pleasant; hunters curse him and trust his marks",
+  "resources": "a guild salary, a pension coming, his own tools, a rented house with a yard",
+  "problems": [
+   "forged wyvern horns in the markets",
+   "a pension that hangs on a council vote",
+   "a cold-room too small for the summer rush"
+  ]
+ },
+ "speech": {
+  "formality": "plain, no titles",
+  "vocabulary": "anatomy and grading terms, short words",
+  "sentence_len": "short",
+  "tempo": "slow and flat",
+  "directness": "blunt",
+  "politeness": "none to speak of",
+  "humor": "sarcastic, at the seller",
+  "accent": "thick fjord northern, flat vowels",
+  "gestures": [
+   "taps flaws with the probe",
+   "holds a horn up to the light and sniffs it"
+  ],
+  "jargon": [
+   "grade",
+   "provenance",
+   "stitched",
+   "spoiled",
+   "core-sign"
+  ],
+  "angry": "names every flaw in the lot, slowly, one by one",
+  "frightened": "goes quiet and puts on the mask",
+  "excited": "says 'huh' and looks again",
+  "shifts": {
+   "authority": "terse, wants it written",
+   "friends": "has few; grunts",
+   "family": "awkward and brief",
+   "strangers": "looks at their goods, not at them"
+  },
+  "samples": [
+   "Seam here. Glue here. Horn's cow. Two silver for the leather, and that's me being kind.",
+   "Where'd you take it? No, where. Which ford. Then why's the mud on it red?",
+   "Grade four. It'll be in the market notice by Thornday, and every buyer in the district reads that."
+  ],
+  "style": "blunt"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced eleven years from Signe Oddsdotter, who went back north. Their daughter Gyrid is married to a cooper in the next town. His parents are dead; a brother still works the Skelvik station.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Gyrid Torviksdotter",
+    "relation": "daughter",
+    "note": "married to a cooper in the next town; they write at midwinter"
+   },
+   {
+    "id": null,
+    "name": "Signe Oddsdotter",
+    "relation": "former wife",
+    "note": "went back north; no contact"
+   },
+   {
+    "id": null,
+    "name": "the guild mage",
+    "relation": "colleague",
+    "note": "takes the cores he cannot judge"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not know how to start; might offer smoked fish",
+   "when_attracted": "would grade her goods kindly and not realise why",
+   "expectations": "someone who does not mind the smell or the silence",
+   "openness": "closed",
+   "boundaries": "nothing with anyone who sells at his counter",
+   "jealousy": "moderate",
+   "marriage_interest": "uninterested",
+   "rejection": "grunts, and is short with everyone for a week"
+  }
+ },
+ "schedule": {
+  "work": "the materials counter from the morning bell; the cold-room inventory at dusk",
+  "leisure": "his yard smoker on Restdays; one ale at the fjord men's tavern most evenings",
+  "rest": "a small rented house with a yard in the tanners' quarter"
+ },
+ "hooks": [
+  "Glued and stitched wyvern horns are turning up at the river markets, and Torvik wants the forger found.",
+  "Torvik suspects the horn forger is a young hunter he once wrongly turned away as a thief, and has said nothing."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: working leathers and trade scenes; monster parts shown as goods, no gore, nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-torvik-hallasen.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A heavy oxblood leather apron to the shins over a sleeveless grey wool jerkin and an undyed linen shirt, elbow-length boiled-leather gauntlets, thick canvas breeches and iron-toed boots; a leather mask with glass eyepieces pushed up on his forehead.",
+    "environment": "the guild materials counter: racks of graded hides, a crate of horns, a scale, a slate of grades, the cold-room door behind",
+    "pose": "leaning both forearms on the counter over a large curled horn, looking at it not at the viewer",
+    "expression": "sour and suspicious",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "cool daylight from a high window",
+    "constraints": [
+     "glass-eyed mask pushed up",
+     "acid burn on left forearm",
+     "close-clipped fair beard"
+    ],
+    "negative": [
+     "blood splatter",
+     "smiling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-torvik-hallasen.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A heavy oxblood leather apron to the shins over a sleeveless grey wool jerkin and an undyed linen shirt, elbow-length boiled-leather gauntlets, thick canvas breeches and iron-toed boots; a leather mask with glass eyepieces pushed up on his forehead.",
+    "environment": "the counter with a wyvern horn under a lens stand",
+    "pose": "probing a seam at the base of the horn with the steel probe, mask down over his eyes",
+    "expression": "intent, mouth tight",
+    "framing": "waist up",
+    "lighting": "bright lamp on the lens stand",
+    "constraints": [
+     "steel probe",
+     "gauntlets"
+    ],
+    "negative": [
+     "gore"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His grading work and the forged horns (identity.occupation, history.facts local)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "An undyed linen shirt, a grey wool jerkin, canvas breeches and plain boots.",
+    "environment": "a fjord men's tavern with low beams, a ship's wheel on the wall, a few quiet drinkers",
+    "pose": "sitting alone at the end of the bench with one ale and a plate of herring",
+    "expression": "flat, tired and alone with it",
+    "framing": "half figure",
+    "lighting": "warm tavern lamplight",
+    "constraints": [
+     "one ale",
+     "unnamed drinkers"
+    ],
+    "negative": [
+     "carousing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty at the tavern he leaves the apron and gauntlets at the counter (wardrobe.everyday).",
+    "life_basis": "His evening ale at the fjord men's tavern (schedule.leisure)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "An undyed linen shirt with the sleeves rolled, a grey wool jerkin, canvas breeches and plain boots.",
+    "environment": "a small yard with a barrel smoker venting smoke, split herring on racks, a woodpile",
+    "pose": "lifting the smoker lid and squinting into the smoke",
+    "expression": "the closest he comes to contentment",
+    "framing": "full figure",
+    "lighting": "afternoon sun through smoke",
+    "constraints": [
+     "barrel smoker",
+     "herring racks"
+    ],
+    "negative": [
+     "campfire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in his yard on a Restday.",
+    "life_basis": "His hobby of smoking fish (living.hobby)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A heavy oxblood leather apron to the shins over a sleeveless grey wool jerkin and an undyed linen shirt, elbow-length boiled-leather gauntlets, thick canvas breeches and iron-toed boots; a leather mask with glass eyepieces pushed up on his forehead.",
+    "environment": "the cold-room, an old grading ledger open on a barrel lid under a lamp",
+    "pose": "running a thick finger down an old entry marked with a heavy cross",
+    "expression": "the first crack of doubt about himself",
+    "framing": "head and shoulders",
+    "lighting": "single lamp in a cold dark room",
+    "constraints": [
+     "old ledger, unreadable script"
+    ],
+    "negative": [
+     "readable text"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His private suspicion about the hunter he wrongly turned away (history.facts private, living.significant_flaw)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A heavy oxblood leather apron to the shins over a sleeveless grey wool jerkin and an undyed linen shirt, elbow-length boiled-leather gauntlets, thick canvas breeches and iron-toed boots; a leather mask with glass eyepieces pushed up on his forehead.",
+    "environment": "the counter on a busy morning, a queue of mixed adventurers with sacks and bundles",
+    "pose": "naming a grade with one finger raised while a young hunter argues",
+    "expression": "immovable and bored by the argument",
+    "framing": "full figure at the counter",
+    "lighting": "morning light",
+    "constraints": [
+     "unnamed hunters",
+     "slate of grades"
+    ],
+    "negative": [
+     "fistfight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His counter rule of no haggling after a grade (living.boundaries)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sealskin coat, a wool cap with ear flaps, canvas breeches and boots, the leather tool roll over one shoulder.",
+    "environment": "the river market in drizzle, stalls selling trophies and bones",
+    "pose": "standing at a trophy stall picking up a horn and turning it over",
+    "expression": "suspicious, one eye narrowed",
+    "framing": "full figure",
+    "lighting": "grey drizzle",
+    "constraints": [
+     "same face and beard"
+    ],
+    "negative": [
+     "guild counter"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his sealskin coat to walk the river markets in bad weather (wardrobe.travel)."
+   },
+   {
+    "id": "npc-torvik-hallasen.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "An undyed linen shirt, a grey wool jerkin, canvas breeches and plain boots.",
+    "environment": "his narrow bedroom in the rented house, a row of cut-out market notices pinned above the bed",
+    "pose": "pinning a fresh notice at the end of the row with a tack, standing back to look at it",
+    "expression": "gruff, unadmitted pride",
+    "framing": "waist up",
+    "lighting": "low evening light through a small window",
+    "constraints": [
+     "pinned market notices, unreadable print"
+    ],
+    "negative": [
+     "readable text"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in the evening without the apron (wardrobe.everyday).",
+    "life_basis": "His contradiction: he claims not to care about the town yet keeps every notice quoting his grades (personality.contradiction)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00109"
+}

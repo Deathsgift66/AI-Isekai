@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-pribek-hrubar",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:58:08+00:00",
+ "content_hash": "28db391e2a54e9896c41fa4c70a90cb7db40346da9cd521fd0c644f5ab3ef0de",
+ "contracts": {
+  "s26-roofer": "5e4c3b998dd39711a406385246e780b49742faade4f7601d1a917e608147872d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-5: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; new side and place names checked with namecheck against all 300 (clear); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: slate-judging habit now pouring water over each slate to watch the run (habits[2], sample 1, v03), distinct from Hanazuke Ronji's sighting habit. Open attractive adult reviewed as a credible romance candidate."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s26-roofer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master roofer in Velkostrov for six years with a crew of four, laying slate and fired tile; roofing since fifteen (facts[0]).",
+   "source_standard_evidence": "Motif 'practical tile roofer'; counts toward src_men; actual materials, guild rule and crew, no hazardous instructions.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

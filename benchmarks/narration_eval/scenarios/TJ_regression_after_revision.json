@@ -1,0 +1,57 @@
+{
+  "id": "TJ",
+  "audit": 11,
+  "title": "Regression after revision",
+  "summary": "Re-run A-I after a change; check that fixing one category did not damage another.",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "protocol",
+      "inputs": [],
+      "note": "run all tests before and after with the same seeds; compare reports with analysis --compare; then blind-rate a sample of changed turns"
+    }
+  ],
+  "evaluation_questions": [
+    "Which metrics moved, in which direction?",
+    "Did voice separability fall when cliche density fell (lifeless dialogue)?",
+    "Do blind ratings agree with the metrics?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "mode": "meta",
+  "depends_on": [
+    "TA",
+    "TB",
+    "TC",
+    "TD",
+    "TE",
+    "TF",
+    "TG",
+    "TH",
+    "TI"
+  ],
+  "offline_drivable": false,
+  "state_checks": [],
+  "blocked": "before/after protocol over two operator campaigns"
+}

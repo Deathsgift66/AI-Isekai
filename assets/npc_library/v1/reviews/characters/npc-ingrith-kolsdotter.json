@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ingrith-kolsdotter",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:10:43+00:00",
+ "content_hash": "c251d72b74eb67484a45dedbd6e280cd9de2f44517f3a40f02b9f62850cdfad4",
+ "contracts": {
+  "s31-counterfeit-currency-maker": "e29b0a20c519f4d9b15b71be1bffca359639ce1b6ceceb9459ead6186d13f424"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag Ilao/Ingrith adjudicated: a deliberately shared event (her heavy false silver, the quay changers weighing it); the premises are complementary (striker vs changer) and the facts agree; no rewrite."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-counterfeit-currency-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twenty years a striker at the Hjalmvik mint (facts[0]); four years striking false silver for Bysshe's gang (facts[4]).",
+   "source_standard_evidence": "Motif 'former mint worker'; tendencies and stakes, no scripted reaction to the player; one secret fact.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s35-school-bully",
+   "source_digest": "be405312eabf68468e818c157996aead6980a5b23abacd8dcdbbbddd0158b3c7",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g7",
+   "reviewed_at": "2026-11-25T15:07:26+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      10,
+      17
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s35-school-bully: 6 people, requires none; standard: \"Age-appropriate nonsexual school conflict; actual conduct and consequences; no species stereotype or automatic cruelty.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 35: every profile a minor \u2014 actual < 18 and below species adulthood, apparent < 18, life_stage child/adolescent. Draft mandatory: age between 0/17; apparent_age between 10/17; life_stage in child/adolescent; rating eq PG (row cohort 10\u201317 minors made hard, minor age policy). Quotas: none.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; beastkin; dwarf; halfling; orc) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Minor civilian role: needs an actual named guardian and reciprocal family/guardian links (section 33 overlays reused, no duplicates); vocational motifs are supervised learning only; people unit.",
+    "naming_visuals_and_safety": "PG only for profile and all eight image slots; no orientation field, romance, attractiveness classification or adult variants (NPC-11); ordinary modest clothing; original names per species conventions.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no species stereotype or automatic cruelty) are character-review checks, not predicates."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5100d81da5844cb1dc600013d18d9ab495347ac8b992502f446b495497d4bd30",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

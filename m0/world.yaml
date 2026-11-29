@@ -1,0 +1,47 @@
+# Hand-written M0 world (ticket 0.1). Edit freely; nothing here is canon for later milestones.
+title: The Lantern and the Seal
+tone: low fantasy, grounded, quietly hopeful; violence has weight; no grimdark
+pc:
+  name: Ren
+  pronoun: they
+  background: Woke three days ago in a hayloft outside Thornwick with no memory of arriving and a stranger's language already in their mouth.
+  carrying: [twenty copper, a borrowed coat, a folding knife]
+  left_behind: a younger sister, Aya, in a world with trains
+start:
+  location: The Lantern Inn, Thornwick
+  time: Moonday, 1 Thaw 412, morning (08:00)
+  weather: overcast, cold for spring, the smell of wet straw
+locations:
+  - name: The Lantern Inn
+    notes: Low beams, a hearth that smokes when the wind is east. Tobin runs it; rooms are four copper.
+  - name: Mara's Forge
+    notes: Soot on every beam; the quench barrel smells of iron. Mara works alone since her apprentice left.
+  - name: The Chapel of the Ninth Bell
+    notes: The bell has been silent for a month. Brother Ostin says it is cracked; it is not.
+npcs:
+  - name: Mara Vell
+    pronoun: she
+    role: smith
+    voice: short sentences, counts things, never says thank you, says "fair" instead
+    wants: her stolen guild seal back before the guild assessor arrives in nine days
+    knows: saw a figure in a priest's cloak leave the forge the night the seal went missing
+    secret: she pawned the seal once before, two years ago; if that comes out she loses her guild standing
+  - name: Tobin
+    pronoun: he
+    role: innkeeper
+    voice: warm, gossipy, ends sentences with questions
+    wants: a quiet season and his debts to the chapel forgiven
+    knows: Brother Ostin has been buying lamp oil in quantities a chapel does not need
+  - name: Brother Ostin
+    pronoun: he
+    role: chapel keeper
+    voice: precise, soft, quotes scripture slightly wrong
+    wants: to keep the bell silent until the Ninth Night
+    secret: took the seal to forge a guild writ that would let him sell the chapel's land
+threads:
+  - The missing seal (Mara; nine days)
+  - The silent bell (Ostin; Ninth Night)
+  - Home (Ren; is there a way back, and does Ren want it)
+rules:
+  - Magic is rare, costly and mostly rumor.
+  - Nobody in Thornwick has heard of other worlds; saying so openly gets you watched.

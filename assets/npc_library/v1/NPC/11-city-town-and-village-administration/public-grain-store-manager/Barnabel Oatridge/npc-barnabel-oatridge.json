@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-barnabel-oatridge",
+ "status": "complete",
+ "identity": {
+  "full_name": "Barnabel Oatridge",
+  "preferred_name": "Barnabel",
+  "titles": [
+   "Keeper of the Fallowden Granary"
+  ],
+  "pronunciation": "BAR-na-bel OAT-ridge",
+  "aliases": [
+   "Barn",
+   "Old Mildew"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 58,
+  "life_stage": "middle_aged",
+  "species": "halfling",
+  "culture": "halfling river-vale family, keeper of a market town's public granary",
+  "origin": "the Oatridge burrow in the river vale below Fallowden",
+  "social_class": "salaried keeper of a public store; lives in the keeper's lodge",
+  "class_band": "working",
+  "occupation": "keeper of the public granary and famine reserve of the market town of Fallowden",
+  "roles": [
+   "s11-public-grain-store-manager"
+  ],
+  "engine_role": "steward",
+  "faction": "the Council of Fallowden (salaried keeper)",
+  "languages": [
+   "Common",
+   "Shallows halfling"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the Fallowden public granary on Wharf Lane, and the keeper's lodge beside it",
+   "availability": "in the granary from the dawn bell to dusk; at the weighbridge on Market day; never far from the north bay this season",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 50,
+  "height_cm": 106,
+  "build": "short, round-shouldered and plump, with strong arms from shifting sacks",
+  "body_build": "plump",
+  "proportions": "broad hands and broad bare feet, short neck",
+  "skin": "fair and floury, flushed at the cheeks",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "grey-brown",
+   "length": "short",
+   "texture": "tight curls, thinning on top",
+   "style": "a fringe of curls around a bald crown, mostly under the felt cap"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "small, deep-set and anxious, with heavy pouches beneath"
+  },
+  "face": {
+   "structure": "round and jowly, a deep frown line between the brows",
+   "brows": "bushy grey-brown brows, drawn together",
+   "nose": "short and snub, red at the tip",
+   "lips": "full, turned down at the corners",
+   "jaw": "soft and round, a double chin"
+  },
+  "facial_hair": "clean-shaven, usually with a day's grey stubble",
+  "species_features": "halfling: small and sturdy, broad bare feet tough as boot leather, curly hair on the tops of the feet",
+  "marks": [
+   "an old white rat-bite scar on the heel of the left thumb",
+   "chaff always caught in his eyebrows"
+  ],
+  "posture": "stands slightly hunched with his hands in his smock pockets, sifting something",
+  "grooming": "tidy enough, but grain dust in every crease",
+  "accessories": [
+   "a wooden tally-board on a cord",
+   "a pocketful of loose grain",
+   "a heavy iron granary key on a leather thong"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A short, plump, round-shouldered halfling man of about fifty, 106 cm, with strong arms, broad hands and broad bare feet with curly hair on top. Tight grey-brown curls thinning to a bald crown, mostly under a soft felt cap. Small deep-set anxious brown eyes with heavy pouches beneath, under bushy brows drawn into a frown. A round jowly face, a short snub nose red at the tip, full lips turned down, a soft double chin and a day's grey stubble. Fair floury skin, chaff in his eyebrows, an old white rat-bite scar on the heel of his left thumb. He wears a long chaff-dusted brown canvas smock over a dun waistcoat with a tally-board on a cord.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+  "work": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+  "travel": "a brown wool cloak with a hood over the smock, and a satchel of sample bags",
+  "formal": "a dark green wool coat with horn buttons and a clean white neckcloth, kept in a cedar chest against moth and worn for council sittings",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin over the smock in winter; the felt cap all year",
+  "palette": "brown, dun, chaff",
+  "materials": "canvas, wool, corduroy, felt",
+  "quality": "sturdy and mended, never quite clean",
+  "customs": "barefoot as halflings go, even on the cold granary floors",
+  "upkeep": "shakes out the smock every evening on the lodge step and darns it himself"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": 0,
+   "pride": -1,
+   "sociability": -1
+  },
+  "values": [
+   "a full reserve against the bad year that is always coming, so the town stays safe",
+   "an honest count of every sack, to the handful",
+   "the vale folk who would starve first if the reserve were empty"
+  ],
+  "fears": [
+   "opening the granary doors in a famine winter and finding the bins short",
+   "that he will be right again, and too late"
+  ],
+  "goals": {
+   "short": [
+    "turn and dry the hundred and twenty damp sacks of the lower floor within the month",
+    "refuse his seal to the sale of three hundred sacks of the famine reserve"
+   ],
+   "long": [
+    "a new raised floor and rat-proof bins for the granary",
+    "hand on the reserve full, to a keeper who worries as much as he does"
+   ]
+  },
+  "motivation": "He has seen one bad harvest feed a town only because somebody expected it, and he means to go on expecting it.",
+  "principles": [
+   "the reserve is not money; it is next winter",
+   "count it twice and trust it once",
+   "a fair ration for every mouth, the council's included"
+  ],
+  "strengths": [
+   "knows the state of every bin and sack by smell and touch",
+   "scrupulously honest with weights and rations",
+   "cannot be talked out of a sound worry"
+  ],
+  "weaknesses": [
+   "predicts disaster so often that people stop listening",
+   "avoids arguments until they are lost",
+   "sees rot and rats before he sees anything else"
+  ],
+  "habits": [
+   "pinches grain from his pocket while worrying",
+   "sniffs every sack he passes",
+   "writes the day's weather on the granary door frame in chalk"
+  ],
+  "humor": "gloomy and self-aware; his jokes all end in famine",
+  "temperament": "pessimistic, careful and steady; a worrier who never neglects anything",
+  "social": "known by everyone, invited by few; the farmers trust his weights and avoid his forecasts",
+  "authority": "deferential to the council in manner, immovable on the reserve",
+  "strangers": "polite and wary; asks what the harvest was like where they came from",
+  "kin": "writes to his mother in the vale burrow at every new moon; on civil terms with his former wife",
+  "threatened": "shrinks into the smock and refuses to move, which works better than he expects",
+  "embarrassed": "pulls the felt cap down over his eyes",
+  "fortune": "would spend it on rat-proof bins and a raised floor and still lie awake",
+  "public_face": "Fallowden's gloomy granary keeper, who expects every harvest to fail and is right more often than anyone likes.",
+  "private_self": "A frightened, conscientious man who hates being right and would give a great deal to be proved wrong just once in a bad year.",
+  "contradiction": "He tells everyone the worst always comes, yet he alone spends every waking hour acting as though it can be stopped.",
+  "engine": {
+   "values": [
+    "safety",
+    "order",
+    "mercy"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "pinches grain from his pocket while worrying"
+  },
+  "temperament_tags": [
+   "pessimistic",
+   "quiet"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "quietly anxious, a cloud over a steady hand"
+   },
+   "ambition": {
+    "tag": "security",
+    "text": "a granary with rat-proof bins and a raised floor, and a full reserve he can hand on"
+   },
+   "immediate_concern": "rats in the north bay, a hundred and twenty damp sacks on the lower floor, and the council's sale of three hundred sacks of the reserve before Harvest Home",
+   "long_term_concern": "the bad year that will come when the reserve is short",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "greets every bit of good news with the reason it will not last"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "lets a fight grow until it is almost too late, then digs in all at once"
+   },
+   "fear_tags": [
+    "poverty",
+    "failure"
+   ],
+   "value_tags": [
+    "safety",
+    "honesty",
+    "community"
+   ],
+   "possession": "the heavy iron granary key on its leather thong, which he sleeps with",
+   "food": {
+    "favourite": "barley bread toasted on the granary stove with a smear of dripping",
+    "disliked": "new-harvest bread, which he cannot eat without counting what is left in the bins"
+   },
+   "hobby": "playing patience at night in the lodge with a worn pack of cards, and losing",
+   "opinion": "A town that sells its seed corn to build a bridge will walk across the bridge to beg.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "spilled grain swept into the gutter"
+    },
+    {
+     "tag": "being_ignored",
+     "text": "a warning brushed aside at the council table"
+    }
+   ],
+   "boundaries": "nobody draws from the famine reserve without his seal; nobody brings a cat into the granary without asking him first",
+   "life_outside": "patience at night, letters to his mother in the vale, and the Restday walk along the field edges looking at the crops"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "keeping a granary: turning, drying, sieving and storing grain",
+   "weighing, tallying and rationing to the handful",
+   "judging grain quality and spoilage by smell and touch",
+   "reading weather and harvest signs"
+  ],
+  "limits": [
+   "no authority to buy or sell grain without the council",
+   "cannot keep the rats down without a ratcatcher",
+   "no head for arguing in public"
+  ]
+ },
+ "history": {
+  "biography": "Barnabel was born fifty-eight years ago in the Oatridge burrow in the river vale below Fallowden and worked as a tally-man at the vale mill before the Fallowden council made him keeper of the public granary twenty-one years ago. The granary on Wharf Lane holds the town's market store and its famine reserve of nine hundred sacks of wheat and barley. Eleven years ago, when the harvest came in wet, he refused to release the reserve in the autumn; the blight came that winter, and at the Midwinter Feast he opened the reserve doors to a queue that ran down Wharf Lane, and Fallowden ate until spring. He married at twenty-nine; his wife Merrily said after twenty years that living with a man who expected the worst every morning was like living under a cloud, and went back to the vale nine years ago. This year the spring flood seeped into the lower floor and a hundred and twenty sacks must be turned and dried within the month, rats have nested in the north bay, and the ratcatcher quit over his pay. The council has voted to sell three hundred sacks of the reserve to a grain factor before Harvest Home to pay for a stone bridge, and the sale needs the keeper's seal.",
+  "facts": [
+   {
+    "text": "Keeper of the Fallowden public granary and its famine reserve of nine hundred sacks for twenty-one years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Eleven years ago he refused to release the reserve after a wet harvest; the blight came that winter, and he opened the reserve at the Midwinter Feast and fed Fallowden until spring.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The council has voted to sell three hundred sacks of the famine reserve to a grain factor before Harvest Home to pay for a stone bridge; the granary charter requires the keeper's seal for any release from the reserve, and Barnabel has refused to give it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The spring flood seeped into the granary's lower floor; a hundred and twenty sacks must be turned and dried within the month.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Rats have nested in the north bay, and the ratcatcher quit over his pay.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a gloomy prophet who is usually right; honest weights and a full reserve",
+  "resources": "a keeper's wage, the keeper's lodge, the granary key and seal, and the memory of the blight winter",
+  "problems": [
+   "the sale of the reserve",
+   "rats in the north bay",
+   "damp sacks on the lower floor"
+  ]
+ },
+ "speech": {
+  "formality": "polite and plain",
+  "vocabulary": "grain, weight, weather and spoilage words",
+  "sentence_len": "medium",
+  "tempo": "slow and heavy",
+  "directness": "hedged, then suddenly firm",
+  "politeness": "courteous and apologetic",
+  "humor": "self-deprecating",
+  "accent": "soft vale halfling Common, rounding the vowels",
+  "gestures": [
+   "rolls grains between finger and thumb while he talks",
+   "taps the tally-board with a stub of chalk"
+  ],
+  "jargon": [
+   "bin",
+   "reserve",
+   "turning",
+   "sweating",
+   "weevil",
+   "ration"
+  ],
+  "angry": "goes quiet and says no, very slowly",
+  "frightened": "empties his pocket of grain grain by grain",
+  "excited": "rarely; becomes suspicious of the cause",
+  "shifts": {
+   "authority": "apologetic and immovable",
+   "friends": "gloomy and fond",
+   "family": "tender in letters, awkward in person",
+   "strangers": "polite and wary"
+  },
+  "samples": [
+   "Good harvest? Yes. Very good. That's what they said the year before the blight, and I've the chalk on the door frame to prove it.",
+   "I'm sorry, Councillor. Three hundred sacks. Without my seal they stay where they are, and my seal stays in my pocket.",
+   "Smell that? Sweating. Another week and it's mould. Fetch the shovels, all of them."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced nine years from Merrily, who left after twenty years of marriage, returned to her birth household in the vale and took back its name; they are civil and exchange a gift at the Midwinter Feast. No children. His widowed mother still keeps the Oatridge burrow in the vale with his elder brother's family. He lives alone in the keeper's lodge.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Merrily",
+    "relation": "former wife",
+    "note": "went back to the vale nine years ago; they are civil"
+   },
+   {
+    "id": null,
+    "name": "the Fallowden council",
+    "relation": "employer",
+    "note": "has voted to sell three hundred sacks of the reserve"
+   },
+   {
+    "id": null,
+    "name": "a grain factor from downriver",
+    "relation": "buyer",
+    "note": "expects the sacks before Harvest Home"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "courted Merrily for four years with weekly visits and very little said",
+   "when_attracted": "brings small useful gifts, a sack of good flour or a mended basket, and says nothing",
+   "expectations": "someone patient with his worrying who still wants to plan for next winter with him",
+   "openness": "guarded",
+   "boundaries": "not looking; still believes he made Merrily unhappy and will not risk it again soon",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "agrees at once that it was probably for the best"
+  }
+ },
+ "schedule": {
+  "work": "the granary from the dawn bell to dusk; the weighbridge on Market day; turning the damp sacks this month until the light goes",
+  "leisure": "patience in the lodge at night; the Restday walk along the field edges",
+  "rest": "the keeper's lodge beside the granary, with the key on its thong"
+ },
+ "hooks": [
+  "The council has voted to sell three hundred sacks of the famine reserve before Harvest Home to pay for a stone bridge, and Barnabel has refused the keeper's seal the granary charter requires.",
+  "Rats have nested in the north bay, the ratcatcher has quit over his pay, and a hundred and twenty damp sacks must be turned and dried within the month."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a granary keeper in a work smock; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-barnabel-oatridge.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "inside the Fallowden granary: tall timber bins, stacked sacks of grain, a shaft of dusty light from a high door, chalk tallies on the beams",
+    "pose": "standing among the sacks with one hand in his smock pocket, the other holding the tally-board",
+    "expression": "anxious frown, lips pressed",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "dusty shaft of daylight from a high loading door",
+    "constraints": [
+     "felt cap",
+     "bare halfling feet",
+     "tally-board on a cord"
+    ],
+    "negative": [
+     "armour",
+     "feast",
+     "gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-barnabel-oatridge.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the granary's lower floor, sacks opened and grain spread thin on the boards, wooden shovels, a damp tide-mark on the wall",
+    "pose": "kneeling to turn spread grain with a wooden shovel, sniffing a handful",
+    "expression": "grim, sniffing attention",
+    "framing": "full figure",
+    "lighting": "grey light from open shutters",
+    "constraints": [
+     "damp tide-mark on the wall",
+     "wooden shovel"
+    ],
+    "negative": [
+     "flood water present",
+     "machinery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Turning and drying the damp sacks of the lower floor (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the granary door frame at dawn, years of chalked weather notes on the wood",
+    "pose": "writing the day's weather on the frame with a stub of chalk, a few grains in his other palm",
+    "expression": "gloomy concentration",
+    "framing": "waist up",
+    "lighting": "pale dawn",
+    "constraints": [
+     "chalk notes on the door frame"
+    ],
+    "negative": [
+     "rain inside"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of chalking the weather on the door frame each morning (personality.habits)."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the keeper's lodge at night, a small table by the stove, a game of patience laid out in rows",
+    "pose": "hunched over the cards with his chin on his fist, one card held up",
+    "expression": "resigned, expecting to lose",
+    "framing": "head and shoulders",
+    "lighting": "a single candle and the stove glow",
+    "constraints": [
+     "worn playing cards in patience rows"
+    ],
+    "negative": [
+     "gambling partners",
+     "coins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of playing patience at night (living.hobby)."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the north bay of the granary at dusk, gnawed sacks and a spill of grain on the floor",
+    "pose": "crouched by a chewed sack, holding the torn edge, the iron key on its thong swinging",
+    "expression": "dread and helpless anger",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "dim dusk light and a lantern",
+    "constraints": [
+     "gnawed sack",
+     "spilled grain"
+    ],
+    "negative": [
+     "rats in close detail",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rats in the north bay (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the Fallowden weighbridge on Market day, farmers' carts and sacks queuing, a big beam scale",
+    "pose": "reading the beam scale and calling the weight to a farmer",
+    "expression": "scrupulous and polite",
+    "framing": "full figure with carts behind",
+    "lighting": "bright market morning",
+    "constraints": [
+     "ordinary farmers, no named people",
+     "beam scale"
+    ],
+    "negative": [
+     "coins piled",
+     "nobles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The weighbridge on Market day (schedule.work, personality.social)."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark green wool coat with horn buttons over a clean dun waistcoat, a white neckcloth, brown knee-breeches, the felt cap in his hands, and bare broad halfling feet.",
+    "environment": "the Fallowden council chamber, councillors at a long table, a sale paper and a wax seal laid out in front of him",
+    "pose": "standing before the table with the felt cap clutched to his chest, not reaching for the seal",
+    "expression": "frightened and immovable",
+    "framing": "full figure",
+    "lighting": "window light in a timbered hall",
+    "constraints": [
+     "unsigned sale paper",
+     "wax seal untouched"
+    ],
+    "negative": [
+     "weapons",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His refusal of the keeper's seal for the sale of the reserve (history.facts local).",
+    "wardrobe_change_reason": "He wears his green council coat (wardrobe.formal) to council sittings."
+   },
+   {
+    "id": "npc-barnabel-oatridge.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long brown canvas granary smock dusted with chaff, sleeves tied back with string, over a dun wool waistcoat with a wooden tally-board hanging from a cord, brown corduroy knee-breeches, a soft felt cap pulled low, and bare broad halfling feet.",
+    "environment": "the granary doors flung open at the Midwinter Feast eleven years ago, snow on Wharf Lane, a long queue of townsfolk with sacks and baskets",
+    "pose": "standing at the open doors measuring grain into a woman's basket with a wooden scoop",
+    "expression": "exhausted, solemn relief",
+    "framing": "full figure with the queue behind",
+    "lighting": "snow light and lanterns",
+    "constraints": [
+     "queue down a snowy lane",
+     "wooden scoop"
+    ],
+    "negative": [
+     "celebration",
+     "feast tables"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "A defining established moment: he opened the reserve at the Midwinter Feast of the blight winter and fed the town until spring (history.facts public)."
+   }
+  ]
+ },
+ "source": "authored",
+ "unit": "u00508"
+}

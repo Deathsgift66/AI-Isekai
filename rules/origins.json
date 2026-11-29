@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "_doc": "Genesis G1 origins (world_genesis_v1.2 §3-§6 and its appendix of owner rulings). NOT hashed; the projector reads the contracts from rules/disciplines.json. Titles are presentation only (§2.1, owner ruling): no code reads a title to decide anything; they are recorded once as `title_id` on the contract for provenance.",
+  "titles": {
+    "truck": {"title": "Truck-kun Has a Punch Card and I'm the Tenth Customer", "subtitle": "Congratulations! You've Been Selected for Our Premium Afterlife Package!"},
+    "goddess": {"title": "Goddesses HR Department Is Covering Up My Murder", "subtitle": "An Unauthorized Reincarnation, A Suspiciously Generous Compensation Package, and One Very Incompetent Goddess."},
+    "hero": {"title": "The Kingdom Summoned a Hero and Got a Refund Request", "subtitle": "No Experience, No Motivation, No Refund Policy."}
+  },
+  "bonuses": {
+    "_doc": "Extra practice points per gain, on top of progression.json and still inside its max_delta and daily cap. At most max_total per gain, whatever applies.",
+    "max_total": 1,
+    "truck_breadth": {"gain": 1, "below_rank": 3, "_doc": "Truck-kun's flexibility (recorded choice, G1): +1 on every practice gain in ANY discipline below 'skilled', so a no-class character reaches 'practiced' everywhere far sooner than anyone else; depth past 'skilled' is earned at the normal rate."},
+    "class_core": {"gain_from_row": "rate_bonus"},
+    "class_synergy": {"gain": 1},
+    "hero_affinity": {"gain": 1, "_doc": "the Hero's own element discipline grows faster (a strong elemental specialty)"}
+  },
+  "accept": {"_doc": "§17.5 step 3: an acceptance counts only from a validated Interpretation whose primary act is a literal accept of a live offer id, unquoted, not hypothetical or denied, above the authorise floor, addressed to the offerer.",
+             "act": "accept", "force": "literal", "bad_claim_modes": ["hypothetical", "deny"]},
+  "ids": {"offer": "OFR-origin-{n}", "decline": "OFR-origin-decline", "disclosure": "DSC-{n}", "opportunity": "OPP-{n}"}
+}

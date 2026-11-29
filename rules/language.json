@@ -1,0 +1,427 @@
+{
+  "version": 1,
+  "common": "the common tongue",
+  "foreign_from_hops": 2,
+  "bilingual_roles": [
+    "innkeeper",
+    "stallholder",
+    "merchant",
+    "trader",
+    "guild clerk",
+    "ferryman",
+    "steward",
+    "gate warden"
+  ],
+  "rank_points": [
+    0,
+    10,
+    25,
+    45
+  ],
+  "rank_names": [
+    "none",
+    "gist",
+    "working",
+    "fluent"
+  ],
+  "practice_points": 1,
+  "practice_daily_cap": 6,
+  "immersion_points_per_day": 1,
+  "lesson_points": 4,
+  "lesson_price": 3,
+  "lesson_max_rank": 2,
+  "exposure_to_learn": 3,
+  "gist_confidence": 0.5,
+  "misgloss_chance": 0.15,
+  "rank0_words": 2,
+  "lexicon_syllables": [
+    1,
+    3
+  ],
+  "concepts": [
+    "bread",
+    "water",
+    "ale",
+    "meal",
+    "room",
+    "bed",
+    "fire",
+    "torch",
+    "rope",
+    "herb",
+    "arrow",
+    "horseshoe",
+    "coin",
+    "copper",
+    "price",
+    "bridge",
+    "road",
+    "river",
+    "boat",
+    "gate",
+    "market",
+    "inn",
+    "forge",
+    "temple",
+    "graveyard",
+    "house",
+    "door",
+    "well",
+    "field",
+    "hill",
+    "north",
+    "south",
+    "east",
+    "west",
+    "near",
+    "far",
+    "here",
+    "there",
+    "left",
+    "right",
+    "open",
+    "closed",
+    "safe",
+    "danger",
+    "storm",
+    "rain",
+    "sun",
+    "night",
+    "day",
+    "morning",
+    "evening",
+    "today",
+    "tomorrow",
+    "yesterday",
+    "friend",
+    "stranger",
+    "thief",
+    "guard",
+    "watch",
+    "child",
+    "mother",
+    "father",
+    "sister",
+    "brother",
+    "elder",
+    "healer",
+    "sick",
+    "dead",
+    "wedding",
+    "funeral",
+    "gift",
+    "tea",
+    "guest",
+    "host",
+    "thanks",
+    "please",
+    "sorry",
+    "hello",
+    "goodbye",
+    "yes",
+    "no",
+    "help",
+    "stop",
+    "go",
+    "come",
+    "buy",
+    "sell",
+    "give",
+    "take",
+    "eat",
+    "drink",
+    "sleep",
+    "work",
+    "pay",
+    "wait",
+    "look",
+    "listen",
+    "speak",
+    "know",
+    "want",
+    "good",
+    "bad",
+    "big",
+    "small",
+    "old",
+    "new",
+    "hot",
+    "cold",
+    "cheap",
+    "dear",
+    "one",
+    "two",
+    "three",
+    "four",
+    "five",
+    "six",
+    "seven",
+    "eight",
+    "nine",
+    "ten",
+    "eleven",
+    "twelve",
+    "thirteen",
+    "fourteen",
+    "fifteen",
+    "sixteen",
+    "seventeen",
+    "eighteen",
+    "nineteen",
+    "twenty",
+    "thirty",
+    "hundred",
+    "horse",
+    "dog",
+    "cat",
+    "bird",
+    "fish",
+    "salt",
+    "wool",
+    "cloth",
+    "knife",
+    "pot",
+    "cup",
+    "song",
+    "prayer",
+    "god",
+    "luck",
+    "debt",
+    "promise",
+    "lie",
+    "truth",
+    "letter",
+    "sign",
+    "name",
+    "trade",
+    "fight",
+    "peace",
+    "fear",
+    "love",
+    "anger",
+    "home",
+    "mill",
+    "bell",
+    "lamp",
+    "stone",
+    "wood",
+    "iron",
+    "gold",
+    "silver",
+    "milk",
+    "egg",
+    "apple",
+    "grain",
+    "sheep",
+    "goat",
+    "cow",
+    "pig",
+    "hand",
+    "head",
+    "eye",
+    "heart",
+    "blood",
+    "bone",
+    "wind",
+    "snow",
+    "ice",
+    "sea",
+    "ship",
+    "island",
+    "forest",
+    "wolf",
+    "bear",
+    "crown",
+    "lord",
+    "lady",
+    "priest",
+    "soldier",
+    "farmer",
+    "baker",
+    "smith",
+    "sword"
+  ],
+  "greetings": [
+    "hello",
+    "goodbye",
+    "thanks",
+    "please",
+    "sorry"
+  ],
+  "confusables": [
+    [
+      "closed",
+      "open"
+    ],
+    [
+      "safe",
+      "dangerous"
+    ],
+    [
+      "north",
+      "south"
+    ],
+    [
+      "east",
+      "west"
+    ],
+    [
+      "left",
+      "right"
+    ],
+    [
+      "tomorrow",
+      "yesterday"
+    ],
+    [
+      "before",
+      "after"
+    ],
+    [
+      "near",
+      "far"
+    ],
+    [
+      "cheap",
+      "dear"
+    ],
+    [
+      "three",
+      "thirty"
+    ],
+    [
+      "four",
+      "forty"
+    ],
+    [
+      "two",
+      "twenty"
+    ],
+    [
+      "friend",
+      "stranger"
+    ],
+    [
+      "can",
+      "cannot"
+    ],
+    [
+      "will",
+      "will not"
+    ]
+  ],
+  "act_families": {
+    "greet": "a greeting",
+    "farewell": "a farewell",
+    "acknowledge": "an acknowledgement",
+    "answer": "an answer",
+    "dont_know": "a shrug: they do not know",
+    "refuse": "a refusal",
+    "deflect": "a deflection",
+    "warn": "a warning",
+    "decide": "a decision about the request",
+    "introduce": "an introduction",
+    "small_talk": "small talk",
+    "not_understood": "puzzlement: they do not follow"
+  },
+  "understands_at_rank0": [
+    "greet",
+    "farewell",
+    "thanks",
+    "apology"
+  ],
+  "customs": [
+    {
+      "id": "greeting_first",
+      "area": "foreign",
+      "statement": "here, you greet someone before you ask them anything",
+      "context": "people greet before they ask anything",
+      "detector": "no_greeting",
+      "effects": [
+        [
+          "affection",
+          -1
+        ]
+      ],
+      "deed": "rude",
+      "notice": 0.6
+    },
+    {
+      "id": "haggle_expected",
+      "area": "foreign",
+      "statement": "here, a fair buyer haggles; paying the first price marks you as a fool",
+      "context": "buyers haggle over prices",
+      "detector": "no_haggle",
+      "effects": [
+        [
+          "respect",
+          -1
+        ]
+      ],
+      "deed": null,
+      "notice": 0.4
+    },
+    {
+      "id": "elder_by_name",
+      "area": "foreign",
+      "statement": "here, elders are not called by their first name",
+      "context": "elders are spoken to with respect, never by first name",
+      "detector": "elder_first_name",
+      "effects": [
+        [
+          "respect",
+          -1
+        ]
+      ],
+      "deed": "rude",
+      "notice": 0.6
+    },
+    {
+      "id": "knife_gift",
+      "area": "all",
+      "statement": "a blade given as a gift cuts the friendship",
+      "context": "nobody gives a blade as a gift",
+      "detector": "gift_taboo",
+      "taboo": [
+        "knife",
+        "arrow"
+      ],
+      "effects": [
+        [
+          "affection",
+          -1
+        ],
+        [
+          "trust",
+          -1
+        ]
+      ],
+      "deed": "rude",
+      "notice": 0.8
+    },
+    {
+      "id": "host_cup",
+      "area": "foreign",
+      "statement": "here, a guest accepts the first cup the host offers",
+      "context": "a guest accepts the first cup offered",
+      "detector": "refuse_host",
+      "effects": [
+        [
+          "affection",
+          -1
+        ]
+      ],
+      "deed": "rude",
+      "notice": 0.7
+    }
+  ],
+  "refuse_words": "\\b(?:no thanks|no,? thank you|i don'?t want|not for me|i'?ll pass)\\b",
+  "haggle_words": "\\b(?:too much|too dear|lower|cheaper|best price|haggle|a better price|how about \\d+)\\b",
+  "custom_ask": "\\b(?:customs?|ways? here|how (?:do|should) (?:i|we|people) (?:behave|act)|manners)\\b",
+  "witness_daily": 0.2,
+  "apology_words": "\\b(?:sorry|apologi[sz]e|forgive me|i didn'?t know)\\b",
+  "statements": {
+    "rude": "{actor} gave offence by not knowing the ways of {place}",
+    "misgloss": "{statement}"
+  }
+}

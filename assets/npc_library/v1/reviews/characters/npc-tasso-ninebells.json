@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-tasso-ninebells",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:36:26+00:00",
+ "content_hash": "e092774468d7e827b7413c04009884d28b3ed22abec977dfee73c7b2b6a3b02b",
+ "contracts": {
+  "s20-town-innkeeper": "2240717226e878218c59f005c7c5432c7596b799e6729138be3c3d5e480bd059",
+  "s42-retired-adventurer-who-is-a-devoted-parent": "8cb6a94658039b1bed37f17a466f24b75eb3ce9f98904f313632aada65e7040b"
+ },
+ "findings": [
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-town-innkeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The Lantern Yard on Staithe Street: eight rooms, taproom and kitchen, bolted doors, bargemen and drovers; cracked hearth-stone; guild party booked.",
+   "source_standard_evidence": "Beastkin town host (motif 6); clientele and temperament distinct; nothing instant.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s42-retired-adventurer-who-is-a-devoted-parent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fifteen years a guild scout, ended by the Greyscar gorge fall; now an over-protective father of Sefi (21) and Lenno (11) with reciprocal links.",
+   "source_standard_evidence": "Former scout parent (motif 2), man; ordinary parenting, minor uses section 35 rules.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

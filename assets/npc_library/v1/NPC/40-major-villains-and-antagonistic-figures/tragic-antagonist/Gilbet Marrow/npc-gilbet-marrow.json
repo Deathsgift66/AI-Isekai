@@ -1,0 +1,561 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gilbet-marrow",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gilbet Marrow",
+  "preferred_name": "Gilbet",
+  "titles": [],
+  "pronunciation": "GIL-bet MARR-oh",
+  "aliases": [
+   "Gil",
+   "the Ditch Captain (the band's joke)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 36,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "river kingdoms, mill town",
+  "origin": "Coldbrook, a mill town on the Ambry river",
+  "social_class": "poor; a laid-off millwright now living rough in the woods above town",
+  "class_band": "poor",
+  "occupation": "laid-off millwright, leader of a band of grain-cart robbers",
+  "roles": [
+   "s40-tragic-antagonist"
+  ],
+  "engine_role": null,
+  "faction": "the Ditch Lads, a band of nine out-of-work men",
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "wilderness"
+   ],
+   "site": "a camp in the Hollin Ditch woods above Coldbrook, and his mother-in-law's cottage in town",
+   "availability": "in the woods by day; on the Ambry road when the grain carts run; at his mother-in-law's back door some nights to see his children",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 36,
+  "height_cm": 177,
+  "build": "rangy and once strong, gone thin and hollow-chested from a hungry year",
+  "body_build": "slender",
+  "proportions": "long arms and legs, big knuckly millwright's hands, bony wrists",
+  "skin": "fair and freckled, sun-reddened on the neck, grimed from sleeping rough",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "carroty red",
+   "length": "shaggy, over the ears",
+   "texture": "thick and unruly",
+   "style": "uncut for months, shoved back under a knitted cap"
+  },
+  "eyes": {
+   "color": "light blue",
+   "shape": "round, red-rimmed from smoke and too little sleep"
+  },
+  "face": {
+   "structure": "long and narrow, hollow-cheeked",
+   "brows": "sandy and mobile, always drawn up in the middle",
+   "nose": "long, thin and freckled",
+   "lips": "thin, chapped, often bitten",
+   "jaw": "long and bony, a cleft chin"
+  },
+  "facial_hair": "a patchy red stubble grown out into a scrappy beard",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "thick freckles across the face and hands",
+   "a crushed and badly healed left thumbnail from a mill gear"
+  ],
+  "posture": "restless and forward-leaning, never still, always about to move",
+  "grooming": "unwashed and unshaven; washes in the brook before he visits his children",
+  "accessories": [
+   "a millwright's iron-headed mallet",
+   "his old boxwood folding rule",
+   "a knitted grey cap his late wife made"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A rangy, hungry-looking human man of thirty-six, 177 cm, once strong and now thin and hollow-chested, with long arms and big knuckly hands. Thick unruly carroty red hair, shaggy over the ears and shoved back under a knitted grey cap; a scrappy patchy red beard. Round light blue eyes, red-rimmed from smoke and too little sleep, under sandy brows drawn up in the middle; a long narrow hollow-cheeked face, a long thin freckled nose, chapped bitten lips and a long bony jaw with a cleft chin. Fair skin, heavily freckled, sun-reddened at the neck, a crushed left thumbnail. He wears a patched russet jerkin over a grimy linen shirt, brown breeches, rag-wrapped boots and a millwright's mallet at his belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A faded blue linen smock, brown breeches, a leather belt with his old millwright's rule, and boots tied with string.",
+  "work": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+  "travel": "a stolen oilcloth cape and a sack over his shoulder",
+  "formal": "his wedding coat of green wool, now too big for him, kept at his mother-in-law's and worn to his wife's burial and on each visit to her grave",
+  "combat": null,
+  "seasonal": "a sheepskin taken from a cart in the first frost, worn over everything",
+  "palette": "russet, brown, faded blue, grime",
+  "materials": "wool, linen, sacking",
+  "quality": "worn out, patched with sacking",
+  "customs": "takes off his cap and washes his face before he goes to his children",
+  "upkeep": "none; his mother-in-law mends what she can reach"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -2,
+   "curiosity": 0,
+   "temper": 2,
+   "pride": 0,
+   "sociability": 0
+  },
+  "values": [
+   "his three children, fed",
+   "his men, who followed him into this",
+   "a little mercy for carters who do not fight"
+  ],
+  "fears": [
+   "his children going to the poorhouse if he is caught",
+   "turning into the kind of man his wife would not have married"
+  ],
+  "goals": {
+   "short": [
+    "get a sack of oats to his mother-in-law before the end of the month",
+    "stop Dob Hessler from talking the lads into robbing the toll-house"
+   ],
+   "long": [
+    "get millwright's work again anywhere on the river",
+    "take the children away somewhere nobody knows his face"
+   ]
+  },
+  "motivation": "He wants his children fed and his men kept alive, and every choice he makes is the nearest thing that seems to do it, decided too fast.",
+  "principles": [
+   "nobody gets hurt who does not fight",
+   "the lads eat before I do",
+   "the children never come to the camp"
+  ],
+  "strengths": [
+   "a good millwright who can fix any gear or wheel",
+   "brave and quick",
+   "his men trust him"
+  ],
+  "weaknesses": [
+   "acts on the first idea that comes and thinks after",
+   "a temper that flares and is gone, often too late",
+   "cannot see any way back"
+  ],
+  "habits": [
+   "says 'right' and starts moving before anyone has agreed",
+   "fiddles with the folding rule when he is thinking",
+   "counts the children's heads twice whenever he sees them"
+  ],
+  "humor": "quick, self-mocking, gallows jokes to keep the lads going",
+  "temperament": "impulsive, warm and hot-tempered; loving with his children, desperate everywhere else",
+  "social": "leader of nine men as hungry as he is; most of Coldbrook pities him and some of it buys the oats",
+  "authority": "afraid of the reeve, hates the new mill owners, keeps away from the watch",
+  "strangers": "suspicious, then quick to ask if they have food or work",
+  "kin": "his mother-in-law Hilde keeps his three children; he sees them at her back door at night",
+  "threatened": "shouts and swings before he has thought",
+  "embarrassed": "jokes at himself, badly",
+  "fortune": "all of it to Hilde for the children",
+  "public_face": "The out-of-work millwright everyone in Coldbrook knows is behind the grain-cart robberies on the Ambry road, and nobody quite turns in.",
+  "private_self": "A frightened widower who started robbing carts to feed three children, beat a carter last month without meaning to, and now cannot think of any road that leads back.",
+  "contradiction": "He tells himself he only steals so his children can live decently and that nobody gets hurt, yet the last carter he robbed was beaten bloody, and it was Gilbet's own temper that started it.",
+  "engine": {
+   "values": [
+    "family",
+    "loyalty",
+    "mercy"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "says 'right' and moves"
+  },
+  "temperament_tags": [
+   "impulsive",
+   "warm"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "jittery and on edge, brighter only at his mother-in-law's back door"
+   },
+   "ambition": {
+    "tag": "family_welfare",
+    "text": "his three children warm, fed and not ashamed of their name"
+   },
+   "immediate_concern": "the oats are nearly gone at Hilde's, and Dob Hessler is talking the lads into robbing the toll-house at Ambry bridge",
+   "long_term_concern": "the reeve has posted a reward for the cart robbers, and sooner or later someone hungry will take it",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "cannot wait for anything, including a plan"
+   },
+   "significant_flaw": {
+    "tag": "quick_temper",
+    "text": "lashes out when frightened, and has started to hurt people"
+   },
+   "fear_tags": [
+    "losing_family",
+    "imprisonment"
+   ],
+   "value_tags": [
+    "family",
+    "loyalty",
+    "compassion"
+   ],
+   "possession": "the knitted grey cap his late wife Edda made him the winter before she died",
+   "food": {
+    "favourite": "Hilde's onion-and-barley pottage, which he eats from the pot at her back door",
+    "disliked": "the poorhouse's grey bread, which he ate for a week and will not eat again"
+   },
+   "hobby": "draws gear trains and sluice plans in charcoal on flat stones, designing a mill he will never build",
+   "opinion": "The river company bought the mill to shut it, so the price of flour would go up; he will believe nothing else.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "any talk of the poorhouse or the children being taken"
+    },
+    {
+     "tag": "condescension",
+     "text": "anyone calling him a common thief"
+    }
+   ],
+   "boundaries": "never brings the band near his children, never robs Coldbrook folk, never takes anything from a woman alone",
+   "life_outside": "night visits to his children, charcoal mill plans on flat stones, the band's camp and its quarrels, and long hungry hours watching the empty mill he used to keep running"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "millwright's craft: gears, wheels and sluices",
+   "woodcraft and sleeping rough",
+   "leading a small band"
+  ],
+  "limits": [
+   "no fighting training beyond brawling",
+   "no money and no friends with influence",
+   "known by face to half of Coldbrook"
+  ]
+ },
+ "history": {
+  "biography": "Gilbet grew up in Coldbrook and was apprenticed at fourteen to the millwright at the great Coldbrook mill, where he married Edda Strall, a miller's daughter, and had three children. Two years ago Edda died of lung fever in a single week of winter. A year ago the river company bought the mill, laid off every hand and brought its own men, and Gilbet, with nobody on the river hiring millwrights, sold his tools one by one. When the last went he and eight other laid-off mill hands began stopping grain carts on the Ambry road and taking a few sacks each. At first they asked politely and the carters, who knew them, often handed the sacks over. Then the company hired guards for some carts and the carters stopped being friendly. Last month a carter fought back, Gilbet lost his temper and struck him with the mallet, and the lads beat him badly before Gilbet pulled them off. The man lived. Since then the reeve has posted a reward, one of the lads wants to rob the toll-house, and Gilbet cannot see any way back to the life he had.",
+  "facts": [
+   {
+    "text": "A Coldbrook millwright, widowed two years and laid off when the river company bought the mill.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Reeve Osbert Lyle has posted a reward for the band robbing grain carts on the Ambry road.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Everyone in Coldbrook knows he leads the band robbing grain carts on the Ambry road.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Dob Hessler is pushing the band to rob the toll-house at Ambry bridge.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "He struck the carter beaten on the Ambry road last month, and it was his temper that started the beating.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "a decent man gone wrong; the town pities him and the company wants him hanged",
+  "resources": "nine hungry men, a camp in the woods, a stolen sheepskin and a few sacks of grain",
+  "problems": [
+   "a reward on his head",
+   "a hungry band that wants bigger targets",
+   "three children and not enough oats"
+  ]
+ },
+ "speech": {
+  "formality": "plain and quick",
+  "vocabulary": "mill and river words, oaths",
+  "sentence_len": "short",
+  "tempo": "fast and jumpy",
+  "directness": "direct, often before he has thought",
+  "politeness": "rough but not cruel",
+  "humor": "self-mocking gallows jokes",
+  "accent": "the Ambry valley burr",
+  "gestures": [
+   "fiddles with the folding rule",
+   "jerks his head toward the road"
+  ],
+  "jargon": [
+   "the race",
+   "spur gear",
+   "sluice",
+   "a full sack"
+  ],
+  "angry": "shouts and moves at once",
+  "frightened": "gets angrier",
+  "excited": "talks over everyone",
+  "shifts": {
+   "authority": "sullen",
+   "friends": "joking and loud",
+   "family": "soft and fussing",
+   "strangers": "suspicious, then pleading"
+  },
+  "samples": [
+   "Right. Two sacks, no more, and nobody touches the carter. Dob. Nobody. Go.",
+   "Wilkin, you're the eldest, so you count the oats, and you tell Gran if Nessa's coughing again. Promise me. Right.",
+   "I fixed that wheel twenty-one years. Now look at it. They'd sooner let it rot than pay a Coldbrook man to turn it."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Widowed: his wife Edda, born Edda Strall, died of lung fever two years ago. Their three children, Wilkin (eleven), Nessa (eight) and Coll (five), live with Edda's mother Hilde Strall in Coldbrook. His own parents are dead; he has a younger brother working the river barges whom he has not seen in years.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Hilde Strall",
+    "relation": "mother-in-law",
+    "note": "keeps his three children; takes his oats and says nothing"
+   },
+   {
+    "id": null,
+    "name": "Wilkin, Nessa and Coll Marrow",
+    "relation": "children",
+    "note": "eleven, eight and five, living with their grandmother"
+   },
+   {
+    "id": null,
+    "name": "Dob Hessler",
+    "relation": "band member and rival voice",
+    "note": "wants to rob the Ambry bridge toll-house"
+   },
+   {
+    "id": null,
+    "name": "Reeve Osbert Lyle",
+    "relation": "pursuer",
+    "note": "has posted a reward for the cart robbers"
+   }
+  ],
+  "availability": {
+   "status": "widowed",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "he courted Edda by fixing her father's sluice gate three times; he has no thought of anyone now",
+   "when_attracted": "would not notice until someone told him",
+   "expectations": "someone who would love his children first",
+   "openness": "open",
+   "boundaries": "nothing while he is outside the law and his children are not safe",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "would shrug and go back to the children"
+  }
+ },
+ "schedule": {
+  "work": "watching the Ambry road from the Hollin Ditch woods; stopping carts when the grain runs",
+  "leisure": "charcoal mill drawings on flat stones by the camp fire",
+  "rest": "a lean-to in the band's woodland camp; some nights a few hours in Hilde's woodshed"
+ },
+ "hooks": [
+  "The reeve of Coldbrook has posted a reward for the band robbing grain carts on the Ambry road.",
+  "Dob Hessler is talking Gilbet's band into robbing the toll-house at Ambry bridge."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: poor working clothes and woodland scenes; the robberies are shown without violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gilbet-marrow.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+    "environment": "the edge of a beech wood above a river road, a grain cart's track in the mud below, the roofs of a mill town in the valley",
+    "pose": "crouched at the wood's edge, one hand on the mallet, sacking scarf pulled down",
+    "expression": "tense and hungry, brows drawn up",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "cold grey morning through the trees",
+    "constraints": [
+     "carroty red hair under knitted grey cap",
+     "scrappy red beard",
+     "freckles",
+     "millwright's mallet"
+    ],
+    "negative": [
+     "sword",
+     "armour",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gilbet-marrow.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+    "environment": "the Ambry road, a grain cart halted, an old carter holding the reins, two masked men lifting sacks down",
+    "pose": "standing at the horse's head with one hand raised to his men, sacking over his nose",
+    "expression": "urgent, half-pleading, eyes on the carter",
+    "framing": "full figure, cart and men around",
+    "lighting": "flat overcast daylight",
+    "constraints": [
+     "no violence",
+     "the carter unharmed"
+    ],
+    "negative": [
+     "blood",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His band's grain-cart robberies on the Ambry road and his principle that nobody gets hurt (history.facts local, personality.principles)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A faded blue linen smock, brown breeches, a leather belt with his old millwright's rule, and boots tied with string.",
+    "environment": "the back door of a small cottage at night, a lamp in the doorway, an old woman holding the door, three children in nightshirts",
+    "pose": "kneeling on the step to hold all three children at once",
+    "expression": "relieved, cap in hand, nearly crying",
+    "framing": "full figure, children and grandmother partly in frame",
+    "lighting": "warm lamp light from the doorway into blue night",
+    "constraints": [
+     "children ordinary and fully clothed in nightshirts",
+     "cap off, face washed"
+    ],
+    "negative": [
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He changes into his old smock and washes before he goes to his children (wardrobe.customs, wardrobe.everyday).",
+    "life_basis": "His night visits to his children at his mother-in-law's door (living.life_outside, wardrobe.customs)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A faded blue linen smock, brown breeches, a leather belt with his old millwright's rule, and boots tied with string.",
+    "environment": "a flat rock beside a brook in the woods, other stones around covered in charcoal drawings of gears and sluices",
+    "pose": "kneeling over a flat stone, drawing a gear train with a stick of charcoal",
+    "expression": "absorbed, a real smile",
+    "framing": "full figure by the brook",
+    "lighting": "dappled sunlight",
+    "constraints": [
+     "charcoal drawings of mill gearing on stones",
+     "charcoal on his fingers"
+    ],
+    "negative": [
+     "machinery",
+     "paper plans"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A quiet hour in the woods in his old smock (wardrobe.everyday).",
+    "life_basis": "His hobby of drawing mill plans on flat stones (living.hobby)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+    "environment": "the band's woodland camp, a lean-to, a cold fire, his mallet on the ground",
+    "pose": "sitting on a log with his head in his big hands",
+    "expression": "despair, shoulders shaking",
+    "framing": "full figure, seated on the log, the mallet on the ground at his feet",
+    "lighting": "grey dusk",
+    "constraints": [
+     "mallet lying on the ground",
+     "same face and cap"
+    ],
+    "negative": [
+     "blood on the mallet"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His guilt over the beaten carter and his significant flaw (history.facts private, living.significant_flaw)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+    "environment": "the camp fire at night, eight ragged men around it, one big man arguing and pointing toward the valley",
+    "pose": "on his feet with his hand out, shouting the big man down",
+    "expression": "angry and frightened at once",
+    "framing": "full group around the fire",
+    "lighting": "orange firelight",
+    "constraints": [
+     "ordinary hungry men",
+     "no weapons raised"
+    ],
+    "negative": [
+     "fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Dob Hessler pushing the band toward the toll-house (living.immediate_concern, history.problems)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A green wool wedding coat, now too big and hanging off his shoulders, a clean white shirt, brushed breeches; hair wetted down, cap in his hands.",
+    "environment": "the Coldbrook churchyard, a two-year-old grave with a wooden marker, wildflowers",
+    "pose": "standing at the grave with the cap held in front of him",
+    "expression": "quiet grief, eyes on the marker",
+    "framing": "full figure",
+    "lighting": "soft late-afternoon light",
+    "constraints": [
+     "same face, freckles and beard"
+    ],
+    "negative": [
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He keeps his old wedding coat at his mother-in-law's and puts it on to visit Edda's grave (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gilbet-marrow.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A patched russet wool jerkin over a grimy linen shirt, a scarf of grey sacking pulled up to the nose when they hit a cart, brown breeches, rag-wrapped boots and a millwright's iron-headed mallet hanging from his belt.",
+    "environment": "the empty Coldbrook mill at dusk, the great water-wheel still, the sluice shut and weeds in the race",
+    "pose": "standing in the dry race with one hand on the stopped wheel's paddle",
+    "expression": "longing and bitter",
+    "framing": "full figure dwarfed by the wheel",
+    "lighting": "red dusk",
+    "constraints": [
+     "no other people"
+    ],
+    "negative": [
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His lost trade and his opinion of the river company that closed the mill (history.biography, living.opinion)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

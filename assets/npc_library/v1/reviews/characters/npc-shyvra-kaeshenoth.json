@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-shyvra-kaeshenoth",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:55:29+00:00",
+ "content_hash": "baf4fe2a1f15170a7228bc6a111eb5d52cd682eee656a85f790350a87ad5c7f4",
+ "contracts": {
+  "s22-pawnshop-owner": "af3de08ee115014c1db6ba65f33fa1e63576dd970111965b00309719a3192552",
+  "s44-business-partners-with-a-long-rivalry": "395cc06b875dbe27d47bb32f58505e2bc199d317df7352d035b1d10e3a81031b"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: hands-flat-on-counter gone from posture, threatened, gesture and slot 03; pen-tip gesture unique. Folded hands in posture/threatened is a generic stance shared loosely with Zaelira's gesture and Vaeriel's posture (same author): accepted as natural overlap, the distinctive devices differ. Pair figures unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-pawnshop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed pawnbroker on the Halvenstone Bridge: pledges tested on the touchstone, six-months-and-a-day term, book open to the Guildhall clerks (abilities, facts[0-2]); no fraud or knowing receipt of stolen goods.",
+   "source_standard_evidence": "Adult apparent 44 in 30-75; actual valuation, lawful pledges, custody (locked pledge room) and financial limits; discreet dark elf proprietor motif (shuttered, smoked spectacles, under-city contract house).",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s44-business-partners-with-a-long-rivalry": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Joint lease and the Halvenstone Agreement with Plinket for thirty years; four buyout offers refused; forty-one complaints; single-tenant lease at year end (facts[1-4]).",
+   "source_standard_evidence": "Reciprocal business_partner link; actual joint business, rent and rivalry; merchant partners motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

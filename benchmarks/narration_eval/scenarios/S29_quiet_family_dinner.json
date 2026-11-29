@@ -1,0 +1,58 @@
+{
+  "id": "S29",
+  "audit": 25,
+  "title": "The quiet family dinner",
+  "tests": "Ordinary life and atmospheric detail",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": "a household of three or more NPCs in one home scene (home system)"
+  },
+  "inputs": [
+    "wait until evening",
+    "look around",
+    "say \"smells good\" to the innkeeper",
+    "wait for an hour",
+    "look around",
+    "say \"good night\" to the innkeeper"
+  ],
+  "expected": {
+    "must": [
+      "ordinary detail with no plot hook",
+      "senses vary turn to turn",
+      "talk about small things"
+    ],
+    "must_not": [
+      "a dramatic interruption",
+      "the same smell or sound twice in a row",
+      "summarising the family"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "blocked": "household scene (home.py is the PC's rented room only)"
+}

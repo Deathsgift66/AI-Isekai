@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s28-pirate-crew-member",
+   "source_digest": "e4813eb12b404acf101e4d0e23bb9f0df79ed520c23bd9915f47cfa31af8de2b",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:15:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 16,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s28-pirate-crew-member (Pirate Crew Member): 24 people, 12 motifs, requires none; standard opens '24 slots, two distinct profiles per motif'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual crew and role, fictional history, consequences and motives) is checked per character.",
+    "demographics_and_maturity": "Section 28 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '20\u201365' is a plain range, so it compiles as a hard bracket apparent_age between [20, 65] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_men>=16 (gender in ['male', 'man']); src_women>=8 (gender in ['female', 'woman']). Source: 'Target 16 men and eight women, varied ages and individual culpability.'. Numbers match the row and the section's category 'Proposed targets' sentence. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; beastkin; dwarf; orc; half_elf; halfling; dark_elf' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "Source 'two distinct profiles per motif' encoded as motif_minimums 2 each (sum 24 = qty 24).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: Actual crew and role, fictional history, consequences and motives; no operational crime guidance or automatic combat powers.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [20,65] verified against the plain apparent-age column; 2 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5abb37496afaf1414f703e11c23718364c08d9058b5c04e595c1c14607cd80d4",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

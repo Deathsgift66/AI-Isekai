@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s04-nun-adventurer",
+   "source_digest": "d2276c8b0add407de073f915d95f30fd8d4910fe48130619c3cea8fe178c2841",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:18:48+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      55
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 40: Nun Adventurer, 4 people. Standard: \"Adult religious vocation, modest functional habit, varied personality; no fetish styling.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 04: all templates adults, actual adulthood by canonical species; 'vary gender' is guidance without a count; apparent-age column '20\u201355' is a plain range, compiled as hard bracket appearance.apparent_age between [20, 55] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states. Fixed gender female (nun is a gendered title) compiled as mandatory identity.gender in female/woman, matching 'Adult religious vocation'.",
+    "canonical_species_and_world_features": "Favored species 'human; high_elf; half_elf; beastkin' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "4 motifs (Gentle young adult nun; disciplined battle sister; older traveling sister; elven scholarly nun) each minimum 1; sum 4 <= qty 4, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational magic/healing/support class as primary role; must be a viable distinct party role, not an interchangeable spellcaster; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 04 inherits sections 01-03 naming/visual rules; no franchise copying; profile review before images; row adds: 'Adult religious vocation, modest functional habit, varied personality'; 'no fetish styling'",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no fetish styling' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f4d894377ee0c881df70d1f06592d4bd336757084cc7284314b4c309baac9dbd",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

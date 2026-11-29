@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "night_parts": [
+    "night",
+    "deep night"
+  ],
+  "meeting": {
+    "chance": 0.3,
+    "parts": [
+      "evening"
+    ],
+    "friend_axis": [
+      "affection",
+      1,
+      2
+    ],
+    "rival_axis": [
+      "resentment",
+      1,
+      2
+    ],
+    "minute_of_day": 1020
+  },
+  "max_events_per_settle": 40,
+  "approach": {
+    "_doc": "Conversation realism step 3 (A10-05/A4-11 initiative): someone here speaks to the PC first, from their own reasons (a debt fallen due, news of their own, a need the PC could meet, a kindness remembered, a question they want answered). Only on a turn the PC is not already talking (verbs), at most once a day per person and only when their own (npc, day) roll is under `chance`; never someone who spoke with the PC in the last `quiet_minutes`, nor someone cold toward them. An errand they raise is terms: it binds only on the PC's yes. Hand-set; deferred to playtest.",
+    "verbs": [
+      "wait"
+    ],
+    "chance": 0.4,
+    "quiet_minutes": 60,
+    "kind_order": [
+      "debt",
+      "news",
+      "need",
+      "thanks",
+      "rumour",
+      "town",
+      "ask"
+    ],
+    "thanks_affection": 2,
+    "ask_curiosity": 0,
+    "window_minutes": 240,
+    "town_sociability": 1,
+    "max_wait_minutes": 240
+  }
+}

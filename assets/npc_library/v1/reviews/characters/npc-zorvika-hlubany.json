@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zorvika-hlubany",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:28:07+00:00",
+ "content_hash": "3ce7dbb0f4f39e42f2010cc61ae35f30bfb5349daac68ba748ddfa79241fcede",
+ "contracts": {
+  "s28-ship-cook": "a368cacc37757322a18b38787309db9c1a67810e35b5a787d55271426f8ce67a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: the Molnay fact now records that he showed her round the kitchen when the Broadsheaf last docked, so slot 07 (established) is fact-backed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-ship-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twenty-six years cooking for Tessaro grain-ship crews, eleven on the Broadsheaf, crew of twenty-two on three-to-five-week runs (facts[0], occupation).",
+   "source_standard_evidence": "Provision allowance, fresh food lasting a week, no authority outside galley and stores, cannot make bad water good (abilities.limits); the flux inquiry into her casks. Experienced female galley cook motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

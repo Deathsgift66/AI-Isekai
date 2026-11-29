@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-zhovrik-sennarath",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:52:41+00:00",
+ "content_hash": "c5f54dcf096096471e199e0ecfe51014cee37d6c8876c5cc268de5cb1e34d28b",
+ "contracts": {
+  "s16-weaponsmith": "e2fdfe67d81133c4c63baca5a8209e682cdefec07c78a7a136dcfb777d48c86c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix round: leaving the house is now a costly buy-out after learning afterwards what his forged set was used for (guilt, not a principled refusal under terms), distinct from npc-vesrik-thalaneth's refusal and breach-sum; the shared birth-contract frame is dark elf culture lore (NAMING_CONVENTIONS). 'nine' tic reduced (five files, twelve days, seven stilettos). Originality 3."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-weaponsmith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Narrow-blade weaponsmith to commission in Lantern Close nine years, master of the house narrow-blade bench before (facts[0], skills).",
+   "source_standard_evidence": "Dark elf man apparent 45, body_build muscular, heavily muscled shoulders and forearms (reviewed_sturdy_or_muscular for heavy_forge_men/rugged); dark elf precision artisan motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-gwenhael-braddallog",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:56:08+00:00",
+ "content_hash": "23be159853f8bc5d53fde91aea9498b31fd1551c414e7af7f7a72e012707ece1",
+ "contracts": {
+  "s24-elderly-farm-relative": "20a6adf21682b2c6d584155f085a66bcac168b1fcff01204ee7fb50e579f4566"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 24+50=74, held 30 years from 32, handed over 12 years ago, Eilwedd born when she was 32: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-elderly-farm-relative": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eilwedd's widowed mother, 74, held the steading thirty years, keeps hens, hams and the lambing books (facts[0]).",
+   "source_standard_evidence": "Kind elderly grandmother motif: covers Nesyth's milking, promises her press and cow; late husband a family_note line only.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

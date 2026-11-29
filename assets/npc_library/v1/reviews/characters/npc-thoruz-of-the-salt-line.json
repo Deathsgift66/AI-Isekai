@@ -1,0 +1,46 @@
+{
+ "character_id": "npc-thoruz-of-the-salt-line",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:56:35+00:00",
+ "content_hash": "0878ab762a752d4a0fa664014db8e7f76d1a29c959d9c2b4704801aadeb717cf",
+ "contracts": {
+  "s21-butcher": "ff141ad74cd5f29c14404523df786e0cb29efa07e8cbc19715576690d3514205"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s21-butcher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Village butcher at the Brockhallow shambles nine years: butchery, Salt Line curing (facts[0], skills).",
+   "source_standard_evidence": "Drakekin man apparent 42, body_build muscular (src_men, src_sturdy_or_muscular); rugged muscular village butcher motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

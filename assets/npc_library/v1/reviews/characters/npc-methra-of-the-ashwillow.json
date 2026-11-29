@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-methra-of-the-ashwillow",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:58:05+00:00",
+ "content_hash": "483ceda687e6b95b62a46c62199515fe706491d3df198feb7564b7e2f5d60259",
+ "contracts": {
+  "s27-courier": "2d611fdf37f9c5459581ca611656bd2f39915ceb8f036d7cb607006dba8ae6fc"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-courier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Foot courier between the forest villages and the Nettlecombe post office for twenty-two years, paid by the piece (facts[0]).",
+   "source_standard_evidence": "Wood elf woodland courier: bark map, lost saffron, postmaster's warning, the race to Sealhythe (facts[1],[2],[3]); female, apparent 26.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95
+}

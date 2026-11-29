@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-krob-of-ropewell",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:29:42+00:00",
+ "content_hash": "5a0fc53ceb9aa31ae0ee21578f4a017736d63f350e8f44fd1ea7dec1bf60732e",
+ "contracts": {
+  "s37-goblin-merchant": "10f5c77892b6e302aa76dc7fb0413815ff743bdf8a793b9f4ce66a1483050365"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 2 re-review): canonical weekdays only; every hook detail stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 saturated lists checked against the fix edits; new names cleared with namecheck.py and a two-edit sound-alike scan; validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ear notch removed (mark is the forearm saw scar, look.mark scar); brass-wire tuft, 118 cm; Wurzik/Quillit CLEAR. Fix rounds 1-2 defects (fix1 and reviewer-b4-4_scored_fixes.json) verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-goblin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Barter trader between the Ropewell warren and Rudloe market since nine (biography, facts).",
+   "source_standard_evidence": "Actual goods, barter, a market stall offer and warren authority; goblin merchant motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

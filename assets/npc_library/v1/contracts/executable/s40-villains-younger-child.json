@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s40-villains-younger-child",
+   "source_digest": "c92f2adb9a9b387a2acc38a854101243f90e2057c5ef73d0aadd483977e92ede",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g8",
+   "reviewed_at": "2026-11-25T15:06:12+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      4,
+      17
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 99: 16 people, 'Two variants per motif; actual and apparent minor age and canonical maturation; PG only in all fields and visuals, named guardian, normal clothing and activities, no adult roles or romantic hooks; no inherited guilt. Existing prerequisites: none.' Draft preserves id, qty, unit and requires.",
+    "demographics_and_maturity": "Minor role ('4\u201317'): draft mandates age 0\u201317, apparent age range, child/adolescent life stage and rating PG; no attractiveness, romance or adult tokens (NPC-11). Gender rule: none fixed; quotas: none.",
+    "canonical_species_and_world_features": "Guidance 'human; high_elf; half_elf; dwarf; beastkin; demonkin; orc; dark_elf' is a preference list or an enabled-definition placeholder with no canonical id, so no species predicate is encoded (correctly). Ungated role; ungated titles do not authorize unsupported powers.",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Family/household links must be actual and reciprocal (RELATIONSHIP_STANDARDS).",
+    "naming_visuals_and_safety": "Original names; no copied fictional villain identity; hidden facts stay in private/secret scope. PG only in every field and variant (minor).",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [
+    {
+     "id": "review_note",
+     "severity": "note",
+     "text": "'named guardian' and 'no inherited guilt' are relationship/profile checks at character review; no executable predicate exists."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "fd6cf49fdce5dd4f8758efdda2f050bdbb33cc0dd4de790efe22d91c6406510e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

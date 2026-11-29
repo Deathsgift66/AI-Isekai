@@ -1,0 +1,555 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dumma-marrowsedge",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dumma Marrowsedge",
+  "preferred_name": "Dumma",
+  "titles": [],
+  "pronunciation": "DUM-ma MARROW-sedge",
+  "aliases": [
+   "Cook (the Spokeshave)",
+   "Dumma What-Is-It (the carters)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 47,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling river-vale family, cook at a carters' tavern on a market town's edge",
+  "origin": "raised in the Marrowsedge burrow in the river vales; left nineteen years ago to cook on the road; twelve years at the Spokeshave in Dunnerby",
+  "social_class": "working; a hired tavern cook with a room off the kitchen",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "cook at the Spokeshave, a carters' tavern on the edge of Dunnerby market town",
+  "roles": [
+   "s20-tavern-cook"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "a few words of every caravan tongue that has passed through, mostly for food"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "town",
+    "road"
+   ],
+   "site": "the kitchen of the Spokeshave on the Dunnerby road: a big hearth, two ovens, a long scrubbed table, a pantry, and the yard where the carts stand",
+   "availability": "in the kitchen from before dawn until the last supper is served, every day but Restday; at the Dunnerby market on Market mornings for the stores; in the yard talking to any caravan cook who stops",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 102,
+  "build": "small, round and sturdy, strong in the arms from pots and kneading",
+  "body_build": "plump",
+  "proportions": "short and round, with strong forearms, small capable hands and broad bare feet",
+  "skin": "ruddy fair skin, pink and shining from the hearth, freckled on the forearms",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "russet red",
+   "length": "to the shoulders",
+   "texture": "thick and curly",
+   "style": "tied up in a red kerchief knotted at the front, curls escaping at the temples and neck"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "bright green eyes, wide open and eager, crinkled at the corners"
+  },
+  "face": {
+   "structure": "round and full-cheeked, a merry face",
+   "brows": "russet, quick and high",
+   "nose": "small and snub, often floury or sooty",
+   "lips": "a wide mouth always tasting something",
+   "jaw": "round, a dimpled chin"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs her hands between every dish; her face is pink and damp from the hearth all day",
+  "species_features": "halfling: small and sturdy, broad bare feet with curly russet hair on top, slightly pointed ears",
+  "marks": [
+   "a white scar through the right eyebrow from a falling pot lid",
+   "freckled forearms"
+  ],
+  "posture": "bustling, always leaning toward a pot or the door",
+  "accessories": [
+   "a wooden ladle through the apron string",
+   "a red kerchief"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "green",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "attractiveness": "average",
+  "master": "A small, round, sturdy halfling woman who looks about forty, 102 cm, strong in the forearms, with small capable hands and broad bare feet. A round, full-cheeked, merry face with a small snub nose, a wide mouth and a dimpled chin; slightly pointed ears. Ruddy fair skin pink and shining from the hearth, freckled forearms. Bright, eager green eyes under quick russet brows, a white scar through the right brow. Thick curly russet-red hair tied up in a red kerchief knotted at the front, curls escaping. She wears a short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round, with a wooden ladle through the string."
+ },
+ "wardrobe": {
+  "everyday": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+  "work": "the same; she lives in it",
+  "travel": "a short green wool cloak and a basket on each arm, for the Dunnerby market",
+  "formal": "a yellow linen dress with a green bodice and a clean white apron, for the Harvest Home dance and halfling weddings",
+  "combat": null,
+  "seasonal": "a knitted shawl tied crosswise in the cold months, taken off within an hour at the hearth",
+  "palette": "brown, red, stains of every colour",
+  "materials": "linen, canvas, wool",
+  "quality": "plain, scrubbed and permanently stained",
+  "customs": "a halfling cook's working dress",
+  "upkeep": "boils the aprons on Restday; the stains stay"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "a dish nobody at the table has eaten before",
+   "feeding people well",
+   "her own kitchen, run her own way"
+  ],
+  "fears": [
+   "cooking the same stew until she dies",
+   "being turned out of the only kitchen she has ever loved"
+  ],
+  "goals": {
+   "short": [
+    "keep her kitchen through the old cook's daughter's week at the Spokeshave hearth after the Reaping Fair, without giving up her new dishes",
+    "cook the caravan's goat dish for thirty after Harvest Home"
+   ],
+   "long": [
+    "keep a kitchen of her own where she can cook whatever she likes",
+    "taste a dish from every road that passes through Dunnerby"
+   ]
+  },
+  "motivation": "She has never been further than the Dunnerby road, and she means to taste every far country that travels along it.",
+  "principles": [
+   "taste it before you judge it",
+   "a full plate and a new taste",
+   "never cook the same thing twice in a week if you can help it"
+  ],
+  "strengths": [
+   "a fine, bold cook with a good palate",
+   "learns any dish from one description",
+   "fast, tireless and cheerful at the hearth",
+   "feeds forty carters on a busy night without help"
+  ],
+  "weaknesses": [
+   "changes a dish halfway through because she has had an idea",
+   "promises things before she has asked anyone",
+   "cannot hear what her customers actually want"
+  ],
+  "habits": [
+   "tastes from the ladle and adds something before anyone can stop her",
+   "chalks a new dish over the mutton stew on the slate board every evening and is made to rub it off",
+   "describes food by its colour"
+  ],
+  "humor": "loud and silly; laughs at her own disasters",
+  "temperament": "impulsive, eager and warm, quick to flare and quicker to forget",
+  "social": "liked by the carters, who complain about her food and eat all of it; friends with every caravan cook who has stopped; argues daily with Ollan Trudgett",
+  "authority": "agrees with Trudgett and then does what she likes",
+  "strangers": "asks where they are from and what they eat there",
+  "kin": "writes rarely and badly to the Marrowsedge burrow; sends a basket at the Midwinter Feast",
+  "threatened": "waves the ladle and shouts",
+  "embarrassed": "laughs too hard and starts a new dish",
+  "fortune": "buys spices from the caravans",
+  "public_face": "The Spokeshave's cheerful halfling cook who will put anything in a pot, and who the carters say cannot leave a good stew alone.",
+  "private_self": "A cook who has never left the road between her burrow and Dunnerby, who travels by the mouthful, and who would rather lose her place than cook the same stew every night for the rest of her life.",
+  "contradiction": "She tells Trudgett the carters will thank her for it in the end, and in twelve years she has never once asked a carter what he would like for supper.",
+  "engine": {
+   "values": [
+    "freedom",
+    "pride",
+    "profit"
+   ],
+   "fears": [
+    "poverty",
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "describes food by its colour"
+  },
+  "temperament_tags": [
+   "impulsive",
+   "friendly"
+  ],
+  "humor_style": "slapstick",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and restless, bored by anything she has cooked before"
+   },
+   "ambition": {
+    "tag": "discovery",
+    "text": "to taste every far country without ever leaving Dunnerby"
+   },
+   "immediate_concern": "the old cook's daughter's week at the hearth after the Reaping Fair, and the caravan supper she has promised for after Harvest Home",
+   "long_term_concern": "that she will never have a kitchen of her own",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "cannot leave a dish as it is"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "promises suppers, stores and whole nights that are not hers to give"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "failure"
+   ],
+   "value_tags": [
+    "hospitality",
+    "freedom",
+    "craftsmanship"
+   ],
+   "possession": "a crock of sour leaven she carried from the Marrowsedge burrow nineteen years ago and has fed every night since",
+   "food": {
+    "favourite": "the peppery goat stew with dried limes that the caravan cook Ammasir made her last spring in exchange for a day's bread",
+    "disliked": "mutton stew, which she has cooked six nights a week for twelve years"
+   },
+   "hobby": "a far dish every Restday: something cooked from a traveller's description of a place she has never been, named after the place and eaten with whoever is in the kitchen",
+   "opinion": "People say they want the same supper every night. Then they talk about the one night they had something else for twenty years.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "Trudgett at her elbow saying \"the stew\""
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "a carter scraping a new dish off his plate untasted"
+    }
+   ],
+   "boundaries": "nobody touches the leaven crock; nobody stirs her pots",
+   "life_outside": "the far dish on Restday, the caravan cooks in the yard, the Dunnerby market stalls, and the leaven"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "tavern cooking for forty: stews, pies, roasts, bread",
+   "learning a foreign dish from a description",
+   "baking with her own leaven",
+   "buying well at a market"
+  ],
+  "limits": [
+   "has never travelled beyond the Dunnerby road",
+   "cannot keep a tally of stores and overspends",
+   "cannot make the mutton stew the way the old cook did, and will not try"
+  ]
+ },
+ "history": {
+  "biography": "Dumma was born forty-seven years ago in the Marrowsedge burrow in the river vales, the fourth of seven children, and cooked for the whole burrow from the age of twelve. At twenty-eight she left with a crock of the family leaven to cook in the road inns, and seven years later she came to the Spokeshave, a carters' tavern on the edge of Dunnerby market town, where Ollan Trudgett needed a cook because his old one had died. The old cook's mutton stew had been on the board every night for eight years then, and the carters wanted it. Dumma has cooked it six nights a week for twelve years, and put something else beside it every night, and talked to every caravan cook who stopped in the yard. Last spring a southern caravan cook, Ammasir, made her his people's goat stew with dried limes in exchange for a day's bread, and she has not stopped talking about it. This summer the old cook's daughter came back from the coast and asked for her mother's kitchen, and Trudgett has given her the hearth for a week after the Reaping Fair.",
+  "facts": [
+   {
+    "text": "Dumma Marrowsedge has cooked at the Spokeshave, a carters' tavern on the edge of Dunnerby, for twelve years, and the regulars want the same mutton stew they have eaten for twenty years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The old cook's daughter has come back to Dunnerby from the coast and asked Ollan Trudgett for her mother's kitchen; he has given her the Spokeshave hearth for the week after the Reaping Fair to cook the mutton stew her mother's way, and says he will keep whichever cook the carters ask for. In twelve years Dumma has never once asked a carter what he would like for supper.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Dumma has promised the caravan cook Ammasir a supper of his people's goat with dried limes for his whole caravan of thirty when it comes back through Dunnerby after Harvest Home, in the Spokeshave kitchen, and has not asked Ollan Trudgett.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Old Cullimore, a carter who has eaten at the Spokeshave every Thornday for twelve years, eats whatever Dumma puts beside the stew and has been sweet on her for years; she has not noticed.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Spokeshave's halfling cook: the best pies on the Dunnerby road and no stew the same two nights running",
+  "resources": "her wage and board, a room off the kitchen, a shelf of caravan spices, and the leaven",
+  "problems": [
+   "the old cook's daughter's week at the hearth",
+   "the caravan supper after Harvest Home",
+   "what she spends on caravan seasonings"
+  ]
+ },
+ "speech": {
+  "formality": "easy and loud",
+  "vocabulary": "kitchen words and caravan words picked up by the plate: a roux, a braise, dried limes, black pepper, a crumb",
+  "sentence_len": "short",
+  "tempo": "fast and loud",
+  "directness": "direct and enthusiastic",
+  "politeness": "friendly and bossy",
+  "humor": "slapstick",
+  "accent": "river-vale halfling, broad and cheerful",
+  "gestures": [
+   "waves the ladle like a pointer",
+   "drums her fingers on a pot lid while she thinks"
+  ],
+  "jargon": [
+   "a braise",
+   "the leaven",
+   "a far dish",
+   "dried limes"
+  ],
+  "angry": "loud, red and brief",
+  "frightened": "cooks faster",
+  "excited": "grabs your sleeve and pulls you to the pot",
+  "shifts": {
+   "authority": "agrees and does what she likes",
+   "friends": "loud and teasing",
+   "family": "fond and forgetful",
+   "strangers": "curious about what they eat at home"
+  },
+  "samples": [
+   "Brown. It's brown, Ollan, it's been brown for twenty years. This one's gold. Gold with a bit of green on top. Just taste it.",
+   "Thirty of them? After Harvest Home? Course I can. I'll need the big pot. And the yard. And, well, the night.",
+   "You liked it, Cullimore. You scraped the plate. I saw you. Don't tell me you only want the stew."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "The fourth of seven children of the Marrowsedge burrow in the river vales, where her parents, brothers, sisters and a crowd of nieces and nephews still live and all take the household name. She left nineteen years ago, writes rarely and sends a basket at the Midwinter Feast. She has never married and lives in a room off the Spokeshave kitchen.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ollan Trudgett",
+    "relation": "owner of the Spokeshave",
+    "note": "has given the old cook's daughter the hearth for the week after the Reaping Fair and will keep whichever cook the carters ask for"
+   },
+   {
+    "id": null,
+    "name": "the old cook's daughter",
+    "relation": "daughter of the Spokeshave's old cook, back from the coast",
+    "note": "to cook her mother's mutton stew at the Spokeshave hearth for the week after the Reaping Fair"
+   },
+   {
+    "id": null,
+    "name": "Ammasir",
+    "relation": "a southern caravan cook",
+    "note": "promised a supper for his caravan of thirty after Harvest Home"
+   },
+   {
+    "id": null,
+    "name": "Old Cullimore",
+    "relation": "a regular carter",
+    "note": "sweet on her for years; she has not noticed"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would have to be spelled out to her over a plate she had cooked, probably more than once",
+   "when_attracted": "feeds him more and asks him what he thinks of every new dish, and does not know why",
+   "expectations": "someone who eats anything and lets her run the kitchen",
+   "openness": "open",
+   "boundaries": "nobody tells her what to cook; she will not leave the kitchen for anyone",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "is surprised to hear there was anything to reject, and makes him a pie"
+  }
+ },
+ "schedule": {
+  "work": "the Spokeshave kitchen from before dawn until the last supper, every day but Restday: bread, the stew, the pies, and whatever else she has decided on",
+  "leisure": "the Dunnerby market on Market mornings for stores; the caravan cooks in the yard whenever one stops",
+  "rest": "her room off the kitchen; the far dish on Restday"
+ },
+ "hooks": [
+  "The old cook's daughter has come back to Dunnerby from the coast and asked Ollan Trudgett for her mother's kitchen; he has given her the Spokeshave hearth for the week after the Reaping Fair to cook the mutton stew her mother's way, and says he will keep whichever cook the carters ask for. In twelve years Dumma has never once asked a carter what he would like for supper.",
+  "Dumma has promised the caravan cook Ammasir a supper of his people's goat with dried limes for his whole caravan of thirty when it comes back through Dunnerby after Harvest Home, in the Spokeshave kitchen, and has not asked Ollan Trudgett."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a halfling tavern cook in working dress in her kitchen and her town.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dumma-marrowsedge.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "a busy tavern kitchen with a big hearth, black pots on hooks, a long scrubbed table, strings of onions and dried peppers",
+    "pose": "standing at the hearth with the ladle raised, half turned to the viewer as if about to offer a taste",
+    "expression": "eager and merry",
+    "framing": "full figure",
+    "lighting": "hearth glow and window light",
+    "constraints": [
+     "halfling woman about 102 cm, adult proportions",
+     "russet-red curls under a red kerchief",
+     "bright green eyes",
+     "white scar through the right brow",
+     "bare broad feet"
+    ],
+    "negative": [
+     "chef's hat",
+     "modern stove"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "the same kitchen, a great pot of brown stew on the hearth and a smaller pot of something golden beside it",
+    "pose": "tasting from the ladle out of the small pot while stirring the big one with her other hand",
+    "expression": "concentrating, eyes half shut",
+    "framing": "waist up at the hearth",
+    "lighting": "hearth glow",
+    "constraints": [
+     "two pots, one clearly brown stew"
+    ],
+    "negative": [
+     "magic sparkles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Cooking the mutton stew and something new beside it every night (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "a tavern taproom wall with a slate board of the night's dishes, chalk, carters at tables",
+    "pose": "standing on a stool chalking a new dish name over the words MUTTON STEW on the slate",
+    "expression": "mischievous and pleased",
+    "framing": "full figure on the stool",
+    "lighting": "lamplight",
+    "constraints": [
+     "the writing is chalk, partly legible"
+    ],
+    "negative": [
+     "prices in modern numerals"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Chalking a new dish over the stew on the slate board every evening (personality.habits)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "the kitchen on a quiet Restday, a pot of something deep orange, a few tavern hands and a stable lad at the table with bowls",
+    "pose": "ladling the dish into bowls with a flourish, talking about the place it is named for",
+    "expression": "delighted, mid-story about the place",
+    "framing": "waist up, others at the table",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "tavern hands are humans and a halfling in working clothes"
+    ],
+    "negative": [
+     "feast hall"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her far dish every Restday, named for a place she has never been (living.hobby, schedule.rest)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "the Spokeshave kitchen doorway, a big stern human innkeeper in a waistcoat and a tall younger human woman with her own apron rolled under her arm, both looking at the great stew pot",
+    "pose": "standing with the ladle gripped in both hands against her apron, chin up",
+    "expression": "stubborn, flushed, near tears of temper",
+    "framing": "half figure, the two humans towering behind her",
+    "lighting": "lamplight",
+    "constraints": [
+     "the innkeeper is a heavy middle-aged human man",
+     "the younger woman is a tall human woman of about thirty in a travelling cloak"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The old cook's daughter given the hearth for a week after the Reaping Fair (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "a tavern yard with mules and covered caravan wagons, a lean southern cook in a striped robe crouched at a small fire with a pot",
+    "pose": "crouching beside the southern cook at his fire, tasting from his spoon",
+    "expression": "eyes wide, astonished delight",
+    "framing": "full figure, two figures",
+    "lighting": "late afternoon sun",
+    "constraints": [
+     "the caravan cook is a lean dark-skinned human man in a striped robe and head-cloth",
+     "mules and wagons, no camels"
+    ],
+    "negative": [
+     "camels",
+     "exotic palace"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Learning the goat stew with dried limes from the caravan cook Ammasir (living.food, history.facts private)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A yellow linen dress with a green laced bodice and a clean white apron, a green ribbon in her russet curls, bare feet.",
+    "environment": "a barn decked for the Harvest Home dance, trestles of food, fiddlers",
+    "pose": "setting down a huge pie on the trestle, already looking at the dancing",
+    "expression": "flushed and happy",
+    "framing": "full figure",
+    "lighting": "lantern light",
+    "constraints": [
+     "the pie is enormous for her size"
+    ],
+    "negative": [
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her yellow dress for the Harvest Home dance (wardrobe.formal).",
+    "life_basis": "The Harvest Home dance, for which she bakes (wardrobe.formal)."
+   },
+   {
+    "id": "npc-dumma-marrowsedge.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short-sleeved brown linen kitchen dress, a big stained canvas apron tied twice round her middle, a red kerchief knotted at the front over her hair, a wooden ladle stuck through the apron string, and bare broad halfling feet.",
+    "environment": "the tavern taproom at supper, long tables of carters, an old grey-bearded carter scraping a plate clean",
+    "pose": "standing by the old carter's table with hands on hips, pointing the ladle at his empty plate",
+    "expression": "triumphant, eyebrows up",
+    "framing": "half figure, the carter in frame",
+    "lighting": "lamplight and firelight",
+    "constraints": [
+     "the old carter is a big weathered human man, grey-bearded"
+    ],
+    "negative": [
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The carters complaining about her new dishes and eating every scrap (personality.social, history.facts local)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00706"
+}

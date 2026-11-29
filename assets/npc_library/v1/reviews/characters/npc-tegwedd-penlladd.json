@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-tegwedd-penlladd",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:25:36+00:00",
+ "content_hash": "65483ee3ec365adb42618085cee3405a156c13476470e943a5596b86ccb6de96",
+ "contracts": {
+  "s25-mushroom-forager": "9c97ff0a8164d0444b08d0dbedd897205b37734a9671a55d5c75ee2bc9565a73"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: v05 framing now 'waist up, both baskets on her arms in frame', containing kirtle, cape and kerchief. The three-note whistle to warn the steading dogs is distinct in purpose from npc-dunrick-lorrimer's two-note river signal; accepted as natural overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s25-mushroom-forager": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has foraged for the Gwernant inn kitchen at Llanfeidr for eight years, paid by the basket (facts[0]).",
+   "source_standard_evidence": "Motif 1 'cheerful adult female forager' (src_women): seasonal limits and the midden rule for uncertainty; no real-world edibility advice; the misattributed bad basket (facts[1]-[2]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

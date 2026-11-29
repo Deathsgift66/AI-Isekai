@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-shakir-mansur",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:41:09+00:00",
+ "content_hash": "197a64dc767897b728624f9e5265a4b2ad5926a06cd00a2dcf425f4683ed1770",
+ "contracts": {
+  "s06-academy-cook": "272d9006e6749049d71a9841688ee93f519154716d6e7a3c676a62cd6a793f00"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head cook of the Lyceum for twelve years, three hundred fed three times a day (facts[0]).",
+   "source_standard_evidence": "Hearty human cook motif; the dean's separate-meals request agrees with Ymaria's facts[4]; pea-meal flour and the allergy slate backed by facts[1]-[4]. Premise flag with Mabbel Marrowdale adjudicated: both face a cost-cutting bursar, but different devices (flour adulteration vs poison bait) and different motives.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

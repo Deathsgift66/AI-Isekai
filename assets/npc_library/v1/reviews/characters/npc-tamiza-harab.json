@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-tamiza-harab",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:52:42+00:00",
+ "content_hash": "03881228edc5ea6ced40f6fa3685ef93050cc6cf821494e7af08e4d27f11e087",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 2 'young coastwoman' and 'counter clerk' correct; biography 'anything a girl can earn on the wharf' is a general wage statement; 20+3=23."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Main-counter receptionist at the Harnmouth hall for three years; greets every party by name and rank; keeps the bandage reckoning.",
+   "source_standard_evidence": "Receptionist quotas (no motif obligation, plan note): very attractive, apparent 23 (20-28), single/open/attractive; friendly temperament; competent at names, slow with the stamp.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

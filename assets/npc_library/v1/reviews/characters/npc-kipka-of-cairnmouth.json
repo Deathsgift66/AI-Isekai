@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-kipka-of-cairnmouth",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:38:11+00:00",
+ "content_hash": "2b1de802514ed31494a90474ccc8ff222d6c1f4251804070142b3d2bdfddde65",
+ "contracts": {
+  "s38-goblin-merchant": "490e787880af28810805ef7c530afd75af96e0dc144a71dadd5951d3edbaa6e3"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-zabbi-of-wickstair (0.176): both goblin merchants keep something from someone, but the devices differ (hidden hoard from the warren pot vs a lie told to a chandler). Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hidden-hoard secret is one of three u00811 secret facts; ruling on secrets per unit: AUTHORING's 'two in a unit of eight' read as a 25% ratio rounded up, so 3 of 10 complies; the three secrets are different kinds (hoard, unread notice, moved stone) and none is a capped device."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Buys whole barge-loads at Brindlelock wharf and sells by the handful to six warrens for twelve years (facts[0]).",
+   "source_standard_evidence": "Motif 6 wholesale trader: breaking bulk, credit with barge-masters, the Cardellan agency offer (facts[1]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

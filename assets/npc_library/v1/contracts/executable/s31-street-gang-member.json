@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s31-street-gang-member",
+   "source_digest": "86f01edcc91c4c7c68f254af64d5ab0f410f755e2f47fb595ceea386c8acdbdc",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:29:32+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 40,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women",
+     "minimum": 24,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s31-street-gang-member (Street Gang Member): 64 people, 16 motifs, requires none; standard opens 'Four per motif, target 40 men and 24 women'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual affiliations, motives and documented actions, never minors or automatic hostility) is checked per character.",
+    "demographics_and_maturity": "Section 31 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '20\u201360' is a plain range, so it compiles as a hard bracket apparent_age between [20, 60] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_men>=40 (gender in ['male', 'man']); src_women>=24 (gender in ['female', 'woman']). Source: 'Four per motif, target 40 men and 24 women.'. Numbers match the row and the section's category 'Proposed targets' sentence. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; half_elf; beastkin; dwarf; orc; halfling; gnome' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "Source 'Four per motif' encoded as motif_minimums 4 each (sum 64 = qty 64).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Source boundaries: Eight illustrative eight-member encounter cohorts, leaders separate; These are character-review checks.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: actual affiliations, motives and documented actions, never minors or automatic hostility.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [20,60] verified against the plain apparent-age column; 2 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "b26168b485db0221fc6623a4432d01c8566443e833e4b18439277f7ac00566b6",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

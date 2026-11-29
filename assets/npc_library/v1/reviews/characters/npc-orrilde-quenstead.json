@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-orrilde-quenstead",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:32:09+00:00",
+ "content_hash": "e5485c94b8c0c87d69f19e2638b3baa1118ea22790c14ec710268633d7c3726e",
+ "contracts": {
+  "s17-antidote-alchemist": "43b865e52c6929a9bd2b33e19bfd92bdb3d66d66a212aca7f9bddb7f7311e35e"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance; new devices grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact, no fabricated past; NPC-30 slot 05 and slot 08 checked; validate 0 errors 0 warnings. Fixed: the undocumented 'captain blaming her' is gone from history.problems; facts[1] now credits the pricing maxim to 'the antidote maker who apprenticed her', agreeing with the biography. Shy-worker flaw replaced by 'cannot say no to the guild hall'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-antidote-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Antidote shop the Green Door six years, open at any hour (facts[0]); below-apothecary price (facts[1]); limited antivenom supply (facts[2]).",
+   "source_standard_evidence": "Motif 'compassionate emergency supplier'; no certain antidote (limits); starborn born to her own family, never temple-registered (facts[5]).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

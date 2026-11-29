@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s37-multicultural-settlement-leader",
+   "source_digest": "e22a4f56924769ab5f96db86cb4cb0c37b8fc04e2bdde7d773efc0c281817d5d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:16:09+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 196: 10 people, 'Two reserves; actual mandate and demographic setting.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 37 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 30\u201375 from the plain age column '30\u201375 adults' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: none; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'human; half_elf; dwarf; halfling; beastkin; orc; gnome; goblin'; compiled no species predicate (preference list, not a hard set). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 10). Reserves beyond one per motif vary freely.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Naming per section 37 multicultural society: regional/household conventions for the actual species; reciprocal household links. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "67d52859ddadf0a2771f8d8ba828849c9758898dc5b40ea611e8e4fa590055bf",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

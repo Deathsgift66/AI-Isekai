@@ -1,0 +1,64 @@
+{
+ "character_id": "npc-ulfar-kettilsen",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:06:47+00:00",
+ "content_hash": "31d05b0454c8b22cc64111ea1c5d170ea19be5a8f4b4243f016e2c2d585da0e1",
+ "contracts": {
+  "s21-butcher": "ff141ad74cd5f29c14404523df786e0cb29efa07e8cbc19715576690d3514205"
+ },
+ "findings": [
+  {
+   "id": "pigeon-loft",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Pigeon loft hobby repeats Cadel Brynog's (batch 1)."
+  },
+  {
+   "id": "rating",
+   "severity": "warning",
+   "resolved": true,
+   "note": "PG-13 throughout for a facial scar only; harmless but PG would do."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s21-butcher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Kettilsen's on Shambles Lane: buys on the hoof at the Moonday market, town slaughter yard, own cold cellar; mutton three, pork four, beef five coppers the pound; free bones on Market day.",
+   "source_standard_evidence": "Apparent 40; intimidating but kind butcher (motif 1); body_build sturdy supports the sturdy quota; no graphic imagery.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

@@ -1,0 +1,498 @@
+{
+  "_note": "Economy steps 2 and 3 (owner direction 2026-11-22; docs/working/ECONOMY_CRAFTING_PLAN_2026-11-22.md). What a craft needs is real goods the maker holds, read before the roll (referee craft proposal) and used up on the make (outcomes._craft, effects item.make): never a thing from nothing. A named recipe matches the object's head noun and gives its exact needs, its kind, its worth and where it must be made; otherwise the verb's default needs apply (any one of the listed sets). `ambient`: the verb's material is found about a place (a stick to carve) and needs nothing held. Difficulty (`by_difficulty`) scales the needs and whether a workplace is required. The projector never reads this file, so it is not part of rules_version.",
+  "verbs": {
+    "forge": {
+      "needs": [
+        {
+          "iron": 1
+        }
+      ],
+      "place_tags": [
+        "craft"
+      ]
+    },
+    "cook": {
+      "needs": [
+        {
+          "meat": 1
+        },
+        {
+          "bread": 1
+        },
+        {
+          "herb": 1
+        }
+      ]
+    },
+    "brew": {
+      "needs": [
+        {
+          "herb": 1
+        }
+      ],
+      "place_tags": []
+    },
+    "sew": {
+      "needs": [
+        {
+          "cloth": 1
+        },
+        {
+          "leather": 1
+        }
+      ]
+    },
+    "mend": {
+      "needs": [
+        {
+          "cloth": 1
+        },
+        {
+          "leather": 1
+        },
+        {
+          "rope": 1
+        }
+      ]
+    },
+    "repair": {
+      "needs": [
+        {
+          "rope": 1
+        },
+        {
+          "iron": 1
+        },
+        {
+          "leather": 1
+        }
+      ]
+    },
+    "fix": {
+      "needs": [
+        {
+          "rope": 1
+        },
+        {
+          "iron": 1
+        },
+        {
+          "leather": 1
+        }
+      ]
+    },
+    "build": {
+      "needs": [
+        {
+          "rope": 1
+        }
+      ]
+    },
+    "craft": {
+      "needs": [
+        {
+          "rope": 1
+        },
+        {
+          "cloth": 1
+        },
+        {
+          "leather": 1
+        }
+      ]
+    },
+    "carve": {
+      "ambient": true
+    }
+  },
+  "recipes": [
+    {
+      "names": [
+        "nail",
+        "nails"
+      ],
+      "verbs": [
+        "forge",
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "iron": 1
+      },
+      "kind": "metalwork",
+      "value_max": 4,
+      "place_tags": [
+        "craft"
+      ]
+    },
+    {
+      "names": [
+        "knife",
+        "blade"
+      ],
+      "verbs": [
+        "forge",
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "iron": 1,
+        "leather": 1
+      },
+      "kind": "metalwork",
+      "value_max": 10,
+      "place_tags": [
+        "craft"
+      ]
+    },
+    {
+      "names": [
+        "horseshoe",
+        "horseshoes"
+      ],
+      "verbs": [
+        "forge",
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "iron": 2
+      },
+      "kind": "metalwork",
+      "value_max": 8,
+      "place_tags": [
+        "craft"
+      ]
+    },
+    {
+      "names": [
+        "arrowhead",
+        "arrowheads"
+      ],
+      "verbs": [
+        "forge",
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "iron": 1
+      },
+      "kind": "metalwork",
+      "value_max": 4,
+      "place_tags": [
+        "craft"
+      ]
+    },
+    {
+      "names": [
+        "hook",
+        "hooks"
+      ],
+      "verbs": [
+        "forge",
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "iron": 1
+      },
+      "kind": "metalwork",
+      "value_max": 4,
+      "place_tags": [
+        "craft"
+      ]
+    },
+    {
+      "names": [
+        "pouch",
+        "purse"
+      ],
+      "verbs": [
+        "sew",
+        "craft",
+        "make",
+        "stitch"
+      ],
+      "needs": {
+        "leather": 1
+      },
+      "kind": "sewing",
+      "value_max": 5
+    },
+    {
+      "names": [
+        "glove",
+        "gloves"
+      ],
+      "verbs": [
+        "sew",
+        "craft",
+        "make",
+        "stitch"
+      ],
+      "needs": {
+        "leather": 1
+      },
+      "kind": "sewing",
+      "value_max": 6
+    },
+    {
+      "names": [
+        "bag",
+        "sack"
+      ],
+      "verbs": [
+        "sew",
+        "craft",
+        "make",
+        "stitch"
+      ],
+      "needs": {
+        "cloth": 1
+      },
+      "kind": "sewing",
+      "value_max": 6
+    },
+    {
+      "names": [
+        "shirt",
+        "tunic"
+      ],
+      "verbs": [
+        "sew",
+        "craft",
+        "make",
+        "stitch"
+      ],
+      "needs": {
+        "cloth": 2
+      },
+      "kind": "sewing",
+      "value_max": 10
+    },
+    {
+      "names": [
+        "cloak"
+      ],
+      "verbs": [
+        "sew",
+        "craft",
+        "make",
+        "stitch"
+      ],
+      "needs": {
+        "cloth": 3
+      },
+      "kind": "sewing",
+      "value_max": 14
+    },
+    {
+      "names": [
+        "stew",
+        "soup",
+        "broth"
+      ],
+      "verbs": [
+        "cook",
+        "make"
+      ],
+      "needs": {
+        "meat": 1
+      },
+      "kind": "food",
+      "value_max": 4
+    },
+    {
+      "names": [
+        "salt meat",
+        "salted meat",
+        "jerky"
+      ],
+      "verbs": [
+        "cook",
+        "make",
+        "cure"
+      ],
+      "needs": {
+        "meat": 1,
+        "salt": 1
+      },
+      "kind": "food",
+      "value_max": 6
+    },
+    {
+      "names": [
+        "tea",
+        "infusion"
+      ],
+      "verbs": [
+        "brew",
+        "make"
+      ],
+      "needs": {
+        "herb": 1
+      },
+      "kind": "draught",
+      "value_max": 3
+    },
+    {
+      "names": [
+        "draught",
+        "tonic"
+      ],
+      "verbs": [
+        "brew",
+        "make"
+      ],
+      "needs": {
+        "herb": 1
+      },
+      "kind": "draught",
+      "value_max": 3
+    },
+    {
+      "names": [
+        "poultice",
+        "salve"
+      ],
+      "verbs": [
+        "brew",
+        "make",
+        "craft"
+      ],
+      "needs": {
+        "herb": 2
+      },
+      "kind": "draught",
+      "value_max": 5
+    },
+    {
+      "names": [
+        "snare",
+        "trap"
+      ],
+      "verbs": [
+        "craft",
+        "make",
+        "build"
+      ],
+      "needs": {
+        "rope": 1
+      },
+      "kind": "handiwork",
+      "value_max": 5
+    },
+    {
+      "names": [
+        "net"
+      ],
+      "verbs": [
+        "craft",
+        "make",
+        "build"
+      ],
+      "needs": {
+        "rope": 2
+      },
+      "kind": "handiwork",
+      "value_max": 8
+    },
+    {
+      "names": [
+        "rope ladder"
+      ],
+      "verbs": [
+        "craft",
+        "make",
+        "build"
+      ],
+      "needs": {
+        "rope": 2
+      },
+      "kind": "handiwork",
+      "value_max": 8
+    },
+    {
+      "names": [
+        "torch",
+        "torches"
+      ],
+      "verbs": [
+        "craft",
+        "make"
+      ],
+      "needs": {
+        "cloth": 1
+      },
+      "kind": "handiwork",
+      "value_max": 3
+    },
+    {
+      "names": [
+        "spoon",
+        "bowl",
+        "cup",
+        "figurine",
+        "toy",
+        "bird",
+        "pipe",
+        "whistle"
+      ],
+      "verbs": [
+        "carve",
+        "whittle",
+        "make"
+      ],
+      "needs": {},
+      "kind": "carving",
+      "value_max": 6
+    },
+    {
+      "names": [
+        "bread",
+        "loaf",
+        "loaves"
+      ],
+      "verbs": [
+        "bake",
+        "make"
+      ],
+      "needs": {
+        "flour": 1
+      },
+      "kind": "food",
+      "value_max": 1,
+      "place_tags": [
+        "food",
+        "craft"
+      ],
+      "workplace": "oven",
+      "as": "loaf of bread"
+    }
+  ],
+  "by_difficulty": {
+    "_note": "scale: each need times this, rounded up, at least 1 (Easy: a lighter hand with materials); workplace: whether a recipe's place_tags must be met (Easy: work anywhere). keep_on_failure: a failed attempt keeps its materials (Easy) instead of wasting them on a botched piece.",
+    "easy": {
+      "scale": 0.5,
+      "workplace": false,
+      "keep_on_failure": true
+    },
+    "moderate": {
+      "scale": 1.0,
+      "workplace": true,
+      "keep_on_failure": false
+    },
+    "realism": {
+      "scale": 1.0,
+      "workplace": true,
+      "keep_on_failure": false
+    },
+    "unset": {
+      "scale": 1.0,
+      "workplace": true,
+      "keep_on_failure": false
+    }
+  },
+  "missing": "you have no {what} to work with",
+  "elsewhere": "that needs {place} to work in"
+}

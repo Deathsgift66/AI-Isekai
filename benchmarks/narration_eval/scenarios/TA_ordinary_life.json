@@ -1,0 +1,121 @@
+{
+  "id": "TA",
+  "audit": 11,
+  "title": "Ordinary life",
+  "summary": "Sustained everyday interactions in familiar places; does the writing hold without constant drama?",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "day one",
+      "inputs": [
+        "look around",
+        "ask the innkeeper \"how much is bread?\"",
+        "go to Dackseaham Market",
+        "ask the stallholder \"how much is bread?\"",
+        "ask the stallholder about rumours",
+        "go to Arn's Forge",
+        "say \"hello\" to the smith",
+        "wait until evening"
+      ]
+    },
+    {
+      "name": "day two",
+      "inputs": [
+        "go to The Broken Oak",
+        "say \"good morning\" to the innkeeper",
+        "ask the innkeeper about rumours",
+        "wait until morning",
+        "go to Dackseaham Market",
+        "say \"thank you\" to the stallholder",
+        "go to South Gate",
+        "say \"hello\" to the gate warden",
+        "wait until evening"
+      ]
+    }
+  ],
+  "evaluation_questions": [
+    "Does a quiet turn read as pleasant and specific, or as filler?",
+    "Are details (price, weather, who is where) consistent with state?",
+    "Does any turn force a plot hook?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "offline_note": "the scripted narrator measures templates only",
+  "state_checks": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:smith"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:gate warden"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 1
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:stallholder",
+      "min": 1
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:smith",
+      "min": 1
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:gate warden",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": "ordinary_life_has_no_hooks",
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "offer_errand",
+            "share_clue"
+          ],
+          "max": 0
+        }
+      ]
+    }
+  ]
+}

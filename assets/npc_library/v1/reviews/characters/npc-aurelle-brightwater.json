@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-aurelle-brightwater",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b3-3",
+ "timestamp": "2026-11-25T22:49:34+00:00",
+ "content_hash": "4fcd5abe56e7585a0d22ecd4e74e32eb07d888477138188eb1345bae7391b1fc",
+ "contracts": {
+  "s45-wedding-planner": "f086b6cdb154c4b76b9e545884c235e975451a6947fc15da4c0317360a0e215b",
+  "s44-adult-who-does-not-want-a-romantic-relationship": "29012afa97548810a24c139fab2ab7cd80fa510cd8e1be6ec3153455e35f60ce"
+ },
+ "findings": [
+  {
+   "id": "concordance-count",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Possession calls the concordance 'a fat ledger' while the biography says three volumes; trivial, accepted with a point off continuity."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Checklist confirmed: canonical weekdays only; festivals from rules/place.json; copper/silver/gold only; no metric units in prose; every hook backed by an explicit history fact with its specifics; no fabricated past; ages and durations add up."
+  },
+  {
+   "id": "side-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side and place names checked against all 300 profiles (equal or one edit away): no clash beyond intended shared places of the same cast."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-wedding-planner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seventeen years planning weddings between peoples and rites in Port Ivel, one gold a planning, a concordance of eleven peoples' customs.",
+   "source_standard_evidence": "Apparent 33 (22-70); cross-cultural ceremony specialist motif.",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s44-adult-who-does-not-want-a-romantic-relationship": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Content unmarried by choice; turns aside advances and matchmaking; a rival's bad-luck rumour is the pressure, not loneliness.",
+   "source_standard_evidence": "Career-focused adult motif; not_seeking, romance closed, never framed as lonely.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

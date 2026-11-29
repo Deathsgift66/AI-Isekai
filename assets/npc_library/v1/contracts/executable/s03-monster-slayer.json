@@ -1,0 +1,93 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s03-monster-slayer",
+   "source_digest": "8d531260bf3cf8b988eb2b0f54b7e5c0a7a09a1a4d717b1920239b0a8f1b9f72",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:14:45+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      60
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "mixed_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 49: Monster Slayer, 6 people. Standard: \"Specific canonical prey experience, equipment and limits; reputation based on credible verified achievements. No automatic monster kills or universal expertise.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: mixed_women>=1; mixed_men>=1.",
+    "demographics_and_maturity": "Section 03: all martial templates adults, no minors; category requires both men and women in each role (gate 1), compiled as mixed_women>=1 and mixed_men>=1; apparent-age column '25\u201360' is a plain range, compiled as hard bracket appearance.apparent_age between [25, 60] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'human; dwarf; wood_elf; beastkin; orc; high_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('Specific canonical prey experience, equipment and limits') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "6 motifs (Human experienced general monster hunter; dwarf armored-creature specialist; wood elf forest-monster specialist; beastkin tracking specialist; orc giant-beast veteran; high elf magical-creature scholar-fighter) each minimum 1; sum 6 <= qty 6, leaving 0 free slots for credible variation; gendered motifs (e.g. 'female' archetypes) are consistent with the new both-gender quotas",
+    "occupation_or_overlay_and_relationships": "Occupational martial class as primary role; class is not an entitlement to powers or equipment, rank independent of class, no fixed party memberships; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 03 inherits section 01 naming/art rules; functional combat clothing, bold off-duty fashion only where personality fits; no real-world operational weapon instruction",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'No automatic monster kills or universal expertise' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [
+    {
+     "id": "strengthened",
+     "severity": "warning",
+     "resolved": true,
+     "note": "quotas women>=1 and men>=1 added (section 03: 'include both men and women ... in each role'; gate 1 'verify both genders')"
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "36407d015ac91e8cc7f33443b63a8b867c21c4ac2714415a540f5c0bbd50f423",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

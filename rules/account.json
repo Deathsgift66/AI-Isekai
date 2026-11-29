@@ -1,0 +1,86 @@
+{
+  "version": 2,
+  "note": "Account usage ledger (docs/proposals/account_ledger_v1.md). Operator data, not campaign canon: never read by replay or projection, not in project.REPLAY_RULES. Monthly turns and prices come from rules/pricing.json tiers (one source); this file adds what pricing.json lacks.",
+  "tiers": {
+    "adventurer": {"genesis_credits": 3},
+    "hero": {"genesis_credits": 4},
+    "legend": {"genesis_credits": 6},
+    "extreme": {
+      "genesis_credits": 6,
+      "status": "provisional: pending full-use cost testing; more turns do not mean more Genesis credits"
+    },
+    "trial": {
+      "usd": 0.0,
+      "monthly_ai_turns": 30,
+      "genesis_credits": 1,
+      "lifetime": true,
+      "note": "the free trial: 30 turns and 1 Genesis credit in total, not monthly",
+      "rate": {"requests_per_minute": 20, "free_per_minute": 10, "free_per_day": 500},
+      "abuse_controls": "one trial per verified identity, payment instrument and device (service layer, not built offline); tighter rate limits here"
+    }
+  },
+  "tier_aliases": {"low": "adventurer", "mid": "hero", "high": "legend"},
+  "allowance_status": "planned commercial allowances (owner, 2026-11-05), not yet cost-validated guarantees",
+  "period": "calendar month, UTC (YYYY-MM); TODO owner: anchor to the subscription renewal date when billing exists",
+  "exhaustion_mode": "local_only",
+  "exhaustion_modes": {
+    "local_only": "owner ruling: local, deterministic actions the engine narrates itself (the reflex lane) continue, rate-limited; anything needing AI narration, generated NPC dialogue or new world content waits for renewal or an authorised purchase; every read stays available",
+    "read_only": "alternative: no request may append to campaign history; reads, settings and reports still work"
+  },
+  "canon_write_commands": ["correct", "gift", "feed", "restrain", "difficulty", "character", "pronouns", "appearance"],
+  "canon_write_note": "slash commands that append events to the campaign (checked by test_account_canon_gate against turn.WRITE_COMMANDS): held when the subscription has lapsed and in the read_only exhaustion mode. Settings that write only a campaign setting (pace, voice, mortality, confirm, style, flag, rest) are not listed",
+  "renarrate_per_day": 10,
+  "renarrate_when_exhausted": true,
+  "disclose_commands": [],
+  "assist_fraction": 0.05,
+  "assist_note": "unexpected model calls in requests that are free to the player (a referee call that ends in a confirmation, a failed turn's paid calls, a free command that called a model) are absorbed by an operator-funded assist budget of this fraction of the monthly allowance; past it the account raises an operator alert",
+  "rate": {
+    "requests_per_minute": 60,
+    "free_per_minute": 30,
+    "free_per_day": 3000
+  },
+  "genesis": {
+    "max_open": 1,
+    "open_expires_hours": 24,
+    "free_abandons_per_credit": 1,
+    "max_attempts": 3,
+    "note": "a credit is reserved at the request, finalised on success, released on failure; the cycle in which Genesis begins pays; at most max_attempts generation attempts, then the credit is released. An opening generated but never committed is abandoned: each cycle the first (credits x free_abandons_per_credit) abandons are free, after that a new Genesis is charged when it starts (refunded only on a system-side failure)"
+  },
+  "retention": {
+    "archive_months": 24,
+    "notice_days": [90, 30],
+    "ledger": "kept for the legal retention period after the account closes; survives campaign deletion and archival",
+    "TODO": "legal: statutory retention period of ledger rows per jurisdiction"
+  },
+  "cost_targets": {
+    "blended_usd_per_accepted_turn": 0.0014,
+    "stretch_usd_per_accepted_turn": 0.00105,
+    "note": "ordinary gameplay only; Genesis is measured separately and added to full-subscriber profitability; estimates until paid testing is authorised"
+  },
+  "settle": {
+    "stale_after_s": 120,
+    "scan_margin_s": 300
+  },
+  "ai_ok_outcomes": ["end_turn", "stop_sequence", "max_tokens"],
+  "action_authorisers": ["intent", "confirm", "referee", "offer"],
+  "classes": {
+    "gameplay_ai": [1, 1],
+    "local_action": [1, 0],
+    "observation": [0, 0],
+    "free_command": [0, 0],
+    "ai_command": [0, 1],
+    "clarify": [0, 0],
+    "confirm": [0, 0],
+    "cancelled": [0, 0],
+    "failed": [0, 0],
+    "rate_limited": [0, 0],
+    "renarrate": [0, 0],
+    "exhausted": [0, 0],
+    "archived": [0, 0],
+    "disclosure": [0, 0],
+    "replayed": [0, 0],
+    "rejected": [0, 0],
+    "genesis": [0, 0],
+    "review_free": [1, 0]
+  }
+}

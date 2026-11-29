@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-tamsel-farrowick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:34:57+00:00",
+ "content_hash": "cbbbd396b1a4c6cea22598fb6287400e935752fd8d3070fe704cce8123b53c16",
+ "contracts": {
+  "s21-town-baker": "f06321deb64ecccc92be110cc291c459f914b051c3137a3a7bdcecd6545d9bc3",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "hook-passive",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (not asking about Sabeth's past) is a standing state rather than a lever; acceptable, backed by private fact 3."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-town-baker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the Farrowick Bakehouse oven on Cobble Rise: brown and rye at two coppers, manchet four, seed buns a copper; forty loaves daily to the Lantern Inn and twenty to the carters' hall; dawn bake, dear flour, cracked oven floor.",
+   "source_standard_evidence": "Apparent 41 in 25-65; practical male baker (motif 2), inherited oven, guild assize, ordinary and conflict-avoidant.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal spouse link with Sabeth, fifteen years married, shared household hh-farrowick-bakehouse.",
+   "source_standard_evidence": "Artisan household partners (motif 2): he bakes, she keeps books and contracts; married/unavailable.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

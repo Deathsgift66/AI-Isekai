@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-doolie-fernbrake",
+ "status": "complete",
+ "identity": {
+  "full_name": "Doolie Fernbrake",
+  "preferred_name": "Doolie",
+  "titles": [],
+  "pronunciation": "DOO-lee FERN-brake",
+  "aliases": [
+   "Mistress Long Table",
+   "Doolie of the last house"
+  ],
+  "pronoun": "she",
+  "culture": "halfling river-vale family, keeper of the last inn on a frontier road",
+  "origin": "born in the Fernbrake burrow at Puddingford in the river vales, to a family of barge cooks",
+  "social_class": "working; keeps the inn on a lease from the county and lives on what the table brings in",
+  "occupation": "keeper of the Long Table, the last inn on the Haybarrow road before the Murkwell forest, two miles below Fort Ashdale",
+  "engine_role": "innkeeper",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the vale speech of the river halflings"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "road"
+   ],
+   "site": "the Long Table, a timber inn with a dug burrow cellar at the end of the Haybarrow road where it enters the Murkwell forest",
+   "availability": "at the long table from noon until the last guest goes up; in the burrow kitchen from before dawn",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "halfling",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "roles": [
+   "s36-frontier-innkeeper"
+  ]
+ },
+ "appearance": {
+  "height_cm": 104,
+  "build": "small, round and strong, soft through the middle, with wide hips",
+  "body_build": "plump",
+  "proportions": "a round face on a short neck, strong forearms, wide hips, small broad bare feet",
+  "skin": "fair and rosy, flushed at the cheeks from the kitchen fire, with a dusting of freckles over the nose and the backs of the hands",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "long",
+   "texture": "thick and tightly curled",
+   "style": "piled up and tied with a strip of rag, curls escaping at the neck and temples"
+  },
+  "eyes": {
+   "color": "bright grey",
+   "shape": "round and wide-set, quick, with laughter lines at the corners"
+  },
+  "face": {
+   "structure": "round and full-cheeked with a small firm chin",
+   "brows": "dark straight brows, often raised",
+   "nose": "short and snub",
+   "lips": "full, wide and nearly always moving",
+   "jaw": "soft and rounded"
+  },
+  "facial_hair": "none",
+  "grooming": "washes her face and feet at the pump at dawn and pins her hair up for the day without a glass",
+  "species_features": "halfling: small and sturdy, quick hands, tough bare feet, tight curls",
+  "marks": [
+   "freckles across the nose and the backs of her hands",
+   "a shiny white burn scar across the inside of the left wrist from the bread oven"
+  ],
+  "posture": "stands with a hip cocked and a ladle or a jug in one hand, turned towards the door",
+  "accessories": [
+   "a copper ladle with a hooked handle on her apron string",
+   "a dishcloth over one shoulder"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "grey",
+   "build": "heavy",
+   "mark": "freckles"
+  },
+  "master": "A small, round, strong halfling woman who looks about thirty-two, 104 cm, soft through the middle and wide in the hips. Fair rosy skin flushed at the cheeks, freckles across her snub nose and the backs of her hands. Thick, tightly curled chestnut-brown hair piled up and tied with a rag, curls escaping at the neck. Round, wide-set bright grey eyes with laughter lines under dark straight brows; a round full-cheeked face, a full wide mouth mid-word, a small firm chin. She wears a rust-red wool dress with rolled sleeves, a blue-and-white checked apron, a green knitted shawl crossed over her chest, bare feet, and a copper ladle hung from her apron string.",
+  "apparent_age": 32,
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+  "work": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+  "travel": "the rust-red dress with a hooded brown cloak and wooden pattens strapped on for the mud of the Haybarrow road",
+  "formal": "A dress of cornflower-blue wool with a laced black bodice over a white linen chemise with full sleeves, a short red shawl pinned with a pewter brooch, a ribbon of the same red in her hair, and bare feet.",
+  "combat": null,
+  "seasonal": "a quilted brown wool jacket over the dress from the Lamp Vigil to Thaw Day, and the kitchen fire",
+  "palette": "rust red, cornflower blue, checked blue and white, moss green",
+  "materials": "wool, linen, knitted yarn, copper",
+  "quality": "sturdy working wool, mended and clean; one good fair dress",
+  "customs": "a vale halfling goes barefoot indoors and out except in deep mud; a host wears the ladle where guests can see it",
+  "upkeep": "washes the aprons every Restday and hangs them across the yard like flags"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "caring for anyone who comes to the table, paid or not",
+   "the trade of the road and a fair coin for a fair supper",
+   "her free hand in her own inn"
+  ],
+  "fears": [
+   "having to turn somebody away from the table",
+   "the inn going under and her going home to Puddingford a failure"
+  ],
+  "goals": {
+   "short": [
+    "get the fort to redeem the hundred and eighty tokens",
+    "keep Sergeant Cobblin's recruiting book off her table"
+   ],
+   "long": [
+    "buy the Long Table's lease outright and add a second loft before the settlers' road opens through the forest"
+   ]
+  },
+  "motivation": "She wants the Long Table full every night and nobody at it hungry, and she wants it to be hers.",
+  "principles": [
+   "a place is set before anyone is asked anything",
+   "no business at the long table, only supper",
+   "nobody goes away hungry for want of coin"
+  ],
+  "strengths": [
+   "feeds forty at one sitting from one kitchen",
+   "remembers every regular's name, troubles and what they will not eat",
+   "laughs a quarrel down before it starts"
+  ],
+  "weaknesses": [
+   "lets the coin side of the house slide while she talks",
+   "takes on every stray's troubles",
+   "cannot say no to a hungry face, even when she should"
+  ],
+  "habits": [
+   "sets a bowl, a spoon and a cup at the long table for anyone who comes through the door before she asks a single question",
+   "drops every token she takes into a fat pottery pig on the shelf over the hearth, and tips the pig out on the table to count on Restday night",
+   "flicks the dishcloth at the shoulders of people she likes as she passes behind them"
+  ],
+  "humor": "teasing and quick; gives every soldier and prospector a nickname by the second night",
+  "temperament": "cheerful, loud and generous; slow to worry and quick to laugh; stubborn about the table",
+  "social": "the hub of the last mile of the Haybarrow road: soldiers, prospectors, settlers and the odd forester all come to her",
+  "authority": "teases officers to their faces and argues with the fort's paymaster across her own table",
+  "strangers": "sets a place, then asks their name, their road and whether they like barley",
+  "kin": "sends a letter downriver to her mother at Puddingford every Reaping Fair and goes home for the Midwinter Feast when the snow allows",
+  "threatened": "stands on the bench so she can see everyone and tells the room plainly what happens next",
+  "embarrassed": "laughs, too loud, and goes for more bread",
+  "fortune": "puts it into the lease fund and then spends half of it on someone else's boots",
+  "public_face": "Doolie of the Long Table, who never turned anyone away and knows everyone's name on the frontier road.",
+  "private_self": "A woman who left the vale because her mother's kitchen would never be hers, and who is privately frightened by how near the edge of losing her own she is.",
+  "contradiction": "She holds that nobody should go hungry for want of coin, yet she is furious with the fort for doing to her exactly what she does for everyone else: feeding on trust.",
+  "engine": {
+   "values": [
+    "mercy",
+    "profit",
+    "freedom"
+   ],
+   "fears": [
+    "poverty",
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "sets a place before asking"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "playful_teasing"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "loud, busy and pleased with a full table"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "to buy the Long Table's lease outright and add a second loft before the settlers' road opens through the forest"
+   },
+   "immediate_concern": "a hundred and eighty fort tokens the fort will not redeem, and the brewer's bill",
+   "long_term_concern": "that the settlers' road will bring a bigger inn with a stone front and leave hers the last house on an old road",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "keeps her accounts in a pottery pig, slate marks and her head, and loses track"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "will feed anyone on trust and then cannot ask them for the money"
+   },
+   "fear_tags": [
+    "poverty",
+    "failure"
+   ],
+   "value_tags": [
+    "hospitality",
+    "community",
+    "independence"
+   ],
+   "possession": "a copper ladle with a hooked handle that she won at nineteen at the Puddingford barge cooks' contest, which she wears on her apron string",
+   "food": {
+    "favourite": "fried duck eggs on toasted rye with a fistful of chives, eaten at the stove before anyone else is up",
+    "disliked": "army biscuit, because soldiers keep trying to pay her in it"
+   },
+   "hobby": "growing sunflowers along the yard fence against the stable hand's row, for the tallest every summer, the heights cut on the gatepost; he has won two summers of the last three",
+   "opinion": "A full table keeps more peace on a frontier than a fort does.",
+   "triggers": [
+    {
+     "tag": "broken_promises",
+     "text": "anyone who eats on trust and does not come back to pay"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "officers who treat her table as part of the fort"
+    }
+   ],
+   "boundaries": "no business at the long table; no fighting in the house; nobody goes up to the loft with a drawn blade; nobody turned away hungry",
+   "life_outside": "her sunflowers, letters home to Puddingford, the Reaping Fair at Haybarrow, the burrow kitchen before dawn"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "cooking for forty from one kitchen",
+   "brewing small beer and baking in a clay oven",
+   "keeping a rough frontier room peaceable",
+   "remembering every guest"
+  ],
+  "limits": [
+   "poor at accounts",
+   "no fighting skill; she sends for the fort",
+   "reads and writes only slowly"
+  ]
+ },
+ "history": {
+  "biography": "Doolie was born in the Fernbrake burrow at Puddingford in the river vales, into a family of barge cooks, and at nineteen she won the Puddingford barge cooks' contest and its copper ladle. Her mother's kitchen was never going to be hers, and at twenty-seven she took the county lease on the Long Table, the last inn on the Haybarrow road before the Murkwell forest, two miles below Fort Ashdale, with her savings and a loan from her uncle that she paid off in four years. For eleven years she has fed soldiers, prospectors and settlers at one long table: supper two copper, a place in the long loft four copper, ale a copper a cup, and those with no coin chop wood or scour pots. She has never turned anyone away. The fort's soldiers pay in lead tokens stamped with a tower, a token for a supper, and every month the fort's paymaster used to redeem them in silver. The new paymaster, Paymaster Tabitha Bulstrode, has refused since Thaw Day, saying the old paymaster issued more tokens than the fort's books show; Doolie now holds a hundred and eighty tokens, thirty-six silver's worth, and her brewer at Haybarrow wants paying. Paymaster Bulstrode has offered to redeem half of them if Doolie lets Sergeant Cobblin sit at the long table every Market to sign up recruits.",
+  "facts": [
+   {
+    "text": "Has kept the Long Table, the last inn on the Haybarrow road before the Murkwell forest, for eleven years, and has never turned anyone away for want of coin: those without it chop wood or scour pots.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Charges two copper for supper, four copper for a place in the long loft, and a copper a cup for ale.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Fort Ashdale's soldiers pay her in lead tokens, a token for a supper; since Thaw Day the new paymaster, Paymaster Tabitha Bulstrode, has refused to redeem them, saying the old paymaster issued more tokens than the fort's books show, and Doolie holds a hundred and eighty tokens, thirty-six silver's worth.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Paymaster Tabitha Bulstrode has offered to redeem half of Doolie's tokens if she lets Sergeant Cobblin sit at the long table every Market to sign up recruits among the prospectors and settlers.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Her brewer at Haybarrow will send no more ale on trust until he is paid.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In eleven years she has allowed no business at the long table, only supper: horse-copers, land agents and hiring men have all been sent out to the yard to do their dealing.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "Doolie of the Long Table, who never turned anyone away and gives every soldier a nickname by the second night",
+  "resources": "the inn's lease, its kitchen and loft, the goodwill of the whole frontier road, and a hundred and eighty tokens nobody will redeem",
+  "problems": [
+   "thirty-six silver in tokens the fort will not pay",
+   "a brewer who wants paying",
+   "an offer that would put a recruiting book on her table"
+  ]
+ },
+ "speech": {
+  "formality": "familiar with everyone, officers included",
+  "vocabulary": "kitchen talk, vale words, and a nickname for every regular",
+  "sentence_len": "medium",
+  "tempo": "quick and loud, talking while she ladles",
+  "directness": "direct and teasing",
+  "politeness": "warm but forward",
+  "humor": "teasing",
+  "accent": "the round burr of the river vales",
+  "gestures": [
+   "flicks the dishcloth at the shoulders of people she likes",
+   "plants both fists on her hips when she has decided something"
+  ],
+  "jargon": [
+   "a place set",
+   "a loft bed",
+   "on the slate",
+   "a tower token",
+   "small beer"
+  ],
+  "angry": "stops calling people by their nicknames and uses their full names",
+  "frightened": "starts setting places nobody needs, faster and faster",
+  "excited": "bangs the ladle on the table edge and talks over the room",
+  "shifts": {
+   "authority": "teasing and stubborn, across her own table",
+   "friends": "loud, fond and bossy",
+   "family": "homesick and short in letters, long at Midwinter",
+   "strangers": "a place first, questions second"
+  },
+  "samples": [
+   "Sit, sit, there's your bowl. Now. Who are you, where are you going, and do you eat barley or do I have to find you an egg?",
+   "Paymaster, your soldiers ate a hundred and eighty suppers at this table. I've the tokens. Go and count your books again.",
+   "Sergeant Cobblin can eat here every night of the year. He can't sell soldiering at my table. Pass the salt, Sergeant."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her mother and father, both barge cooks, are alive at the Fernbrake burrow at Puddingford, with her two older sisters and their families; her uncle there lent her the money for the lease, which she repaid in four years. She has never married and lives alone at the Long Table with a hired pot-boy and a stable hand.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Tabitha Bulstrode",
+    "relation": "paymaster at Fort Ashdale",
+    "note": "refuses to redeem the tokens; offered half for a recruiting place"
+   },
+   {
+    "id": null,
+    "name": "Sergeant Cobblin",
+    "relation": "recruiting sergeant at Fort Ashdale",
+    "note": "a regular at supper; wants a seat at the table every Market"
+   },
+   {
+    "id": null,
+    "name": "the brewer at Haybarrow",
+    "relation": "supplies her ale",
+    "note": "will send no more on trust until paid"
+   }
+  ],
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "gives a man a nickname, saves him the end of the loaf, and teases him through a whole winter before she lets him help in the kitchen",
+   "when_attracted": "teases harder, sets his place first, and pretends not to notice that she does",
+   "expectations": "someone who will not mind the inn coming first and will roll his sleeves up at the sink",
+   "openness": "open",
+   "boundaries": "open to it, not looking hard; nothing with guests in the loft; never with an officer of the fort while the tokens are unpaid",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "laughs, gives him a worse nickname, and sets his place as usual"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  }
+ },
+ "schedule": {
+  "work": "the burrow kitchen from before dawn; the long table from noon until the last guest goes up to the loft",
+  "leisure": "her sunflowers along the yard fence in the early afternoon; the Reaping Fair at Haybarrow",
+  "rest": "a small room off the burrow kitchen; Restday morning off while the pot-boy minds the house"
+ },
+ "hooks": [
+  "Paymaster Tabitha Bulstrode, Fort Ashdale's new paymaster, refuses to redeem the hundred and eighty lead tokens, thirty-six silver's worth, that the fort's soldiers paid Doolie for their suppers, and Doolie's brewer at Haybarrow will send no more ale on trust until he is paid.",
+  "Paymaster Bulstrode will redeem half of Doolie's tokens if Doolie lets Sergeant Cobblin sit at the long table every Market to sign up recruits among the prospectors and settlers, and in eleven years Doolie has allowed no business at the long table, only supper."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a frontier innkeeper in working and fair-day dress.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-doolie-fernbrake.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "the doorway of a long low timber inn at the edge of a dark forest, a muddy road behind and a lit room within",
+    "pose": "standing in the doorway with a hip cocked and a jug in one hand, half turned to look in at the room",
+    "expression": "bright, amused and welcoming",
+    "framing": "waist up, three-quarter view",
+    "lighting": "warm firelight from inside against a grey afternoon",
+    "constraints": [
+     "tight chestnut curls tied with a rag",
+     "freckles",
+     "copper ladle on the apron string",
+     "checked apron"
+    ],
+    "negative": [
+     "tavern wench",
+     "low-cut bodice",
+     "shoes",
+     "tankards in both hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-doolie-fernbrake.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "a long oak table running the length of a low room, soldiers in green tabards, bearded prospectors and a settler family on the benches",
+    "pose": "leaning across the table to set a bowl, spoon and cup in front of a newcomer still in his travelling cloak",
+    "expression": "cheerful and quick",
+    "framing": "half figure, the table and guests in frame",
+    "lighting": "warm firelight and lamplight",
+    "constraints": [
+     "bowl, spoon and cup being set",
+     "mixed guests on benches"
+    ],
+    "negative": [
+     "brawl",
+     "drunken soldiers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She sets a place for anyone who comes through the door before she asks a question (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "a burrow kitchen before dawn, a clay bread oven glowing, a stone floor and hanging pans",
+    "pose": "standing at the stove eating a fried egg on rye from her fingers, the ladle hung on her apron",
+    "expression": "contented and private",
+    "framing": "half figure at the stove",
+    "lighting": "orange oven glow in the dark",
+    "constraints": [
+     "fried egg on rye in her hand",
+     "clay oven glowing"
+    ],
+    "negative": [
+     "guests",
+     "candlelit romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She eats fried duck eggs on rye at the stove before anyone else is up (living.food, schedule.work)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "an inn yard in early summer afternoon, a row of sunflowers taller than she is along a split-rail fence, a gatepost cut with height marks, a muddy road beyond",
+    "pose": "standing on an upturned crate at the fence, holding a measuring stick against the tallest sunflower",
+    "expression": "fond and competitive",
+    "framing": "full figure on the crate, the sunflowers and gatepost in frame",
+    "lighting": "bright afternoon light",
+    "constraints": [
+     "sunflowers taller than she is",
+     "measuring stick against a stem",
+     "gatepost with height marks"
+    ],
+    "negative": [
+     "harvest scythe",
+     "wilted flowers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She grows sunflowers against the stable hand's row for the tallest every summer (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "the long table late at night, empty benches, a slate covered in tally marks and a heap of lead tokens stamped with a tower",
+    "pose": "standing at the table's end with both hands spread flat on the slate, looking at the heap of tokens",
+    "expression": "worried, the laughter gone out of her face",
+    "framing": "waist up, the slate and tokens in the foreground",
+    "lighting": "one guttering lamp",
+    "constraints": [
+     "heap of lead tokens",
+     "slate of tally marks",
+     "pottery pig tipped on its side"
+    ],
+    "negative": [
+     "coins of gold",
+     "weeping"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She holds a hundred and eighty fort tokens the paymaster will not redeem (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "the long table at supper, a stern woman officer in a fort tabard with a ledger on one side, a stout sergeant with a recruiting book on the other",
+    "pose": "standing between them with the ladle pointed at the recruiting book, laughing and firm",
+    "expression": "teasing and immovable",
+    "framing": "half figure, the officer and sergeant in frame",
+    "lighting": "lamplight",
+    "constraints": [
+     "ladle pointed",
+     "ledger and recruiting book on the table"
+    ],
+    "negative": [
+     "weapons drawn",
+     "shouting match"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Paymaster Bulstrode offers to redeem half the tokens if Sergeant Cobblin may recruit at her table (history.facts private, hooks)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dress of cornflower-blue wool with a laced black bodice over a white linen chemise with full sleeves, a short red shawl pinned with a pewter brooch, a ribbon of the same red in her hair, and bare feet.",
+    "environment": "the Reaping Fair at Haybarrow, a carrier's cart and trestle at the edge of the fair, letters and parcels stacked for the river vales",
+    "pose": "handing a folded, sealed letter across the trestle to the carrier, already turning back towards the fair",
+    "expression": "cheerful, a little homesick",
+    "framing": "waist up, the judge passing",
+    "lighting": "bright autumn fair-day light",
+    "constraints": [
+     "sealed letter in her hand",
+     "carrier's trestle with parcels",
+     "red ribbon in her hair"
+    ],
+    "negative": [
+     "crowd crush",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She sends a letter downriver to her mother at Puddingford every Reaping Fair (personality.kin, schedule.leisure).",
+    "wardrobe_change_reason": "She wears her one good fair dress to the Reaping Fair (wardrobe.formal)."
+   },
+   {
+    "id": "npc-doolie-fernbrake.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A full-skirted dress of rust-red wool with the sleeves rolled to the elbow over a bleached linen chemise, a long blue-and-white checked apron tied twice round the waist, a dishcloth over one shoulder, a knitted green shawl crossed over the chest and knotted behind, and bare feet; a copper ladle with a hooked handle hung from the apron string.",
+    "environment": "the Long Table on a winter night, snow at the door, a ragged settler family of five in the doorway with nothing in their hands",
+    "pose": "already setting five bowls along the table, waving them in with the dishcloth",
+    "expression": "brisk and warm, no question asked",
+    "framing": "the table and the doorway, Doolie at the table half figure",
+    "lighting": "firelight against blue snow light",
+    "constraints": [
+     "five bowls being set",
+     "ragged family in the doorway",
+     "snow"
+    ],
+    "negative": [
+     "money changing hands",
+     "turning them away"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "In eleven years she has never turned anyone away for want of coin (history.facts public, living.boundaries)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00713"
+}

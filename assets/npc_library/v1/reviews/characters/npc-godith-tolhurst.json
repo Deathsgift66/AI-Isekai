@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-godith-tolhurst",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:29:08+00:00",
+ "content_hash": "faf2ed8f79d7bcff97eb81f26ff18c9bea077b73a6a5185ad4ae962b0354898d",
+ "contracts": {
+  "s14-pilgrim": "a8a794119b1f70f700a2b609e9f544253950e27abfc85dd2b4aaf411079b7dc8"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Finger-counting removed from gestures and the slot 05 pose; notched hazel stick replaced by a nightly hand's length of tablet-woven band as the moon fills, apt for a village weaver and unique; gesture now picking a loose thread off a neighbour's sleeve (unique); slot 05 pose looks back at the rising moon with a hand on the shirt, matching habits[0] and constraints."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-pilgrim": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Village weaver walking three hundred miles to the Corrisbeck well for her son, with a company of pilgrims; v02, v08.",
+   "source_standard_evidence": "Werewolf woman, apparent 44; family-motivated pilgrim motif; nature is one secret fact; the well promises nothing.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

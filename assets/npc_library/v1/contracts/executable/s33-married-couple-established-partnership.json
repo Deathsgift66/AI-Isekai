@@ -1,0 +1,78 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-married-couple-established-partnership",
+   "source_digest": "b70b3d3ab1fc5af0b4a28c993580976aa426313f354f2528b80213d375606a67",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "relationships.availability.status",
+     "op": "in",
+     "value": [
+      "married",
+      "partnered"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      80
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [
+    [
+     "spouse",
+     "spouse"
+    ],
+    [
+     "partner",
+     "partner"
+    ]
+   ],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-married-couple-established-partnership: 48 pairs, requires none; standard: \"48 pair slots, four independently varied pairs per motif. Two distinct consenting adults per pair, reciprocal established relationship, actual history, household choices and independent personalities; no presumed childre...\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Apparent-age column '20\u201380 adults' compiled as hard bracket apparent_age between 20/80 for every holder (NPC-18/19); matches the column. Adult floor apparent_age gte 20 kept. Mandatory: relationships.availability.status in married/partnered. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species guidance (human; halfling; dwarf; half_elf; high_elf; beastkin; wood_elf; orc; gnome) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "12 motifs, minimums [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4] (sum 48 <= qty 48); every slot is a motif slot, so each motif gets exactly its own representative(s). Multiplicity matches the source's per-motif variant count.",
+    "occupation_or_overlay_and_relationships": "Pair role: two distinct reciprocal members; relationship_types [['spouse', 'spouse'], ['partner', 'partner']] match the source (RELATIONSHIP_STANDARDS.md, valid_pair). Specific couple roles may overlay these pairs through existing identity links only, never extra people.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no presumed children or biological compatibility) are character-review checks, not predicates."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-kanabe-juzon",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:54:38+00:00",
+ "content_hash": "05806aa24be6eadb81c4623eebbd951924b8f815a4157643cf3fc5ca14681e91",
+ "contracts": {
+  "s31-fence-stolen-goods-dealer": "f99f01015c47b3c035d0f09de5bff9129e9806976a3121f4e70d3178ed56db7c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "final-fix-round-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 defects fixed: the mint-silver/watch device (duplicate of npc-merrit-callard) is gone from every field; the new pressure is the oni clan debt in kind (Tomiseru gave the silver for his master's piece 28 years ago; the widow Yurane claims a chased bridal crown for Harvest), backed by two local facts, unique in NPC/ and tied to his existing value of repaying debts in kind (the custom is shared with other oni profiles, the device is not). Eye timeline is one story: left eye clouded seven years ago and ended fine work; the right began this year (new private fact), matching long_term_concern, private_self, fears and slot 08 (left eye newly clouded, right clear). Ages check (master at 27, 28 years ago, struck off at 48). Tomiseru and Yurane namecheck CLEAR. No 'Saname', 'mint', 'strongbox' or 'Midweek' remains."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-fence-stolen-goods-dealer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Five years melting stolen plate at a licensed Coal Slip furnace for a third of the weight paid on the scale before the pour (facts[1]); false plate from Hesaru Kotobe (facts[2]).",
+   "source_standard_evidence": "Actual provenance and documented fictional wrongdoing, knowledge limits (his failing eyes, no questions asked) and consequences; no trafficking guidance. Former craftsperson motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

@@ -1,0 +1,26 @@
+{
+ "version": 1,
+ "_doc": "The three ways to play, chosen once at the start of a story (the opening question, the brief's `difficulty`, or `runtime.play --new --difficulty`). Stored in the campaign meta `difficulty`. A campaign with none recorded (every campaign made before this, and every test world) plays as `unset`: exactly as before. Not a replay rule: each flag only decides which events are generated; events carry their own results.",
+ "default_new_game": "moderate",
+ "levels": {
+  "easy": {
+   "name": "Easy",
+   "says": "A gentle world. No hunger, thirst, fatigue or hardship on the road. Nobody judges you for your people, and your people's weaknesses do not apply. Thieving is forgiving: lifts come easier, purses run fuller, and a caught hand is only shooed off.",
+   "flags": {"survival": false, "prejudice": false, "weaknesses": false, "power_cap": false}
+  },
+  "moderate": {
+   "name": "Moderate",
+   "says": "The world as its peoples live it. Others treat you by what you are, your people's standard weaknesses apply, and strong gifts are kept in check. No hunger or fatigue. A thief caught in the act may be reported to the watch.",
+   "flags": {"survival": false, "prejudice": true, "weaknesses": true, "power_cap": true}
+  },
+  "realism": {
+   "name": "Realism",
+   "says": "Everything in Moderate, and a body to look after: hunger and thirst, fatigue, and the road as a hardship. Weaknesses bite in full. Anyone you rob stays on guard for days.",
+   "flags": {"survival": true, "prejudice": true, "weaknesses": true, "power_cap": true}
+  }
+ },
+ "unset": {"survival": false, "prejudice": true, "weaknesses": true, "power_cap": true},
+ "aliases": {"easy": ["easy", "story", "casual", "gentle", "1"], "moderate": ["moderate", "normal", "standard", "medium", "2"],
+             "realism": ["realism", "realistic", "hard", "hardcore", "survival", "3"]},
+ "easy_daily_uses": 3
+}

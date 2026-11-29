@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-nafisa-bahira",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:58:48+00:00",
+ "content_hash": "78dadb06294f6b3df0492da9c4b6fa726e9802c1f12c7165324365d91bd3b3cd",
+ "contracts": {
+  "s27-caravan-driver": "bca552f836a63b80c7bc48bf2e1cf33f2a0af8b873fcc12e8191dc2bce9ea7ed"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Earlier defects fixed: favourite food is now cold watermelon with salt on the tailboard at the Khuzam well (Ilhaza Mureb's chilled melon with salt and mint is the one other close food: within the one-other limit, accepted); divorce reason is now the husband's failed claim on her wages before the market judge, consistent in facts[5], biography, family_note and romance expectations; no dice residue. Open but average and ordinary: no romance-candidate token. Ages 21/22/25/31, daughter 22 checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-caravan-driver": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twenty years driving a six-mule freight wagon for Ghazaleh Marjaneh's yard on the eleven-day Qaddara-Ummazir road (facts[0]); carries the sealed crate (facts[1-2]).",
+   "source_standard_evidence": "Actual caravan affiliation, vehicle, animals and route; no ownership of the yard; capable female driver motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

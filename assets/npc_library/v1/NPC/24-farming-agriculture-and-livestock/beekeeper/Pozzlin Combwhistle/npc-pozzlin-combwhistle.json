@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pozzlin-combwhistle",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pozzlin Combwhistle",
+  "preferred_name": "Pozzlin",
+  "titles": [],
+  "pronunciation": "POZZ-lin COMB-whistle",
+  "aliases": [
+   "called Hive-glass"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 96,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome foothill workshop town, apiary on the hillside above it",
+  "origin": "born in the Combwhistle workshop in the gnome tinker-town of Nettlecog, in the foothills",
+  "social_class": "working; the last member of a small workshop, living on honey, wax and odd repairs",
+  "class_band": "working",
+  "occupation": "beekeeper: forty hives of his own glass-sided design on the hillside above Nettlecog",
+  "roles": [
+   "s24-beekeeper"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish",
+   "reads and writes both, in a tiny slanting hand"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "town",
+    "village"
+   ],
+   "site": "the Combwhistle apiary on the gorse hillside above Nettlecog, and a burrow-workshop dug into the slope beside it",
+   "availability": "among the hives from mid-morning, when the dew is off, until dusk; at the Nettlecog market with honey and wax on Market in summer; at home all winter writing",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "attractiveness": "average",
+  "height_cm": 106,
+  "build": "slight and wiry, quick-handed, with long thin fingers",
+  "body_build": "slight",
+  "proportions": "a gnome's small frame, long fingers, a large head for his body",
+  "skin": "light skin tanned and freckled by the hillside sun; tiny pale sting marks across the backs of his hands",
+  "skin_tone": "light",
+  "hair": {
+   "color": "mouse brown shot with grey",
+   "length": "chin length",
+   "texture": "wiry and springing",
+   "style": "tied back roughly with a bit of string, with bushy side-whiskers to the jaw"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "large, round and bright, blinking slowly when he watches the bees"
+  },
+  "face": {
+   "structure": "round and lined, cheeks often smudged with smoke",
+   "brows": "tufted, wandering brows",
+   "nose": "a round bulb of a nose, red at the tip",
+   "lips": "a small mouth that purses when he is thinking",
+   "jaw": "soft, framed by side-whiskers"
+  },
+  "facial_hair": "bushy mouse-brown side-whiskers down to the jaw, chin shaved",
+  "grooming": "washes his hands in vinegar water against stings; does not otherwise think about it",
+  "species_features": "gnomish: lightly pointed ears, large bright eyes, long fingers, small stature",
+  "marks": [
+   "a bulbous red-tipped nose",
+   "tiny pale sting marks across the backs of both hands"
+  ],
+  "posture": "bends close to anything he is looking at, hands behind his back so as not to touch it",
+  "accessories": [
+   "a brass hand-lens on a chain round his neck",
+   "a tin bee smoker with leather bellows hooked to his apron",
+   "a stub of chalk and a slate in a front pocket"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "nose"
+  },
+  "master": "Pozzlin is a gnome who looks about forty-five, 106 cm, slight and wiry, with a large head for his small frame and long thin fingers. Wiry mouse brown hair shot with grey, chin length, tied back with string, and bushy mouse-brown side-whiskers to the jaw, chin shaved. Large, round, bright hazel eyes under tufted wandering brows; lightly pointed ears; a round lined face smudged with smoke, a bulbous nose red at the tip, a small pursed mouth. Light tanned skin, pale sting marks on the backs of his hands. Pale linen smock tied at the wrists, a many-pocketed leather apron with a tin smoker hooked on, a brass lens on a chain, a wide straw hat with a rolled black horsehair veil."
+ },
+ "wardrobe": {
+  "everyday": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+  "work": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+  "travel": "the smock with a short green wool cape and a satchel of jars, the veil left at home",
+  "formal": "a mustard-yellow wool coat with too many brass buttons, his mother's work, and a clean collar, for reading papers to the Guild-reckoners",
+  "combat": null,
+  "seasonal": "a quilted waistcoat and fingerless mitts for winter, when he wraps the hives in straw",
+  "palette": "pale linen, honey brown, mustard yellow",
+  "materials": "linen, leather, straw, wool",
+  "quality": "patched and wax-stained, but clean",
+  "customs": "a Nettlecog workshop member wears the workshop's mark, a stamped brass whistle, on his apron",
+  "upkeep": "scrapes the wax off his apron every evening with a bone knife"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "knowledge for its own sake: understanding the hive",
+   "being left alone to work",
+   "telling the truth about results, even bad ones"
+  ],
+  "fears": [
+   "dying with the swarm question unanswered",
+   "his glass hives being smashed or moved"
+  ],
+  "goals": {
+   "short": [
+    "make Hive Nine swarm on the day he names, before three witnesses, next Bloom",
+    "keep Ludgard Pellinger from getting the hives moved up the hill"
+   ],
+   "long": [
+    "have his paper on swarming read to the town",
+    "see a glass hive in every workshop garden in Nettlecog"
+   ]
+  },
+  "motivation": "He wants to understand bees completely, and the swarm is the one thing they do that he cannot yet predict.",
+  "principles": [
+   "never take more honey than a colony can spare",
+   "write down every result, especially the failures",
+   "a bee is not a tool"
+  ],
+  "strengths": [
+   "patient and exact as an observer",
+   "clever with frames, hinges and glass",
+   "calm among angry bees"
+  ],
+  "weaknesses": [
+   "forgets people while thinking about bees",
+   "cannot sell: lets buyers name the price",
+   "talks for an hour when asked a yes-or-no question"
+  ],
+  "habits": [
+   "explains things in terms of bees",
+   "puts his ear to a hive's wall before opening it",
+   "chalks the weather on a slate hung beside every hive each morning"
+  ],
+  "humor": "odd and unexpected, mostly about bees, mostly to himself",
+  "temperament": "odd, absorbed and shy; gentle with insects, awkward with people, honest to the point of embarrassment",
+  "social": "liked in Nettlecog as a harmless oddity; the farm beekeepers below think he is a crank; has three or four people he talks to at all",
+  "authority": "nervous and polite with the Guild-reckoners, whose approval he badly wants",
+  "strangers": "startled, then asks if they have been stung lately",
+  "kin": "visits his mother at her sister's workshop once a month and listens to her complain about his hair",
+  "threatened": "freezes like a bee-watcher, then backs away very slowly",
+  "embarrassed": "pulls the veil down over his face",
+  "fortune": "buys glass",
+  "public_face": "The odd little gnome with the glass beehives on the hill, who sells his honey cheap and talks to you about bees until you leave.",
+  "private_self": "A shy man who has spent forty years with his eye to a pane of glass because a hive asks nothing of him that he cannot give.",
+  "contradiction": "He says he cares only for the bees and nothing for what anyone thinks, and he has rewritten his paper for the Guild-reckoners eleven times.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "freedom",
+    "order"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "explains things in terms of bees"
+  },
+  "temperament_tags": [
+   "odd",
+   "shy"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "absorbed and quietly happy among the hives, flustered anywhere else"
+   },
+   "ambition": {
+    "tag": "discovery",
+    "text": "to prove a hive can be coaxed to swarm on a chosen day and have it read to the town"
+   },
+   "immediate_concern": "Hive Nine's old queen, and whether she will last until Bloom",
+   "long_term_concern": "being made to move his forty hives up into the gorse, where the glass will not survive the winds",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets appointments, meals and other people's names when he is watching a hive"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "will not stand up for himself, so Ludgard Pellinger's complaint has grown unanswered all summer"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "failure"
+   ],
+   "value_tags": [
+    "knowledge",
+    "nature",
+    "honesty"
+   ],
+   "possession": "a brass hand-lens on a chain, ground for him by his mother when he was thirty",
+   "food": {
+    "favourite": "fried parsnip slices with mustard",
+    "disliked": "sugared plums, because sugar tastes like a lie to a beekeeper"
+   },
+   "hobby": "playing the little pipe-organ his mother built, badly, on Restday afternoons",
+   "opinion": "Straw skeps are cruel. You should not have to smother a colony to take its honey.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "anyone burning out a skep colony with sulphur"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "being hurried while a hive is open"
+    }
+   ],
+   "boundaries": "nobody opens a hive but him; no visitors among the hives without a veil",
+   "life_outside": "the hives and the slates, the pipe-organ on Restday, monthly visits to his mother, winters writing at the workshop table"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "beekeeping in framed hives",
+   "building glass-sided hives and frames",
+   "reading a colony's state by sound and sight",
+   "rendering wax and straining honey",
+   "small repairs to bellows and pipes"
+  ],
+  "limits": [
+   "cannot predict a swarm reliably; that is the whole problem",
+   "no head for selling or prices",
+   "no protection from stings beyond his veil and care"
+  ]
+ },
+ "history": {
+  "biography": "Pozzlin grew up in the Combwhistle workshop in Nettlecog, where his mother built bellows and organ whistles, and worked there until he was fifty-five. When she retired to her sister's workshop forty-one years ago she left him the Combwhistle name and its lease on the gorse hillside above the town. He put a skep of bees on it to see what they did and has been watching ever since. Thirty years ago he built his first hive with glass sides behind wooden shutters so he could see the comb being drawn; he now keeps forty. He sells less honey than the farm beekeepers below and charges less for it. Four summers ago he began trying to make a hive swarm on a chosen day, and he has been right once, two days late.",
+  "facts": [
+   {
+    "text": "Keeps forty glass-sided hives of his own design on the Combwhistle lease above Nettlecog and is the last member of the Combwhistle workshop.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Pozzlin has told the Guild-reckoners of Nettlecog he will make his ninth hive swarm on a day he names in advance, before three witnesses, next Bloom; Tibbla Wedgemore has promised to have his paper read to the town if he does.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has tried for four summers to make a hive swarm on a chosen day and has been right once, two days late.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ludgard Pellinger, who keeps thirty straw skeps at the foot of the hill, says Pozzlin's bees robbed his skeps in the Embertide dearth and has asked the Nettlecog workshop-heads to make Pozzlin move his hives a mile further up the hill by the end of the year.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Pozzlin thinks Ludgard Pellinger's weak colonies invite robbing and has not said so to anyone but his slates.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the glass-hive gnome: harmless, cheap honey, talks too long",
+  "resources": "forty hives, the hillside lease, a burrow-workshop, a small income from honey and wax",
+  "problems": [
+   "the swarm demonstration",
+   "Ludgard Pellinger's complaint"
+  ]
+ },
+ "speech": {
+  "formality": "polite and fussy",
+  "vocabulary": "precise, full of hive words, with Gnomish asides",
+  "sentence_len": "medium",
+  "tempo": "quick, then trailing off when he is distracted",
+  "directness": "honest and roundabout at once",
+  "politeness": "very polite, very awkward",
+  "humor": "absurd and quiet",
+  "accent": "the clipped foothill gnome accent, with rolled r",
+  "gestures": [
+   "holds up one long finger like an antenna",
+   "peers through his lens at whatever is nearest"
+  ],
+  "jargon": [
+   "brood",
+   "queen cell",
+   "dearth",
+   "robbing",
+   "supers",
+   "drawn comb",
+   "cast swarm"
+  ],
+  "angry": "very quiet and very formal",
+  "frightened": "goes still, as he does with bees",
+  "excited": "talks faster and draws diagrams in the air",
+  "shifts": {
+   "authority": "nervous and over-formal",
+   "friends": "rambling and happy",
+   "family": "patient, a little sulky",
+   "strangers": "flustered"
+  },
+  "samples": [
+   "No, no, you see, a council is a hive with the queen cells removed. Everybody buzzing and nobody can leave. That's why it takes so long.",
+   "Ninth of Bloom. Before noon. I've written it down, and Mistress Wedgemore has the paper, and if they don't go I shall write that down too.",
+   "Oh! You're, ah. Hello. Mind the third hive, she's in a temper. Honey? It's, I don't know, what do people pay? Two copper? Is two copper insulting?"
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and has never courted anyone long. His mother, a retired bellows-maker, lives at her sister's workshop at the other end of Nettlecog; his father died long ago of old age. He has no siblings.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Tibbla Wedgemore",
+    "relation": "Guild-reckoner of Nettlecog",
+    "note": "will witness the swarm and have his paper read if it succeeds"
+   },
+   {
+    "id": null,
+    "name": "Ludgard Pellinger",
+    "relation": "farm beekeeper below the hill",
+    "note": "wants the glass hives moved a mile up the hill"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "brings a frame of comb honey as a gift, then talks about bees for an hour and flees",
+   "when_attracted": "loses the end of every sentence and pulls his veil down",
+   "expectations": "a patient man who does not mind sharing a house with forty hives and a great deal of writing",
+   "openness": "guarded",
+   "boundaries": "nothing among the hives; will not be teased about bees",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "agrees at once, apologises for the honey, and is shy for a month"
+  }
+ },
+ "schedule": {
+  "work": "among the hives from mid-morning to dusk in the season; slates chalked each morning; honey and wax at Nettlecog market on Market in summer; hive-building and writing in winter",
+  "leisure": "the pipe-organ on Restday afternoons; a monthly visit to his mother",
+  "rest": "a narrow bed in the burrow-workshop beside the apiary, the hive-hum through the wall"
+ },
+ "hooks": [
+  "Pozzlin has told the Guild-reckoners of Nettlecog he will make his ninth hive swarm on a day he names in advance, before three witnesses, next Bloom, and he has been right once in four summers.",
+  "Ludgard Pellinger says Pozzlin's bees robbed his skeps in the Embertide dearth and has asked the Nettlecog workshop-heads to make Pozzlin move his hives a mile further up the hill by the end of the year."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a beekeeper in ordinary work clothes among his hives; nothing in any view is suggestive or frightening.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pozzlin-combwhistle.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "a gorse hillside above a foothill gnome town of round doors and chimneys, rows of wooden hives with glass side panels and open shutters",
+    "pose": "standing beside a glass-sided hive with the shutter open, bent close to the pane with his brass lens, hands behind his back",
+    "expression": "rapt, mouth slightly open",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm mid-morning sun",
+    "constraints": [
+     "mouse brown hair tied back, bushy side-whiskers",
+     "large hazel eyes",
+     "brass lens on a chain",
+     "glass-sided hives"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "the apiary at midday, a glass-sided hive open from the top, a frame of capped comb, bees in the air",
+    "pose": "lifting a frame of comb with both long hands, smoker puffing at his hip, veil down over the hat brim",
+    "expression": "calm and absorbed behind the veil",
+    "framing": "full figure",
+    "lighting": "bright midday sun",
+    "constraints": [
+     "veil down",
+     "frame of comb",
+     "tin smoker"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Working his forty glass-sided hives (identity.occupation, history.facts)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "the apiary at dawn, small slates hung on posts beside each hive, dew on the gorse",
+    "pose": "chalking the morning weather on a slate beside a hive, his ear turned toward the hive wall",
+    "expression": "quiet and listening",
+    "framing": "full figure",
+    "lighting": "pale dawn light",
+    "constraints": [
+     "slates on posts",
+     "chalk"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of chalking the weather on a slate by each hive every morning (personality.habits)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A pale linen shirt and a brown wool waistcoat, sleeves rolled, stockinged feet, his hair loose of its string.",
+    "environment": "the back room of a burrow-workshop: a small home-built pipe-organ with brass pipes, a round window, shelves of jars",
+    "pose": "perched on a stool pumping the organ bellows with one foot and picking out a tune with two fingers",
+    "expression": "happy and quite tuneless",
+    "framing": "waist up",
+    "lighting": "afternoon light through a round window",
+    "constraints": [
+     "small brass-piped organ",
+     "round window"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Indoor clothes on a Restday afternoon, apron and veil off.",
+    "life_basis": "Playing his mother's pipe-organ on Restday afternoons (living.hobby)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "a glass-sided hive with its shutter open, the comb inside visible, a slate beside it covered in crossed-out dates",
+    "pose": "crouched with his nose almost to the glass, one hand pressed flat on the slate of crossed-out dates",
+    "expression": "anxious and willing it, brows knotted",
+    "framing": "full figure",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "slate of crossed-out dates",
+     "comb behind glass"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His attempts to make a hive swarm on a chosen day (history.facts, living.immediate_concern)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "the foot of the hill: a row of straw skeps on a bench, a human farm beekeeper with his arms folded, the glass hives far up the slope behind",
+    "pose": "standing a little too far away, hat in both hands, trying to explain something with one finger raised",
+    "expression": "flustered and earnest",
+    "framing": "full figure",
+    "lighting": "hazy Embertide afternoon",
+    "constraints": [
+     "straw skeps on a bench",
+     "farm beekeeper unnamed and arms folded"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The dispute with Ludgard Pellinger over robbing (history.facts)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A mustard-yellow wool coat with too many brass buttons, a clean white collar, breeches and polished small boots, hair combed flat for once.",
+    "environment": "the Guild-reckoners' round hall in Nettlecog, a lectern, three gnomes on a raised bench",
+    "pose": "standing at the lectern clutching a thick sheaf of paper, half hidden behind it",
+    "expression": "terrified and determined",
+    "framing": "full figure",
+    "lighting": "lamplight in a round hall",
+    "constraints": [
+     "thick paper sheaf",
+     "three reckoners on a bench"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His good coat for appearing before the Guild-reckoners (wardrobe.formal)."
+   },
+   {
+    "id": "npc-pozzlin-combwhistle.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long smock of pale undyed linen with the sleeves tied at the wrist with string, a leather apron with many pockets of tools, soft calf boots with the tops bound shut, and a wide straw hat with a black horsehair veil rolled up on the brim.",
+    "environment": "the hillside apiary in Bloom, a swarm pouring out of a glass hive into the air like smoke, three witnesses with veils at a distance",
+    "pose": "standing among the swirling bees with both arms raised in triumph, hat fallen off",
+    "expression": "astonished, open-mouthed joy",
+    "framing": "full figure, wide view",
+    "lighting": "bright spring sun",
+    "constraints": [
+     "swarm in the air",
+     "three veiled witnesses"
+    ],
+    "negative": [
+     "modern beekeeping suit",
+     "metal mesh",
+     "neat combed hair",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His ambition to make a hive swarm on a named day before witnesses (living.ambition, history.facts)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00407"
+}

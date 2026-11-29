@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s19-potter",
+   "source_digest": "74c56177c480838a1cbbe42ffe21f97cb9d0990f76b6e0b319112f03c1aeec0c",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:21:00+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women_apparent_22_35",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 19 (wood, stone, glass, paper, everyday goods): 38 adult roles; ordinary people, not secret heroes; goods/prices engine-owned; overlapping trades kept distinct. Row: Potter.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201370 is a plain range, now compiled as hard mandatory apparent_age between 22\u201370 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women>=4; women apparent 22\u201335>=2.",
+    "canonical_species_and_world_features": "Favored species human, halfling, wood_elf, dwarf, beastkin are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (kind elderly potter; attractive young adult female pottery shop owner; halfling household potter; wood elf nature-inspired potter; dwarf sturdy vessel artisan; beastkin regional potter); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 30). Row standard: 'Target at least four women, including two apparent 22\u201335; varied ordinary and artistic goods, distinct clientele.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: toys and dolls age-appropriate, no modern machinery without lore, functional medieval attire; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201370 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5834d21fb00578587b8c69a06737ceb8142d9c753923d3b02bc90b11af8620e4",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

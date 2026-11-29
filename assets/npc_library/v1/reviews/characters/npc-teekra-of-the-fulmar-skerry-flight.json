@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-teekra-of-the-fulmar-skerry-flight",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:52:57+00:00",
+ "content_hash": "67b711834f0afd5d382fb5d947dbf2c1ae6fe0e077d7ee7ac87539fc69b0fd5f",
+ "contracts": {
+  "s45-festival-food-vendor": "dcbfae046d3035e9677240f2b57be3d6d346b312bb3cc8d9b766934657b47b02"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 2 'sugar-spinner' and 'sugar-bird seller' correct; alias 'the sugar-bird girl' and quoted 'bird-girl' trigger are names others use (exempt)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s45-festival-food-vendor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twelve years on the coast-road fair circuit pulling sugar birds by hand in front of the crowd from a handcart and brazier; three copper a small bird, one silver a gull; contest entry and a warden's warning as trade pressures.",
+   "source_standard_evidence": "Adult woman, apparent 31 (20-75); confectionery stall motif; attractive, single and open.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

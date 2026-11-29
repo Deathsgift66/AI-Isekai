@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-wendric-pennyrue",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T01:00:00+00:00",
+ "content_hash": "f00da3ab29a3900662c01648a31a6dd44f361e0d01f8cb64cf98dc48449ec45a",
+ "contracts": {
+  "s02-thieves-guild-master": "813b98e85390e7c862d0b38739207949a1375f3ba6e928798f1a23098852b474"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "reviewer-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'Sit, sit... eat first' opener echoes Bramble Rushbrook's halfling feed-first lines; minus one dialogue."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s02-thieves-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head of the Steps, Lowmarket's thieves' guild, for sixteen years from his pie shop's back room (facts[0],[1]).",
+   "source_standard_evidence": "Streetwise halfling fence-network leader: third shares, the Weirside crew, Rastle, the paid watch captain (facts[2],[3],[4]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95
+}

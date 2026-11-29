@@ -1,0 +1,168 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s20-tavern-waiter-waitress",
+   "source_digest": "178585baed09a383e07d5d67e96ab282e990a9218ea09e85d3ef929faa16e890",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:25:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      50
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive_women_apparent_20_30",
+     "minimum": 36,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        30
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "attractive_adult_women",
+     "minimum": 36,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        30
+       ]
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "male_servers",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "older_servers",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "gte",
+       "value": 31
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 20 (inns, taverns, hospitality): 39 roles; adults except the mixed-age daughter/son roles; rooms, stock, prices, guests engine-owned; service never implies attraction, romance or consent. Row: Tavern Waiter / Waitress.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 20\u201350 is a plain range, now compiled as hard mandatory apparent_age between 20\u201350 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women apparent 20\u201330>=36 with token reviewed_attractive_presentation; women apparent 20\u201330 presentation attractive>=36 with token reviewed_attractive_presentation; men>=1; apparent >=31>=1. The compiled src_ and attractive_adult_women quotas (36 each) overlap on the same population, so they are satisfied jointly without extra people (NPC-18). 'Exactly' is a minimum only (compiler note); the remaining-twelve upper bound is cohort-review checked.",
+    "canonical_species_and_world_features": "Favored species human, half_elf, beastkin, halfling, high_elf, dwarf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "12 motifs (cheerful beautiful young adult waitress; energetic young adult waitress; shy professional adult waitress; confident witty adult waitress; graceful elven adult waitress; lively beastkin adult waitress; experienced senior waitress; practical male waiter; reserved professional male waiter; halfling family tavern server; efficient plain adult server; hardworking dwarf server); minimums [4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4, 4], sum 48 <= qty 48; four distinct representative(s) per motif as the row states.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 48 (source line 27). Row standard: '48 slots, four distinct profiles per motif with overlap allowed in demographic traits. Target exactly 36/48 attractive adult women apparent 20\u201330 across motifs; remaining twelve varied adults including male and older servers. Work clothes suit venue; service and humor do not imply attraction or availability.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: adult bath roles non-explicit, ordinarily clothed, no sexual acts, erotic imagery, solicitation or minors; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: service and humor do not imply attraction or availability."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Source says 'exactly 36/48'; Quota supports minimums only, so the upper bound (remaining twelve varied adults) must be enforced by cohort review until quotas gain maxima."
+    },
+    {
+     "severity": "note",
+     "text": "Feasibility: motif matching gives one slot per person, so 8 male-waiter and 4 plain-server reps fill the 12 non-target slots; the 4 'experienced senior waitress' reps and all species motif reps must then be attractive women apparent 20\u201330, and the required older server must come from the male/plain reps. Tight but satisfiable; planner should reserve accordingly."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 20\u201350 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "538b7755948540d16e3da5136c77486395bca6f761258e365598376e0a158b5a",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

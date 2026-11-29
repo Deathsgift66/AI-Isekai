@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-hollis-wendling",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:48:12+00:00",
+ "content_hash": "4befc7b4797dae1d9721daac154c35e7d15cd6b58f955e039266f6800403c7e7",
+ "contracts": {
+  "s04-bard-adventurer": "cb6c5f0c15cb6e126dd84f55acb6e66ed800c23ce16704d47a5d0789903f0b53"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Druid renamed Ilex, so no near-identical name remains; temple back-story reworked consistently (origin, kin, family note, fact 1, biography). Resolved."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in brigandine and scarf; glow under the skin is established in appearance and speech."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-bard-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Iron-rank battle bard of a Kestermouth party for six years: march-time tabor and voice, starborn mending touch once a day.",
+   "source_standard_evidence": "Motif 4 'reserved battle bard'; parents hid him then sold him to the temple at twelve (fact 1); 12+12=24 checks.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

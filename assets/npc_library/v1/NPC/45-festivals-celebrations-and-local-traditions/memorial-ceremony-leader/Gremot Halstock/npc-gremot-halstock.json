@@ -1,0 +1,564 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gremot-halstock",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gremot Halstock",
+  "preferred_name": "Gremot",
+  "titles": [],
+  "pronunciation": "GREM-ot HAL-stock",
+  "aliases": [
+   "High-Water Halstock, in Lowmere"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 60,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "culture": "river kingdoms, a low river town that floods, keeper of its flood remembrance",
+  "origin": "born in Lowmere, a low river town of the river kingdoms, sixty years ago, eleven years after the great flood",
+  "social_class": "middling; a retired notary's clerk with his own small house and a clerk's pension",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "occupation": "memorial ceremony leader: keeper of the Lowmere Flood Remembrance and of the High Water Fellowship",
+  "roles": [
+   "s45-memorial-ceremony-leader"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common, read and written"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Lowmere: the flood stone by the river steps, the flood bell on its timber frame beside it, and his narrow house on Wherry Row with the flood line painted round the parlour",
+   "availability": "on the river steps most mornings; in his parlour with the Fellowship the first Thornday of each month; at the stone all night on the ninth night of Embertide",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 60,
+  "height_cm": 171,
+  "build": "long-bodied and a little stooped, thin in the arms, soft in the middle",
+  "body_build": "lean",
+  "proportions": "long body, short legs, long hands with ink-stained fingers",
+  "skin": "pale pink skin, broken veins across the cheeks, liver spots on the backs of the hands",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "white",
+   "length": "chin length",
+   "texture": "fine and flyaway",
+   "style": "combed straight back and escaping round the ears under the hat"
+  },
+  "eyes": {
+   "color": "blue",
+   "shape": "round, pale, very wide open, as if always surprised"
+  },
+  "face": {
+   "structure": "long face with a high domed forehead and hollow cheeks",
+   "brows": "tufted white brows that rise and fall with every sentence",
+   "nose": "long, thin and red at the tip",
+   "lips": "mobile mouth, often pursed in thought",
+   "jaw": "long narrow chin, clean-shaven"
+  },
+  "facial_hair": "clean-shaven, a few missed white bristles under the chin",
+  "grooming": "shaves badly every morning; his coat is brushed and his shoes polished for the remembrance and not otherwise",
+  "species_features": "human",
+  "marks": [
+   "ink on the second and third fingers of the right hand that never quite washes off",
+   "broken veins across both cheeks"
+  ],
+  "posture": "stooped forward from the shoulders, head thrust out as if to hear the river better",
+  "accessories": [
+   "a painted wooden staff marked in bands of colour, used as a walking stick",
+   "a broad hat with a blue ribbon at the flood height of his own street",
+   "a pencil and a small book in the coat pocket"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A long-bodied, slightly stooped human man of sixty, 171 cm, thin-armed and soft in the middle, head thrust forward. Fine flyaway white hair to the chin, combed back and escaping round the ears. Round pale-blue eyes held very wide open under tufted white brows; a long face with a high domed forehead, hollow cheeks with broken veins, a long thin nose red at the tip, a pursed mobile mouth and a long narrow clean-shaven chin. Pale pink skin; ink-stained fingers. He wears a long rust-brown coat with a frayed velvet collar, a mustard knitted waistcoat, a black neckcloth, breeches and buckled shoes, a broad brown hat with a blue ribbon round the crown, and leans on a painted staff banded in colours.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+  "work": "the same coat with a black mourning sash across it and the flood bell's leather gauntlet on his right hand, for the remembrance night",
+  "travel": "an oilskin cape over the coat; he seldom goes further than the next town",
+  "formal": "a black wool coat and breeches with a white stock, and the brass Fellowship medal on a blue ribbon, for council meetings and the remembrance",
+  "combat": null,
+  "seasonal": "a long knitted muffler in the same mustard as the waistcoat in winter; the coat over his shirt alone in Highsun because he will not take it off",
+  "palette": "rust brown, mustard yellow, black, and one blue ribbon",
+  "materials": "wool, velvet, linen, leather",
+  "quality": "once good, now shabby and much loved",
+  "customs": "river-town clerk's dress of thirty years ago",
+  "upkeep": "darns his own stockings and has had the coat relined twice rather than replace it"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 2,
+   "sociability": 0
+  },
+  "values": [
+   "knowing exactly what happened in Lowmere, hour by hour",
+   "the town's honour kept on its own ground",
+   "care for the drowned, every one of them, named or not"
+  ],
+  "fears": [
+   "the remembrance shrinking into a guildhall and then into nothing",
+   "a death the town has forgotten"
+  ],
+  "goals": {
+   "short": [
+    "defeat Councillor Tolladine's motion at the Thornday meeting before the remembrance",
+    "raise the seven silver more that Oudry Tewkes wants to cut the ferryman on the stone"
+   ],
+   "long": [
+    "leave the Fellowship's accounts copied fair and bound so that nobody needs a survivor again",
+    "see the flood stone outlast the guildhall"
+   ]
+  },
+  "motivation": "He was born into a town that talked about nothing but the water, and grew up writing down what every survivor said; now the last of them is dead, and he is the only one who knows it all.",
+  "principles": [
+   "you remember a thing where it happened",
+   "a name is a name, even when nobody knows it",
+   "cold feet never killed anyone at a remembrance; forgetting did"
+  ],
+  "strengths": [
+   "knows every street, house and family of the flood night from forty years of accounts",
+   "patient, painstaking and accurate",
+   "can hold a crowd on a cold riverbank in the dark"
+  ],
+  "weaknesses": [
+   "cannot tell a story about Lowmere without beginning at the high water",
+   "treats every change in the town as an insult to the dead",
+   "enjoys his own oddness a little too much"
+  ],
+  "habits": [
+   "measures every new building in Lowmere against his painted staff and tells the builder how deep it would have stood",
+   "wears the blue ribbon on his hat at the height the water reached in his own street, and moves it when he visits another",
+   "reads one survivor's account aloud to himself every evening, in order, starting again when he reaches the end"
+  ],
+  "humor": "whimsical and rambling; he finds the absurd in everything and then ties it back to the flood",
+  "temperament": "whimsical, talkative, stubborn as a post, and gentle under the stubbornness",
+  "social": "a fixture of the river steps; the children tease him, the old people trusted him with their stories, and the younger council finds him exhausting",
+  "authority": "polite to the council and certain it is wrong",
+  "strangers": "asks how high they think the water came in the street they are standing in, then tells them",
+  "kin": "never married; his sister and her family live in the upper town on the hill, where the water never reached, which he finds suspicious",
+  "threatened": "plants his staff and recites the names",
+  "embarrassed": "laughs at himself loudly and changes the subject to the water",
+  "fortune": "gives it to the Fellowship's fund for the stone",
+  "public_face": "Lowmere's eccentric keeper of the flood, who dates everything from the high-water year and rings the flood bell in the dark every Embertide.",
+  "private_self": "A man who never saw the flood and has given his whole life to it, and who is frightened that without the riverbank he would be just an old clerk with a painted stick.",
+  "contradiction": "He says the remembrance belongs to the drowned and not to him, and he will not let the town move it a single yard without his say.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "pride",
+    "mercy"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "marks time from the high-water year"
+  },
+  "temperament_tags": [
+   "whimsical",
+   "eccentric"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "cheerful and garrulous, with a new urgency since the last survivor died"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to leave the flood's record so complete that nobody ever needs a living witness again"
+   },
+   "immediate_concern": "Councillor Tolladine's motion, and the seven silver still wanting for the ferryman's line on the stone",
+   "long_term_concern": "who will keep the remembrance after him",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells people their new house would have drowned"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "will not give ground on anything touching the flood, even when the ground is cold and the mourners are old"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "change"
+   ],
+   "value_tags": [
+    "tradition",
+    "compassion",
+    "honesty"
+   ],
+   "possession": "his high-water staff: a painted ash staff banded in colours at the height the water reached in each street of Lowmere, painted from the survivors' own accounts",
+   "food": {
+    "favourite": "flood cake: the heavy fruit loaf the Lowmere bakers make only for the remembrance night, eaten in the dark on the river steps",
+    "disliked": "river crabs, which he says have eaten things he would rather not think about"
+   },
+   "hobby": "playing the serpent, a long curled bass horn, very loudly and not well, with the Lowmere waits at the winter fairs",
+   "opinion": "A guildhall is a fine place to remember a guildhall. The water came up these steps.",
+   "triggers": [
+    {
+     "tag": "the_past_raised",
+     "text": "anyone getting the flood wrong in his hearing"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "the council deciding the remembrance without the Fellowship"
+    }
+   ],
+   "boundaries": "nobody moves the remembrance; nobody rings the flood bell but him on the night",
+   "life_outside": "the river steps, the Fellowship's evenings in his parlour, the serpent and the Lowmere waits, and Restday dinner at his sister's on the hill"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "the history of the Lowmere flood street by street",
+   "copying, keeping and indexing records",
+   "reading old hands",
+   "public speaking in any weather",
+   "playing the serpent, after a fashion"
+  ],
+  "limits": [
+   "no magic",
+   "no authority over the council",
+   "cannot swim, and has never been in a boat"
+  ]
+ },
+ "history": {
+  "biography": "Gremot was born in Lowmere sixty years ago, eleven years after the great flood, and grew up hearing it told at every table. At twenty, a notary's clerk with a good hand, he began writing down what each survivor remembered, and over forty years he collected the accounts of more than forty of them. For nineteen years he has led the Flood Remembrance on the riverbank, reading the drowned names from the flood stone and ringing the flood bell at the hour the water came, and he keeps the High Water Fellowship of seven members who meet in his parlour. Gisolde Quickthorn, the last survivor, died last Hollowmoon. Now Councillor Cosmo Tolladine wants the remembrance moved into the guildhall, and Gremot has found a death the stone does not record.",
+  "facts": [
+   {
+    "text": "The great flood of Lowmere came seventy-one years ago, on the ninth night of Embertide at the fourth hour after midnight; sixty-three names of the drowned are cut on the flood stone by the river steps.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Gremot has led the Flood Remembrance on the riverbank for nineteen years, reading the names from the stone and ringing the flood bell at the fourth hour after midnight, and keeps the High Water Fellowship of seven members.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Gisolde Quickthorn, the last living survivor of the flood, died last Hollowmoon aged seventy-nine.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Councillor Cosmo Tolladine will put a motion to the Lowmere council at its Thornday meeting before the remembrance, to move the remembrance into the guildhall; Gremot has said he will not move it a single yard.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "From Gisolde Quickthorn's account and two others, Gremot has established a sixty-fourth death: a ferryman whose name nobody knew, drowned taking people off roofs. He wants 'a ferryman, name unknown' cut on the stone; the stonemason Oudry Tewkes asks twelve silver, the council will not pay, and the Fellowship has five silver.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "High-Water Halstock: harmless, tireless, and right about the flood every time",
+  "resources": "a small house on Wherry Row, a clerk's pension, forty years of survivors' accounts in eleven bound books, the Fellowship's fund of five silver",
+  "problems": [
+   "Councillor Tolladine's motion",
+   "the ferryman's line on the stone",
+   "who comes after him"
+  ]
+ },
+ "speech": {
+  "formality": "old-fashioned and courteous",
+  "vocabulary": "streets, depths, hours and names; clerk's words and river words",
+  "sentence_len": "long",
+  "tempo": "quick, rambling, with sudden stops",
+  "directness": "indirect and digressive, then suddenly very blunt",
+  "politeness": "elaborately courteous",
+  "humor": "whimsical",
+  "accent": "river-town Common, a little old-fashioned",
+  "gestures": [
+   "holds a flat hand at chest height to show where the water came in whatever room he is standing in",
+   "raps the painted staff on the floor at the band for whichever street he is talking about"
+  ],
+  "jargon": [
+   "the high water",
+   "the stone",
+   "the fourth hour",
+   "a depth",
+   "the steps"
+  ],
+  "angry": "very formal, and he recites names",
+  "frightened": "talks faster and further back in time",
+  "excited": "cannot finish a sentence for starting the next",
+  "shifts": {
+   "authority": "courteous and immovable",
+   "friends": "rambling and warm",
+   "family": "affectionate and argumentative",
+   "strangers": "instructive"
+  },
+  "samples": [
+   "Seventy-one years after the high water, and here is the council, in a dry hall on the hill, proposing to be sorry somewhere warmer. I shall be on the steps, Councillor. You know where they are; they have not moved.",
+   "Mistress Quickthorn told me the ferryman came three times to the baker's roof. The chandler's widow said the same, and so did the cooper's boy, who was eighty when he said it. Three people do not invent the same ferryman.",
+   "Your new warehouse is very handsome. It would have stood in the water to just here. Above the second hinge. I mention it only because nobody else will."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. His parents, who were children in the upper town on the flood night, are both dead; his elder sister and her family live in the upper town on the hill, where he eats with them every Restday. He has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Cosmo Tolladine",
+    "relation": "Lowmere councillor",
+    "note": "wants the remembrance moved into the guildhall"
+   },
+   {
+    "id": null,
+    "name": "Gisolde Quickthorn",
+    "relation": "the last survivor of the flood, died last Hollowmoon",
+    "note": "her account names the ferryman"
+   },
+   {
+    "id": null,
+    "name": "Oudry Tewkes",
+    "relation": "stonemason",
+    "note": "asks twelve silver to cut the ferryman's line"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "not looking; in his thirties he walked out with a basket-maker for ten years and both of them forgot to ask, and he is content alone",
+   "when_attracted": "not looking now; he would bring someone a page of the flood accounts and hope they understood",
+   "expectations": "none now; once, someone who would stand on the steps with him in the dark",
+   "openness": "gradual",
+   "boundaries": "single and not seeking; no matchmaking by his sister",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "not applicable; he is not looking"
+  }
+ },
+ "schedule": {
+  "work": "the river steps most mornings; copying and indexing accounts in the afternoons; the Fellowship the first Thornday of each month; the remembrance on the ninth night of Embertide",
+  "leisure": "the serpent with the Lowmere waits; measuring new buildings",
+  "rest": "Restday dinner at his sister's on the hill"
+ },
+ "hooks": [
+  "Councillor Cosmo Tolladine will put a motion to the Lowmere council at its Thornday meeting before the remembrance to move the Flood Remembrance into the guildhall, and Gremot has said he will not move it a single yard.",
+  "Gremot has established a sixty-fourth death in the great flood, a ferryman whose name nobody knew, from Gisolde Quickthorn's account and two others; the stonemason Oudry Tewkes asks twelve silver to cut 'a ferryman, name unknown' on the stone, the council will not pay, and the Fellowship has five silver."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an elderly townsman leading a remembrance and going about his town in ordinary dress.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gremot-halstock.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "stone river steps in a low river town, a weathered upright stone cut with rows of names, a bell hung in a timber frame beside it",
+    "pose": "standing at the foot of the steps leaning on his painted staff, head thrust forward",
+    "expression": "bright-eyed and eager, brows high",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft grey morning light off the river",
+    "constraints": [
+     "fine white hair under a broad hat with a blue ribbon",
+     "painted staff banded in colours",
+     "pale blue eyes held wide",
+     "ink-stained fingers"
+    ],
+    "negative": [
+     "beard",
+     "dark hair",
+     "boat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gremot-halstock.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The rust-brown coat with a black mourning sash across it and a leather gauntlet on his right hand, the hat with the blue ribbon.",
+    "environment": "the same river steps at night, a crowd with lanterns indistinct on the bank, the flood stone lit by a single lantern",
+    "pose": "hauling on the flood bell's rope with his gauntleted hand",
+    "expression": "solemn and intent",
+    "framing": "full figure",
+    "lighting": "lantern light in the dark",
+    "constraints": [
+     "crowd indistinct",
+     "bell in its frame",
+     "stone lit by lantern"
+    ],
+    "negative": [
+     "fire",
+     "water rising"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The mourning sash and the bell gauntlet for the remembrance night (wardrobe.work).",
+    "life_basis": "Ringing the flood bell at the fourth hour after midnight for nineteen years (history.facts public)."
+   },
+   {
+    "id": "npc-gremot-halstock.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "a narrow cobbled street of a river town, a new brick warehouse front, a puzzled human builder indistinct at the frame edge",
+    "pose": "holding his painted staff upright against the new wall, finger on a coloured band",
+    "expression": "delighted and grave at once",
+    "framing": "full figure",
+    "lighting": "afternoon light",
+    "constraints": [
+     "builder indistinct",
+     "staff against the wall"
+    ],
+    "negative": [
+     "flood water",
+     "argument"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Measuring new buildings against the high-water staff (personality.habits)."
+   },
+   {
+    "id": "npc-gremot-halstock.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "a winter fair in a river town at dusk, a small band of town waits in cloaks indistinct around him, braziers",
+    "pose": "playing a long curled bass horn, cheeks puffed",
+    "expression": "blissful, eyes screwed shut",
+    "framing": "half figure",
+    "lighting": "brazier light and dusk",
+    "constraints": [
+     "serpent horn",
+     "waits indistinct"
+    ],
+    "negative": [
+     "brass trumpet",
+     "stage"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Playing the serpent with the Lowmere waits at the winter fairs (living.hobby)."
+   },
+   {
+    "id": "npc-gremot-halstock.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "a small cold churchyard on a hill above a river town, a fresh grave with a plain wooden marker, bare trees",
+    "pose": "standing by the grave with his hat in both hands",
+    "expression": "bereft and quiet, for once without words",
+    "framing": "half figure",
+    "lighting": "pale winter light",
+    "constraints": [
+     "same coat, waistcoat, staff and blue-ribboned hat as the primary",
+     "no one else present"
+    ],
+    "negative": [
+     "skeletons",
+     "rain"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The death of Gisolde Quickthorn, the last survivor, last Hollowmoon (history.facts public)."
+   },
+   {
+    "id": "npc-gremot-halstock.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "a cramped parlour with a painted line running round the walls at chest height, shelves of bound books, six elderly townsfolk indistinct round a table with a teapot",
+    "pose": "standing at the head of the table with a bound book open, reading aloud",
+    "expression": "animated, one brow high",
+    "framing": "waist up",
+    "lighting": "lamplight",
+    "constraints": [
+     "painted line round the walls",
+     "Fellowship members indistinct"
+    ],
+    "negative": [
+     "wine",
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The High Water Fellowship in his parlour on the first Thornday of each month (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-gremot-halstock.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A black wool coat and breeches with a white stock and a brass medal on a blue ribbon, his hair combed flat, the painted staff in hand.",
+    "environment": "a panelled town council chamber, councillors indistinct at a long table",
+    "pose": "standing before the table with the staff planted, one hand raised",
+    "expression": "courteous and immovable",
+    "framing": "head to knee",
+    "lighting": "high window light",
+    "constraints": [
+     "councillors indistinct",
+     "medal on a blue ribbon"
+    ],
+    "negative": [
+     "shouting crowd",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His black coat and Fellowship medal for council meetings (wardrobe.formal).",
+    "life_basis": "Councillor Cosmo Tolladine's motion to move the remembrance (history.facts local)."
+   },
+   {
+    "id": "npc-gremot-halstock.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long rust-brown wool coat with deep pockets and a frayed velvet collar, a mustard-yellow knitted waistcoat, a white linen shirt with a black neckcloth, brown breeches, grey stockings and buckled shoes, and a broad-brimmed brown hat with a blue ribbon tied round the crown at the height of a hand.",
+    "environment": "the flood stone by the river steps on remembrance night, lanterns on the bank, the river black and high",
+    "pose": "standing before the stone reading names from it by lantern, one hand flat on the carved letters",
+    "expression": "grave and steady",
+    "framing": "half figure",
+    "lighting": "lantern light in the dark",
+    "constraints": [
+     "carved names",
+     "crowd indistinct behind"
+    ],
+    "negative": [
+     "water over the steps",
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Reading the sixty-three drowned names from the flood stone each Embertide (history.facts public), the defining act of his life."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00707"
+}

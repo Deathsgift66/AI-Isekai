@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-durmek-belgasson-of-clan-kuldrim",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:47:48+00:00",
+ "content_hash": "a87c760bb1dc7170f300d3c1dc92c3a49f96908ad0165f55c483cbbc1305bf0b",
+ "contracts": {
+  "s08-royal-who-wants-to-abdicate": "d74f55898f217477a6a51f074b3d6f9aa2afb7c526f65d4e27b5181f436f4c5c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Counted moot vote at Thaw Day shares a shape with Yrvild in file A: accepted because an abdication needs the moot by the role's own premise, and his second hook (the unread east-cut petition) is a different shape."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Skeldra vs main given name Skeld (npc-skeld-aasen): two edits, different people and setting; accepted with a deduction."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. Premise rewrite verified: limits, facts, hooks, goals, contradiction and speech sample 2 all carry the crown-your-successor law; no Thaw Day moot vote residue anywhere. v05 constraints carry no identity anchors (relies on the primary reference)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-royal-who-wants-to-abdicate": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "King under Ostgrav for forty years who has asked the moot to accept his abdication at Thaw Day; clan law needs four of seven elders (facts[0-1]).",
+   "source_standard_evidence": "Exhausted sovereign motif: Old Slippers, answers petitions unread, the east-cut foul-air petition (facts[3]).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-gisetta-marchant",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:48:47+00:00",
+ "content_hash": "734c319c6df3fc9f0647851ba35c0ae6734231e0c4add8176d29a99c097921f3",
+ "contracts": {
+  "s39-demon-civilian": "d919dd56d6b38bbbc62dbca35faf009166e67e9f91abf35f2ffcb49c7d9b59a7"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 broadside board, splashed apron and kerchief under the horns; woodcut now 'a horned woman'; 'devil's girl' in facts is reported speech; both prior defects fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Woad-vat hand at the Long Vat dye works for fifteen years (facts[0]); shared garret, bathhouse life.",
+   "source_standard_evidence": "Demonkin adult apparent 34; ordinary working life with stares and a broadside, no automatic evil; ordinary worker motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

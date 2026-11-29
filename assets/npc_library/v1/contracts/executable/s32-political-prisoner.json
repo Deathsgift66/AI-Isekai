@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s32-political-prisoner",
+   "source_digest": "d88e3be77e819f715809d138389111445a561f30542dea320194d79847ff5602",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:22:10+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      80
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s32-political-prisoner: 6 people, requires none; standard: \"Adult-only profiles; actual custody history, allegations, evidence, sentence and legal context. No automatic innocence or guilt, abuse imagery or escape methods.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 32 all adults (actual >= max(18, species adult_at)); NPC-19 floor apparent >= 20 kept. Mandatory: apparent_age gte 20; apparent_age between (22, 80). Quotas: none. Column '22\u201380' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 22-80.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; dwarf; beastkin; high_elf; halfling) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Occupational political/diplomatic/espionage role (kind occupational); source requires actual appointment, affiliation, evidence and legal context, reviewed per character; people unit, no pair relationship types.",
+    "naming_visuals_and_safety": "Original names per species conventions (NAMING_CONVENTIONS.md); adult visuals per AUTHORING.md; category bars operational espionage, coercion, propaganda or violence guidance and species-based dehumanization \u2014 character-review items, not predicates.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (No automatic innocence or guilt, abuse imagery or escape methods) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8bb740cd1a4db68843407a3b3126076c83b2ab508a4085b4234b273d13b91312",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

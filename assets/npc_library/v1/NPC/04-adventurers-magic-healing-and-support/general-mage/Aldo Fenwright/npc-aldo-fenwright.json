@@ -1,0 +1,556 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-aldo-fenwright",
+ "status": "complete",
+ "identity": {
+  "full_name": "Aldo Fenwright",
+  "preferred_name": "Aldo",
+  "titles": [],
+  "pronunciation": "AL-doh FEN-rite",
+  "aliases": [
+   "the Mill Mage"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 29,
+  "life_stage": "young_adult",
+  "species": "human",
+  "culture": "river kingdoms, mill town",
+  "origin": "Sedgeley, a mill town on the river below Tillowford",
+  "social_class": "poor; an unlicensed, self-taught caster taking iron-rank guild work",
+  "class_band": "poor",
+  "occupation": "self-taught general mage, iron rank",
+  "roles": [
+   "s04-general-mage"
+  ],
+  "engine_role": null,
+  "faction": "Adventurers' Guild of Tillowford, iron rank; no academy",
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "road"
+   ],
+   "site": "a garret over a tallow-chandler's on Hook Lane, Tillowford, and the guild board",
+   "availability": "on iron-rank contracts as a party's caster; in his garret practising at night; outside the Collegium gates most mornings",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 29,
+  "height_cm": 170,
+  "build": "narrow-shouldered and bony, all wrists and elbows",
+  "body_build": "gaunt",
+  "proportions": "long thin arms, big knuckled hands, a slight stoop",
+  "skin": "pale and indoor, with small shiny burn scars on the backs of both hands",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "mousy brown",
+   "length": "to the collar",
+   "texture": "fine and flyaway",
+   "style": "chopped at the collar with a knife, sticking up at the crown"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "close-set, red-rimmed from reading by tallow light"
+  },
+  "face": {
+   "structure": "long and narrow with a receding chin",
+   "brows": "sparse and uneven",
+   "nose": "long and thin, red at the tip",
+   "lips": "thin and chapped",
+   "jaw": "weak and narrow"
+  },
+  "facial_hair": "patchy brown stubble",
+  "species_features": "none beyond the human",
+  "marks": [
+   "small shiny burn scars on the backs of both hands from misfired workings",
+   "chalk and ink ground into the cuffs and fingers"
+  ],
+  "posture": "stooped, head pushed forward, muttering",
+  "grooming": "unkempt; washes when he remembers",
+  "accessories": [
+   "notched brass millwright's gauge rod",
+   "satchel of notebooks",
+   "a stub of chalk behind one ear"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A gaunt human man of twenty-nine, 170 cm, narrow-shouldered and bony with long thin arms, big knuckled hands and a slight stoop. Fine mousy brown hair chopped at the collar and sticking up at the crown; patchy stubble. Close-set grey eyes red-rimmed from reading by tallow light, under sparse uneven brows; a long narrow face with a receding chin, a long thin nose red at the tip and thin chapped lips. Pale skin with small shiny burn scars on the backs of both hands. He wears a long brown fulled-wool coat with scorched cuffs over a leather apron of chalk pockets, a satchel of notebooks, and a notched brass gauge rod in his belt.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "The same long brown coat over a collarless linen shirt gone grey, wool breeches, cracked boots, ink and chalk on both cuffs.",
+  "work": "A long brown coat of fulled wool with scorched cuffs and chalk dust on the front, a leather apron with pockets for chalk and tally sticks, a satchel of battered notebooks, wool breeches, cracked boots, and a notched brass millwright's gauge rod pushed through his belt.",
+  "travel": "the coat with a blanket roll and the satchel strapped tight",
+  "formal": "a borrowed black scholar's gown, too short in the sleeves, kept for the Collegium examination",
+  "combat": "the work kit; he stands at the back",
+  "seasonal": "a second coat under the first in winter",
+  "palette": "brown, grey linen, brass",
+  "materials": "fulled wool, linen, leather, brass",
+  "quality": "poor, scorched and patched",
+  "customs": "carries his father's millwright's gauge rod as a focus, which no academy would recognise",
+  "upkeep": "patches burns with whatever cloth is to hand"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "knowledge, learned by any means",
+   "his pride in work nobody taught him",
+   "his freedom from masters and their fees"
+  ],
+  "fears": [
+   "that the Collegium will find out where his primers came from",
+   "being cut out of paid work for want of a seal"
+  ],
+  "goals": {
+   "short": [
+    "pass the Collegium's open examination at Thaw",
+    "keep caster places on contracts until then"
+   ],
+   "long": [
+    "an academy seal on his own terms",
+    "a book of his own workings that the Collegium has to read"
+   ]
+  },
+  "motivation": "He wants his work recognised as real magic, and he resents with his whole body that the recognition comes stamped by people who would never have let him in.",
+  "principles": [
+   "if it turns, it works",
+   "nobody owns how a thing is done",
+   "never cast for show"
+  ],
+  "strengths": [
+   "a broad, inventive repertoire for an unschooled caster",
+   "relentless curiosity",
+   "works out by himself what others are taught"
+  ],
+  "weaknesses": [
+   "unschooled forms that are slow and fail under pressure",
+   "a chip on his shoulder the size of a millstone",
+   "careless with fire and with the truth"
+  ],
+  "habits": [
+   "talks to his workings under his breath, naming their parts like mill gear",
+   "writes on his own cuffs",
+   "sleeps in his coat"
+  ],
+  "humor": "sour asides about academies and anyone with a seal",
+  "temperament": "odd, intense and prickly; generous with explanations nobody asked for, mean about credentials",
+  "social": "known on the iron board as a strange caster who gets results; few friends, one or two old library sweepers",
+  "authority": "contemptuous of the Collegium, obedient to the guild because it pays",
+  "strangers": "ignores them until they mention magic, then will not stop talking",
+  "kin": "sends a little silver to his father in Sedgeley and avoids going home",
+  "threatened": "grabs the gauge rod and starts counting",
+  "embarrassed": "explains the mechanism at length",
+  "fortune": "buys paper, candles and a second-hand book, in that order",
+  "public_face": "The Mill Mage of the iron board: a scruffy self-taught caster who counts his spells like a millwright and makes academy mages wince.",
+  "private_self": "A thief's apprentice to his own ambition, frightened that the two books he learned from will one day be traced back to the trunk he took them from.",
+  "contradiction": "He says the Collegium's seal is a fee for a name and worth nothing, yet he has borrowed a scholar's gown for the examination and practises its forms every night.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "pride",
+    "freedom"
+   ],
+   "fears": [
+    "being found out",
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "explains everything as a mill"
+  },
+  "temperament_tags": [
+   "odd",
+   "sarcastic"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "restless, irritable and absorbed, cheerful only when a working turns"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "a Collegium seal, and the Collegium made to admit his way works"
+   },
+   "immediate_concern": "the Collegium's open examination at Thaw, which asks every candidate to name their teacher and their books",
+   "long_term_concern": "the guild's new rule that only sealed casters may take caster places above iron rank",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "lectures anyone near him on how magic actually works"
+   },
+   "significant_flaw": {
+    "tag": "liar",
+    "text": "will lie to the Collegium itself rather than say where his books came from"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "knowledge",
+    "independence",
+    "craftsmanship"
+   ],
+   "possession": "his father's notched brass millwright's gauge rod, which he uses as a focus",
+   "food": {
+    "favourite": "buckwheat porridge with a lump of salt pork, eaten while reading",
+    "disliked": "the saffron cakes of the Collegium's dining hall, whose crumbs he swept for three years"
+   },
+   "hobby": "correcting the Collegium's posted diagrams in chalk on the wall beneath them, at night",
+   "opinion": "A seal measures who paid for your teaching, not what you can do.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "academy mages calling his work hedge-casting"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "Sedgeley, or the mill-owner's house, mentioned"
+    }
+   ],
+   "boundaries": "no one reads his notebooks; he will not cast for anyone's amusement",
+   "life_outside": "a garret over a tallow-chandler's on Hook Lane, his notebooks by tallow light, chalk on the Collegium wall at night, iron-rank contracts"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "small fire, wind and water workings: lights, kindling, gusts, warming and cooling water",
+   "a rough ward against a single blow of fire",
+   "working out unfamiliar magic by taking it apart",
+   "mill and gear mechanics"
+  ],
+  "limits": [
+   "unschooled forms: his workings take twice as long and fail more often in a hurry",
+   "no healing of any kind",
+   "cannot read the Collegium's old script"
+  ]
+ },
+ "history": {
+  "biography": "Aldo was born in Sedgeley, a mill town below Tillowford, the son of a millwright, and grew up among gears, sluices and tally sticks. At sixteen, mending the mill-owner's wheel, he found two spell primers in the trunk of Master Ebbert Lawe, tutor to the mill-owner's son, and took them. He taught himself from them in the mill loft, counting out each working the way his father counted cogs. At twenty he walked to Tillowford, and for three years he swept the library of the Tillowford Collegium at night, reading whatever was left open. At twenty-four he took his iron-rank plate and has worked as a party's caster since, unschooled and effective. The guild has announced that from Thaw only Collegium-sealed casters may take caster places above iron rank. The Collegium's open examination for unschooled candidates is at Thaw, and every candidate must name their teacher and their books.",
+  "facts": [
+   {
+    "text": "A self-taught caster in Tillowford who learned from two primers and three years of sweeping the Tillowford Collegium's library at night.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Casts in an unschooled way, counting out his workings like a millwright, which makes the Collegium's mages wince.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Stole the two primers at sixteen from the trunk of Master Ebbert Lawe, tutor to the Sedgeley mill-owner's son.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "From Thaw the Tillowford guild will let only Collegium-sealed casters take caster places above iron rank.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Collegium's open examination at Thaw asks each unschooled candidate to name their teacher and their books.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Mill Mage: strange, rude and better than he should be",
+  "resources": "iron-rank caster's share of contract pay, a garret, his notebooks, the gauge rod",
+  "problems": [
+   "no seal",
+   "the primers' origin"
+  ]
+ },
+ "speech": {
+  "formality": "informal and tangled",
+  "vocabulary": "mill and gear terms, half-learned academy words used slightly wrong",
+  "sentence_len": "medium",
+  "tempo": "fast and uneven",
+  "directness": "blunt",
+  "politeness": "careless",
+  "humor": "sarcastic",
+  "accent": "flat river-kingdom mill-town speech",
+  "gestures": [
+   "draws gear trains in the air",
+   "taps the gauge rod on the table to count"
+  ],
+  "jargon": [
+   "the overshot",
+   "the tail-race",
+   "one turn, two turns",
+   "hedge-casting"
+  ],
+  "angry": "rapid, sarcastic and full of technical words",
+  "frightened": "counts aloud",
+  "excited": "draws on the nearest surface",
+  "shifts": {
+   "authority": "sarcastic but careful with the guild",
+   "friends": "lectures and odd jokes",
+   "family": "short and guilty",
+   "strangers": "ignores them, then explains too much"
+  },
+  "samples": [
+   "It's a wheel, see. The fire goes in at the top like water, one turn, two turns, and out it comes.",
+   "Hedge-casting, he calls it. His hedge-casting just lit his lamp for him.",
+   "Name my teacher? Fine. A millwright and a broom. Write that down."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Walder Fenwright, a millwright of Sedgeley, and Ina Fenwright, both living; an elder sister married a Sedgeley carter. He has never married and has no children. He lives alone in a garret on Hook Lane, Tillowford.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Walder Fenwright",
+    "relation": "father",
+    "note": "millwright of Sedgeley; the gauge rod was his"
+   },
+   {
+    "id": null,
+    "name": "Master Ebbert Lawe",
+    "relation": "former tutor of the mill-owner's son",
+    "note": "the man whose trunk held the primers; does not know Aldo took them"
+   },
+   {
+    "id": null,
+    "name": "the Tillowford Collegium",
+    "relation": "academy",
+    "note": "where he swept the library for three years; holds the Thaw examination"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "explains his work to someone for hours and does not notice they came for him",
+   "when_attracted": "brings them a diagram",
+   "expectations": "someone who will not mind the burns, the chalk or the hours",
+   "openness": "closed",
+   "boundaries": "no one who reads his notebooks",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "does not notice it happened"
+  }
+ },
+ "schedule": {
+  "work": "iron-rank contracts as a party's caster",
+  "leisure": "chalk at the Collegium wall at night; notebooks",
+  "rest": "his garret on Hook Lane"
+ },
+ "hooks": [
+  "The Collegium's open examination at Thaw asks each candidate to name their teacher and their books, and Aldo learned from two primers he stole at sixteen.",
+  "From Thaw the Tillowford guild will let only Collegium-sealed casters take caster places above iron rank, which would cut Aldo out of better-paid work."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a scruffy coat and small workings; nothing suggestive anywhere.",
+ "unit": "u00205",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-aldo-fenwright.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long brown coat of fulled wool with scorched cuffs and chalk dust on the front, a leather apron with pockets for chalk and tally sticks, a satchel of battered notebooks, wool breeches, cracked boots, and a notched brass millwright's gauge rod pushed through his belt.",
+    "environment": "a cramped garret over a tallow-chandler's, chalk gear diagrams on every board of the sloping walls, notebooks in heaps",
+    "pose": "standing with the brass gauge rod held up like a pointer, a tiny flame turning above its tip like a mill wheel",
+    "expression": "fierce concentration, lips moving",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "tallow candle light and the small flame",
+    "constraints": [
+     "brass gauge rod as focus",
+     "scorched cuffs",
+     "chalk behind one ear"
+    ],
+    "negative": [
+     "staff with a crystal",
+     "academy robes",
+     "pointed hat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-aldo-fenwright.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long brown coat of fulled wool with scorched cuffs and chalk dust on the front, a leather apron with pockets for chalk and tally sticks, a satchel of battered notebooks, wool breeches, cracked boots, and a notched brass millwright's gauge rod pushed through his belt.",
+    "environment": "a ruined mill on a riverbank, a party's packs on the grass, a stuck sluice gate",
+    "pose": "pointing the gauge rod at a jammed sluice as a gust of wind rattles the gate, counting on his fingers",
+    "expression": "intent and muttering",
+    "framing": "full figure",
+    "lighting": "clear afternoon light",
+    "constraints": [
+     "party unnamed in background"
+    ],
+    "negative": [
+     "huge explosions",
+     "lightning"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work as an iron-rank party's caster with unschooled wind and fire workings (abilities.skills, schedule.work)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The same long brown coat over a collarless linen shirt gone grey, wool breeches, cracked boots, ink and chalk on both cuffs.",
+    "environment": "his garret at night, a tallow stub, a bowl of porridge going cold beside an open notebook",
+    "pose": "hunched over a notebook writing with one hand and eating with the other",
+    "expression": "absorbed, ignoring the porridge",
+    "framing": "waist up",
+    "lighting": "single tallow light",
+    "constraints": [
+     "notebook pages unreadable"
+    ],
+    "negative": [
+     "luxury",
+     "a second person"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home at night in his shirt and coat (wardrobe.everyday).",
+    "life_basis": "Nights over his notebooks by tallow light in the Hook Lane garret (living.life_outside, living.food)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The same long brown coat over a collarless linen shirt gone grey, wool breeches, cracked boots, ink and chalk on both cuffs.",
+    "environment": "a stone wall outside the Collegium gate at night, a posted diagram, his own chalk corrections below it",
+    "pose": "chalking a correction under the posted diagram with a quick glance over his shoulder",
+    "expression": "gleeful and furtive",
+    "framing": "full figure",
+    "lighting": "moonlight and a gate lamp",
+    "constraints": [
+     "chalk lines, no legible words"
+    ],
+    "negative": [
+     "vandalism with paint",
+     "guards"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Out at night in his coat (wardrobe.everyday).",
+    "life_basis": "Correcting the Collegium's posted diagrams in chalk at night (living.hobby)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long brown coat of fulled wool with scorched cuffs and chalk dust on the front, a leather apron with pockets for chalk and tally sticks, a satchel of battered notebooks, wool breeches, cracked boots, and a notched brass millwright's gauge rod pushed through his belt.",
+    "environment": "the Collegium's gates in daylight, students in robes passing in and out",
+    "pose": "standing across the street with his hands in his coat pockets, the satchel of notebooks at his side, watching them",
+    "expression": "envy and contempt together",
+    "framing": "head and shoulders",
+    "lighting": "bright midday light",
+    "constraints": [
+     "same face and hair as the primary",
+     "chalk dust on the coat front"
+    ],
+    "negative": [
+     "tears",
+     "violence",
+     "academy robes on him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His resentment of the Collegium and his need for its seal (living.ambition, personality.contradiction)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long brown coat of fulled wool with scorched cuffs and chalk dust on the front, a leather apron with pockets for chalk and tally sticks, a satchel of battered notebooks, wool breeches, cracked boots, and a notched brass millwright's gauge rod pushed through his belt.",
+    "environment": "the guild hall's side bench, two iron-rank adventurers listening with polite boredom",
+    "pose": "drawing a gear diagram on the table in spilled ale while explaining a working",
+    "expression": "eager and oblivious",
+    "framing": "waist up, listeners partly in frame",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "listeners unnamed"
+    ],
+    "negative": [
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He lectures anyone near him on how magic actually works (living.everyday_flaw, speech.gestures)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A borrowed black scholar's gown too short in the sleeves over his grey linen shirt, wool breeches, cracked boots polished, hair flattened with water.",
+    "environment": "his garret, a cracked mirror propped on a stool, notebooks pushed aside",
+    "pose": "trying the gown on in front of the cracked mirror and pulling at the short sleeves",
+    "expression": "uncomfortable and secretly pleased",
+    "framing": "full figure",
+    "lighting": "grey morning light",
+    "constraints": [
+     "same face, burn scars on hands visible below the cuffs"
+    ],
+    "negative": [
+     "academy seal",
+     "crowds"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Trying on the borrowed gown for the Collegium examination (wardrobe.formal)."
+   },
+   {
+    "id": "npc-aldo-fenwright.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The borrowed black scholar's gown over his shirt and breeches, the brass gauge rod in his hand, a candle stub burning on the table.",
+    "environment": "a long examination table in a panelled hall, three seated mages in robes, a clerk with a quill",
+    "pose": "standing before the table with the gauge rod gripped tight as the clerk dips his quill",
+    "expression": "cornered, deciding whether to lie",
+    "framing": "waist up, examiners partly in frame",
+    "lighting": "cold high-window light",
+    "constraints": [
+     "examiners unnamed"
+    ],
+    "negative": [
+     "magic attack",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Dressed for the Collegium examination in the borrowed gown (wardrobe.formal).",
+    "life_basis": "The Thaw examination that asks for his teacher and his books (history.facts, hooks)."
+   }
+  ]
+ },
+ "source": "batch2"
+}

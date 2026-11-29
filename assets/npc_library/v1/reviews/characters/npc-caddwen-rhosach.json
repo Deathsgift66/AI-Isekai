@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-caddwen-rhosach",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:03:46+00:00",
+ "content_hash": "27e942bf2bc9c759cb96da667c1a4eeb6c27f9d13b824dfe5a03157b0f1df8bb",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Fixes verified: v05 framing 'half figure, both hands and the slip on the counter in frame'; strengths[2] now 'never a copper out in a day's window takings', no meek-premise residue. Pair with npc-gwennol-brannach acceptable (forged-stamp slip and temper vs hidden bounty-schedule error and cowardice); shared hill-steading/chapel-reader origin beat is a watch item, reflected in originality 3."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Junior reward-window clerk at Harnmouth since spring; never wrong on a reward figure, slow with the stamp; sweeps the hall before the first bell.",
+   "source_standard_evidence": "Motif 7 'kind hardworking ordinary clerk': attractive, apparent 22, single/open/attractive; shy_flustered; hooks (evening shift, Gwerran) backed by facts 2-3.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

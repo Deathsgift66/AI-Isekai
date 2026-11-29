@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-pilfer",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b4-3",
+ "timestamp": "2026-11-26T01:00:35+00:00",
+ "content_hash": "d4fa212ac5982bc04cc123dd9c8248adcf404f576a28772ea205b7ddaf3682ba",
+ "contracts": {
+  "s43-intelligent-raven": "b32e18bed2c906d8efcbc311c0c340d7f244524040b8dabe9efa180c7022f140"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-intelligent-raven": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Yard raven at Faldwick Lock for eleven years, opening latches and puzzle boxes (facts[0]).",
+   "source_standard_evidence": "Animal cognition kept distinct from magical sentience (intelligence animal, no speech); puzzle-solving raven motif; PG animal; not a near-copy of npc-quibble or npc-sable (different age, history, marks; latch-opening and a tap are generic raven traits).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

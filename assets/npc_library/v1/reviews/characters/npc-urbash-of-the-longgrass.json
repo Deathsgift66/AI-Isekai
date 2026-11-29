@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-urbash-of-the-longgrass",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:36:30+00:00",
+ "content_hash": "1214fb3dd0f8862325d4f7d7313559aac8ced3a88cc87fb97d1ab85e93b3a64b",
+ "contracts": {
+  "s38-orc-farmer": "82556faf615d2ff67dfbed4ae90a816583f295134c4e3a7b94d11c64e677c39c"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: facts[2] now states the year's uselessness for carriage work; the trader wants her for a lord's carriage (biography, others)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Herder of the Longgrass clan's sixty mares and foals for fourteen years (facts[0]).",
+   "source_standard_evidence": "Steppe herder motif; orc man apparent 38.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

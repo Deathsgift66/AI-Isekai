@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-lyura-velenek",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:29:09+00:00",
+ "content_hash": "4e868c4b8797bedf7f2aa78a77a3b98023079f6f473d11acf50de97d498c6720",
+ "contracts": {
+  "s15-apothecary": "34c9aff6c52f7acf067d9f58a8c36478e5560b143ee2237b4e2b7aa02d8833b6"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 defect fixed: 'Dobromil' replaced by Budivek in facts, biography, possession and others[] (namecheck CLEAR, in claimed_names; no trace of Dobromil in NPC/). Open, attractive adult, playful and not forward toward the player: reviewed_attractive_presentation and reviewed_romance_candidate earned."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s15-apothecary": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Apprenticed at fourteen to Budivek Pernac, nine years; bought his dispensary two years ago with thirty gold from Vojmir Morazek, seven still owed (facts).",
+   "source_standard_evidence": "Dispenses, does not diagnose; no alchemy or magic; sends serious cases to the fort surgeon (abilities.limits). Young adult female apothecary motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

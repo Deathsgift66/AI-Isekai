@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-qamsira-ruhaad",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:58:27+00:00",
+ "content_hash": "4500e5040e5fe93e13fab521f6d0e4d801c5b448d89ca89fb711a5c9852f20ba",
+ "contracts": {
+  "s21-spice-merchant": "119ea355a8a53ffc9463e843860e7c05a023eeaf1908d567c816fcbe6ba18446"
+ },
+ "findings": [
+  {
+   "id": "cross-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Song-collecting hobby repeats Saelvan Pruett's; Qarsun origin shared with Lusana."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s21-spice-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Six mules and a hired muleteer on a Qarsun-Corrow-Ketterford-Brindle Cross circuit; saffron, pepper, dried limes; four pounds of saffron to sell before the autumn price fall; Qarsun pepper costs.",
+   "source_standard_evidence": "Charismatic travelling merchant (motif 0); provenance and limits real (safflower-cut tier is her fraud, not omniscience); divorced, open, attractive.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

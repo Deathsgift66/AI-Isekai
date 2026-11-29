@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s04-earth-mage",
+   "source_digest": "6f3738baa905447ca8c829883fc0f8fcb98a759ac99be4c495decb1d81cac81f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:17:12+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 10: Earth Mage, 8 people. Standard: \"Earth and stone manipulation where canonical; sturdy equipment and terrain awareness.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 04: all templates adults, actual adulthood by canonical species; 'vary gender' is guidance without a count; apparent-age column '20\u201360' is a plain range, compiled as hard bracket appearance.apparent_age between [20, 60] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'dwarf; human; gnome; giantkin' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('Earth and stone manipulation where canonical') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "8 motifs (Dwarf stone mage; human defensive caster; gnome mineral researcher; giantkin earth adept; practical construction-trained mage; female terrain specialist; cave explorer; veteran ward caster) each minimum 1; sum 8 <= qty 8, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational magic/healing/support class as primary role; must be a viable distinct party role, not an interchangeable spellcaster; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 04 inherits sections 01-03 naming/visual rules; no franchise copying; profile review before images",
+    "conditional_requirements_and_exclusions": "Row states no explicit exclusion beyond category rules. Conditional wording flagged (conditional_language, world_or_feature_support) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f4d894377ee0c881df70d1f06592d4bd336757084cc7284314b4c309baac9dbd",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

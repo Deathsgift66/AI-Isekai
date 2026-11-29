@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s21-bakers-son",
+   "source_digest": "8e9852e3468aade1a6b9d7ebdbd2f5c62fd7bcab88a2ecb5370974560e91f240",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:26:17+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "male",
+      "man"
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "family_adults",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "family_minors",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        8,
+        17
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": true,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 21 (food production, bakeries): 41 roles; adults except mixed-age baker's daughter/son; ordinary vs magical/monster cuisine distinct; inventory, prices and effects engine-owned. Row: Baker's Son.",
+    "demographics_and_maturity": "Mixed-age family role (category exemption): quotas family_adults 3 (apparent 20\u201335, adult_only) + family_minors 3 (apparent 8\u201317) fill qty 6; minors PG per NPC-11. Fixed gender male is now compiled.",
+    "canonical_species_and_world_features": "Favored species human, halfling, dwarf, half_elf, beastkin are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (adult son learning bakery management; adult son working in another trade; adult son assisting supply accounts; playful school-age son; studious school-age son; child with ordinary family hobbies); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 22). Row standard: 'Three adult and three minor profiles proposed; minors PG only, ordinary modest clothing, guardians and age-appropriate interests; no adult labor obligations or romance for minors.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: no graphic occupational imagery or hazardous real-world food/beverage/chemical instructions, no sentient-species meat; friendliness is not romantic availability; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: no adult labor obligations or romance for minors."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket Explicit adult 20\u201335 or minor 8\u201317 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "853ee99ebc745c10a56fcc162036c110bc3c7ff731e3f9c7e7bf6da8603f9fc3",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

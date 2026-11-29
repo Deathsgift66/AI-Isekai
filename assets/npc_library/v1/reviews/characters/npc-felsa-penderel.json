@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-felsa-penderel",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:11:06+00:00",
+ "content_hash": "355dd0daf174fb68c970a69735ea359f12522565f63413ce035f6ccbe1a01c73",
+ "contracts": {
+  "s10-court-magician": "87ee93d680b6663300123eb28fa547166947ab5e3f126c5035664ac852fce2d4"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Demonkin naming: public name Penderel in local river style; house name Zaevin only in aliases and family context, not in the public name. Slot 08 (re-laying the outer ward line under her master) is backed by the biography, not a separate fact; acceptable as an established accomplishment. Romance-open and attractive: reviewed as a credible, reserved, never-forward romance candidate (reserved_slow, no courting at court)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s10-court-magician": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nine years court magician of Corland on the queen's appointment: lays and renews palace ward lines in silver wire and chalk, tests gifts for charms, keeps a sixty-sheet ward atlas.",
+   "source_standard_evidence": "Adult demonkin woman, apparent 37 (30-70); dark elf or demonkin precision mage; credible patronage, specialty and limits (wards warn, do not fight; a moved anchor breaks them; serves at the queen's pleasure).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

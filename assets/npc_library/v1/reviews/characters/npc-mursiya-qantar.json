@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-mursiya-qantar",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:32:42+00:00",
+ "content_hash": "1490b27224fe024cd0008ded95ee04d1676bf4fa326973d01a53fce429a40f6d",
+ "contracts": {
+  "s39-time-displaced-traveler": "a67bf764be4850403f987207af761b9aba428c5f35ccd3b79aa03f976808d21a"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: biography now 'She had not aged a day in the well', agreeing with fact 0 and age 44."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-time-displaced-traveler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Court astronomer who went down the star-well four hundred years ago and climbed out two years ago; sells reckonings to captains (facts[0]).",
+   "source_standard_evidence": "Displaced scholar motif; woman apparent 44.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

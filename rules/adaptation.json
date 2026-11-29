@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "habits": {
+    "guards_purse":      {"when": {"robbed": 1},             "fade_days": 90, "says": "keeps their purse close since they were robbed"},
+    "avoids_pc":         {"when": {"hurt_by_pc": 2},         "fade_days": 60, "says": "keeps away from the PC since being hurt"},
+    "wants_coin_first":  {"when": {"pc_broke_promise": 1},   "fade_days": 120, "says": "wants coin up front since the PC broke their word"},
+    "trusts_pc_word":    {"when": {"pc_kept_promise": 2},    "fade_days": 180, "says": "takes the PC at their word since promises were kept"},
+    "relies_on_pc":      {"when": {"helped_by_pc": 3},       "fade_days": 60, "says": "has come to count on the PC's help"}
+  },
+  "traits": {
+    "caution": {"when": {"robbed": 2, "hurt_by_pc": 2}, "delta": 1},
+    "warmth":  {"when": {"gifts_from_pc": 4},           "delta": 1}
+  },
+  "trait_cooldown_days": 30,
+  "trait_revert_days": 180
+}

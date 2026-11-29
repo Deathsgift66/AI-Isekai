@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-kasim-tellaru",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:54:51+00:00",
+ "content_hash": "9522dc13d5388fe5bd74314f8570b00e9dfba951ef49c12c674a649fe5811967",
+ "contracts": {
+  "s16-locksmith": "38acdc03d23f4b9ab21fd923be94984ffbf9309b223801e6baaaedb1e1e18a47"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s16-locksmith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sworn master of the Quellbridge Locksmiths' Company twelve years: warded and lever locks, strongboxes, key systems (facts[0], skills).",
+   "source_standard_evidence": "Adult human man apparent 41; discreet independent locksmith motif (public discretion, private indiscretion as the flaw).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

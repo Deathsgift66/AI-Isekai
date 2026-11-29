@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ubruka-of-the-drownreach",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ubruka of the Drownreach",
+  "preferred_name": "Ubruka",
+  "titles": [
+   "Clan-chief of the Drownreach"
+  ],
+  "pronunciation": "oo-BROO-ka of the DROWN-reech",
+  "aliases": [
+   "Ubruka of the Greenreach (before the water)",
+   "the Dam-Breaker (Pennywell talk)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 47,
+  "life_stage": "middle_aged",
+  "species": "orc",
+  "culture": "orc farming clan of the Drownreach, whose valley lies under a human reservoir",
+  "origin": "the Greenreach valley in the county of Lowdeney, now under the water of the Cauldwell reservoir",
+  "social_class": "poor; chief of a landless farming clan camped on the moor edge",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "clan-chief of the Drownreach; a farmer without a farm, leading raids on the Cauldwell dam works",
+  "roles": [
+   "s40-tragic-antagonist"
+  ],
+  "engine_role": null,
+  "faction": "the Drownreach clan",
+  "languages": [
+   "Common",
+   "Orcish"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "wilderness"
+   ],
+   "site": "the Drownreach camp of turf huts on the moor edge above the Cauldwell reservoir, the reservoir shore, and the dam works at its foot",
+   "availability": "in the moor camp by day; at the reservoir edge at dawn; at the dam works on raiding nights",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 47,
+  "height_cm": 183,
+  "build": "big, heavy-shouldered and solid, a farmer's thick arms and back",
+  "body_build": "broad",
+  "proportions": "long arms, big work-roughened hands, thick waist",
+  "skin": "olive-green, weathered darker on the face and forearms",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black streaked with grey",
+   "length": "long, to the middle of the back",
+   "texture": "thick and coarse",
+   "style": "two thick plaits hanging behind the shoulders, tied with strips of red wool"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "deep-set under a heavy brow, wide apart"
+  },
+  "face": {
+   "structure": "wide, blunt-boned face, the cheekbones low and heavy",
+   "brows": "black, thick and nearly level",
+   "nose": "short and wide, flattened at the bridge",
+   "lips": "big mouth lifted at the corners by the tusks",
+   "jaw": "heavy jaw, wider than her brow"
+  },
+  "facial_hair": "none",
+  "grooming": "washes in the moor stream; rebraids her hair every few days with the red wool strips",
+  "species_features": "orc: olive-green skin, heavy brow, two thick lower tusks yellowed at the tips",
+  "marks": [
+   "three parallel scars across the right forearm where a sluice chain whipped back in the first raid"
+  ],
+  "posture": "stands with her feet planted wide and her fists on her hips, chin thrust forward",
+  "accessories": [
+   "a rusted plough coulter strapped to her pack",
+   "a coil of rope over one shoulder",
+   "strips of red wool in her plaits"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A big, heavy-shouldered orc woman of forty-seven, 183 cm, solid as a farm cart, with thick arms and big work-roughened hands. Olive-green skin weathered darker on the face and forearms. Long thick coarse black hair streaked with grey, in two heavy plaits behind the shoulders tied with strips of red wool. Deep-set amber eyes set wide under nearly level black brows. A wide, blunt-boned face, low heavy cheekbones, a short nose flattened at the bridge, and a big mouth lifted at the corners by two thick lower tusks yellowed at the tips. Three parallel scars across the right forearm. She wears a long sleeveless sheepskin coat over a faded red tunic, an axe through her belt.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+  "work": "the same coat and tunic, with soot on her face and a dark hood, and a crowbar instead of the rope, on raiding nights",
+  "travel": "the same, with a hooded oilskin over everything in rain",
+  "formal": "the Greenreach harvest dress: a long green wool overgown embroidered with barley ears at the hem, kept wrapped in her pack and worn only at Harvest Home",
+  "combat": "the sheepskin coat with a padded leather jerkin under it and the axe in hand",
+  "seasonal": "a second sheepskin and wool wrapped round her boots on the winter moor",
+  "palette": "brown, faded red, undyed wool, and the green of the harvest dress",
+  "materials": "sheepskin, wool, leather",
+  "quality": "old, patched and hard-worn",
+  "customs": "Drownreach women tie their plaits with red wool, the colour the Greenreach once tied round the last sheaf",
+  "upkeep": "mends her own boots; the harvest dress is aired once a year"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": -1,
+   "temper": 2,
+   "pride": 1,
+   "sociability": 0
+  },
+  "values": [
+   "her clan and the home under the water",
+   "freedom from any county's charter over orc land",
+   "the pride of the Greenreach name"
+  ],
+  "fears": [
+   "dying in a turf hut with the valley still drowned",
+   "her clan forgetting the names of the fields"
+  ],
+  "goals": {
+   "short": [
+    "break the main sluice gate of the Cauldwell dam in the autumn rains, when the water stands highest",
+    "keep the clan together past the countess's Harvest Home deadline"
+   ],
+   "long": [
+    "see the Greenreach drained and the clan ploughing it again",
+    "make Lowdeney pay for every field it drowned"
+   ]
+  },
+  "motivation": "Four years ago the county of Lowdeney drowned the valley her clan had farmed for three hundred years to fill a reservoir, and she will not let the water be the last word.",
+  "principles": [
+   "nobody of the clan is left behind",
+   "no one is killed on a raid",
+   "the fields are named aloud at every fire"
+  ],
+  "strengths": [
+   "fearless and tireless, at the front of every raid",
+   "holds a hungry clan together by force of will",
+   "a farmer's eye for water, stone and weather"
+  ],
+  "weaknesses": [
+   "will not hear a doubt once she has decided",
+   "shouts down her daughter in front of the clan",
+   "has started to tell herself that a town is to blame for being downstream"
+  ],
+  "habits": [
+   "pours the first mouthful of every drink on the ground for the drowned fields",
+   "walks to the reservoir edge every dawn and throws a stone as far out as she can",
+   "names a drowned field aloud before every meal"
+  ],
+  "humor": "loud and earthy, mostly about county men falling in the mud",
+  "temperament": "brash, loud and headlong; warm to her own, furious at everyone else, never still",
+  "social": "the Drownreach follow her because she never stopped; Pennywell fears her; the Lowdeney quarrymen run when they see the red plaits",
+  "authority": "spits at the county's charter and has twice thrown its bailiff in the reservoir",
+  "strangers": "asks them straight out whether they drink Cauldwell water",
+  "kin": "loves her daughter Vorzha fiercely and argues with her daily, in public",
+  "threatened": "charges",
+  "embarrassed": "laughs very loud and changes the subject to the county",
+  "fortune": "buys seed grain she has nowhere to plant and keeps it dry in case",
+  "public_face": "The orc chief of the Drownreach who has raided the Cauldwell dam for four years and swears she will break it.",
+  "private_self": "A farmer who stands at the water every dawn trying to remember where the boundary stones were, and who knows exactly how many people live in Pennywell.",
+  "contradiction": "She has sworn no one will die on her raids, and she is planning to break a dam above a town of four hundred people.",
+  "engine": {
+   "values": [
+    "family",
+    "freedom",
+    "pride"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "calls the drowned valley 'home'"
+  },
+  "temperament_tags": [
+   "brash",
+   "reckless"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "angry and restless, loud at the fire, quiet only at the water's edge at dawn"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "to see the Greenreach drained and the clan ploughing it again"
+   },
+   "immediate_concern": "the autumn rains, the sluice gate, and whether Vorzha will take half the clan to Fellbrow Moor before Harvest Home",
+   "long_term_concern": "the clan scattering to the countess's grazing and the Greenreach forgotten in a generation",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "shouts first and listens afterwards, if at all"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "is ready to drown a town to undo the drowning of her valley"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "losing_family"
+   ],
+   "value_tags": [
+    "family",
+    "community",
+    "tradition"
+   ],
+   "possession": "a rusted plough coulter from the clan's last field, pulled from the mud the day before the water came, carried strapped to her pack",
+   "food": {
+    "favourite": "moorhen eggs roasted in the embers of the clan fire and cracked open with a pinch of salt",
+    "disliked": "Pennywell bread, which she says is baked from drowned barley"
+   },
+   "hobby": "scratching a map of the drowned valley on the flat rocks above the camp, field by field and stone by stone, and adding to it whenever someone remembers something",
+   "opinion": "They built Pennywell's new mill with our water. Let Pennywell learn what water does.",
+   "triggers": [
+    {
+     "tag": "injustice",
+     "text": "anyone calling the reservoir an improvement"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a county officer reading out the charter"
+    }
+   ],
+   "boundaries": "no county man sets foot in the camp; nobody touches the coulter",
+   "life_outside": "the rock map, dawn at the water, the clan fire, arguing with Vorzha, the seed grain she keeps dry"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "farming and stock",
+   "leading a raid and getting everyone home",
+   "reading water, weather and ground",
+   "heavy labour"
+  ],
+  "limits": [
+   "no engineer: she knows how to break a gate, not what the water will do after",
+   "cannot read",
+   "leads a hungry clan with no land and no money"
+  ]
+ },
+ "history": {
+  "biography": "Ubruka was born in the Greenreach, a valley in the county of Lowdeney that her clan had farmed for three hundred years. She became clan-chief at thirty-five when the council of mothers chose her. Six years ago the county began the Cauldwell dam across the valley's mouth to water the towns below; the clan was given notice and nothing else. Four years ago the water rose over the Greenreach, and Ubruka stood on the hill and watched the roofs go under. The clan took the name Drownreach and camped in turf huts on the moor edge above the reservoir. For four years she has led raids on the dam works, burning the winch-house twice and breaking the sluice chains, and no one has died. Pennywell, a town of four hundred, lies two miles below the dam. She knows a breach would flood it, and she has begun telling herself that is Pennywell's own fault.",
+  "facts": [
+   {
+    "text": "Ubruka has been clan-chief of the Drownreach, formerly the Greenreach, for twelve years; the clan farmed the Greenreach valley for three hundred years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Four years ago the county of Lowdeney's Cauldwell dam drowned the Greenreach valley, and Ubruka watched the roofs go under from the hill.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "For four years Ubruka has led raids on the Cauldwell dam works, twice burning the winch-house and breaking the sluice chains; no one has died in them.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Ubruka means to break the main sluice gate of the Cauldwell dam in the autumn rains, when the water stands highest; Pennywell, a town of four hundred, lies two miles below the dam.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Lady Drusilde, Countess of Lowdeney, has offered grazing on Fellbrow Moor to any of the clan who swear off raiding, and wants their answer by Harvest Home; Ubruka's daughter Vorzha and half the clan want to accept.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the orc chief who will not stop; a raider to Lowdeney, a hero to some of her clan, a terror to Pennywell",
+  "resources": "some ninety clan folk, half of them able to raid, turf huts, a few goats, seed grain, the clan's loyalty",
+  "problems": [
+   "the sluice plan and Pennywell below it",
+   "the countess's offer splitting the clan",
+   "hunger on the moor"
+  ]
+ },
+ "speech": {
+  "formality": "rough and loud",
+  "vocabulary": "farm and weather words, orc oaths, field names",
+  "sentence_len": "short",
+  "tempo": "fast and loud",
+  "directness": "blunt as a fist",
+  "politeness": "none to the county, gruff to everyone else",
+  "humor": "earthy",
+  "accent": "heavy Greenreach orcish under the Common",
+  "gestures": [
+   "slaps a flat hand on whatever is nearest when she has decided",
+   "jabs a thumb back over her shoulder toward the water"
+  ],
+  "jargon": [
+   "home",
+   "the long field",
+   "the gate",
+   "county men",
+   "the mothers' council"
+  ],
+  "angry": "roars, and the camp goes quiet",
+  "frightened": "louder",
+  "excited": "laughs and slaps backs",
+  "shifts": {
+   "authority": "spitting contempt",
+   "friends": "loud and generous",
+   "family": "fierce and quarrelsome",
+   "strangers": "suspicious and challenging"
+  },
+  "samples": [
+   "That is home, under there. The long field was there, where the gulls are. You drink it, you drink our barley.",
+   "Fellbrow is rock and heather, Vorzha. Go and plough it if you like. I will be at the gate.",
+   "Nobody dies tonight. Chains, winch, out. Anyone who lights a man instead of a rope answers to me."
+  ],
+  "style": "commanding"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. Her daughter Vorzha, twenty-six, was born of a two-summer match with a drover of a southern clan who went back to his own people by agreement, as orc custom allows; Vorzha belongs to her mother's clan. Ubruka's mother and father both died before the water came and are buried under it. Vorzha is not in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Vorzha of the Drownreach",
+    "relation": "daughter",
+    "note": "wants to take the countess's grazing on Fellbrow Moor"
+   },
+   {
+    "id": null,
+    "name": "Lady Drusilde",
+    "relation": "Countess of Lowdeney",
+    "note": "built the Cauldwell dam; offers grazing for an end to the raids"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "she is not looking: the clan and the water take everything she has; any match would come slowly and on her terms",
+   "when_attracted": "gives the person the best place at the fire and argues with them more than anyone",
+   "expectations": "an orc who would stand at the gate with her",
+   "openness": "guarded",
+   "boundaries": "no one who drinks Cauldwell water by choice",
+   "jealousy": "moderate",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs it off loudly and never mentions it"
+  }
+ },
+ "schedule": {
+  "work": "running the camp by day: goats, gathering, the clan council; raiding the dam works on dark nights",
+  "leisure": "the rock map above the camp; dawn at the water's edge",
+  "rest": "her turf hut, late; the clan keeps no Restday on the moor but she names the fields at the fire every evening"
+ },
+ "hooks": [
+  "Ubruka means to break the main sluice gate of the Cauldwell dam in the autumn rains, when the water stands highest, and Pennywell, a town of four hundred, lies two miles below the dam.",
+  "Lady Drusilde, Countess of Lowdeney, has offered the Drownreach grazing on Fellbrow Moor if they swear off raiding, and wants an answer by Harvest Home; Ubruka's daughter Vorzha and half the clan want to accept."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a displaced orc chief at her camp, at the water and on raids against machinery; no one is hurt on screen.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ubruka-of-the-drownreach.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "the stony shore of a wide grey reservoir on a moor, the top of a drowned stone barn just breaking the water far out, a great earth dam at the far end",
+    "pose": "standing with her feet planted wide and her fists on her hips, facing the water",
+    "expression": "hard and defiant, jaw thrust out",
+    "framing": "full figure, three-quarter view, the water behind",
+    "lighting": "flat grey morning light",
+    "constraints": [
+     "black hair streaked with grey in two plaits tied with red wool",
+     "amber eyes",
+     "two lower tusks",
+     "three scars on the right forearm",
+     "axe in her belt"
+    ],
+    "negative": [
+     "crown",
+     "warpaint",
+     "skulls",
+     "green hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The sheepskin coat and red tunic, a dark hood, soot on her face, a crowbar in her hands.",
+    "environment": "the top of a stone dam at night, a timber winch-house with its great chains, a dozen orcs in dark hoods behind her",
+    "pose": "levering a chain off a winch drum with a crowbar, shouting over her shoulder to the others",
+    "expression": "fierce and exultant",
+    "framing": "full figure, the winch and the raiders behind",
+    "lighting": "darkness and the light of a hooded lantern",
+    "constraints": [
+     "nobody hurt",
+     "chains and winch"
+    ],
+    "negative": [
+     "bodies",
+     "blood",
+     "fire on people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Hood, soot and crowbar for a raiding night (wardrobe.work).",
+    "life_basis": "Raiding the Cauldwell dam works (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "a camp of low turf huts on a heather moor edge, goats, a big iron pot on a fire, orc men and women and children working",
+    "pose": "ladling stew from the clan pot into a child's bowl, her other hand on the child's head",
+    "expression": "loud, laughing, shouting at someone off to one side",
+    "framing": "full figure",
+    "lighting": "overcast afternoon",
+    "constraints": [
+     "turf huts",
+     "goats nearby"
+    ],
+    "negative": [
+     "tents of silk",
+     "banners"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Running the moor camp and feeding the clan (schedule.work, personality.principles)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "a flat grey rock shelf on the moor above the camp, a large map of a valley scratched into the stone with fields, walls, a stream and houses, two old orcs watching",
+    "pose": "kneeling on the rock scratching a new field boundary into the map with a nail",
+    "expression": "intent and tender, absorbed",
+    "framing": "full figure, kneeling, the map around her",
+    "lighting": "late afternoon sun",
+    "constraints": [
+     "map scratched into rock",
+     "old orcs watching"
+    ],
+    "negative": [
+     "paper",
+     "ink"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Scratching the map of the drowned valley on the rocks (living.hobby)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "the reservoir edge at dawn, mist on the water, the dam far off",
+    "pose": "standing at the water's edge with a stone in her raised hand, not throwing it",
+    "expression": "grief breaking through the anger, eyes wet, mouth set",
+    "framing": "waist up",
+    "lighting": "pale dawn through mist",
+    "constraints": [
+     "plaits tied with red wool",
+     "sheepskin coat"
+    ],
+    "negative": [
+     "tears streaming",
+     "kneeling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Walking to the reservoir edge every dawn (personality.habits, personality.private_self)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "the clan council round a fire in the moor camp at night, old orc women seated, a young orc woman standing to face her",
+    "pose": "standing across the fire from the young woman, one hand slapping down on a flat stone",
+    "expression": "furious, mouth open mid-shout",
+    "framing": "full figure, both standing across the fire",
+    "lighting": "firelight",
+    "constraints": [
+     "the young woman is her daughter: same amber eyes, black hair in one plait",
+     "council of older orc women seated"
+    ],
+    "negative": [
+     "weapons drawn",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Arguing with Vorzha over the countess's offer of Fellbrow Moor (history.facts local, personality.kin)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long green wool overgown embroidered with barley ears at the hem, over the red tunic, her plaits tied with red wool.",
+    "environment": "the moor camp at Harvest Home, a single sheaf of wild grass tied with red wool on a pole, the clan gathered, no fields anywhere",
+    "pose": "holding up the red-tied sheaf of wild grass above her head",
+    "expression": "proud and grim, chin lifted",
+    "framing": "full figure",
+    "lighting": "golden evening",
+    "constraints": [
+     "barley embroidery at the hem",
+     "sheaf tied with red wool"
+    ],
+    "negative": [
+     "wheat fields",
+     "feast tables"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The Greenreach harvest dress she wears only at Harvest Home (wardrobe.formal).",
+    "life_basis": "Keeping Harvest Home on the moor without fields (wardrobe.customs, history.facts public)."
+   },
+   {
+    "id": "npc-ubruka-of-the-drownreach.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown sheepskin, fleece inward, over a faded red wool tunic belted with a broad strap, loose undyed wool trousers tucked into heavy patched boots, a coil of rope over one shoulder, and a short-handled axe through the belt.",
+    "environment": "a hilltop above a flooded valley, water spreading over fields and walls, the roofs of a farm village half under water, a new earth dam in the distance",
+    "pose": "standing on the hilltop with a muddy plough coulter in one hand, watching the roofs go under",
+    "expression": "stunned fury, mouth open",
+    "framing": "full figure, the drowning valley below",
+    "lighting": "low stormy light",
+    "constraints": [
+     "rising water over roofs",
+     "plough coulter in hand"
+    ],
+    "negative": [
+     "people drowning",
+     "bodies"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Watching the Greenreach drown four years ago (history.facts public)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00709"
+}

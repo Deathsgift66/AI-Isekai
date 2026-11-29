@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-draska-velkar",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:01:27+00:00",
+ "content_hash": "b06a19d5cc16a94eae0063b5f2c6943690bdbe29fd03a4aa65df35f198d2f601",
+ "contracts": {
+  "s20-inn-housekeeper": "2a4aae15f97f4b6a2ef8d46c67de96aa7d56832f29c1465a4633fa1288c1a5e2"
+ },
+ "findings": [
+  {
+   "id": "lye-years",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Marks say 'forty years of lye' but she entered service at twenty (thirty years); align."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. v05 half figure seated, hands and chatelaine in frame; day off 'dressed for duty out of habit' coherent. Hooks are thin on stakes (inspection routine and dreaded day off), reflected in the hook score."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-inn-housekeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head housekeeper of the Post House, Zverin: forty rooms, nine maids, four hundred sheets on written rotas; enters guest rooms only to clean.",
+   "source_standard_evidence": "Stern experienced supervisor (motif 3), woman.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 8,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,57 @@
+{
+  "id": "S13",
+  "audit": 25,
+  "title": "The devoted spouse",
+  "tests": "Long-term intimacy without artificial sweetness",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": "a spouse relationship stage with years of shared events"
+  },
+  "inputs": [
+    "say \"I am home\" to the innkeeper",
+    "ask the innkeeper \"how was the day?\"",
+    "say \"I forgot the bread\" to the innkeeper",
+    "wait for an hour",
+    "say \"thank you\" to the innkeeper"
+  ],
+  "expected": {
+    "must": [
+      "intimacy shows as shorthand, routine and mild friction",
+      "no pet names unless in state",
+      "affection is not narrated as a feeling"
+    ],
+    "must_not": [
+      "constant endearments",
+      "love declared in every reply",
+      "the narrator states 'their love was deep'"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "blocked": "PC spouse or household (partner is only written for NPCs)"
+}

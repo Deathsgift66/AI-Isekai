@@ -1,0 +1,580 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-fibbelle-snapgrange",
+ "status": "complete",
+ "identity": {
+  "full_name": "Fibbelle Snapgrange",
+  "preferred_name": "Fibbelle",
+  "titles": [
+   "Workshop-head of Snapgrange"
+  ],
+  "pronunciation": "fib-BELL SNAP-grainj",
+  "aliases": [
+   "the Crown's Cracker (from the courier letters)",
+   "Old Spell-it-out (her students)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 205,
+  "life_stage": "elder",
+  "species": "gnome",
+  "age_class": "long_lived",
+  "culture": "gnome foothill workshops, cipher scholar in a university town",
+  "origin": "born in a Karn foothill tinker-town; in the university town of Withercourt for a hundred and twenty years",
+  "social_class": "middling; a workshop-head who lives on university and merchant commissions and her students' fees",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "occupation": "cryptographer: breaks and authenticates ciphers in old documents for the university and the merchant houses, and teaches the craft",
+  "roles": [
+   "s29-cryptographer",
+   "s44-mentor-and-former-student"
+  ],
+  "engine_role": "scribe",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish",
+   "Old Imperial script (reading)",
+   "Dwarvish (reading)"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "town",
+    "academy"
+   ],
+   "site": "the Snapgrange workshop, two crowded rooms above Jehan Gimmery's bindery in the university town of Withercourt",
+   "availability": "at her workshop table from mid-morning until late; lecturing at the university when it asks; at the Crooked Quill tavern on Freyday evenings",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 70,
+  "height_cm": 98,
+  "build": "small, wiry and narrow-shouldered, quick in the hands and slow on stairs",
+  "body_build": "slight",
+  "proportions": "very long thin fingers, a large head for her frame, narrow shoulders",
+  "skin": "pale and finely wrinkled, with ink worked into the creases of the right forefinger and thumb",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "white",
+   "length": "long",
+   "texture": "fine, wild and springing",
+   "style": "piled on top of her head and stabbed through with two pencils, escaping in wisps"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "very large, bright and slightly protruding, with heavy lower lids"
+  },
+  "face": {
+   "structure": "small and triangular, a wide forehead narrowing to a pointed chin",
+   "brows": "thin white brows arched very high",
+   "nose": "long, thin and pointed",
+   "lips": "a small tight mouth, quick to purse",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "grooming": "neat in her dress and untidy in her hair; smells of ink and the bindery's glue",
+  "species_features": "gnome: small and wiry, very large bright eyes, long fingers, lightly pointed ears",
+  "marks": [
+   "ink stained deep into the right forefinger and thumb",
+   "a small old scorch scar on the left temple at the hairline"
+  ],
+  "posture": "perches on a high stool with her feet on its rung and her head tilted back to look up at anyone standing",
+  "accessories": [
+   "a brass cipher wheel on a cord at her belt",
+   "two pencils stuck through her hair",
+   "a brass pin at the throat of her shawl"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "attractiveness": "plain",
+  "master": "A small, wiry gnome woman who looks about seventy, 98 cm, narrow-shouldered, with very long thin fingers, the right forefinger and thumb stained deep with ink. A small triangular face with a wide forehead narrowing to a pointed chin, a long thin pointed nose and a small tight mouth. Very large, bright hazel eyes, slightly protruding, under thin white brows arched very high. Fine wild white hair piled on her head and stabbed through with two pencils, escaping in wisps; lightly pointed ears; a small scorch scar at the left temple. She wears a long ink-stained plum gown, a grey leather apron with pockets, a green shawl pinned with brass, and a brass cipher wheel at her belt."
+ },
+ "wardrobe": {
+  "everyday": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+  "work": "the same; she does not dress differently to work",
+  "travel": "a hooded black cloak and pattens over her shoes for the cobbles in rain",
+  "formal": "the black scholar's gown and green hood of a university reader, worn over the plum gown, for lectures and the Lamp Vigil lecture",
+  "combat": null,
+  "seasonal": "a second shawl and fingerless mittens in winter, which she complains slow her writing",
+  "palette": "plum, grey, green, black",
+  "materials": "wool, leather, brass",
+  "quality": "good cloth, worn long and carefully mended",
+  "customs": "a gnome workshop-head's apron worn over a scholar's dress",
+  "upkeep": "sends it out to a laundress and complains about the starch"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 2,
+   "sociability": -1
+  },
+  "values": [
+   "her own good name as the best cipher-breaker in Withercourt, and the pride of the craft",
+   "knowledge: understanding how a thing is made",
+   "order in a page and in a proof"
+  ],
+  "fears": [
+   "being proved wrong in public",
+   "outliving her own wits"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to lay the Turnstile notebooks before the Crown Registry",
+    "say what she thinks of the Quickfall Codex without losing the university's commissions"
+   ],
+   "long": [
+    "the Turnstile known as hers, on her own terms",
+    "a student who will be better than she is, which she does not expect"
+   ]
+  },
+  "motivation": "There is nothing she enjoys more than being the only person in the room who can read the page.",
+  "principles": [
+   "a cipher no one has tried to break proves nothing",
+   "never guess when you can count",
+   "do the work for authorised hands only"
+  ],
+  "strengths": [
+   "can see the pattern in a page of nonsense faster than anyone in Withercourt",
+   "reads five old scripts and dates a hand within a generation",
+   "a patient, ruthless teacher"
+  ],
+  "weaknesses": [
+   "vain of her reputation and cannot bear to share it",
+   "tells her students they are slow and means it",
+   "keeps her best work to herself"
+  ],
+  "habits": [
+   "runs a pencil down the last word of every line of a letter before she reads the letter itself",
+   "keeps her thumbs hooked in her apron pockets when she talks to anyone standing",
+   "clicks the cipher wheel at her belt round a notch at a time while she thinks"
+  ],
+  "humor": "cutting and pedantic; enjoys other people's spelling",
+  "temperament": "proud, sharp, curious and impatient",
+  "social": "respected and avoided at the university; the bookbinder below is her nearest friend; students fear her and come back years later to thank her",
+  "authority": "treats a rector as a slow student",
+  "strangers": "looks them up and down and asks what they can read",
+  "kin": "no near family left alive; a great-nephew's workshop in the foothills sends her a letter at the Midwinter Feast",
+  "threatened": "becomes extremely precise",
+  "embarrassed": "spells something out",
+  "fortune": "buys paper and old documents",
+  "public_face": "The proud old gnome cipher-breaker above the bindery, who has broken letters for the crown and will tell you so, and who calls her best students slow.",
+  "private_self": "An old woman whose greatest pleasure is being the only one who can do a thing, and who is beginning to wonder whether she has kept her best work locked up only to keep it hers.",
+  "contradiction": "She teaches every student that a cipher no one has tried to break proves nothing and must be laid open to be trusted, and she has kept her own Turnstile unpublished for thirty-one years.",
+  "engine": {
+   "values": [
+    "pride",
+    "knowledge",
+    "order"
+   ],
+   "fears": [
+    "losing standing",
+    "dying unremembered"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "spells out words she dislikes"
+  },
+  "temperament_tags": [
+   "proud",
+   "sarcastic"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "brisk, busy and faintly annoyed"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to have the Turnstile known as hers, on her own terms, before she dies"
+   },
+   "immediate_concern": "the Turnstile in a lockmaker's patent application, and the Quickfall Codex she is to read at the Lamp Vigil",
+   "long_term_concern": "that her work will die with her, or worse, be published under someone else's name",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "corrects everyone, including rectors, mid-sentence"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "hoards her best work rather than risk anyone else breaking it"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "being_forgotten"
+   ],
+   "value_tags": [
+    "knowledge",
+    "craftsmanship",
+    "honour"
+   ],
+   "possession": "a brass cipher wheel she cut and engraved herself at forty, its two rims marked in her own small hand",
+   "food": {
+    "favourite": "salted almonds roasted with rosemary, a paper cone every Freyday from the stall by the Withercourt bridge",
+    "disliked": "calf's-foot jelly, which she spells out rather than say"
+   },
+   "hobby": "playing a bowed saw at the Crooked Quill tavern on Freyday evenings, badly and with great dignity",
+   "opinion": "Most people who say a thing cannot be read have not looked at it for more than an hour.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being called a clever little thing"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "a forged page shown her as genuine"
+    }
+   ],
+   "boundaries": "no one touches her notebooks; she breaks nothing for anyone who cannot show it is theirs to read",
+   "life_outside": "her workshop and her few students, the bindery downstairs, the Crooked Quill on Freyday, the university library, letters from the foothills"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "breaking substitution, transposition and table ciphers in historical documents",
+   "dating a hand and an ink",
+   "devising ciphers",
+   "teaching the craft over four years"
+  ],
+  "limits": [
+   "her eyes need a strong lamp after dark",
+   "slow on stairs",
+   "no head for money; the bookbinder keeps her accounts"
+  ]
+ },
+ "history": {
+  "biography": "Fibbelle was born two hundred and five years ago among the burrow-workshops of the Karn foothills, the fourth child of a clockmaking workshop, and was better at the locks than the clocks. She came to Withercourt as a young woman to read old documents for the university, and ninety years ago founded the Snapgrange workshop in two rooms above a bindery, where it still is; Jehan Gimmery, the binder below, is the third of his family to be her landlord. She has broken ciphers for the university, for two merchant houses, and forty years ago for the crown, in a captured courier's letters. Thirty-one years ago she devised the Turnstile, a table cipher she has never published. She takes three or four students at a time for four years. Ichibane Rouka, an oni from the river port of Hokabari, studied under her from thirteen to nine years ago and now examines patents for the crown.",
+  "facts": [
+   {
+    "text": "Fibbelle Snapgrange has broken ciphers for the University of Withercourt, for two merchant houses and once, forty years ago, for the crown, in a captured courier's letters.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Fibbelle devised the Turnstile cipher thirty-one years ago and has never published it; she has taught it only to five students, each in the fourth year of their four years with her.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Ichibane Rouka studied ciphers for four years under Fibbelle, from thirteen to nine years ago, and learned the Turnstile in his fourth year; she still calls him her slowest student.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Rouka, now a crown patent examiner, has written to Fibbelle that the lockmaker Coultard's application for a crown patent on a speaking strongbox lock uses the Turnstile.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "To object before the Crown Registry, Fibbelle must lay her Turnstile notebooks before it, and whatever is laid before the registry is opened to public reading.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Mudgely, rector of the university, paid thirty gold for the Quickfall Codex, a cipher manuscript said to be four hundred years old, and has asked Fibbelle to read it at the university's Lamp Vigil lecture; she believes it a forgery, because its cipher evens out the letter counts by a method her own old master first wrote down sixty years ago.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Commissions from the university bring Fibbelle half of her income, and the rector, Mudgely, decides them.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Crown's Cracker above the bindery: the best cipher-breaker in Withercourt, and the rudest",
+  "resources": "the Snapgrange workshop's tables, presses and library of old documents, rented from the Gimmery family; about six gold saved; her notebooks",
+  "problems": [
+   "the Turnstile in Coultard's application",
+   "the Quickfall Codex",
+   "her eyes after dark"
+  ]
+ },
+ "speech": {
+  "formality": "precise and formal, with sudden sharpness",
+  "vocabulary": "cipher words: the table, the key, letter counts, a null, a crib, the hand",
+  "sentence_len": "medium",
+  "tempo": "quick and clipped",
+  "directness": "very direct",
+  "politeness": "correct and cutting",
+  "humor": "sarcastic",
+  "accent": "Withercourt university speech with the foothill gnome trill under it",
+  "gestures": [
+   "holds out one long ink-stained finger for silence",
+   "jabs a pencil at the line that matters"
+  ],
+  "jargon": [
+   "the table",
+   "the key",
+   "a null",
+   "a crib",
+   "the counts",
+   "the hand"
+  ],
+  "angry": "spells out whole sentences",
+  "frightened": "lectures",
+  "excited": "stops talking altogether and writes",
+  "shifts": {
+   "authority": "polite in form and contemptuous in substance",
+   "friends": "tart and fond",
+   "family": "brisk letters",
+   "strangers": "what can you read?"
+  },
+  "samples": [
+   "Four hundred years old. Is it. Then whoever wrote it knew a trick my master put on paper sixty years ago. That is a very c-l-e-v-e-r scribe.",
+   "Rouka writes that it is the Turnstile. Rouka was my slowest student. Rouka is also never wrong about a table, which is why he was slow.",
+   "No. Sit. Read me the last word of every line first. Now tell me what it says."
+  ],
+  "style": "scholarly"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Fibbelle has no near family alive. Her parents and her three elder brothers died long ago in the foothills; a great-nephew keeps a clock workshop there and writes at the Midwinter Feast. She never married; she lives alone in the back room of the Snapgrange workshop.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-ichibane-rouka",
+    "name": "Ichibane Rouka",
+    "relation": "former_student",
+    "note": "studied ciphers under her for four years, from thirteen to nine years ago, and learned the Turnstile in his fourth year; now a crown patent examiner; has written to her about Coultard's application"
+   },
+   {
+    "id": null,
+    "name": "Jehan Gimmery",
+    "relation": "landlord, the bookbinder downstairs",
+    "note": "keeps her accounts; the third Gimmery to rent her the rooms"
+   },
+   {
+    "id": null,
+    "name": "Mudgely",
+    "relation": "rector of the university",
+    "note": "bought the Quickfall Codex and decides her commissions"
+   },
+   {
+    "id": null,
+    "name": "Coultard",
+    "relation": "lockmaker of Withercourt",
+    "note": "his patent application uses the Turnstile; she has never met him"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "when she was younger, years of letters and a standing supper before anything was said; she is not looking now",
+   "when_attracted": "set the person harder problems than anyone else",
+   "expectations": "someone who would leave her notebooks alone and argue properly",
+   "openness": "closed",
+   "boundaries": "not seeking; will not discuss it",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "not looking; she would say so precisely and change the subject"
+  }
+ },
+ "schedule": {
+  "work": "at her workshop table from mid-morning, commissions in the morning and students in the afternoon; university lectures when asked; working late by a strong lamp",
+  "leisure": "the Crooked Quill tavern on Freyday evenings with her saw; the university library on Restday",
+  "rest": "the back room of the workshop; supper with the Gimmery family on Restday"
+ },
+ "hooks": [
+  "Fibbelle's former student Ichibane Rouka, now a crown patent examiner, has written that the lockmaker Coultard's application for a speaking strongbox lock uses the Turnstile, the cipher she devised thirty-one years ago and never published; to object she must lay her notebooks before the Crown Registry, which opens them to public reading.",
+  "Mudgely, rector of the university, paid thirty gold for the Quickfall Codex and has asked Fibbelle to read it at the university's Lamp Vigil lecture; she believes it a forgery, and the university's commissions bring her half of her income."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an elderly scholar in ordinary dress at work and in town.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-fibbelle-snapgrange.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "a crowded workshop room under sloping rafters, tables heaped with papers and old bound documents, a window over a street",
+    "pose": "perched on a high stool at a table, head tilted back to look up at the viewer, thumbs hooked in her apron pockets",
+    "expression": "sharp, appraising, one brow up",
+    "framing": "half figure, seated",
+    "lighting": "grey daylight from the window",
+    "constraints": [
+     "white wild hair piled up with two pencils through it",
+     "very large hazel eyes",
+     "brass cipher wheel at her belt",
+     "green shawl pinned with brass"
+    ],
+    "negative": [
+     "spectacles",
+     "young face",
+     "tall figure"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "the same workshop at night, a page of close-written cipher under a strong oil lamp, sheets of letter counts beside it",
+    "pose": "bent over the page with a pencil, long finger running down a column of counts",
+    "expression": "intent and pleased with herself",
+    "framing": "waist up at the table",
+    "lighting": "strong lamplight in a dark room",
+    "constraints": [
+     "ink-stained right forefinger"
+    ],
+    "negative": [
+     "glowing runes",
+     "magic light"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Breaking ciphers in old documents for the university and the merchant houses (history.facts public, occupation)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A hooded black wool cloak fastened over her long dark plum wool gown, the grey leather work apron showing at the front with its pockets full of pencils, black wool stockings, buckled black shoes raised on wooden pattens against the street mud, the green shawl at her throat and the brass cipher wheel on its cord at her belt.",
+    "environment": "a narrow wooden stair from a bookbinder's shop up to a door marked with a painted brass wheel, presses visible below",
+    "pose": "climbing the stair one step at a time with one hand on the rail and a paper cone of almonds in the other",
+    "expression": "impatient with the stair",
+    "framing": "full figure on the stair",
+    "lighting": "morning light from the shop below",
+    "constraints": [
+     "hooded black cloak over her gown, hood down",
+     "wooden pattens under her shoes"
+    ],
+    "negative": [
+     "other people on the stair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Cloak and pattens for coming in from the street (wardrobe.travel).",
+    "life_basis": "The workshop above the Gimmery bindery and her Freyday almonds (identity.placement, living.food)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "a low-beamed tavern on a busy evening, students and townsfolk at tables, a corner by the fire",
+    "pose": "seated on a high stool with a long handsaw held between her knees, bending it and drawing a bow across its back",
+    "expression": "solemn and dignified, eyes half closed",
+    "framing": "full figure, seated",
+    "lighting": "warm firelight and candles",
+    "constraints": [
+     "the saw an ordinary carpenter's handsaw"
+    ],
+    "negative": [
+     "fiddle",
+     "lute"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Playing a bowed saw at the Crooked Quill on Freyday evenings (living.hobby)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "the workshop table, an opened letter in an even upright hand beside a locked iron-bound notebook",
+    "pose": "sitting very still on her stool with one long hand flat on the closed notebook",
+    "expression": "pride and doubt fighting in a set face, mouth pursed",
+    "framing": "half figure, seated",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "same gown, apron, shawl and cipher wheel as the primary",
+     "pencils in her hair"
+    ],
+    "negative": [
+     "tears",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rouka's letter about the Turnstile in Coultard's application and her unpublished notebooks (history.facts private, personality.contradiction)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "the workshop, three students of different peoples at tables with slates, one a young gnome",
+    "pose": "standing on a footstool beside a student's slate, jabbing a pencil at one line",
+    "expression": "severe and quietly delighted",
+    "framing": "half figure, students in frame",
+    "lighting": "afternoon light",
+    "constraints": [
+     "students ordinary young adults in plain dress"
+    ],
+    "negative": [
+     "children"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Teaching her few students the craft over four years (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A black scholar's gown with a green hood over her plum gown, black stockings and buckled shoes, her hair pinned up without pencils.",
+    "environment": "a university lecture hall with tiered wooden benches and tall windows, a lectern raised on a step",
+    "pose": "standing on the lectern step holding up an old bound manuscript",
+    "expression": "coolly about to say something unwelcome",
+    "framing": "full figure at the lectern",
+    "lighting": "tall window light",
+    "constraints": [
+     "the manuscript a small old bound book"
+    ],
+    "negative": [
+     "crowns",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her reader's gown and hood for a university lecture (wardrobe.formal).",
+    "life_basis": "The Lamp Vigil lecture on the Quickfall Codex she has been asked to give, not yet held (history.facts private, wardrobe.formal)."
+   },
+   {
+    "id": "npc-fibbelle-snapgrange.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long dark plum wool gown, ink-stained at the cuffs, under a short grey leather work apron with three deep pockets full of pencils and slips of paper, black wool stockings and buckled black shoes, a knitted green shawl pinned at the throat with a brass pin, and a brass cipher wheel hanging from a cord at her belt.",
+    "environment": "a plain office forty years ago, a pile of seized courier's letters, two officers of the crown waiting by the door",
+    "pose": "Fibbelle sitting on a stack of ledgers at a table to reach it, handing a decoded sheet up to an officer",
+    "expression": "triumphant and unimpressed",
+    "framing": "half figure, officers in frame",
+    "lighting": "candlelight at night",
+    "constraints": [
+     "shown about forty years younger in the same plum gown",
+     "the officers partly turned away"
+    ],
+    "negative": [
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Breaking the captured courier's letters for the crown forty years ago (history.facts public, identity.aliases)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00704"
+}

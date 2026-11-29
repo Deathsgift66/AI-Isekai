@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s36-traveling-monster-researcher",
+   "source_digest": "97e29c6a063657983ddc069fa38bddc7e0e9d54bf68e282ee3eaa398350d529e",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:33:03+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      24,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s36-traveling-monster-researcher: 12 people, requires none; standard: \"Four reserves; actual observations, research methods and uncertainty; no automatic monster weaknesses or control.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 36 all adults (actual >= max(18, species adult_at)); NPC-19 floor apparent >= 20 kept. Mandatory: apparent_age gte 20; apparent_age between (24, 75). Quotas: none. Column '24\u201375 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 24-75.",
+    "canonical_species_and_world_features": "Species guidance (human; gnome; high_elf; wood_elf; beastkin; half_elf; dwarf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 12); 4 further slot(s) are reserves that must vary name, appearance and personality.",
+    "occupation_or_overlay_and_relationships": "Frontier occupational role; actual site, routes, supplies, permits, employment and bounded knowledge reviewed per character; overlays reuse existing identities; people unit, no pair relationship types.",
+    "naming_visuals_and_safety": "Original names per species conventions; practical regional clothing; adult visuals per AUTHORING.md.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no automatic monster weaknesses or control) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ef503af90a1ff14025d8054f774257f86e0fd429429634c5f357b95e72e175a7",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

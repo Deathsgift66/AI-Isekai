@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-bendra-heddick",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b3-5",
+ "timestamp": "2026-11-25T23:20:46+00:00",
+ "content_hash": "5dbb99103712ab8924dcbe9035a9fc1ba13d9b615724ecd3be9034fa98395f33",
+ "contracts": {
+  "s11-town-clerk": "11ebff4544e69221976689684e3331ee3f26b686c4078f19085b8695888063e0"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-5: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; new side and place names checked with namecheck against all 300 (clear); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: petitioner renamed Alberic Ashpath in all six places (namecheck clear); Heddick household member reviews remain current (content_hash matches)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-town-clerk": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Front-counter clerk at Brinemouth town hall registering births, deaths, marriages and licences and copying permits for the recorder (facts[0], placement).",
+   "source_standard_evidence": "Motif 'Welcoming public-facing clerk'; public records and delegated authority; warm, approachable adult woman.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

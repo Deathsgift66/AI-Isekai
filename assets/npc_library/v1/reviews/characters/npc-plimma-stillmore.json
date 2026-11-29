@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-plimma-stillmore",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:14:00+00:00",
+ "content_hash": "6d32da367e365a25696d576d3a2e552215f11451dd3fd3ab5d00669f6493e0c7",
+ "contracts": {
+  "s17-general-alchemist": "b60d4316af3e412c5b5f05b7f41ddab8a8bf21c72a62e61a96cf646752ac26dc",
+  "s41-catastrophically-clumsy-genius": "9b5f8a092e443aaed68410a349c288330469f18ce1370620bf87a79ef4469c20"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Orrinmouth replaces Carrowmouth everywhere."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-general-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Workshop-head and only member of the Stillmore still-house on Cooper's Rise in Orrinmouth for thirty years; sells the purest spirit of salt and oil of vitriol in the city to dyers, assayers and apothecaries. (facts[0])",
+   "source_standard_evidence": "Motif 'gnome researcher'; 16 slots two per motif; vary demeanor, actual stock and expertise.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s41-catastrophically-clumsy-genius": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Workshop-head and only member of the Stillmore still-house on Cooper's Rise in Orrinmouth for thirty years; sells the purest spirit of salt and oil of vitriol in the city to dyers, assayers and apothecaries. (facts[0])",
+   "source_standard_evidence": "Motif 'accident-prone researcher'; Two per motif; actual strengths and limitations; no forced slapstick. Existing prerequisites: none.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

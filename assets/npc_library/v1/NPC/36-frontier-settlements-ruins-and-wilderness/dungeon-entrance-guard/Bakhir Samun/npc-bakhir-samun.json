@@ -1,0 +1,556 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bakhir-samun",
+ "status": "complete",
+ "identity": {
+  "full_name": "Bakhir Samun",
+  "preferred_name": "Bakhir",
+  "titles": [],
+  "pronunciation": "bah-KEER sah-MOON",
+  "aliases": [
+   "Bakhir of the Slate"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 44,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "sun coast (south), caravan port, now in a frontier town",
+  "origin": "Imsar, a caravan port on the sun coast; for six years Thornwell Gap on the frontier",
+  "social_class": "working; a waged watchman of the Thornwell Gap reeve's watch",
+  "class_band": "working",
+  "occupation": "dungeon entrance guard at the Sinkholt",
+  "roles": [
+   "s36-dungeon-entrance-guard"
+  ],
+  "engine_role": "gate warden",
+  "faction": "the Thornwell Gap reeve's watch, paid from the guild's delving fee",
+  "languages": [
+   "Common",
+   "the coast tongue of the south"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "town"
+   ],
+   "site": "the mouth of the Sinkholt, a dungeon in a limestone gully above Thornwell Gap, and the watch-house beside it",
+   "availability": "at the Sinkholt mouth from dawn to dusk six days in seven; off on Restday, at the bathhouse and the watch-house",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 44,
+  "height_cm": 174,
+  "build": "heavy-set and solid, thick through the middle and shoulders, gone soft at the belly",
+  "body_build": "heavy",
+  "proportions": "broad shoulders, short thick neck, strong hands",
+  "skin": "brown and sun-dark, creased at the eyes",
+  "skin_tone": "brown",
+  "hair": {
+   "color": "black going grey at the temples",
+   "length": "short",
+   "texture": "close-curled",
+   "style": "cropped short under a wrapped indigo head-cloth"
+  },
+  "eyes": {
+   "color": "dark brown",
+   "shape": "heavy-lidded with deep laughter lines"
+  },
+  "face": {
+   "structure": "broad and round with full cheeks",
+   "brows": "thick and black",
+   "nose": "large and hooked",
+   "lips": "full",
+   "jaw": "round under the beard"
+  },
+  "facial_hair": "a short, carefully trimmed black beard shot with grey",
+  "species_features": "none beyond the human; southern coast colouring",
+  "marks": [
+   "a gap where the left upper canine tooth was knocked out",
+   "a small gold ring in the left ear"
+  ],
+  "posture": "planted beside the entrance post, leaning on the spear, turned toward whoever is coming",
+  "grooming": "beard trimmed every morning; smells of clove oil",
+  "accessories": [
+   "framed slate and chalk on a cord",
+   "brass-mouthed horn",
+   "amber prayer beads"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A heavy-set human man of forty-four, 174 cm, solid and thick through the shoulders and middle, soft at the belly, with strong hands. Close-curled black hair going grey at the temples, cropped short under a wrapped indigo head-cloth; a short trimmed black beard shot with grey. Heavy-lidded dark brown eyes with deep laughter lines, thick black brows; a broad round face with full cheeks, a large hooked nose and full lips, a gap where the left upper canine was knocked out. Sun-dark brown skin. He wears a faded saffron quilted coat over a leather jerkin, a short spear in hand, a brass horn at his belt and a framed slate on a cord round his neck.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long striped cotton robe in cream and rust under a heavy grey wool overcoat, the indigo head-cloth, soft leather boots, a string of amber prayer beads at his wrist.",
+  "work": "A quilted knee-length coat of faded saffron cotton over a leather jerkin, a wrapped indigo head-cloth, wool trousers tucked into frontier boots, a short spear, a brass-mouthed horn at his belt, and a framed slate with a stick of chalk hanging from a cord round his neck.",
+  "travel": "the overcoat over the quilted coat, a camel-hair blanket",
+  "formal": "a white robe with an embroidered collar and a clean head-cloth, kept for weddings and the Restday bathhouse",
+  "combat": "the work kit; he blows the horn before he fights",
+  "seasonal": "a sheepskin coat over everything from Frostfall to Thaw, and complaints about the cold",
+  "palette": "saffron, indigo, cream, rust, grey",
+  "materials": "quilted cotton, leather, wool, sheepskin",
+  "quality": "southern cloth worn thin by frontier weather",
+  "customs": "wears the indigo head-cloth of the Imsar caravan guards and amber beads for luck",
+  "upkeep": "washes the slate clean at dusk and re-wraps the head-cloth every morning"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "keeping the parties who pass him safe",
+   "order kept on the slate, in and out",
+   "his daughter and the family he still has"
+  ],
+  "fears": [
+   "a name on his slate that never comes out",
+   "being moved off the gate and away from the count"
+  ],
+  "goals": {
+   "short": [
+    "get the reeve to send a search for the two of Derrin Vaske's party not chalked out",
+    "keep his slate post past Thaw Day"
+   ],
+   "long": [
+    "see his daughter married in Imsar",
+    "court and marry again, properly, someday"
+   ]
+  },
+  "motivation": "He spent twenty years counting a caravan's people at every well, and he cannot stop: everyone who goes in should come out, and someone should notice when they do not.",
+  "principles": [
+   "every name in is a name out",
+   "a party of fewer than three does not go in",
+   "no coin buys a look the other way"
+  ],
+  "strengths": [
+   "remembers every face and name that passes him",
+   "calm, friendly authority at the gate",
+   "a good eye for a forged rank plate"
+  ],
+  "weaknesses": [
+   "frets over every overdue party",
+   "trusts party leaders' faces too readily",
+   "talks too long at the gate"
+  ],
+  "habits": [
+   "wishes every party luck by name as they go in",
+   "chalks every name in and out and reads the slate aloud at dusk",
+   "touches the entrance post on his way off duty"
+  ],
+  "humor": "gentle teasing and southern proverbs he half invents",
+  "temperament": "friendly, careful and talkative; warm at the gate, grim when the count is short",
+  "social": "known to every party in Thornwell Gap; liked at the watch-house and the bathhouse; loved by the gully children he sends home",
+  "authority": "respectful to the reeve and stubborn with him when the slate says otherwise",
+  "strangers": "greets them like guests and asks their rank plate politely",
+  "kin": "sends letters and dates to his daughter in Imsar; speaks of his former wife without bitterness",
+  "threatened": "blows the horn first and argues after",
+  "embarrassed": "laughs and offers a date from his pouch",
+  "fortune": "sends half to his daughter and buys the watch-house a good meal",
+  "public_face": "Bakhir of the Slate: the friendly southern guard at the Sinkholt who checks your plate, wishes you luck by name and chalks you in.",
+  "private_self": "A man who has buried caravan friends by the road and counts every party out because he could not count them all home once.",
+  "contradiction": "He wishes every party luck and calls delving an honest trade for honest folk, yet he would close the Sinkholt tomorrow if the council let him.",
+  "engine": {
+   "values": [
+    "safety",
+    "order",
+    "family"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "ends every greeting with a blessing"
+  },
+  "temperament_tags": [
+   "friendly",
+   "professional"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "cheerful and talkative, anxious at dusk when the count is short"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "that every name chalked into the Sinkholt is chalked out again"
+   },
+   "immediate_concern": "the two of Derrin Vaske's party his slate says never came out, and a clerk's ledger that says they did",
+   "long_term_concern": "the council's plan to replace his slate with a clerk's ledger and send him to the night gate",
+   "everyday_flaw": {
+    "tag": "gossip",
+    "text": "talks too long at the gate and repeats what parties tell him"
+   },
+   "significant_flaw": {
+    "tag": "overprotective",
+    "text": "frets over every overdue party and badgers the reeve until he is ignored"
+   },
+   "fear_tags": [
+    "death",
+    "being_replaced"
+   ],
+   "value_tags": [
+    "community",
+    "hospitality",
+    "duty"
+   ],
+   "possession": "his framed slate, its wooden frame carved with the names of the six caravan guards he served with",
+   "food": {
+    "favourite": "dates stuffed with almond paste, sent up the caravan road twice a year by his daughter",
+    "disliked": "the watch-house's grey rye porridge, which he eats anyway"
+   },
+   "hobby": "a southern race-game of pegs and dice on a board scratched into the watch-house table, played against anyone off duty",
+   "opinion": "A party leader's word is worth exactly what the slate says.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a party leader saying all are out when the slate says otherwise"
+    },
+    {
+     "tag": "family_mentioned",
+     "text": "his daughter Yasmeh's name, which softens him at once"
+    }
+   ],
+   "boundaries": "will not let a party of fewer than three past; will not take a coin to look away",
+   "life_outside": "the watch-house beside the Sinkholt, the Restday bathhouse in Thornwell Gap, the race-game, letters south to his daughter"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "checking rank plates and spotting forgeries",
+   "keeping an exact count of who goes in and out",
+   "short spear and horn signals from his caravan years",
+   "calming frightened people at a gate"
+  ],
+  "limits": [
+   "no authority inside the Sinkholt and no right to send a rescue himself",
+   "a gate guard, not a delver: he has never been past the first chamber",
+   "no combat edge over a real adventurer"
+  ]
+ },
+ "history": {
+  "biography": "Bakhir, son of the Imsar water-seller Samun, grew up among the camel lines of that sun-coast caravan port and guarded salt and spice caravans for twenty years, counting the people of each caravan at every well because a guard who loses count loses people. He married Dazmeh Arwan at twenty-three; their daughter Yasmeh Bakhir was born the next year. Years on the road wore the marriage thin, and they divorced eight years ago without much bitterness. Six years ago a caravan he was guarding wintered at Thornwell Gap, and he stayed on to take the reeve's watch post at the mouth of the Sinkholt. He checks rank plates, takes the delving fee, refuses parties of fewer than three, chalks every name in and out on his slate and wishes every party luck by name. Last Market Derrin Vaske's party of five went in and his slate shows three came out; the guild post's clerk entered the party as returned on Vaske's word.",
+  "facts": [
+   {
+    "text": "Guards the mouth of the Sinkholt for the Thornwell Gap reeve's watch: checks rank plates, takes the delving fee, refuses parties of fewer than three, and chalks every name in and out on his slate.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last Market Derrin Vaske's party of five went into the Sinkholt and his slate shows three came out; the guild post's clerk entered the party as returned on Vaske's word.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Thornwell Gap council means to replace his slate with a paid clerk's ledger at the guild post by Thaw Day and move him to the night gate.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Divorced eight years from Dazmeh Arwan of Imsar; their daughter Yasmeh Bakhir is apprenticed to a spice factor there.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "Bakhir of the Slate: friendly, careful and impossible to bribe",
+  "resources": "a watchman's wage, a cot in the watch-house, his slate, spear and horn",
+  "problems": [
+   "two names not chalked out",
+   "the council's ledger plan"
+  ]
+ },
+ "speech": {
+  "formality": "courteous and warm",
+  "vocabulary": "caravan and gate words, southern blessings and proverbs",
+  "sentence_len": "medium",
+  "tempo": "easy and unhurried",
+  "directness": "polite but plain",
+  "politeness": "very courteous",
+  "humor": "gentle",
+  "accent": "rolling sun-coast speech with soft h's",
+  "gestures": [
+   "taps the slate with the chalk",
+   "touches his heart when he greets someone"
+  ],
+  "jargon": [
+   "chalked in",
+   "chalked out",
+   "the delving fee",
+   "the count"
+  ],
+  "angry": "slow and formal, quoting the slate line by line",
+  "frightened": "counts aloud",
+  "excited": "talks fast and blesses everyone in sight",
+  "shifts": {
+   "authority": "respectful and stubborn",
+   "friends": "teasing and generous",
+   "family": "tender and full of advice",
+   "strangers": "welcoming, then careful"
+  },
+  "samples": [
+   "Plates, my friends, plates. Iron, iron, silver. Good. Go with luck, Benna, and you, Hosk, and bring them all back.",
+   "Five in on Market. Three out. I wrote it with this hand. Where are the other two?",
+   "A ledger in the clerk's warm office will say what it is told. My slate says what it saw."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Samun, a retired water-seller of Imsar, and his wife Halima, who both live with his elder sister's family there. Divorced eight years from Dazmeh Arwan, who lives in Imsar; their daughter Yasmeh Bakhir, twenty, is apprenticed to a spice factor in Imsar and writes to him twice a year. He lives at the Sinkholt watch-house.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Yasmeh Bakhir",
+    "relation": "daughter",
+    "note": "apprenticed to a spice factor in Imsar; sends dates up the caravan road twice a year"
+   },
+   {
+    "id": null,
+    "name": "Dazmeh Arwan",
+    "relation": "former wife",
+    "note": "lives in Imsar; parted without much bitterness"
+   },
+   {
+    "id": null,
+    "name": "Derrin Vaske",
+    "relation": "party leader",
+    "note": "led the party of five whose count does not match"
+   },
+   {
+    "id": null,
+    "name": "the Thornwell Gap reeve",
+    "relation": "employer",
+    "note": "pays his wage from the delving fee"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "asks leave to call, brings sweets from the south, and takes a long, proper time over it",
+   "when_attracted": "finds reasons to pass their door with something small to give",
+   "expectations": "a proper marriage, a shared table and no secrets",
+   "openness": "gradual",
+   "boundaries": "nothing hidden from his daughter; no one who mocks the south",
+   "jealousy": "moderate",
+   "marriage_interest": "eager",
+   "rejection": "thanks them gravely and wishes them luck by name, as he would a party"
+  }
+ },
+ "schedule": {
+  "work": "the Sinkholt mouth from dawn to dusk six days in seven",
+  "leisure": "the race-game at the watch-house; the bathhouse on Restday",
+  "rest": "a cot in the Sinkholt watch-house"
+ },
+ "hooks": [
+  "Bakhir's slate shows that of Derrin Vaske's party of five, three came out of the Sinkholt last Market, though the guild post's clerk entered the party as returned.",
+  "The Thornwell Gap council means to replace Bakhir's slate with a paid clerk's ledger by Thaw Day and move him to the night gate."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a guard's coat and spear; nothing suggestive anywhere.",
+ "unit": "u00205",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bakhir-samun.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A quilted knee-length coat of faded saffron cotton over a leather jerkin, a wrapped indigo head-cloth, wool trousers tucked into frontier boots, a short spear, a brass-mouthed horn at his belt, and a framed slate with a stick of chalk hanging from a cord round his neck.",
+    "environment": "the mouth of a dungeon cut into a limestone gully, a timber gate-frame with a lantern, a stone watch-house and a fee box",
+    "pose": "standing beside the gate-post leaning on the short spear, slate on its cord against his chest, one hand raised in greeting",
+    "expression": "broad welcoming grin with the gap tooth",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright morning light down the gully",
+    "constraints": [
+     "indigo head-cloth",
+     "saffron quilted coat",
+     "framed slate on a cord",
+     "gap where the left upper canine was"
+    ],
+    "negative": [
+     "plate armour",
+     "a sword",
+     "a helmet"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bakhir-samun.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A quilted knee-length coat of faded saffron cotton over a leather jerkin, a wrapped indigo head-cloth, wool trousers tucked into frontier boots, a short spear, a brass-mouthed horn at his belt, and a framed slate with a stick of chalk hanging from a cord round his neck.",
+    "environment": "the Sinkholt gate with a party of four adventurers showing rank plates, their packs and lanterns",
+    "pose": "chalking names on the slate while peering at a rank plate held out to him",
+    "expression": "friendly and attentive",
+    "framing": "waist up, party partly in frame",
+    "lighting": "clear daylight",
+    "constraints": [
+     "party unnamed",
+     "plates iron and silver"
+    ],
+    "negative": [
+     "money changing hands as a bribe"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Checking rank plates and chalking every name in at the Sinkholt (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-bakhir-samun.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long striped cotton robe in cream and rust under a heavy grey wool overcoat, the indigo head-cloth, soft leather boots, a string of amber prayer beads at his wrist.",
+    "environment": "the stone watch-house at dusk, a brazier, the slate propped on a table, a basin of water",
+    "pose": "washing the slate clean with a rag after reading the day's count aloud",
+    "expression": "tired and satisfied",
+    "framing": "waist up",
+    "lighting": "brazier light and dusk",
+    "constraints": [
+     "slate frame carved with names"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in the watch-house in his robe and overcoat (wardrobe.everyday).",
+    "life_basis": "Reading the slate aloud and washing it at dusk (personality.habits, wardrobe.upkeep)."
+   },
+   {
+    "id": "npc-bakhir-samun.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long striped cotton robe in cream and rust under a heavy grey wool overcoat, the indigo head-cloth, soft leather boots, a string of amber prayer beads at his wrist.",
+    "environment": "the watch-house table with a peg-and-dice race board scratched into it, a younger watchman opposite",
+    "pose": "shaking the dice in both cupped hands and blowing on them",
+    "expression": "gleeful and teasing",
+    "framing": "waist up, opponent partly in frame",
+    "lighting": "lamplight",
+    "constraints": [
+     "opponent unnamed"
+    ],
+    "negative": [
+     "gambling coin piles",
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in his striped robe and overcoat (wardrobe.everyday).",
+    "life_basis": "The southern race-game he plays against anyone off duty (living.hobby)."
+   },
+   {
+    "id": "npc-bakhir-samun.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A quilted knee-length coat of faded saffron cotton over a leather jerkin, a wrapped indigo head-cloth, wool trousers tucked into frontier boots, a short spear, a brass-mouthed horn at his belt, and a framed slate with a stick of chalk hanging from a cord round his neck.",
+    "environment": "the gate at dusk, the gully empty, the lantern lit, the slate held up to the light",
+    "pose": "staring at the slate where two names have no mark beside them, chalk unmoving in his hand",
+    "expression": "the cheer gone, grim and worried",
+    "framing": "head and shoulders",
+    "lighting": "fading dusk and lantern light",
+    "constraints": [
+     "same face and head-cloth as the primary"
+    ],
+    "negative": [
+     "tears",
+     "monsters at the gate"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Two names from Derrin Vaske's party never chalked out (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-bakhir-samun.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long striped cotton robe in cream and rust under a heavy grey wool overcoat, the indigo head-cloth, soft leather boots, a string of amber prayer beads at his wrist.",
+    "environment": "the Thornwell Gap bathhouse forecourt on a Restday, steam from a doorway, townsfolk on benches",
+    "pose": "sitting on a bench with a cup of tea, talking with both hands to a neighbour",
+    "expression": "talkative and content",
+    "framing": "waist up, neighbour partly in frame",
+    "lighting": "soft morning light and steam",
+    "constraints": [
+     "neighbour unnamed"
+    ],
+    "negative": [
+     "the bath interior",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Restday in his striped robe (wardrobe.everyday).",
+    "life_basis": "His Restdays at the Thornwell Gap bathhouse (schedule.leisure, placement.availability)."
+   },
+   {
+    "id": "npc-bakhir-samun.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A white robe with an embroidered collar, a clean indigo head-cloth, soft leather boots, amber prayer beads in his hand.",
+    "environment": "a frontier wedding in a timber hall, garlands of autumn leaves, a long table",
+    "pose": "standing at the table raising a cup in a blessing",
+    "expression": "beaming and moved",
+    "framing": "head to knee",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "same face, beard and gap tooth"
+    ],
+    "negative": [
+     "weapons",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A frontier wedding in his white robe (wardrobe.formal)."
+   },
+   {
+    "id": "npc-bakhir-samun.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A quilted knee-length coat of faded saffron cotton over a leather jerkin, a wrapped indigo head-cloth, wool trousers tucked into frontier boots, a short spear, a brass-mouthed horn at his belt, and a framed slate with a stick of chalk hanging from a cord round his neck.",
+    "environment": "the reeve's office in Thornwell Gap, a clerk's ledger open on a desk, a stout reeve behind it",
+    "pose": "holding the slate out across the desk beside the ledger, one finger on the two unmarked names",
+    "expression": "polite, stubborn and very serious",
+    "framing": "waist up, reeve partly in frame",
+    "lighting": "grey window light",
+    "constraints": [
+     "reeve unnamed in the image"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Pressing the reeve over the slate that disagrees with the clerk's ledger (hooks, history.facts local)."
+   }
+  ]
+ },
+ "source": "batch2"
+}

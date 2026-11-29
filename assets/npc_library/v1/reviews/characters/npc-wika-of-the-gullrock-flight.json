@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-wika-of-the-gullrock-flight",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:58:47+00:00",
+ "content_hash": "42da3cfc586cf1d73ac61d9edc6bec614cc6b9ef1b74152057e4742362dd7f3c",
+ "contracts": {
+  "s03-scout": "7984b5043040b154ae8c32bcff379b0bc37b02aeedc5e9faa983fcd38f214c39",
+  "s05-unlucky-adventurer": "360d16bd510ccb8eb7a8fdf00d3431a658dd8c21699bdc2d0644e3d90fe2d84f"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-2 defect fixed: the spring moult is now a body moult (down shed, itching) in facts[1] and biography, and the coming one is the late-summer flight-feather moult (abilities.limits, facts[3], hook 2, fears, sample 3); 'yearly' removed; no contradiction left."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Kaiska (0.167) and Leson (0.183) adjudicated: species or role adjacency only."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-scout": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Hired aerial scout for adventuring parties out of Brookhaven for eight years (facts[0], facts[2]); v02, v08.",
+   "source_standard_evidence": "Adult wingfolk woman, aerial scout motif; PG.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s05-unlucky-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Late to all seven contracts this year for real reasons, now hired on a strict muster (facts[1], facts[4]).",
+   "source_standard_evidence": "Overlay: chronically unlucky timing motif, grounded in facts.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

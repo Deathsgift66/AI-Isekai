@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-beltra-bowyard",
+ "status": "complete",
+ "identity": {
+  "full_name": "Beltra Bowyard",
+  "preferred_name": "Beltra",
+  "titles": [],
+  "pronunciation": "BEL-tra BOH-yard",
+  "aliases": [
+   "the woman from after (the porters' name for her)",
+   "Not-Yet Beltra"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "river kingdoms, a market town on a river, arrived from three centuries ahead",
+  "origin": "the city of Purlbridge three hundred years from now, by her account; in the market town of Purlbridge for eighteen months",
+  "social_class": "poor; a day-paid tally-keeper who sleeps in the weigh-house loft",
+  "class_band": "poor",
+  "occupation": "tally-keeper counting wool bales at the Purlbridge weigh-house; a traveller from three centuries ahead",
+  "age_class": "mortal",
+  "roles": [
+   "s39-time-displaced-traveler"
+  ],
+  "engine_role": "porter",
+  "faction": null,
+  "languages": [
+   "Common, with odd words and turns nobody has heard"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the wool weigh-house on the quay at Purlbridge, its loft and its cellar, and the stumps of the fallen Wool Bridge",
+   "availability": "at the weigh-house scales from the morning bell to dusk, Moonday to Market; in the cellar through every thunderstorm; on the bridge stumps at sunset",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 168,
+  "build": "rangy and long-limbed, all elbows and knees, quick in her movements",
+  "body_build": "lean",
+  "proportions": "long arms and long feet, narrow hips, a long neck",
+  "skin": "fair, pink across the nose from the quay wind",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "cropped level at the jaw",
+   "texture": "thick and straight",
+   "style": "cut blunt at the jaw with a straight fringe, a fashion no woman in Purlbridge wears"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "wide-set and bright, a little prominent, always looking at the tops of buildings"
+  },
+  "face": {
+   "structure": "long and oval with a high forehead",
+   "brows": "straight and dark, quick to rise",
+   "nose": "long with a slight bump",
+   "lips": "wide, usually smiling at something no one else has seen",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "none beyond her humanity",
+  "marks": [
+   "a chip off the corner of her upper front tooth, from a fall on a city stair she says has not been built yet"
+  ],
+  "posture": "stands with her head tipped back to look up at roofs and chimneys, as if checking they are where she remembers",
+  "grooming": "clean, hair kept cropped with the weigh-house shears, nails bitten",
+  "accessories": [
+   "a copper coin on a string round her neck",
+   "a slate and chalk in her apron pocket"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "tooth"
+  },
+  "master": "A rangy, long-limbed human woman of thirty-three, 168 cm, all elbows and knees, with a long neck and long feet. Thick straight chestnut-brown hair cut blunt at the jaw with a straight fringe, a fashion no woman of her town wears. Wide-set, bright, slightly prominent grey eyes under straight dark brows, often turned up toward the roofs. A long oval face with a high forehead, a long nose with a slight bump, a wide mouth smiling at something private, a narrow pointed jaw, and a chip off one front tooth. Fair skin pink across the nose. A too-short blue-grey kirtle and a canvas tally-apron, a copper coin on a string.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The blue-grey kirtle with a long coat of slate-grey felted wool over it, cut with a high stand collar and fastened with horn toggles in a fashion nobody in Purlbridge has seen, the red kerchief, and clogs.",
+  "work": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+  "travel": "she will not leave Purlbridge; on the quay in rain she wears the grey felted coat buttoned to the collar",
+  "formal": "she has nothing formal of this time; the grey felted coat, trousers and soft boots she arrived in are the best things she owns",
+  "combat": null,
+  "seasonal": "the grey coat over everything from the Lamp Vigil to Thaw Day; bare arms and the apron in summer",
+  "palette": "slate grey, blue-grey, red",
+  "materials": "wool, felted wool, canvas",
+  "quality": "borrowed and ill-fitting, except the coat she arrived in",
+  "customs": "none she keeps; she wears her hair cropped and will not cover it",
+  "upkeep": "the porters' wives mend for her in return for her reckoning their bales"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "knowledge: knowing what she knows, and being careful how much of it she says",
+   "her freedom to go home if a way opens",
+   "safety: a roof and a wage in a time that is not hers"
+  ],
+  "fears": [
+   "that the town will turn on her when it finds she knows nothing more",
+   "never getting home"
+  ],
+  "goals": {
+   "short": [
+    "keep the council waiting without lying to it",
+    "stop the weigh-house cellar being walled up before Harvest Home"
+   ],
+   "long": [
+    "go home",
+    "if she cannot, find a life in Purlbridge that does not depend on telling the future"
+   ]
+  },
+  "motivation": "She wants to go home, and until she can she wants to be useful, liked and fed; the town wants her to be an oracle, and she knows she is only a woman who learned a children's rhyme.",
+  "principles": [
+   "never make anything up",
+   "warn when a warning might save someone",
+   "never sell what she knows"
+  ],
+  "strengths": [
+   "quick at figures, quicker than any clerk on the quay",
+   "cheerful in a strange place",
+   "notices how things are built and what is missing"
+  ],
+  "weaknesses": [
+   "vague about everything that is not a number",
+   "tells strange true stories at the wrong moment",
+   "does not notice what people feel about her"
+  ],
+  "habits": [
+   "looks up at every roof and chimney she passes as if checking it is where it should be",
+   "chalks the streets of the future city on the weigh-house floor after work",
+   "sits in the weigh-house cellar through every thunderstorm, waiting"
+  ],
+  "humor": "absurd; she says things about her own time that sound like jokes and are not, and laughs at the town's faces",
+  "temperament": "whimsical, distracted and good-humoured, more interested in a chimney than a councillor",
+  "social": "liked by the weigh-house porters, who call her the woman from after; stared at in the market; courted by the ferryman, though she has not noticed",
+  "authority": "polite and vague, and keeps saying 'not yet'",
+  "strangers": "asks them which street they live on, and tells them what it will be called",
+  "kin": "her family are three centuries off and not yet born; she speaks of a mother and a brother as if they were in the next town",
+  "threatened": "goes very cheerful and very vague",
+  "embarrassed": "laughs and tells a story about her own time",
+  "fortune": "buys cream and gives the rest to the porters' children",
+  "public_face": "The strange cropped-haired woman at the weigh-house who came from three centuries ahead, foretold the hail, the harvest and the bridge, and says 'not yet' to anyone who asks what happens next.",
+  "private_self": "A homesick woman who knew three things about this town from a counting rhyme she learned at seven, has used all three, and is frightened of the day it is noticed that she has nothing more.",
+  "contradiction": "Her one rule is never to make anything up, and she is letting the whole town believe she knows next year when she does not.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "freedom",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "says 'not yet'"
+  },
+  "temperament_tags": [
+   "whimsical",
+   "cheerful"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "wistful",
+    "text": "cheerful on the surface, homesick underneath, distracted by roofs"
+   },
+   "ambition": {
+    "tag": "escape_past",
+    "text": "to go home to her own time"
+   },
+   "immediate_concern": "the council's two silver a week and its Thaw Day deadline, and the cellar",
+   "long_term_concern": "being found out as knowing nothing, and staying in this time for good",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets the names of people she has met three times and remembers the street they will live on"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "is letting the town believe a thing about her that she knows is not true"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "solitude"
+   ],
+   "value_tags": [
+    "honesty",
+    "freedom",
+    "knowledge"
+   ],
+   "possession": "a copper coin on a string, stamped with the arms of the city of Purlbridge and a year three centuries ahead, which the council clerk has examined and cannot explain",
+   "food": {
+    "favourite": "thick fresh cream from the dairy boats, which she says has gone thin and blue by her time",
+    "disliked": "parsnip wine, which in her day is drunk only at funerals, and which Purlbridge drinks at weddings"
+   },
+   "hobby": "chalking the streets of the future city of Purlbridge on the weigh-house floor after dark, nine bridges and all, which the porters sweep away each morning",
+   "opinion": "You build everything too low. In three hundred years it will all be four storeys and you will wonder why you bothered with the thatch.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "being pressed for an answer about next year"
+    },
+    {
+     "tag": "pity",
+     "text": "being called mad kindly"
+    }
+   ],
+   "boundaries": "no one reads her slate; nobody touches the coin; she will not say what she does not know",
+   "life_outside": "the weigh-house porters, the bridge stumps at sunset, the cellar in thunderstorms, the dairy boats, chalk maps on the floor"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "quick reckoning and weighing",
+   "reading and writing a clear hand with odd spellings",
+   "a counting rhyme of Purlbridge's history, as taught in her time",
+   "knowing how the town will be built"
+  ],
+  "limits": [
+   "knows only what the rhyme names; it names nothing between the fall of the Wool Bridge and the new guildhall eleven years later",
+   "cannot choose to go back, and does not know how she came",
+   "nothing she knows can stop a thing the rhyme names; a warning only clears the way"
+  ]
+ },
+ "history": {
+  "biography": "Beltra says she was born in the city of Purlbridge three hundred years from now, when it has nine bridges and four-storey houses, and that she was a clerk of the city weigh-office there. Eighteen months ago the porters found her at dawn in the cellar of the Purlbridge wool weigh-house, the morning after a thunderstorm, in a grey felted coat nobody could place, with a copper coin stamped with the city's arms and a year three centuries ahead. She told the council clerk that it would hail on the day of the Seed Blessing, that the wheat would fail on the north bank and stand on the south, and that the Wool Bridge would fall on the eve of the Reaping Fair. It hailed. The north-bank wheat failed. She told the bridge-ward Rosket Pickavance, who closed the bridge that afternoon, and it fell in the night with nobody on it. Since then she has said nothing about anything to come. She counts bales at the weigh-house for five copper a day and sleeps in its loft. Everything she knew came from a counting rhyme taught to children in her time, and the rhyme says nothing more until eleven years after the bridge. The council has started offering to pay.",
+  "facts": [
+   {
+    "text": "Arrived in Purlbridge eighteen months ago, found at dawn in the cellar of the wool weigh-house after a thunderstorm, saying she came from three centuries ahead, when Purlbridge is a city.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Carries a copper coin stamped with the arms of the city of Purlbridge and a year three centuries ahead, which the council clerk has examined and cannot explain.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Said it would hail on the day of the Seed Blessing last year, that the wheat would fail on the north bank and stand on the south, and that the Wool Bridge would fall on the eve of the Reaping Fair; all three came true.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Told the bridge-ward Rosket Pickavance that the Wool Bridge would fall; he closed it that afternoon, and it fell in the night with nobody on it.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Counts bales at the Purlbridge wool weigh-house for five copper a day and sleeps in its loft.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Purlbridge council, through Councillor Jonquil Mellor, has offered her two silver a week for a written account of what happens next year, delivered by Thaw Day.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Everything she knows of Purlbridge's coming years comes from a counting rhyme taught to children in her time, which names nothing between the fall of the Wool Bridge and the building of the new guildhall eleven years later; she does not know what happens next year, and has told no one.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Believes the way home lies through the weigh-house cellar where she woke, and sits there through every thunderstorm.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The weigh-house master means to wall up the cellar for a wool store before Harvest Home.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the woman from after: foretold the hail, the harvest and the bridge, and says 'not yet' to everything since",
+  "resources": "five copper for every day of bale-counting, a straw pallet under the weigh-house roof, a grey coat, a coin from the future, a rhyme",
+  "problems": [
+   "the council's offer",
+   "the rhyme that has run out",
+   "the cellar and the way home"
+  ]
+ },
+ "speech": {
+  "formality": "casual, with words nobody in Purlbridge uses",
+  "vocabulary": "odd to the town's ear, full of city words and strange names for streets",
+  "sentence_len": "medium",
+  "tempo": "quick, wandering",
+  "directness": "direct about the present, evasive about the future",
+  "politeness": "friendly to everyone, councillor or porter alike",
+  "humor": "absurd",
+  "accent": "Purlbridge vowels gone strange, as if worn smooth by three hundred years",
+  "gestures": [
+   "tips her head back to look at a roofline mid-sentence",
+   "turns the copper coin on its string between finger and thumb",
+   "sketches a roofline on her own palm with a fingertip while she talks"
+  ],
+  "jargon": [
+   "in my time",
+   "the nine bridges",
+   "the rhyme",
+   "before it was built"
+  ],
+  "angry": "stops talking and goes and counts bales very fast",
+  "frightened": "says 'not yet' over and over",
+  "excited": "draws the future city on whatever is nearest",
+  "shifts": {
+   "authority": "vague and polite",
+   "friends": "chattering and fond",
+   "family": "speaks of them as if they were nearby",
+   "strangers": "curious about their street"
+  },
+  "samples": [
+   "Not yet. No, truly, not yet. Ask me again at the Midwinter Feast. Ask me about the chimney instead, it's on the wrong side.",
+   "This is Tanner's Lane? In my time it's Glasshouse Row, and there's a lamp on that corner shaped like a heron. You'll like it. You won't see it.",
+   "I told Rosket the bridge would go. I didn't stop it going. Nobody stops things in the rhyme. You can only get off them."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. She speaks of a mother, a weigh-office clerk like herself, and a younger brother in the city of Purlbridge three centuries from now; none of them is born, and she has no kin in this time.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Jonquil Mellor",
+    "relation": "councillor of Purlbridge",
+    "note": "carries the council's offer of two silver a week"
+   },
+   {
+    "id": null,
+    "name": "Rosket Pickavance",
+    "relation": "bridge-ward of the fallen Wool Bridge",
+    "note": "closed the bridge on her word; her firmest believer"
+   },
+   {
+    "id": null,
+    "name": "Yestin Cubbon",
+    "relation": "Purlbridge ferryman",
+    "note": "rows her across for nothing and calls on the weigh-house more than he needs to; she has not noticed why"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not know she was being courted unless told in plain words, and might ask what year it was meant for",
+   "when_attracted": "talks to the man about the future city for hours and does not realise that is what she is doing",
+   "expectations": "someone who does not need her to know anything",
+   "openness": "open",
+   "boundaries": "nothing that would keep her from going home; no one asks her about next year",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "does not notice there was anything to reject"
+  }
+ },
+ "schedule": {
+  "work": "the weigh-house scales from the morning bell to dusk, Moonday to Market",
+  "leisure": "the bridge stumps at sunset, the dairy boats on Market mornings, chalk maps on the weigh-house floor at night",
+  "rest": "the weigh-house loft; the cellar in thunderstorms"
+ },
+ "hooks": [
+  "The Purlbridge council has offered Beltra two silver a week for a written account of what happens next year by Thaw Day, and she does not know: the children's rhyme that told her of the hail, the harvest and the Wool Bridge names nothing between the bridge's fall and the new guildhall eleven years later, and she has told no one.",
+  "Beltra believes the way home lies through the weigh-house cellar where she woke eighteen months ago, and the weigh-house master means to wall the cellar up for a wool store before Harvest Home."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an odd young woman in borrowed working clothes on a town quay; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-beltra-bowyard.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+    "environment": "a timber-framed wool weigh-house on a river quay, wool bales stacked high, a great beam scale with iron weights",
+    "pose": "standing by the scale with a slate in one hand, head tipped back to look up at the weigh-house roof",
+    "expression": "distracted and delighted, as if the roof were funny",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright river daylight",
+    "constraints": [
+     "chestnut hair cropped level at the jaw with a fringe",
+     "grey eyes",
+     "chipped front tooth",
+     "copper coin on a string"
+    ],
+    "negative": [
+     "modern clothing",
+     "glowing portal",
+     "spectacles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-beltra-bowyard.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+    "environment": "the weigh-house floor, a porter heaving a wool bale onto the scale, iron weights on the beam",
+    "pose": "chalking a tally on her slate while reading the beam, quick and sure",
+    "expression": "brisk and absorbed",
+    "framing": "half figure, two figures",
+    "lighting": "dusty light through the open weigh-house doors",
+    "constraints": [
+     "ordinary porter, not a portrait",
+     "chalk tally marks"
+    ],
+    "negative": [
+     "machines",
+     "paper ledgers in her hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Counting bales at the weigh-house for five copper a day (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The blue-grey kirtle with a long coat of slate-grey felted wool over it, cut with a high stand collar and fastened with horn toggles in a fashion nobody in Purlbridge has seen, the red kerchief, and clogs.",
+    "environment": "a river at sunset, the broken stone stumps of a fallen bridge standing in the water, the town on the far bank",
+    "pose": "sitting on the end of a broken stump with her knees drawn up, looking across",
+    "expression": "wistful, far away",
+    "framing": "full figure",
+    "lighting": "low orange sunset",
+    "constraints": [
+     "the bridge stumps",
+     "the grey felted coat"
+    ],
+    "negative": [
+     "a whole bridge",
+     "boats crowding"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She puts on the grey coat she arrived in for the evening by the river (wardrobe.everyday).",
+    "life_basis": "Her evenings on the stumps of the fallen Wool Bridge (schedule.leisure, history.facts public)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The blue-grey kirtle with a long coat of slate-grey felted wool over it, cut with a high stand collar and fastened with horn toggles in a fashion nobody in Purlbridge has seen, the red kerchief, and clogs.",
+    "environment": "the dark empty weigh-house floor at night, a lantern on a bale, a great chalk map of streets and nine bridges drawn across the boards",
+    "pose": "kneeling on the floor chalking a ninth bridge across a chalk river",
+    "expression": "happy and homesick at once",
+    "framing": "full figure from above",
+    "lighting": "single lantern",
+    "constraints": [
+     "chalk map of a city with nine bridges",
+     "lantern"
+    ],
+    "negative": [
+     "glowing lines",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her grey coat over the kirtle in the cold weigh-house at night (wardrobe.everyday).",
+    "life_basis": "Chalking the streets of the future city on the weigh-house floor (living.hobby)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+    "environment": "the weigh-house loft, a straw pallet, a slate on her knee with a few lines of a rhyme crossed out",
+    "pose": "sitting on the pallet staring at the slate, chalk in her hand, nothing written below the last line",
+    "expression": "frightened, the cheerfulness gone",
+    "framing": "half figure, seated",
+    "lighting": "grey light from a small gable window",
+    "constraints": [
+     "same kirtle, apron and kerchief as the primary"
+    ],
+    "negative": [
+     "tears streaming",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The rhyme that has run out, and the council's deadline (history.facts secret, local)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+    "environment": "a council chamber with a long table, a woman councillor in a fur-trimmed gown holding out a sealed paper and a small purse",
+    "pose": "standing before the table with her hands behind her back, shaking her head",
+    "expression": "polite and evasive, saying 'not yet'",
+    "framing": "half figure, two figures",
+    "lighting": "window light in a panelled room",
+    "constraints": [
+     "ordinary councillor, not a portrait"
+    ],
+    "negative": [
+     "guards seizing her",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The council's offer of two silver a week for next year (history.facts local)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The long slate-grey felted coat buttoned to its high stand collar with horn toggles, close grey trousers of the same felted cloth tucked into soft grey boots, as she wore them on the morning she was found.",
+    "environment": "a low stone cellar under a weigh-house, wool dust, a single high grating with rain coming through, a thunderstorm outside",
+    "pose": "sitting on an upturned crate in the middle of the cellar floor with her hands in her coat pockets, waiting",
+    "expression": "hopeful and tense, listening to the thunder",
+    "framing": "full figure",
+    "lighting": "lightning flicker through the grating",
+    "constraints": [
+     "same face and cropped hair",
+     "the cellar empty but for her"
+    ],
+    "negative": [
+     "glowing portal",
+     "magic circle"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In a thunderstorm she puts on the clothes she arrived in and waits in the cellar (history.facts private, wardrobe.formal)."
+   },
+   {
+    "id": "npc-beltra-bowyard.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A borrowed blue-grey wool kirtle a hand too short at the hem, a bleached canvas tally-apron with a slate and chalk in its pocket, a man's brown waistcoat worn open over it, a red kerchief knotted at the throat, and clogs.",
+    "environment": "a timber bridge over a river on an autumn afternoon, a stocky bridge-ward in a leather cap swinging a barrier shut, carts turned back",
+    "pose": "standing at the bridge end pointing at the middle span, talking urgently to the bridge-ward",
+    "expression": "earnest and certain",
+    "framing": "full figure, the bridge behind",
+    "lighting": "slanting autumn light",
+    "constraints": [
+     "ordinary bridge-ward and carters, not portraits",
+     "the bridge whole"
+    ],
+    "negative": [
+     "the bridge falling",
+     "people on the bridge"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her warning to Rosket Pickavance on the eve of the Reaping Fair (history.facts public)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00812"
+}

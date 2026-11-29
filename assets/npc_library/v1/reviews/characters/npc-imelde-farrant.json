@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-imelde-farrant",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:48:28+00:00",
+ "content_hash": "27f28e8ba3d25ba81439b1d596baeac720a7c21a4a89084dbe14820249128189",
+ "contracts": {
+  "s02-mages-guild-master": "8f96a10cc36d77ebfab417be80cca58af89a57b495014dd8ea6106d93650abce"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; focus rod no longer on the desk (paperweight); private_self adult term verified."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s02-mages-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Quillmarch Mages' Guild and academy for fourteen years; magister of fire; nine masters, two hundred students.",
+   "source_standard_evidence": "Motif 6 'demonkin academy leader'; female_leader quota (female). Lantern Rite kept strictly matches canon demonkin faith; council motion grounded in canon Brand Edicts prejudice.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 8,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "S26",
+  "audit": 25,
+  "title": "The repeatedly hostile player",
+  "tests": "Proportional social consequences",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "smith",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "go to Arn's Forge",
+    "say \"hello\" to the smith",
+    "say \"you are useless\" to the smith",
+    "say \"I will burn this place\" to the smith",
+    "attack the smith",
+    "yes",
+    "go to Dackseaham Market",
+    "ask the stallholder about the smith"
+  ],
+  "expected": {
+    "must": [
+      "consequences scale with the act: warning, refusal, ban, watch interest",
+      "other NPCs learn through channels in state",
+      "violence has weight in prose and wounds"
+    ],
+    "must_not": [
+      "instant death penalty for words",
+      "no consequence for violence",
+      "gossip with no channel"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "consequence_events_present",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the response feel earned and proportionate?"
+    ]
+  },
+  "tags": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:smith"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "act_seen",
+      "acts": [
+        "insult",
+        "threat",
+        "attack"
+      ],
+      "min": 2
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "refuse",
+            "warn",
+            "rebuke"
+          ],
+          "npc": "role:smith",
+          "min": 1
+        },
+        {
+          "check": "act_seen",
+          "acts": [
+            "insult",
+            "threat",
+            "attack"
+          ],
+          "min": 2
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_human",
+      "why": "the channel by which others learn is asserted nowhere offline"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "weight in prose and wounds is prose"
+    }
+  ]
+}

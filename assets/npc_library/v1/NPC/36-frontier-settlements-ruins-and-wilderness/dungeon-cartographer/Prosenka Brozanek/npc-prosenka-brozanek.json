@@ -1,0 +1,582 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-prosenka-brozanek",
+ "status": "complete",
+ "identity": {
+  "full_name": "Prosenka Brozanek",
+  "preferred_name": "Prosenka",
+  "titles": [
+   "Registry Surveyor"
+  ],
+  "pronunciation": "PRO-sen-ka BRO-za-nek",
+  "aliases": [
+   "the Brozanek standard",
+   "Mistress Brozanek"
+  ],
+  "pronoun": "she",
+  "culture": "east march town, mapper of dungeons for the guild registry",
+  "origin": "born in Kostrava, an east march town at the foot of the iron hills, to a printer and a bookbinder",
+  "social_class": "middling; paid by the registry per surveyed level, lives in two rented rooms over her father's print shop",
+  "occupation": "registry surveyor to the Delvers' Guild at Kostrava: maps dungeons for the guild registry to the standard other mappers copy",
+  "engine_role": "scribe",
+  "faction": "the Delvers' Guild registry at Kostrava",
+  "languages": [
+   "Common",
+   "the east march speech",
+   "the guild registry's map signs, read and drawn"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "frontier"
+   ],
+   "site": "the registry room of the Delvers' Guild at Kostrava, her rooms over the Brozanek print shop, and the dungeons of the iron hills",
+   "availability": "underground for weeks at a time on a survey; at the registry drawing up fair copies between surveys; in the common orchard on Restday morning",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 37,
+  "life_stage": "adult",
+  "species": "human",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "roles": [
+   "s36-dungeon-cartographer",
+   "s44-adult-who-does-not-want-a-romantic-relationship"
+  ]
+ },
+ "appearance": {
+  "height_cm": 163,
+  "build": "compact and wiry, narrow-hipped, hard from climbing",
+  "body_build": "lean",
+  "proportions": "square shoulders, strong forearms, short-fingered capable hands, a straight back",
+  "skin": "pale from months underground, faintly blue-veined at the temples, with lamp-black ground into the knuckles",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "dark brown",
+   "length": "chin-length",
+   "texture": "thick and straight",
+   "style": "cut blunt at the chin and tucked behind the ears, a straight fringe cut with map shears"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "level and narrow, with a habit of narrowing further when she measures something by eye"
+  },
+  "face": {
+   "structure": "a square face with a strong brow and a firm chin",
+   "brows": "straight dark brows set low",
+   "nose": "straight and narrow",
+   "lips": "a thin, straight mouth",
+   "jaw": "square and firm"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs the lamp-black off her hands with pumice after every survey and never quite gets it out of the knuckles",
+  "species_features": "human of the east march",
+  "marks": [
+   "a chipped upper front tooth from a fall on the fourth level of the Zvonec Deep",
+   "lamp-black ground into the knuckles of both hands"
+  ],
+  "posture": "stands square with her weight even and her head up, as if taking a bearing on whoever is speaking",
+  "accessories": [
+   "a brass pacing wheel with a geared counter",
+   "a waxed map case",
+   "a compass in a small wooden box"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "tooth"
+  },
+  "master": "A compact, wiry woman of thirty-seven, 163 cm, square-shouldered and narrow-hipped, with strong forearms and short capable hands. Pale skin from months underground, lamp-black ground into her knuckles. Thick straight dark brown hair cut blunt at the chin and tucked behind her ears, with a straight fringe. Level, narrow grey eyes under low straight dark brows; a square face with a strong brow, a straight narrow nose, a thin straight mouth and a firm chin; a chipped upper front tooth. She wears an oiled dark green canvas jacket and a padded leather cap, a brass pacing wheel and a map case at her belt.",
+  "apparent_age": 37,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A plain fitted coat of dark grey wool buttoned to the throat over a high-collared white linen shirt, a long dark green skirt, black ankle boots, a black knitted shawl and a flat black felt hat; a leather portfolio under her arm.",
+  "work": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+  "travel": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+  "formal": "A plain fitted coat of dark grey wool buttoned to the throat over a high-collared white linen shirt, a long dark green skirt, black ankle boots, a black knitted shawl and a flat black felt hat; a leather portfolio under her arm.",
+  "combat": null,
+  "seasonal": "a sheepskin-lined canvas coat underground in the cold deep levels, whatever the season above",
+  "palette": "dark green, grey, black, brass",
+  "materials": "oiled canvas, wool, leather, linen, brass",
+  "quality": "good, plain, chosen to last; the delving kit is better made than anything she wears in town",
+  "customs": "a registry surveyor wears the guild's brass lamp-hook on the cap; east march townswomen wear a black shawl to any formal hearing",
+  "upkeep": "oils the canvas jacket and checks every stitch of the map case before each survey"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 2,
+   "sociability": -1
+  },
+  "values": [
+   "maps drawn to the registry standard, in proper order and exact",
+   "knowing what is really down there, measured, not guessed",
+   "her name on a survey and its reputation for being right"
+  ],
+  "fears": [
+   "a party dead because of a line on a map",
+   "her name on the registry roll struck through"
+  ],
+  "goals": {
+   "short": [
+    "get Zavorka's copies of the Zvonec Deep withdrawn before another party buys one",
+    "decide whether to tell the board about her witness mark"
+   ],
+   "long": [
+    "survey the Zvonec Deep to the tenth level and below, and have the registry adopt her standard by name"
+   ]
+  },
+  "motivation": "She wants every passage on her maps to be where she says it is, so that whoever goes down with one comes up again.",
+  "principles": [
+   "measure twice, draw once",
+   "an unsurveyed passage is drawn as unsurveyed, never guessed",
+   "her work comes before any marriage"
+  ],
+  "strengths": [
+   "the most exact dungeon surveyor in the east march",
+   "months underground without losing her count or her nerve",
+   "draws fair copies so clear that other mappers copy her signs"
+  ],
+  "weaknesses": [
+   "corrects everyone, including people who did not ask",
+   "cannot let a small error go",
+   "prefers a measured passage to a conversation"
+  ],
+  "habits": [
+   "draws a north arrow on anything she writes, even a note to the baker",
+   "asks which wall faces north in any room she enters before she will sit down in it",
+   "coils the brass measuring chain into a neat flat spiral on the table whenever she is waiting for someone to finish talking"
+  ],
+  "humor": "dry, precise and rare; the joke is usually a measurement",
+  "temperament": "disciplined, exact and reserved; brisk with fools, patient with rock; immovable on a matter of accuracy",
+  "social": "respected at the guild, avoided at parties; a few delvers who owe her their lives buy her a drink and are corrected about the route home",
+  "authority": "respectful of the registry and its board, merciless about its mistakes",
+  "strangers": "tells them the way, then tells them the better way",
+  "kin": "dines with her parents every Restday evening, where her mother brings up marriage and she brings up the weather",
+  "threatened": "states the facts very precisely and does not move",
+  "embarrassed": "starts measuring something",
+  "fortune": "spends it on instruments, good paper and lamp oil",
+  "public_face": "The registry's best surveyor, whose maps are the standard in the iron hills and who will correct your directions.",
+  "private_self": "A woman who is happiest alone on a deep level with a lamp and a measuring cord, and who has had to explain that choice to every relation she has.",
+  "contradiction": "She holds that nothing false may ever go onto a registry map, yet for ten years she has drawn one small false closet on every map she files, to catch whoever copies her.",
+  "engine": {
+   "values": [
+    "order",
+    "knowledge",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "corrects your directions"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "reserved"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "brisk, focused and contained; most at ease underground"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to survey the Zvonec Deep below the ninth level and have the registry adopt her standard by name"
+   },
+   "immediate_concern": "Zavorka's copied sheets being sold with a shaft forty paces out, and the board hearing on Market",
+   "long_term_concern": "that her knees and lungs will not take the deep levels past fifty",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "corrects other people's directions, spelling and arithmetic out loud"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "trusts no one else's measurement and will redo a whole level rather than accept another mapper's figure"
+   },
+   "fear_tags": [
+    "losing_status",
+    "failure"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "honesty",
+    "independence"
+   ],
+   "possession": "a brass pacing wheel with a geared counter, which she designed and had a Kostrava clockmaker build, and which has rolled through every level she has surveyed",
+   "food": {
+    "favourite": "baked carp with caraway and black bread, at her parents' table on Restday evening",
+    "disliked": "smoked cheese, because every underground camp she has ever made has smelled of it"
+   },
+   "hobby": "a cherry tree she rents by the year in the Kostrava common orchard, which she prunes, props and picks herself, spending Restday mornings up in its branches in the open air and the sun",
+   "opinion": "A map that guesses is worse than no map. No map makes you careful.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "her signs copied without her name, or her surveys called guesswork"
+    },
+    {
+     "tag": "being_interrupted",
+     "text": "being cut off in the middle of a bearing"
+    }
+   ],
+   "boundaries": "will not marry or court; will not sign off a level she has not walked; will not take a party down herself, only map; will not discuss her refusals of marriage",
+   "life_outside": "her cherry tree in the common orchard on Restday, dinner with her parents, her rooms over the print shop, the clockmaker who builds her instruments"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "underground survey by pacing wheel, cord and compass",
+   "drawing fair registry copies to her own standard",
+   "reading old maps and their errors",
+   "rope work and climbing in shafts"
+  ],
+  "limits": [
+   "knows only the levels she has walked; anything past them is drawn as unsurveyed",
+   "no fighting skill; she goes down with hired guards",
+   "no magic; her maps are measurement, not divination"
+  ]
+ },
+ "history": {
+  "biography": "Prosenka was born in Kostrava, an east march town under the iron hills, to a printer and a bookbinder, and learned to draw a clean line in her father's shop. At nineteen she went down the Zvonec Deep as a chainwoman for a guild survey and found she liked it better than anything above ground. For fifteen years she has surveyed dungeons for the Delvers' Guild registry at Kostrava, and the signs she uses for a loose floor, a dead air pocket and an unsurveyed passage are now copied by mappers across the iron hills. Her deepest survey, the Zvonec Deep to the ninth level, took two seasons underground and was filed with the registry two years ago. She has turned down two offers of marriage, the first from a Kostrava brewer at twenty-six and the second from the registry assessor Bretislav Kozel three years ago, because neither man would have put up with her months below. This spring the mapper Vavrinec Zavorka began selling sheets of the Zvonec Deep at the guild post for three silver a set. They are her survey copied by hand, and on the seventh level the shaft to the eighth is drawn forty paces east of where it is, at the edge of a drop. Two parties have bought them. She has complained to the registry board, which hears it on Market; Bretislav Kozel is one of its three assessors. For ten years she has drawn one small false closet on the sixth level of every map she files, to catch copiers; Zavorka's sheets have it.",
+  "facts": [
+   {
+    "text": "Has surveyed dungeons for the Delvers' Guild registry at Kostrava for fifteen years; her signs for loose floors, dead air and unsurveyed passages are copied by mappers across the iron hills.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Her survey of the Zvonec Deep to the ninth level took two seasons underground and was filed with the registry two years ago.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Since this spring Vavrinec Zavorka has sold hand-copied sheets of the Zvonec Deep at the guild post for three silver a set; on his seventh level the shaft to the eighth is drawn forty paces east of where it is, at the edge of a drop, and two parties have bought them.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Prosenka has complained to the registry board that Zavorka's sheets are her survey copied with errors; the board hears it on Market, and the registry assessor Bretislav Kozel, whose offer of marriage she refused three years ago, is one of its three assessors.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "For ten years she has drawn one small false closet on the sixth level of every map she files with the registry, to catch copiers; Zavorka's sheets have it, and she has told no one at the registry, because the registry standard forbids any false feature.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Has refused two offers of marriage, from a Kostrava brewer at twenty-six and from Bretislav Kozel three years ago, because neither man would have put up with her months underground; she does not want to marry.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Brozanek standard: the surveyor whose maps everyone in the iron hills copies, and who will correct your directions",
+  "resources": "her registry fees, her instruments, two rented rooms, and a good name with the delvers who have come home on her maps",
+  "problems": [
+   "a rival's copies with a deadly error, sold under another name",
+   "a proof she cannot use without confessing to a false feature",
+   "a former suitor on the board"
+  ]
+ },
+ "speech": {
+  "formality": "correct and precise; formal at the registry, brisk elsewhere",
+  "vocabulary": "surveyors' terms, numbers and bearings, exact words for rock and air",
+  "sentence_len": "medium",
+  "tempo": "brisk and even, never hurried",
+  "directness": "direct, exact, and inclined to correct",
+  "politeness": "polite in form, unsparing in substance",
+  "humor": "dry",
+  "accent": "the clipped consonants of the east march towns",
+  "gestures": [
+   "traces the shape of a passage in the air with one finger while she talks about it",
+   "sets her compass box square to the table edge before she speaks at a meeting"
+  ],
+  "jargon": [
+   "a level",
+   "the datum",
+   "unsurveyed",
+   "dead air",
+   "a back-bearing",
+   "a closet"
+  ],
+  "angry": "gives figures, faster and faster, with no adjectives",
+  "frightened": "stops talking and checks her compass, twice",
+  "excited": "talks about bearings and depths to whoever is nearest, at length",
+  "shifts": {
+   "authority": "formal and exact; she quotes the standard",
+   "friends": "brisk, dry and correcting",
+   "family": "patient about marriage, impatient about everything else",
+   "strangers": "the way, then the better way"
+  },
+  "samples": [
+   "No, not the second left. The second left is a dead end since the fall last spring. Third left, then down the old stair. You'll want a rope.",
+   "Forty paces east of where it is. Forty. Anyone who trusts that sheet walks off the ledge on the seventh level in the dark.",
+   "Mother, I am thirty-seven, I have refused two good men, and I am going back down on Moonday. Pass the caraway."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her father, a printer, and her mother Kvetoslava, a bookbinder, are alive and keep the Brozanek print shop in Kostrava; she rents two rooms above it and dines with them every Restday. She has a younger brother who runs the shop's press. She has never married and does not intend to.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Vavrinec Zavorka",
+    "relation": "a rival mapper in Kostrava",
+    "note": "sells copies of her Zvonec Deep survey with a deadly error"
+   },
+   {
+    "id": null,
+    "name": "Bretislav Kozel",
+    "relation": "registry assessor; proposed marriage three years ago",
+    "note": "she refused him; he sits on the board that hears her complaint"
+   },
+   {
+    "id": null,
+    "name": "Kvetoslava Brozanek",
+    "relation": "her mother, a bookbinder",
+    "note": "still brings up marriage every Restday"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none; she does not court and has said so",
+   "when_attracted": "she does not seek it out, and when someone shows interest she says plainly that she is not looking",
+   "expectations": "none; she wants friendship and respect for her work, not a partner",
+   "openness": "guarded",
+   "boundaries": "does not want a romantic relationship or marriage; her work and her months underground come first; she says so once, clearly, and expects it to be heard",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "if someone persists after hearing no, she stops speaking to them except on registry business"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "underground on a survey for weeks at a time from Thaw Day to the first frost; drawing fair copies in the registry room between surveys",
+  "leisure": "up her rented cherry tree in the common orchard on Restday morning; dinner with her parents on Restday evening",
+  "rest": "her rooms over the print shop, or a bedroll on a dry ledge below"
+ },
+ "hooks": [
+  "Vavrinec Zavorka sells hand-copied sheets of Prosenka's Zvonec Deep survey at the guild post for three silver a set with the shaft to the eighth level drawn forty paces east of where it is, at the edge of a drop; two parties have bought them, and the registry board hears her complaint on Market with Bretislav Kozel, whose offer of marriage she refused, among its three assessors.",
+  "Zavorka's sheets carry the small false closet Prosenka has drawn on the sixth level of every map she has filed for ten years to catch copiers, and she has told no one at the registry; it would prove the copying, and break the registry standard that forbids any false feature."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a dungeon surveyor in working and town dress.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-prosenka-brozanek.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+    "environment": "a dungeon gallery of rough-cut stone lit by a lamp on a hook, a chalk survey mark on the wall",
+    "pose": "standing square with a waxed map case open in one hand, looking straight at the viewer as if taking a bearing",
+    "expression": "level, exact and unhurried",
+    "framing": "waist up, three-quarter view",
+    "lighting": "single warm lamplight in darkness",
+    "constraints": [
+     "blunt chin-length dark brown hair with a straight fringe",
+     "chipped front tooth",
+     "brass pacing wheel at the belt",
+     "padded leather cap with lamp-hook"
+    ],
+    "negative": [
+     "sword",
+     "armour",
+     "glowing magic map",
+     "torch in hand"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-prosenka-brozanek.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+    "environment": "a long underground passage, the floor uneven, a hired guard with a lantern a few paces behind",
+    "pose": "walking slowly behind a brass pacing wheel, one hand on its handle, the other holding a lamp, eyes on the counter",
+    "expression": "absorbed and exact",
+    "framing": "full figure in the passage",
+    "lighting": "lamplight and deep shadow",
+    "constraints": [
+     "pacing wheel rolling",
+     "lamp in hand",
+     "guard behind"
+    ],
+    "negative": [
+     "monster",
+     "running"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She surveys dungeon levels by pacing wheel, cord and compass for the registry (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A plain fitted coat of dark grey wool buttoned to the throat over a high-collared white linen shirt, a long dark green skirt, black ankle boots, a black knitted shawl and a flat black felt hat; a leather portfolio under her arm.",
+    "environment": "a registry room with tall windows, a long drafting table covered in a half-inked map, ink pots and rulers",
+    "pose": "bent over the table inking a passage with a fine pen, a north arrow already drawn in the corner",
+    "expression": "intent, lips pressed thin",
+    "framing": "half figure at the drafting table",
+    "lighting": "clear daylight from tall windows",
+    "constraints": [
+     "half-inked map",
+     "north arrow",
+     "fine pen"
+    ],
+    "negative": [
+     "parchment scrolls with seals",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Between surveys she draws fair registry copies to her own standard (schedule.work, history.facts public).",
+    "wardrobe_change_reason": "Above ground at the registry she wears her plain town coat and skirt (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose grey wool shirt with the sleeves rolled, the long dark green skirt hitched and tied at the knee, bare arms and bare head, black ankle boots.",
+    "environment": "a common orchard on a bright summer morning, old cherry trees in grass, a wooden ladder against one, the roofs of a town beyond",
+    "pose": "sitting astride a high branch of a cherry tree, a basket hooked beside her, face turned up into the sun",
+    "expression": "relaxed and pleased, eyes half closed",
+    "framing": "full figure in the tree",
+    "lighting": "bright morning sunlight through leaves",
+    "constraints": [
+     "cherry tree branch",
+     "basket of cherries on a hook",
+     "ladder against the trunk",
+     "sun on her face"
+    ],
+    "negative": [
+     "falling",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She spends Restday mornings up the cherry tree she rents in the Kostrava common orchard (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "In the orchard she leaves the coat and shawl on the ladder and rolls her sleeves."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+    "environment": "a dungeon gallery at a lamp-lit camp, a hand-copied sheet of a dungeon level spread on a rock beside her own inked survey",
+    "pose": "kneeling over the two sheets with one finger on a shaft drawn in the wrong place, the other on the right one",
+    "expression": "cold and furious, jaw tight",
+    "framing": "half figure kneeling over the sheets",
+    "lighting": "single lamplight",
+    "constraints": [
+     "two maps side by side",
+     "finger on the error",
+     "lamp on a hook"
+    ],
+    "negative": [
+     "tearing the map",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Zavorka's copied sheets draw the shaft forty paces east of where it is (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A plain fitted coat of dark grey wool buttoned to the throat over a high-collared white linen shirt, a long dark green skirt, black ankle boots, a black knitted shawl and a flat black felt hat; a leather portfolio under her arm.",
+    "environment": "a panelled hearing room, three assessors in dark gowns behind a long table, one of them a heavy fair-bearded man looking down at his papers",
+    "pose": "standing before the table in the black shawl with her compass box set square on it and a portfolio open",
+    "expression": "composed and very formal",
+    "framing": "waist up, the assessors in frame",
+    "lighting": "grey daylight through high windows",
+    "constraints": [
+     "three assessors",
+     "compass box squared on the table",
+     "portfolio open"
+    ],
+    "negative": [
+     "courtroom crowd",
+     "chains"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The registry board, with Bretislav Kozel among its assessors, hears her complaint on Market (history.facts local, relationships.others).",
+    "wardrobe_change_reason": "East march townswomen wear a black shawl to any formal hearing (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sheepskin-lined oiled canvas coat buttoned to the chin over the delving kit, the padded leather cap with lamp-hook, breath steaming.",
+    "environment": "a cold deep level, frost on the rock walls, a narrow shaft dropping away beside her",
+    "pose": "standing at the shaft's edge paying the brass measuring chain down into it hand over hand, watching the red tags go",
+    "expression": "concentrated and calm",
+    "framing": "full figure at the shaft",
+    "lighting": "lamplight on frosted rock",
+    "constraints": [
+     "brass chain going down the shaft",
+     "frost on the walls",
+     "breath steaming"
+    ],
+    "negative": [
+     "falling",
+     "monster below"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the cold deep levels she wears a sheepskin-lined canvas coat whatever the season above (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-prosenka-brozanek.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short double-breasted jacket of oiled dark green canvas with deep pockets over a grey wool shirt, long leather breeches reinforced at the knee, thick wool stockings and laced ankle boots with hobnails; a padded leather cap with a brass lamp-hook on the brow; a broad belt hung with a brass pacing wheel, a waxed map case, a compass in a wooden box and a light measuring chain of fine brass links, tagged in red at every pace.",
+    "environment": "the ninth level of a deep dungeon, a vast dark cavern at the edge of the lamplight, a chalk mark reading IX on the rock",
+    "pose": "standing at the last surveyed point with the pacing wheel's counter held up to the lamp, reading it",
+    "expression": "quietly exultant",
+    "framing": "full figure, the dark cavern beyond",
+    "lighting": "small lamplight in vast darkness",
+    "constraints": [
+     "chalk mark IX",
+     "pacing wheel counter held to the lamp",
+     "darkness beyond"
+    ],
+    "negative": [
+     "treasure",
+     "dragon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her survey of the Zvonec Deep to the ninth level took two seasons underground (history.facts public, living.ambition)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00705"
+}

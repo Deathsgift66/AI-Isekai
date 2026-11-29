@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s10-royal-jester",
+   "source_digest": "ccdd4c7391a02c98162646fe9820d1b390c4edf51d31525397ce82b60c2e5dfe",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:20:44+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s10-royal-jester (5 people): \"Colorful fantasy costume, original humor and bounded license to criticize; distinguish performance from intelligence authority.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 5).",
+    "demographics_and_maturity": "Category 10: all court officials adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); only the secretary carries a demographic target; no universal beauty quota. Plain range '20\u201360' compiled as hard bracket (20, 60); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, halfling, gnome, beastkin, half_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "5 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1] (sum 5 <= qty 5).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; appointing authority and reporting line are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 10: original names, heraldry, clothing, faces and histories, no franchise copying, no automatic player allegiance or romance; adult visual rules.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f71ffd1b037bd77de30fbc81163415b9d6a1205cdde6ff750c8fbdc697e4fa05",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

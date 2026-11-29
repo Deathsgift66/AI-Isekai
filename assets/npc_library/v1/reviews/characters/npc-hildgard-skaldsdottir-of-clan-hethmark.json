@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-hildgard-skaldsdottir-of-clan-hethmark",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:35:13+00:00",
+ "content_hash": "5a576e61d25ce41eedff1a1462d627196855565f4e80a67ef8d8f5988cf44e0e",
+ "contracts": {
+  "s45-funeral-director": "3043b44c3b8cba39f5818f5f4a28f7308b2446cbe2a6665922d1dc90a0515639"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-funeral-director": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Undertaker and funeral marshal to the Hardknott garrison for thirty-three years (facts[0]); coffining, processions, the names wall.",
+   "source_standard_evidence": "Military funeral organizer: forty years a sapper, the countermine burial (facts[1]); the commandant's order, Brigham's funeral and the nine spaces are backed by facts[2]-[5].",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

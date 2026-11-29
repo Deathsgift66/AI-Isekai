@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-tobikaze-renjo",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:34:34+00:00",
+ "content_hash": "83f43cbe64d8bbc8fd35ea932c9a2ac2153670f61a29e784b5232269f52847e5",
+ "contracts": {
+  "s08-prince-consort": "dce02c39bc92c3156e1ba2c06681b47f4e77bf3ee9af4857b7bee09b0e2c00dd",
+  "s44-supportive-parent": "747d317f2dca118e4e9acff0af5e789d0bbfa0b60c1ca6122732e401a36d694f"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "unit-secret-ruling",
+   "severity": "warning",
+   "resolved": true,
+   "note": "u00801 holds secret facts in four of five profiles; ruled a breach of the AUTHORING.md cap (two per unit of eight, scaled). This profile's secret fact (the letter to Kumozaki Mokuro kept from the queen) is the one the brief requires and stays secret; the fix is assigned to Ayuse, Yunoha and Odaku (reclassify to private) in reviewer-b8-1_scored_fixes.json, which does not touch this file."
+  },
+  {
+   "id": "repetition-board-game",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Tide-stones on the sea steps is read against npc-ichibane-rouka (oni stone-and-line board game, usually losing): Renjo's version carries his whole premise of teaching children to lose and is shared with Odaku and the household routine; motive and setting differ. Accepted. The near-copy drift game in npc-hoalun-of-the-kelpshaw is assigned to Hoalun to change."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-prince-consort": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married twenty years to the reigning Queen Ayuse (reciprocal spouse links); keeps the harbour-watch seal, speaks in the clan council without a vote, may sign nothing for the crown (facts[0], abilities.limits).",
+   "source_standard_evidence": "Marriage to the sovereign, an independent agenda (the naval-school letter, the veterans' ration) and defined legal authority; military veteran consort motif: fifteen years in the harbour garrison, six as commander, the Black Shoal fight.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s44-supportive-parent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Teaches Tamuro and Yunoha to swim, read weather and lose at games each afternoon; wrote to the naval school so his son can choose the sea (facts[1-2], schedule.leisure).",
+   "source_standard_evidence": "Gendered men motif: a father whose support is practical and daily, with a real cost (keeping the letter from the queen).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

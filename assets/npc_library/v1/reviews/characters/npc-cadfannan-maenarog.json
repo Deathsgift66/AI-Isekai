@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-cadfannan-maenarog",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:25:18+00:00",
+ "content_hash": "c5c5fe7d4a781728bbd60f606e9967ce12fde40ea2d9395d2596fab829fe29e3",
+ "contracts": {
+  "s30-court-jester": "eec2f417b7d5b300c0b9660a2ffa4babcaa5f8a117b12d61c1ac1c41e317c0d9"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-6 defect fixed: pronunciation now kad-VAN-an mine-AR-og; no Gwyddel/Seisyll/GWITH residue anywhere in the library outside unrelated Gwythan/Gwydda. Accepted overlap: the 'Tan-r' stem of Tanralt vs Gwyllis Tannarach and Garthmor vs Garthmyl are distinct names in different courts, not a duplicated device. Crow device (anonymous verses on the market cross, livery instead of pillory) unique; motif 0 witty court satirist fits."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-court-jester": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed fool and table satirist to Lord Tegwared Tanralt of Garthmor for three years (occupation, facts[1]-[2]).",
+   "source_standard_evidence": "Witty court satirist: mocks the lord to his face under written terms; the Crow forgery hook and the Moss petition backed by facts[3]-[8].",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

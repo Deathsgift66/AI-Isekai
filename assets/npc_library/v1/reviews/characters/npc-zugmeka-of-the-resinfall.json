@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zugmeka-of-the-resinfall",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:37:27+00:00",
+ "content_hash": "d987f4ea030aef49d3f53b4dfc2c23e5fb5a251daf6e93355cb7caf2d84e814c",
+ "contracts": {
+  "s36-forest-hermit": "76825633269829b8a2507e14a04654d8ee496347b5fa68deaf932e8f56fa5dc6"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: new facts[5] (sells silently with price cords; has not spoken before more than two people in twenty-two years) backs hook 2; biography agrees."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-forest-hermit": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twenty-two years alone in Hollinwood recording the setts in knotted cords (facts[0]).",
+   "source_standard_evidence": "Quiet animal observer motif; orc woman apparent 48 (src_women).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

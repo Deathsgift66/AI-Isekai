@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-ansel-hallowell",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T21:13:24+00:00",
+ "content_hash": "515dc8f543eee13e6ee9c03ed19d4f896e449a272fa9bdf85355f22d541769b9",
+ "contracts": {
+  "s29-cartographer": "ac525e7a15d1e90958e02430c72cdec07b8c9ae62dbd15ad1df124bd21a02c04"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Father now a charcoal-burner (no toll-bridge echo of Ravin); foods now dried apple rings and frumenty."
+  },
+  {
+   "id": "half-elf-parent",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Elf parent living with her own people is the canonical half-elf background; here she visits seasonally and drives the Ashenford hook; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-cartographer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Regional cartographer for the surveyors' guild and border wardens for ten years; walked surveys with waywiser, unwalked roads marked as such.",
+   "source_standard_evidence": "Beastkin or half-elf regional cartographer (motif 5): surveys, sources, uncertainty and the guild's sealing authority documented.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

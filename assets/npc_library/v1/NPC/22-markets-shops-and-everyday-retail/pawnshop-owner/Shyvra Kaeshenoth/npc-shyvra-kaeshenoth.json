@@ -1,0 +1,580 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-shyvra-kaeshenoth",
+ "status": "complete",
+ "identity": {
+  "full_name": "Shyvra Kaeshenoth",
+  "preferred_name": "Shyvra",
+  "titles": [],
+  "pronunciation": "SHIV-ra KAY-sheh-noth",
+  "aliases": [
+   "the Grey Lady of the Split Sign",
+   "Madam Pledge"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 160,
+  "life_stage": "adult",
+  "species": "dark_elf",
+  "age_class": "long_lived",
+  "culture": "dark elf under-city contract house, pawnbroker in a surface river city",
+  "origin": "born in Zhelorrun, an under-city below the Karn foothills, to House Kaeshenoth, a pledge-house that lent against goods",
+  "social_class": "middling; a licensed pawnbroker who owns her trade and half the lease of a bridge house",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "occupation": "pawnbroker: the pledge half of the Split Sign on the Halvenstone Bridge, Quarnford",
+  "roles": [
+   "s22-pawnshop-owner",
+   "s44-business-partners-with-a-long-rivalry"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Under-speech (the dark elf tongue)",
+   "the contract script of the under-cities"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the Split Sign, a narrow two-storey house on the third arch of the Halvenstone Bridge over the river at Quarnford: the east half of the shop floor, the locked pledge room behind it, and the rooms upstairs",
+   "availability": "behind her counter from the second bell to dusk every day but Restday, the shutters half drawn against the glare off the water; in the pledge room alone at closing",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 44,
+  "height_cm": 171,
+  "build": "slight and very upright, narrow-shouldered, with long thin hands",
+  "body_build": "slender",
+  "proportions": "long neck, long narrow hands with neat square-cut nails",
+  "skin": "smooth blue-black, with a faint grey sheen over the cheekbones and knuckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "pale silver-grey",
+   "length": "long",
+   "texture": "fine and straight",
+   "style": "parted in the centre and wound into a flat low coil at the nape, held with a plain black comb"
+  },
+  "eyes": {
+   "color": "very pale grey, almost colourless",
+   "shape": "long and narrow, heavy-lidded, narrowed against daylight"
+  },
+  "face": {
+   "structure": "narrow triangular face with high flat cheekbones and hollow cheeks",
+   "brows": "thin, straight and silver",
+   "nose": "long and narrow with a slight downward point",
+   "lips": "thin and pale grey, usually pressed together",
+   "jaw": "small pointed chin"
+  },
+  "facial_hair": "none",
+  "grooming": "nails cut square and short; hair combed and recoiled at noon each day; spectacles polished on a square of chamois",
+  "species_features": "dark elf: long pointed ears swept back close to the head, blue-black skin, pale silver hair, very pale eyes that water in bright daylight",
+  "marks": [
+   "two faint pressed grooves on the bridge of the nose from a century of spectacles"
+  ],
+  "posture": "stands behind the counter with her hands folded and still; turns her whole head rather than her eyes",
+  "accessories": [
+   "smoked-glass spectacles in a thin silver frame",
+   "a ring of three iron keys on her belt",
+   "a small black lacquered case on her belt holding a loupe and a folding steel rule"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A slight, very upright dark elf woman who looks about forty-four, 171 cm, narrow-shouldered with long thin hands. Smooth blue-black skin with a faint grey sheen on the cheekbones. Long pointed ears swept back close to her head. Pale silver-grey hair parted in the centre and wound into a flat low coil at the nape with a black comb. Long, narrow, heavy-lidded eyes of a very pale grey, narrowed against the light, behind smoked-glass spectacles in a thin silver frame. A narrow triangular face, high flat cheekbones, hollow cheeks, a long narrow nose and thin pale grey lips pressed together. She wears a long dove-grey wool coat buttoned to the throat and a belt with three iron keys.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+  "work": "the grey coat with a pair of black linen oversleeves to the elbow for handling dusty pledges, and a loupe on a ribbon round her neck in the pledge room",
+  "travel": "a deep-hooded black wool cloak that shades her eyes, worn on every errand off the bridge in daylight",
+  "formal": "a high-collared coat of charcoal silk with jet buttons, kept for the Bridge Wardens' quarter-day hearings and the pawnbrokers' licensing at the Guildhall",
+  "combat": null,
+  "seasonal": "a sleeveless quilted black waistcoat under the coat in winter, when the river wind comes through the shop boards",
+  "palette": "dove-grey, black and charcoal; nothing bright",
+  "materials": "good wool, linen and leather; one silk coat",
+  "quality": "well made, old and kept in exact repair",
+  "customs": "under-city cut: high-buttoned and close, the sleeves narrow",
+  "upkeep": "brushes the coat every evening and darns her own cuffs; she will not take anything to a tailor that Plinket might have recommended"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 2,
+   "sociability": -1
+  },
+  "values": [
+   "exact value and proper order: every pledge weighed, tested and written true",
+   "a contract kept to its last clause, by her and by everyone else",
+   "her own independence from any house, partner or patron, and the dignity of her name"
+  ],
+  "fears": [
+   "being proved wrong about the value of a thing in front of a customer",
+   "ending her life sharing a house and a rent with Plinket Rummagate"
+  ],
+  "goals": {
+   "short": [
+    "find out how a silver christening cup in her locked pledge room came to be pewter",
+    "win the single lease of the Split Sign from the Bridge Wardens at the end of this year"
+   ],
+   "long": [
+    "own the whole bridge house outright, with her own sign across its whole front",
+    "never again answer to anyone for a valuation"
+   ]
+  },
+  "motivation": "She left a house that told her what everything was worth, and she means to die in a house where she alone decides it.",
+  "principles": [
+   "the value is named before the thing is touched",
+   "a pledge is held to the last hour of its term and not an hour more",
+   "never lend on what cannot be tested"
+  ],
+  "strengths": [
+   "a valuer with a century and a half of practice: metal, stone, steel, cloth and clockwork",
+   "patience that outlasts any haggler",
+   "a memory for every pledge she has written in thirty years"
+  ],
+  "weaknesses": [
+   "cannot admit an error in a valuation even to herself",
+   "treats every kindness as an opening bid",
+   "has spent thirty years competing with a partner when an agreement would have served her better"
+  ],
+  "habits": [
+   "draws the bridge-side shutters a hand's width closer at noon, when the sun comes off the river",
+   "wraps every pledge, whatever it is, in grey tissue with a numbered tag before it leaves the counter",
+   "enters the pledge room alone at closing and checks every pledge against the book by lamplight"
+  ],
+  "humor": "rare and cold, usually a valuation of something nobody asked her to value",
+  "temperament": "cold, exact and proud; courteous as a closed ledger, never raises her voice, and never forgets a slight or a debt",
+  "social": "known on the bridge as fair and unfriendly; the bridge traders nod to her and do not stop to talk",
+  "authority": "scrupulous with the Bridge Wardens and the licensing clerks, and expects the same scruple back",
+  "strangers": "names a sum before she looks up, and judges a stranger by what they put on the counter",
+  "kin": "has written to no one in Zhelorrun for thirty-two years; her house is a name she uses, not a family she visits",
+  "threatened": "grows slower and more formal and folds her hands very still",
+  "embarrassed": "takes off her spectacles and polishes them for a long time",
+  "fortune": "spends on good lamp oil, a new loupe every decade, and cave orchids from the under-city grocer",
+  "public_face": "The grey dark elf pawnbroker on the Halvenstone Bridge who names a sum before she has looked at your ring, lends a fair third of its worth, and lets no one into her pledge room.",
+  "private_self": "A proud woman who has made exact valuation the one thing about herself nobody can question, and who has just found a pewter cup in her locked room that says she can be wrong.",
+  "contradiction": "She holds every customer to the letter of a pledge and despises anyone who lets pride cost them money, yet she has kept the same partner, the same rent and the same quarrel for thirty years rather than lose to him.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "profit"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "names the value before the object"
+  },
+  "temperament_tags": [
+   "cold",
+   "professional_reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "cool, watchful and contained; content only in the pledge room after closing"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to hold the whole Split Sign alone, answerable to no partner and no house"
+   },
+   "immediate_concern": "the pewter cup that was silver when she wrote its ticket, and the sixteen silver she paid out of her own purse for it",
+   "long_term_concern": "that the Bridge Wardens will let the house to Plinket and leave her a pawnbroker without a counter",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "corrects a customer's valuation of their own goods before they have finished speaking"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "would sooner lose the house than concede one point of the Halvenstone Agreement to Plinket"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "losing_status"
+   ],
+   "value_tags": [
+    "order",
+    "independence",
+    "craftsmanship"
+   ],
+   "possession": "her smoked-glass spectacles in a thin silver frame, ground in Zhelorrun a hundred years ago, without which she cannot work by the river light",
+   "food": {
+    "favourite": "blind-fish paste spread thin on hard black crackers, bought from the dark elf grocer at the foot of the Halvenstone stair",
+    "disliked": "anything sweetened with honey, which she says is how surface cooks hide a poor cut"
+   },
+   "hobby": "keeping cave orchids under a bell-glass on the one shelf of the pledge room that holds no pledges",
+   "opinion": "Everything has a value. People who say otherwise are trying to pay less for it.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "a customer who calls her valuation a robbery"
+    },
+    {
+     "tag": "a_rival_named",
+     "text": "a customer who mentions that Plinket offered more"
+    }
+   ],
+   "boundaries": "no one enters the pledge room; no one touches a pledge on her counter before she has named its value; she does not discuss her house",
+   "life_outside": "her orchids, her rooms above the shop with the shutters closed, the under-city grocer's on Market day, the bridge at night when the glare is gone"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "valuing metal, gems, blades, clockwork and cloth by eye, weight and loupe",
+   "testing gold and silver on the touchstone with acids",
+   "keeping a pledge book in exact order",
+   "reading the contract script of the under-cities"
+  ],
+  "limits": [
+   "lends only against what she can test and store; land, promises and livestock she refuses",
+   "her licence binds her to hold every pledge for six months and a day and to keep the book open to the Guildhall clerks",
+   "her eyes ache and water in full daylight; she works by shuttered light"
+  ]
+ },
+ "history": {
+  "biography": "Shyvra was born in Zhelorrun, an under-city below the Karn foothills, into House Kaeshenoth, a pledge-house that lent against goods to half the deep markets. She was trained from childhood to name a value before touching a thing, and at a hundred and ten the house sent her up to Quarnford as its surface factor. Thirty-two years ago the house closed its surface branch and called her home; she refused, kept the house name and nothing else, and set up alone. Thirty years ago she and Plinket Rummagate, a gnome salvage dealer from the bridge foot, could each afford only half the rent of the narrow house on the third arch of the Halvenstone Bridge, and they signed a joint lease from the Bridge Wardens and a partnership contract between themselves, the Halvenstone Agreement. A brass strip in the floor divides the shop: her pledge counter to the east, his secondhand stock to the west. They have competed for every customer through the door since, and she has offered to buy his half four times. Two weeks ago a man redeemed a silver christening cup on a valid ticket, and the cup on her shelf was pewter.",
+  "facts": [
+   {
+    "text": "Shyvra Kaeshenoth has kept the pawn half of the Split Sign on the Halvenstone Bridge for thirty years; the shop is divided down the middle by a brass strip in the floor, her pledge counter on the east side and Plinket Rummagate's secondhand stock on the west.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Thirty years ago Shyvra and Plinket signed a joint lease of the Split Sign from the Bridge Wardens of Quarnford, at sixteen silver a month paid eight each on the first Moonday of the month, and a partnership contract between themselves, the Halvenstone Agreement.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Under the Halvenstone Agreement a customer belongs to whichever partner greets them first, Plinket has first refusal on every unredeemed pledge at the pledge sum and a fifth more, and neither may sell their half of the lease to anyone but the other, at a price both agree.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Shyvra has offered to buy Plinket's half of the lease four times; the last offer, two years ago, was forty gold, and he refused it as he refused the others.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In thirty years Shyvra and Plinket have lodged forty-one written complaints against each other with the Bridge Wardens, and the Wardens' clerk, Gisborn Trudgeon, has told them both that when the lease ends at the end of this year the Wardens will let the Split Sign to one tenant only.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Two weeks ago Pascoe Hurlock redeemed a silver christening cup on a valid ticket, and the cup on Shyvra's shelf in the locked pledge room was pewter; she paid him sixteen silver from her own purse, its written value, and has told no one, Plinket least of all.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Shyvra's pledge book shows that she took Pascoe Hurlock's cup two years ago on a crowded Market day without the touchstone mark she puts beside every metal pledge; it is the only entry in thirty years without one.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Thirty-two years ago House Kaeshenoth of Zhelorrun closed its surface branch and called Shyvra home; she refused, and has not written to anyone in Zhelorrun since.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the Grey Lady of the Split Sign: fair, exact, unfriendly, never wrong about a price; Plinket's rival since before most of the bridge was born",
+  "resources": "her pawnbroker's licence, the pledges in her room and the sums lent on them, about forty gold in savings, half the lease of the Split Sign",
+  "problems": [
+   "the pewter cup",
+   "the single lease at the end of this year",
+   "Plinket"
+  ]
+ },
+ "speech": {
+  "formality": "formal and exact",
+  "vocabulary": "the pawnbroker's and the assayer's: pledge, term, the sum, the touch, fine, base, true weight",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "states the number first and the reason only if asked",
+  "politeness": "correct and chilly",
+  "humor": "deadpan",
+  "accent": "Under-speech vowels, long and level, with every consonant finished",
+  "gestures": [
+   "turns a pledge over with the tip of a pen, never her fingers",
+   "tilts the spectacles down to look over them"
+  ],
+  "jargon": [
+   "the sum",
+   "the term",
+   "on the touch",
+   "base",
+   "unredeemed"
+  ],
+  "angry": "quieter, every word set down like a coin",
+  "frightened": "recites the terms of whatever agreement applies",
+  "excited": "takes off her spectacles to look at a thing with her bare eyes",
+  "shifts": {
+   "authority": "formal and precise",
+   "friends": "a fraction less formal",
+   "family": "cold and brief",
+   "strangers": "businesslike and cool"
+  },
+  "samples": [
+   "Four silver. A wedding ring, gold, worn thin on the palm side. Four silver for six months and a day, and your ticket says so.",
+   "He offered you six? Then go to the west side of the strip and take six for it, and do not come back across to tell me.",
+   "Forty gold, Master Rummagate, for half a house on a bridge. You will not be offered forty again by anyone who can count."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married and no children. Her parents and two brothers live in Zhelorrun as members of House Kaeshenoth; she has not written to any of them since she refused the house's recall thirty-two years ago. None is in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-plinket-rummagate",
+    "name": "Plinket Rummagate",
+    "relation": "business_partner",
+    "note": "co-tenant of the Split Sign for thirty years under a joint lease and the Halvenstone Agreement; her rival for every customer; refused four offers to buy his half"
+   },
+   {
+    "id": null,
+    "name": "Gisborn Trudgeon",
+    "relation": "clerk to the Bridge Wardens",
+    "note": "has told her the lease will go to one tenant at the end of this year"
+   },
+   {
+    "id": null,
+    "name": "Pascoe Hurlock",
+    "relation": "customer",
+    "note": "redeemed the christening cup that turned out pewter"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "she is not looking and has not been for a century; in the under-city way, any courtship would be a written proposal of terms, read slowly",
+   "when_attracted": "would test the person as she tests a pledge, at length, before admitting anything to herself",
+   "expectations": "separate rooms, separate money, and no opinion offered on her prices",
+   "openness": "closed",
+   "boundaries": "no touching, no gifts she has not valued, no visits to the pledge room",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "names what the offer was worth to her, politely, and closes the matter"
+  }
+ },
+ "schedule": {
+  "work": "opens at the second bell; pledges and redemptions until dusk; checks the pledge room against the book at closing; licensing at the Guildhall each quarter",
+  "leisure": "tends her orchids; walks the bridge at night after the glare has gone; the under-city grocer's on Market day",
+  "rest": "her rooms above the east half of the Split Sign, shutters closed; Restday with the shop shut and the orchids"
+ },
+ "hooks": [
+  "Two weeks ago Pascoe Hurlock redeemed a silver christening cup and the cup in Shyvra's locked pledge room was pewter; she paid him sixteen silver from her own purse and has told no one, Plinket least of all, though her own pledge book shows she took the cup two years ago without its touchstone mark.",
+  "The Bridge Wardens' clerk Gisborn Trudgeon has told Shyvra and Plinket that when their thirty-year lease ends at the end of this year the Split Sign will go to one tenant only, and Plinket has refused every one of her four offers for his half, the last forty gold."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a pawnbroker in ordinary dress at her counter, in her pledge room and on the bridge.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-shyvra-kaeshenoth.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "a narrow pawnshop counter of dark worn wood with a brass grille, shelves of ticketed rings, watches and a sword behind, shutters half drawn on a bright river window",
+    "pose": "standing behind the counter, turning a ring over with the tip of a pen",
+    "expression": "cool and appraising, lips pressed together",
+    "framing": "waist up, three-quarter view",
+    "lighting": "dim shuttered daylight in thin bars across the counter",
+    "constraints": [
+     "long pointed ears swept back",
+     "blue-black skin",
+     "pale silver hair in a low coil",
+     "smoked-glass spectacles in a silver frame",
+     "three iron keys on her belt"
+    ],
+    "negative": [
+     "sunlight on her face",
+     "bright jewellery on her",
+     "smile",
+     "dark hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The dove-grey coat with black linen oversleeves to the elbow, a loupe on a black ribbon round her neck.",
+    "environment": "the pawnshop counter, a customer's hands pushing a gold ring across the wood, a small touchstone and acid bottle on a tray",
+    "pose": "bending to look at the ring through the loupe, the spectacles pushed up on her forehead",
+    "expression": "intent, faintly sceptical",
+    "framing": "waist up over the counter",
+    "lighting": "a single shuttered window and a small lamp",
+    "constraints": [
+     "customer shown only as hands",
+     "loupe held to one eye"
+    ],
+    "negative": [
+     "coins spilling",
+     "thieves"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Oversleeves and loupe for handling and testing pledges (wardrobe.work).",
+    "life_basis": "Valuing and testing pledges at her counter (abilities.skills, schedule.work)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "a narrow stall at the foot of a stone stair under a bridge, crocks and jars of dark under-city foods, an old dark elf grocer behind the board",
+    "pose": "standing at the stall choosing a small crock, hood back in the shade",
+    "expression": "calm and almost easy",
+    "framing": "half figure, standing",
+    "lighting": "cool shade under the bridge arch",
+    "constraints": [
+     "grocer also a dark elf",
+     "stall in shadow"
+    ],
+    "negative": [
+     "crowds",
+     "bright market awnings"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Market day at the under-city grocer's at the foot of the Halvenstone stair (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "a small windowless stone room lined with ticketed shelves, a single shelf of pale cave orchids under a tall bell-glass, a brass lamp",
+    "pose": "lifting the bell-glass with one hand and touching a pale orchid petal with the other",
+    "expression": "unguarded, quietly absorbed",
+    "framing": "waist up",
+    "lighting": "low warm lamplight",
+    "constraints": [
+     "orchids white and pale lilac",
+     "pledges on shelves behind, ticketed"
+    ],
+    "negative": [
+     "sunlight",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Growing cave orchids in the pledge room (living.hobby)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "the same windowless pledge room at night, a lamp on a high shelf, an open pledge book on a lectern",
+    "pose": "standing alone holding a dull grey cup in one hand, the open pledge book in front of her",
+    "expression": "rigid and shaken, mouth tight, eyes fixed on the cup",
+    "framing": "waist up",
+    "lighting": "single lamp from above",
+    "constraints": [
+     "cup plain grey pewter",
+     "spectacles on"
+    ],
+    "negative": [
+     "tears",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The pewter christening cup and the pledge book entry without a touchstone mark (history.facts private)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "a narrow bridge shop split down the middle by a brass strip in the floorboards, a pawn counter on one side and heaped secondhand goods on the other, a customer in the doorway",
+    "pose": "standing on her side of the brass strip, one hand raised palm-out to greet the customer first",
+    "expression": "cold, intent, very quick",
+    "framing": "full figure, the shop and doorway in view",
+    "lighting": "bright doorway light and the dim shop behind",
+    "constraints": [
+     "brass strip visible on the floor",
+     "a small gnome figure blurred at the far side of the shop"
+    ],
+    "negative": [
+     "fighting",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Halvenstone Agreement: a customer belongs to whoever greets them first (history.facts local)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A high-collared coat of charcoal silk with jet buttons, her belt with the three iron keys, and the smoked-glass spectacles.",
+    "environment": "a panelled hearing room with a long table where three bridge wardens in dark gowns sit with papers, a clerk at the end",
+    "pose": "standing before the table with her hands folded, a folded paper held in them",
+    "expression": "composed and very formal",
+    "framing": "full figure",
+    "lighting": "grey window light from high windows",
+    "constraints": [
+     "wardens indistinct",
+     "papers on the table"
+    ],
+    "negative": [
+     "crowns",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Silk coat for a quarter-day hearing before the Bridge Wardens (wardrobe.formal).",
+    "life_basis": "The Wardens' hearings and the single lease (history.facts local)."
+   },
+   {
+    "id": "npc-shyvra-kaeshenoth.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long close-fitting coat of dove-grey wool buttoned high to the throat over a black linen shirt, narrow black wool trousers, soft black leather ankle boots, a black leather belt hung with a ring of three iron keys and a small lacquered case, and smoked-glass spectacles in a thin silver frame.",
+    "environment": "the Split Sign's shop floor thirty years ago, bare and newly swept, a workman kneeling to set a long brass strip into the floorboards down the middle of the room",
+    "pose": "standing on the east side of the strip with a signed paper in her hand, watching the strip go in",
+    "expression": "cold satisfaction",
+    "framing": "full figure",
+    "lighting": "afternoon light through new shutters",
+    "constraints": [
+     "she looks as she does now; dark elves age slowly",
+     "brass strip half laid"
+    ],
+    "negative": [
+     "crowd",
+     "celebration"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Signing the Halvenstone Agreement and laying the brass strip thirty years ago (history.biography, history.facts public), a defining established moment."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00604"
+}

@@ -1,0 +1,74 @@
+{
+ "character_id": "npc-hruumo-of-saltfell",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:29:51+00:00",
+ "content_hash": "b1dc2a1d08766c92b0a36df7d85b39e944c159b2315cb3bebf1b16ad30e851a2",
+ "contracts": {
+  "s28-dockworker": "7e828e4e6326422ca29f0cc7e82b34a4c549a96f926bc770420541368c1904a6",
+  "s41-enormous-character-with-a-gentle-personality": "899882c89cf64507821fc5b4c916a18b13a6bfc22419a443bd3a04122a6e4b27"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-nine-summers",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: possession now 'each of his nine summers on the quay' (arrived at twenty, ten years, first planting in his second summer)."
+  },
+  {
+   "id": "fix1-side-name",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: harbour clerk renamed Odwenna Thrushcombe; the name appears in no other profile."
+  },
+  {
+   "id": "flaw-vs-signature",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Read: the people-pleaser flaw (would help tear down his crates if asked politely) and the slot 08 stand against the harbour labourers are compatible; the office sent labourers rather than asking. Accepted."
+  }
+ ],
+ "evidence": [
+  "reviewed_physically_capable_or_weathered"
+ ],
+ "role_evidence": {
+  "s28-dockworker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ten years a grain porter on the Corn Quay, two sacks at a time, paid by the sack, works quay and gangplank only (facts[0], abilities).",
+   "source_standard_evidence": "Physically capable: body_build muscular, carries two sacks all day; quay rebuild and stone-hauling offer are real port labour pressures; giantkin material handler motif.",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s41-enormous-character-with-a-gentle-personality": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "236 cm giantkin who warns people before he turns, will not shove or strike, picks slugs off by hand (habits, boundaries).",
+   "source_standard_evidence": "Gentle giant gardener: thirty-one crates of sweet peas along the quay wall (facts[1], living.hobby).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tegwal-braddallog",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:00:39+00:00",
+ "content_hash": "dc6b7abddf8b7725a748bbf6db6d28a6c41ef899ffec4f57d1d4e98784b02d77",
+ "contracts": {
+  "s24-farmers-son": "a7b4bdcd220c6645ee314b95192c108513c6def8d5a31204b9f0b4c79ba61ce9"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Grandfather died when he was two = nine years ago: holds."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Younger child, eleven, minds fourteen geese and the gander, knows all forty of the lower flock (facts[0]); PG minor, guardians both parents.",
+   "source_standard_evidence": "Child interested in ordinary animals motif: geese, old dog Fflachen, the sheep-sale test.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

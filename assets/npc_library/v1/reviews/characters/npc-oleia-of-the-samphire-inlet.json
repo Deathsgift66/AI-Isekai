@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-oleia-of-the-samphire-inlet",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:25:17+00:00",
+ "content_hash": "31c09a4dfed743d86de33d3e759eb5d1b8396cfcf0c1317ee54c8c9359cb0d92",
+ "contracts": {
+  "s19-boat-builder": "c66c4de46bc492944192507c2ce346feaa36e40d50714f2ad560abca3849cbb1"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: v05 framing now 'half figure, the two hulls at her sides', containing the hands on the hulls, belt and plait."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-boat-builder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Builder of small clinker fishing boats at the north slip of Gullstrand for sixty years, working hulls from below at high tide; never a trawler (facts[0]).",
+   "source_standard_evidence": "Motif 5 'merfolk coastal trade artisan': small vessels only, credible harbour, materials (steamed oak, rivet and rove) and clients (Colefax's dues, withdrawn orders).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

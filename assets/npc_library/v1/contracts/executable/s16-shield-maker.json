@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s16-shield-maker",
+   "source_digest": "1086f25bb4f4f1bf489c9c9777d8272702b7fc35a76a108cad685c3ef68420b5",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:50:57+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": 5
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "gendered_motif_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Shield Maker: 6 people, source line 28; specific standard binds the occupation as described; draft carries qty, 6 motifs and source digest.",
+    "demographics_and_maturity": "Apparent-age column '25\u201365' compiled as hard bracket apparent_age between 25/65 for every holder (NPC-18/19); matches the column. Adult floor apparent_age gte 20 kept. Quotas (hard minimums, NPC-18): heavy_forge_men >= 5 (max 5) [gender male/man]; heavy_forge_rugged >= 5 token reviewed_sturdy_or_muscular adult_only; gendered_motif_women >= 1 [gender female/woman].",
+    "canonical_species_and_world_features": "Species guidance 'human; dwarf; orc; high_elf; beastkin': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "6 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 6 <= qty 6).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Shield Maker', unit people, no pair relationship types. Source: \"Differentiate materials, size and intended use.\" Needs real trade expertise, forge/workshop access, commissions and clientele; craft skill is not adventurer rank.",
+    "naming_visuals_and_safety": "Section 16: trade-appropriate clothing, attractive female artisans must be competent varied adults; materials, curses and magical forges must be world-supported; no narrator-created items.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [
+    {
+     "id": "rf-strengthen-gendered_motif_women",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 1 [gender female/woman] (gendered motif 'female custom shield maker' at its motif minimum; with heavy_forge_men capped at 5 of 6 the motif must still be held by a woman)."
+    },
+    {
+     "id": "rf-heavy-forge",
+     "severity": "note",
+     "text": "Heavy-forge category target (trope_standards/16: 'approximately 75% rugged or muscular', 'proposed 70\u201380% male', heavy forge only) verified for 6: heavy_forge_men min ceil(70%)=5, max floor(80%)=5 held at >= min (NPC-26), heavy_forge_rugged ceil(75%)=5 (reviewed_sturdy_or_muscular, adult_only). The r3 rounding block is resolved."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1a105db9c95f1e40c25c43e4fb3fbe5d0c2d75c04b003cff35a6edf079a8729e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

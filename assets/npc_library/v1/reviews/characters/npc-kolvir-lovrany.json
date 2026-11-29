@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kolvir-lovrany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:09:40+00:00",
+ "content_hash": "45ae9f553d0885454064d7698c276cf385e6dde811b587f72e928e90595b4b2c",
+ "contracts": {
+  "s13-night-watchman": "9602adba76b681f9a84521ab3a47724abc26dd901212ad6a3dcb5c0147d2e670"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 2 (keeps a young subordinate's lapse from his superior) parallels Hroagan of Broadfell's curfew hook in batch 5; motives and stakes differ (a lazy apprentice and his own promotion vs a needy student facing dismissal), so accepted as a natural overlap. His slot 08 (smothering a small fire) is kept; the duplicate signature beat is assigned for rewrite on Feyrin of the Larchwold."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-night-watchman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eleven years on the Tallow Ward round dusk to dawn bell with lantern, rattle and staff; tries every latch, stopped four fires, keeps the ward box lost-and-found board; offered day-duty sergeant's post.",
+   "source_standard_evidence": "Adult man, apparent 44 (22-60); sleepy but reliable watchman motif; lantern lighting, shift fatigue (sleeps through the shop's day), knees on the Steps, ordinary senses only.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

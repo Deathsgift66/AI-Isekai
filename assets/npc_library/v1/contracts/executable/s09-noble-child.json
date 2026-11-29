@@ -1,0 +1,72 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s09-noble-child",
+   "source_digest": "be5b79b294020c546fa1469b20811b1928241ba5808739a8061fdccdc94b1cf7",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g2",
+   "reviewed_at": "2026-11-25T15:03:54+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s09-noble-child (8 people, source line 29): \"Exclusively PG, ordinary modest clothing, age-appropriate interests, guardians and schooling. No adult appearance directives or romantic/sexual hooks.\" These occupational duties, limits and exclusions are semantic checks at character review; quantity 8 unchanged.",
+    "demographics_and_maturity": "Minor-only role ('minor only'): draft mandates identity.age 0-17, apparent 0-17, life_stage child/adolescent, rating PG, age_policy=minor; no attractiveness, orientation or romance applies (NPC-11).",
+    "canonical_species_and_world_features": "Favored species human, high_elf, dwarf, half_elf, beastkin, halfling \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "8 motifs, each needing a distinct representative (category rule); draft motif_minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 8).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; employer and household relationships need reciprocal records (gate 3), checked at household review rather than as a pair contract.",
+    "naming_visuals_and_safety": "Category 09: original first and family names, house identity and heraldry, finery matching actual wealth, no franchise names; minors PG, ordinary clothes, no adult-coded hooks. Role-specific exclusion: 'No adult appearance directives or romantic/sexual hooks.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "a91f1a40cb336a8d1c8c9d835e3d518ca1c0b735a67ea875a4cec3697209c3ec",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

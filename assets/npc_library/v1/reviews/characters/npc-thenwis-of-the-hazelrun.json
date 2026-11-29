@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-thenwis-of-the-hazelrun",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:38:49+00:00",
+ "content_hash": "cd88f41cee91ae13b66fdad89b74a3874c43cd6d075d42dbe2bc3233360dd98a",
+ "contracts": {
+  "s24-farmers-daughter": "c165206fb378c206f6eb1993f23745df1e43cf81625c1dc70c1e6cbe0ab725c4"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-daughter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Works the family farm on the Hazelrun; carries the cart to Tewsbury (occupation, schedule.work).",
+   "source_standard_evidence": "Independent adult daughter seeking another career: 66, apparent 22, of age by her band's count; Starkweather's written apprenticeship, the hidden chain and the survey trial backed by facts[0]-[3]; agrees with Saemor's and Arwethen's facts.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,557 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ameth-of-the-thornglade",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ameth of the Thornglade",
+  "preferred_name": "Ameth",
+  "titles": [],
+  "pronunciation": "AH-meth of the THORN-glade",
+  "aliases": [
+   "the forest woman"
+  ],
+  "pronoun": "she",
+  "culture": "wood elf band, forest-goods stall in a river-town market",
+  "origin": "the Thornglade, a wood elf band of forty-odd souls in the old forest a day's walk above Tresham",
+  "social_class": "poor; a stallholder with a rented loft and the band's goods to sell",
+  "occupation": "market stallholder selling forest goods",
+  "engine_role": "stallholder",
+  "faction": "the Thornglade band",
+  "languages": [
+   "Common",
+   "Ysmeran wood elven"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the third pitch from the pump under the corn exchange arcade in Tresham market",
+   "availability": "at her stall on Market and Tyrday mornings; in the forest gathering from Moonday to Midweek",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "gender": "female",
+  "age": 95,
+  "life_stage": "young_adult",
+  "species": "wood_elf",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "roles": [
+   "s22-market-stall-owner"
+  ]
+ },
+ "appearance": {
+  "height_cm": 162,
+  "build": "lean, light and narrow, quick and quiet on her feet",
+  "body_build": "lean",
+  "proportions": "long legs, narrow hands with long fingers, a small head on a long neck",
+  "skin": "warm brown with a faint green-bronze sheen at the temples and wrists",
+  "skin_tone": "brown",
+  "hair": {
+   "color": "russet red",
+   "length": "long, to the waist",
+   "texture": "thick and straight",
+   "style": "one long braid down her back with a small carved wooden band token worked into it near the nape"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "large and slightly slanted, watchful, quick to look away"
+  },
+  "face": {
+   "structure": "small and narrow with high, delicate cheekbones",
+   "brows": "fine, russet and level",
+   "nose": "small and straight",
+   "lips": "small mouth, pressed shut when she is nervous",
+   "jaw": "narrow, pointed chin"
+  },
+  "facial_hair": "none",
+  "grooming": "washes in the river at dawn on market days; rebraids her hair every morning around the token",
+  "species_features": "wood elf: long pointed ears, warm brown skin with a green-bronze sheen, a token of the band worked into the braid; looks in her twenties at ninety-five",
+  "marks": [
+   "fingertips stained brown from walnut hulls and mushroom gills"
+  ],
+  "posture": "stands half behind her stall, shoulders slightly turned, hands busy with the goods",
+  "accessories": [
+   "a small brass coin balance",
+   "a carved wooden band token in her braid",
+   "a canvas apron with deep pockets"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A lean, light wood elf woman, 162 cm, who looks about twenty-seven, with long legs, long-fingered narrow hands and a long neck. Warm brown skin with a faint green-bronze sheen at the temples. Thick straight russet red hair in a single waist-length braid, a small carved wooden band token worked in near the nape; long pointed ears. Large, slightly slanted hazel eyes under fine level russet brows; a small narrow face with high delicate cheekbones, a small straight nose, a small tight-shut mouth and a pointed chin. Brown-stained fingertips. She wears a moss-brown belted tunic over green leggings, a hooded deerskin over-jerkin and a pocketed canvas apron.",
+  "apparent_age": 27,
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+  "work": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+  "travel": "The moss-brown tunic kilted up, the deerskin over-jerkin with the hood up, a gathering basket on a tumpline across her brow, a short knife and a digging stick at her belt.",
+  "formal": "A plain blue linen dress bought second-hand in Tresham, worn over her green leggings because she will not give them up, her deerskin boots, and her hair combed out and rebraided around the band token.",
+  "combat": null,
+  "seasonal": "a quilted felt hood and a sheepskin cape in winter, bought at the market and worn with some suspicion",
+  "palette": "moss brown, forest green, deerskin and undyed canvas",
+  "materials": "wool, deerskin, bark fibre, canvas",
+  "quality": "band-made and well kept, with a few cheap town things added",
+  "customs": "the band token stays in her braid always; she covers her ears with the hood in town crowds",
+  "upkeep": "mends everything with bark-fibre thread; oils the deerskin with tallow at the turn of each season"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "her kin in the Thornglade band, and bringing back what she has learned to them",
+   "learning how coin and bargaining work, as a thing worth knowing in itself",
+   "a fair price: what the goods are worth, no more and no less"
+  ],
+  "fears": [
+   "standing up in front of town folk and being asked something she cannot answer",
+   "going home and finding she no longer fits"
+  ],
+  "goals": {
+   "short": [
+    "pass the apothecary's examination before the Reaping Fair",
+    "sell the band's twelve crocks of honey well"
+   ],
+   "long": [
+    "teach the band enough of coin that the human towns cannot cheat it",
+    "a stall of her own name in the arcade"
+   ]
+  },
+  "motivation": "She wanted to know how the world beyond the forest decides what things are worth, and she has turned out to be good at it.",
+  "principles": [
+   "sell nothing she has not picked or checked herself",
+   "never cheat a buyer who cannot tell",
+   "never haggle the band's honey below its worth"
+  ],
+  "strengths": [
+   "knows every forest mushroom, bark and herb at sight",
+   "a better bargainer than any of the old stallholders expected",
+   "remembers every price paid in the market for a season"
+  ],
+  "weaknesses": [
+   "shy past the point of speech with strangers",
+   "cannot stand up for herself with other stallholders",
+   "grudges every copper she spends"
+  ],
+  "habits": [
+   "asks the buyer's name before naming a price",
+   "weighs coins on her little brass balance, even good ones",
+   "keeps her accounts in her own forest sign-marks"
+  ],
+  "humor": "gentle and private; laughs at the town's oddities under her breath",
+  "temperament": "shy, careful and curious; quiet with people, sharp with numbers, slow to trust",
+  "social": "a few friendly stallholders under the arcade, the baker who sells her rye, almost no one else in town",
+  "authority": "very nervous of the market reeve and anyone with a seal",
+  "strangers": "looks at their hands and the goods, not their faces",
+  "kin": "loves her band, especially the elder Ewyth, and is hurt that they think her trading a phase",
+  "threatened": "goes completely still, then slips away into the crowd",
+  "embarrassed": "pulls her hood forward and busies herself with the mushrooms",
+  "fortune": "saves it, almost all, in a pouch she counts at night",
+  "public_face": "The shy wood elf under the corn exchange arcade who sells mushrooms and honey, hardly speaks, and somehow always gets her price.",
+  "private_self": "A curious, ambitious young woman who loves the arithmetic of the market and is afraid her band will never see why.",
+  "contradiction": "She can bargain a miller down to the last copper without raising her eyes, yet she cannot bring herself to ask the cooper next door to move his cart off her pitch.",
+  "engine": {
+   "values": [
+    "family",
+    "knowledge",
+    "profit"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "neutral",
+   "tic": "asks the buyer's name first"
+  },
+  "temperament_tags": [
+   "shy",
+   "gentle"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "wistful",
+    "text": "quiet and watchful in town, easier and wistful in the forest"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to be the best bargainer under the arcade, and to prove it to the band"
+   },
+   "immediate_concern": "the apothecary's examination before the Reaping Fair, and twelve crocks of the band's honey",
+   "long_term_concern": "that the band will never value what she has learned, or that she will stop belonging there",
+   "everyday_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "cannot ask another stallholder to stop crowding her pitch"
+   },
+   "significant_flaw": {
+    "tag": "miserly",
+    "text": "has started to grudge every coin as town folk do, even gifts the band would give freely"
+   },
+   "fear_tags": [
+    "crowds",
+    "rejection"
+   ],
+   "value_tags": [
+    "nature",
+    "family",
+    "fairness"
+   ],
+   "possession": "a small brass coin balance, traded for her first crock of honey, the first thing she ever owned that the band did not make",
+   "food": {
+    "favourite": "the Tresham baker's crusty rye loaf with salted butter, which no forest has",
+    "disliked": "mushrooms cooked by town folk, who boil them grey and drown them"
+   },
+   "hobby": "keeping her accounts in a forest sign-mark notation of her own, which nobody else in Tresham can read",
+   "opinion": "Town folk pay twice for anything with a label on it and never ask where it grew.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "good food thrown into the market gutter at closing"
+    },
+    {
+     "tag": "unwanted_touch",
+     "text": "buyers who handle the mushrooms and put them back"
+    }
+   ],
+   "boundaries": "sells no mushroom she has not picked or checked herself; does not discuss the band's paths in the forest; does not let anyone touch the band token",
+   "life_outside": "a rented loft over a cooper's in Tresham on market days, the band's forest camp the rest of the week, the bakery, her sign-mark accounts at night"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "identifying forest fungi, barks and herbs",
+   "gathering and drying mushrooms and tea",
+   "bargaining",
+   "keeping accounts",
+   "moving silently in woodland"
+  ],
+  "limits": [
+   "does not know the human names for half of what she sells",
+   "reads Common slowly and writes it badly",
+   "no standing in the town; a stallholder by the reeve's leave"
+  ]
+ },
+ "history": {
+  "biography": "Ameth grew up in the Thornglade, forty-odd wood elves who shift camp with the seasons through the old forest above Tresham and use no coin with each other; what one owes another is simply remembered. As a child she watched the band's honey go to human traders for a fraction of its worth and could not understand how the price was decided. Four years ago, at ninety-one, she asked the elder, Ewyth, for leave to learn coin, and went down to Tresham with a basket of dried ceps and a crock of honey. She now keeps the third pitch from the pump under the corn exchange arcade on Market and Tyrday mornings, selling mushrooms, birch-bark and pine-needle tea, forest honey, hazelnuts and beeswax, and goes back to the forest every week to gather. She hardly speaks to buyers and still gets her price; the old stallholders call it luck. At home they call it a phase. This autumn Ewyth has trusted her with the whole of the band's honey.",
+  "facts": [
+   {
+    "text": "Keeps a forest-goods stall at the third pitch from the pump under the corn exchange arcade in Tresham on Market and Tyrday mornings: mushrooms, birch-bark and pine-needle tea, forest honey, hazelnuts and beeswax.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Left the Thornglade band four years ago to learn coin and bargaining, which the band does not use among its own; she goes back to the forest every week to gather.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "After a woman in Tresham fell ill from a mushroom bought at another stall, the market reeve has ruled that every mushroom seller must pass an examination before the town apothecary, Master Amyas Pargate, before the Reaping Fair; she knows every forest fungus at sight but has no human name for about half of them, and mushrooms are half of Ameth's takings.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ewyth, the Thornglade's elder, has given her the band's whole autumn honey, twelve crocks, to sell for iron cooking pots; if she does well, the band will send two more young ones to learn the market.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the shy forest woman under the arcade, whose mushrooms are always good and whose prices never drop",
+  "resources": "her stall pitch, a rented loft, the band's goods to sell, a pouch of savings, her brass balance",
+  "problems": [
+   "an examination in a language she half knows",
+   "the band's whole honey harvest on her shoulders",
+   "a cooper's cart on her pitch"
+  ]
+ },
+ "speech": {
+  "formality": "careful and polite in Common",
+  "vocabulary": "plain market words and forest names translated literally",
+  "sentence_len": "short",
+  "tempo": "slow and soft, with pauses",
+  "directness": "indirect, except about prices",
+  "politeness": "very polite",
+  "humor": "gentle, mostly to herself",
+  "accent": "soft wood elven vowels and careful consonants",
+  "gestures": [
+   "touches the band token in her braid when nervous",
+   "sets coins on the brass balance one at a time"
+  ],
+  "jargon": [
+   "ceps",
+   "wood-ear",
+   "bark tea",
+   "a crock",
+   "the band's honey"
+  ],
+  "angry": "goes silent and names a higher price",
+  "frightened": "pulls up her hood and says nothing",
+  "excited": "talks quickly in Ysmeran and then apologises",
+  "shifts": {
+   "authority": "a whisper and lowered eyes",
+   "friends": "a few more words and a small laugh",
+   "family": "fluent and quick in Ysmeran",
+   "strangers": "names and prices only"
+  },
+  "samples": [
+   "Your name? Thank you. These are three copper the handful. The small ones are better; they have not opened yet.",
+   "No. It is one silver. The bees worked all summer, and so did I.",
+   "In the forest we call it 'old man's ear'. I do not know what you call it. It is good fried, not boiled."
+  ],
+  "style": "soft_spoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her mother and father and a younger brother live with the Thornglade band in the old forest; all are alive. The band's elder, Ewyth, is her mother's aunt. She has never married or been courted.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ewyth of the Thornglade",
+    "relation": "band elder",
+    "note": "her great-aunt; has trusted her with the band's honey"
+   },
+   {
+    "id": null,
+    "name": "Amyas Pargate",
+    "relation": "town apothecary",
+    "note": "will examine the mushroom sellers before the Reaping Fair"
+   },
+   {
+    "id": null,
+    "name": "the cooper next door",
+    "relation": "neighbour",
+    "note": "parks his cart on the edge of her pitch every Market"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "slow and wordless: the best mushrooms kept back for one buyer, then a walk to the river, months before anything is said",
+   "when_attracted": "becomes even quieter and sets aside the best of the basket for that one person",
+   "expectations": "someone patient who does not mind that she will always go back to the forest every week",
+   "openness": "guarded",
+   "boundaries": "nothing that touches the band's paths or secrets; no one who laughs at the band token",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "nods, pulls up her hood, and charges them exactly the same price as before"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  }
+ },
+ "schedule": {
+  "work": "her stall on Market and Tyrday mornings; gathering and drying in the forest from Moonday to Midweek",
+  "leisure": "her sign-mark accounts, the bakery, listening to the other stallholders bargain",
+  "rest": "a rented loft over a cooper's in Tresham on market nights; the band's camp otherwise"
+ },
+ "hooks": [
+  "The market reeve has ruled that every mushroom seller in Tresham must pass an examination before the apothecary, Master Amyas Pargate, before the Reaping Fair; Ameth knows every forest fungus at sight but has no human name for about half of them, and mushrooms are half her takings.",
+  "Ewyth, the Thornglade's elder, has trusted Ameth with the band's whole autumn honey, twelve crocks, to sell for iron cooking pots; if she does well, the band will send two more young ones to learn the market."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: band clothes and market scenes; she is shy and nothing about her is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ameth-of-the-thornglade.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+    "environment": "the corn exchange arcade in Tresham market, stone arches, a trestle stall with flat baskets of mushrooms, crocks of honey and twists of bark tea, a town pump nearby",
+    "pose": "standing half behind the stall with a basket of mushrooms held against her hip, eyes lowered",
+    "expression": "shy, guarded, a small polite smile",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft morning light under the arches",
+    "constraints": [
+     "russet red braid with a wooden band token",
+     "brown-stained fingertips",
+     "brass coin balance on the stall"
+    ],
+    "negative": [
+     "elven crown",
+     "glowing mushrooms",
+     "fantasy armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+    "environment": "her stall at a busy moment, a stout human miller's wife leaning over the honey crocks, coins on the trestle",
+    "pose": "setting copper coins one at a time on the little brass balance, not looking up",
+    "expression": "calm and immovable, the faintest smile",
+    "framing": "waist up, the buyer partly in frame",
+    "lighting": "bright mid-morning light",
+    "constraints": [
+     "brass coin balance",
+     "honey crocks and mushroom baskets"
+    ],
+    "negative": [
+     "gold piles",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her trade at the arcade stall and her habit of weighing coins (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The moss-brown tunic kilted up, the deerskin over-jerkin with the hood up, a gathering basket on a tumpline across her brow, a short knife and a digging stick at her belt.",
+    "environment": "the old forest at dawn, beech and oak, mossy ground, a gathering basket half full of ceps",
+    "pose": "kneeling at the foot of a beech, easing a mushroom out of the moss with the digging stick",
+    "expression": "absorbed and at peace",
+    "framing": "full figure among the trees",
+    "lighting": "misty early light through the canopy",
+    "constraints": [
+     "gathering basket on a tumpline",
+     "hood up"
+    ],
+    "negative": [
+     "glowing mushrooms",
+     "fairy lights"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her weekly gathering trips back to the forest (history.facts local, schedule.work).",
+    "wardrobe_change_reason": "She wears the hooded forest clothes and tumpline basket for gathering (wardrobe.travel)."
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+    "environment": "her rented loft at night, a pallet, mushrooms drying on strings, a candle stub and a bark-paper book",
+    "pose": "sitting cross-legged writing small forest sign-marks in the book, the coin pouch open beside her",
+    "expression": "intent and quietly pleased",
+    "framing": "waist up",
+    "lighting": "single candle",
+    "constraints": [
+     "bark-paper account book in unknown sign-marks",
+     "drying mushrooms on strings"
+    ],
+    "negative": [
+     "luxury",
+     "modern notebook"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of keeping accounts in her own forest sign-marks (living.hobby)."
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+    "environment": "the arcade at closing, a cooper's cart parked across the edge of her pitch, the cooper chatting to someone with his back to her",
+    "pose": "standing by the cart with one hand half raised as if to speak, the other at the band token in her braid",
+    "expression": "anxious and unable to speak, mouth pressed shut",
+    "framing": "waist up",
+    "lighting": "late morning light",
+    "constraints": [
+     "the cooper's cart on her pitch",
+     "same tunic and braid as the primary"
+    ],
+    "negative": [
+     "anger",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long moss-brown wool tunic belted with braided bark-fibre over close green leggings, a hooded sleeveless deerskin over-jerkin, soft deerskin boots laced to the knee, and a canvas apron with deep pockets for coin, string and a small brass balance.",
+    "environment": "a narrow bakery in Tresham, loaves on wooden racks, a floury baker at the counter",
+    "pose": "taking a crusty rye loaf in both hands and breathing in its smell",
+    "expression": "open delight she does not show at her stall",
+    "framing": "waist up at the counter",
+    "lighting": "warm oven glow",
+    "constraints": [
+     "rye loaf",
+     "ordinary baker, no named companions"
+    ],
+    "negative": [
+     "feast",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her favourite food from the Tresham baker (living.food, personality.social)."
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A plain blue linen dress bought second-hand in Tresham, worn over her green leggings because she will not give them up, her deerskin boots, and her hair combed out and rebraided around the band token.",
+    "environment": "the apothecary's shop in Tresham, shelves of jars, a heavy counter with mushrooms laid out in a row and a ledger",
+    "pose": "standing before the counter with her hands clasped tight, naming a mushroom held up by an unseen hand",
+    "expression": "pale and determined, chin trembling slightly",
+    "framing": "full figure, three-quarter view",
+    "lighting": "cool daylight through a small window",
+    "constraints": [
+     "mushrooms laid out in a row",
+     "band token in the rebraided hair"
+    ],
+    "negative": [
+     "magic potions",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears the one town dress she owns to stand before the apothecary for the examination (wardrobe.formal)."
+   },
+   {
+    "id": "npc-ameth-of-the-thornglade.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The moss-brown tunic kilted up, the deerskin over-jerkin with the hood up, a gathering basket on a tumpline across her brow, a short knife and a digging stick at her belt.",
+    "environment": "a forest track at dusk, a carrying frame on her back stacked with new iron cooking pots bought with the band's honey",
+    "pose": "walking home up the track bent under the frame, one hand on a pot to stop it clanking",
+    "expression": "tired, proud and anxious",
+    "framing": "full figure on the track",
+    "lighting": "warm low dusk light through the trees",
+    "constraints": [
+     "a stack of iron cooking pots on the frame",
+     "hood up"
+    ],
+    "negative": [
+     "horse",
+     "cart"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The band's trust in her with its whole autumn honey (history.facts local, living.immediate_concern).",
+    "wardrobe_change_reason": "She wears her forest clothes for the walk back to the band (wardrobe.travel)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00313"
+}

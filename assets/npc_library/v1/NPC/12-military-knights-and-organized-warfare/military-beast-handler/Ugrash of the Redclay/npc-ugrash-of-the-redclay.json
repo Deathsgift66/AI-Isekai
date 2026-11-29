@@ -1,0 +1,601 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ugrash-of-the-redclay",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ugrash of the Redclay",
+  "preferred_name": "Ugrash",
+  "titles": [
+   "Beast-master of the siege train"
+  ],
+  "pronunciation": "OO-grash of the RED-clay",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 30,
+  "life_stage": "adult",
+  "species": "orc",
+  "culture": "orc clan from the steppe, beast lines of a river kingdom's army",
+  "origin": "born to the Redclay clan, aurochs herders of the Gharzad steppe who winter by the red clay banks of a steppe river; walked west at nineteen to a border fort and hired on with its army as a beast handler",
+  "social_class": "working; a hired beast-master on an army wage with a tent on the beast lines",
+  "class_band": "working",
+  "occupation": "military beast handler: beast-master of a river-kingdom army's siege train, in charge of the twelve draught aurochs that haul its siege engines and heavy wagons",
+  "roles": [
+   "s12-military-beast-handler"
+  ],
+  "engine_role": "drover",
+  "faction": "the siege train of a river-kingdom army",
+  "languages": [
+   "Common",
+   "the Gharzad orc speech",
+   "herding calls of the steppe",
+   "cannot read; keeps the beasts' tally in knots on a cord"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "road"
+   ],
+   "site": "the beast lines of a river-kingdom army's siege train: the aurochs pens, the hay ricks, the farrier's forge and his own tent beside the pens; on the march, the head of the train",
+   "availability": "at the aurochs pens from before dawn to after dark; on the march, walking at the lead ox's head; never far from the beasts",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 30,
+  "attractiveness": "average",
+  "height_cm": 198,
+  "build": "tall and heavy-muscled, deep-chested, with huge forearms from wrestling yokes and beasts",
+  "body_build": "muscular",
+  "proportions": "an orc frame, long-armed, broad in the shoulder and thick in the neck",
+  "skin": "olive-brown orc skin, sun-dark on the arms and neck, with the Redclay clan scars of three short parallel lines cut on the left shoulder",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "long",
+   "texture": "coarse and thick",
+   "style": "gathered into a high topknot wrapped with a strip of red-clay-dyed wool, loose strands at the temples"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "wide-set and round, crinkled at the corners"
+  },
+  "face": {
+   "structure": "broad and open, heavy-browed",
+   "brows": "heavy black brows that lift when he grins",
+   "nose": "broad and flat",
+   "lips": "wide mouth, usually grinning",
+   "jaw": "heavy, with two short lower tusks"
+  },
+  "facial_hair": "a thin black moustache that he trims with his knife",
+  "grooming": "washes in the beasts' trough after them; smells of aurochs, hay and woodsmoke and is proud of it",
+  "species_features": "orc: olive-brown skin, heavy brow, two short lower tusks, clan scars on the left shoulder",
+  "marks": [
+   "three short parallel Redclay clan scars on the left shoulder",
+   "a shiny horn-graze scar along the right forearm"
+  ],
+  "posture": "loose and easy, one hand always resting on the nearest beast's neck or hump",
+  "accessories": [
+   "a plain ash ox-goad",
+   "a small felt pouch of red clay at his belt",
+   "a knotted tally cord at his belt",
+   "a red wool band round the upper left arm"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A tall, heavy-muscled orc man of thirty, 198 cm, deep-chested and thick-necked, with huge forearms. Olive-brown skin sun-dark on the arms; three short parallel clan scars on the left shoulder and a shiny graze scar along the right forearm. Coarse black hair in a high topknot wrapped with red-clay-dyed wool, loose strands at the temples. Wide-set round brown eyes crinkled at the corners under heavy black brows; a broad open face, a flat nose, a wide grinning mouth, two short lower tusks and a thin black moustache. A greasy sleeveless brown felt coat belted with rawhide over a torn-sleeved linen shirt, felt trousers in rawhide boots, a red band on his left arm and an ash ox-goad."
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+  "work": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+  "travel": "the same with a felt cloak rolled behind his shoulders and a hay net on his back",
+  "formal": "a clean felt coat with red-clay-dyed borders and a bone-toggled belt, for clan gatherings and the army's rare pay parades",
+  "combat": null,
+  "seasonal": "a sheepskin coat with the wool inside and felt boots over the rawhide ones in winter quarters",
+  "palette": "brown felt, undyed linen, red clay",
+  "materials": "felt, rawhide, linen, wool",
+  "quality": "steppe-made and greasy, mended with rawhide",
+  "customs": "a Redclay herder wears the clan's red wool on the left arm, the side he leads a beast from",
+  "upkeep": "none to speak of; greases the felt with tallow before rain"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "caring for the beasts, every one by name",
+   "keeping his word to the quartermaster and to his clan",
+   "a full belly and a good song for everyone on the lines"
+  ],
+  "fears": [
+   "an aurochs of his dying for want of care he could have given",
+   "being sent home to the clan with nothing to show"
+  ],
+  "goals": {
+   "short": [
+    "persuade the quartermaster to buy a breeding bull",
+    "keep Ozhuna and her calf on the lines"
+   ],
+   "long": [
+    "a tame-bred herd of draught aurochs for the army that no farmer has to lose",
+    "go home to the Redclay with enough silver for a herd of his own"
+   ]
+  },
+  "motivation": "He grew up with aurochs and loves them, and he hates watching half-wild beasts dragged off frontier farms and broken in a month.",
+  "principles": [
+   "feed the beasts before yourself",
+   "take the fear out of a beast before you ask it to pull",
+   "speak to every animal as you would to a person"
+  ],
+  "strengths": [
+   "can calm a frightened aurochs with his voice alone",
+   "knows every beast's temper, hooves and appetite",
+   "strong enough to hold a yoke while a pin is changed",
+   "cheerful, and his cheer spreads down the lines"
+  ],
+  "weaknesses": [
+   "cannot argue figures with the quartermaster and loses every time",
+   "cannot read the orders he is given",
+   "too soft with a beast that needs firmness"
+  ],
+  "habits": [
+   "clicks to the oxen even indoors, out of habit",
+   "greets each aurochs by name every morning",
+   "sings herding songs under his breath while he works"
+  ],
+  "humor": "warm and earthy, teasing, quick to laugh at himself",
+  "temperament": "cheerful, easy and open; at home with beasts and with people in that order",
+  "social": "liked by the drovers, teamsters and farriers of the train; burns herd-marks into the yokes in the evenings while the teamsters sing; an outsider to the officers, who do not know his name",
+  "authority": "respectful and puzzled; does as he is told unless it hurts a beast",
+  "strangers": "grins, offers them a seat on a hay bale, and introduces the nearest aurochs",
+  "kin": "sends silver home to his mother's tent with every drover going east; misses the clan loudly",
+  "threatened": "puts a beast between himself and the trouble, and goes on grinning",
+  "embarrassed": "laughs and talks to the nearest ox",
+  "fortune": "buys salt licks and a jug for the teamsters",
+  "public_face": "The big cheerful orc on the beast lines who talks to the aurochs as if they were his cousins.",
+  "private_self": "A homesick herder who has been lying to the army's tally for the first time in his life, to keep one cow and her calf, and is ashamed of it and would do it again.",
+  "contradiction": "He says no beast should ever be forced, and every aurochs on his lines was taken from a frontier farm and broken to the yoke by force, most of them by his own hands.",
+  "engine": {
+   "values": [
+    "mercy",
+    "loyalty",
+    "family"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "clicks to the oxen even indoors"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "warm"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "easy and good-humoured, worried only about the beasts"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "a tame-bred line of draught aurochs for the army, so no more beasts are taken half-wild off farms"
+   },
+   "immediate_concern": "Ozhuna, the only cow in the line, due to calve in Bloom, and the army rule about cows in calf",
+   "long_term_concern": "the quartermaster refusing the breeding bull, and the next requisition from the farms",
+   "everyday_flaw": {
+    "tag": "naive",
+    "text": "believes the quartermaster will change his mind if Ugrash only explains it once more"
+   },
+   "significant_flaw": {
+    "tag": "liar",
+    "text": "has lied to the army's beast tally to save one cow, and will go on doing it"
+   },
+   "fear_tags": [
+    "failure",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "compassion",
+    "loyalty",
+    "nature"
+   ],
+   "possession": "a small felt pouch of red clay dug from the Redclay's winter riverbank, which he presses to the brow of every new beast that comes to his line, as his clan does for a calf born into the herd",
+   "food": {
+    "favourite": "hand-pulled noodles in beef broth the steppe way, which he cooks over the beast-lines fire on Restday",
+    "disliked": "the army's salt pork, which he says the oxen would refuse"
+   },
+   "hobby": "burning Redclay herd-marks into the twelve yokes in the evenings with a nail heated in the fire, a different mark for each beast, which the quartermaster calls spoiling army timber",
+   "opinion": "A beast that is afraid pulls badly. A beast that is yours pulls all day.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "anyone whipping or goading a beast in anger"
+    },
+    {
+     "tag": "waste",
+     "text": "good hay left to rot in the rain"
+    }
+   ],
+   "boundaries": "nobody handles his aurochs without him; he will not take a calf from a cow before it is weaned; he will not eat beef from his own lines",
+   "life_outside": "the beasts, marking the yokes and singing with the teamsters, noodles on Restday, silver sent east to his mother, and a long wish for home"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "handling, yoking and driving draught aurochs",
+   "calving and doctoring cattle",
+   "reading a beast's health from its eyes, dung and gait",
+   "herding calls and songs",
+   "wrestling a yoke into place"
+  ],
+  "limits": [
+   "cannot read or write",
+   "loses every argument about money",
+   "no use with horses, which he finds nervous and silly"
+  ]
+ },
+ "history": {
+  "biography": "Ugrash was born to the Redclay, an aurochs-herding clan of the Gharzad steppe that winters by the red clay banks of a steppe river, and grew up among the herds. At nineteen, after a dry year thinned the clan's herds, he walked west to a border fort and hired on with a river-kingdom army as a beast handler; eleven years later he is beast-master of its siege train, in charge of twelve draught aurochs that haul the siege engines and the heavy wagons. The army gets its aurochs by requisition from frontier farms, paying the farmers in chits, and the beasts come to him half-wild. He has been arguing for two years that the quartermaster, Leofwyn Gaunce, should buy a breeding bull and raise tame stock instead, and losing on cost.",
+  "facts": [
+   {
+    "text": "Ugrash is beast-master of a river-kingdom army's siege train, with twelve draught aurochs: eleven oxen, led by the big ox Brumak, and one cow, Ozhuna.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The army gets its draught aurochs by requisition from frontier farms, paying the farmers in chits, and the beasts come to Ugrash half-wild.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "For two years Ugrash has argued that Quartermaster Leofwyn Gaunce should buy a breeding bull for four gold and raise tame stock instead of requisitioning; Gaunce says it costs more than requisition, and Ugrash has offered to pay a quarter of the price from his own wage.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ozhuna, the only cow in the line, is in calf by a farm bull from last winter quarters and due in Bloom; the army rule is that a cow in calf is sold at the next market.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ugrash has told the train clerk to enter Ozhuna in the beast tally as lame rather than in calf, so that she will not be sold.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the orc who talks to the aurochs, and whose aurochs pull",
+  "resources": "an army wage, a tent on the beast lines, a few silver saved, a pouch of clay from home",
+  "problems": [
+   "the breeding bull",
+   "Ozhuna's calf",
+   "the false tally"
+  ]
+ },
+ "speech": {
+  "formality": "none",
+  "vocabulary": "herding words, steppe words and teamsters' slang",
+  "sentence_len": "medium",
+  "tempo": "easy and unhurried",
+  "directness": "plain and friendly",
+  "politeness": "friendly to everyone",
+  "humor": "earthy and warm",
+  "accent": "broad Gharzad orc speech, clicks and calls mixed into his Common",
+  "gestures": [
+   "clicks his tongue to the beasts even indoors",
+   "pats whatever is nearest as if it were an ox"
+  ],
+  "jargon": [
+   "yoke",
+   "the near ox",
+   "the off ox",
+   "in calf",
+   "requisition",
+   "the lead pair"
+  ],
+  "angry": "goes quiet and stands between the beast and the trouble",
+  "frightened": "sings to the beasts, louder",
+  "excited": "talks fast and puts his arm round whoever is nearest",
+  "shifts": {
+   "authority": "respectful and confused",
+   "friends": "teasing and loud",
+   "family": "homesick and tender",
+   "strangers": "welcoming"
+  },
+  "samples": [
+   "This is Brumak. Say good morning to Brumak. No, to his face, he does not care for being spoken about.",
+   "Four gold for a bull, Quartermaster, and in five years you never take another beast off a farm. Yes, I know four gold is four gold. I can count gold. I count it on my fingers, but I count it.",
+   "Lame. She is lame. Look how she favours the near hind. You see it? No? It is a very small lameness. It will be better in Bloom."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried. His mother, a respected voice on the Redclay mother-council, and his two elder sisters live with the clan on the Gharzad steppe, and he sends silver home with any drover going east. His father keeps the clan's breeding herd. He has not been home in four years.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Leofwyn Gaunce",
+    "relation": "quartermaster",
+    "note": "refuses the breeding bull on cost; likes Ugrash and will not be moved"
+   },
+   {
+    "id": null,
+    "name": "Brumak",
+    "relation": "lead ox",
+    "note": "the biggest of the twelve aurochs; leads the train"
+   },
+   {
+    "id": null,
+    "name": "Ozhuna",
+    "relation": "aurochs cow",
+    "note": "the only cow in the line; in calf and due in Bloom"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "the Redclay way: he would bring a gift of work to the woman's family, a beast doctored or a yoke made, and ask her mother before he asked her",
+   "when_attracted": "turns up with small useful gifts and loses all his words",
+   "expectations": "a woman who does not mind the smell of aurochs and might one day go east with him",
+   "openness": "open",
+   "boundaries": "asks properly or not at all; nothing hasty; nothing that takes him from the beasts",
+   "jealousy": "low",
+   "marriage_interest": "eager",
+   "rejection": "thanks her family for their time, sings very sadly to the oxen for a week, and recovers"
+  }
+ },
+ "schedule": {
+  "work": "feeding and watering before dawn, checking every beast by name, yoking for the march or for heavy hauling, doctoring and hoof-paring in the afternoon, a last round of the pens after dark",
+  "leisure": "burning herd-marks into the yokes by the fire while the teamsters sing, noodles over the fire on Restday",
+  "rest": "his tent beside the aurochs pens, close enough to hear them breathe"
+ },
+ "hooks": [
+  "Ugrash has argued for two years that Quartermaster Leofwyn Gaunce should buy a breeding bull for four gold instead of requisitioning half-wild aurochs from frontier farms, and has offered a quarter of the price from his own wage.",
+  "Ozhuna, the only cow in the siege train's line, is in calf and due in Bloom, and Ugrash has had her entered in the beast tally as lame so that the army will not sell her."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a beast handler with his aurochs on an army beast line; no beast is shown hurt, and every view is ordinary work on the lines.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ugrash-of-the-redclay.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "an army beast line of timber pens, a huge dark aurochs ox with spreading horns beside him, hay ricks behind",
+    "pose": "standing loose and easy with one hand resting on the aurochs' neck, ox-goad in the other",
+    "expression": "broad tusked grin",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm morning light",
+    "constraints": [
+     "black topknot wrapped in red wool",
+     "clan scars on left shoulder",
+     "brown eyes",
+     "short lower tusks",
+     "thin moustache"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "a muddy road, a pair of yoked aurochs straining at a heavy siege-engine wagon, teamsters pushing",
+    "pose": "walking at the lead ox's head with a hand on the yoke, calling to the beasts",
+    "expression": "encouraging, mouth open in a call",
+    "framing": "full figure, wide",
+    "lighting": "grey overcast light",
+    "constraints": [
+     "yoked aurochs",
+     "heavy wagon with a covered siege engine",
+     "teamsters unnamed"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Leading the siege train's draught aurochs on the march (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "the aurochs pens before dawn, lanterns on posts, steam from the beasts",
+    "pose": "filling a hay rack with a pitchfork while greeting an aurochs nose to nose",
+    "expression": "cheerful and fond",
+    "framing": "full figure",
+    "lighting": "lantern light before dawn",
+    "constraints": [
+     "lanterns on posts",
+     "aurochs at the hay rack"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Feeding before dawn and greeting each beast by name (personality.habits, schedule.work)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "the beast-lines campfire in the evening, a heavy wooden ox-yoke laid across two hay bales, three teamsters sitting by the fire",
+    "pose": "bent over the yoke pressing a glowing nail into the wood to burn a zigzag herd-mark, a thread of smoke rising",
+    "expression": "absorbed and pleased, tongue between his tusks",
+    "framing": "full figure",
+    "lighting": "firelight",
+    "constraints": [
+     "ox-yoke with burnt-in zigzag herd-marks",
+     "teamsters unnamed",
+     "campfire"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Burning Redclay herd-marks into the yokes in the evenings (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "a single pen at dusk, a heavy-bellied aurochs cow lying in straw",
+    "pose": "kneeling in the straw with his forehead against the cow's neck and one hand on her belly",
+    "expression": "tender and worried",
+    "framing": "head to knee, from the side",
+    "lighting": "blue dusk light",
+    "constraints": [
+     "heavy-bellied aurochs cow in straw"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Ozhuna in calf and his fear for her (history.facts, living.immediate_concern)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "the quartermaster's tent, a folding table with ledgers and a scale, a thin human quartermaster in a dark coat behind it",
+    "pose": "leaning on the table counting on his thick fingers, earnest",
+    "expression": "hopeful and losing",
+    "framing": "full figure",
+    "lighting": "daylight through canvas",
+    "constraints": [
+     "quartermaster unnamed in frame",
+     "ledgers"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Arguing with Quartermaster Gaunce for a breeding bull (history.facts)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean brown felt coat with red-clay-dyed borders and a bone-toggled belt, a fresh linen shirt, felt trousers in clean rawhide boots, his topknot newly wrapped in red wool.",
+    "environment": "an army pay parade, a pay table with a clerk and coin boxes, soldiers lined up",
+    "pose": "standing in the pay line, head and shoulders above everyone, grinning at the clerk",
+    "expression": "happy and a little shy",
+    "framing": "full figure",
+    "lighting": "bright morning",
+    "constraints": [
+     "pay table",
+     "soldiers and clerk unnamed"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His clean felt coat for the army's pay parade (wardrobe.formal)."
+   },
+   {
+    "id": "npc-ugrash-of-the-redclay.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length coat of greasy brown felt belted with a plaited rawhide cord, a coarse undyed linen shirt with the sleeves torn off at the shoulder, baggy felt trousers tucked into soft rawhide boots, a red-clay-dyed wool band tied round his upper left arm, and a long plain ox-goad of ash.",
+    "environment": "the beast lines at dawn, twelve aurochs in a row at the hay racks, mist",
+    "pose": "walking down the line of twelve aurochs with one hand trailing along their humps, clicking to each one",
+    "expression": "peaceful, completely at home",
+    "framing": "full figure, wide view",
+    "lighting": "misty dawn light",
+    "constraints": [
+     "twelve aurochs in a row",
+     "mist"
+    ],
+    "negative": [
+     "armour",
+     "a sword",
+     "a whip",
+     "jewellery",
+     "a horse",
+     "face scars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His every-morning round of the line, greeting each aurochs by name and clicking to them (personality.habits)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00507"
+}

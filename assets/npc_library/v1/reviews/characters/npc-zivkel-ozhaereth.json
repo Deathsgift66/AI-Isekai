@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zivkel-ozhaereth",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-8",
+ "timestamp": "2026-11-26T16:52:13+00:00",
+ "content_hash": "fc896149c2a22a22d3b9771f63440d842476fca0ac239fd392b764ec2ed60fc5",
+ "contracts": {
+  "s18-barber": "2c04ebb865db3a3e0a2e109db4738fbfac58626d413a2d478680d4af5aab6ea3"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b8-8, whole profile read after final fix round, compared with git b64dbd43..20d46416): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 canon label honest; no residue of replaced wording; no new repetition introduced."
+  },
+  {
+   "id": "fix2-availability",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: placement.availability now adds Market for his oldest clients, matching schedule.work, facts[1] and hooks[0]."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-barber": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Appointment barber to Elmaris merchant princes for sixty years in a mirrored room (facts[0]); no automatic gossip access: his silence is the premise.",
+   "source_standard_evidence": "Motif 6 'reserved luxury barber'; apparent 40 within 22-70.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

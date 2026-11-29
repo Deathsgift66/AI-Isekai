@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-neyra-ashqal-al-dunnaya",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:54:32+00:00",
+ "content_hash": "e5613fb7e8e616e7aaa0178942b89c0f1a6449505c8646480206e5e8175bec91",
+ "contracts": {
+  "s09-noble-patron-of-the-arts": "c4185cd765138bb545905ad789aba4c0a5e33bfe0236ec3cc57499fd00b696a0",
+  "s44-couple-from-rival-noble-houses": "d0397c898dc5f06039cc8dc890fd40c1cd4fabc7b954525d8b2a4f83d1b4585e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Her brother Hassim's formal sluice complaint, which her husband must judge, does not appear in her own file (-1 household)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s09-noble-patron-of-the-arts": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Baroness of Merhan and patron of the Makun tile workshop: chapel front rebuilt at her expense (facts[0]), the kiln and journeymen's wages offer from her Marwaq yield (facts[3]).",
+   "source_standard_evidence": "Human woman 43 (bracket 25-70); architectural or craft patron motif with actual commissions, artist, contract and financial limits as the standard asks.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-couple-from-rival-noble-houses": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married to Jaharun Zuleira al-Merhani for seventeen years under the contract that ended the Halqa spring feud (reciprocal spouse links, shared household hh-merhani-manor); the rivalry of al-Merhani and al-Dunnaya continues in the sluice complaint and the chapel tiles.",
+   "source_standard_evidence": "Both adult (apparent 46 and 43, bracket 20-60), married/unavailable, same species; competing provincial houses motif: actual rivalry (sluice, tiles, article four) inside a mutual relationship, with no automatic feud resolution.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zimzebo-dewstill",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zimzebo Dewstill",
+  "preferred_name": "Zimzebo",
+  "titles": [
+   "Master Perfumer of the Calvarne Apothecaries' and Perfumers' Guild"
+  ],
+  "pronunciation": "zim-ZEE-boh DEW-still",
+  "aliases": [
+   "Zim",
+   "Old Alembic (the Silkmercers' Walk apprentices)",
+   "the Nose (his foothill cousins)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 140,
+  "life_stage": "middle_aged",
+  "species": "gnome",
+  "culture": "gnome foothill workshop family, perfumer in a river city's fashionable street",
+  "origin": "the Dewstill burrow-workshop in the Karn foothills, where his family distil lavender and juniper oils; in Calvarne for sixty years",
+  "social_class": "prosperous; half-owner of a shop on the Silkmercers' Walk, supplier of scent to a dozen of Calvarne's fashionable houses",
+  "class_band": "prosperous",
+  "occupation": "perfumer: blends, distils and sells scent in the back half of the shop he shares with the face-paint maker Wenriel Holtander on the Silkmercers' Walk in Calvarne",
+  "roles": [
+   "s18-perfumer",
+   "s44-business-partners-with-a-long-rivalry"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the still-room at the back of the Dewstill and Holtander shop on the Silkmercers' Walk, Calvarne",
+   "availability": "in the still-room from early morning to late evening every day but Restday; at the great houses by appointment on Freyday",
+   "requires": []
+  },
+  "orientation": "unknown to himself; has never given it a thought",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 55,
+  "height_cm": 104,
+  "build": "slight and wiry, round-shouldered from bending over the still",
+  "body_build": "slight",
+  "proportions": "long fingers stained brown at the tips, short legs, a large head",
+  "skin": "light tan, faintly shiny with oils, crowsfeet deep at the eyes",
+  "skin_tone": "tan",
+  "hair": {
+   "color": "brown going grey in streaks",
+   "length": "to the jaw, standing out all round",
+   "texture": "wiry and springy",
+   "style": "uncombed, held back from his face with a band of green ribbon"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "very large and round, set wide, with heavy creased lids"
+  },
+  "face": {
+   "structure": "triangular, wide at the temples and narrow at the chin",
+   "brows": "bushy and brown; the left one thinner where an alembic flare singed it years ago",
+   "nose": "long, sharp and very mobile at the nostrils",
+   "lips": "thin, mobile mouth that purses while he thinks",
+   "jaw": "small pointed chin, clean-shaven"
+  },
+  "facial_hair": "clean-shaven",
+  "species_features": "gnome: a little over a metre tall, outsized eyes, very long fingers and ears that come to a soft point",
+  "marks": [
+   "a puckered shiny burn over the knuckles of his left hand, left by a cracked still"
+  ],
+  "posture": "tilts his head back to look up at taller people, chin first, as if smelling the question",
+  "grooming": "scrubs his hands with unscented soap four times a day and wears no scent of his own",
+  "accessories": [
+   "a walnut case of forty-one stoppered vials on a strap across his chest",
+   "a green ribbon round his hair",
+   "a leather apron"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A slight, wiry gnome man who looks about fifty-five, 104 cm, round-shouldered, with a large head, short legs and long brown-tipped fingers. Wiry springy brown hair streaked with grey, jaw-length and standing out all round, held back with a green ribbon. Very large round amber eyes set wide under bushy brows, the left brow thinner and singed; a triangular face, a long sharp nose, a thin pursed mouth and a small pointed chin. Light tan skin with deep crowsfeet, lightly pointed ears and a puckered burn over his left knuckles. He wears a stained linen still-room coat over a mustard waistcoat, a leather apron, clogs and a walnut case of small vials across his chest.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A mustard-yellow waistcoat, a full-sleeved shirt of bleached linen pushed up to the elbow, brown breeches, darned stockings and wooden-soled clogs.",
+  "work": "A knee-length still-room coat of heavy undyed linen, much stained in amber and brown, buttoned to the throat and worn over a mustard-yellow waistcoat and brown breeches; a leather apron, wooden-soled clogs, and a walnut case of small stoppered vials hung from a strap across his chest.",
+  "travel": "a long brown cloak with deep pockets and the vial case under it, for the foothills at Long Light",
+  "formal": "a bottle-green velvet coat with brass buttons he had made thirty years ago, worn to the great houses on Freyday and to guild dinners",
+  "combat": null,
+  "seasonal": "in winter a knitted brown scarf wound three times and fingerless mittens, so he can still work the stoppers",
+  "palette": "mustard, brown, undyed linen, bottle green",
+  "materials": "linen, wool, leather, one velvet coat",
+  "quality": "good cloth worn shabby",
+  "customs": "wears no scent at all, so that he can smell everyone else's",
+  "upkeep": "boils the still-room coat in plain water once a month; the stains stay"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 0
+  },
+  "values": [
+   "the craft and knowledge of a scent that tells you who a person is before they speak",
+   "his pride as the best nose on the Silkmercers' Walk",
+   "the profit of a bigger still-room, which would let him work two blends at once"
+  ],
+  "fears": [
+   "losing his sense of smell, as his father did at two hundred",
+   "being bought out and having to start again in a cellar"
+  ],
+  "goals": {
+   "short": [
+    "put the assessed price on the guild hall table before Wenriel does, after the assessor values the shop at Thaw Day",
+    "keep the name on his best-selling scent, Orvilla"
+   ],
+   "long": [
+    "knock through the front room and have the largest still-room on the Walk",
+    "leave a book of every scent he has named, with the person each was named for"
+   ]
+  },
+  "motivation": "He has had half a still-room for twenty-two years and wants the whole of one, and he would like to be the one who wins.",
+  "principles": [
+   "a scent should be named for someone, or it is just a smell",
+   "never sell a house a scent it has not earned",
+   "argue every morning and lend her the good funnel in the afternoon"
+  ],
+  "strengths": [
+   "remembers every scent he has ever smelled and where",
+   "distils cleaner oils than anyone in Calvarne",
+   "can make a fashionable house want a scent by naming it after their worst enemy",
+   "never bored"
+  ],
+  "weaknesses": [
+   "does not notice what people feel unless it has a smell",
+   "starts new blends instead of finishing orders",
+   "teases past the point where it is funny"
+  ],
+  "habits": [
+   "leaves Wenriel notes in the shared ledger in rhyming couplets",
+   "sets a tiny dish of whatever he is blending on the counter for customers to guess at",
+   "wears his apron inside out on days when a blend has gone wrong"
+  ],
+  "humor": "teasing and odd; gives Wenriel's powders unflattering names and blends a scent called after her bad temper",
+  "temperament": "odd, cheerful and absorbed; lives in his nose and forgets the rest",
+  "social": "welcome in a dozen fashionable houses on Freyday and has no friends among them; argues with Wenriel every morning; writes to his foothill cousins at Long Light",
+  "authority": "treats guild officers as customers he has not yet sold to",
+  "strangers": "interested in what they smell of and says so",
+  "kin": "sends lavender money home to the Dewstill burrow and visits at Long Light",
+  "threatened": "goes very still and starts naming the threatener's smell aloud, which unsettles them",
+  "embarrassed": "scrubs his hands at the basin and talks to the still",
+  "fortune": "buys rare resins he cannot afford and saves what is left toward the buy-out",
+  "public_face": "The odd little perfumer of the Silkmercers' Walk who names his scents after people and argues with his partner through the wall every morning.",
+  "private_self": "A craftsman who has never noticed he is lonely, because the still-room is never quiet while Wenriel is on the other side of the wall.",
+  "contradiction": "He says daily that the shop is too small for the two of them and that he wants it all, yet he has turned down three empty still-rooms across Calvarne in twenty-two years, each time for reasons he cannot quite name.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "pride",
+    "profit"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "gives scents people's names"
+  },
+  "temperament_tags": [
+   "odd",
+   "cheerful"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "absorbed and cheerful, half his mind in the still"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "a still-room big enough to run two blends at once, and a book of every scent he has named"
+   },
+   "immediate_concern": "the guild assessor values the shop at Thaw Day, and under the partnership articles the first partner to put the assessed price on the guild hall table may buy the other out",
+   "long_term_concern": "his father lost his sense of smell at two hundred, and Zimzebo is a hundred and forty",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "starts a new blend whenever an old one bores him, and finishes orders late"
+   },
+   "significant_flaw": {
+    "tag": "tactless",
+    "text": "names people's smells aloud, kindly meant, and never sees how it lands"
+   },
+   "fear_tags": [
+    "losing_skill",
+    "being_replaced"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "knowledge",
+    "independence"
+   ],
+   "possession": "a walnut case of forty-one stoppered vials, each holding a scent he blended and named after someone he has known, worn across his chest",
+   "food": {
+    "favourite": "black olives cured in salt, eaten with his fingers from a paper cone bought at the end of the Walk",
+    "disliked": "raw radishes, which he says smell like a cellar keeping a secret"
+   },
+   "hobby": "building ships in bottles from the perfumery's rejected glass, rigging them with silk thread and tweezers by lamplight, forty-odd so far on the stair",
+   "opinion": "A face is what you choose to show. A smell is what you cannot help. Wenriel sells the first and I sell the second, and I know which is harder.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "a customer asking for something that smells like someone else's scent"
+    },
+    {
+     "tag": "mess",
+     "text": "anyone moving a vial on the still-room shelf"
+    }
+   ],
+   "boundaries": "nobody touches the vial case; nobody opens the still while it is running; no scent on anyone in the still-room",
+   "life_outside": "ships in bottles on the stair, letters to the foothill burrow, salt olives from the end of the Walk, guild dinners he talks through"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "distilling flower, resin and herb oils",
+   "blending and fixing scents to last a day on the skin",
+   "remembering and naming smells",
+   "selling to fashionable houses by flattering or insulting their rivals"
+  ],
+  "limits": [
+   "blends only ordinary flower, resin and herb oils; works nothing hazardous and sells no poisons",
+   "his still runs one blend at a time",
+   "cannot read faces and is often wrong about what people want",
+   "the partnership articles forbid him to change the front room without Wenriel's mark"
+  ]
+ },
+ "history": {
+  "biography": "Zimzebo was raised among the stills of the Dewstill burrow-workshop up in the Karn foothills, whose people make lavender and juniper oil for the lowland trade. He came down to Calvarne at eighty to sell the family's oils and stayed to blend his own. Twenty-two years ago he could not pay the rent on the Silkmercers' Walk alone and took in a young face-paint maker, Wenriel Holtander, to share the shop: she has the front room and the counter, he has the still-room at the back, and they have argued through the wall every morning since. Under their partnership articles, the first partner to put the assessed price of the shop on the guild hall table may buy the other out. The guild assessor values the shop at Thaw Day, and he and Wenriel both mean to be first. His newest scent, Orvilla, named after a widow who came in smelling of wet violets, is his best seller.",
+  "facts": [
+   {
+    "text": "Has shared the shop on the Silkmercers' Walk with Wenriel Holtander for twenty-two years: her face paint in the front room, his still-room at the back.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Under their partnership articles the first partner to put the assessed price on the guild hall table may buy the other out; the guild assessor Ammerly Merlocke values the shop at Thaw Day, and both partners mean to buy.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His newest scent, Orvilla, named after the widow Orvilla Mabbery, is his best seller; Orvilla Mabbery has asked him to take her name off it before her daughter's wedding at the Flower Fair, because the Walk laughs about it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "He has noticed that Orvilla lasts longer on customers who also buy Wenriel's rice powder, and has asked her what is in the powder; she told him chalk and rice.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the best nose in Calvarne and the oddest; fashionable houses love his scents and cannot hold a conversation with him",
+  "resources": "half of the shop, the still and its glass, a stock of rare resins, the vial case, savings toward the buy-out",
+  "problems": [
+   "a race to buy out his partner",
+   "a best seller whose namesake wants her name back",
+   "a powder he suspects he cannot do without"
+  ]
+ },
+ "speech": {
+  "formality": "low; calls duchesses \"madam\" and Wenriel by every name but her own",
+  "vocabulary": "perfumer's words, flower names and long odd comparisons",
+  "sentence_len": "medium",
+  "tempo": "quick and darting, then a long stop while he smells something",
+  "directness": "direct about smells, vague about everything else",
+  "politeness": "friendly, oblivious, sometimes rude without knowing it",
+  "humor": "teasing, with nicknames for everything Wenriel makes",
+  "accent": "a foothill gnome's quick clipped speech with rolled r's",
+  "gestures": [
+   "holds a vial under his own nose with his eyes closed before he answers anything about it",
+   "waves a stopper in the air like a pen while he talks"
+  ],
+  "jargon": [
+   "top, heart and base",
+   "a scent that sits down",
+   "it has gone flat",
+   "fixed"
+  ],
+  "angry": "talks faster and higher and calls everything by its worst smell",
+  "frightened": "goes quiet and scrubs his hands",
+  "excited": "pushes vials into everyone's hands and cannot finish a sentence",
+  "shifts": {
+   "authority": "cheerful and unimpressed",
+   "friends": "teasing and generous with samples",
+   "family": "fond and long-winded in letters",
+   "strangers": "curious about their smell and frank about it"
+  },
+  "samples": [
+   "This one is Saddler Fellcourt. Leather, rain, a little burned sugar, very sure of itself. No, he does not know. Why would I tell him?",
+   "Good morning, Holtander! Your powder room smells of chalk and spite. I have named a scent after the spite. It is selling beautifully.",
+   "Madam Mabbery, everyone who buys Orvilla is buying a little of you. That is a compliment. I am almost sure it is a compliment."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married and has never wanted to be. His parents are dead; his elder sister runs the Dewstill burrow-workshop in the Karn foothills with her children, and he visits every Long Light. He lives alone in two rooms above the still-room.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-wenriel-holtander",
+    "name": "Wenriel Holtander",
+    "relation": "business_partner",
+    "note": "shares the Silkmercers' Walk shop with him for twenty-two years; they argue every morning and both mean to buy the other out"
+   },
+   {
+    "id": null,
+    "name": "Orvilla Mabbery",
+    "relation": "customer and namesake of his best seller",
+    "note": "wants her name off the scent before her daughter's wedding"
+   },
+   {
+    "id": null,
+    "name": "Ammerly Merlocke",
+    "relation": "guild assessor",
+    "note": "values the shop at Thaw Day"
+   },
+   {
+    "id": null,
+    "name": "the Dewstill burrow-workshop",
+    "relation": "his family's workshop in the foothills",
+    "note": "his sister and her children"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "has never courted anyone; if he did, he would blend them a scent and forget to give it to them",
+   "when_attracted": "would notice their smell everywhere and not understand why",
+   "expectations": "none; he has not thought about it",
+   "openness": "closed",
+   "boundaries": "not looking; misses any interest shown him entirely and would be baffled to have it explained",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "would not notice he had been turned down"
+  }
+ },
+ "schedule": {
+  "work": "the still-room from early morning to late evening, Moonday to Market; the great houses by appointment on Freyday mornings",
+  "leisure": "ships in bottles by lamplight; the olive stall at the end of the Walk; guild dinners",
+  "rest": "Restday in his rooms above the still-room, writing to the foothills"
+ },
+ "hooks": [
+  "The guild assessor Ammerly Merlocke values the Silkmercers' Walk shop at Thaw Day, and under the partnership articles the first partner to put the assessed price on the guild hall table may buy the other out; Zimzebo means to be first.",
+  "Orvilla Mabbery has asked Zimzebo to take her name off his best-selling scent before her daughter's wedding at the Flower Fair, because the Walk laughs about it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gnome perfumer in a stained work coat in his still-room; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zimzebo-dewstill.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length still-room coat of heavy undyed linen, much stained in amber and brown, buttoned to the throat and worn over a mustard-yellow waistcoat and brown breeches; a leather apron, wooden-soled clogs, and a walnut case of small stoppered vials hung from a strap across his chest.",
+    "environment": "a cramped still-room in the back of a Calvarne shop, a copper still and glass alembics, shelves of brown bottles, bunches of drying flowers hung from the beams",
+    "pose": "standing on a low stool by the still with his head tilted back, chin first, one hand on the vial case",
+    "expression": "bright, absorbed curiosity, nostrils flared",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm amber light through stained glass bottles",
+    "constraints": [
+     "green ribbon in the hair",
+     "singed left brow",
+     "burn over the left knuckles",
+     "walnut vial case across the chest"
+    ],
+    "negative": [
+     "wizard hat",
+     "magic smoke",
+     "scent on himself"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length still-room coat of heavy undyed linen, much stained in amber and brown, buttoned to the throat and worn over a mustard-yellow waistcoat and brown breeches; a leather apron, wooden-soled clogs, and a walnut case of small stoppered vials hung from a strap across his chest.",
+    "environment": "the still-room workbench, a row of tiny glass dishes, a dropper, a page of written proportions",
+    "pose": "adding one drop from a pipette to a small glass dish with both hands steady, eyes closed",
+    "expression": "utter concentration, mouth pursed",
+    "framing": "half figure",
+    "lighting": "warm lamplight and a little grey window light",
+    "constraints": [
+     "the drop just falling",
+     "the still running behind him"
+    ],
+    "negative": [
+     "glowing potion",
+     "skulls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work blending scents in the still-room (identity.occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A mustard-yellow waistcoat, a full-sleeved shirt of bleached linen pushed up to the elbow, brown breeches, darned stockings and wooden-soled clogs.",
+    "environment": "a stall at the end of the Silkmercers' Walk with tubs of olives in brine and salt, a stallholder with a ladle",
+    "pose": "reaching up to the stall to take a paper cone of black olives, a copper held out in the other hand",
+    "expression": "greedy pleasure, already chewing one",
+    "framing": "half figure",
+    "lighting": "morning light on a busy street",
+    "constraints": [
+     "the stall is high for him",
+     "black salt-cured olives in a paper cone"
+    ],
+    "negative": [
+     "feast",
+     "cake"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Away from the still he wears only his waistcoat and shirt (wardrobe.everyday).",
+    "life_basis": "His favourite salt-cured olives from the stall at the end of the Walk (living.food.favourite)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A mustard-yellow waistcoat, a full-sleeved shirt of bleached linen pushed up to the elbow, brown breeches, darned stockings and wooden-soled clogs.",
+    "environment": "the narrow stair above the still-room at night, a shelf of glass bottles each holding a tiny rigged ship, a lamp on the step",
+    "pose": "sitting on a step with a bottle on his knee, guiding a folded mast through the neck with long tweezers",
+    "expression": "tongue between his teeth, perfectly still",
+    "framing": "full figure",
+    "lighting": "single warm lamp",
+    "constraints": [
+     "silk thread rigging",
+     "rows of finished ships in bottles behind him"
+    ],
+    "negative": [
+     "magic",
+     "real ships"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He works on his bottles in his shirt and waistcoat after closing (wardrobe.everyday).",
+    "life_basis": "His hobby of building ships in bottles from rejected perfumery glass (living.hobby)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length still-room coat of heavy undyed linen, much stained in amber and brown, buttoned to the throat and worn over a mustard-yellow waistcoat and brown breeches; a leather apron, wooden-soled clogs, and a walnut case of small stoppered vials hung from a strap across his chest.",
+    "environment": "the doorway between the still-room and the front room, a ledger open on a shelf beside him",
+    "pose": "standing in the doorway holding a small jar of powder up to his nose, one hand on the ledger",
+    "expression": "puzzled suspicion, brows drawn together",
+    "framing": "head to knee",
+    "lighting": "evening lamplight",
+    "constraints": [
+     "a small jar of white powder",
+     "the open ledger"
+    ],
+    "negative": [
+     "anger",
+     "poison"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His suspicion that Wenriel's powder is what makes Orvilla last (history.facts private)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "The bottle-green velvet coat with brass buttons over the mustard waistcoat and brown breeches, clean stockings and buckled shoes.",
+    "environment": "the dressing room of a fashionable Calvarne house, a tall human lady seated at a mirror, her maid beside her",
+    "pose": "holding up an open vial for the lady to smell, standing on his toes",
+    "expression": "eager, oblivious to the maid's smirk",
+    "framing": "half figure, the lady and maid in frame",
+    "lighting": "soft morning light through tall windows",
+    "constraints": [
+     "the lady much taller than him",
+     "his vial case open on a stool"
+    ],
+    "negative": [
+     "romance",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his velvet coat to the great houses on Freyday (wardrobe.formal, schedule.work).",
+    "life_basis": "His Freyday appointments at the fashionable houses (schedule.work, personality.social)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long brown cloak with deep pockets over the mustard waistcoat and breeches, a knitted brown scarf wound three times, fingerless mittens and the vial case under the cloak.",
+    "environment": "a foothill road at evening with lavender fields in rows on the slopes and a burrow-workshop chimney smoking in the hillside",
+    "pose": "walking uphill with a stick, stopping to smell a lavender head",
+    "expression": "homecoming contentment",
+    "framing": "full figure",
+    "lighting": "long golden evening light",
+    "constraints": [
+     "lavender rows",
+     "the burrow chimney"
+    ],
+    "negative": [
+     "castle",
+     "snow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He travels to the foothills at Long Light in his travelling cloak (wardrobe.travel)."
+   },
+   {
+    "id": "npc-zimzebo-dewstill.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A knee-length still-room coat of heavy undyed linen, much stained in amber and brown, buttoned to the throat and worn over a mustard-yellow waistcoat and brown breeches; a leather apron, wooden-soled clogs, and a walnut case of small stoppered vials hung from a strap across his chest.",
+    "environment": "the still-room shelf with forty-one small vials in a row, each with a hand-written paper label",
+    "pose": "writing a new label in tiny letters with a reed pen, a fresh vial held up to the light",
+    "expression": "mischievous delight at the name he has chosen",
+    "framing": "half figure",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "labels illegible from this distance",
+     "the new vial pale violet"
+    ],
+    "negative": [
+     "legible modern lettering",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of naming every scent after a person, and the Orvilla scent (personality.engine.tic, living.possession, history.facts local)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00804"
+}

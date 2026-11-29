@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-mardra-kordell",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:57:12+00:00",
+ "content_hash": "2538edd686aa3cba46b5347ea0af0cda0c1f9de9538f00fca956662b8e3762fe",
+ "contracts": {
+  "s15-veterinary-healer": "97b525a821dae6dc77cc322622f11085d2a6e01d72676df0642d27b71e19e5f6"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age 36 = 24 + 12: holds."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Collar-heritage keepsake (grandmother's collar-iron pendant) echoes Nubben's mother's collar-years knife in the same file; it is a formal-wear detail, not her possession or a hook: accepted with a deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-veterinary-healer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Animal healer of the Netherwick farms for twelve years, on foot because horses shy from her (facts[0]); the cowshed corner and the Elderslade accusation (facts[1-4]).",
+   "source_standard_evidence": "Beastkin anatomy specialist motif: treats the town's beastkin for torn ears and broken tails because the human physician will not.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

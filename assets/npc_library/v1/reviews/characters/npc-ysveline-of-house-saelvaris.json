@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-ysveline-of-house-saelvaris",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:08:20+00:00",
+ "content_hash": "934c2aafdea064196977f2ac3c110d893b61f9b20b2549fcf55e8f5dde896f91",
+ "contracts": {
+  "s29-philosopher": "5cdced5391f2726292e2470ac3c2cbac53903f32798513a14dfbf73873477947",
+  "s41-hero-skeptic": "8f7bc571b2dce6d9905035c8ff10ad7439ed058deb34e223d48640cbad21e923"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-philosopher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lecturer in the ethics of power at Elsbury sixty years (facts[0]); book On the Price of Saviours (facts[1]).",
+   "source_standard_evidence": "Motif 'long-lived elven ethical scholar': four centuries of chronicle study, argued case against honouring heroes.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s41-hero-skeptic": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Her scepticism lives in her occupation: the book, the refused delay before the Tregannet unveiling (facts[2]) and the chair vote (facts[3]); never a second job.",
+   "source_standard_evidence": "Motif 'scholar critic': three generations of Elsbury heroes weighed by consequence, counter-example habit.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

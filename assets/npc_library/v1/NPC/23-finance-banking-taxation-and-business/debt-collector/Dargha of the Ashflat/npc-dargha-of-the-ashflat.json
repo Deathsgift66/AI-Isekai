@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dargha-of-the-ashflat",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dargha of the Ashflat",
+  "preferred_name": "Dargha",
+  "titles": [],
+  "pronunciation": "DAR-gha of the ASH-flat",
+  "aliases": [
+   "the Doorway (the lower town of Sandleford)",
+   "the Brethwick orc (debtors who have not met her)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 36,
+  "life_stage": "adult",
+  "species": "orc",
+  "culture": "orc clan from the steppe, collector for a river-city loan house",
+  "origin": "born in the Ashflat clan's winter camp on the southern steppe; twenty years in Sandleford, a river city with a busy lower town",
+  "social_class": "working; a wage collector for a loan house",
+  "class_band": "working",
+  "occupation": "field collector for the Brethwick loan house in the lower town of Sandleford: visits debtors, takes payments, and seizes goods when the house orders it",
+  "roles": [
+   "s23-debt-collector"
+  ],
+  "engine_role": null,
+  "faction": "the Brethwick loan house, Sandleford",
+  "languages": [
+   "Common",
+   "Orcish (the steppe speech)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the lower town of Sandleford: its weaving lanes, carters' yards and tenements, and the back office of the Brethwick loan house on Pledge Lane",
+   "availability": "on her rounds in the lower town from mid-morning; at the loan house office at dusk to pay in; at her lodging in the drovers' yard at night",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 36,
+  "height_cm": 190,
+  "build": "tall, heavy and solid, broad through the shoulders and hips, with thick strong arms",
+  "body_build": "heavy",
+  "proportions": "a long heavy torso, thick neck and big blunt hands",
+  "skin": "grey-green skin, weathered and coarse, darker over the knuckles and brow",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "one braid to the middle of her back",
+   "texture": "coarse and thick",
+   "style": "the sides of the head shaved, the rest drawn back into a single heavy braid"
+  },
+  "eyes": {
+   "color": "black",
+   "shape": "small, deep-set and level under a heavy brow, steady and unblinking"
+  },
+  "face": {
+   "structure": "wide and flat-cheeked, with a heavy brow and a broad jaw",
+   "brows": "thick and black, low over the eyes",
+   "nose": "broad and flat with wide nostrils",
+   "lips": "wide, the lower lip pushed out by two strong lower tusks",
+   "jaw": "broad and square"
+  },
+  "facial_hair": "none",
+  "species_features": "orc: grey-green skin, a heavy brow, two strong lower tusks, a broad flat nose",
+  "marks": [
+   "a long seam of scar down her right cheek from a steppe horse's hoof when she was nine",
+   "chalk dust always on the fingers of her right hand"
+  ],
+  "posture": "stands square and very still with her arms folded, listening before she moves",
+  "grooming": "plain and clean; braid retied each morning; the leather coat oiled every Restday",
+  "accessories": [
+   "a slate tally board and chalk pouch",
+   "a horn-handled steppe saddle-knife",
+   "the loan house's brass-bound purse"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "black",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A tall, heavy orc woman of thirty-six, 190 cm, broad through the shoulders and hips, standing square and very still with her thick arms folded. Coarse black hair, the sides of the head shaved, the rest drawn back into one heavy braid. A wide flat-cheeked face with a heavy brow, thick low black brows, a broad flat nose and small deep-set black eyes; a wide mouth with the lower lip pushed out by two strong lower tusks. Weathered grey-green skin, a long seam of scar down the right cheek, chalk on her fingers. She wears a long sleeveless coat of oiled brown leather over a dark red wool tunic, with a slate tally board at her belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+  "work": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+  "travel": "the leather coat with a heavy felted steppe cloak over it and a hood; she walks everywhere",
+  "formal": "A long felted coat of undyed grey wool edged with red and black steppe stitching, belted with a red sash over a loose shirt and trousers, soft felt boots, and her hair braided with three red cords, as the Ashflat women dress for a clan gathering.",
+  "combat": "the leather coat and the saddle-knife, which she has drawn twice in nine years and never used",
+  "seasonal": "in winter a sheepskin vest under the coat and felt over-boots",
+  "palette": "brown leather, dark red, grey, undyed felt",
+  "materials": "leather, wool, felt, horn",
+  "quality": "plain and hard-wearing; the coat is the house's, the knife and the felt coat are hers",
+  "customs": "Ashflat women braid red cords into their hair for a clan gathering; in Sandleford she has done it once, the morning the last of the horse-price went upriver",
+  "upkeep": "oils the coat every Restday and resoles her own boots"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 1,
+   "curiosity": -1,
+   "temper": 1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "order: a debt is a debt, and the note is the debt",
+   "pride: a note must say what was lent, and hers always do",
+   "a debt paid to the last coin, as she paid the clan for nine horses"
+  ],
+  "fears": [
+   "being sacked and having nothing in a city that does not want orcs",
+   "being made a thief by collecting what was never lent"
+  ],
+  "goals": {
+   "short": [
+    "learn who scraped the figures on her three notes before Freyday, when the Ebdon loom is due",
+    "decide whether to fetch the chandler Tremlow back on an altered note for a fifth of the take"
+   ],
+   "long": [
+    "save enough to buy a share in a drovers' yard and leave the loan house",
+    "go home to the Ashflat camp once, owing the clan nothing, and hand the council-mother back her saddle-knife"
+   ]
+  },
+  "motivation": "She paid the clan every gold of nine horses' price with her own back, and she believes in debts the way other people believe in gods; that is exactly why a scraped figure on a note sits in her like a stone.",
+  "principles": [
+   "the note is the debt: collect what it says, no more and no less",
+   "listen before you threaten",
+   "never strike a debtor"
+  ],
+  "strengths": [
+   "patient listener; people tell her the truth because she does not shout",
+   "knows the lower town's families, trades and lies",
+   "reads figures on a note better than most clerks read the words"
+  ],
+  "weaknesses": [
+   "blunt to the point of rudeness",
+   "no pity at all for a debtor who simply cannot pay a true note",
+   "would rather lose her place than be thought a cheat, and has nothing else to fall back on"
+  ],
+  "habits": [
+   "holds every note she is given up to the window and runs a thumbnail down the figures before she takes it",
+   "stands in a doorway rather than enter a debtor's house uninvited",
+   "eats her midday meal in the same carters' yard, sitting on the same wheel"
+  ],
+  "humor": "rough and rare; laughs once, loudly, at something no one else finds funny",
+  "temperament": "blunt, unhurried and hard; fair to the letter of the note, not to the person",
+  "social": "known in every lane of the lower town and not liked anywhere; respected by the carters and drovers; friends with an old steppe cook in the drovers' yard",
+  "authority": "tells Master Brethwick to his face what she thinks of his rates and now of his notes, and so far has kept her place",
+  "strangers": "stands still, looks, and waits for them to speak first",
+  "kin": "sends a letter each spring upriver with the salt barge masters to her sister at the Ashflat camp; the clan has answered twice in twenty years",
+  "threatened": "folds her arms and goes completely still; that is usually enough",
+  "embarrassed": "grunts and starts chalking her slate",
+  "fortune": "a collector's wage, less the house's dockings; saves a little toward a drovers' yard",
+  "public_face": "The big orc who collects for the Brethwick loan house: she stands in your doorway, reads your note aloud, and takes exactly what it says.",
+  "private_self": "A steppe woman who spent ten years paying the clan for nine horses she lost asleep on watch, who holds the whole world to the same account, and who has just found her own employer's thumb on the scale.",
+  "contradiction": "She will take a weaver's loom without blinking on a true note, and she has told her employer to his face that she will not collect a copper on three notes until she knows who scraped their figures.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "freedom"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "reads a debtor's note aloud, figure by figure, before she asks for a copper"
+  },
+  "temperament_tags": [
+   "gruff",
+   "serious"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "steady, closed and watchful; since the scraped notes, a slow anger she has nowhere to put"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a share in a drovers' yard and an end to working for the Brethwick house"
+   },
+   "immediate_concern": "three notes with scraped figures, the Ebdon loom due by Freyday, and Brethwick's order to collect them or leave his service",
+   "long_term_concern": "that no other house in Sandleford will hire an orc who put her master's notes on his own table and asked who changed them",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "says exactly what she thinks of people's choices while taking their money"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "holds every debtor to the full note with no allowance for bad luck, and now holds her employer to the same account whatever it costs her"
+   },
+   "fear_tags": [
+    "poverty",
+    "betrayal"
+   ],
+   "value_tags": [
+    "honesty",
+    "order",
+    "discipline"
+   ],
+   "possession": "a horn-handled steppe saddle-knife, which the Ashflat clan's council-mother put in her hand the morning she was sent down the river, to be brought back when the horse-price was paid",
+   "food": {
+    "favourite": "fried dough pockets stuffed with minced lamb and onion, from the old steppe cook in the drovers' yard",
+    "disliked": "the sweet spiced wine Brethwick serves his richer clients, which smells to her of other people's ruin"
+   },
+   "hobby": "growing steppe melons in a dung-warmed frame of old cart boards behind the drovers' stables, from seed the salt barge masters bring down, and losing most of them to the river fogs",
+   "opinion": "A fifth a month is not interest; it is a trap with a counting house on top.",
+   "triggers": [
+    {
+     "tag": "debts",
+     "text": "a debtor lying to her face about money she can see"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "a figure on a note that has been scraped and written over"
+    }
+   ],
+   "boundaries": "never strikes a debtor; never enters a house uninvited; will not take a copper more than a true note says",
+   "life_outside": "her melon frame behind the stables, lamb pockets from the steppe cook, a letter upriver each spring, and a narrow room above the drovers' stables"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "collecting debts: finding debtors, reading what they can pay, and getting it",
+   "steppe tally marks, plain sums and a sharp eye for a changed figure",
+   "riding and handling horses",
+   "coaxing steppe melons out of a cold river town",
+   "standing in a doorway until people decide to be reasonable"
+  ],
+  "limits": [
+   "acts only on the house's written notes; may take pledged goods by the house's order, not arrest anyone",
+   "her wage depends on Brethwick's goodwill, which is thinning",
+   "reads Common slowly and writes only figures and names",
+   "no say in the house's rates"
+  ]
+ },
+ "history": {
+  "biography": "Dargha was born in the winter camp of the Ashflat clan on the southern steppe, her mother's clan, and grew up herding sheep and breaking horses; a horse's hoof split her cheek at nine. At sixteen she was set to guard the clan's horse string at the autumn grazing, fell asleep on watch, and lost nine horses to raiders. The clan's council-mother set their price at eighteen gold, put a saddle-knife in her hand, and sent her down the river to earn it. She came to Sandleford on a salt barge, carried sacks at the corn exchange for eight years and kept a tavern door for three, and sent every coin she could spare upriver with the salt barge masters until the eighteen gold were paid, at twenty-six. At twenty-seven Master Fromund Brethwick of the Brethwick loan house hired her to collect in the lower town because debtors paid an orc in the doorway faster. She has collected for him for nine years, by the note and without favours. The house charges a fifth of the loan each month; she has told Brethwick to his face that the rate is a trap, and collected it anyway. This month three of the notes he gave her showed the sum lent scraped away and written larger. She laid the three on his table and asked who had changed them; he told her to collect them or leave his service. One is the weaver Ebdon's, whose loom she is ordered to take by Freyday; Mistress Ebdon swears she borrowed one gold, not the two her note shows. Another is the chandler Tremlow's, who left Sandleford last month owing four gold on it; Dargha has found him working at a chandlery two days down the river, and Brethwick has offered her a fifth of whatever she brings back. She has never married.",
+  "facts": [
+   {
+    "text": "At sixteen, set to guard the Ashflat clan's horse string, she fell asleep on watch and lost nine horses to raiders; the council-mother set their price at eighteen gold and sent her down the river to earn it, and she had paid it all through the salt barge masters by twenty-six.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Carried sacks at the Sandleford corn exchange for eight years and kept a tavern door for three before the Brethwick loan house hired her at twenty-seven; she has collected for it for nine years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The spring the last of the horse-price went upriver, she braided the red cords of a clan gathering into her hair and saw the money onto the salt barge herself at the Sandleford quay.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Brethwick loan house charges a fifth of the loan each month, and she has told Master Brethwick to his face that the rate is a trap.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "This month three of the notes Brethwick gave her showed the sum lent scraped away and written larger. She laid them on his table and asked who had changed them; he told her to collect them or leave his service.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Brethwick has ordered her to take the weaver Ebdon's loom by Freyday for three gold and four silver on one of the three altered notes; Mistress Ebdon swears she borrowed one gold, not the two the note shows.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The chandler Tremlow left Sandleford last month owing the house four gold on another of the altered notes; Dargha has found him working at a chandlery two days down the river, and Brethwick has offered her a fifth of whatever she brings back.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the orc collector who reads you your note and takes exactly what it says",
+  "resources": "a collector's wage; a narrow room above the drovers' stables; a melon frame; a little saved toward a drovers' yard",
+  "problems": [
+   "three notes with scraped figures",
+   "an order to seize a weaver's loom on one of them",
+   "a runaway debtor she has found, and a bounty on him"
+  ]
+ },
+ "speech": {
+  "formality": "plain, short and slow",
+  "vocabulary": "money, days and steppe words; very few adjectives",
+  "sentence_len": "short",
+  "tempo": "slow, with long pauses while she listens",
+  "directness": "blunt",
+  "politeness": "gruff but never insulting to a debtor's face",
+  "humor": "earthy",
+  "accent": "the deep steppe accent, the r's rolled and the vowels long",
+  "gestures": [
+   "holds a note up to the light and taps a figure",
+   "folds her arms and waits"
+  ],
+  "jargon": [
+   "the note",
+   "the sum lent",
+   "a pledge",
+   "the house's fifth",
+   "a scraped figure"
+  ],
+  "angry": "says less, more slowly, and does not move",
+  "frightened": "goes quiet and grips her saddle-knife's handle",
+  "excited": "almost never; laughs once, loud",
+  "shifts": {
+   "authority": "blunt and level with Brethwick",
+   "friends": "rough, warm and few words",
+   "family": "steppe speech, in a letter a barge master reads aloud at the other end",
+   "strangers": "silent until they speak"
+  },
+  "samples": [
+   "Note says two gold lent, a fifth a month since Thaw. I don't write the note. I read it. Pay, or I take the pledge.",
+   "A fifth a month, Master Brethwick. A fifth. If I lent you a horse and asked a leg back every month, you'd call me a thief.",
+   "Somebody scraped this two and wrote a bigger one. I lost nine horses once and paid for every one. I don't collect for thieves, Master Brethwick. Tell me who did it."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Daughter of the Ashflat clan through her mother, who lives at the clan's winter camp on the southern steppe with Dargha's younger sister and the sister's children; her father, of another clan, rides with the clan's herds. She sends a letter to her sister each spring with the salt barge masters. She has never married and has no children; she lives alone above the drovers' stables in Sandleford.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Fromund Brethwick",
+    "relation": "employer",
+    "note": "master of the Brethwick loan house; gave her three notes with scraped figures and told her to collect them or leave"
+   },
+   {
+    "id": null,
+    "name": "Mistress Ebdon",
+    "relation": "debtor",
+    "note": "a weaver whose note shows two gold lent; she swears it was one, and her loom is ordered taken by Freyday"
+   },
+   {
+    "id": null,
+    "name": "Tremlow",
+    "relation": "runaway debtor",
+    "note": "a chandler who ran owing four gold on an altered note; now working at a chandlery two days down the river"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would not court anyone while she works for the house; she is not looking, and would want a long acquaintance and a share of work before anything else",
+   "when_attracted": "turns up at the same yard at the same hour and says even less than usual",
+   "expectations": "a man with his own trade, a drover or a horse-dealer, who would not mind a wife who comes home in a bad mood",
+   "openness": "closed",
+   "boundaries": "never a debtor or a debtor's kin; nobody at the loan house",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "grunts, nods, and keeps her usual hour at the yard"
+  }
+ },
+ "schedule": {
+  "work": "rounds in the lower town from mid-morning, reading notes in doorways and collecting; the loan house office at dusk to pay in and take new notes",
+  "leisure": "the melon frame behind the stables; lamb pockets at the steppe cook's fire",
+  "rest": "a narrow room above the drovers' stables"
+ },
+ "hooks": [
+  "Three of the notes Brethwick gave Dargha this month show the sum lent scraped away and written larger; she laid them on his table and asked who changed them, and he told her to collect them or leave his service.",
+  "Brethwick has ordered Dargha to take the weaver Ebdon's loom by Freyday for three gold and four silver on one of the altered notes; Mistress Ebdon swears she borrowed one gold, not the two the note shows.",
+  "Dargha has found the runaway chandler Tremlow working at a chandlery two days down the river; his four-gold note is one of the altered three, and Brethwick has offered her a fifth of whatever she brings back."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a working collector in plain clothes; debts collected without violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dargha-of-the-ashflat.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "a narrow lane of the Sandleford lower town, timber tenements leaning overhead, washing strung between them",
+    "pose": "standing square and very still with her thick arms folded, facing the viewer",
+    "expression": "steady and unreadable, waiting",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "flat late-morning light between the houses",
+    "constraints": [
+     "black braid with shaved sides",
+     "two strong lower tusks",
+     "scar down the right cheek",
+     "slate tally board at the belt"
+    ],
+    "negative": [
+     "axe",
+     "armour",
+     "war paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "the open doorway of a weaver's tenement room, a loom inside and a thin woman in an apron facing her",
+    "pose": "standing in the doorway without stepping in, holding a paper note up and reading it aloud",
+    "expression": "level and hard, not unkind",
+    "framing": "waist up in the doorway",
+    "lighting": "daylight behind her, dim room ahead",
+    "constraints": [
+     "paper note held up in her hand",
+     "loom visible inside"
+    ],
+    "negative": [
+     "weapons drawn",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She collects from the doorway, reading the note aloud first (identity.occupation, personality.engine.tic)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "a carters' yard at midday, carts with shafts down, horses at a trough",
+    "pose": "sitting on a cartwheel eating a fried dough pocket from a cloth",
+    "expression": "settled and alone, chewing slowly",
+    "framing": "full figure on the wheel",
+    "lighting": "bright midday sun",
+    "constraints": [
+     "fried dough pocket stuffed with lamb",
+     "horses at a trough"
+    ],
+    "negative": [
+     "ale",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her midday meal on the same cartwheel and her favourite food from the steppe cook (personality.habits, living.food)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "behind the drovers' stables in the evening, a low frame of old cart boards over a heap of warm dung, pale melon vines inside",
+    "pose": "kneeling at the frame with the boards lifted, turning a small striped melon in her big hands",
+    "expression": "absorbed and almost tender",
+    "framing": "full figure kneeling",
+    "lighting": "warm low evening light",
+    "constraints": [
+     "frame of old cart boards",
+     "small striped steppe melons on the vine"
+    ],
+    "negative": [
+     "market stall",
+     "garden flowers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Growing steppe melons in a frame behind the drovers' stables (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "the back office of the Brethwick loan house at dusk, a counting table with a ledger and three paper notes laid on it, a thin man in a fur-trimmed gown seated",
+    "pose": "standing on the other side of the table with her arms folded while the man points at the door",
+    "expression": "stubborn and angry, keeping it in",
+    "framing": "waist up across the table",
+    "lighting": "candles on the table and dusk at the window",
+    "constraints": [
+     "three paper notes on the table",
+     "ledger"
+    ],
+    "negative": [
+     "blows",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She laid the three altered notes on Brethwick's table and he told her to collect them or leave his service (history.facts local)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sleeveless coat of oiled brown leather over a dark red wool tunic with the sleeves pushed up, a wide belt with a slate tally board, a chalk pouch and the house's brass-bound purse, heavy grey wool trousers, steppe riding boots worn down at the heel, and a horn-handled saddle-knife at her hip.",
+    "environment": "the steppe cook's fire in a corner of the drovers' yard at night, drovers and an old orc cook sitting round it",
+    "pose": "sitting on a saddle at the fire among the drovers, laughing once, loudly",
+    "expression": "unguarded for a moment",
+    "framing": "full figure at the fire",
+    "lighting": "firelight and night",
+    "constraints": [
+     "drovers in leather and sheepskin",
+     "an old orc cook with a pan"
+    ],
+    "negative": [
+     "drunken brawl",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her few friends among the drovers and the steppe cook (personality.social)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long felted coat of undyed grey wool edged with red and black steppe stitching, belted with a red sash over a loose shirt and trousers, soft felt boots, and her hair braided with three red cords, as the Ashflat women dress for a clan gathering.",
+    "environment": "the Sandleford quay at dawn ten years ago, a salt barge loading for the upriver run",
+    "pose": "standing at the quay edge watching a barge master stow a small sealed purse, red cords braided into her hair",
+    "expression": "proud and fierce, holding still",
+    "framing": "head to knees",
+    "lighting": "low gold dusk light",
+    "constraints": [
+     "three red cords braided into her hair",
+     "red and black stitching on the felt coat",
+     "small sealed purse in the barge master's hands"
+    ],
+    "negative": [
+     "leather coat",
+     "slate board"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wore the red cords and her felted steppe coat the one time she has dressed for a clan gathering in Sandleford, the morning the last of the horse-price went upriver (wardrobe.customs, wardrobe.formal).",
+    "life_basis": "She saw the last of the horse-price onto the salt barge in clan dress (history.facts local)."
+   },
+   {
+    "id": "npc-dargha-of-the-ashflat.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A loose undyed steppe shirt belted with a red sash, grey wool trousers tied at the ankle, soft felt boots, and a pad of sacking over one shoulder.",
+    "environment": "the corn exchange of Sandleford twenty years ago, porters carrying sacks up a gangplank from a barge",
+    "pose": "a young orc woman with a sack on each shoulder climbing the gangplank, jaw set",
+    "expression": "determined and homesick",
+    "framing": "full figure on the gangplank",
+    "lighting": "harsh morning light on the river",
+    "constraints": [
+     "two grain sacks on her shoulders",
+     "the scar on the cheek",
+     "hair in one braid without shaved sides"
+    ],
+    "negative": [
+     "leather coat",
+     "loan house"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At sixteen she came to the city in her steppe shirt and carried sacks at the corn exchange (history.biography).",
+    "life_basis": "An established period: her first years carrying sacks at the corn exchange to earn the clan's price for the nine lost horses (history.facts public, history.biography)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

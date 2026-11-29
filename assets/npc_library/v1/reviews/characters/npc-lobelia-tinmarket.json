@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-lobelia-tinmarket",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:24:09+00:00",
+ "content_hash": "0df399f447465f786d28be450f1f9ed36d1dc56018017dc8b69434aa3ae00c28",
+ "contracts": {
+  "s32-informant": "edacb543dbbca7e7a17fe565524c7dd423128a747c832f071a04027d601a3715"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Come-second device replaced throughout (hobby, facts[6], alias 'Show-Book', goals.long, ambition, slot 04 pose/expression/constraints/life_basis): she keeps the show's entry book, which by rule bars her own boxes, and longs to enter once; no 'second', 'Always-Second' or second-place card remains; entry-book device unique. Biography wording fixed. 'window-box women ... her rivals and friends' still reads naturally (rival growers)."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-informant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired assessment-rolls clerk of sixty years who sells remembered assessments for a silver an answer to Councillor Breakspear and others; facts 0, 2; v02, v08.",
+   "source_standard_evidence": "Gnome woman, 128 (apparent 60); retired institutional employee motif; informant by memory, not by spying.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

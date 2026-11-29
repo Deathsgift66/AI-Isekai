@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-stavko-mirany",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:01:55+00:00",
+ "content_hash": "3067bf5e2899904b374cf5c397fd66e00674138205aab144443ec660b27f28cd",
+ "contracts": {
+  "s34-young-adult-resident": "e927889ed7662edf4facdf72bab8778002380f48e2fe51aa476f3ce5fcfd6c5a"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Zdrova is now the only Zdr- town (Vlasna's Svelmek, Velimek's Vlesnik); employer renamed Kostrik."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing is forward toward the player."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Courtship now 'a young woman'; 'lad' only in quoted speech and trigger. v05 in work clothes outside the guild hall at night, consistent with the primary."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s34-young-adult-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Tanner's journeyman with three quit apprenticeships, fair wrestling and get-rich schemes; real trade and residence.",
+   "source_standard_evidence": "Adult man (src_men), apparent 23; attractive (src_attractive_men: reviewed_attractive_presentation); handsome young man motif; PG-13 only for a bare-chested wrestling variant.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

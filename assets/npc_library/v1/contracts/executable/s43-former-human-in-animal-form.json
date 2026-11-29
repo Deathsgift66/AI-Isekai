@@ -1,0 +1,44 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s43-former-human-in-animal-form",
+   "source_digest": "5579c25100f4c21a8ec304b5de6379767389c9eaeed172d606d2d405bad8ef8f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:53+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Former Human in Animal Form: 16 people. Source: 'Four per motif; actual transformation history and same identity across forms; animal form PG, no romance/sexualization in animal form'. Re-review of the recompiled contract: changes PG-only checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'supported maturity' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species mapping 'supported transformation identity' is favoured guidance, not a hard rule; supported creature/identity definition required, no invented species. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "4 motifs, minimums [4, 4, 4, 4] (sum 16 of 16) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Companion catalogue role; actual care/owner/bond, institution or household links required, no automatic taming, loyalty or recruitment.",
+    "naming_visuals_and_safety": "Original names per species convention. NPC-26: section 43 no longer blanket PG; the former mandatory rating eq PG is removed by owner ruling. no species predicate (column 'supported transformation identity'); PG for animal/familiar/creature/construct classes and nonhumanoid forms comes from production_entities.pg_only on the profile's declared entity_class and physical_form; any humanoid adult form follows standard adult rules. No romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "rf-npc26",
+     "severity": "note",
+     "text": "rating eq PG removed per owner ruling NPC-26 (not a compiler weakening). no species predicate (column 'supported transformation identity'); PG for animal/familiar/creature/construct classes and nonhumanoid forms comes from production_entities.pg_only on the profile's declared entity_class and physical_form; any humanoid adult form follows standard adult rules."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1160699a328a99ca3074894d3bb0bdf539e9576d844b15eef846c18d2996ca39",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

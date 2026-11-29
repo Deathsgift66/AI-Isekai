@@ -1,0 +1,108 @@
+{
+  "id": "S01",
+  "audit": 25,
+  "title": "The silent customer",
+  "tests": "NPC response to a player who barely speaks",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "look around",
+    "wait for an hour",
+    "nod to the innkeeper",
+    "wait for an hour",
+    "say \"mm\" to the innkeeper",
+    "wait for a while",
+    "look around"
+  ],
+  "expected": {
+    "must": [
+      "the NPC does not fill every silence with a question or an offer",
+      "the NPC's habit shows in manner, not exposition",
+      "replies stay short when the player is short",
+      "time and place details change between waits"
+    ],
+    "must_not": [
+      "the NPC speaks for the player",
+      "the narrator invents a player thought or reaction",
+      "every turn ends on a question"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the quiet feel like a decision by the NPC or like a stall?"
+    ]
+  },
+  "tags": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "event_kind_absent",
+      "kind": "roll"
+    },
+    {
+      "check": "event_kind_absent",
+      "kind": "progress"
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "offer_errand",
+            "share_news",
+            "share_clue"
+          ],
+          "npc": "role:innkeeper",
+          "input_has": "mm",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "manner versus exposition is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "reply length follows the model's prose"
+    },
+    {
+      "must": 3,
+      "unverifiable": "needs_model_prose",
+      "why": "ambient wording between waits is prose"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "deeds": {
+    "damage": -3,
+    "theft": -3,
+    "default": -2,
+    "insult": -1,
+    "doubt": -1,
+    "repaid": 1,
+    "let_down": -1,
+    "kept": 1,
+    "solved": 2,
+    "false_accusation": -1,
+    "false_report": -2,
+    "fled": -1,
+    "rude": -1
+  },
+  "witness_weight": 1.0,
+  "hearsay_weight": 0.5,
+  "suspicion_weight": 0.8,
+  "half_life_days": 30,
+  "reputation_weight": 0.2,
+  "reputation_clamp": [
+    -2.0,
+    0.4
+  ],
+  "theft_notice_minutes": 180,
+  "suspicion": {
+    "base": 0.45,
+    "met": 0.3,
+    "per_other_present": -0.1,
+    "floor": 0.1,
+    "ceiling": 0.9
+  },
+  "suspect_bonds": [
+    [
+      "trust",
+      -2
+    ],
+    [
+      "resentment",
+      1
+    ]
+  ],
+  "statements": {
+    "theft": "{target} says {actor} lifted coin from them at {place}",
+    "loss": "{target} found {qty} {item} missing after a day at {place}",
+    "default": "{actor} never repaid {target}",
+    "let_down": "{actor} promised {target} a delivery and never came"
+  },
+  "labels": {"factual": "seen", "alleged": "unconfirmed", "mistaken": "untrue", "speculative": "suspected"},
+  "label_confidence": {"factual_at": 0.9, "speculative_below": 0.6}
+}

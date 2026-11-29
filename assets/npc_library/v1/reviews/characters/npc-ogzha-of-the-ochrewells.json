@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ogzha-of-the-ochrewells",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:33:10+00:00",
+ "content_hash": "4b9d4167340968586c3f27c0a28d6e771a07f7adc87f9a0f5c1339b01d881ca1",
+ "contracts": {
+  "s38-orc-civilian": "911f3c1f94cb225104d277358c2b6f3e5d46959588bb83bb1a0e13a06f9d9e3e"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: flood now seven years ago, two years after the Book was begun (9-7=2), recorded the day after; hook and sample agree; no 'eleven' left."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Barley-strip farmer and keeper of the Long Book (facts[0]); boundary hook (facts[2]).",
+   "source_standard_evidence": "Scholar motif; orc woman apparent 29 (balanced_women, women).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

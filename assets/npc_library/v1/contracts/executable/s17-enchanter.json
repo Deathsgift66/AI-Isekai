@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s17-enchanter",
+   "source_digest": "4db8ae4701c40f77aaae4f980103f4b0c266bb4120bde31819946740827018cb",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:11:00+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      23,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 17 (alchemy, enchantment, magic): all 40 roles adult incl. apprentices; distinguish manufacturing from magical effects; medieval workshops; no invented powers, cures or automatic curse removal. Row: Enchanter.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 23\u201365 is a plain range, now compiled as hard mandatory apparent_age between 23\u201365 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, dwarf, gnome, dark_elf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (refined elven enchanter; eccentric gnome enchanter; practical human shop enchanter; beautiful adult female enchanter; dwarf equipment enchanter; dark elf rune scholar); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 24). Row standard: 'Actual enchantment skill, resources and supported effects.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category forbids actionable real-world hazardous procedures and modern labs; ratings per AUTHORING, no ambiguous-age adult variants; original names per NAMING_CONVENTIONS; eight-slot visuals (NPC-10).",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 23\u201365 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8c54a8fb8013e2849cbe01e822708f7f273f38a0fd1fe9f74033ae3f8d14cb6e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

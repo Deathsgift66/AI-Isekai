@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s12-company-commander",
+   "source_digest": "eed7bcb239071bd2d50dd7e562b02a25acc6dfae4183a4a72fb0f4b12bbbfe01",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:08:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Company Commander: 6 people, source line 19; specific standard binds the occupation as described; draft carries qty, 6 motifs and source digest.",
+    "demographics_and_maturity": "Section 12 context: all military templates adults incl. squires; actual age >= max(18, adult_at) and apparent >=20. Draft keeps age_policy adult with apparent_age gte 20 (added in review). Apparent-age column '28\u201360' is a plain range: compiled as hard bracket apparent_age between 28/60 for every holder (NPC-18/19), matches the column; 20+ floor kept. No numeric demographic target in the source row; no quota compiled, none invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; dwarf; drakekin; half_elf; orc': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "6 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 6 <= qty 6).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Company Commander', unit people, no pair relationship types. Source: \"Command appointment rather than universally separate rank; may be held by a captain or equivalent. No duplicate incompatible command assignments.\" Needs actual faction, unit, rank/status, service history and equipment; knight is status not automatic rank; outcomes engine-owned.",
+    "naming_visuals_and_safety": "Section 12: fictional character-level military only, no actionable operational combat or weapon-construction instructions, no sexualized military attire, no universal beauty quota, prisoners/injured keep dignity; original names; standard 8-slot visuals. Role-specific: No duplicate incompatible command assignments.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "added mandatory appearance.apparent_age gte 20 (category context requires apparent >=20; compiler omitted it for section 12)"
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "241fb714d4cc44d7cdf93cfa6bfec7958cb64f2af8e0e48ae4cb33f2b90c3b12",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

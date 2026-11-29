@@ -1,0 +1,584 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-merdal-coldmarsh",
+ "status": "complete",
+ "identity": {
+  "full_name": "Merdal Coldmarsh",
+  "preferred_name": "Merdal",
+  "titles": [],
+  "pronunciation": "MER-dal COLD-marsh",
+  "aliases": [
+   "the Limeworks doctor (the tanners, though he holds no licence)",
+   "Master Coldmarsh (to his face)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 40,
+  "life_stage": "adult",
+  "species": "werewolf",
+  "culture": "werewolf, human-born in a river-kingdom village, dispensary keeper in a city's tannery district",
+  "origin": "Dimmerby, a willow-growing village on the river below Cullerby; the son of a basket-weaver, apprenticed to the village apothecary",
+  "social_class": "poor; an unlicensed dispenser who treats tanners for coppers and rents two rooms and a cellar",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "keeper of an unlicensed dispensary in the Limeworks, the tannery district of Cullerby, treating lime burns, split hands and tanners' cough for coppers",
+  "roles": [
+   "s40-forbidden-alchemist"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "a narrow dispensary on Pickle Lane in the Limeworks of Cullerby, with two rooms above and a stone cellar below; the tanyards; the cookshop at the lane end",
+   "availability": "at his counter from first light to dusk, Moonday to Market; out among the tanyards in the afternoons; never to be found on the three nights of the full moon",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 176,
+  "build": "rawboned and stooped, long-armed, heavier through the chest and shoulders than his thin face suggests",
+  "body_build": "gaunt",
+  "proportions": "long arms, big-knuckled hands, a long neck carried forward",
+  "skin": "pale and dry, chapped at the knuckles from lime water, faint grey shadows under the eyes",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "black going iron grey at the temples",
+   "length": "to the jaw",
+   "texture": "coarse and thick",
+   "style": "hacked short with his own shears and pushed under the cap"
+  },
+  "eyes": {
+   "color": "pale grey",
+   "shape": "deep-set under a heavy brow, the grey yellowing toward the rim in the week of the full moon"
+  },
+  "face": {
+   "structure": "long and narrow, hollow under the cheekbones",
+   "brows": "thick black brows that all but meet over the nose",
+   "nose": "long and bony, broken once and set a little crooked",
+   "lips": "thin, pressed together",
+   "jaw": "long, with heavy grey-black stubble"
+  },
+  "facial_hair": "heavy stubble; he shaves every morning and it shows again by evening",
+  "grooming": "scrubs his hands raw before every patient; cuts his own hair and his fingernails to the quick every other day, because they grow too fast",
+  "species_features": "werewolf, in person-shape: brows that meet, coarse hair and nails that outgrow any scissors, a nose that finds rot through a shut door, eyes that yellow as the moon fills; nothing a stranger would name",
+  "marks": [
+   "a crescent of puckered tooth scars across the back of the right hand, from the knife-grinder's bite"
+  ],
+  "posture": "stooped forward over the counter, head lowered, as if listening for something under the floor",
+  "accessories": [
+   "a canvas satchel of dressings and lint",
+   "a ring of three iron keys on a thong"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A rawboned, stooped human-seeming man of forty, 176 cm, long-armed and heavy through the chest. Pale dry skin chapped at the knuckles, grey shadows under deep-set pale grey eyes. Coarse black hair going iron grey at the temples, hacked to the jaw and pushed under a shapeless black wool cap. Thick black brows that all but meet over a long, bony, slightly crooked nose; a long narrow face hollow under the cheekbones; a thin pressed mouth and a long jaw dark with heavy stubble. A crescent of puckered tooth scars across the back of the right hand. He wears a knee-length undyed brown linen smock, a stained leather apron and a canvas satchel across his chest.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+  "work": "the smock with the sleeves tied back and a fresh linen apron over the leather one for dressing wounds",
+  "travel": "a hooded brown wool cloak, a lantern with a shutter and a sack over his shoulder",
+  "formal": "a brushed black coat gone green at the seams, kept for burials of his patients",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin over the smock in winter",
+  "palette": "undyed brown, grey, black",
+  "materials": "linen, wool, leather, canvas",
+  "quality": "cheap, patched and clean",
+  "customs": "Limeworks men wear a leather apron to everything; he wears his to the cookshop like the rest",
+  "upkeep": "washes his own linen in the lime-yard troughs; patches the elbows himself, badly"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": -1,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "mercy at the counter: a clean dressing and an honest dose for anyone who comes",
+   "the Limeworks kept safe from the thing in his cellar",
+   "what can be learned by trying, writing it down and trying again"
+  ],
+  "fears": [
+   "waking somewhere other than his cellar",
+   "the Limeworks learning what he is"
+  ],
+  "goals": {
+   "short": [
+    "dig enough earth for the next brew before the watch posts a guard in the Lantern Yard",
+    "know whether it was he who bit Undry Wrennet"
+   ],
+   "long": [
+    "a brew that holds the change without grave earth",
+    "die in his own bed in Cullerby without ever having hurt anyone"
+   ]
+  },
+  "motivation": "For eighteen years he has kept a beast in a cellar and a dispensary above it, and he means to go on keeping both, whatever the brew costs.",
+  "principles": [
+   "nobody is turned from the counter for want of a copper",
+   "nothing goes into a patient's dose that he would not swallow himself",
+   "never out of the cellar on a full-moon night, whatever is happening upstairs"
+  ],
+  "strengths": [
+   "a careful, patient hand with burns, splits and festering cuts",
+   "a keen nose for rot and fever before they show",
+   "keeps exact notes of every brew and every dose"
+  ],
+  "weaknesses": [
+   "lies easily and well about where he goes at night",
+   "thinks the worst will happen and is mostly too tired to argue with it",
+   "shuts out anyone who comes close enough to notice the moon"
+  ],
+  "habits": [
+   "keeps the hours he slept each night in a column at the back of his day-book",
+   "sets a pot of stinking tansy on his doorstep on full-moon nights so that nobody knocks",
+   "walks the paupers' rows of the Lantern Yard on Restday afternoons, as if visiting someone"
+  ],
+  "humor": "black and low-voiced, about lime, rot and the cookshop's ox-heart; he does not smile at his own jokes",
+  "temperament": "gloomy, tired and wary; kind with his hands and short with his words, always expecting the next bad thing",
+  "social": "the tanners and their families trust him with their burns and their children and know nothing else about him; he eats at the cookshop alone",
+  "authority": "keeps his head down and his licence question unasked; he has paid the ward constable to look elsewhere for six years",
+  "strangers": "serves them and watches their hands",
+  "kin": "sends a few silver a year down the river to a married sister in Dimmerby and never visits",
+  "threatened": "goes very still and quiet, then agrees to whatever gets the other person out of the shop",
+  "embarrassed": "busies himself with the jars",
+  "fortune": "buys better lint, more lamp oil and a heavier chain",
+  "public_face": "The gloomy unlicensed dispenser of Pickle Lane who will dress a lime burn for two coppers and ask you how you slept.",
+  "private_self": "A werewolf who has held his change back with a brew of his own making for nine years and is running out of the one thing it needs.",
+  "contradiction": "He tells every tanner that a salve is only as clean as what goes into it and sells nothing he would not swallow himself, and the brew he swallows every month is brewed from earth dug off paupers' graves at night.",
+  "engine": {
+   "values": [
+    "mercy",
+    "knowledge",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "asks how people slept"
+  },
+  "temperament_tags": [
+   "gloomy",
+   "reserved"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "weary",
+    "text": "tired, low and watchful, worse in the week before each full moon"
+   },
+   "ambition": {
+    "tag": "survival",
+    "text": "a brew that holds back the change without grave earth, so he can stop digging"
+   },
+   "immediate_concern": "the sexton has counted three disturbed graves and asked for a watch on the Lantern Yard, and Undry Wrennet's bite is not healing clean",
+   "long_term_concern": "each brew holds the change for fewer hours than the last",
+   "everyday_flaw": {
+    "tag": "liar",
+    "text": "lies smoothly about his nights, his cellar and his past to everyone who asks"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "would rather go on robbing graves than tell a living soul what he is and ask for help"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "losing_control"
+   ],
+   "value_tags": [
+    "compassion",
+    "safety",
+    "knowledge"
+   ],
+   "possession": "a small locked iron box of dried greyfennel root, bought at a ruinous price from a down-river herb-dealer, enough for four more brews",
+   "food": {
+    "favourite": "ox-heart stewed with barley and pepper at the Pickle Lane cookshop, a bowl he finishes with the bread",
+    "disliked": "anything flavoured with mint, which is what the draught tastes of"
+   },
+   "hobby": "rebinding torn old herbals bought for coppers at the Cullerby rag fair, and reading them through before he sells them on",
+   "opinion": "Every cure in this city comes out of something somebody would rather not think about. Mine only comes out of it more honestly.",
+   "triggers": [
+    {
+     "tag": "unwanted_touch",
+     "text": "anyone taking hold of his right hand"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "a hurt child brought to his counter, which he cannot bear to turn away and cannot bear to treat"
+    }
+   ],
+   "boundaries": "no one goes into the cellar; he treats nobody on the three nights of the full moon; he will not take a coin from a child",
+   "life_outside": "the cookshop at the lane end, the rag fair herbals, the column of slept hours in his day-book, Restday walks among the paupers' rows"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "dressing burns, splits and festering wounds",
+   "compounding salves and simples",
+   "brewing and dosing his own grave-earth draught",
+   "reading fever and rot by smell",
+   "reads and writes a careful apothecary's hand"
+  ],
+  "limits": [
+   "no licence and no guild; any physician can have him shut",
+   "cannot cure his own nature, only delay it a night at a time",
+   "no surgery beyond lancing and stitching"
+  ]
+ },
+ "history": {
+  "biography": "Merdal grew up in Dimmerby, a willow-growing village on the river below Cullerby, the son of a basket-weaver, and was apprenticed to the village apothecary at fourteen. At twenty-two he held down a fevered travelling knife-grinder who had come to the apothecary's door at the full moon, and was bitten through the back of the hand; at the next full moon he woke in a burned reed-bed with blood that was not his own under his nails. He walked to Cullerby before anyone in Dimmerby could put the two together. For eighteen years he has kept a dispensary on Pickle Lane in the Limeworks, the tannery quarter, treating lime burns, split hands and the tanners' cough for coppers, without a licence. For the first nine he chained himself to a ring in the cellar wall each full moon. Nine years ago he found in an old herbal a brew of grave earth, greyfennel root and wax from a wake candle, and the first brew held his change back for a whole night. It needs earth from a grave less than a season old, which he digs at night from the paupers' rows of the Lantern Yard, and each brew holds a little less than the one before. The sexton, Grester Mubray, has counted three disturbed graves since Thaw Day, and last full moon Merdal woke in his cellar with the chain torn out of the wall.",
+  "facts": [
+   {
+    "text": "Merdal Coldmarsh has kept an unlicensed dispensary on Pickle Lane in the Limeworks of Cullerby for eighteen years, and treats the tanners for coppers.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Merdal is a werewolf, bitten at twenty-two in Dimmerby by a fevered knife-grinder; for nine years he has held back his change with a draught of his own making brewed from grave earth he digs at night from the paupers' rows of the Lantern Yard, and he has told no one.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Each brew of the grave-earth draught holds back the change for fewer hours than the one before; last winter it held a whole night and now it holds about half the night.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Grester Mubray, sexton of the Lantern Yard, has counted three disturbed paupers' graves since Thaw Day, and he has asked the watch to post a guard in the yard from the next full moon.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Last full moon Merdal woke in his cellar with the chain torn out of the wall and the cellar door still bolted from the inside.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "On the night of the last full moon Undry Wrennet, a tanner's son of twelve, was bitten on the forearm in the tanyards by what the Limeworks calls a big dog; his mother Tressy brings him to Merdal to have the bite dressed, and it is not healing clean. Merdal does not know whether he gave the bite.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "in the Limeworks, the gloomy dispenser who never turns anyone away and is never to be found at the full moon",
+  "resources": "a rented shop with two rooms and a cellar, a shelf of simples, coppers, a ward constable who looks elsewhere",
+  "problems": [
+   "the sexton's count and the coming watch",
+   "Undry Wrennet's bite",
+   "a draught that holds a little less each time"
+  ]
+ },
+ "speech": {
+  "formality": "plain and brief, polite in a tired way",
+  "vocabulary": "apothecary words, lime-yard talk, the names of herbs and of rot",
+  "sentence_len": "short",
+  "tempo": "slow and low",
+  "directness": "direct about wounds, evasive about himself",
+  "politeness": "gentle with patients, curt with everyone else",
+  "humor": "dark",
+  "accent": "Dimmerby river speech worn flat by eighteen years in the city",
+  "gestures": [
+   "pinches the bridge of his nose with his eyes shut when a patient lies to him about a wound",
+   "wipes his palms twice down the front of his apron before he touches anyone"
+  ],
+  "jargon": [
+   "a simple",
+   "proud flesh",
+   "lime-bite",
+   "a draught",
+   "a clean dressing"
+  ],
+  "angry": "goes quiet and takes longer over the dressing",
+  "frightened": "talks about the weather and the price of lint",
+  "excited": "writes it down before he says a word",
+  "shifts": {
+   "authority": "humble and forgettable",
+   "friends": "he has none he would call so",
+   "family": "a letter a year, all about money",
+   "strangers": "brief and watchful"
+  },
+  "samples": [
+   "How did you sleep? Badly, by the look of you. Hold the arm still. Lime does not care whether you are brave about it.",
+   "Two coppers, Tressy, and I will not take them. Bring him back on Midweek. If it smells sweet before then, bring him back sooner.",
+   "Master Mubray. You look like a man who has been counting something. No, I have seen no one in the yard. I go there to sit, the same as you."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. His father, a basket-weaver of Dimmerby, died while Merdal was an apprentice; his mother lived on with his younger sister, who is married in Dimmerby. He sends his sister a few silver a year and has not been home in eighteen years. He lives alone above his shop on Pickle Lane. None of his kin are in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Grester Mubray",
+    "relation": "sexton of the Lantern Yard",
+    "note": "has counted three disturbed graves since Thaw Day and asked for a watch"
+   },
+   {
+    "id": null,
+    "name": "Tressy Wrennet",
+    "relation": "a tannery hand of the Limeworks, his patient",
+    "note": "brings her son to have his bite dressed"
+   },
+   {
+    "id": null,
+    "name": "Undry Wrennet",
+    "relation": "her son, twelve",
+    "note": "bitten in the tanyards on the last full-moon night"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "he is not looking and does not court; he has kept everyone at a counter's width for eighteen years and means to go on doing it",
+   "when_attracted": "grows quieter and more careful, and finds reasons to be busy when she comes to the counter",
+   "expectations": "none he will allow himself; he would want someone who could know what he is and stay",
+   "openness": "closed",
+   "boundaries": "no one in the cellar, no one near on a full-moon night, nothing that would need explaining",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "is relieved, and tells himself so"
+  }
+ },
+ "schedule": {
+  "work": "at the counter from first light to dusk, Moonday to Market; tanyard rounds in the afternoons; brewing in the cellar after dark",
+  "leisure": "the cookshop at the lane end, the rag fair on Market mornings, rebinding herbals by candle",
+  "rest": "Restday afternoons in the Lantern Yard; three nights a month bolted in his cellar"
+ },
+ "hooks": [
+  "Grester Mubray, sexton of the Lantern Yard, has counted three disturbed paupers' graves since Thaw Day and asked the watch to post a guard from the next full moon, and Merdal needs fresh grave earth for his brew before then.",
+  "Undry Wrennet, a tanner's son of twelve, was bitten in the tanyards on the night of the last full moon, the night Merdal woke with the chain torn out of his cellar wall; Merdal is dressing the bite, it is not healing clean, and he does not know whether he gave it.",
+  "Each brew of Merdal's grave-earth brew holds back his change for fewer hours than the last, and now it holds about half the night."
+ ],
+ "rating": "PG-13",
+ "rating_note": "PG-13: grave-robbing at night, a bitten child and a frightening hidden nature, shown without gore.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-merdal-coldmarsh.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "a narrow, low-beamed dispensary, shelves of stoppered clay jars and bundled herbs, a scrubbed counter, a trapdoor in the floor behind him",
+    "pose": "standing behind the counter with both hands resting on it, stooped forward, head a little lowered",
+    "expression": "tired, watchful, not quite unfriendly",
+    "framing": "waist up, three-quarter view",
+    "lighting": "grey morning light from a small window and one tallow lamp",
+    "constraints": [
+     "thick black brows almost meeting",
+     "black hair greying at the temples under a black wool cap",
+     "pale grey deep-set eyes",
+     "heavy stubble",
+     "leather apron over a brown linen smock"
+    ],
+    "negative": [
+     "fangs",
+     "fur",
+     "wolf ears",
+     "claws",
+     "fine clothes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The brown smock with the sleeves tied back and a fresh white linen apron over the leather one.",
+    "environment": "the dispensary counter, a tanner in a wet leather apron sitting with his reddened forearm laid on a cloth, a bowl of water and a pot of salve",
+    "pose": "bent over the arm, laying a salved linen dressing across a lime burn with careful fingers",
+    "expression": "absorbed and gentle",
+    "framing": "half figure, both men in frame",
+    "lighting": "lamplight",
+    "constraints": [
+     "white linen dressing",
+     "salve pot",
+     "patient's reddened forearm"
+    ],
+    "negative": [
+     "blood",
+     "surgery tools",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A fresh linen apron over the leather one for dressing wounds (wardrobe.work).",
+    "life_basis": "Treating lime burns for the tanners at his counter (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "a cramped cookshop at a lane end, smoke-blackened beams, tanners in leather aprons at the other benches",
+    "pose": "sitting alone at the end of a bench, eating ox-heart stew from a wooden bowl with a horn spoon",
+    "expression": "heavy-lidded, chewing slowly, ignoring the room",
+    "framing": "waist up",
+    "lighting": "firelight and a smoky window",
+    "constraints": [
+     "bowl of ox-heart and barley stew with bread",
+     "he sits apart from the others"
+    ],
+    "negative": [
+     "ale tankards raised",
+     "music",
+     "dancing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Pickle Lane cookshop and his favourite food (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "his upstairs room at night, a narrow table under a sloping roof, an old torn herbal open in a sewing frame, pots of glue and a stack of rebound books",
+    "pose": "sitting at the table stitching a loose gathering back into the herbal with a curved needle",
+    "expression": "calm, almost content",
+    "framing": "half figure",
+    "lighting": "a single candle",
+    "constraints": [
+     "old herbal in a sewing frame",
+     "curved needle and waxed thread",
+     "cap off, cropped coarse hair"
+    ],
+    "negative": [
+     "spellbook glow",
+     "skull"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rebinding old herbals from the rag fair (living.hobby)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "a stone cellar lit by a lantern on the floor, an iron chain lying slack with its wall ring and a lump of mortar torn out of the stones",
+    "pose": "crouched beside the torn-out ring with the chain in one hand, staring at it",
+    "expression": "grey-faced, frightened, very still",
+    "framing": "full figure, low view",
+    "lighting": "one lantern on the floor, deep shadow",
+    "constraints": [
+     "iron wall ring torn out with mortar",
+     "slack chain in his hand",
+     "cellar door bolted behind him"
+    ],
+    "negative": [
+     "blood",
+     "wolf",
+     "gore"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Waking with the chain torn out of the cellar wall at the last full moon (history.facts secret, living.immediate_concern)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "the dispensary counter, a thin tanner woman in a work apron standing with her hand on the shoulder of a boy of twelve whose forearm is held out",
+    "pose": "unwinding an old dressing from the boy's forearm, his face turned away from it",
+    "expression": "careful and closed, jaw set",
+    "framing": "half figure, all three in frame",
+    "lighting": "afternoon light from the lane door",
+    "constraints": [
+     "boy's bandaged forearm",
+     "mother's hand on the boy's shoulder",
+     "he does not look at the wound"
+    ],
+    "negative": [
+     "blood",
+     "wolf",
+     "fangs"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Dressing Undry Wrennet's bite for his mother Tressy (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A hooded brown wool cloak over the smock, a shuttered lantern and a short spade in his hands, a sack over his shoulder.",
+    "environment": "the low wall of a paupers' burying yard at night, rows of plain wooden markers, a church-tower-free skyline of tannery chimneys",
+    "pose": "climbing over the wall with the spade and the shuttered lantern, hood up, looking back over his shoulder",
+    "expression": "strained, listening",
+    "framing": "full figure",
+    "lighting": "moonlight and a slit of lantern light",
+    "constraints": [
+     "shuttered lantern",
+     "short spade",
+     "hood up",
+     "wooden grave markers"
+    ],
+    "negative": [
+     "corpse",
+     "skeleton",
+     "open coffin",
+     "wolf"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A hooded cloak, lantern and spade for digging grave earth at night (wardrobe.travel).",
+    "life_basis": "Digging grave earth from the paupers' rows of the Lantern Yard (history.facts secret)."
+   },
+   {
+    "id": "npc-merdal-coldmarsh.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long smock of undyed brown linen to the knee with the sleeves pushed up, a stained leather apron tied over it, patched grey wool breeches, scuffed ankle boots, a shapeless black wool cap, and a canvas satchel of dressings slung across his chest.",
+    "environment": "the same stone cellar at dawn, grey light through a barred grate at street level, an empty cup and a chain lying slack from an intact wall ring",
+    "pose": "kneeling on the cellar flags with the empty cup held in both hands, face lifted to the grate",
+    "expression": "exhausted, disbelieving relief",
+    "framing": "full figure",
+    "lighting": "first grey daylight through the grate",
+    "constraints": [
+     "empty clay cup",
+     "chain slack and unbroken",
+     "dawn through a barred grate"
+    ],
+    "negative": [
+     "wolf",
+     "blood",
+     "fur"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Nine years ago the first grave-earth draught held back his change for a whole night (history.biography, history.facts secret)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00809"
+}

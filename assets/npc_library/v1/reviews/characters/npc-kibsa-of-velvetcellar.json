@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-kibsa-of-velvetcellar",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:37:42+00:00",
+ "content_hash": "01650756c7f30c04733e62fd546c630f3c644fac7ccd93c71c107f67ce1e917f",
+ "contracts": {
+  "s38-goblin-civilian": "54d5bc08066dca34c76c4881d3bc715d90efceaa6f0ba1c64300da328f59b048",
+  "s42-goblin-noble-obsessed-with-etiquette": "db2c863118653e3abd964b9053a482945dcf66d129db3f0616e8ffa9459a737d"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Harvest Home and Reaping Fair are canonical feasts. Timeline 25+9 = 34. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ordinary warren office-holder living from the pot and guests' gifts; hosts the traders' guest-feasts; no hostility (facts 0-3).",
+   "source_standard_evidence": "Adult goblin woman apparent 34; counts toward balanced_women/women. Motif 'sociable neighbor' (index 5): Midweek calls on every family.",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s42-goblin-noble-obsessed-with-etiquette": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Supported office (Guest-keeper, an old lapsed warren office revived nine years ago); runs feasts by ducal court forms learned through a kitchen grate.",
+   "source_standard_evidence": "Office supported, not a title; canonical warren naming. Motif 'proud ceremonial host' (index 3).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

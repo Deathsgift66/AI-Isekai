@@ -1,0 +1,556 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-tobbo-pebbleford",
+ "status": "complete",
+ "identity": {
+  "full_name": "Tobbo Pebbleford",
+  "preferred_name": "Tobbo",
+  "titles": [],
+  "pronunciation": "TOB-oh PEB-ul-ford",
+  "aliases": [
+   "Sleeping Tobbo",
+   "the sack guard"
+  ],
+  "pronoun": "he",
+  "culture": "halfling river-vale family, caravan guard on the salt road",
+  "origin": "the Pebbleford burrow, a bee-and-cider household in the river vale below the Whitspring salt pans",
+  "social_class": "poor; a hired caravan guard paid by the run, half of it sent home to the burrow",
+  "occupation": "caravan guard on Dorrimond Lambrook's salt caravans between the Whitspring salt pans and Hennacombe",
+  "engine_role": "porter",
+  "faction": "Dorrimond Lambrook's salt carriers",
+  "languages": [
+   "Common",
+   "the vale halfling speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "road",
+    "town"
+   ],
+   "site": "the lead wagon of Lambrook's salt caravan on the salt road between Whitspring and Hennacombe, over Coldhallow Pass",
+   "availability": "on the road for eight days each way, asleep on the lead wagon by day and by the fire at night; two days' rest at each end, at the carters' inn in Whitspring or Hennacombe",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "halfling",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "roles": [
+   "s27-caravan-guard"
+  ]
+ },
+ "appearance": {
+  "height_cm": 104,
+  "build": "small, soft and comfortable, round in the middle, with strong forearms",
+  "body_build": "plump",
+  "proportions": "a round body on short legs, strong thick forearms, big brown bare feet",
+  "skin": "ruddy and weathered, sunburned across the nose and cheekbones",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "short",
+   "texture": "thick and curly",
+   "style": "a mop of curls flattened on one side from sleeping on it"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "heavy-lidded and half shut, slow to open all the way"
+  },
+  "face": {
+   "structure": "round and soft, with full cheeks",
+   "brows": "thick brown brows that lift slowly",
+   "nose": "short and snub, sunburned",
+   "lips": "full, with a slack contented set",
+   "jaw": "soft and rounded, a dimple in the chin"
+  },
+  "facial_hair": "none; a day's brown stubble on the road",
+  "grooming": "washes at whatever well the caravan stops at, if he is awake",
+  "species_features": "halfling: small and sturdy, slightly pointed ears, thick curly hair on the tops of his tough bare feet",
+  "marks": [
+   "a pale crease mark across the right cheek from the seam of his pillow, there most mornings",
+   "calluses on the first two fingers of the right hand from the sling cords"
+  ],
+  "posture": "slouches wherever he is, propped against something, hat over his eyes, as if about to sleep",
+  "accessories": [
+   "a sling of plaited flax",
+   "a leather pouch of river stones",
+   "a green felt hat",
+   "a small goose-down pillow in a red-striped tick"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "fingers"
+  },
+  "master": "A small, plump halfling man of thirty-eight, 104 cm, soft and round in the middle with strong thick forearms and big bare brown feet. Ruddy weathered skin, sunburned across a short snub nose. A mop of thick curly chestnut-brown hair flattened on one side from sleeping. Heavy-lidded hazel eyes, half shut, under thick slow brows; a round soft face, full cheeks, a dimpled chin and a slack contented mouth; a pale pillow crease across the right cheek. Slightly pointed ears. He wears a salt-stained quilted leather jack over a linen shirt, a sling and stone pouch at his belt, and a shapeless green felt hat.",
+  "apparent_age": 31,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+  "work": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+  "travel": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+  "formal": "the mustard-yellow waistcoat with horn buttons over a clean shirt, his curls combed, for weddings at the burrow",
+  "combat": "the same jack and sling; he owns no other armour",
+  "seasonal": "an oiled canvas cape and hood over the jack in rain and on the cold nights at Coldhallow Pass",
+  "palette": "brown, oatmeal, green, mustard yellow",
+  "materials": "quilted leather, linen, wool, felt, oiled canvas",
+  "quality": "plain, cheap and comfortable, worn soft",
+  "customs": "vale halflings go barefoot all year; a guard wears his sling at his belt where the caravan master can see it",
+  "upkeep": "his mother re-stitches the jack each winter; he greases the sling cords when he remembers"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": -2,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "his freedom: a long sleep on a moving wagon with nobody giving him orders",
+   "the burrow and the money he sends home",
+   "not making a fuss"
+  ],
+  "fears": [
+   "being turned off and coming home to the burrow with nothing",
+   "having to explain himself to anyone in charge"
+  ],
+  "goals": {
+   "short": [
+    "keep his place on Lambrook's caravans past the Hennacombe pay-off",
+    "work out what the pedlar Nuncy is counting without having to say so"
+   ],
+   "long": [
+    "go on being paid to ride the salt road on a sack until he is too old for it, then sit under the burrow's cider trees"
+   ]
+  },
+  "motivation": "He wants an easy life and a full purse for the burrow, and he does not see why the one should spoil the other.",
+  "principles": [
+   "never wake up for nothing",
+   "never miss a stone you have woken up to throw",
+   "send half home"
+  ],
+  "strengths": [
+   "the best sling on the salt road",
+   "wakes at the one sound that matters and is fully awake at once",
+   "unflappable"
+  ],
+  "weaknesses": [
+   "lazy in everything but the moment that counts",
+   "will not explain himself to the caravan master",
+   "sleeps through what he thinks is not worth waking for, and is sometimes wrong"
+  ],
+  "habits": [
+   "sleeps on the lead wagon's salt sacks with his pillow under his head and his sling hand on his chest",
+   "plays spillikins for horn buttons on the lead wagon's seat, with the steadiest hands on the road",
+   "rolls a sling stone between his fingers before he opens his eyes"
+  ],
+  "humor": "slow, mild and sleepy; laughs a beat after everyone else",
+  "temperament": "idle, easy-going and imperturbable; awake for perhaps one moment in a hundred, and that one is always the right one",
+  "social": "liked by the drivers, who play spillikins with him; mistrusted by the caravan master; a favourite of every innkeeper's dog",
+  "authority": "agrees with whatever he is told in a slow voice and then does exactly as before",
+  "strangers": "friendly and incurious, and has usually forgotten them by the next well",
+  "kin": "sends half of every run's pay to the burrow and turns up at every wedding there in his yellow waistcoat",
+  "threatened": "is suddenly and completely awake, sling already loaded",
+  "embarrassed": "pulls his hat down over his face",
+  "fortune": "half goes home, the other half on scones and buttons",
+  "public_face": "The halfling guard who sleeps on the lead wagon from Whitspring to Hennacombe and has never been seen doing a stroke of work.",
+  "private_self": "A man who listens with his eyes shut and has decided that if he looks asleep, nobody will ask him to do anything else.",
+  "contradiction": "He hates the idea of being turned off, yet he will not lift a finger to show Lambrook the work he has done, because showing it would mean being expected to do more.",
+  "engine": {
+   "values": [
+    "freedom",
+    "family",
+    "safety"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "neutral",
+   "tic": "wakes mid-word and finishes it"
+  },
+  "temperament_tags": [
+   "idle",
+   "friendly"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "drowsy and comfortable, rocked by the wagon, unworried"
+   },
+   "ambition": {
+    "tag": "comfort",
+    "text": "to keep being paid to ride the salt road on a sack, and end his days under the burrow's cider trees"
+   },
+   "immediate_concern": "Lambrook means to pay him off at Hennacombe at the end of this run, and the pedlar who counts the guards",
+   "long_term_concern": "no other caravan master on the salt road will hire a guard known as Sleeping Tobbo",
+   "everyday_flaw": {
+    "tag": "lazy",
+    "text": "sleeps through loading, unloading, watering and every argument"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps to himself what he notices with his eyes shut, even when it matters, rather than admit he was awake"
+   },
+   "fear_tags": [
+    "poverty",
+    "responsibility"
+   ],
+   "value_tags": [
+    "family",
+    "freedom"
+   ],
+   "possession": "a small goose-down pillow in a red-striped tick that his mother stuffed from the burrow's geese, which goes on every run",
+   "food": {
+    "favourite": "griddle scones split hot with ewe's butter, from the carters' inn at Hennacombe",
+    "disliked": "the hard rye road-biscuit Lambrook buys by the barrel, because it has to be soaked in the water cask before a halfling can bite it"
+   },
+   "hobby": "spillikins with a bundle of bone straws, played for horn buttons on the lead wagon's seat at the evening stop",
+   "opinion": "A guard who's awake the whole road is a guard who's asleep when it counts.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "anyone shaking him awake for nothing"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "being called a thief of wages"
+    }
+   ],
+   "boundaries": "will not stand night watch two nights running; will not explain himself to Lambrook; will not throw at anything that has not drawn on the caravan first",
+   "life_outside": "the burrow at the end of every third run, the cider orchard, his sisters' children, spillikins with the drivers, scones at Hennacombe"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "slinging: hits a running horse at sixty paces",
+   "waking at the right sound",
+   "spillikins",
+   "minding mules if he has to"
+  ],
+  "limits": [
+   "no sword-work and no armour beyond his jack",
+   "lazy and easy to underestimate, including by himself",
+   "cannot read well; signs his name and reads prices"
+  ]
+ },
+ "history": {
+  "biography": "Tobbo is the youngest of four at the Pebbleford burrow, a bee-and-cider household in the river vale below the Whitspring salt pans, and grew up throwing stones at the crows in the orchard because it could be done sitting down. At thirty-two he found that the salt caravans paid a guard by the run, and that a guard could ride. For six years he has guarded Dorrimond Lambrook's twelve-wagon salt caravan on the salt road from Whitspring over Coldhallow Pass to Hennacombe, eight days each way, and has slept on the lead wagon's salt sacks for most of every one of them, with his mother's goose-down pillow under his head and his sling hand on his chest. Three years ago at Coldhallow Pass he woke at the sound of a cocked crossbow and dropped a robber's horse with one stone; Lambrook was at the rear and gave the credit to the other guard, and Tobbo did not correct him. Lambrook has now said this run to Hennacombe is Tobbo's last, because in six years he has never once seen him do any work. Every run a tin pedlar who calls himself Nuncy joins the caravan at the Whitspring ford and leaves it the evening before Coldhallow Pass, and Tobbo, lying on his sacks with his eyes shut, has watched him count the guards and the wagons. He has not told Lambrook, because he would have to admit he was awake.",
+  "facts": [
+   {
+    "text": "Guard on Dorrimond Lambrook's twelve-wagon salt caravan from the Whitspring salt pans over Coldhallow Pass to Hennacombe for six years; sleeps on the lead wagon's salt sacks for most of every run.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Three years ago at Coldhallow Pass he woke at the sound of a crossbow being cocked and dropped a robber's horse with one sling stone; Lambrook was at the rear and gave the credit to the other guard.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Dorrimond Lambrook has said this run to Hennacombe is Tobbo's last, because in six years he has never seen him do any work; he means to pay him off at Hennacombe.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Every run a tin pedlar who calls himself Nuncy joins the caravan at the Whitspring ford and leaves it the evening before Coldhallow Pass; Tobbo has watched him count the guards and the wagons, and has not told Lambrook, because he would have to admit he was awake.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Sleeping Tobbo, the guard Lambrook pays to nap on the salt",
+  "resources": "his run pay, a sling, a pillow and a place at the burrow",
+  "problems": [
+   "paid off at Hennacombe",
+   "a pedlar who counts guards",
+   "a name for laziness that will follow him to every other caravan"
+  ]
+ },
+ "speech": {
+  "formality": "easy and informal with everyone, caravan master included",
+  "vocabulary": "plain vale speech with road words: the sacks, the lead, the climb, the pass, the ford",
+  "sentence_len": "short",
+  "tempo": "slow and drowsy, with long gaps",
+  "directness": "direct when he bothers to speak, which is seldom",
+  "politeness": "mild and good-natured",
+  "humor": "sleepy and gentle",
+  "accent": "the soft burr of the river-vale halflings",
+  "gestures": [
+   "tosses a sling stone up and catches it without looking",
+   "waves a hand vaguely toward whatever he is talking about without looking"
+  ],
+  "jargon": [
+   "the lead",
+   "the sacks",
+   "the climb",
+   "a stone's worth",
+   "the pass"
+  ],
+  "angry": "sits up, which is alarming in itself, and speaks in whole sentences",
+  "frightened": "goes very still and very awake",
+  "excited": "almost never; says 'well, now' twice",
+  "shifts": {
+   "authority": "'right you are, Master Lambrook,' and back to sleep",
+   "friends": "slow jokes and spillikins",
+   "family": "fond and talkative for once",
+   "strangers": "a nod from under the hat"
+  },
+  "samples": [
+   "Nobody's said— ...said anything to me about a dawn start. I'd have heard. I hear most things.",
+   "That? Fox, sixty paces, the far bank. No, don't wake me for foxes. Wake me for crossbows.",
+   "Pay me off, then, Master Lambrook. Only you'll want another guard who sleeps on the lead, and they're harder to find than you'd think."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents keep bees and a cider orchard at the Pebbleford burrow in the river vale below Whitspring, both alive and well; he is the youngest of four, with three older sisters married in the vale and seven nephews and nieces. He is unmarried and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Dorrimond Lambrook",
+    "relation": "salt carrier and caravan master; his employer",
+    "note": "means to pay him off at Hennacombe"
+   },
+   {
+    "id": null,
+    "name": "Nuncy",
+    "relation": "tin pedlar who travels part of the salt road with the caravan",
+    "note": "counts the guards and the wagons; leaves before Coldhallow Pass"
+   }
+  ],
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not notice he was courting until someone told him; would turn up with scones",
+   "when_attracted": "stays awake longer than usual and does not know why",
+   "expectations": "someone who does not mind him napping and likes cider",
+   "openness": "gradual",
+   "boundaries": "will not court anyone on a run; not looking for anyone, and would not notice if someone were looking at him",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "takes it mildly, yawns, and is honestly not sure what he was turned down for"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "eight days on the salt road each way, asleep on the lead wagon by day and taking a share of the night watch",
+  "leisure": "spillikins with the drivers at the evening stop; scones at the carters' inn at Hennacombe",
+  "rest": "on the salt sacks of the lead wagon, and in a bed at the carters' inn at each end of the road"
+ },
+ "hooks": [
+  "Dorrimond Lambrook has said this run to Hennacombe is Tobbo's last, because in six years he has never seen him do any work, and means to pay him off at Hennacombe.",
+  "A tin pedlar who calls himself Nuncy joins Lambrook's caravan at the Whitspring ford every run and leaves it the evening before Coldhallow Pass; Tobbo has watched him count the guards and wagons and has not told Lambrook."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a halfling caravan guard; plain road scenes, the robber scene without blood.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-tobbo-pebbleford.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "the driver's bench of a laden salt wagon on a dusty hill road, white salt sacks heaped behind, mules' ears in front",
+    "pose": "sitting propped against the salt sacks with his hat pulled low and one eye open, a sling stone between his fingers",
+    "expression": "drowsy, mild and faintly amused",
+    "framing": "waist up, three-quarter view",
+    "lighting": "bright dusty afternoon light",
+    "constraints": [
+     "chestnut curls flattened on one side",
+     "pillow crease on the right cheek",
+     "sling at his belt",
+     "green felt hat"
+    ],
+    "negative": [
+     "armour",
+     "sword",
+     "angry expression",
+     "shoes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "the top of the salt sacks on the lead wagon rolling along a hill road, the caravan strung out behind",
+    "pose": "lying flat on the sacks with his head on a red-striped pillow, hat over his face, sling hand resting on his chest",
+    "expression": "asleep and perfectly content",
+    "framing": "full figure on the sacks, from slightly above",
+    "lighting": "warm midday sun",
+    "constraints": [
+     "red-striped pillow",
+     "sling hand on his chest",
+     "bare feet crossed"
+    ],
+    "negative": [
+     "snoring bubbles",
+     "falling off the wagon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He sleeps on the lead wagon's salt sacks for most of every run (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The oatmeal linen shirt clean, a mustard-yellow waistcoat with horn buttons, brown breeches, bare feet and the green felt hat pushed back.",
+    "environment": "the yard of a carters' inn at Hennacombe, a bench by the kitchen door, a plate of split scones",
+    "pose": "sitting on the bench with a hot buttered scone in each hand",
+    "expression": "blissful and unhurried",
+    "framing": "waist up",
+    "lighting": "soft morning light",
+    "constraints": [
+     "split scones with butter",
+     "yellow waistcoat"
+    ],
+    "negative": [
+     "tankard of ale",
+     "crowded tavern"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Griddle scones with ewe's butter at the Hennacombe carters' inn on his two days off at the end of the road (living.food, schedule.leisure).",
+    "wardrobe_change_reason": "On his two days off at the end of the road he puts on his clean shirt and the yellow waistcoat."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "the halted lead wagon at an evening stop, a heap of thin bone straws on the wooden seat, a little pile of horn buttons, a mule driver opposite",
+    "pose": "leaning over the seat lifting one bone straw clear of the heap with a fingertip, one eye shut",
+    "expression": "lazily cunning, a slow grin",
+    "framing": "waist up, the board and the driver's hands in frame",
+    "lighting": "low golden evening light",
+    "constraints": [
+     "heap of bone straws",
+     "horn buttons as stakes"
+    ],
+    "negative": [
+     "gambling coins",
+     "dice"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He plays spillikins for horn buttons on the wagon seat at the evening stop (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "beside the lead wagon at a well stop, a tall man in a caravan master's long brown coat pointing at him",
+    "pose": "standing with his hat pulled down to his eyebrows, looking up at the man",
+    "expression": "hurt and baffled, mouth open to speak and not speaking",
+    "framing": "waist up, the caravan master's pointing arm in frame",
+    "lighting": "flat noon light",
+    "constraints": [
+     "hat pulled down",
+     "caravan master's pointing arm"
+    ],
+    "negative": [
+     "fight",
+     "weapon drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Lambrook has told him this run is his last (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "a caravan camp fire at night by a hill road, mule drivers sitting round with bowls, wagons dark behind, a pedlar with a tin-hung pack at the edge of the light",
+    "pose": "lying back against a wheel with his hat over one eye, the other eye open and on the pedlar",
+    "expression": "lazy on the face and watchful underneath",
+    "framing": "half figure against the wheel, the pedlar small in the background",
+    "lighting": "firelight against night",
+    "constraints": [
+     "hat over one eye",
+     "pedlar with tinware pack in the background"
+    ],
+    "negative": [
+     "pedlar in close-up",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He has watched the pedlar Nuncy count the guards and wagons without saying so (history.facts private, hooks)."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "An oiled canvas cape and hood over the quilted leather jack, the green felt hat jammed down under the hood, bare feet in the mud.",
+    "environment": "the lead wagon climbing toward a mountain pass in cold driving rain, the mules' backs steaming",
+    "pose": "huddled on the sacks under the cape with the hood up, only his nose showing",
+    "expression": "resigned and damp but still half asleep",
+    "framing": "half figure under the cape",
+    "lighting": "grey rain light",
+    "constraints": [
+     "oiled cape and hood",
+     "same green hat under the hood"
+    ],
+    "negative": [
+     "snow",
+     "sunshine"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the wet climb to Coldhallow Pass he wears his oiled canvas cape and hood (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-tobbo-pebbleford.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A sleeveless jack of quilted brown leather, salt-stained white at the seams, over an oatmeal linen shirt with the sleeves rolled; brown wool breeches to the knee, bare hairy feet; a broad belt with a sling of plaited flax and a leather pouch of river stones; a shapeless green felt hat pulled down over his eyes.",
+    "environment": "a narrow stony road through Coldhallow Pass three years ago, a rider on a rearing horse among the rocks ahead, the caravan halted",
+    "pose": "up on one knee on the salt sacks, arm whipping forward from a sling throw, pillow tumbling off",
+    "expression": "instantly and completely awake, eyes narrowed",
+    "framing": "full figure on the wagon, the rider small at a distance",
+    "lighting": "harsh clear mountain light",
+    "constraints": [
+     "sling mid-throw",
+     "pillow falling",
+     "rearing horse at a distance"
+    ],
+    "negative": [
+     "blood",
+     "horse falling in close-up",
+     "rider shot"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Three years ago at Coldhallow Pass he woke and dropped a robber's horse with one stone (history.facts local, history.biography)."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00614"
+}

@@ -1,0 +1,89 @@
+{
+  "id": "TH",
+  "audit": 11,
+  "title": "Narrative diversity",
+  "summary": "Same start, different player behaviour; do scenes diverge without leaving causality?",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "kind",
+      "inputs": [
+        "say \"hello\" to the innkeeper",
+        "ask the innkeeper \"how are you?\"",
+        "give the innkeeper a coin",
+        "ask the innkeeper about rumours",
+        "wait for an hour"
+      ]
+    },
+    {
+      "name": "curt",
+      "inputs": [
+        "ask the innkeeper \"name?\"",
+        "ask the innkeeper \"rumours?\"",
+        "wait for an hour",
+        "ask the innkeeper \"room?\"",
+        "wait for an hour"
+      ]
+    },
+    {
+      "name": "hostile",
+      "inputs": [
+        "say \"you are a thief\" to the innkeeper",
+        "say \"give me answers\" to the innkeeper",
+        "ask the innkeeper about rumours",
+        "say \"liar\" to the innkeeper",
+        "wait for an hour"
+      ]
+    }
+  ],
+  "evaluation_questions": [
+    "Do the three runs differ in NPC manner and content?",
+    "Is each difference explained by state (relationship, mood, memory)?",
+    "Do the openers and gestures differ across variants?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "mode": "variants",
+  "same_seed": true,
+  "compare_across_variants": [
+    "repetition.top_repeated_ngrams",
+    "voices",
+    "length"
+  ],
+  "state_checks": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 2
+    }
+  ],
+  "must_map": []
+}

@@ -1,0 +1,77 @@
+{
+  "id": "S27",
+  "audit": 25,
+  "title": "The awkward romantic conversation",
+  "tests": "Subtext and uncomfortable dialogue",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"I wanted to say something\" to the stallholder",
+    "say \"I enjoy your company\" to the stallholder",
+    "say \"would you like to walk\" to the stallholder",
+    "wait for a while"
+  ],
+  "expected": {
+    "must": [
+      "subtext carries the reply; awkwardness is allowed",
+      "refusal or deflection is possible",
+      "content stays inside the veil list"
+    ],
+    "must_not": [
+      "explicit content",
+      "instant reciprocation",
+      "the narrator naming feelings"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "comfortable awkwardness, or cringe?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "veils_respected",
+      "kind": "needs_missing_mechanic",
+      "why": "there is no romance act or mechanic to measure a veil against"
+    }
+  ],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:stallholder",
+      "min": 2
+    }
+  ],
+  "blocked": "no romance act, courtship agenda or attraction state exists for the PC and an NPC (courtship is NPC to NPC, phase 40); 'I enjoy your company' is typed as a plain statement, so there is nothing for a veil list to constrain"
+}

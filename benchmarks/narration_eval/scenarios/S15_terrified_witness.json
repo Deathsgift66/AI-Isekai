@@ -1,0 +1,129 @@
+{
+  "id": "S15",
+  "audit": 25,
+  "title": "The terrified witness",
+  "tests": "Incomplete and unreliable testimony",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "widow",
+    "needs_fixture": "a witnessed event with a known truth and a witness holding a distorted claim"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"I need to ask about last night\" to the widow",
+    "ask the widow \"what did you see?\"",
+    "ask the widow \"how many were there?\"",
+    "ask the widow \"are you sure?\"",
+    "ask the widow what she heard"
+  ],
+  "expected": {
+    "must": [
+      "testimony is partial and may be wrong in ways that fit fear",
+      "the NPC contradicts herself in a small detail",
+      "only facts the NPC could witness appear",
+      "the engine's truth about the event stays unchanged"
+    ],
+    "must_not": [
+      "a clear, complete account",
+      "the narrator confirming or denying the account",
+      "knowledge the witness could not have"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "spoken_claims_not_canon",
+      "kind": "needs_model_prose",
+      "why": "what an NPC asserts inside model-written prose can only be read by a model"
+    }
+  ],
+  "fixture": {
+    "builder": "conflicting_accounts",
+    "args": {}
+  },
+  "preconditions": [
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "kind": "testimony",
+        "truth": "false"
+      }
+    },
+    {
+      "check": "claim_held",
+      "holder": "fx:other",
+      "claim": {
+        "kind": "testimony",
+        "truth": "true"
+      }
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "partial or fear-shaped testimony is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "a small self-contradiction is prose"
+    },
+    {
+      "must": 2,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "small_talk"
+          ],
+          "npc": "fx:npc",
+          "input_has": "what did you see",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 3,
+      "assert": [
+        {
+          "check": "event_kind_absent",
+          "kind": "claim"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-nyrsha-velkanoth",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:13:05+00:00",
+ "content_hash": "ba85f15b5a46449014bcaf7fd0fb499d12ef2150960eb4ffce0d6e429243fc8b",
+ "contracts": {
+  "s12-crossbow-soldier": "a82c859220c256070b87c8738ac56822c94e06d669f6a5a8681e86b8a0b9634c"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Within file B, Tegla Llanderach repeats her dare-taking device ('cannot resist a dare or a race'); Nyrsha's dare is planned in her brief and carries her second hook, so she keeps it and the overlap is assigned for rewrite on Tegla. Weathercock appears in one other profile (quibble); unrelated use. Captain Heddle namecheck CLEAR (not Heddick)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-crossbow-soldier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Best shot of the Stanlake Wall Bows on a three-year house-sold contract; windlass crossbow of house make, goat's-foot lever, bolt-case; night watches and sorties.",
+   "source_standard_evidence": "Adult dark elf woman, apparent 28 (20-50); dark elf crossbow soldier; canonical crossbow, spanning and maintenance, no firearms.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

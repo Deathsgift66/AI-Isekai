@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ubruka-of-the-drownreach",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:40:27+00:00",
+ "content_hash": "02a57faed7c485e69d12055e0b76d807a4ac36f257f5fb3fc8662a4cb986a2ae",
+ "contracts": {
+  "s40-tragic-antagonist": "40c8e885a8ec659203362e5e089d33076eb415b28bcc606c596583151abce91a"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature (watching the valley drown) is the defining established moment; forearm scars correctly omitted from its constraints. Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-tragic-antagonist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Clan-chief whose farmland lies under the Cauldwell reservoir, raiding the dam (facts 0-3); displaced leader, tragic antagonist sliding toward drowning a town.",
+   "source_standard_evidence": "Adult orc woman apparent 47; stakes described as plans and tendencies, no scripted reaction. Motif 'displaced leader' (index 3).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

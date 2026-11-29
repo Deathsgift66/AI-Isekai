@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pimbeck-sluicewright",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pimbeck Sluicewright",
+  "preferred_name": "Pimbeck",
+  "titles": [
+   "Commissioner of Drains and Privies of Ostermouth"
+  ],
+  "pronunciation": "PIM-bek SLOOS-rite",
+  "aliases": [
+   "Pimbeck of the Drains",
+   "Commissioner Plughole",
+   "Lamplegs"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 104,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome foothill workshops, sanitation commissioner of a river city",
+  "origin": "the Tinmallow pump workshop in the Karn foothills",
+  "social_class": "salaried city officer of a gnome workshop family",
+  "class_band": "middling",
+  "occupation": "commissioner of drains, cesspit carts and public privies for the river city of Ostermouth",
+  "roles": [
+   "s11-sanitation-commissioner"
+  ],
+  "engine_role": null,
+  "faction": "the City of Ostermouth (salaried commissioner); the Sluicewright workshop of the Karn foothills",
+  "languages": [
+   "Common",
+   "Gnomish",
+   "Dwarvish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the drain office under the Fish Steps in Ostermouth, and anywhere below the streets",
+   "availability": "in the drain office at the dawn bell; down the drains or out with the carts most of the day; at the privies on inspection days, Tyrday and Freyday",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 102,
+  "build": "small, wiry and quick, all elbows and knees",
+  "body_build": "slight",
+  "proportions": "long thin fingers and a large head for his body",
+  "skin": "pinkish and weathered, red at the cheeks and nose from cold drain air",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "carrot red going sandy",
+   "length": "chin length",
+   "texture": "wild, wiry and standing out from the head",
+   "style": "jammed under the leather cap, sticking out on both sides"
+  },
+  "eyes": {
+   "color": "blue",
+   "shape": "very large and round, bright and wide open"
+  },
+  "face": {
+   "structure": "round-cheeked with a pointed chin",
+   "brows": "bushy red brows, one partly singed short",
+   "nose": "long, thin and pointed, usually pink",
+   "lips": "wide and mobile, nearly always talking",
+   "jaw": "small and pointed"
+  },
+  "facial_hair": "long red side-whiskers, no beard",
+  "species_features": "gnome: small and wiry, large bright eyes, long fingers, lightly pointed ears",
+  "marks": [
+   "a wide gap between his front teeth",
+   "a half-singed right eyebrow from a candle in a gas pocket"
+  ],
+  "posture": "bounces on his toes and points at things",
+  "grooming": "washes thoroughly twice a day, which he will tell you about",
+  "accessories": [
+   "a brass candle-holder on his cap",
+   "a folding measuring rod",
+   "a ring of iron drain keys"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "tooth"
+  },
+  "master": "A small, wiry, quick gnome man in middle age, 102 cm, all elbows and knees, with long thin fingers and a large head. Wild wiry carrot-red hair going sandy, chin length, jammed under a leather cap with a brass candle-holder and sticking out at both sides; long red side-whiskers. Very large round bright blue eyes under bushy red brows, the right one half-singed. A round-cheeked face, a long thin pink nose, a pointed chin and a wide grin with a gap between the front teeth; lightly pointed ears. Weathered pinkish skin. He wears a many-pocketed waxed brown leather coat, a mustard-yellow scarf and oiled leather waders turned down at the knee.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+  "work": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+  "travel": "the same coat with an oilskin hood and a pack of drawings in a waxed tube",
+  "formal": "a dark blue city officer's coat with brass buttons and the Ostermouth ship badge, worn for council sessions, with the mustard scarf he will not give up",
+  "combat": null,
+  "seasonal": "a fleece lining buttoned into the coat in winter; waders all year",
+  "palette": "brown leather, mustard yellow, dark blue for best",
+  "materials": "waxed leather, wool, oiled leather",
+  "quality": "practical, well made and well scrubbed",
+  "customs": "the Sluicewright workshop's brass sluice-gate pin on the scarf",
+  "upkeep": "scrubs the waders and coat himself every evening in the office trough"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "knowing exactly where every drop of the city's water goes, and why",
+   "keeping the Fishmarket's cellar households dry when the river rises",
+   "the Sluicewright workshop's way of building: simple, strong and mendable"
+  ],
+  "fears": [
+   "the river backing into the Fishmarket cellars at night again, with families asleep below the street",
+   "being remembered as a joke about privies"
+  ],
+  "goals": {
+   "short": [
+    "raise the last hundred and seventy silver for the relief culvert without handing the millers' guild its sluice keys",
+    "get a drain crew into Mistress Marrask's vaults to survey the culvert's line"
+   ],
+   "long": [
+    "put a relief culvert under every low street in Ostermouth that floods, not just the Fishmarket",
+    "send the culvert drawings home to the Sluicewright workshop as their best river work"
+   ]
+  },
+  "motivation": "He thinks drains are the most important and interesting thing a city has, and he wants no one in the low streets ever again to wake with the river coming in at the cellar door.",
+  "principles": [
+   "all water goes somewhere; find out where",
+   "a drain is for everyone or it is for nobody",
+   "never ask a crew to go where you have not been"
+  ],
+  "strengths": [
+   "knows every drain, culvert and cesspit in the city by heart",
+   "tireless and cheerful in filthy work",
+   "loved by the night crews, whom he pays on time"
+  ],
+  "weaknesses": [
+   "cannot tell when someone is laughing at him",
+   "talks about drains at supper, at length",
+   "starts new schemes before old ones are paid for"
+  ],
+  "habits": [
+   "asks where your water goes",
+   "draws sluice gates on any flat surface",
+   "raps his measuring rod on every drain grating he passes"
+  ],
+  "humor": "bright, earthy and punning; delights in privy jokes as long as they are his",
+  "temperament": "energetic, cheerful and eager; unembarrassable",
+  "social": "friend of every night carter, washerwoman and drain crew; a figure of fun on the council",
+  "authority": "polite to the council and puzzled that it does not share his enthusiasm",
+  "strangers": "greets them like long-lost friends and asks about their drains",
+  "kin": "writes cheerful letters home to the foothills every month",
+  "threatened": "talks faster and backs toward the nearest drain cover",
+  "embarrassed": "never, as far as anyone has seen",
+  "fortune": "would build the culvert the next morning",
+  "public_face": "Ostermouth's cheerful little drain commissioner, who talks about privies the way other people talk about poetry.",
+  "private_self": "A gnome who went down the Fishmarket drain on a rope because whole families were asleep in those forty cellars, and who has not slept through a night of spring rain since.",
+  "contradiction": "He laughs harder than anyone at privy jokes, and the one joke he will walk out on is anyone calling the Fishmarket cellars 'the river baths'.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "safety",
+    "mercy"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "asks where your water goes"
+  },
+  "temperament_tags": [
+   "energetic",
+   "eccentric"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "buoyant and busy, smelling faintly of the drains"
+   },
+   "ambition": {
+    "tag": "reform",
+    "text": "a relief culvert under the Fish Steps to carry spring flood water from the Fishmarket drain to the river below the weir"
+   },
+   "immediate_concern": "raising the last hundred and seventy silver for the relief culvert by subscription before the millers' guild's offer, and its price, is the only money left on the table",
+   "long_term_concern": "a spring flood bigger than the one ten years ago, coming before the relief culvert is built",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "describes the contents of the drains in detail to people who are eating"
+   },
+   "significant_flaw": {
+    "tag": "naive",
+    "text": "cannot see when a powerful person is using him or laughing at him, and so trusts the wrong offers"
+   },
+   "fear_tags": [
+    "deep_water",
+    "being_forgotten"
+   ],
+   "value_tags": [
+    "knowledge",
+    "community",
+    "craftsmanship"
+   ],
+   "possession": "the brass sluice-gate pin of the Sluicewright workshop, given to him when he took the workshop name at thirty-five",
+   "food": {
+    "favourite": "fried river smelt with vinegar from the stall at the top of the Fish Steps",
+    "disliked": "anything jellied, which reminds him too much of what he clears out of gratings"
+   },
+   "hobby": "kite-flying from the Ostermouth bridge on windy Restdays, with kites he builds himself",
+   "opinion": "A city is only as clean as its lowest street, and Ostermouth's lowest street is very low indeed.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "his drains called a joke"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "children sleeping in a cellar below the flood line"
+    }
+   ],
+   "boundaries": "will not send a crew into a drain he has not checked himself; will not let any guild hold the keys to a public sluice",
+   "life_outside": "his kites on the bridge, monthly letters to the foothills, and the night carters' supper on Market evening"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "laying out and repairing drains, culverts and sluice gates",
+   "managing the cesspit carts, night crews and privy cleaners",
+   "surveying falls and levels with rod and water level",
+   "building working models of water works"
+  ],
+  "limits": [
+   "no power to spend city money without the council",
+   "no say over the mill weir or its water rights, which belong to the river millers' guild",
+   "too small to work some of the old brick culverts without a crew to lower him"
+  ]
+ },
+ "history": {
+  "biography": "Pimbeck was born a hundred and four years ago in the Tinmallow pump workshop in the Karn foothills, and at thirty-five he went over to the Sluicewright workshop, mill-sluice and weir builders, and took its name, as everyone who works there does. Thirty years ago the workshop sent him to Ostermouth to build the city's new weir sluice, and he stayed. In his first spring the river came halfway up the Fish Steps, and he has watched it rise every spring since. Ten years ago, in the spring flood, he went down the Fishmarket drain on a rope and cleared the grating that was backing the river into forty cellars where families were asleep; the council made him commissioner the next year. He runs the city's drains, the twenty-two public privies and the nine cesspit carts and their night crews, and keeps the drain office under the Fish Steps as the Sluicewright workshop's river shop. Last spring the council voted half the three hundred and forty silver for a relief culvert under the Fish Steps, to carry spring flood water from the Fishmarket drain to the river below the weir, and he is raising the other hundred and seventy by subscription. The river millers' guild has offered the whole hundred and seventy if the guild holds the keys to the culvert's sluice gates. The culvert's line runs under the bonded wine vaults of the factor Odalie Marrask at the foot of the Fish Steps; she has twice refused his crews entry, and the city's old drain map shows a disused brick culvert beneath her vaults running down to the river below the customs post.",
+  "facts": [
+   {
+    "text": "Commissioner of Drains and Privies of Ostermouth for nine years; runs the city drains, twenty-two public privies and nine cesspit carts and their night crews.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Ten years ago, in the spring flood, Pimbeck went down the Fishmarket drain on a rope at night and cleared the grating that was backing the river into forty cellars where families were asleep.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last spring the council voted half of the three hundred and forty silver for a relief culvert under the Fish Steps to carry spring flood water from the Fishmarket drain to the river below the weir; Pimbeck is raising the other hundred and seventy by subscription from lower-town householders.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The river millers' guild has offered the remaining hundred and seventy silver if the guild holds the keys to the culvert's sluice gates. Opening the relief gate in a flood would lower the head of water that drives the mills, and Pimbeck believes the millers would keep it shut while their wheels turn.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The culvert's line runs under the bonded wine vaults of the factor Odalie Marrask at the foot of the Fish Steps. She has twice refused the drain crew entry, and the city's old drain map shows a disused brick culvert beneath her vaults running down to the river below the customs post.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "cheerful, tireless, a little ridiculous, and the reason the Fishmarket cellars stay dry",
+  "resources": "a commissioner's salary, the drain office and its crews, the city's drain keys, and subscription pledges toward the culvert",
+  "problems": [
+   "the last hundred and seventy silver and the millers' price",
+   "Mistress Marrask's locked vaults",
+   "a council that half-funds him and treats him as a joke"
+  ]
+ },
+ "speech": {
+  "formality": "chatty and friendly",
+  "vocabulary": "drain, sluice and level words, Gnomish exclamations",
+  "sentence_len": "medium",
+  "tempo": "very fast",
+  "directness": "direct and enthusiastic",
+  "politeness": "warm and oblivious",
+  "humor": "earthy",
+  "accent": "quick foothill Gnomish lilt in his Common",
+  "gestures": [
+   "draws a sluice gate in the air with a finger",
+   "raps the measuring rod on the ground for emphasis"
+  ],
+  "jargon": [
+   "fall",
+   "leat",
+   "culvert",
+   "grating",
+   "scour",
+   "backflow"
+  ],
+  "angry": "goes red to the side-whiskers and quotes the drain by-laws",
+  "frightened": "talks even faster",
+  "excited": "hops",
+  "shifts": {
+   "authority": "eager and earnest",
+   "friends": "cheerful and full of drain stories",
+   "family": "affectionate letters",
+   "strangers": "instantly friendly and curious"
+  },
+  "samples": [
+   "Where does your water go? No, truly, after the gutter. Down Cooper's Lane, under the Fish Steps, and then? Nobody knows! I know.",
+   "Spring flood comes down the Fishmarket drain, the relief gate lifts, whoosh, out under the Fish Steps and into the river below the weir, and forty cellars stay dry. Imagine it.",
+   "Mistress Marrask, your vaults are on my map, and so is the old culvert under them. I only want to measure it. For now."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Born in the Tinmallow pump workshop, where his parents and two sisters still work under the Tinmallow name; he took the Sluicewright name at thirty-five when he joined that workshop, as gnome custom has it, and writes home every month. Never married; lives in two rooms above the drain office.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Odalie Marrask",
+    "relation": "wine factor with bonded vaults at the foot of the Fish Steps",
+    "note": "has twice refused his crews entry to her vaults, over a disused culvert on the old drain map"
+   },
+   {
+    "id": null,
+    "name": "the river millers' guild",
+    "relation": "possible funders of the culvert",
+    "note": "offer the last hundred and seventy silver for the keys to its sluice gates"
+   },
+   {
+    "id": null,
+    "name": "the Ostermouth night carters",
+    "relation": "his crews",
+    "note": "eat supper with him on Market evening"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "has never noticed being courted; would court, if ever, by showing someone the weir sluice at dawn",
+   "when_attracted": "explains the drains to that person at great length and thinks it is going well",
+   "expectations": "someone who does not mind the smell or the subject",
+   "openness": "open",
+   "boundaries": "not looking; the drains have his whole attention, and he says so cheerfully",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "does not notice, and goes on being friendly"
+  }
+ },
+ "schedule": {
+  "work": "drain office from the dawn bell; drains and carts all day; privy inspections on Tyrday and Freyday",
+  "leisure": "kites on the bridge on windy Restdays; the carters' supper on Market evening",
+  "rest": "two rooms above the drain office under the Fish Steps"
+ },
+ "hooks": [
+  "Pimbeck still needs a hundred and seventy silver for the relief culvert that would keep the Fishmarket cellars dry; the river millers' guild will pay it all if it holds the sluice keys, and he believes they would keep the gate shut in a flood to keep their wheels turning.",
+  "The culvert's line runs under Odalie Marrask's bonded wine vaults; she has twice refused his crews entry, and the city's old drain map shows a disused brick culvert under them running to the river below the customs post."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a city officer in working leathers; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pimbeck-sluicewright.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "a brick-vaulted drain junction under Ostermouth, water running in a channel, iron gratings, lamps on hooks",
+    "pose": "standing on a ledge beside the channel, pointing his measuring rod at a sluice gate",
+    "expression": "delighted enthusiasm, mid-explanation",
+    "framing": "full figure, three-quarter view",
+    "lighting": "candle on his cap and lamplight on wet brick",
+    "constraints": [
+     "brass candle-holder on the cap",
+     "mustard scarf",
+     "gap-toothed grin"
+    ],
+    "negative": [
+     "modern pipes",
+     "machinery",
+     "monsters"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "a narrow lower-town street at dawn, a cesspit cart and its night crew at a courtyard gate",
+    "pose": "checking a tally board with the crew foreman, rod tucked under his arm",
+    "expression": "brisk and friendly",
+    "framing": "full figure with the cart",
+    "lighting": "grey dawn and a lantern on the cart",
+    "constraints": [
+     "ordinary crew, no named people",
+     "cesspit cart with barrels"
+    ],
+    "negative": [
+     "filth shown in detail",
+     "rats in focus"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He runs the city's cesspit carts and night crews (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "the drain office under the Fish Steps, walls covered with drain maps, a working model of a sluice on a table",
+    "pose": "drawing on a wall map with chalk while eating fried smelt from a paper cone",
+    "expression": "cheerful concentration",
+    "framing": "waist up",
+    "lighting": "lamplight in a low vaulted room",
+    "constraints": [
+     "drain maps",
+     "paper cone of fried smelt"
+    ],
+    "negative": [
+     "luxury",
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His office routine and his favourite fried smelt (schedule.work, living.food)."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "the Ostermouth river bridge on a windy afternoon, a striped box kite high above the river",
+    "pose": "leaning back on the parapet with the kite line wound round both hands",
+    "expression": "pure, gap-toothed joy",
+    "framing": "full figure",
+    "lighting": "bright breezy daylight",
+    "constraints": [
+     "homemade box kite",
+     "river and roofs below"
+    ],
+    "negative": [
+     "storm",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Restday hobby of kite-flying from the bridge (living.hobby)."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "the drain office under the Fish Steps after dark, the relief culvert drawings pinned on the wall behind him",
+    "pose": "standing holding the millers' letter of offer in both hands, staring at it",
+    "expression": "the grin gone, torn and uneasy",
+    "framing": "waist up",
+    "lighting": "late afternoon light through high windows",
+    "constraints": [
+     "millers' letter in his hands",
+     "culvert drawings on the wall behind"
+    ],
+    "negative": [
+     "tears",
+     "shouting crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The millers' guild's offer of the last hundred and seventy silver for the sluice keys (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "a lower-town tavern back room on Market evening, night carters in work clothes round a long table of bread and stew",
+    "pose": "standing on a bench to tell a story, arms wide",
+    "expression": "beaming from ear to ear",
+    "framing": "waist up among the carters",
+    "lighting": "warm firelight",
+    "constraints": [
+     "ordinary carters, no named people"
+    ],
+    "negative": [
+     "brawl",
+     "nobles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Supper with the night carters on Market evening (living.life_outside)."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark blue city officer's coat with brass buttons and the Ostermouth ship badge, clean grey breeches, polished buckled shoes instead of waders, and the mustard-yellow scarf wound twice round the neck.",
+    "environment": "the steps of the Ostermouth council house, with a rolled drawing and a subscription list",
+    "pose": "holding out the subscription list to a passing householder",
+    "expression": "hopeful and earnest",
+    "framing": "full figure",
+    "lighting": "clear morning light",
+    "constraints": [
+     "rolled drawing",
+     "subscription list",
+     "mustard scarf"
+    ],
+    "negative": [
+     "armour",
+     "jewels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He is raising the last hundred and seventy silver for the relief culvert by subscription (history.facts local, goals.short).",
+    "wardrobe_change_reason": "He wears his officer's coat (wardrobe.formal) when he goes to the council house to raise subscriptions."
+   },
+   {
+    "id": "npc-pimbeck-sluicewright.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A knee-length waxed brown leather coat with a great many pockets, a mustard-yellow wool scarf wound twice round the neck, oiled leather waders turned down below the knee, a leather cap with a brass candle-holder on the brow, and a measuring rod and a ring of drain keys at his belt.",
+    "environment": "the Fishmarket drain in flood ten years ago, brown water roaring through a brick culvert, a choked iron grating",
+    "pose": "hanging on a rope waist-deep in the flood, wrenching debris from the grating with both hands",
+    "expression": "grim, soaked determination",
+    "framing": "waist up in the water",
+    "lighting": "a lantern lowered from above",
+    "constraints": [
+     "rope round his waist",
+     "choked grating"
+    ],
+    "negative": [
+     "drowning",
+     "corpses"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "An established accomplishment: he cleared the Fishmarket grating in the spring flood ten years ago (history.facts public)."
+   }
+  ]
+ },
+ "source": "authored",
+ "unit": "u00508"
+}

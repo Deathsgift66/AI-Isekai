@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-seventh-of-the-ferry-silt",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:59:42+00:00",
+ "content_hash": "6f4ac1ceefdb6094d21f56205f248a6f2b33696a76b168c4851ba9e99f3901ce",
+ "contracts": {
+  "s38-monster-human-trade-negotiator": "84eaca8a185736bc0b55ee77f5147285ca097676b0e6991de891a3f1b76a838b"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'every seventh day' -> Restday; interpreter sameness resolved on npc-ithrel-dunning's side."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up at the table'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-monster-human-trade-negotiator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Interpreter and intermediary at the Mudlow Staithe tally-house for twelve years; four languages; brokering the reed-cutting dispute.",
+   "source_standard_evidence": "Motif 3 'bilingual intermediary'; tilts deals toward the marsh as a private fact; ordinary livelihood.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

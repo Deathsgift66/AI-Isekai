@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bareth-of-the-bramblefall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Bareth of the Bramblefall",
+  "preferred_name": "Bareth",
+  "titles": [],
+  "pronunciation": "BAR-eth",
+  "aliases": [
+   "the elf hedger (human parishes)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 210,
+  "life_stage": "adult",
+  "species": "wood_elf",
+  "culture": "wood elf band, long exiled, hedge-layer in human country",
+  "origin": "a canopy-town of the Bramblefall band in the deep forest; cast out eighty years ago; for fifty winters a hedge-layer in the human parishes along the forest's edge",
+  "social_class": "poor; an itinerant hedge-layer paid by the chain of hedge, with no band, house or land",
+  "class_band": "poor",
+  "occupation": "itinerant hedge-layer in the human parishes; formerly weather-singer of the Bramblefall band",
+  "roles": [
+   "s40-villain-seeking-redemption"
+  ],
+  "engine_role": null,
+  "faction": "none; cast out by the Bramblefall",
+  "languages": [
+   "Wood elven",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "road",
+    "wilderness"
+   ],
+   "site": "the hedgerows of the human parishes along the forest edge in winter; the burned ground of the Larchmere forest from spring to autumn",
+   "availability": "on a hedge-line somewhere in the forest-edge parishes from the first frosts to the thaw; in the deep forest, and hard to find, from spring to autumn",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid",
+  "age_class": "long_lived"
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 179,
+  "build": "lean and long-limbed, stooped a little at the shoulders, with ropy forearms",
+  "body_build": "lean",
+  "proportions": "long arms and legs, long narrow hands",
+  "skin": "green-bronze, weathered and dry, the backs of the hands and forearms crossed with fine white thorn scars",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black-brown, dull",
+   "length": "cropped close to the skull",
+   "texture": "coarse",
+   "style": "cut short with a knife, without a single braid or token, as it has been since his braids were cut"
+  },
+  "eyes": {
+   "color": "deep moss green",
+   "shape": "long and narrow, shadowed, slow to meet another's"
+  },
+  "face": {
+   "structure": "long and gaunt, with sharp cheekbones and hollow temples",
+   "brows": "straight and dark, drawn low",
+   "nose": "long and thin",
+   "lips": "thin, set in a downward line",
+   "jaw": "long and narrow"
+  },
+  "facial_hair": "none",
+  "species_features": "wood elf: long pointed ears, green-bronze skin, an elf's ageless face; no braids and no tokens of the dead, which marks him as cast out to any wood elf who sees him",
+  "marks": [
+   "fine white thorn scars crossing the backs of both hands and forearms",
+   "a ragged stub where the longest braid at his left temple was cut close to the scalp"
+  ],
+  "posture": "stands with his head lowered and his weight on the billhook's haft, looking at the ground or the sky but not at people",
+  "grooming": "clean but rough; hair hacked short again whenever it grows; nails broken from the work",
+  "accessories": [
+   "a billhook in a leather sheath",
+   "heavy hedger's mitts on a cord",
+   "a canvas bag of acorns"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A lean, long-limbed wood elf man with the ageless face of someone about forty, 179 cm, a little stooped, with ropy forearms. Coarse black-brown hair hacked short to the skull, with no braids or tokens at all and a ragged stub at the left temple. Long, narrow, deep moss-green eyes, shadowed and lowered, under straight dark brows; a long gaunt face with sharp cheekbones, hollow temples, a long thin nose and thin lips set downward. Long pointed ears and weathered green-bronze skin, the backs of his hands crossed with fine white thorn scars. He wears a thick leather jerkin over a moss-green tunic, with a billhook at his belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A hooded cloak of brown-green wool much patched over the moss-green tunic, the leather leggings and soft boots, a canvas bag of acorns and a short spade tied across his back, the billhook at his belt.",
+  "work": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+  "travel": "the patched cloak, the acorn bag and the short spade on his back",
+  "formal": "none; he has refused every supper he was invited to",
+  "combat": null,
+  "seasonal": "a sheepskin over the jerkin on the coldest hedge-lines",
+  "palette": "undyed leather, moss green and earth brown",
+  "materials": "leather, wool, canvas",
+  "quality": "worn thin and mended with hedger's twine",
+  "customs": "wears no braid and no token of the dead, as a cast-out elf must",
+  "upkeep": "patches his own cloak and oils his mitts each evening by the brash fire"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": -1,
+   "temper": -1,
+   "pride": -2,
+   "sociability": -2
+  },
+  "values": [
+   "care for the burned ground, one planted oak at a time",
+   "the faith of the Green Road: the wood remembers every tree that burned",
+   "staying safe from recognition by anyone of the Larchmere"
+  ],
+  "fears": [
+   "a Larchmere survivor looking at his face and knowing it",
+   "dying before the replanted forest closes over the burn"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to take the Broadley hedging contract under a Larchmere forester",
+    "plant the spring's acorns in the eastern edge of the burn"
+   ],
+   "long": [
+    "see the burned Larchmere ground closed under a canopy again",
+    "die without being thanked for any of it"
+   ]
+  },
+  "motivation": "He wants the forest he burned to grow back, and he does not want anyone to forgive him for it, because forgiveness would be something he took.",
+  "principles": [
+   "accept the pay, never the thanks",
+   "never work weather again",
+   "never lie about what he did if asked to his face"
+  ],
+  "strengths": [
+   "a master hedger; his hedges stand forty years",
+   "knows trees, seed and soil better than any forester",
+   "patient through cold, wet and solitude"
+  ],
+  "weaknesses": [
+   "refuses kindness to the point of rudeness",
+   "lets guilt make his decisions",
+   "will not speak up even when he is right"
+  ],
+  "habits": [
+   "glances at the sky before he speaks",
+   "gives each oak he plants the name of a tree that burned",
+   "sleeps by the brash fire of the day's hedge, not under a roof"
+  ],
+  "humor": "almost none; a short breath through the nose at the weather",
+  "temperament": "gloomy, quiet and withdrawn; expects the worst of himself and is seldom surprised",
+  "social": "known in nine forest-edge parishes as the elf hedger who comes with the frost and goes with the thaw; liked for his work, puzzled over for his refusals",
+  "authority": "does what he is paid to do and says nothing",
+  "strangers": "nods and keeps working",
+  "kin": "none speak to him; he has not seen his band in eighty years",
+  "threatened": "lowers his head and waits",
+  "embarrassed": "turns back to the hedge",
+  "fortune": "buys seed and saplings and sleeps outside anyway",
+  "public_face": "A silent wood elf hedge-layer who comes to the forest-edge parishes every winter, lays the best hedges in the county, takes his pay and refuses every supper.",
+  "private_self": "The weather-singer of the Bramblefall who sang a drought over a rival band's forest eighty years ago, watched it burn, and has planted oaks in its ashes every year since.",
+  "contradiction": "He says he wants no forgiveness and refuses every thanks, yet every spring he walks back to the Larchmere to plant, as if the oaks might one day speak for him.",
+  "engine": {
+   "values": [
+    "mercy",
+    "faith",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "glances skyward before speaking"
+  },
+  "temperament_tags": [
+   "gloomy",
+   "quiet"
+  ],
+  "humor_style": "none",
+  "living": {
+   "baseline_mood": {
+    "tag": "melancholy",
+    "text": "heavy, quiet and steady, a little lighter with a billhook in his hand"
+   },
+   "ambition": {
+    "tag": "redemption",
+    "text": "to give back what he burned, tree by tree, without asking anything for it"
+   },
+   "immediate_concern": "the Broadley hedging contract, four miles for six gold, would put him under Ulvane of the Larchmere",
+   "long_term_concern": "Larchmere families have begun to come back to the forest where he plants",
+   "everyday_flaw": {
+    "tag": "self_pity",
+    "text": "turns every kindness into proof of how little he deserves it"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has hidden the truth for eighty years and calls it shame rather than cowardice"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "fire"
+   ],
+   "value_tags": [
+    "nature",
+    "compassion",
+    "faith"
+   ],
+   "possession": "the cut braid from his left temple, wound with its tokens of the dead and kept in a leather pouch he never opens",
+   "food": {
+    "favourite": "crab apples baked in the ashes of the day's hedge-brash fire",
+    "disliked": "rich feast food, roasts and sweet pies, which farmers press on him in thanks"
+   },
+   "hobby": "watching rookeries along his winter round and knowing each by its number of nests",
+   "opinion": "The humans lay hedges better than they plant woods, and the elves the other way round; neither will learn from the other.",
+   "triggers": [
+    {
+     "tag": "praise",
+     "text": "being thanked or praised for his work"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "drought, dry winds or any talk of the old burning of a forest"
+    }
+   ],
+   "boundaries": "takes no thanks, no feasts and no roof; never sings; never speaks of the Bramblefall",
+   "life_outside": "the rookeries of his winter round, planting in the burned Larchmere ground from spring to autumn, and the brash fire at the end of each hedge-day"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "laying and plashing hedges in the forest-edge style",
+   "planting, seed-saving and tree lore",
+   "living rough in any weather",
+   "moving quietly in deep forest"
+  ],
+  "limits": [
+   "has not worked weather in eighty years and has sworn never to",
+   "no band, no standing and no welcome among wood elves",
+   "poor; owns only his tools, his cloak and his seed"
+  ]
+ },
+ "history": {
+  "biography": "Bareth was born to the Bramblefall, a wood elf band of the deep forest, and grew up to be its weather-singer, who coaxed rain to the band's groves. Eighty years ago, at a hundred and thirty, in a feud with the neighbouring Larchmere band over hunting rights in a shared valley, he sang a drought wind over the Larchmere's half of the forest for a whole summer. In late summer it caught fire. The Larchmere canopy-town burned and four of its people died. His own band's elders cut his braids and cast him out. He has not sung since. Every year from spring to autumn he walks into the burned ground and plants oaks, giving each the name of a tree that burned; the first are eighty years old now. For fifty winters he has laid hedges in the human parishes along the forest's edge, where he takes the pay and refuses every supper, every gift and every thanks. This year the Larchmere families have begun to come back to the forest he burned, and the largest hedging contract of the winter, at Broadley, is under a forester of the Larchmere.",
+  "facts": [
+   {
+    "text": "A silent wood elf hedge-layer who has worked the forest-edge parishes every winter for fifty years and refuses every supper, gift and thanks.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Jocasta Kesterby, steward at Broadley, has offered him the winter's largest hedging contract, four miles of hedge for six gold; Broadley's new forester is Ulvane of the Larchmere.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has planted oaks in the burned ground of the Larchmere forest for eighty years, and the oldest now hold a canopy; Larchmere families have begun to come back to it, and he still goes there every spring.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Eighty years ago, as weather-singer of the Bramblefall, he sang a drought wind over the Larchmere forest in a feud over hunting rights; the canopy-town burned, four of the Larchmere died, and his own band cut his braids and cast him out.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the best hedger in nine parishes and the rudest guest; children are told not to bother the elf",
+  "resources": "his tools, a cloak, a bag of acorns and a winter's pay",
+  "problems": [
+   "a contract under a Larchmere forester",
+   "the Larchmere coming back",
+   "a name that would be known"
+  ]
+ },
+ "speech": {
+  "formality": "plain and sparse",
+  "vocabulary": "hedging, tree and soil words; old wood elven words for trees he does not translate",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "direct when he speaks at all",
+  "politeness": "curt but never rude on purpose",
+  "humor": "none",
+  "accent": "a wood elven lilt worn flat by fifty years of human parishes",
+  "gestures": [
+   "glances at the sky",
+   "turns the billhook's haft in his hands"
+  ],
+  "jargon": [
+   "pleachers",
+   "binders",
+   "the brash",
+   "a chain of hedge",
+   "stake and bind"
+  ],
+  "angry": "goes silent and leaves",
+  "frightened": "goes very still, eyes down",
+  "excited": "names a tree in elven and says nothing more",
+  "shifts": {
+   "authority": "silent compliance",
+   "friends": "he has none",
+   "family": "none speak to him",
+   "strangers": "a nod"
+  },
+  "samples": [
+   "Six gold for four miles. The money, yes. Keep the supper.",
+   "No. Do not thank me. It will stand forty years if the sheep are kept off it. That is all.",
+   "It will rain by evening. I do not know how I know. Get the hay in."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents and a sister live with the Bramblefall band and have not spoken to him since the band cast him out eighty years ago; under the band's law they may not. He has never married. He lives alone on the road.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Jocasta Kesterby",
+    "relation": "steward at Broadley",
+    "note": "offers him the winter's largest hedging contract"
+   },
+   {
+    "id": null,
+    "name": "Ulvane of the Larchmere",
+    "relation": "forester at Broadley",
+    "note": "a wood elf of the band whose forest he burned; does not yet know him"
+   },
+   {
+    "id": null,
+    "name": "the Bramblefall",
+    "relation": "his former band",
+    "note": "cut his braids and cast him out eighty years ago"
+   },
+   {
+    "id": null,
+    "name": "the Larchmere",
+    "relation": "the band he wronged",
+    "note": "four of them died in the burning; families now returning"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "he does not believe he has the right to one",
+   "when_attracted": "leaves the parish early that winter",
+   "expectations": "none",
+   "openness": "closed",
+   "boundaries": "will not let anyone near enough to ask what he did",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "expects it and is relieved by it"
+  }
+ },
+ "schedule": {
+  "work": "hedge-laying from first light to dusk through the winter; planting in the burned Larchmere ground from spring to autumn",
+  "leisure": "watching the rookeries; baking crab apples in the brash fire at dusk",
+  "rest": "by the day's brash fire beside the hedge in winter; under the replanted oaks in summer"
+ },
+ "hooks": [
+  "Broadley's winter hedging contract, four miles of hedge for six gold, would put Bareth to work under its new forester, Ulvane of the Larchmere.",
+  "Larchmere families have begun to come back to the burned forest where Bareth has planted oaks for eighty years, and he still goes there every spring."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a hedge-layer in working leather in fields and forest; the old burning is history, never shown as fire or death. Gloomy and self-effacing.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bareth-of-the-bramblefall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+    "environment": "a half-laid hedge along a frosty human field at the forest's edge, cut stems bent and staked, a brash fire smoking, dark forest behind",
+    "pose": "standing with his weight on the billhook's haft, head lowered, glancing up at the sky",
+    "expression": "heavy, inward and quiet",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "low grey winter light",
+    "constraints": [
+     "no braids, hair cropped short",
+     "thorn scars on the backs of the hands",
+     "long pointed ears"
+    ],
+    "negative": [
+     "bow and arrows",
+     "glowing magic",
+     "braids with beads"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+    "environment": "the hedge-line, a hazel stem half cut and being laid over, stakes driven in a row, binders woven along the top",
+    "pose": "bending a cut pleacher down along the hedge with both mitted hands, billhook in the other",
+    "expression": "concentrated and exact",
+    "framing": "full figure along the hedge",
+    "lighting": "winter morning light",
+    "constraints": [
+     "real hedge-laying: cut, bent and woven stems"
+    ],
+    "negative": [
+     "chainsaw",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His winter work laying hedges in the human parishes (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+    "environment": "dusk at the end of a hedge-day, a small brash fire in the lee of the new hedge, his pack and cloak on the ground",
+    "pose": "crouched at the fire turning a crab apple in the ashes with a stick",
+    "expression": "calm and solitary",
+    "framing": "full figure by the fire",
+    "lighting": "firelight against blue dusk",
+    "constraints": [
+     "crab apples in ash",
+     "no roof or tent"
+    ],
+    "negative": [
+     "feast",
+     "company"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Sleeping by the day's brash fire and baking crab apples in it (personality.habits, living.food)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A hooded cloak of brown-green wool much patched over the moss-green tunic, the leather leggings and soft boots, a canvas bag of acorns and a short spade tied across his back, the billhook at his belt.",
+    "environment": "a tall rookery in bare elms above a parish lane on a spring morning, rooks wheeling",
+    "pose": "standing in the lane with his head tipped back, counting nests with small movements of his lips",
+    "expression": "quiet absorption, almost peaceful",
+    "framing": "full figure under the elms",
+    "lighting": "pale spring light",
+    "constraints": [
+     "rooks and nests in bare trees"
+    ],
+    "negative": [
+     "ravens with magic",
+     "crowds"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the road between parishes he wears the patched cloak and carries his acorn bag (wardrobe.travel).",
+    "life_basis": "His hobby of watching the rookeries on his round (living.hobby)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+    "environment": "the edge of a village supper in a barn after a day's hedging, lantern light, a farmer's wife holding out a covered pie to him",
+    "pose": "stepping back with one hand raised, refusing, the other on the coil of hazel binders over his shoulder",
+    "expression": "pained and closed",
+    "framing": "waist up",
+    "lighting": "warm barn lantern light against the dark",
+    "constraints": [
+     "the farmer's wife shown from behind",
+     "same face and cropped hair, no braids",
+     "billhook sheathed at the belt",
+     "hedger's mitts on their cord round his neck"
+    ],
+    "negative": [
+     "anger",
+     "violence",
+     "cloak",
+     "braids with beads"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His refusal of every supper and thanks (history.facts public, living.triggers)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A hooded cloak of brown-green wool much patched over the moss-green tunic, the leather leggings and soft boots, a canvas bag of acorns and a short spade tied across his back, the billhook at his belt.",
+    "environment": "the burned ground of the Larchmere forest in spring: old charred stumps among young and middle-aged oaks, a high canopy of older oaks behind",
+    "pose": "kneeling to press an acorn into the earth with his thumb, spade beside him",
+    "expression": "reverent and grieving",
+    "framing": "full figure in the clearing",
+    "lighting": "green-gold light through the canopy",
+    "constraints": [
+     "charred stumps among living oaks",
+     "no fire"
+    ],
+    "negative": [
+     "flames",
+     "bodies",
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the forest he travels in the cloak with his acorn bag and spade (wardrobe.travel).",
+    "life_basis": "Planting oaks in the burned Larchmere ground every spring (history.facts private, schedule.work)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sheepskin worn fleece-in over the leather jerkin, a felt hood pulled up, the hedger's mitts on and the leather leggings, snow on his shoulders.",
+    "environment": "a hedge-line in falling snow, a white field, a lone thorn tree",
+    "pose": "working on through the snow, billhook raised",
+    "expression": "stubborn endurance",
+    "framing": "full figure in the snow",
+    "lighting": "dim white snowlight",
+    "constraints": [
+     "same face and cropped hair under the hood"
+    ],
+    "negative": [
+     "summer",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the coldest hedge-lines he wears a sheepskin over the jerkin (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-bareth-of-the-bramblefall.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long sleeveless jerkin of thick undyed leather over a moss-green wool tunic, heavy hedger's mitts of oiled leather on a cord round his neck, leather leggings strapped from ankle to knee against thorns, worn soft boots, a billhook in a leather sheath at the belt and a coil of hazel binders over one shoulder.",
+    "environment": "the Broadley estate's long hedge-bank on a winter morning, a wood elf forester with long braids hung with tokens walking toward him along it",
+    "pose": "frozen mid-stroke with the billhook raised, face turned half away",
+    "expression": "dread held very still",
+    "framing": "full figure, the forester at a distance",
+    "lighting": "cold clear morning light",
+    "constraints": [
+     "the forester's braids and tokens visible, his own head bare of them"
+    ],
+    "negative": [
+     "fighting",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Broadley contract under Ulvane of the Larchmere and his fear of recognition (history.facts local, fears)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

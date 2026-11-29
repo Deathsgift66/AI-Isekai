@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-snabbik-of-underspan",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:35:33+00:00",
+ "content_hash": "fd42e1b0ee0b2ef7ec4a7f03c19d97a72f8660ff374edc61a7a15455018b615c",
+ "contracts": {
+  "s27-bridge-toll-keeper": "ff5a27e8e70bcca65abf1fa1531d7abd37a0ba1d42e88676bb9f1854f1276e89"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (warren crosses free) consistent: 22+9=31; concealment hook backed by secret fact; two-gold gap vs three-gold free crossings coherent; slot 08 now established."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Value 'crossed the bridge free before there was a goblin at the chain' implies an undocumented earlier practice; read as his belief, accepted; -1 history."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-bridge-toll-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Gadbridge tolls for nine years on a tenth of the takings (facts[0-1]).",
+   "source_standard_evidence": "Actual toll board, receipts, clerk's count and council terms; goblin toll keeper motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

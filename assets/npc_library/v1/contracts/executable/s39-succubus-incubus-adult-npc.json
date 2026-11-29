@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s39-succubus-incubus-adult-npc",
+   "source_digest": "0e3658c7d2fca06daa9d30883a516f78b813279575db3fa6da7b9ca56bc030d6",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:26:38+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:succubus",
+      "kind:incubus"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      55
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_men",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 86: 16 people, 'Two variants per motif; clearly adult humanoids only; target eight women/eight men where supported; nonexplicit design, no automatic sexual behavior, coercion, mind control or romance; block if no definition. Existing prerequisites: none.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 39 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 25\u201355 from the plain age column '25\u201355' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: [\"src_women>=8 [gender in ('female', 'woman')]\", \"src_men>=8 [gender in ('male', 'man')]\"]; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'enabled succubus/incubus definition only'; compiled species in ('kind:succubus', 'kind:incubus'). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; fae use-names keep true names out of public identity; no copied fictional identity. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Flagged conditional wording (conditional_language, world_or_feature_support) is qualitative ('where supported/applicable'), not an alternative contract branch. Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [
+    {
+     "id": "review_note",
+     "severity": "warning",
+     "resolved": true,
+     "note": "'target eight women/eight men' compiled as hard minimums (NPC-18 Target); kind:succubus is female-presenting and kind:incubus male-presenting, consistent with the split."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5b80d0a0570006351c79e0dc4a85818a8454971bd732b1c89a8fe116ba672b68",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

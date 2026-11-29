@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-thimble-of-the-bloom-court",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:06:47+00:00",
+ "content_hash": "407452d5ae03a45c3336f794aec40e3c887b3e8f826879a69333cb25cc4406f1",
+ "contracts": {
+  "s37-fairy-artisan": "54f69168b3aa9252837ad19fd38d2cbe338faca7967c961aec68dfcc1382c6d8"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (forfeit from the wire supplier) backed by a new fact."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-fairy-artisan": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Miniaturist making working tiny locks, clocks and dolls'-house furniture; bargains kept to the word; limits: no large work, glamour fools the eye only.",
+   "source_standard_evidence": "Adult fae woman, actual 160, apparent 32, age_class long_lived; no family name, true name never written; miniature object specialist motif.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

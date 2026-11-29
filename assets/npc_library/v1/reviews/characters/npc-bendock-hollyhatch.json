@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-bendock-hollyhatch",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:28:01+00:00",
+ "content_hash": "ea1cac7d68a8d5f116b051ded152d99299deb5a88cb806ab6655f3c12f2a58f0",
+ "contracts": {
+  "s24-farmers-spouse-partner": "d7d40bbda5223172788d778333146afccf4c7c92957a2ce7b8bc5b27e13d86f1"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: Three Ladders cask order and hidden branding iron removed everywhere (grep clean incl. household); premise vs npc-saemor-of-the-elmbrake no longer shared. Over-promise flaw replaced by gossip + self-pity; Primmet press hook replaced by the mother's Cidergate-press ultimatum (fact 1, Midwinter Feast deadline)."
+  },
+  {
+   "id": "b7-5-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted overlap: gossip weakness wording close to npc-sekild-hrolsdotter ('cannot keep a piece of news to herself') and npc-shirune-ruzaim's gossip tag; ordinary flaw, different species, role and consequences (-1 originality)."
+  },
+  {
+   "id": "b7-5-note-3",
+   "severity": "warning",
+   "resolved": true,
+   "note": "goals.short[1] 'her answer' refers to Bellidy (Harvest Home per Bellidy facts[0]); readable (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-spouse-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married-in partner who keeps the Hollyhatch orchard, press and geese for twenty years (facts[0]); the barley figures he let out tie him to Bellidy's contract (facts[2], shared with npc-bellidy-hollyhatch facts[4]); household hh-hollyhatch-farm tensions updated.",
+   "source_standard_evidence": "Halfling family partner motif: took his wife's name by halfling custom, father of Wimlin and Gelly, torn between his natal Cidergate press and the burrow (facts[1]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

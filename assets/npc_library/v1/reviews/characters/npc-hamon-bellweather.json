@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-hamon-bellweather",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:07:03+00:00",
+ "content_hash": "43fdee026109426a64241f50a34dbc21d2a15eb55697ce0dfe8d5b5dbc65f8fd",
+ "contracts": {
+  "s20-tavern-owner": "cb36f2176b5c296dc1deaf5a9736579c68e0ad939af9325d465a216bdb721a84"
+ },
+ "findings": [
+  {
+   "id": "cross-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Uncollected tab and Restday draughts recur (Mirovek, Gammet reference); originality docked."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Drovers' slate kept: it is the assigned 'generous side' motif of the role, backed by fact 1; accepted as natural (no repetition key applies). Draughts replaced by bell-ringing."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-tavern-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The Low Byre by Hensford cattle market: broth and black pudding, brown ale and small beer, posted house rules, drovers' slate, card-sharp problem, market-hall threat.",
+   "source_standard_evidence": "Gruff owner with a generous side (motif 0); no compulsory friendliness.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

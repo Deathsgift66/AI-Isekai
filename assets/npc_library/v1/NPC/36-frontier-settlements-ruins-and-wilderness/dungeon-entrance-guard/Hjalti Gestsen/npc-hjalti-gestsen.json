@@ -1,0 +1,594 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-hjalti-gestsen",
+ "status": "complete",
+ "identity": {
+  "full_name": "Hjalti Gestsen",
+  "preferred_name": "Hjalti",
+  "titles": [
+   "Keeper of the Mouth (the Kvernhole, Hold of Hvalnes)"
+  ],
+  "pronunciation": "HYAL-tee GEST-sen",
+  "aliases": [
+   "the Mouth (the hold's parties, behind his back)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 41,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "north, fjord town, former adventurer now guarding a dungeon mouth",
+  "origin": "Hvalnes, a fjord town under a whale-backed headland; the son of a net-loft family on the quay",
+  "social_class": "working; a hold servant on a keeper's wage with a house at the dungeon mouth",
+  "class_band": "working",
+  "occupation": "keeper of the Mouth of the Kvernhole: holds the gate, keeps the entrance register, checks the reeve's licences and rings the rescue bell",
+  "roles": [
+   "s36-dungeon-entrance-guard",
+   "s44-former-party-members-with-unresolved-conflict"
+  ],
+  "engine_role": "gate warden",
+  "faction": "the Hold of Hvalnes",
+  "languages": [
+   "Common",
+   "Northern fjord speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "town"
+   ],
+   "site": "the Mouth-house of the Kvernhole, a turf-roofed stone hut with a barred gate across the cave mouth on the headland above Hvalnes",
+   "availability": "at the Mouth-house gate from dawn to dusk, Moonday to Market; the night man holds the gate after dark; Restday in Hvalnes",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 41,
+  "height_cm": 181,
+  "build": "broad and heavy in the shoulder, gone thick at the middle, long arms, a stiff left knee",
+  "body_build": "stocky",
+  "proportions": "a deep chest and short neck, long arms, legs a little short for the body",
+  "skin": "fair and weathered red across the cheeks and nose, wind-chapped knuckles; a white scar across the bridge of the nose",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "straw fair going grey at the temples",
+   "length": "collar length",
+   "texture": "coarse and straight",
+   "style": "pushed back under the knitted cap, ends sticking out over the ears"
+  },
+  "eyes": {
+   "color": "pale grey",
+   "shape": "narrow and hooded, with deep creases at the outer corners from squinting at the light of the Mouth"
+  },
+  "face": {
+   "structure": "broad and square, flat-cheeked, a heavy forehead",
+   "brows": "thick, fair and straight, usually drawn down",
+   "nose": "broad, flattened at the bridge where the scar crosses it",
+   "lips": "thin, the left corner habitually turned up",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "a short, close-trimmed fair beard with grey at the chin",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a white scar across the bridge of the nose from the Kvernhole roof-fall"
+  ],
+  "posture": "stands with his weight on the right leg, one hand on the register desk or the gate bar, chin slightly raised",
+  "grooming": "beard trimmed every Restday, otherwise careless; hands clean because the register is",
+  "accessories": [
+   "an iron ring of keys at the belt",
+   "a dark blue knitted cap",
+   "a cut-down spear haft he uses as a staff"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "grey",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A broad, heavy-shouldered northern man of forty-one, 181 cm, thick at the middle, with long arms and a stiff left knee that keeps his weight on the right leg. Coarse straw-fair hair going grey at the temples, pushed back under a dark blue knitted cap with the ends sticking out over his ears. Narrow, hooded pale grey eyes with deep squint creases; thick straight fair brows drawn down. A broad square face, flat cheeks, a heavy forehead, a broad nose flattened at the bridge where a white scar crosses it, thin lips with the left corner turned up, a heavy jaw under a short fair beard grey at the chin. Fair skin weathered red. Oiled grey wadmal coat, wool jersey, sealskin boots, keys at the belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The undyed wool jersey under a short sheepskin jacket with the fleece inward, dark breeches and sealskin boots, the dark blue knitted cap.",
+  "work": "A knee-length coat of oiled grey wadmal belted over a thick undyed wool jersey, dark wool breeches tucked into sealskin boots, a leather belt with the Mouth-house keys on an iron ring, and a short knitted cap of dark blue wool.",
+  "travel": "the wadmal coat with a hooded sealskin cape over it and the cut-down spear haft",
+  "formal": "a dark green wool tunic with a plain silver pin at the throat, worn to the hold's Thing and to weddings",
+  "combat": "his old brigandine and limewood shield still hang in the Mouth-house; he puts them on only for a rescue call",
+  "seasonal": "in winter a second jersey, sheepskin mittens and the sealskin cape all day",
+  "palette": "grey, undyed cream, dark blue, brown",
+  "materials": "wadmal, wool, sheepskin, sealskin, leather",
+  "quality": "plain, heavy and mended",
+  "customs": "wears the keys outside the coat, where licence-holders can see them",
+  "upkeep": "oils the coat each autumn; lets everything else go"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": 2,
+   "curiosity": -1,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "everyone signed in comes out and is signed out",
+   "the hold's law, which kept him from being branded a trove-thief",
+   "being left alone at his desk"
+  ],
+  "fears": [
+   "the dark below the Mouth; he has not gone past the gate since the three days behind the fall",
+   "Rodana saying aloud, in front of Kolfinna, what she thinks he did"
+  ],
+  "goals": {
+   "short": [
+    "keep Rodana Coldfallow out of the Kvernhole until the reeve countersigns her warrant",
+    "see the Ormsund party signed out on the day they booked"
+   ],
+   "long": [
+    "hold the Mouth until his knee will not do the headland path, and then take the net loft from his parents",
+    "never be the reason another party stays below"
+   ]
+  },
+  "motivation": "He spent three days behind a roof-fall on the Kvernhole's fourth level with his company and a chest that was not theirs, and since then the only thing he trusts is the register: names in, names out, and the bell rung when they do not match.",
+  "principles": [
+   "no one goes past the gate without the reeve's seal",
+   "the register is never wrong; people are",
+   "a rescue bell is rung once and then answered, whoever it costs"
+  ],
+  "strengths": [
+   "exact and tireless with the register and the licences",
+   "knows the Kvernhole's first four levels from twelve years of delving",
+   "cannot be talked round at the gate",
+   "steady in a rescue"
+  ],
+  "weaknesses": [
+   "mocks every eager party that signs in, and makes enemies of the ones he is trying to warn",
+   "holds a grudge longer than he holds anything else",
+   "has never once explained himself to the people he owes an explanation"
+  ],
+  "habits": [
+   "knocks twice on the iron of the gate with his spear-butt before he unbars it, the old Vestgard knock",
+   "will not sit with his back to the Mouth",
+   "reads the sky over the fjord each morning before he unbars the gate"
+  ],
+  "humor": "sarcastic and flat, aimed at boasting delvers and at himself",
+  "temperament": "sour, watchful and stubborn; dependable at the gate and impossible across a table",
+  "social": "drinks alone at the Vestgard on Market nights; walks the headland eider ledges on Restday afternoons; most of Hvalnes knows him as the man at the Mouth and little more",
+  "authority": "obeys the reeve to the letter and argues with her about everything else",
+  "strangers": "asks for the licence before the name, and usually knows the name already",
+  "kin": "eats Restday dinner at his parents' net loft and lets his mother talk",
+  "threatened": "goes still and polite, and stands squarely in the gateway",
+  "embarrassed": "becomes extremely busy with the register",
+  "fortune": "spends nothing; his two ingots of the finder's tenth and the two Rodana sent back still sit in the Mouth-house strongbox",
+  "public_face": "The sour keeper at the Kvernhole gate who sneers at every party that signs in and has never once let an unlicensed delver past him.",
+  "private_self": "He has not gone a step past his own gate in six years, because the dark beyond it closes his throat, and he mocks the eager parties because he cannot stand to watch them go where he cannot follow.",
+  "contradiction": "He tells every party that the register and the law are the only honest things in the Kvernhole, yet the one question about the hold's law his oldest company has asked him he has left unanswered for six years.",
+  "engine": {
+   "values": [
+    "order",
+    "safety",
+    "pride"
+   ],
+   "fears": [
+    "being found out",
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "reads your name off the register before you give it"
+  },
+  "temperament_tags": [
+   "sarcastic"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "sardonic and on watch, one eye always on the Mouth"
+   },
+   "ambition": {
+    "tag": "security",
+    "text": "to keep the Mouth until his knee gives, then take on the family net loft"
+   },
+   "immediate_concern": "Rodana Coldfallow is sitting outside his gate with a Frontier Bench warrant for a man who went below as a porter three days ago, and the reeve is away until Thornday",
+   "long_term_concern": "his knee is worse every winter and the headland path every winter steeper",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "sneers at eager parties signing in, so the ones who need his warnings hear only the sneer"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "lets a question that could hurt him go unanswered for years rather than answer it badly"
+   },
+   "fear_tags": [
+    "darkness",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "order",
+    "duty",
+    "safety"
+   ],
+   "possession": "the iron-shod spear he carried for twelve years with the Vestgard company, its ash haft sawn down to a walking staff for the headland path",
+   "food": {
+    "favourite": "skyr beaten with cream and a spoon of dark heather honey",
+    "disliked": "singed sheep's head, the hold's feast dish, which he cannot eat without thinking of the faces on the fourth level"
+   },
+   "hobby": "eider down, taken from the nests on the headland ledges after the ducklings leave, the way his mother taught him, for the Hvalnes quilt-maker",
+   "opinion": "Every party that signs in thinks it is the one the Kvernhole will be kind to. It has not been kind to one yet.",
+   "triggers": [
+    {
+     "tag": "reminded_of_failure",
+     "text": "a delver boasting at the register about the fourth level"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "anyone saying that he sold the company to the hold"
+    }
+   ],
+   "boundaries": "he will not go past the gate, and he will not discuss the chest with anyone but Kolfinna",
+   "life_outside": "Restday dinners at the net loft, the eider ledges, a solitary pot of ale at the Vestgard on Market nights"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "keeping the entrance register and checking the reeve's licences and seals",
+   "the Kvernhole's first four levels from memory",
+   "spear and shield, out of practice",
+   "organising a rescue party and its ropes"
+  ],
+  "limits": [
+   "no magic",
+   "a stiff left knee: no running, no climbing",
+   "will not go past the gate below ground",
+   "no authority over a party once it is past the gate, only over who passes it",
+   "cannot countersign a warrant; only the reeve can"
+  ]
+ },
+ "history": {
+  "biography": "Hjalti grew up in his parents' net loft on Hvalnes quay and went for a whaler at sixteen, then for a delver at twenty-three, when he and three others formed the Vestgard company at the Vestgard inn: Hjalti on spear and shield and keeping the purse, Rodana Coldfallow scouting, Kolfinna Skulesdotter healing and Brynjolf Throstursen on the crossbow. They delved for twelve years, most of it in the Kvernhole under the headland. Six years ago a roof-fall shut them in on the fourth level for three days with an iron-bound chest of old hold silver they had just found. The reeve's quarrymen dug them out and saw the chest. Hjalti declared it under the hold's trove law; the hold took it and paid the finder's tenth, and two months later the reeve, Oddveig Hallbjorgsdotter, made him keeper of the Mouth. Rodana left the same month, Brynjolf went south, and the company was finished. His wife Arnkatla left him four years ago. He has kept the gate ever since and has never gone past it.",
+  "facts": [
+   {
+    "text": "Keeper of the Mouth of the Kvernhole for six years, for the Hold of Hvalnes: he keeps the entrance register and may refuse the gate to anyone without the reeve's licence and seal.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Delved for twelve years with the Vestgard company (himself, Rodana Coldfallow, Kolfinna Skulesdotter and Brynjolf Throstursen) until a roof-fall shut them in on the Kvernhole's fourth level for three days six years ago.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "He declared the chest of old hold silver found behind the fall under the hold's trove law, the hold paid a finder's tenth of eight silver ingots, two to each of the four; Kolfinna Skulesdotter spent hers on her herb stall, Brynjolf Throstursen took his south, and Rodana Coldfallow sent hers back to Hjalti by a carter, so four ingots, his two and her two, sit unspent in the Mouth-house strongbox. Two months later the reeve made him keeper; Rodana says he traded the chest for the post.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The reeve, Oddveig Hallbjorgsdotter, offered Hjalti the keeper's post the winter before the company's last delve, and he has never told Rodana or Kolfinna.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Rodana Coldfallow has come to the Mouth with a Frontier Bench warrant for Sigbert Mustow, who went below three days ago as a porter for a licensed party from Ormsund; a Bench warrant does not run below the hold's ground without the reeve's countersign, and the reeve, Oddveig Hallbjorgsdotter, is away at Ormsund until Thornday.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Kolfinna Skulesdotter has asked him to sit down with her and Rodana before the Reaping Fair and say whether the reeve offered him the keeper's post before the company's last delve.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "He has not gone past the Mouth gate since the three days behind the fall.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the sour man at the Kvernhole gate whom nobody gets past",
+  "resources": "a keeper's wage of four silver a week, the Mouth-house, the hold's authority at the gate, and four ingots of the finder's tenth, his own two and Rodana's returned two, never spent",
+  "problems": [
+   "a former companion at his gate with a warrant he cannot honour yet",
+   "a question about the keeper's post he has avoided for six years",
+   "a knee that is getting worse"
+  ]
+ },
+ "speech": {
+  "formality": "plain and clipped; calls licence-holders by their full names off the register",
+  "vocabulary": "register and delving words, northern bluntness, few adjectives",
+  "sentence_len": "short",
+  "tempo": "slow and flat, with long silences he does not apologise for",
+  "directness": "direct about rules, evasive about himself",
+  "politeness": "correct and cold",
+  "humor": "sarcastic",
+  "accent": "fjord north, heavy on the consonants",
+  "gestures": [
+   "slides the register's pen across with two fingers and keeps them on it until you look at him",
+   "points at the reeve's seal on the licence without looking at it",
+   "jerks his chin at the Mouth"
+  ],
+  "jargon": [
+   "signed below",
+   "signed out",
+   "the fourth level",
+   "the bell",
+   "the seal"
+  ],
+  "angry": "very quiet and very formal, reading the regulation aloud",
+  "frightened": "talks about the register",
+  "excited": "rarely; then he asks questions about the levels and forgets to sneer",
+  "shifts": {
+   "authority": "correct and argumentative",
+   "friends": "dry and nearly warm",
+   "family": "patient and tired",
+   "strangers": "cold and exact"
+  },
+  "samples": [
+   "Torgny Vigdalsen, party of four, licence to the second level, bound for the old pump chamber. I read it off the sheet before you opened your mouth. Sign. And sign out, or I ring the bell and the hold bills you for the ropes.",
+   "Your warrant is from Cauldmere. This ground is the hold's. Without Oddveig's countersign it is a nice piece of paper. She is back Thornday. There is a bench by the wall.",
+   "You want to say it, Rodana, say it. Not at my gate, though. There are people signing in."
+  ],
+  "style": "clipped"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced: his wife Arnkatla left him four years ago and has since married a cooper in Hvalnes; they had no children and speak civilly in the street. His parents, both living, keep the net loft on Hvalnes quay, where he eats every Restday. He lives alone in the Mouth-house.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-rodana-coldfallow",
+    "name": "Rodana Coldfallow",
+    "relation": "former_party_member",
+    "note": "scout of the Vestgard company for its twelve years; says he traded the Kvernhole chest to the hold for his post; now at his gate with a warrant"
+   },
+   {
+    "id": null,
+    "name": "Kolfinna Skulesdotter",
+    "relation": "former companion",
+    "note": "the Vestgard company's healer; keeps a herb stall in Hvalnes; the only one of them he still talks to"
+   },
+   {
+    "id": null,
+    "name": "Oddveig Hallbjorgsdotter",
+    "relation": "employer",
+    "note": "reeve of the Hold of Hvalnes; licenses every party and made him keeper"
+   },
+   {
+    "id": null,
+    "name": "Brynjolf Throstursen",
+    "relation": "former companion",
+    "note": "the company's crossbowman; took his two ingots of the tenth and went south; no word in years"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "is not looking; if it ever came it would be over years of the same bench at the Vestgard, with nothing said",
+   "when_attracted": "talks to her about the weather over the fjord and nothing else, and keeps finding reasons to walk the same street",
+   "expectations": "someone who does not need him to explain himself, which he knows is unfair",
+   "openness": "closed",
+   "boundaries": "will not discuss the fall or the chest; will not be pushed",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "nods, says nothing, and is at the gate at dawn as usual"
+  }
+ },
+ "schedule": {
+  "work": "unbars the Mouth gate at dawn, signs parties in and out and checks seals all day, hands the gate to the night man at dusk",
+  "leisure": "the eider ledges on the headland on Restday afternoons; a pot of ale at the Vestgard on Market nights",
+  "rest": "the back room of the Mouth-house; Restday dinner at the net loft"
+ },
+ "hooks": [
+  "Rodana Coldfallow has come to the Kvernhole with a Frontier Bench warrant for Sigbert Mustow, who went below three days ago as a porter for a licensed party from Ormsund; the warrant does not run below the hold's ground without the reeve's countersign, and the reeve, Oddveig Hallbjorgsdotter, is away at Ormsund until Thornday.",
+  "Kolfinna Skulesdotter has asked Hjalti to sit down with her and Rodana before the Reaping Fair and say whether the reeve offered him the keeper's post before the company's last delve; she did, the winter before, and he has never told Rodana or Kolfinna."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a dungeon gate keeper at his register and gate; the old roof-fall is shown without injury.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-hjalti-gestsen.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length coat of oiled grey wadmal belted over a thick undyed wool jersey, dark wool breeches tucked into sealskin boots, a leather belt with the Mouth-house keys on an iron ring, and a short knitted cap of dark blue wool.",
+    "environment": "the Mouth-house at the Kvernhole: a slanted register desk under a turf-roofed stone porch, an iron-barred gate across a dark cave mouth behind him, a brass rescue bell on a post",
+    "pose": "standing behind the register desk with one hand flat on the open book, weight on his right leg",
+    "expression": "sour and watchful, the left corner of his mouth turned up",
+    "framing": "three-quarter figure",
+    "lighting": "grey overcast daylight on the headland",
+    "constraints": [
+     "white scar across the bridge of the nose",
+     "dark blue knitted cap",
+     "iron ring of keys at the belt",
+     "barred cave mouth behind"
+    ],
+    "negative": [
+     "armour",
+     "torch fire",
+     "treasure",
+     "monsters"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hjalti-gestsen.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length coat of oiled grey wadmal belted over a thick undyed wool jersey, dark wool breeches tucked into sealskin boots, a leather belt with the Mouth-house keys on an iron ring, and a short knitted cap of dark blue wool.",
+    "environment": "the register desk at the Mouth, a party of four young delvers in new gear lined up with ropes and packs, one holding out a sealed licence",
+    "pose": "running a finger down the register page while the leader holds out the licence, not looking up",
+    "expression": "bored contempt with real attention under it",
+    "framing": "half figure, Hjalti and the party leader's hand and licence in frame",
+    "lighting": "flat morning daylight",
+    "constraints": [
+     "open register",
+     "a licence with a wax seal",
+     "the iron keys at his belt"
+    ],
+    "negative": [
+     "battle",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Signing parties in and checking the reeve's licences (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The undyed wool jersey under a short sheepskin jacket with the fleece inward, dark breeches and sealskin boots, the dark blue knitted cap.",
+    "environment": "a net loft over a fjord quay, nets hung from the rafters, an older couple at a plank table, a bowl of skyr and a jar of jam",
+    "pose": "sitting at the end of the table with his cap off, spooning skyr, his mother talking at his elbow",
+    "expression": "tired and patient",
+    "framing": "half figure",
+    "lighting": "low warm light from a small window over the water",
+    "constraints": [
+     "bowl of skyr with honey",
+     "nets hanging",
+     "his parents, an older northern couple"
+    ],
+    "negative": [
+     "feast",
+     "servants"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On Restday in town he wears his sheepskin jacket instead of the wadmal coat (wardrobe.everyday).",
+    "life_basis": "Restday dinner at his parents' net loft and his favourite food (schedule.rest, living.food)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The undyed wool jersey under a short sheepskin jacket with the fleece inward, dark breeches and sealskin boots, the dark blue knitted cap.",
+    "environment": "a grassy headland ledge above the fjord, empty eider nests in the thrift, grey water far below",
+    "pose": "kneeling stiffly on his right knee by an empty nest, lifting a handful of down into a linen sack, the cut-down spear haft laid beside him",
+    "expression": "quiet, careful, almost gentle",
+    "framing": "full figure",
+    "lighting": "soft afternoon light off the water",
+    "constraints": [
+     "linen sack of eider down",
+     "empty nests in the thrift",
+     "cut-down spear haft on the grass"
+    ],
+    "negative": [
+     "eggs",
+     "ducklings harmed"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On Restday afternoons off the gate he wears his jersey and sheepskin jacket (wardrobe.everyday).",
+    "life_basis": "Gathering eider down on the headland on Restday afternoons (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length coat of oiled grey wadmal belted over a thick undyed wool jersey, dark wool breeches tucked into sealskin boots, a leather belt with the Mouth-house keys on an iron ring, and a short knitted cap of dark blue wool.",
+    "environment": "the barred gate of the Kvernhole seen from inside the Mouth-house porch, the cave beyond black",
+    "pose": "standing at the gate with one hand on a bar, looking into the dark and not stepping forward",
+    "expression": "a held, closed fear he would never show anyone",
+    "framing": "half figure",
+    "lighting": "grey daylight behind him, darkness ahead",
+    "constraints": [
+     "hand on the gate bar",
+     "the dark cave mouth",
+     "keys at the belt"
+    ],
+    "negative": [
+     "monsters",
+     "glowing eyes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He has not gone past the gate since the fall (history.facts private, personality.fears)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length coat of oiled grey wadmal belted over a thick undyed wool jersey, dark wool breeches tucked into sealskin boots, a leather belt with the Mouth-house keys on an iron ring, and a short knitted cap of dark blue wool.",
+    "environment": "the Mouth-house porch, a tall wolf-kindred woman with a spear and a folded warrant sitting on the bench by the wall, the register desk between them",
+    "pose": "standing behind the desk, arms folded, not looking at her",
+    "expression": "stiff, angry and careful",
+    "framing": "full figure, both in frame",
+    "lighting": "overcast afternoon light",
+    "constraints": [
+     "Rodana Coldfallow, a grey-furred wolf-kindred woman with a spear, on the bench",
+     "the register desk",
+     "the barred gate"
+    ],
+    "negative": [
+     "fighting",
+     "embrace"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rodana waiting at his gate with her warrant (relationships.others, history.facts local)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark green wool tunic with a plain silver pin at the throat over dark breeches and boots, the cap off, his hair combed back.",
+    "environment": "the hold's Thing-house in Hvalnes, benches of townsfolk, the reeve at a high table",
+    "pose": "standing at the end of a bench, cap in hand, waiting to give the year's count of parties",
+    "expression": "uncomfortable and formal",
+    "framing": "full figure",
+    "lighting": "lamplight in a timber hall",
+    "constraints": [
+     "green tunic with silver pin",
+     "same scar and beard",
+     "no keys"
+    ],
+    "negative": [
+     "crown",
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his green tunic to give the year's register count at the hold's Thing (wardrobe.formal)."
+   },
+   {
+    "id": "npc-hjalti-gestsen.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A scuffed brigandine of brown leather over a quilted jerkin, a round shield of limewood slung on his back, a spear in his hand, leather breeches and hobnailed boots, everything grey with rock dust.",
+    "environment": "a low rock chamber on the Kvernhole's fourth level, a slope of fallen stone, an iron-bound chest, three dusty companions behind him, lamplight breaking through a gap in the fall",
+    "pose": "kneeling by the iron-bound chest with one hand on its lid as quarrymen break through the fallen stone",
+    "expression": "exhausted, wary, not relieved",
+    "framing": "full figure",
+    "lighting": "lamplight through dust",
+    "constraints": [
+     "iron-bound chest",
+     "spear and limewood shield",
+     "dust on everything",
+     "a fresh cut across the bridge of the nose"
+    ],
+    "negative": [
+     "gold heaps",
+     "monsters",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Six years ago he still delved in his brigandine and shield (wardrobe.combat).",
+    "life_basis": "The defining moment: the company dug out after three days behind the fall, with the chest (history.biography, history.facts public)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00605"
+}

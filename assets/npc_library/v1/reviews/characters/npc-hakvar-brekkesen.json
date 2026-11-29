@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-hakvar-brekkesen",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:14:08+00:00",
+ "content_hash": "ef180d4a0ae0d63774e615b2b3d9efb84c01fca17e7cfe9b13c0c71c424ce300",
+ "contracts": {
+  "s15-bone-setter": "f7bbe70b4433d70bebaa0c2bfc14503a514163b6e4b36c42908911016cdb54f0"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Disliked food no longer tied to the ex-wife (alehouse cod he eats anyway). Resolved; his shin hook is now unique after Linna's change."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-bone-setter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bone-setter of the Ulvdal hills for thirty-five years, people and horses, in a barn of ropes and pulleys.",
+   "source_standard_evidence": "Motif 0 'Practical rural bone setter'; failing hand and windlass hook backed by facts 1-2, 4.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tikkel-brassmore",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:36:13+00:00",
+ "content_hash": "ad027cf698b9bea61113814fceff4d2af48cc7cdd73c1f4ce06ba7ffbb8014ec",
+ "contracts": {
+  "s22-general-store-owner": "69d356813518c64b2be0b2e9fdd3d46f1b98c0a2f9eeb0588d951a6937de6f6c"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: 90+58=148; weekdays, coins canonical."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Single hook and two speech samples (batch-1 depth); hook's 'must change or lose the lease' rests on the lease fact and goals; accepted with deductions."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-general-store-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Brassmore's Sundries on Wicket Square: six hundred and twelve numbered drawers, named suppliers (Hatherstead nailer, chandlers' guild, Oxley tannery, river barges), posted prices, rival Dunkett's, upstairs lease at risk.",
+   "source_standard_evidence": "Gnome organized inventory specialist (motif 10); wealth and personality distinct from other store owners.",
+   "motif_indices": [
+    10
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 8,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

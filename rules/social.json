@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "private_hint": "will not speak of it with others listening, but would say more in private, away from the others",
+  "rank": {
+    "steward": 3,
+    "guild clerk": 2,
+    "chapel keeper": 2,
+    "gate warden": 2,
+    "night watchman": 1,
+    "smith": 1,
+    "innkeeper": 1,
+    "stallholder": 1,
+    "scribe": 1,
+    "midwife": 1,
+    "ferryman": 1,
+    "attendant": 0,
+    "sexton": 0,
+    "crier": 0,
+    "water carrier": 0,
+    "fence": 0,
+    "fiddler": 0,
+    "drover": 0,
+    "porter": 0,
+    "apprentice": 0,
+    "widow": 0,
+    "beggar": -1
+  },
+  "insults": "\\b(?:idiot|fool|liar|thief|coward|pig|scum|worthless|stupid|shut up|go to hell|damn you|bastard|wretch)\\b",
+  "insult_predicates": "\\b(?:useless|pathetic|hopeless|incompetent|spineless|gutless|good[- ]for[- ]nothing)\\b",
+  "_insult_predicates_doc": "Evaluative words that insult only when said OF the listener ('you are useless', 'you useless lump'): unlike the insult nouns they are no vocative alone, and 'this rope is useless' is about a thing (R6C's addressed reading).",
+  "flattery": "\\b(?:finest|best in (?:town|the city)|so wise|so kind|beautiful work|you're brilliant|you are brilliant|nobody better|i admire)\\b",
+  "honesty_to_lie": -1,
+  "probe_limit": 2,
+  "probe_window": 8,
+  "rank_patience": {
+    "3": 1,
+    "2": 2
+  },
+  "rank_gap_cost": 0.12,
+  "lie_tells": {
+    "-2": "lies smoothly, without a flicker",
+    "-1": "lies easily, a touch too quickly",
+    "0": "lies awkwardly, looking away"
+  },
+  "not_names": [
+    "sorry",
+    "fine",
+    "here",
+    "new",
+    "lost",
+    "not",
+    "just",
+    "glad",
+    "afraid",
+    "from",
+    "looking",
+    "hungry",
+    "tired",
+    "sure",
+    "well"
+  ]
+}

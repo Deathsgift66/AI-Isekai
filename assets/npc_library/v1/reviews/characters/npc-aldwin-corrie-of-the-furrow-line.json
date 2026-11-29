@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-aldwin-corrie-of-the-furrow-line",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T20:55:55+00:00",
+ "content_hash": "c1a68834c7d12db5d92f5a544cce1b204679f68f8af8b539794cdc57f46ff711",
+ "contracts": {
+  "s27-waystation-keeper": "98585e332ec38bd9c14bcc0dc1424720b34bf2db0e3b05db7bd2bbff5c7b6761"
+ },
+ "findings": [
+  {
+   "id": "wardrobe",
+   "severity": "warning",
+   "resolved": true,
+   "note": "wardrobe.everyday repeats wardrobe.work verbatim; accepted, he lives at his post and has no off-duty dress, but a distinct line would be better on a later revision."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-waystation-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Night keeper of the Cold Tarn waystation for the Brennick Road Company for thirty-one years: six stalls, hand pump and trough, four bunks, soup two copper, bunk six copper, private horse eight copper, open dusk to dawn.",
+   "source_standard_evidence": "Weathered retired traveler (motif 2): sixty-five years a night carrier before taking the post; facilities, rates and schedule documented in fact 0; no guaranteed resources.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97
+}

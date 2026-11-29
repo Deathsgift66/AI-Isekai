@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-rukozha-of-the-marlspit",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:26:03+00:00",
+ "content_hash": "319daaa4193136c7c1dcb9326eed1a6c1e5f33a0e73567aa2a5825f4c5fd3b6b",
+ "contracts": {
+  "s26-fire-brigade-captain": "ef7a164af9f2ab32f3dba471b512c3a804f77ec4f696633f7970ec7709aeb4aa"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: saturated clan cheek scars replaced by a temple burn from a tannery rafter in her first brigade winter, now a local fact; master, marks, hair and slot constraints swept; no trace of cheek scars. The red three-line clan mark stitched on the formal coat collar is embroidery, not a body mark. Scar-streak mark unique in NPC/."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-fire-brigade-captain": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Captain of the Tymberholt brigade for nine years, eighteen firefighters in three crews, water carts and shoring crew; shored the malt-house cellar a day and a night and brought four maltsters out (facts).",
+   "source_standard_evidence": "No authority over the watch or the council's purse; no healing beyond binding a wound (abilities.limits); the water-cart money cut. Orc heavy-rescue leader motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

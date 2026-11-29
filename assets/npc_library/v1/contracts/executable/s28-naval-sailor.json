@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s28-naval-sailor",
+   "source_digest": "c3db373e262d46227775dab2d4f6a70f250226ca848ce9c161c2e5a51bc4a4cf",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:15:08+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s28-naval-sailor (Naval Sailor): 6 people, 6 motifs, requires none; standard opens 'Target four men and at least one woman'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual naval appointment, duties, wages and training) is checked per character.",
+    "demographics_and_maturity": "Section 28 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '20\u201360' is a plain range, so it compiles as a hard bracket apparent_age between [20, 60] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_men>=4 (gender in ['male', 'man']); src_women>=1 (gender in ['female', 'woman']). Source: 'Target four men and at least one woman; actual naval appointment, duties, wages and training; no automatic specialist rank or exceptional combat ability.'. Numbers match the row. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; dwarf; beastkin; orc; half_elf; halfling' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1, 1], sum 6 of 6); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: no automatic specialist rank or exceptional combat ability.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [20,60] verified against the plain apparent-age column; 2 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5abb37496afaf1414f703e11c23718364c08d9058b5c04e595c1c14607cd80d4",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-tansy-goodmeadow",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:02:18+00:00",
+ "content_hash": "7c820e63bf982327ca59b372d6163c77adcabf6b851ff96fcdb7107246b37597",
+ "contracts": {
+  "s01-senior-guild-receptionist": "bd22922fb6382cb9865ddef134d55da5fc5fa7613c7b2a3f0a741d9d71f46099"
+ },
+ "findings": [
+  {
+   "id": "motherly-trope",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted as a scored judgement, not a defect to fix: Biscuit-tin halfling aunt is a stock warm-supervisor image; the unwanted promotion saves it."
+  },
+  {
+   "id": "cleanup-confirmed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Reciprocal id links to Vlasna, Lowen and Selvie confirmed."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is in a history.facts entry; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing is forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-senior-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Senior desk and the infirmary stairs: tells bad news sitting down, keeps the casualty list, runs the stairs the night of the Lamprey Lane collapse; v02 shows the work.",
+   "source_standard_evidence": "Adult halfling woman, apparent 31 (inside the senior 28-36 band); attractive, warm experienced supervisor motif; shy slow romance, nothing at the desk.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

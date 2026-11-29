@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-ylfa-skarsdotter",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:13:38+00:00",
+ "content_hash": "c667749572c803cf414ad1f46b794ddfde05b65115569cb2f520e3303b3d3486",
+ "contracts": {
+  "s03-swordsman-swordswoman": "bbb3c6abb9b3801df5f17d14802c0966a6fb3404abe55a3f52934a97fec81e3d"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Letters now dictated to and read by the stockfish traders, consistent with her limited letters. Resolved."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s03-swordsman-swordswoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Iron-rank sword adventurer of the Tillowford guild for five years; single-edged sword and buckler; Fenhallow mark blocks her silver examination.",
+   "source_standard_evidence": "Motif 1 'confident female sword adventurer'; mixed_women; open attractive adult, credible confident_direct candidate.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

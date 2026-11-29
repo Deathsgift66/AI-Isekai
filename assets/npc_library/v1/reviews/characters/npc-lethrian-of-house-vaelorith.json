@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-lethrian-of-house-vaelorith",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T21:14:09+00:00",
+ "content_hash": "9d1b23ece192eae4949c05e92f268ef8fa71d82fe305b820efe767e39835cc8a",
+ "contracts": {
+  "s32-trade-envoy": "a2bc78a35582db827fb5efc82bdab1f2db6821ddd1baa146f40fe36ce7c8033a"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Patronage hook now backed by a fact (instructions forbid private patronage during the embassy)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-trade-envoy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Envoy of the Concord of Ilthandrel to Tessbridge for two years for the silk and glass houses; authority only down to a one-in-twenty tariff.",
+   "source_standard_evidence": "Elven luxury-trade representative (motif 4): appointment, constituency, products, restrictions and negotiating authority documented; reciprocal with Crynwen.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

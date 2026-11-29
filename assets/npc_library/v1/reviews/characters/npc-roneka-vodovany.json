@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-roneka-vodovany",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:36:35+00:00",
+ "content_hash": "07149e55c3ab640d14761b35a273e41fcf66edcf993f67c7b298efb7b82e8147",
+ "contracts": {
+  "s31-professional-con-artist": "3a608ce23bad6cd06af59afef918023143c9d47b8c34475d97ed99ad54cb2bbd"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-ozair-zorana",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-ozair-kemmun and npc-zorana-kostrevek: a victim tracking the swindler is the role's natural hook; Roneka's device, spending her takings to make one invented canal real, is her own. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-professional-con-artist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Travelling seller of shares in canals, mills and orchards that do not exist, a new east-march town each season for fourteen years (facts[0],[1]).",
+   "source_standard_evidence": "Outwardly ordinary repeat offender with real victims (Mrazka Pomrava's eleven gold) and no technique shown; her invented canal has become real to her (facts[2],[3],[4]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

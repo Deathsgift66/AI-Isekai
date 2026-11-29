@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kutzi-of-fumehole",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:36:20+00:00",
+ "content_hash": "4d40557e7460455d2d9f60c2ab8c11b649fc7853a16686c7e6a58bcd2e4d2c25",
+ "contracts": {
+  "s38-goblin-shaman": "3c9d989d8fcbc0f06a9cc7bb7ac00433b7509a0191cd5b708bdff16301ea9af8"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline: trained from 9, sole healer at 23, seventeen years since = 40. Concealment (bean jars) stated in fact 1. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-shaman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The warren's smoke-mother: herbs, smoke and charms; the bean-jar test shows the charms are empty and she says so in limits (facts 0-1, abilities.limits).",
+   "source_standard_evidence": "Adult goblin woman apparent 40; no unsupported magic. Motif 'herbal practitioner' (index 1).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

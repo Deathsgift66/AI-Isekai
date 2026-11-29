@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-velimek-sarvany-of-the-quill-line",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:02:48+00:00",
+ "content_hash": "29b78c8871c98750831782fc8398948478275b471c332f352b1ea673da3fb33a",
+ "contracts": {
+  "s37-vampire-scholar": "e5ba151b18d456e2415522a9c0f2519fd2a53f6d0556e80e3c8d77c1d04b6d2e"
+ },
+ "findings": [
+  {
+   "id": "scholar-cluster",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted as a scored judgement, not a defect to fix: Third long-lived scholar facing an institution that wants a record changed (with npc-zhaveth-seskaroth and npc-thaelorin-of-house-vessarael); still distinct in detail."
+  },
+  {
+   "id": "cleanup-confirmed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Origin renamed Vlesnik (possession updated to match); no near-duplicate town remains."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is in a history.facts entry; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-vampire-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Legal researcher in charters and inheritance law for noble houses and courts, after dark only; limits: daylight kills, no pleading in court.",
+   "source_standard_evidence": "Adult vampire man, actual 236, apparent 42, age_class undying with age_basis; legal researcher motif; no feeding shown.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

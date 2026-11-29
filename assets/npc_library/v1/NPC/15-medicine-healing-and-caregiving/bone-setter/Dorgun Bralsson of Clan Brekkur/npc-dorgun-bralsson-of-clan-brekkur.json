@@ -1,0 +1,600 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dorgun-bralsson-of-clan-brekkur",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dorgun Bralsson of Clan Brekkur",
+  "preferred_name": "Dorgun",
+  "titles": [],
+  "pronunciation": "DOR-gun BRAL-son of clan BREK-kur",
+  "aliases": [
+   "Dorgun Bralsson"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 190,
+  "life_stage": "middle_aged",
+  "species": "dwarf",
+  "age_class": "long_lived",
+  "culture": "dwarf hold clan, infirmary of the hold",
+  "origin": "born in the Clan Brekkur halls of the dwarf hold of Gaddrum in the Karn range",
+  "social_class": "middling; the hold's salaried bone-setter, paid from the clan tithe",
+  "class_band": "middling",
+  "occupation": "bone-setter of the Gaddrum hold infirmary, who forges his own clamps, splints and braces",
+  "roles": [
+   "s15-bone-setter"
+  ],
+  "engine_role": null,
+  "faction": "the hold of Gaddrum",
+  "languages": [
+   "Common",
+   "Dwarvish",
+   "reads and writes both, and the Ledger script"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "town",
+    "city"
+   ],
+   "site": "the infirmary of the dwarf hold of Gaddrum, a long vaulted room off the third mine gallery, with his own small forge behind it",
+   "availability": "in the infirmary from the first shift bell to the last, every day but Restday; at his forge in the evenings; at his father's hearth on Restday",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 60,
+  "attractiveness": "average",
+  "height_cm": 139,
+  "build": "broad and dense, barrel-chested, with a smith's heavy forearms and thick careful hands",
+  "body_build": "stocky",
+  "proportions": "a dwarf's heavy frame, short legs, very broad hands with blunt clean nails",
+  "skin": "ruddy granite-pale skin, small burn scars freckling the backs of his hands and forearms",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "iron grey with old brown at the nape",
+   "length": "to the shoulders",
+   "texture": "thick and wiry",
+   "style": "tied back in a short tail bound with a copper wire"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "deep-set and steady under a heavy brow, magnified when he wears his lenses"
+  },
+  "face": {
+   "structure": "square and heavy-boned, deeply lined across the forehead",
+   "brows": "thick grey brows that knot when he is measuring",
+   "nose": "broad and straight",
+   "lips": "hidden in the beard, set firm",
+   "jaw": "heavy, under the beard"
+  },
+  "facial_hair": "a long iron-grey beard in the Brekkur fashion of two braids, each bound at the end with a small iron ring in the shape of a splint",
+  "grooming": "scrubs his hands and forearms with lye soap until they are red before every patient; beard braided fresh every morning",
+  "species_features": "dwarven: heavy bones, broad dense build, thick hair and a braided clan beard",
+  "marks": [
+   "small burn scars on the backs of his hands and forearms"
+  ],
+  "posture": "square on his feet, head slightly forward, hands resting open at his sides ready to take hold of something",
+  "accessories": [
+   "a pair of round thick lenses on a cord, pushed up on his forehead",
+   "callipers and a knotted measuring cord on his belt",
+   "a small iron splint-ring on each beard braid"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "Dorgun is a dwarf who looks about sixty, 139 cm, broad and dense, barrel-chested with a smith's heavy forearms and thick, careful, scrubbed hands. Thick wiry iron-grey hair with old brown at the nape, tied back in a short tail with copper wire; a long iron-grey beard in two braids, each ending in a small iron ring shaped like a splint. Deep-set steady brown eyes under thick grey brows knotted in thought, round lenses pushed up on his forehead; a square heavy-boned face, broad straight nose, deep forehead lines. Ruddy pale skin freckled with small burn scars. Scorched leather apron over a grey wool tunic, callipers and a measuring cord at his belt."
+ },
+ "wardrobe": {
+  "everyday": "A grey wool tunic and dark breeches, a brown leather waistcoat, iron-shod boots, his lenses on a cord.",
+  "work": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+  "travel": "a heavy hooded cloak of oiled wool over the tunic, and a leather case of splints and clamps on his back",
+  "formal": "a dark red wool coat embroidered at the hem with the Brekkur clan knot in black, a silver clan clasp at the throat and the beard braids bound with silver, for the Ledger-sittings",
+  "combat": null,
+  "seasonal": "the hold keeps one warmth all year; a fur-lined cloak for the rare journey outside",
+  "palette": "grey, brown leather, Brekkur red and black",
+  "materials": "wool, leather, iron, a little silver",
+  "quality": "plain, sound and well kept",
+  "customs": "a Brekkur craftsman binds his beard braids with rings showing his craft; Dorgun's are splints",
+  "upkeep": "oils his apron every Restday; launders his tunics in lye after every bad day"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "order in the work: every injury measured, every brace fitted",
+   "the miners who come to him broken",
+   "his name in the Ledger kept clean"
+  ],
+  "fears": [
+   "a crushed miner dying on a cot in a corridor for want of a ward",
+   "dying before anyone in Gaddrum can set a crushed leg"
+  ],
+  "goals": {
+   "short": [
+    "win the council's vote for a crush-injury ward at the first Ledger-sitting of Frostfall",
+    "stop Brandrek Haldorsson selling unfitted copies of his braces"
+   ],
+   "long": [
+    "a proper ward of six beds, a hoist and its own fire",
+    "healing written in the hold's rolls as a craft, not a smith's sideline"
+   ]
+  },
+  "motivation": "He has set a hundred and twenty years of miners' bones on borrowed cots and wants the hold to admit that what he does is a craft worth paying for.",
+  "principles": [
+   "measure twice, set once",
+   "a brace is fitted to one body and no other",
+   "never promise a miner he will walk until he does"
+  ],
+  "strengths": [
+   "a century and more of setting bones and fitting braces",
+   "a fine smith of small exact ironwork",
+   "calm, steady hands under pressure"
+  ],
+  "weaknesses": [
+   "lectures patients about their own carelessness while setting them",
+   "cannot delegate; checks every brace himself",
+   "treats every disagreement as a matter for the Ledger"
+  ],
+  "habits": [
+   "describes injuries as faults in metal",
+   "pushes his lenses up onto his forehead before he says anything important",
+   "hangs every brace a miner no longer needs on the infirmary wall with the wearer's name tag"
+  ],
+  "humor": "dry and rare, all forge and metal jokes",
+  "temperament": "professional, exact and serious; steady and patient at the cot, stiff and proud outside it",
+  "social": "respected by miners and their families, tolerated by the mine-masters, half-understood by the council",
+  "authority": "correct and stubborn; addresses the thane by her full title and argues every point",
+  "strangers": "measures them with his eyes before he greets them",
+  "kin": "dutiful and fond; loses at the board game to his father every Restday",
+  "threatened": "lowers his lenses and speaks very slowly",
+  "embarrassed": "busies himself with a brace that needs no adjusting",
+  "fortune": "buys better iron and puts the rest toward the ward",
+  "public_face": "The hold's bone-setter: a careful, proud old smith-healer who fits a brace to a miner like a lock to a key.",
+  "private_self": "A healer who has never been sure the hold sees him as one, who still counts the three miners he lost on corridor cots after the Ninth Deep fall, and who keeps the wall of braces partly so that somebody counts the people he mended.",
+  "contradiction": "He wants healing written into the hold's rolls as a craft to be taught like smithing, yet in a hundred and twenty years he has sent back every apprentice the clans have given him.",
+  "engine": {
+   "values": [
+    "order",
+    "mercy",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "describes injuries as faults in metal"
+  },
+  "temperament_tags": [
+   "professional",
+   "stoic"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "steady and exact, with a low simmer of grievance about the council"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "a proper crush ward, and healing written in the hold's rolls as a craft"
+   },
+   "immediate_concern": "the council vote on the ward at the first Ledger-sitting of Frostfall",
+   "long_term_concern": "that nobody in Gaddrum has the patience to learn his work",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "lectures patients on their carelessness while they are in pain"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "trusts no hands but his own, so has never trained anyone to replace him"
+   },
+   "fear_tags": [
+    "losing_skill",
+    "failure"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "order",
+    "compassion"
+   ],
+   "possession": "the first clamp he ever forged, at seventy, a little crooked, kept in his apron pocket",
+   "food": {
+    "favourite": "mutton-and-barley pudding baked in the infirmary oven overnight",
+    "disliked": "thin gruel, which is what his patients are given and what he refuses to eat"
+   },
+   "hobby": "the long dwarven board game of hold-and-siege, against his father every Restday; he has lost for sixty years",
+   "opinion": "A crushed leg is no different from a cracked billet: you can save either if you get to it before it sets wrong.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "being called a smith who happens to heal"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "a miner hiding how long he has been working on a hurt limb"
+    }
+   ],
+   "boundaries": "no one fits one of his braces but him; no drink in the infirmary; he does not work on Restday unless a gallery falls",
+   "life_outside": "his small forge in the evenings, Restday at his father's hearth over the board game, the Ledger-sittings, a cup of dark beer at the Brekkur hall alone"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "setting broken bones and dislocations in dwarven bodies",
+   "forging and fitting splints, clamps and braces",
+   "measuring a limb to the hair's breadth",
+   "knowing when a hurt is past his craft and needs a physician"
+  ],
+  "limits": [
+   "no surgery beyond setting and splinting",
+   "knows dwarven anatomy far better than human or other peoples'",
+   "slow on the gallery ladders at his age"
+  ]
+ },
+ "history": {
+  "biography": "Dorgun was born in the Brekkur halls of the hold of Gaddrum and apprenticed at the forge at forty, the usual age. At seventy, when a gallery fell on his cousin's leg and the hold had nobody who could do more than splint it with planks, he forged a clamp to hold the bones and found he had a gift for it. He has been the hold's bone-setter for a hundred and twenty years since, working in a vaulted room off the third gallery with a cot, a table and a small forge behind it. Every brace a miner no longer needs hangs on the infirmary wall with its wearer's name; there are more than three hundred. Forty years ago, when the Ninth Deep gallery fell, he set eleven crushed miners in one night on cots along the corridor and lost three of them to crush-fever in the days after; he has petitioned the hold for a proper crush ward three times since. The clans have sent him four apprentices in all, and he has sent each back to the forge within the season. His father, two hundred and fifty-one, still wears one of his knee braces.",
+  "facts": [
+   {
+    "text": "Has been the bone-setter of the Gaddrum hold infirmary for a hundred and twenty years and forges his own clamps, splints and braces; more than three hundred outgrown braces hang on the infirmary wall with their wearers' names.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Gaddrum council will vote on Dorgun's crush ward, forty gold from the ore tithe, at the first Ledger-sitting of Frostfall; the mine-master Ormgrim Vennson opposes it because the tithe pays his pump gangs, and Thane Hulda Vigdisdottir has not said how she will vote.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Brandrek Haldorsson, a smith of the lower forge-row, has been selling unfitted copies of Dorgun's knee braces to miners at half the price; two miners have come to the infirmary worse for them.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Dorgun has asked for the brace copies to be entered in the Ledger of Grudges; Brandrek Haldorsson says a brace pattern belongs to nobody.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Forty years ago, when the Ninth Deep gallery fell, he set eleven crushed miners in one night on cots along the corridor and lost three of them to crush-fever in the days after.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The clans have sent him four apprentices in a hundred and twenty years and he sent each back to the forge within the season; the Brekkur elders have named a fifth, the young miner Hrolfa Ormfridsdottir, to start with him in Frostfall, and he has not said whether he will keep her.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the miners' bone-setter: slow, proud, and the best in the Karn holds",
+  "resources": "his infirmary room, a small forge, a salary from the clan tithe, the gratitude of three hundred miners",
+  "problems": [
+   "the ward vote",
+   "Brandrek Haldorsson's copies"
+  ]
+ },
+ "speech": {
+  "formality": "formal and exact",
+  "vocabulary": "forge and metal words used for bodies, precise measures",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "direct and unhurried",
+  "politeness": "correct and stiff with authority, gruffly kind at the cot",
+  "humor": "dry, rare, forge jokes",
+  "accent": "the deep, clipped Karn hold accent",
+  "gestures": [
+   "pushes his lenses up onto his forehead",
+   "measures the air between finger and thumb"
+  ],
+  "jargon": [
+   "cold-shut",
+   "a clean break",
+   "a green-stick",
+   "the set",
+   "fitting",
+   "crush"
+  ],
+  "angry": "slower, quieter, more formal",
+  "frightened": "measures something, anything",
+  "excited": "talks a little faster about iron",
+  "shifts": {
+   "authority": "formal and stubborn",
+   "friends": "dry and fond",
+   "family": "patient and dutiful",
+   "strangers": "measuring, reserved"
+  },
+  "samples": [
+   "Hold still. It's not a crack, it's a cold-shut: the bone's met itself wrong and closed. We open it, we set it, we brace it. Three weeks.",
+   "Forty gold, Thane. Against a hundred and twenty years of miners on cots in my corridor. I have the names on my wall, if the council would like to read them.",
+   "Whose brace is this? Not mine. Mine fit. This was cut for nobody, and it's walked your knee out of true."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried. Both his parents live in the Brekkur halls of Gaddrum; his father is two hundred and fifty-one and wears one of Dorgun's knee braces. His elder sister is married into a clan of the next hold and writes at every Ledger-sitting. His cousin, whose leg he first clamped, is long dead of age.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Thane Hulda Vigdisdottir",
+    "relation": "thane of Gaddrum",
+    "note": "has not said how she will vote on the ward"
+   },
+   {
+    "id": null,
+    "name": "Ormgrim Vennson",
+    "relation": "mine-master and opponent",
+    "note": "opposes the ward because the ore tithe pays his pump gangs"
+   },
+   {
+    "id": null,
+    "name": "Brandrek Haldorsson",
+    "relation": "rival smith",
+    "note": "sells unfitted copies of Dorgun's braces"
+   },
+   {
+    "id": null,
+    "name": "Hrolfa Ormfridsdottir",
+    "relation": "apprentice named by the elders",
+    "note": "a young Brekkur miner due to start with him in Frostfall"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "the clan way, through both clans' elders and a gift of fine ironwork; he has not done it in a century",
+   "when_attracted": "makes the woman something small and exact and says nothing about it",
+   "expectations": "a wife who would understand that the infirmary comes first; he doubts one exists",
+   "openness": "closed",
+   "boundaries": "no courting of patients or their kin; not looking",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "bows, enters nothing in the Ledger, and goes back to work"
+  }
+ },
+ "schedule": {
+  "work": "the infirmary from the first shift bell to the last, every day but Restday; the forge after the last bell, making and mending braces",
+  "leisure": "the board game with his father on Restday; dark beer alone at the Brekkur hall",
+  "rest": "a small chamber in the Brekkur halls; sleeps little"
+ },
+ "hooks": [
+  "The Gaddrum council votes on Dorgun's crush ward, forty gold from the ore tithe, at the first Ledger-sitting of Frostfall, and the mine-master Ormgrim Vennson opposes it.",
+  "Brandrek Haldorsson has been selling unfitted copies of Dorgun's knee braces to miners at half the price, and two miners have come to the infirmary worse for them.",
+  "The Brekkur elders have named the young miner Hrolfa Ormfridsdottir as Dorgun's fifth apprentice from Frostfall; he sent the other four back to the forge within the season, and has not said whether he will keep her."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a healer at work in a mine infirmary; no injury is shown graphically in any view.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+    "environment": "a long vaulted stone infirmary deep in a mountain hold, one wall hung floor to ceiling with iron braces tagged with names, lamps in niches",
+    "pose": "standing before the wall of braces with a knee brace in his hands, lenses pushed up on his forehead",
+    "expression": "steady, grave and proud",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm lamplight on stone",
+    "constraints": [
+     "iron-grey beard in two braids with splint rings",
+     "brown eyes",
+     "lenses on forehead",
+     "wall of tagged braces"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+    "environment": "the infirmary cot, a young dwarf miner sitting with a splinted forearm, an iron splint laid out on a cloth",
+    "pose": "fitting an iron splint to the miner's forearm with careful hands, lenses down over his eyes",
+    "expression": "absorbed and exact",
+    "framing": "waist up",
+    "lighting": "lamplight",
+    "constraints": [
+     "patient unnamed and fully clothed",
+     "iron splint",
+     "no wound visible"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Setting bones and fitting braces in the infirmary (identity.occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+    "environment": "a small forge behind the infirmary, an anvil, tongs, a half-made brace glowing on the anvil",
+    "pose": "tapping a small brace hinge on the anvil with a light hammer, callipers in his other hand",
+    "expression": "intent, brows knotted",
+    "framing": "full figure",
+    "lighting": "orange forge glow",
+    "constraints": [
+     "small anvil",
+     "callipers",
+     "half-made brace"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Forging his own clamps and braces in the evenings (history.facts, schedule.work)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A grey wool tunic and dark breeches, a brown leather waistcoat, iron-shod boots, lenses on a cord.",
+    "environment": "his father's hearth in the Brekkur halls, a carved stone board game between two stools, an old dwarf with a knee brace",
+    "pose": "leaning over the board with his chin in his hand, about to lose",
+    "expression": "resigned and amused",
+    "framing": "waist up",
+    "lighting": "hearth light",
+    "constraints": [
+     "carved stone board",
+     "very old dwarf with a knee brace partly in frame"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His everyday tunic and waistcoat for Restday at his father's hearth.",
+    "life_basis": "The board game against his father every Restday (living.hobby)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+    "environment": "the infirmary bench, a crude iron knee brace without fitting marks lying next to one of his own",
+    "pose": "holding the crude copy up beside his own brace, comparing them",
+    "expression": "cold, contained anger",
+    "framing": "head and shoulders",
+    "lighting": "lamplight",
+    "constraints": [
+     "two knee braces side by side"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Brandrek Haldorsson's unfitted copies of his braces (history.facts)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A dark red wool coat embroidered at the hem with the black Brekkur knot, a silver clan clasp, beard braids bound with silver.",
+    "environment": "the Gaddrum council chamber, a long stone table, a great ledger open on a lectern, a thane on a high seat",
+    "pose": "standing at the foot of the table with a scroll of names held out toward the thane",
+    "expression": "formal and immovable",
+    "framing": "full figure",
+    "lighting": "cold lamplight on carved stone",
+    "constraints": [
+     "great ledger on a lectern",
+     "thane and council unnamed"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His clan coat for a Ledger-sitting (wardrobe.formal).",
+    "life_basis": "Asking the council for the crush ward at the Ledger-sitting (history.facts, living.immediate_concern)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A heavy hooded cloak of oiled wool over the grey tunic, a leather case of splints and clamps on his back.",
+    "environment": "a narrow mine gallery lit by lamps, timbers overhead, miners waiting at a side tunnel",
+    "pose": "walking fast down the gallery with the splint case on his back, cloak swinging",
+    "expression": "urgent and calm",
+    "framing": "full figure",
+    "lighting": "lamplight in a dark gallery",
+    "constraints": [
+     "splint case",
+     "timbered gallery"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His cloak and splint case for going down to a fall in the galleries (wardrobe.travel)."
+   },
+   {
+    "id": "npc-dorgun-bralsson-of-clan-brekkur.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long leather apron scorched at the hem over a grey wool tunic with the sleeves strapped above the elbow, dark wool breeches, heavy iron-shod boots, and a broad belt hung with callipers, a measuring cord and a pouch of rivets.",
+    "environment": "the infirmary late at night, every lamp but one out, the wall of braces in shadow",
+    "pose": "hanging a newly outgrown brace on the wall and writing the wearer's name on its tag",
+    "expression": "quietly satisfied",
+    "framing": "full figure",
+    "lighting": "single lamp",
+    "constraints": [
+     "wall of braces",
+     "name tag"
+    ],
+    "negative": [
+     "blood",
+     "open wounds",
+     "a battleaxe",
+     "an unbraided beard",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of hanging every outgrown brace with the wearer's name (personality.habits, history.facts)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00407"
+}

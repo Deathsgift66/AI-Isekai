@@ -1,0 +1,580 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-plinket-rummagate",
+ "status": "complete",
+ "identity": {
+  "full_name": "Plinket Rummagate",
+  "preferred_name": "Plinket",
+  "titles": [],
+  "pronunciation": "PLINK-et RUM-uh-gate",
+  "aliases": [
+   "Thumb-Scales",
+   "the Magpie of Halvenstone",
+   "Glue-Thumb"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 140,
+  "life_stage": "middle_aged",
+  "species": "gnome",
+  "culture": "gnome workshop family of salvagers, secondhand dealer in a river city",
+  "origin": "born to the Rummagate salvage workshop in the Karn foothills, a family that has bought, broken and mended other people's goods for six generations",
+  "social_class": "working; a secondhand dealer and mender who holds half the lease of a bridge house",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "secondhand dealer and mender, west of the brass strip in the bridge shop called the Split Sign at Quarnford",
+  "roles": [
+   "s22-secondhand-shop-owner",
+   "s44-business-partners-with-a-long-rivalry"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish",
+   "enough Under-speech to haggle"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the Split Sign, Quarnford, the bridge house over the river's middle span: his heaped west side of the floor, the mending bench at the back, and the loft under the roof",
+   "availability": "at the mending bench or out on the step most of the day; at house clearances in the mornings when a bell tolls for a death; on the cutwater steps at night",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 52,
+  "height_cm": 98,
+  "build": "small, wiry and round-shouldered from the bench, with long knobbly fingers",
+  "body_build": "slight",
+  "proportions": "a large head and long hands for his size; short bowed legs",
+  "skin": "weathered tan, creased deeply at the eyes, freckled with brown age spots on the hands",
+  "skin_tone": "tan",
+  "hair": {
+   "color": "iron-grey",
+   "length": "chin-length",
+   "texture": "thick, wiry and wild",
+   "style": "unbrushed and standing out on all sides, the spectacles pushed up into it"
+  },
+  "eyes": {
+   "color": "bright hazel with green flecks",
+   "shape": "very large and round-lidded, quick-moving"
+  },
+  "face": {
+   "structure": "round face with a broad forehead and full cheeks",
+   "brows": "bushy, iron-grey, constantly lifting",
+   "nose": "short and bulbous, reddened at the tip",
+   "lips": "wide mouth, nearly always half open to say something",
+   "jaw": "short rounded chin"
+  },
+  "facial_hair": "a short bristling iron-grey moustache",
+  "grooming": "washes his hands with sand soap a dozen times a day and never quite gets the glue out from under his nails",
+  "species_features": "gnome: very large bright eyes, long fingers, lightly pointed ears half lost in the wild hair",
+  "marks": [
+   "a shiny comma-shaped burn on the inside of the left forearm from a glue pot"
+  ],
+  "posture": "bounces slightly on his toes when pleased; leans in close to look at anything new",
+  "accessories": [
+   "brass-rimmed half-spectacles worn up in his hair",
+   "a small tack hammer in the apron",
+   "a stub of chalk behind one ear"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small wiry gnome man who looks about fifty-two, 98 cm, round-shouldered from the bench, with long knobbly fingers. Weathered tan skin, deep creases at the eyes, brown age spots on the backs of the hands, a shiny comma-shaped burn on the left forearm. Thick wild iron-grey hair standing out on every side, with brass-rimmed half-spectacles pushed up into it and lightly pointed ears half hidden. Very large round bright hazel eyes with green flecks, bushy lifting brows, a round face with full cheeks, a short bulbous nose red at the tip, a short bristling moustache and a wide mouth half open. He wears a patched many-pocketed canvas apron over a mustard waistcoat.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+  "work": "the apron with a leather cuff on the left wrist against the glue pot, and the half-spectacles down on his nose",
+  "travel": "a long-skirted brown coat bought at his own counter, too long for him, and a barrow",
+  "formal": "a bottle-green velvet coat from a house clearance, taken in by himself and not quite well, worn to the Bridge Wardens' hearings",
+  "combat": null,
+  "seasonal": "two waistcoats at once in winter and fingerless knitted mittens",
+  "palette": "brown, mustard, faded blue and green",
+  "materials": "canvas, wool, corduroy, all of it secondhand",
+  "quality": "patched, mended and well kept, nothing new",
+  "customs": "a foothill gnome's apron with pockets for every tool, otherwise whatever the river city discards",
+  "upkeep": "patches everything himself with whatever cloth is nearest, so his sleeves are three colours"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "curiosity about how everything is made and what it was for",
+   "the free and open life of the bridge, where everything comes past sooner or later",
+   "a good quarrel with someone worth quarrelling with"
+  ],
+  "fears": [
+   "a quiet shop",
+   "that Shyvra will win the lease and leave the bridge to someone who will never argue with him"
+  ],
+  "goals": {
+   "short": [
+    "be the one tenant the Bridge Wardens choose when the old lease runs out at the year's end",
+    "decide whether to sell the clockwork linnet to Snibbet Clinkhollow for twelve gold"
+   ],
+   "long": [
+    "keep the Split Sign exactly as it is, brass strip and quarrel and all, for another thirty years",
+    "find out which arch of the Halvenstone Bridge is talking loudest"
+   ]
+  },
+  "motivation": "He loves things that have been broken and come back, and the best of them in his life is the argument on the other side of the brass strip.",
+  "principles": [
+   "every broken thing is worth one look",
+   "tell the buyer what you mended",
+   "never let her have the last word if there is another word to be had"
+  ],
+  "strengths": [
+   "a gifted mender of clocks, locks, crockery, chairs and anything with a hinge",
+   "knows the provenance of half the furniture in Quarnford because he has sold it twice",
+   "cheerful patience with difficult customers"
+  ],
+  "weaknesses": [
+   "buys more than he can sell and cannot find anything in his half of the shop",
+   "talks through every silence, including the ones that matter",
+   "treats Shyvra's real grievances as a game"
+  ],
+  "habits": [
+   "balances every object on the counter on the tip of one thumb before he speaks about it",
+   "leaves a mended thing on the brass strip for Shyvra to see without saying a word",
+   "sits on the cutwater steps at night with a brass ear trumpet pressed to the pier"
+  ],
+  "humor": "whimsical and teasing, mostly at Shyvra's expense and mostly within her hearing",
+  "temperament": "whimsical, sociable and endlessly curious; easily delighted, slow to take offence, and very hard to make serious",
+  "social": "liked all along the bridge; knows every carter, rag-picker and auctioneer by name and lends tools to anyone who asks",
+  "authority": "polite to the Bridge Wardens and ignores half of what they say",
+  "strangers": "asks them what they are carrying and whether it is for sale before he asks their name",
+  "kin": "writes cheerful, untidy letters to his cousins at the Rummagate workshop and sends them broken clocks to puzzle over",
+  "threatened": "talks faster and picks something up to fiddle with",
+  "embarrassed": "pulls the spectacles down onto his nose and examines the nearest object closely",
+  "fortune": "spends it on more stock at clearance sales before he gets home",
+  "public_face": "The cheerful gnome on the west side of the Split Sign who will buy anything broken, mend it in front of you, and tell you a story about Shyvra while he does.",
+  "private_self": "A curious, lonely-at-night man who has made his rivalry with Shyvra the backbone of his days, and who is frightened of what the bridge would sound like without it.",
+  "contradiction": "He talks to the whole bridge about how impossible his partner is, and has refused four offers that would have rid him of her, because losing the quarrel is the one thing he truly cannot afford.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "freedom",
+    "loyalty"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "balances an object on his thumb to judge what it is made of"
+  },
+  "temperament_tags": [
+   "whimsical",
+   "cheerful"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and busy by day, thoughtful and a little lonely on the cutwater steps at night"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "to keep the Split Sign and its quarrel going as they are"
+   },
+   "immediate_concern": "the Wardens' choice of one tenant at the year's end, and the twelve gold offered for the linnet",
+   "long_term_concern": "that the bridge, the shop and his partner will change before he does",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "cannot find anything in his own stock and sells customers things he meant to keep"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "makes plans about Shyvra's life without asking her, because asking would end the game"
+   },
+   "fear_tags": [
+    "solitude",
+    "change"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "community",
+    "freedom"
+   ],
+   "possession": "a clockwork linnet in a brass cage, bought broken in a house clearance eleven years ago and mended a wheel at a time until it sings",
+   "food": {
+    "favourite": "walnut-and-cheese hand pies from the pie-woman at the west end of the bridge, eaten on the step",
+    "disliked": "stewed rhubarb, which he says squeaks on the teeth"
+   },
+   "hobby": "charting the creaks of the bridge piers at night by brass ear trumpet, in a notation of his own",
+   "opinion": "Nothing is worthless. Some things are only waiting for the right person to come across the bridge.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "a mendable thing thrown in the river"
+    },
+    {
+     "tag": "being_ignored",
+     "text": "Shyvra refusing to answer him at all"
+    }
+   ],
+   "boundaries": "the mending bench is his and nobody tidies it; he will not sell the linnet to anyone who will not hear it sing first",
+   "life_outside": "the ear trumpet on the cutwater steps, letters to the foothills, clearance sales, the pie-woman's step, the barrow"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "mending clocks, locks, hinges, crockery, chairs and small mechanisms",
+   "valuing secondhand goods by their condition and what they will fetch",
+   "knowing the auctioneers, rag-pickers and house clearances of Quarnford",
+   "telling what an object is made of by balancing it on his thumb"
+  ],
+  "limits": [
+   "no money behind him: his stock is his savings, and he has about four gold in coin",
+   "cannot value gems or fine gold well; he leaves that to Shyvra and pretends otherwise",
+   "his eyes need the half-spectacles for close work"
+  ]
+ },
+ "history": {
+  "biography": "Plinket was born to the Rummagate salvage workshop in the Karn foothills, where the family has bought, broken down and mended other people's goods for six generations. He left at ninety with a barrow and came downriver to Quarnford, where he sold mended chairs and clocks from a pitch at the bridge foot for twenty years. Three decades back neither he nor the dark elf pawnbroker Shyvra Kaeshenoth had the money to rent the narrow bridge house over the river's middle span alone, so the pair of them took it together from the Wardens and wrote out terms of their own, the Halvenstone Agreement. Her grille and pledge counter stand east of the brass strip laid down the floor; his heaps fill the west. Ever since, he has bought the pledges nobody redeems, mended them and sold them on at a profit she finds unbearable, and he has turned her down every time she has tried to buy him out. Eleven years ago he bought a broken clockwork linnet in a house clearance and has mended it a wheel at a time; it sings now.",
+  "facts": [
+   {
+    "text": "For three decades Plinket has sold mended goods from the western side of the Split Sign, the bridge shop he shares with the pawnbroker Shyvra Kaeshenoth, whose counter is across a brass strip in the floor.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Plinket's share of the Split Sign rent is eight silver of the sixteen owed to the Bridge Wardens each month, handed over with Shyvra's eight on the first Moonday; the two signed the Wardens' lease together thirty years ago, and their own terms with it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The terms Plinket and Shyvra wrote, which they call the Halvenstone Agreement, say: whoever greets a customer first has them; he may take any pledge she cannot sell back to its owner by paying what she lent plus a fifth; and a half share can pass only between the two of them, at a figure they both accept.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Four times Shyvra has tried to buy Plinket out, most recently for forty gold two years ago, and four times he has said no.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Over thirty years the partners have sent the Bridge Wardens forty-one written complaints about each other; Gisborn Trudgeon, who clerks for the Wardens, says that once the present lease runs out at the end of this year the house will go to a single tenant.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Snibbet Clinkhollow, a collector from the Karn foothill workshops, has offered Plinket twelve gold for the clockwork linnet he spent eleven years mending, and leaves Quarnford in nine days; with four gold of his own, the linnet money is the only way Plinket can bid against Shyvra for the lease.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "If Plinket wins the single lease he means to let the east half back to Shyvra at the old eight silver a month, so the Split Sign stays as it is; he has not told her, because she would bid against him all the harder.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Thumb-Scales, the Magpie of Halvenstone: will buy anything, mends everything, and never stops talking about the dark elf on the other side of the strip",
+  "resources": "half the lease of the Split Sign, a shop full of mended stock, his tools and barrow, about four gold, and the linnet",
+  "problems": [
+   "the one-tenant lease at the year's end",
+   "Snibbet Clinkhollow's offer for the linnet",
+   "too much stock and no room"
+  ]
+ },
+ "speech": {
+  "formality": "casual and chattering",
+  "vocabulary": "the mender's: spring, pawl, rivet, dovetail, gone at the joint, sound as a bell",
+  "sentence_len": "long",
+  "tempo": "quick, with sudden stops to listen to something",
+  "directness": "gets to the point by way of three stories",
+  "politeness": "friendly and familiar",
+  "humor": "teasing",
+  "accent": "a foothill gnome's bounce, every stop consonant clicked",
+  "gestures": [
+   "balances the object on one thumb, frowning",
+   "points across the brass strip with his chin"
+  ],
+  "jargon": [
+   "sound as a bell",
+   "gone at the joint",
+   "clearance lot",
+   "across the strip"
+  ],
+  "angry": "talks without stopping and moves things about",
+  "frightened": "goes quiet, which frightens everyone else",
+  "excited": "bounces on his toes and forgets to breathe between sentences",
+  "shifts": {
+   "authority": "polite and rambling",
+   "friends": "warm, teasing and endless",
+   "family": "affectionate and boastful",
+   "strangers": "curious and chatty"
+  },
+  "samples": [
+   "Hear that? Hollow at the leg, solid at the seat. Somebody glued it with fish-glue and hoped. Two silver as it stands, four when I've done with it, and it will outlast us both.",
+   "She will tell you it was worth more as a pledge than it is as a chair. She is wrong, and she knows it, and that is why she has gone to stand in the dark at the back.",
+   "Twelve gold for a bird that took me eleven years to teach to sing. It is a great deal of money. Wind it, go on, and tell me what you would do."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married and no children. His parents are dead; three cousins and their children run the Rummagate salvage workshop in the Karn foothills, and he writes to them every season. None is in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-shyvra-kaeshenoth",
+    "name": "Shyvra Kaeshenoth",
+    "relation": "business_partner",
+    "note": "the pawnbroker east of the brass strip; they have shared the bridge house, its rent and its customers for three decades by their own written terms, and he has turned down all four of her offers for his share"
+   },
+   {
+    "id": null,
+    "name": "Snibbet Clinkhollow",
+    "relation": "collector from the foothill workshops",
+    "note": "has offered twelve gold for the clockwork linnet"
+   },
+   {
+    "id": null,
+    "name": "Gisborn Trudgeon",
+    "relation": "the Wardens' clerk",
+    "note": "says only one of them will hold the house once the present lease runs out"
+   },
+   {
+    "id": null,
+    "name": "Merriweth Varcoe",
+    "relation": "chandler on the Halvenstone Bridge, a widow",
+    "note": "brings him candle-ends and broken lamps far more often than she needs to"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "has never courted anyone on purpose; would court, if he noticed he was doing it, by mending everything the person owned",
+   "when_attracted": "talks to the person even more than usual and does not notice why he keeps finding reasons to cross the bridge",
+   "expectations": "someone who likes a cluttered house, a long story and an argument at supper",
+   "openness": "open",
+   "boundaries": "will not give up the bench, the ear trumpet or the shop",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "is puzzled for a day, then cheerful again, and goes on mending their lamps"
+  }
+ },
+ "schedule": {
+  "work": "house clearances in the mornings; the mending bench and the shop step from noon; Market day at the rag fair and the auction rooms",
+  "leisure": "the ear trumpet on the cutwater steps at night; letters to the foothills; the pie-woman's step",
+  "rest": "the loft above the west half of the Split Sign; Restday with the shop shut, mending for pleasure"
+ },
+ "hooks": [
+  "Gisborn Trudgeon, who clerks for the Bridge Wardens, says the Split Sign will go to a single tenant once the present lease runs out at the end of this year; Plinket means to win it and let the east half back to Shyvra at the old eight silver, and has not told her.",
+  "Snibbet Clinkhollow has offered Plinket twelve gold for the clockwork linnet he spent eleven years mending, the only way he can bid against Shyvra for the lease, and leaves Quarnford in nine days."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gnome secondhand dealer at his bench, in his shop and on the bridge.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-plinket-rummagate.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "a cluttered shop half heaped with chairs, clocks, crockery and lamps, a narrow window onto a river bridge behind",
+    "pose": "standing among his stock with one hand resting on a mended chair back, head tilted",
+    "expression": "bright-eyed and amused, mouth half open to speak",
+    "framing": "full figure, three-quarter view",
+    "lighting": "warm afternoon light through a dusty window",
+    "constraints": [
+     "very large hazel eyes",
+     "wild iron-grey hair with brass half-spectacles pushed up in it",
+     "short bristling moustache",
+     "gnome scale: about knee-high to the window ledge"
+    ],
+    "negative": [
+     "tidy shop",
+     "pointed hat",
+     "beard",
+     "child proportions"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-plinket-rummagate.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The patched canvas apron and mustard waistcoat with a leather cuff on the left wrist, the half-spectacles down on his nose.",
+    "environment": "a mending bench in the back of the shop, a glue pot steaming, a mantel clock in pieces, small tools laid out",
+    "pose": "seated on a tall stool at the bench, balancing a clock wheel on the tip of one thumb",
+    "expression": "rapt, concentrating",
+    "framing": "waist up at the bench",
+    "lighting": "lamp and window light together",
+    "constraints": [
+     "glue pot on a small burner",
+     "clock parts on a cloth"
+    ],
+    "negative": [
+     "magic glow",
+     "modern tools"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Leather cuff and spectacles down for close work at the mending bench (wardrobe.work).",
+    "life_basis": "Mending at the bench (abilities.skills, schedule.work)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "the stone step outside a narrow bridge shop, river traffic beyond the parapet, a pie-woman's basket nearby",
+    "pose": "sitting on the step eating a hand pie, waving at a passing carter with the other hand",
+    "expression": "cheerful, mouth full",
+    "framing": "full figure, seated",
+    "lighting": "bright midday light off the water",
+    "constraints": [
+     "hand pie golden",
+     "river and boats in the background"
+    ],
+    "negative": [
+     "rain",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Walnut-and-cheese hand pies on the shop step (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "a narrow set of stone steps down the side of a bridge pier at night, dark water below, lantern on the step",
+    "pose": "sitting on the cutwater steps with a brass ear trumpet pressed to the stone pier, a small notebook on his knee",
+    "expression": "listening hard, eyes half closed",
+    "framing": "full figure, seated",
+    "lighting": "lantern light and faint moonlight on the water",
+    "constraints": [
+     "ear trumpet brass, held to the pier",
+     "notebook open"
+    ],
+    "negative": [
+     "monsters in the water",
+     "daylight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Listening to the bridge piers through an ear trumpet (living.hobby, habits)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "the shop at closing, a brass cage on the counter with a small mechanical bird inside, a winding key beside it",
+    "pose": "standing by the cage with one finger on the winding key, not turning it",
+    "expression": "torn and wistful, brows drawn together",
+    "framing": "waist up",
+    "lighting": "low lamplight",
+    "constraints": [
+     "linnet brass and enamel, small",
+     "cage simple brass"
+    ],
+    "negative": [
+     "crying",
+     "coins on the counter"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Snibbet Clinkhollow's offer of twelve gold for the linnet (history.facts local)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "a narrow bridge shop split by a brass strip in the floorboards, his heaped side and a neat pawn counter beyond, a dark elf woman in grey just out of focus behind the grille",
+    "pose": "leaning one shoulder on a tall clock right at the brass strip, talking across it with one hand raised",
+    "expression": "gleeful and needling",
+    "framing": "full figure, the strip in view",
+    "lighting": "dim shop light with bright doorway",
+    "constraints": [
+     "brass strip visible on the floor",
+     "the dark elf woman in a grey coat and smoked spectacles, indistinct"
+    ],
+    "negative": [
+     "violence",
+     "shouting faces"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Thirty years of quarrelling across the brass strip with Shyvra (relationships.others, history.facts public)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A bottle-green velvet coat taken in by his own hand and not quite well, a clean blue shirt, the mustard waistcoat, buckled shoes polished.",
+    "environment": "a panelled hearing room with three wardens at a long table, papers and a clerk",
+    "pose": "standing before the table up on his toes to see over it, hat in both hands",
+    "expression": "earnest and trying hard to look solemn",
+    "framing": "full figure",
+    "lighting": "grey window light",
+    "constraints": [
+     "table taller than his shoulders",
+     "velvet coat a little too long at the sleeves"
+    ],
+    "negative": [
+     "crowns",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His velvet hearing coat for the Bridge Wardens (wardrobe.formal).",
+    "life_basis": "The Wardens' hearings over the lease (history.facts local)."
+   },
+   {
+    "id": "npc-plinket-rummagate.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long brown canvas apron with a dozen patched pockets over a mustard-yellow wool waistcoat and a collarless blue linen shirt with the sleeves rolled, brown corduroy knee-breeches, darned green stockings, scuffed brown buckled shoes, and a pair of brass-rimmed half-spectacles pushed up into his hair.",
+    "environment": "the back mending bench of the shop at night, a small brass and enamel linnet in an open cage, its tiny beak open",
+    "pose": "bending close over the bird as it sings for the first time, both hands lifted away from it",
+    "expression": "astonished delight",
+    "framing": "waist up",
+    "lighting": "single lamp",
+    "constraints": [
+     "bird visibly mechanical, wheels showing through a panel",
+     "no magic"
+    ],
+    "negative": [
+     "real bird",
+     "sparkles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The night the linnet he spent eleven years mending first sang (history.biography, living.possession), an established accomplishment."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00604"
+}

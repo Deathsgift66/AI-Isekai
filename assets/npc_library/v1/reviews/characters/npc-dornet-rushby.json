@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-dornet-rushby",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:31:24+00:00",
+ "content_hash": "046540c435e56c0c9682df13110b9bbd1a081bc581128b98ad0aca111f75cce1",
+ "contracts": {
+  "s26-roofer": "5e4c3b998dd39711a406385246e780b49742faade4f7601d1a917e608147872d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-premise-pribek",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: the bonesetter's rope ultimatum is gone from every field (grep 'rope' empty; claimed_devices updated). New device: the villages' down-again purse, voted dry by the Cressop meeting (facts[3], hook 2, slot 06, sample 2), unique in the library; Pribek no longer shares a hook device. Thaw Day wager kept as allowed."
+  },
+  {
+   "id": "purse-vs-dorozha",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Compared with npc-dorozha-of-the-willowgarth (burial club vote on its clinic fund): different fund, purpose and stakes. Accepted."
+  },
+  {
+   "id": "slot08-hypothetical",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 is an honestly labelled hypothetical fall built on the established pattern of eleven falls (facts[1]); acceptable for a habit-level signature."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-roofer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eighteen years thatching the four Lissendale villages, fastest in the valley, cuts his own reed (facts[0], skills).",
+   "source_standard_evidence": "Real trade pressure (estate slate taking two-thirds of his work) and real risk (eleven falls, the villages' down-again purse); rugged village thatcher motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

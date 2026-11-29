@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-saemor-of-the-elmbrake",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:58:23+00:00",
+ "content_hash": "1d5e06ac6a64634233f073bb725b1c27a9c6ce67cbd8ddc1ace69c8f90c69fb3",
+ "contracts": {
+  "s24-farmers-spouse-partner": "d7d40bbda5223172788d778333146afccf4c7c92957a2ce7b8bc5b27e13d86f1"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-1 defect fixed: the cask-rapping habit (tap-and-listen family) is replaced by oiling tools, turning grain sacks and a lantern round of the store-barn, all unique in the library; tic stays smell. Household u00603 agreement with Daelwy, Arwethen and Thenwis checked."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Household pairs exempt by design."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-spouse-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Daelwy's husband of a hundred and fifty years, storeman, cider maker and market carter of the Hazelrun (facts[1], facts[2]); v02, v03.",
+   "source_standard_evidence": "Adult wood elf man, quiet partner motif; household member; PG.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

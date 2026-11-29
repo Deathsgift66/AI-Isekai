@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s29-botanist",
+   "source_digest": "63f5205faa2a20d89c12df00a43583b0e842b88af4f3238e6c1116c1410b6d77",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:18:15+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women_apparent_22_35",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s29-botanist (Botanist): 5 people, 5 motifs, requires none; standard opens 'Five distinct specialties'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual training, observed plants and evidence) is checked per character.",
+    "demographics_and_maturity": "Section 29 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '22\u201375' is a plain range, so it compiles as a hard bracket apparent_age between [22, 75] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_women>=3 (gender in ['female', 'woman']); src_women_apparent_22_35>=2 (gender in ['female', 'woman']; apparent_age between [22, 35]). Source: 'Five distinct specialties; target three women including two adults apparent 22\u201335.'. Numbers match the row and the section's category 'Proposed targets' sentence. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; wood_elf; high_elf; halfling; gnome' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1], sum 5 of 5); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: no automatic healing or hazardous real-world identification advice.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [22,75] verified against the plain apparent-age column; 2 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "92ed5b06851d13b645ea3f8a10c6bc0417511edbbd01bb8445c29ef91e958e14",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

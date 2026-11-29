@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-mipel-dunthorpe",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:34:39+00:00",
+ "content_hash": "c13e4291cc145945e386d3792b5038f3910d976c1b98fd5e32ccc2320bd176ae",
+ "contracts": {
+  "s11-town-herald-crier": "b60f8975a1e269c805c803bb8703c470419efda38cb7cd94724b1ad998d9efbf"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: 17 / 22+4=26 / bell at 19; hooks backed."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature hypothetical (nomination) shows ambition; accepted; -1 technical."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s11-town-herald-crier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Crier of Leckmouth for four years, chosen at the bridge trial (facts[0]); the noon cry and her added lines (facts[1]); the clerk's formal warning (facts[2]).",
+   "source_standard_evidence": "Hare beastkin woman 26; beastkin public announcer motif; the council ambition and the charter are backed (facts[4]). Single, open, attractive, playful_teasing, not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

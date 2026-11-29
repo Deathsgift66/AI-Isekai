@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ivreka-moshany",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:35:25+00:00",
+ "content_hash": "abef4ae2817e1ac0e8457352d8cc3c9fac55c2b33111dc3558c6a25492bda2c9",
+ "contracts": {
+  "s40-forbidden-alchemist": "c7aa3704bc9869e71b40acf4bb79332664cf874e29ead1ba6a564b549d94f262"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Kept-insignia possession (dram-measure ordered handed back) is shared with Llywarn Gallorog; allowed at two holders once Daethor's copy is replaced (my fixes file). Fact 6 backs hook 3's concealment. Premise screen: no flagged pair. Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-forbidden-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Expelled Kordesk guild journeywoman distilling and selling the Grey to mine owners (facts 0-1); ambitious female alchemist: wants her draught taught under her name.",
+   "source_standard_evidence": "Adult human woman apparent 33 (bracket 22-75); fictional recipe (nightwake moss, seam-salt, rue-ash), no real-world procedure. Motif 'ambitious female alchemist' (index 2).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

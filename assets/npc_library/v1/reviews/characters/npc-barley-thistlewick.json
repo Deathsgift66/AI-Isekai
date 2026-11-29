@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-barley-thistlewick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:31:50+00:00",
+ "content_hash": "1556e3a2ed97cd32e382b772efbe0d7efd576938bc2bf2f3a0490ae7fbc5ed42",
+ "contracts": {
+  "s01-guild-cook": "104e7b6dc4fcca76457486b7c89f5c4eea62ecfe6845d3b7b939c8ecaf9aea16"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Reference-derived habit and opening line replaced (hearth-share rite, own speech sample)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "b5-6-premise-rewrite",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance; new devices grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact, no fabricated past; NPC-30 slot 05 and slot 08 checked; validate 0 errors 0 warnings. Premise rewrite (reviewer-npc30-8) verified: new ambition (first guild cook sent on a spring expedition), obstacle (three captains asked and insulted, facts[3]), flaw, contradiction (night trial biscuit, facts[4]) and hooks (biscuit order vs his one oven, facts[2]) come from the guild kitchen and differ from npc-brugash-of-the-broadmere and npc-mazgha-krull; heirloom griddle replaced by the rag-market camp kettle (unique). Fixed after my first pass: v06 supper scene lighting now 'lamplight over the supper tables'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s01-guild-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Kitchen and mess hall of the Maddeley guild hall: mutton and barley stew three coppers, griddle cakes a copper for three, porridge at dawn; quartermaster's ration-biscuit order; one oven, one scullion.",
+   "source_standard_evidence": "Halfling comfort-food cook (motif 2); ingredients, supply and hygiene actual; no universal species diet.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

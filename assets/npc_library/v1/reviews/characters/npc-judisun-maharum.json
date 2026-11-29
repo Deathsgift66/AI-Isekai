@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-judisun-maharum",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-8",
+ "timestamp": "2026-11-26T17:02:55+00:00",
+ "content_hash": "565be49fd103e8b6be0c5685da448da7331f678c71c0def8eca4ec5b2ec5b7d2",
+ "contracts": {
+  "s18-jeweler": "2b0472d5835089abb73e4e48dcba9348596cbef67616b7c3d7a3d34160c3331a",
+  "s44-person-who-distrusts-flattery": "14eea123e1dd3383cfa72c182185db5834a4f837e42ea89551da2acf83a1379b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b8-8, whole profile read after the final fix rounds, compared with git b64dbd43..working tree): canonical weekdays only; hooks backed by history.facts; no fabricated past; slot 05 clothing equals slot 01; no juvenile terms for an adult; slot 08 established accomplishment honestly labelled; no residue of replaced wording."
+  },
+  {
+   "id": "fix-food",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Favourite food now desert truffles roasted at the herders' fire, unique in NPC/; curds/flatbread gone from living.food, life_outside, schedule.rest and slot 03."
+  },
+  {
+   "id": "fix-habit",
+   "severity": "warning",
+   "resolved": true,
+   "note": "habits[2] now a grey hair across the strongroom door's crack each night, checked each morning: unique in NPC/ (grep by concept), distinct from his weighing habit, fits his strongroom fear and the Dalqiri hook; earlier blue-paper (Shyvra), filings-jar (Bormund), shop-window and duplicate-weighing versions all gone."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-jeweler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Setter with his own shop and strongroom on the Street of Settings in Qasmirat for twenty-three years; caravan houses leave stones and pledges (facts).",
+   "source_standard_evidence": "Motif 4 'practical human shop owner'; distinct setter's style and provenance (date-palm pushers he turned at nineteen).",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s44-person-who-distrusts-flattery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Suspects Prince Nawaf Dalqiri's lavish praise covers a way into his strongroom (hooks[0]); 'no compliments at the bench'.",
+   "source_standard_evidence": "Motif 5 'guarded artisan'; actual reasons (strongroom of other people's stones) and independent judgement.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-jamaila-sefet",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:56:46+00:00",
+ "content_hash": "b443989471518a6c24e7526b9dbb00b049d004f9711f2c5b44e12dcde62313d9",
+ "contracts": {
+  "s24-vineyard-worker": "12d31e3145c110d9bd650f36a26385cb308f43d45389ae4251ff47fd972f9951"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Income check: a copper a basket at about twelve a day over the vintage plus fig-drying gives the stated sixty silver (10 copper to the silver): holds."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age 23 = 15 + 8: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-vineyard-worker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seasonal picker on the sun-coast terraces for eight vintages, three on the Kerum terraces, a copper a basket (facts[0,4]).",
+   "source_standard_evidence": "src_women: woman apparent 23; seasonal migrant worker motif; lazy temperament carried by the nap rota and the year-round offer.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

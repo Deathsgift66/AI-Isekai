@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-sigvor-ulfarsdotter",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b3-5",
+ "timestamp": "2026-11-25T23:20:36+00:00",
+ "content_hash": "7ff8de5539c2cdbc1f964397ca8dd7ca273692a080641f7b177c7bfcb5007441",
+ "contracts": {
+  "s12-sergeant": "692b8c58595d018afc699348bfd5738ff13430cbab6055cbf5d78690aa433a00"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-5: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; new side and place names checked with namecheck against all 300 (clear); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: first rival renamed Alaric Hartwell (namecheck clear); mother Hallgerd; father Ulfar accepted as a reserved-patronymic repetition."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-sergeant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Drill sergeant of the Tolbridge recruit company for nine years, eighteen in the garrison; trains thirty-two recruits for the marshal's inspection (facts[0], goals.short).",
+   "source_standard_evidence": "Motif 'patient female sergeant'; experienced enlisted leadership, training and welfare, green cord rank knot; not cruel, not commissioned.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95
+}

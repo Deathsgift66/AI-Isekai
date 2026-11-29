@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-saelin-coldwater",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:50:42+00:00",
+ "content_hash": "39499ebc2ee08d453e6096f5204a66a2ae402965be2c047dbaead009895f1cb5",
+ "contracts": {
+  "s32-royal-spy": "dcb6650d953914a9286bc22351d7f1bf350cf2466d9fd679be5b737c6aa6ff53"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Half-elf with an elf parent who stayed (wood elf pilot in Ardlow): avoids the saturated 'elf parent went home' beat."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 14 apprentice, buyer at 26, 12 years, age 38: holds."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in wine-red doublet with tasting cup."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s32-royal-spy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Royal cellar buyer who has reported to privy secretary Lenard Scarrot for eight years; the Fenrow report and Huckle's demand (facts[0-3]); no warrant or men (abilities.limits).",
+   "source_standard_evidence": "Discreet adult male agent motif, half-elf apparent 33; open, attractive, playful but not forward and bars anyone in a house he reports on: reviewed_romance_candidate.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-boarik-of-highcopse",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:41:16+00:00",
+ "content_hash": "7c4b2f0d32ca7afe0d0a05521580850d27e3c545b35ceafcf056d70e82292079",
+ "contracts": {
+  "s27-waystation-keeper": "98585e332ec38bd9c14bcc0dc1424720b34bf2db0e3b05db7bd2bbff5c7b6761"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Bio's 'sixteen extra mouths' against a gang of eight and 'barks the fire' (banks) are cosmetic."
+  },
+  {
+   "id": "minor-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hobby repeats the third habit (errand slate); minor."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-waystation-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Brow for twenty-five years: stables for ten, well, sixteen-bunk bunkhouse, posted rates, free water, gate barred at dark and opened to a knock; v02, v08.",
+   "source_standard_evidence": "Giantkin, apparent 56; welcoming roadside keeper motif met in deed (free water to all, never turns a beast away, opens the gate at night) under a sour manner, per the planned cynical temperament.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

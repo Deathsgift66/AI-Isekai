@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-drenka-lovrany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:09:58+00:00",
+ "content_hash": "4281ba336abcca1d218feea1c84a0543906610c478c59d405ab43dfbfb4ee21f",
+ "contracts": {
+  "s35-young-heir-to-a-family-business": "621fad927bcc165a607cdcea69af82b6cc2ae1e561e38c6c3409cc81d7f65bad"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 'has not yet bent a plank herself' is backed by abilities.limits, not a history fact; it states a present lack, not a past event, so accepted. Slot 08 (holding a plank in the steam clamp) rests on her speech sample and skills rather than fact 1 (sweeping and watching); the label 'established' is honest within the profile."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-young-heir-to-a-family-business": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the dipping frames alone at fourteen and works the counter, but is sneaking to the boatwrights' yard on Restday afternoons hoping for the Thaw Day apprentice hiring.",
+   "source_standard_evidence": "Minor, age 14, adolescent, PG in all eight variants; reluctant future heir; no ownership or guaranteed inheritance (the chandlery belongs to her parents), indenture needs parents' signature.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

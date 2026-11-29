@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-fenwen-wickby",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:39:53+00:00",
+ "content_hash": "8ce1a53fe922ca6ae7d297fda18731ba13fcee49403df2be8b96b4a6d9bf6bb0",
+ "contracts": {
+  "s22-general-store-owner": "69d356813518c64b2be0b2e9fdd3d46f1b98c0a2f9eeb0588d951a6937de6f6c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "signature-hypothetical",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 is labelled hypothetical and shows the elders' coming question, her central hook; judged the best representation and honestly labelled. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-general-store-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Thirty-one years keeping the store on Withymarket square where the Hollyshade band trades furs, honey, tar and bowls for salt, needles, cloth and flints; two-tongued price board; Hasketon's rival store (facts[0-5]).",
+   "source_standard_evidence": "Actual shop, stock, suppliers and prices, with financial stakes; half-elf cross-cultural retailer motif.",
+   "motif_indices": [
+    9
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

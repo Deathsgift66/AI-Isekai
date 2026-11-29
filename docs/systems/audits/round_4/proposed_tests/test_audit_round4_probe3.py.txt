@@ -1,0 +1,31 @@
+"""Proposed tests (part 3) from audit round 4 / 01: membership expiry in group knowledge; dead traders do not trade."""
+import copy
+
+from runtime import index as I, knows as K
+from runtime.tests import test_p40_offscreen as T40
+
+
+# --- M54: group knowledge ends when the membership ends
+def test_group_knowledge_stops_when_membership_ends():
+    db = I.open_db()
+    db.executemany("INSERT INTO entity(id,type,home_loc,isolated) VALUES (?,?,?,?)", [("NPC41", "npc", "CITY9", 0)])
+    db.execute("INSERT INTO claim VALUES ('C1','the seal is forged','true','secret',NULL,NULL)")
+    db.execute("INSERT INTO membership VALUES ('NPC41','FAC2',0,1200)")                  # left the faction at t=1200
+    db.execute("INSERT INTO group_claim VALUES ('FAC2','C1',1100,NULL)")
+    assert K.knows(db, "NPC41", "C1", 1150).layer == 2
+    assert K.knows(db, "NPC41", "C1", 1250).layer == 4                                  # no longer a member: no longer knows
+
+
+# --- M48: a dead trader does not keep trading off-screen
+def test_dead_trader_does_not_trade_offscreen():
+    g = T40.game("p40dead")
+    st = copy.deepcopy(g.state)
+    from runtime import calendar as cal
+    from runtime import offscreen as OFF
+    town = T40.town(g)
+    sid = next(k for k in OFF.townsfolk(st, g.region, town) if OFF._sells(st["entities"][k].get("role")))
+    st["entities"][sid]["status"] = "dead"
+    before = dict(st["entities"][sid].get("inventory") or {})
+    d0 = cal.day(st["clock"])
+    after, props, _ = T40.run(g, st, d0, d0 + 20)
+    assert (after["entities"][sid].get("inventory") or {}) == before

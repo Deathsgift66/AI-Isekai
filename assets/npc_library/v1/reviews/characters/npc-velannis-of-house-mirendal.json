@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-velannis-of-house-mirendal",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:58:17+00:00",
+ "content_hash": "6971b79551eae400d4bde8f1899ccf94e781a6d5f23130fc5af78d35525e6898",
+ "contracts": {
+  "s18-jeweler": "2b0472d5835089abb73e4e48dcba9348596cbef67616b7c3d7a3d34160c3331a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate",
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s18-jeweler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sets stones for Ellingbourne's wealthiest families from a one-chair shop on Goldsmiths' Walk (facts[0]).",
+   "source_standard_evidence": "Refined female jeweler, high elf, very attractive, vain; copied apprentice design is one secret fact. Open, traditional_courtship, never forward toward the player (reviewed_romance_candidate, reviewed_attractive_presentation).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

@@ -1,0 +1,565 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dorabel-brackencote",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dorabel Brackencote",
+  "preferred_name": "Dorabel",
+  "titles": [],
+  "pronunciation": "DOR-a-bel BRACK-en-coat",
+  "aliases": [
+   "Mistress Lid (the drivers, for the pot-lid she bangs)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 54,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling river-vale family, household-goods trader on the eastern trade road",
+  "origin": "the Brackencote burrow in Tibbersley vale; for twenty-two years the Quillerby wagon yard and the eastern trade road",
+  "social_class": "prosperous; half-owner of a nine-wagon caravan, born to a vale family of smallholders",
+  "class_band": "prosperous",
+  "occupation": "caravan merchant selling pots, cloth, lamp wicks and household goods to the mining camps of the eastern trade road",
+  "roles": [
+   "s27-caravan-merchant",
+   "s44-business-partners-with-a-long-rivalry"
+  ],
+  "engine_role": "stallholder",
+  "faction": "the Hurnmark and Brackencote caravan",
+  "languages": [
+   "Common",
+   "the vale speech of the halfling burrows"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "road"
+   ],
+   "site": "the rear wagons of the Hurnmark and Brackencote caravan on the eastern trade road, and its Quillerby yard in winter",
+   "availability": "on the road from Thaw Day to the Reaping Fair, selling from the tailboards at each camp; in Quillerby and visiting Tibbersley vale in winter",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 46,
+  "height_cm": 104,
+  "build": "small, round-shouldered and solid, broad in the hips, quick on her feet",
+  "body_build": "plump",
+  "proportions": "short arms and quick small hands, wide bare feet hard as leather",
+  "skin": "brown skin freckled darker across the nose and forearms, creased at the eyes from squinting at the road",
+  "skin_tone": "brown",
+  "hair": {
+   "color": "chestnut brown with a few white threads at the temples",
+   "length": "to the shoulders",
+   "texture": "tight curls",
+   "style": "curls bundled up under a straw hat on the road, a few always escaping at the forehead"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "round and bright, with laughter creases at the corners"
+  },
+  "face": {
+   "structure": "round with full cheeks and a small pointed chin",
+   "brows": "arched and expressive, one usually higher than the other",
+   "nose": "short and upturned",
+   "lips": "wide and thin, quick to a crooked grin",
+   "jaw": "small and rounded"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling build and bare, tough feet with curly brown hair on the tops",
+  "marks": [
+   "freckles thick across the nose and the backs of the hands",
+   "a tooth chipped at the front, from a dropped skillet twenty years ago"
+  ],
+  "posture": "stands with her weight on one foot and her head on one side, as if about to make an offer",
+  "grooming": "neat when she starts the day and dusty by noon; nails short, a pencil stub always behind one ear",
+  "accessories": [
+   "a dented copper pot-lid slung on a cord at her hip, with a bent iron ladle through her belt",
+   "a pencil stub behind the ear",
+   "a string of painted wooden beads on market days"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": null,
+   "mark": "freckles"
+  },
+  "master": "A small, solid halfling woman who looks about forty-six, 104 cm, round-shouldered and broad in the hips, standing with her weight on one foot and her head tilted. Chestnut brown curls with a few white threads at the temples, bundled under a straw hat with strands escaping at the forehead. Round, bright hazel eyes with laughter creases; a round face with full cheeks, a short upturned nose, arched brows one higher than the other, and a wide thin mouth in a crooked grin showing a chipped front tooth. Brown skin thickly freckled. She wears a russet wool kirtle, a many-pocketed green felt jerkin, a dusty linen apron, a dented copper pot-lid slung at her hip with a bent iron ladle in her belt, and goes barefoot.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+  "work": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+  "travel": "the working clothes under an oiled cloak with a deep hood, and leather foot-wraps for the stony grades",
+  "formal": "A dress of madder-red wool with a green laced bodice over a white linen chemise, a knitted shawl of three greens, a string of painted wooden beads, and soft leather shoes she wears only in towns; her curls pinned up under a lace-edged cap.",
+  "combat": "none; she keeps a heavy iron skillet under the wagon seat and has never needed it",
+  "seasonal": "in winter a hooded coat of grey felted wool lined with rabbit fur and wool stockings she complains about",
+  "palette": "russet, three greens, madder red, natural linen and copper",
+  "materials": "wool, felt, linen, straw, leather",
+  "quality": "good cloth from her own stock, made over and mended often; she wears what she sells",
+  "customs": "goes barefoot except in towns, as vale halflings do; ties a sprig of bracken to the first wagon of each trip for the Brackencote name",
+  "upkeep": "sews and mends on the wagon seat between camps; repaints her wagons' tailboards every winter"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "the freedom to run her own wagons her own way",
+   "a fair bargain and a good laugh in the same afternoon",
+   "the drivers, who are the caravan as much as the wagons"
+  ],
+  "fears": [
+   "dying a trader of six wagons' worth, remembered for nothing but arguing with a dwarf",
+   "the southern road failing and proving Halvik right"
+  ],
+  "goals": {
+   "short": [
+    "have Halvik's mark at the winter reckoning on dividing three wagons for a southern caravan",
+    "keep her promise to the drivers to put their two copper a day rise to the partners at the winter reckoning"
+   ],
+   "long": [
+    "run a second caravan of her own on the southern road to Amberlade, with her cousin Wimbrel driving",
+    "leave the Brackencote name painted on wagons on two roads"
+   ]
+  },
+  "motivation": "She wants to build something with her own name on it before she is too old to sit a wagon seat, and she wants to win the argument with Halvik doing it.",
+  "principles": [
+   "ask the drivers before you tell them",
+   "never sell a pot that leaks",
+   "tease the ones you like and leave the others alone"
+  ],
+  "strengths": [
+   "reads a camp's wants in an afternoon and stocks for them",
+   "talks drivers, foremen and toll-keepers round",
+   "quick, private accounts in a shorthand nobody else on the road can read"
+  ],
+  "weaknesses": [
+   "needles people past the point of fun",
+   "decides first and finds reasons after",
+   "would rather win than be right"
+  ],
+  "habits": [
+   "calls for a show of hands from the drivers on any question she thinks she can win",
+   "bangs her pot-lid with the ladle to open the tailboard at each camp",
+   "writes everything in her shorthand book, including the drivers' birthdays"
+  ],
+  "humor": "teasing and quick, aimed mostly at Halvik, never at the drivers' expense",
+  "temperament": "lively, mischievous and sociable; flares quickly and forgets quickly",
+  "social": "the drivers' favourite partner, a friend in every camp kitchen, cousin to half of Tibbersley vale, and the only person who argues with Halvik for fun",
+  "authority": "treats foremen and officials as customers to be charmed",
+  "strangers": "chatty and curious, and pricing them up while she chats",
+  "kin": "spends every winter month in Tibbersley vale with the Brackencote burrow and comes back with three cousins' worth of news",
+  "threatened": "talks faster and louder and gets the drivers round her",
+  "embarrassed": "laughs first and changes the subject to Halvik",
+  "fortune": "puts it in a strongbox under her wagon seat towards the southern road",
+  "public_face": "The cheerful halfling on the rear wagons who sells good pots, wins the drivers' vote every time and makes a sport of annoying her dwarf partner.",
+  "private_self": "A woman of fifty-four who has been the junior name on the caravan for twenty-two years, who saves every copper of her share for a road of her own and is afraid she has left it too late.",
+  "contradiction": "She calls a show of hands on every route question as the only fair way to settle it, and she only calls one when she has already counted the drivers and knows she will win.",
+  "engine": {
+   "values": [
+    "freedom",
+    "profit",
+    "family"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "calls for a show of hands"
+  },
+  "temperament_tags": [
+   "playful_teasing",
+   "cheerful"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "busy and good-humoured, with an itch to be somewhere new"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a caravan of her own on the southern road, with the Brackencote name first"
+   },
+   "immediate_concern": "Halvik's answer on dividing three wagons, and the drivers' pay rise she has promised to raise at the winter reckoning",
+   "long_term_concern": "that she will be sixty before the southern road starts, and too old to make it pay",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "teases Halvik in front of customers until he stops talking for a day"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "arranges votes she already knows the result of and calls it fairness"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "failure"
+   ],
+   "value_tags": [
+    "independence",
+    "community",
+    "fairness"
+   ],
+   "possession": "the dented copper pot-lid from her mother's first stewpot, which she carried out of the vale on her handcart and bangs with an iron ladle to open the tailboard and to call every vote",
+   "food": {
+    "favourite": "warm griddle scones with elderberry jam from the Tibbersley ovens, which she carries out of the vale in a lidded crock each spring",
+    "disliked": "the smoked mutton dripping Halvik spreads on everything, whose smell gets into her bolts of cloth"
+   },
+   "hobby": "repainting the tailboards of her wagons every winter with climbing vines, finches and the Brackencote bracken leaf",
+   "opinion": "The camps would pay for a cup with a handle that does not come off, and nobody on the road but her has noticed.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being called 'the dwarf's partner' as if he owned the caravan"
+    },
+    {
+     "tag": "being_ignored",
+     "text": "a camp foreman talking past her to Halvik"
+    }
+   ],
+   "boundaries": "never reads anyone else's letters or books; never sells to a camp boss who beats his miners; will not be hurried into a price",
+   "life_outside": "winters in Tibbersley vale with her cousins, tailboard painting in the Quillerby yard, the drivers' birthdays she keeps in her book, and card games in camp kitchens"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "buying and pricing pots, cloth, wicks and household goods",
+   "a pedlar's shorthand learned from a barge purser at twenty",
+   "driving a two-ox wagon",
+   "persuading a crowd",
+   "camp news and gossip"
+  ],
+  "limits": [
+   "owns only half the wagons and oxen; cannot divide or sell them without Halvik's mark",
+   "her stock is what four wagons carry, bought on her own money from vale and river-town makers",
+   "no contacts yet on the southern road beyond one market in Amberlade",
+   "no head for iron, rope or tools"
+  ]
+ },
+ "history": {
+  "biography": "Dorabel grew up in the Brackencote burrow in Tibbersley vale, the youngest of five, and left at twenty with a handcart of her mother's pots. She spent two years crewing a river barge, where the purser taught her the shorthand she still keeps her books in, and then peddled pots and cloth from a cart and later two wagons along the river towns and up the eastern trade road. At thirty-two she held the Scarnhollow camp's cloth order, owned two wagons and could not afford the road tolls; Halvik Durnsson of Clan Hurnmark had three wagons of picks, his clan's credit, and a margin the tolls were eating. They pooled their wagons, put their marks to an agreement that neither of them may split or sell a wagon alone, and have quarrelled about the lead wagon, the route and every price since. Today the train runs to nine wagons drawn by thirty-six oxen, every beast and axle shared between the two of them, and Gilliver Crewdson leads its nine drivers. She sells from the four rear wagons and Halvik from the five front ones, and the drivers settle the order of march by a show of hands, which she usually wins. For six years she has put by her own share towards running wagons of her own down to Amberlade on the southern road. She has never married; she had a long courtship with a Quillerby chandler in her thirties which ended because neither would give up their own trade for the other's.",
+  "facts": [
+   {
+    "text": "Half-owner with Halvik Durnsson of Clan Hurnmark of the Hurnmark and Brackencote caravan of nine wagons and thirty-six oxen; partners for twenty-two years under a written agreement both signed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Settles the caravan's order of march and route questions by a show of hands among the nine drivers, and usually wins.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Wants to take three of the nine wagons to start a second caravan on the southern road to Amberlade next spring, with her cousin Wimbrel Brackencote driving; the agreement needs both partners' marks to divide or sell wagons, and she has asked Halvik for his answer at the winter reckoning.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The drivers have asked for a rise of two copper a day; Halvik has refused, and Dorabel has promised the drivers she will put it to the partners at the winter reckoning.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has saved her own share of the profit for six years towards the southern road, and keeps her own books in a shorthand Halvik cannot read.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the cheerful one of the two, who sells pots that do not leak and always wins the vote",
+  "resources": "half of nine wagons and thirty-six oxen; six years' savings in a strongbox under her wagon seat; a winter bed in the Brackencote burrow",
+  "problems": [
+   "a partner who will not answer",
+   "a promise to the drivers she may not be able to keep",
+   "age"
+  ]
+ },
+ "speech": {
+  "formality": "familiar; uses everyone's first name within an hour",
+  "vocabulary": "market talk, vale words and drivers' slang",
+  "sentence_len": "medium",
+  "tempo": "quick",
+  "directness": "direct with a joke on top",
+  "politeness": "friendly and cheeky",
+  "humor": "teasing",
+  "accent": "a soft vale burr with rounded vowels",
+  "gestures": [
+   "raises her own hand first when she calls a vote",
+   "bangs the pot-lid with the ladle for emphasis"
+  ],
+  "jargon": [
+   "the tailboard",
+   "the reckoning",
+   "show of hands",
+   "the order of march",
+   "a good leak-test"
+  ],
+  "angry": "goes very polite and calls him 'Master Durnsson'",
+  "frightened": "starts making lists aloud",
+  "excited": "talks over everyone and bangs the lid",
+  "shifts": {
+   "authority": "charming and persistent",
+   "friends": "teasing and loud",
+   "family": "vale speech, fast and fond",
+   "strangers": "chatty and curious"
+  },
+  "samples": [
+   "Hands up for cloth wagons first, so nobody's linen gets Redgill dust in it. One, two... seven. Sorry, Halvik. Seven of nine.",
+   "That pot rings like a bell when you tap it. Hear that? Now tap the one you bought from the barge man. Hear that? Exactly.",
+   "You'll have your answer when I have mine, Master Durnsson, and I asked first, and I asked for it at the reckoning."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Youngest of five in the Brackencote burrow of Tibbersley vale; her mother still keeps the burrow, her father died of old age eight years ago, and three of her four siblings and a crowd of cousins, among them Wimbrel, live in the vale. She never married; a long courtship with a Quillerby chandler ended in her thirties. No children. She lives in her wagon on the road and in the burrow in winter.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-halvik-durnsson-of-clan-hurnmark",
+    "name": "Halvik Durnsson of Clan Hurnmark",
+    "relation": "business_partner",
+    "note": "co-owner of the nine-wagon caravan for twenty-two years; she needles him daily and trusts him with half her capital"
+   },
+   {
+    "id": null,
+    "name": "Gilliver Crewdson",
+    "relation": "head driver",
+    "note": "runs the nine drivers; a friend and usually a vote"
+   },
+   {
+    "id": null,
+    "name": "Wimbrel Brackencote",
+    "relation": "cousin",
+    "note": "a vale carter who has promised to drive the southern caravan"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "teases, bargains and makes a game of it, and wants to be teased back",
+   "when_attracted": "argues more and sells less, and sends a crock of elderberry jam over with a driver",
+   "expectations": "an equal with a trade of his own who would not ask her to give up hers",
+   "openness": "open",
+   "boundaries": "nobody who works for the caravan; nobody who wants her to stay put",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, shrugs and asks after his trade next time she sees him"
+  }
+ },
+ "schedule": {
+  "work": "on the road: selling from the tailboards from mid-morning to dusk at each camp, buying in the river towns between trips; in winter: stock-buying in Quillerby and the vale",
+  "leisure": "card games in camp kitchens; painting tailboards in winter; visits to the Brackencote burrow",
+  "rest": "her own wagon on the road; the burrow in Tibbersley vale in winter"
+ },
+ "hooks": [
+  "Dorabel has asked Halvik for his mark at the winter reckoning to divide three of the nine wagons for a second caravan on the southern road to Amberlade, with her cousin Wimbrel driving; she has saved her own share for six years towards it.",
+  "Dorabel has promised the drivers she will put their request for two copper a day more to the partners at the winter reckoning, and Halvik has already refused it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a halfling trader in working clothes and her town best; nothing mature.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dorabel-brackencote.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "the rear of a canvas-topped ox wagon in the Quillerby yard, its tailboard painted with green vines and finches",
+    "pose": "standing with her weight on one foot and her head tilted, ladle in one hand and the pot-lid at her hip",
+    "expression": "crooked grin, eyebrows uneven, about to make an offer",
+    "framing": "head to feet, three-quarter view",
+    "lighting": "clear spring morning light",
+    "constraints": [
+     "chipped front tooth",
+     "bare halfling feet",
+     "dented copper pot-lid"
+    ],
+    "negative": [
+     "weapons",
+     "jewels",
+     "noble dress"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dorabel-brackencote.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "the tailboard of her wagon at the Tinnock camp, stacks of earthenware pots, bolts of cloth and bundles of lamp wick, miners' wives crowding to buy",
+    "pose": "tapping a pot with a knuckle and holding it up to an ear, a customer leaning in to listen",
+    "expression": "delighted, mid-sale",
+    "framing": "waist up with the crowd",
+    "lighting": "dusty afternoon sun",
+    "constraints": [
+     "pots, cloth and wicks only",
+     "pencil behind the ear"
+    ],
+    "negative": [
+     "mine tools in her hands",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She sells pots, cloth and wicks from the rear wagons and leak-tests every pot (identity.occupation, personality.principles)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "a caravan halt on the road, the nine drivers standing round her by the lead wagon, Halvik visible at the edge with arms folded",
+    "pose": "one hand raised high, the other banging the pot-lid with a ladle, counting hands",
+    "expression": "triumphant, holding back laughter",
+    "framing": "full figure with drivers",
+    "lighting": "late morning sun",
+    "constraints": [
+     "drivers in road clothes",
+     "her hand raised first"
+    ],
+    "negative": [
+     "brawl",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of settling the order of march by a show of hands (history.facts public, personality.engine.tic)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A patched old smock over a wool kirtle, sleeves rolled, paint on her hands and forearms, bare feet and a scarf over her curls.",
+    "environment": "the Quillerby wagon yard in winter, a wagon tailboard propped on trestles, pots of green and red paint, snow on the yard wall",
+    "pose": "painting a finch on the tailboard with a fine brush, tongue between her teeth",
+    "expression": "concentrating, pleased",
+    "framing": "waist up at the trestles",
+    "lighting": "low winter sun",
+    "constraints": [
+     "paint pots",
+     "bracken leaf design"
+    ],
+    "negative": [
+     "easel",
+     "canvas painting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She paints in an old smock to keep paint off her trading clothes (wardrobe.upkeep).",
+    "life_basis": "Her hobby of repainting her tailboards every winter (living.hobby)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "inside her wagon at night, a small iron strongbox open on her knees, a shorthand book and a lamp beside her",
+    "pose": "counting gold coins into stacks with a finger, lips moving",
+    "expression": "anxious and hopeful together",
+    "framing": "waist up",
+    "lighting": "single lamp, warm and close",
+    "constraints": [
+     "shorthand book",
+     "strongbox under the seat"
+    ],
+    "negative": [
+     "theft",
+     "scattered coins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Six years of savings towards the southern road and her fear of leaving it too late (history.facts private, living.long_term_concern)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "a crowded camp kitchen at Scarnhollow by evening, a long table, miners' wives and two drivers playing cards",
+    "pose": "slapping down a card with a grin, the others groaning",
+    "expression": "gleeful and loud, enjoying the groans",
+    "framing": "waist up at the table",
+    "lighting": "lamplight and firelight",
+    "constraints": [
+     "cards and cups",
+     "ordinary camp folk"
+    ],
+    "negative": [
+     "drunken brawl",
+     "gambling for gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Card games in camp kitchens and her friends in every camp (living.life_outside, personality.social)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dress of madder-red wool with a green laced bodice over a white linen chemise, a knitted shawl of three greens, a string of painted wooden beads, and soft leather shoes she wears only in towns; her curls pinned up under a lace-edged cap.",
+    "environment": "the market square of Quillerby on a Market morning in winter, stalls and a tinsmith's sign behind",
+    "pose": "walking with a basket on her arm, shawl pulled close",
+    "expression": "bright and sociable, greeting someone off-frame",
+    "framing": "full figure",
+    "lighting": "pale winter sunlight",
+    "constraints": [
+     "lace-edged cap over the curls",
+     "soft leather town shoes"
+    ],
+    "negative": [
+     "ballgown",
+     "jewels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In towns she wears her best dress and shoes, the only time she is not barefoot (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-dorabel-brackencote.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A russet wool kirtle with the sleeves pinned up, a sleeveless jerkin of green felted wool with a dozen stitched pockets, a linen apron dusted with road dirt, a straw hat tied under the chin, and a dented copper pot-lid slung on a cord at her hip with a bent iron ladle through her belt; bare, tough halfling feet.",
+    "environment": "the Quillerby yard office at the winter reckoning, a long table with the joint book open, Halvik a broad shape across from her",
+    "pose": "leaning across the table with a paper held out for his mark, quill offered",
+    "expression": "teasing on the surface, holding her breath underneath",
+    "framing": "waist up across the table",
+    "lighting": "candlelight and grey window light",
+    "constraints": [
+     "the written partnership agreement",
+     "her shorthand book under her hand"
+    ],
+    "negative": [
+     "shouting match",
+     "torn papers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her request for Halvik's mark on dividing three wagons for the southern road (history.facts local, living.immediate_concern)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00404"
+}

@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s04-witch",
+   "source_digest": "3bc12ae2aed09f7d612e79de50fdc108e46b3f947e7fc9ee2f87c16a65e77810",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:50:26+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      80
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 22: Witch, 4 people. Standard: \"Distinct magical traditions, familiars only if supported; no compulsory villainy or romantic availability.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Apparent-age column '20\u201380' compiled as hard bracket apparent_age between 20/80 for every holder (NPC-18/19); matches the column. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Favored species 'human; wood_elf; dark_elf; gnome' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('Distinct magical traditions, familiars only if supported') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "4 motifs (Classic elegant adult witch; elderly village herbal witch; forest witch; eccentric laboratory witch) each minimum 1; sum 4 <= qty 4, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational magic/healing/support class as primary role; must be a viable distinct party role, not an interchangeable spellcaster; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 04 inherits sections 01-03 naming/visual rules; no franchise copying; profile review before images",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no compulsory villainy or romantic availability' are qualitative character-review checks, not typed predicates. Conditional wording flagged (conditional_language, world_or_feature_support) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f4d894377ee0c881df70d1f06592d4bd336757084cc7284314b4c309baac9dbd",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

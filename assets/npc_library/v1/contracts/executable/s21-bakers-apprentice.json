@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s21-bakers-apprentice",
+   "source_digest": "2f1679c3af94c7843f5e70ded2c2b759dc8e725a3199fff7015e816ff9253d82",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:26:08+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      32
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 7,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women_apparent_20_28",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        28
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 21 (food production, bakeries): 41 roles; adults except mixed-age baker's daughter/son; ordinary vs magical/monster cuisine distinct; inventory, prices and effects engine-owned. Row: Baker's Apprentice.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 20\u201332 is a plain range, now compiled as hard mandatory apparent_age between 20\u201332 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women>=7; women apparent 20\u201328>=5.",
+    "canonical_species_and_world_features": "Favored species human, halfling, dwarf, beastkin, half_elf, gnome are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (earnest adult trainee; ambitious young adult woman; cheerful halfling apprentice; practical male apprentice; clumsy but improving trainee; creative gnome trainee); minimums [2, 2, 2, 2, 2, 2], sum 12 <= qty 12; two distinct representative(s) per motif as the row states.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 12 (source line 19). Row standard: '12 slots, two distinct profiles per motif; proposed 7/12 women including at least five apparent 20\u201328. Adult training, actual mentor, modest practical bakery clothing, no automatic prodigy.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: no graphic occupational imagery or hazardous real-world food/beverage/chemical instructions, no sentient-species meat; friendliness is not romantic availability; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: Adult training, actual mentor, modest practical bakery clothing, no automatic prodigy."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 20\u201332 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "853ee99ebc745c10a56fcc162036c110bc3c7ff731e3f9c7e7bf6da8603f9fc3",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

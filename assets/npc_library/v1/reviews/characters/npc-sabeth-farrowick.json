@@ -1,0 +1,68 @@
+{
+ "character_id": "npc-sabeth-farrowick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:35:02+00:00",
+ "content_hash": "b98cfc188e72026c5de205dfdc1a1d34d95e01f5fc6fc8238ffaabc3661cb2ef",
+ "contracts": {
+  "s21-bakers-spouse-business-partner": "7c444c5514781a5aff3042ba8f558e79aae5da343a12db6bbf6efcb536d12b3e",
+  "s42-former-assassin-who-now-runs-a-bakery": "3be352662807b162689c399f9f5c27363e3a8b218a482f2ada34aaed31396163",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "secret-limit",
+   "severity": "warning",
+   "resolved": true,
+   "note": "One of the unit's secret facts (u00101); checked at most two holders."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-bakers-spouse-business-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the bakehouse books, flour buying with her own steelyard at the Brindle mill and the Lantern Inn contract (two-loaf discount offer).",
+   "source_standard_evidence": "Apparent 38 in 25-70; spouse managing accounts (motif 1) with her own herb boxes and building-fund goal; division of labour explicit.",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s42-former-assassin-who-now-runs-a-bakery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Killed for pay for a Vessany house until twenty-three (secret fact); now co-runs an actual bakery; drills alone in the loft but no relapse.",
+   "source_standard_evidence": "Quiet former assassin baker (motif 0); past is secret-sensitivity only, public facts never reveal it.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal spouse link with Tamsel; took the Farrowick name at marriage, stated in her family link note.",
+   "source_standard_evidence": "Artisan household partners (motif 2); married/unavailable.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

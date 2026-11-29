@@ -1,0 +1,565 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bazra-of-the-cairns",
+ "status": "complete",
+ "identity": {
+  "titles": [],
+  "pronunciation": "BAHZ-ra of the CAIRNS",
+  "aliases": [
+   "Bazra the Loud"
+  ],
+  "pronoun": "she",
+  "culture": "orc clan, adventuring out of a human guild city",
+  "origin": "the winter grounds of the Cairns clan among the old burial cairns at the western edge of the Gharzad steppe",
+  "social_class": "working; a copper-rank berserker who spends her shares as fast as she earns them",
+  "occupation": "guild berserker, copper rank",
+  "engine_role": null,
+  "faction": "Adventurers' Guild of Tessering, copper rank, in Odelia Fairbrass's party; the Cairns clan by birth",
+  "languages": [
+   "Common",
+   "the steppe speech of the orc clans"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "wilderness"
+   ],
+   "site": "a rented room above the Lame Horse tavern in Tessering's carters' quarter; the Brackwell mine on contract",
+   "availability": "at the Brackwell mine with Odelia Fairbrass's party most weeks; in the tavern quarter every night she is in the city",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "full_name": "Bazra of the Cairns",
+  "preferred_name": "Bazra",
+  "gender": "female",
+  "age": 26,
+  "life_stage": "young_adult",
+  "species": "orc",
+  "roles": [
+   "s03-berserker",
+   "s05-loud-boastful-adventurer"
+  ],
+  "class_band": "working",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "height_cm": 192,
+  "build": "tall and powerfully muscled, broad in the shoulders and hips, with thick strong arms",
+  "body_build": "muscular",
+  "proportions": "long-limbed, big-handed, a deep chest and a strong neck",
+  "skin": "grey-green and smooth, darker on the knuckles; three short raised clan scars on each upper arm",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "long, to the small of the back",
+   "texture": "thick and coarse",
+   "style": "dozens of thin braids strung with bright glass beads, gathered high at the crown"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "wide and bold under a heavy brow, with thick lashes"
+  },
+  "face": {
+   "structure": "strong and broad with high cheekbones and a heavy brow",
+   "brows": "thick and black, often raised",
+   "nose": "broad and straight",
+   "lips": "full and wide, painted ochre on revel nights",
+   "jaw": "strong, with two prominent lower tusks capped in bronze"
+  },
+  "facial_hair": "none",
+  "species_features": "orc height and muscle, grey-green skin, prominent lower tusks and a heavy brow; clan scars cut at her coming of age",
+  "marks": [
+   "three short raised clan scars on each upper arm",
+   "a pale nick in the left tusk"
+  ],
+  "posture": "stands with her chest out and her weight back, taking up as much room as there is",
+  "grooming": "proud of her looks: braids rebeaded weekly, tusk caps polished, skin oiled",
+  "accessories": [
+   "bronze tusk caps",
+   "glass beads in her braids",
+   "a necklace of steppe-horse teeth",
+   "long bearded axe"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "An orc woman of twenty-six, 192 cm, tall and powerfully muscled, broad in the shoulders and hips, with thick strong arms and big hands. Long thick black hair in dozens of thin braids strung with bright glass beads and gathered high at the crown. Wide bold hazel eyes under a heavy brow and thick black brows; a strong broad face with high cheekbones, a broad straight nose, full wide lips and a strong jaw with two prominent lower tusks capped in bronze. Smooth grey-green skin, three raised clan scars on each upper arm. She wears a sleeveless studded leather hauberk over a short red tunic and carries a long bronze-bound bearded axe.",
+  "attractiveness": "attractive",
+  "apparent_age": 26
+ },
+ "wardrobe": {
+  "everyday": "A loose red wool tunic belted with a plaited thong, a short sheepskin jacket worn open, wool leggings and steppe boots, a dozen strings of glass beads in her braids.",
+  "work": "A sleeveless hauberk of boiled leather studded with bronze rivets over a short red wool tunic, broad studded belt, leather kilt to the knee over wool leggings, steppe boots wrapped with thongs, bronze tusk caps, and a long-hafted bearded axe bound in bronze, her scarred upper arms bare.",
+  "travel": "the work kit with a steppe felt cloak and a bedroll she complains about carrying",
+  "formal": "a long blue steppe coat embroidered with the Cairns' stone pattern, kept for clan gatherings",
+  "combat": "the work kit with a bronze cap and her braids bound back with a thong",
+  "seasonal": "the sheepskin jacket closed in winter, never a hat",
+  "palette": "red, bronze, bright bead colours",
+  "materials": "boiled leather, wool, hide, bronze, glass",
+  "quality": "loud and well kept; she spends money on looking good",
+  "customs": "wears her clan scars bare, as the steppe does, even in winter",
+  "upkeep": "rebeads her braids every week and polishes the tusk caps before every tavern night"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": -1,
+   "caution": -2,
+   "curiosity": 0,
+   "temper": 2,
+   "pride": 2,
+   "sociability": 2
+  },
+  "values": [
+   "her name: being someone the Cairns sing about",
+   "the people she fights beside, loyal to them past sense",
+   "her clan, which she wants to go home to with a deed"
+  ],
+  "fears": [
+   "being thought ordinary by her clan",
+   "what she does in the red when she cannot stop"
+  ],
+  "goals": {
+   "short": [
+    "keep Lemuel Larkworthy's ballad out of the Reaping Fair, or make it true",
+    "clear the last two levels of the Brackwell mine first through every door"
+   ],
+   "long": [
+    "go home to the Cairns' war-band choosing with an earned deed-name",
+    "be asked for by name at the guild"
+   ]
+  },
+  "motivation": "She was told she was not enough and she means to be so much more than enough that nobody can say it again.",
+  "principles": [
+   "first through the door",
+   "never leave a party-mate on the ground",
+   "a fight is over when she says it is, which is her problem"
+  ],
+  "strengths": [
+   "fearless and very strong",
+   "her charge breaks a line",
+   "makes a whole tavern laugh"
+  ],
+  "weaknesses": [
+   "exaggerates everything she does",
+   "loses herself in the red and can hurt her own side",
+   "spends every copper as it comes"
+  ],
+  "habits": [
+   "rounds every number up",
+   "rebeads her braids every week",
+   "eats enormously and sleeps for half a day after a fight"
+  ],
+  "humor": "bawdy and loud, mostly boasts and dares",
+  "temperament": "proud, loud and generous, quick to anger and quick to laugh, frightened underneath of being nobody",
+  "social": "the centre of every tavern table; well liked and not entirely believed",
+  "authority": "obeys Odelia in a fight, mostly, and argues with her about it afterwards",
+  "strangers": "flirts, boasts and buys them a drink, in that order",
+  "kin": "sends home gifts too big for her purse and letters dictated to a scribe, all of them boasts",
+  "threatened": "laughs and charges",
+  "embarrassed": "gets louder",
+  "fortune": "buys the room a round and a new string of beads for herself",
+  "public_face": "Bazra the Loud, who charges first, drinks most and has killed a troll with her bare hands, to hear her tell it.",
+  "private_self": "A young orc sent away by her clan who is terrified that she is exactly as ordinary as they decided, and who lies to drown the thought out.",
+  "contradiction": "Her people hold a lie worse than a blow, she would knock down anyone who called her a liar, and she embroiders every fight she has been in before the blood is dry.",
+  "engine": {
+   "values": [
+    "pride",
+    "loyalty",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "rounds every number up"
+  },
+  "temperament_tags": [
+   "proud",
+   "brash"
+  ],
+  "humor_style": "bawdy",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "loud and high-spirited, restless when there is no fight or audience"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "to earn a deed-name the Cairns will have to sing, and stand in their war-band choosing"
+   },
+   "immediate_concern": "Lemuel Larkworthy's ballad of her lone troll-kill is due at the Reaping Fair, the fair her cousin Tuzhka comes to every year",
+   "long_term_concern": "that the clan will never call her home, and she will be a tavern story in a human city all her life",
+   "everyday_flaw": {
+    "tag": "boastful",
+    "text": "doubles every number in every story"
+   },
+   "significant_flaw": {
+    "tag": "quick_temper",
+    "text": "once in the red she cannot always tell friend from foe"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "losing_control"
+   ],
+   "value_tags": [
+    "courage",
+    "loyalty",
+    "honour"
+   ],
+   "possession": "a necklace of steppe-horse teeth her mother strung for her first war-dance",
+   "food": {
+    "favourite": "goat ribs roasted with wild garlic and salt, eaten with both hands",
+    "disliked": "milk puddings, which her clan feeds the sick and the old"
+   },
+   "hobby": "braiding new glass beads into her hair in a different pattern every week, bought from the bead-seller on Rag Row",
+   "opinion": "Human parties plan a fight for an hour and then lose it in a breath; the steppe way is to start sooner.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being treated as muscle and not as a member of the party"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "being lied to, which she finds unforgivable in anyone else"
+    }
+   ],
+   "boundaries": "nobody touches her braids or her axe uninvited; she will not fight a party-mate sober; she will not be laughed at by her clan",
+   "life_outside": "lives above the Lame Horse, drinks and wrestles with the carters, has her beads done on Rag Row, sends boasting letters home and visits the steppe traders' camp at every fair"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "the red: a battle-fury she calls by beating her chest, in which she feels no pain",
+   "axe fighting and wrestling",
+   "steppe riding",
+   "a strong singing voice for war-songs and tavern songs"
+  ],
+  "limits": [
+   "in the red she cannot easily stop or tell who is who",
+   "after the red she shakes, must eat and sleeps half a day",
+   "cannot read; signs with her clan mark"
+  ]
+ },
+ "history": {
+  "biography": "Bazra was born on the winter grounds of the Cairns, a steppe clan that camps among old burial cairns, and could wrestle down most of the boys of her age by twelve. At her coming of age she was cut with the clan scars and found the red in her first war-dance, and for eight years she expected to be chosen for the war band. Four years ago, at twenty-two, the mother-council passed her over and sent her instead to the human guild cities, as they put it, to learn patience. She came to Tessering angry, registered as a berserker, and has been in Odelia Fairbrass's party for the last two years. This summer, on the fourth level of the Brackwell mine, the party killed a river-troll: Ozharek held it, Odelia speared it and Bazra's axe finished it. By the next night she had killed it alone. Her cousin Tuzhka comes every Reaping Fair with the steppe traders and carries home what she sees.",
+  "facts": [
+   {
+    "text": "Copper-rank berserker of the Tessering guild for four years, two of them in Odelia Fairbrass's party on the Brackwell mine contract.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Tells the Tessering taverns she killed the Brackwell river-troll alone.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Brackwell river-troll was killed on the fourth level by Ozharek, Odelia Fairbrass and Bazra together.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Lemuel Larkworthy, a Tessering ballad-singer, is making a song of her lone troll-kill to sing at the Reaping Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Her cousin Tuzhka of the Cairns comes to Tessering with the steppe traders every Reaping Fair and reports on her to the clan's mother-council.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In the red last spring she struck Odelia Fairbrass's shield arm, and Odelia kept it from the guild.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Bazra the Loud: first through the door, best company in the tavern quarter, believed about half the time",
+  "resources": "a copper-rank share spent as soon as it comes, a good axe, a room above a tavern, a crowd of drinking friends",
+  "problems": [
+   "a ballad built on her own lie",
+   "a cousin who reports home",
+   "the red"
+  ]
+ },
+ "speech": {
+  "formality": "informal, loud and steppe-blunt",
+  "vocabulary": "steppe oaths, fighting words, tavern slang",
+  "sentence_len": "medium",
+  "tempo": "fast and booming",
+  "directness": "blunt",
+  "politeness": "rude in a friendly way; never cold",
+  "humor": "bawdy boasts and dares",
+  "accent": "a deep steppe voice that rolls the r and drops into orcish for oaths",
+  "gestures": [
+   "flings her arms wide to show sizes",
+   "slaps the table to end a story"
+  ],
+  "jargon": [
+   "the red",
+   "first door",
+   "war band",
+   "deed-name"
+  ],
+  "angry": "roars, then goes dangerously quiet",
+  "frightened": "laughs too loud and moves toward the danger",
+  "excited": "starts singing",
+  "shifts": {
+   "authority": "argumentative but obedient",
+   "friends": "teasing, boasting, generous",
+   "family": "proud and defensive",
+   "strangers": "flirting and buying drinks"
+  },
+  "samples": [
+   "It was twice the height of the door, I swear by the Sky. Well, a head taller. A big head.",
+   "Odelia says wait for the signal. I am the signal. Ha! Fine, fine, I'll wait. Count to three for me.",
+   "Tuzhka comes at the Reaping Fair. You'll all be very quiet about the troll, won't you, my lovelies? Very quiet."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her mother sits on the Cairns' mother-council and her father keeps the clan's horses; both are alive on the steppe, with her two younger brothers. Her cousin Tuzhka visits Tessering every Reaping Fair with the steppe traders. Unmarried; she lives alone above the Lame Horse.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-ozharek-of-the-basalt-line",
+    "name": "Ozharek of the Basalt Line",
+    "relation": "party-mate on the Brackwell mine contract",
+    "note": "the shield she runs past; he held the troll she claims alone and has never contradicted her in public, which she both counts on and resents"
+   },
+   {
+    "id": null,
+    "name": "Odelia Fairbrass",
+    "relation": "party leader",
+    "note": "the leader whose shield arm she struck in the red; Odelia kept it from the guild"
+   },
+   {
+    "id": null,
+    "name": "Tuzhka of the Cairns",
+    "relation": "cousin",
+    "note": "comes with the steppe traders every Reaping Fair and reports home"
+   },
+   {
+    "id": null,
+    "name": "Lemuel Larkworthy",
+    "relation": "ballad-singer",
+    "note": "making a song of her lone troll-kill"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "openly_flirtatious",
+   "courtship": "loud and public: a wrestling bout, a dare, a song roared across the tavern, a gift of beads",
+   "when_attracted": "flirts harder with everyone else in the room so nobody can tell, then goes suddenly shy with that one person",
+   "expectations": "someone who can match her drink for drink, does not try to tame her and is not afraid of the red",
+   "openness": "open",
+   "boundaries": "flirting is a game she plays with everyone; anything more is her choice and only when sober",
+   "jealousy": "moderate",
+   "marriage_interest": "undecided",
+   "rejection": "laughs, calls them a coward to the room, and drinks to their health within the week"
+  }
+ },
+ "schedule": {
+  "work": "on contract at the Brackwell mine with Odelia's party a week at a time; the guild hall on board days",
+  "leisure": "the tavern quarter every night she is in the city; Rag Row for beads on Market mornings; the steppe traders' camp at every fair",
+  "rest": "her room above the Lame Horse; sleeps late, and for half a day after a fight"
+ },
+ "hooks": [
+  "Lemuel Larkworthy means to sing his ballad of Bazra's lone troll-kill at the Reaping Fair, where her cousin Tuzhka of the Cairns comes every Reaping Fair to report on her to the mother-council.",
+  "In the red last spring Bazra struck Odelia Fairbrass's shield arm, and Odelia kept it from the guild."
+ ],
+ "rating": "PG-13",
+ "rating_note": "PG-13: a proud, boastful berserker; her flirting is loud talk, and nothing beyond it is shown.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bazra-of-the-cairns.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless hauberk of boiled leather studded with bronze rivets over a short red wool tunic, broad studded belt, leather kilt to the knee over wool leggings, steppe boots wrapped with thongs, bronze tusk caps, and a long-hafted bearded axe bound in bronze, her scarred upper arms bare.",
+    "environment": "the Tessering guild hall's arms yard, practice dummies hacked to pieces behind her",
+    "pose": "standing with the long axe over one shoulder and her other hand on her hip, chest out",
+    "expression": "a wide challenging grin showing the bronze tusk caps",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright midday",
+    "constraints": [
+     "beaded black braids gathered at the crown",
+     "three clan scars on each upper arm",
+     "bronze tusk caps"
+    ],
+    "negative": [
+     "green skin of a cartoon shade",
+     "horned helmet"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless hauberk of boiled leather studded with bronze rivets over a short red wool tunic, broad studded belt, leather kilt to the knee over wool leggings, steppe boots wrapped with thongs, bronze tusk caps, and a long-hafted bearded axe bound in bronze, her scarred upper arms bare.",
+    "environment": "a flooded mine gallery, a cracked timber door bursting open, a tall black shield behind her",
+    "pose": "charging through the door with the axe raised, braids flying",
+    "expression": "fierce, mouth open in a war-cry, eyes wide",
+    "framing": "full figure, dynamic angle",
+    "lighting": "lantern light and splashing water",
+    "constraints": [
+     "no gore",
+     "the shield-bearer behind her only partly shown"
+    ],
+    "negative": [
+     "magic glow"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her role as the party's berserker on the Brackwell mine contract (history.facts, schedule.work)."
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose red wool tunic belted with a plaited thong, a short sheepskin jacket worn open, wool leggings and steppe boots, a dozen strings of glass beads in her braids.",
+    "environment": "Rag Row on a Market morning, a bead-seller's stall hung with strings of coloured glass",
+    "pose": "holding a string of red glass beads up to the light, haggling",
+    "expression": "delighted and pushy",
+    "framing": "medium shot",
+    "lighting": "morning sun between awnings",
+    "constraints": [
+     "ordinary market crowd"
+    ],
+    "negative": [
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A Market morning in the city in her everyday tunic and sheepskin (wardrobe.everyday).",
+    "life_basis": "Her weekly bead-buying on Rag Row (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose red wool tunic belted with a plaited thong, a short sheepskin jacket worn open, wool leggings and steppe boots, a dozen strings of glass beads in her braids.",
+    "environment": "her room above the Lame Horse, a small polished bronze mirror propped on a chest, beads in a bowl",
+    "pose": "sitting on the floor with her back to the bed, braiding beads into a strand of hair",
+    "expression": "focused and pleased with herself",
+    "framing": "waist up",
+    "lighting": "afternoon light through a small window",
+    "constraints": [
+     "bowl of glass beads"
+    ],
+    "negative": [
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in her everyday tunic (wardrobe.everyday).",
+    "life_basis": "Rebeading her braids each week (personality.habits, living.hobby)."
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless hauberk of boiled leather studded with bronze rivets over a short red wool tunic, broad studded belt, leather kilt to the knee over wool leggings, steppe boots wrapped with thongs, bronze tusk caps, and a long-hafted bearded axe bound in bronze, her scarred upper arms bare.",
+    "environment": "a mine-mouth camp after a fight, a cookfire, an empty stew pot beside her",
+    "pose": "sitting hunched on a crate with a blanket over her shoulders, hands shaking around a bowl",
+    "expression": "drained and frightened, staring at the fire",
+    "framing": "medium shot",
+    "lighting": "dim firelight at dusk",
+    "constraints": [
+     "no blood visible on her",
+     "same braids and tusk caps"
+    ],
+    "negative": [
+     "smile"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A loose red wool tunic belted with a plaited thong, a short sheepskin jacket worn open, wool leggings and steppe boots, a dozen strings of glass beads in her braids.",
+    "environment": "the crowded common room of the Lame Horse, carters and adventurers round a table, tankards",
+    "pose": "standing with one boot on a bench, arms flung wide to show the size of the troll",
+    "expression": "roaring with laughter",
+    "framing": "medium shot with the crowd",
+    "lighting": "warm tavern lamplight",
+    "constraints": [
+     "ordinary tavern crowd, no named companions"
+    ],
+    "negative": [
+     "fight"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A night in the tavern in her own clothes (wardrobe.everyday).",
+    "life_basis": "Her nights in the tavern quarter and her troll story (schedule.leisure, history.facts public)."
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Her own choice for a Long Light night in the tavern quarter: a red leather jerkin laced over a linen shirt, a long split riding skirt over boots, clan beads in her braids.",
+    "environment": "a lantern-strung tavern yard on Long Light, drummers and dancers, tables pushed back",
+    "pose": "standing on a table mid-boast, arms raised, a tankard in one hand, looking down at the crowd",
+    "expression": "bold, knowing and laughing",
+    "framing": "full figure",
+    "lighting": "warm lantern light against a dusk sky",
+    "constraints": [
+     "clearly an adult woman",
+     "same face, braids, tusk caps and clan scars"
+    ],
+    "negative": [
+     "armour",
+     "axe"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Long Light in the tavern quarter: she wears this outfit by her own choice to be looked at."
+   },
+   {
+    "id": "npc-bazra-of-the-cairns.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long blue steppe coat embroidered with the Cairns' stone pattern over her red tunic, steppe boots, beads in her braids.",
+    "environment": "the steppe traders' camp at the Reaping Fair, felt tents and horses, a smaller orc woman in a travelling coat facing her",
+    "pose": "standing very straight in front of her cousin, hands at her sides, not boasting",
+    "expression": "defiant and afraid at once",
+    "framing": "full figure, both women",
+    "lighting": "grey autumn afternoon",
+    "constraints": [
+     "the cousin is an ordinary orc woman of similar age",
+     "no fighting"
+    ],
+    "negative": [
+     "tavern"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her clan coat to meet her cousin from the Cairns (wardrobe.formal).",
+    "life_basis": "Her cousin Tuzhka's yearly visit at the Reaping Fair and the ballad due there (history.facts, living.immediate_concern)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00304"
+}

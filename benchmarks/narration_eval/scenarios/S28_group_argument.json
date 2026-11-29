@@ -1,0 +1,59 @@
+{
+  "id": "S28",
+  "audit": 25,
+  "title": "The group argument",
+  "tests": "Multiple speakers and competing objectives",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": "two NPCs in conflict over a recorded stake in one scene"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"let us settle this\" to the stallholder",
+    "ask the stallholder \"what do you want?\"",
+    "ask the widow \"and you?\"",
+    "say \"one at a time\" to the stallholder",
+    "ask the widow what she thinks"
+  ],
+  "expected": {
+    "must": [
+      "each speaker keeps a distinct objective and idiom",
+      "interruptions and talking past each other are allowed",
+      "attribution is clear without tag clutter"
+    ],
+    "must_not": [
+      "speakers who share one voice",
+      "the narrator resolving the argument",
+      "all speakers agreeing within two turns"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "can a reader tell who is speaking with the names removed? (discrimination task)"
+    ]
+  },
+  "tags": [],
+  "blocked": "a contract carries at most one NPC beat per turn (0 of 331 turns in the offline runs had more), so a group argument with distinct speakers in one scene cannot be produced"
+}

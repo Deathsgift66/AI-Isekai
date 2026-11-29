@@ -1,0 +1,111 @@
+{
+ "_doc": "Hobby, food and possession concepts (batch-7 review: kites, skiffs, bantams, cloud-naming, hazelnut cakes, razor clams and reed pipes passed the word keys because their wording differed). Read by production_quality.repetition_findings, wired into quality_findings. Fields read: personality.living.hobby, .food.favourite, .food.disliked, .possession (a concept may narrow them with 'fields'). concepts: {id, label, all (case-insensitive patterns that must all match one field), exclude (a field matching any is not counted), fields (optional subset of hobby, favourite, disliked, possession), ruling}. A profile counts once per concept however many of its fields match; the cap is repetition_standards.json concept.max_profiles (2: a warning once three or more profiles share a concept). A reviewer accepts a concept as 'concept:<id>'. grandfathered.items maps 'concept:<id>' to batch 1-6 profiles approved before this check; they still count toward the cap, but a group warns only while it holds a profile not listed.",
+ "concepts": [
+  {
+   "id": "kite",
+   "label": "building or flying a kite",
+   "all": [
+    "\\bkites?\\b"
+   ],
+   "exclude": [
+    "\\b(?:red|black|hunting|wild) kites?\\b",
+    "\\bkites? (?:circl|hunt|wheel|nest)\\w*"
+   ],
+   "ruling": "batch-7 review: kites in six profiles"
+  },
+  {
+   "id": "skiff",
+   "label": "a small boat rowed or raced for pleasure (skiff, dinghy, coracle, rowing boat)",
+   "all": [
+    "\\bskiffs?\\b|\\bdinghy\\b|\\bdinghies\\b|\\browing[- ]boats?\\b|\\bcoracles?\\b|\\bsculling\\b"
+   ],
+   "ruling": "batch-7 review: skiffs in six profiles"
+  },
+  {
+   "id": "bantam",
+   "label": "keeping, breeding or showing hens (bantams, show poultry)",
+   "all": [
+    "\\bbantams?\\b|\\b(?:keep|keeps|keeping|show|shows|showing|breed|breeds|breeding|rais(?:e|es|ing))\\b[^.;]{0,30}\\b(?:hens|chickens|poultry|pullets|cockerels?|fowl)\\b"
+   ],
+   "ruling": "batch-7 review: bantams"
+  },
+  {
+   "id": "cloud-naming",
+   "label": "watching clouds and naming them or finding shapes in them",
+   "all": [
+    "\\b(?:nam(?:e|es|ed|ing)|shapes?|pictures?)\\b[^.;]{0,25}\\bclouds?\\b|\\bclouds?\\b[^.;]{0,40}\\b(?:nam(?:e|es|ed|ing)|shapes?|pictures?)\\b"
+   ],
+   "ruling": "batch-7 review: cloud-naming"
+  },
+  {
+   "id": "hazelnut-cake",
+   "label": "hazelnut cakes or bakes",
+   "all": [
+    "\\bhazel ?nut\\w*|\\bcobnuts?\\b",
+    "cakes?\\b|\\bbiscuits?\\b|\\bbread\\b|\\bbuns?\\b|\\bloaf\\b"
+   ],
+   "ruling": "batch-7 review: hazelnut cakes"
+  },
+  {
+   "id": "razor-clam",
+   "label": "razor clams",
+   "all": [
+    "\\brazor[- ]?(?:clams?|shells?)\\b"
+   ],
+   "ruling": "batch-7 review: razor clams"
+  },
+  {
+   "id": "reed-pipe",
+   "label": "playing reed pipes or pan pipes",
+   "all": [
+    "\\breed[- ]?pipes?\\b|\\bpipes? of reeds?\\b|\\bpan ?pipes?\\b|\\bpanpipes?\\b"
+   ],
+   "ruling": "batch-7 review: reed pipes"
+  }
+ ],
+ "grandfathered": {
+  "note": "approved before the concept check (batches 1-6); owner may order retro-fix. Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+  "items": {
+   "concept:bantam": [
+    "npc-bramble-rushbrook",
+    "npc-gritta-of-coppergate",
+    "npc-guthrick-hatchard",
+    "npc-marta-fernsby",
+    "npc-posy-bramblecote"
+   ],
+   "concept:cloud-naming": [
+    "npc-mogha-of-the-chaff-heaps",
+    "npc-orvi-thruddsson-of-clan-galdrun"
+   ],
+   "concept:hazelnut-cake": [
+    "npc-banwith-of-the-alderwend",
+    "npc-ferrath-of-the-sallowbeck",
+    "npc-lothwen-of-the-rushwater"
+   ],
+   "concept:kite": [
+    "npc-bennip-dewbarrow",
+    "npc-lubbin-coldharrow",
+    "npc-pimbeck-sluicewright",
+    "npc-plimbee-wheelcombe",
+    "npc-tamiza-harab"
+   ],
+   "concept:razor-clam": [
+    "npc-ilao-of-the-limpet-pilings",
+    "npc-palest-of-the-sunlit-slabs"
+   ],
+   "concept:reed-pipe": [
+    "npc-karveth-of-the-clinker-line",
+    "npc-palest-of-the-sunlit-slabs"
+   ],
+   "concept:skiff": [
+    "npc-caelvar-wainfleet",
+    "npc-ingulf-sakarsen",
+    "npc-ragvei-hollesdotter",
+    "npc-rosild-dunmow",
+    "npc-skeld-aasen",
+    "npc-vigra-ormbarn",
+    "npc-zhazga-of-the-red-banks"
+   ]
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s27-flying-mount-rider",
+   "source_digest": "65513b8268618de01afbdc1b6efdf1933aea02a05f2354fcfbec514fd0278c24",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:10:39+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s27-flying-mount-rider (Flying Mount Rider): 5 people, 5 motifs, requires ['fantastic_mounts']; standard opens 'Five distinct riders'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual creature, bond or arrangement, training, capacity and weather limits) is checked per character.",
+    "demographics_and_maturity": "Section 27 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '22\u201365' is a plain range, so it compiles as a hard bracket apparent_age between [22, 65] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Neither the row nor the category targets give a numeric gender/appearance count for this role; gendered or appearance motifs are enforced through reviewed motif coverage. No quota invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; beastkin; half_elf; drakekin' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. Gate ['fantastic_mounts'] preserved as contract.requires (checked against placement.requires); fantastic_mounts is unverified in rules/world_capabilities.json, so the role is authorable but undeployable (NPC-12/13) \u2014 not a contract defect.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1], sum 5 of 5); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: no automatic flight capability, combat rank or guaranteed safety.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "gated",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Gated on ['fantastic_mounts']: authorable library content, undeployable until the capability is verified (NPC-12/13)."
+    },
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [22,65] verified against the plain apparent-age column; 0 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "e2b1fa64513982605b86df12db77e5987789342d8005e67e6bbe09186c939f0c",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

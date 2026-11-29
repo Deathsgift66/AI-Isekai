@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-kazimor-lovrany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:10:32+00:00",
+ "content_hash": "7ecd69b5dc58aed8ef061b6fbd1ba715220f58816d4a0f51c4c04114b1fcf037",
+ "contracts": {
+  "s29-local-historian": "b2483ed54810f37e058ca1035766d9e37dce642b26878c94f55a1ddb03de4b48",
+  "s33-grandfather": "6193e0ef7f9c73f48815136d013e89591b82d61726402103a4616d0b17e635df"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Former wife Hostislava appears only in family_note, biography and routine letters, never in a hook, as the assignment requires. Engine fear 'dying unremembered' recurs in other batch-5 profiles; ordinary."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-local-historian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Forty-nine years a Charter Room copy-clerk, forty years compiling the fourteen-ledger History of Brezhodar from charters, accounts rolls, flood marks and interviews with the town's old people; weighing Vesmila Struhar's account of the Great Tallow Fire against a council payment.",
+   "source_standard_evidence": "Adult, apparent 71 (25-85); elderly town historian; actual sources and interviews; fallible memory written into limits and weaknesses.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-grandfather": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lodges with his son's family, teaches Bratek the old charter hand, is Drenka's sole confidant about the boatyard.",
+   "source_standard_evidence": "Male, apparent 71 (50-85); scholarly grandfather; actual descendants and chronology checked (married 26, Kolvir born at 27, divorced 20 years ago).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

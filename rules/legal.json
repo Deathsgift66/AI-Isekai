@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "note": "Legal documents shown and accepted in the game (runtime/legal.py; docs/legal/). Presentation and meta only: never read by replay or projection, not in project.REPLAY_RULES. The documents are DRAFTS, not legal advice. Each document's version and dates come from its own first line; this file adds titles, commands, summaries, the opening notice and the change log.",
+  "minimum_age": 18,
+  "minimum_age_note": "owner decision 2026-11-11: adults only. The opening asks for a self-declaration; that is not verification (docs/legal/COMPLIANCE_GAPS.md G1).",
+  "accept": ["terms", "privacy"],
+  "incorporated": ["rules", "subscription", "copyright"],
+  "affirmatives": ["i agree", "yes"],
+  "age_affirmatives": ["yes", "i confirm", "i am 18 or older"],
+  "page_lines": 40,
+  "documents": [
+    {"id": "terms", "title": "Terms of Service", "path": "docs/legal/TERMS_OF_SERVICE.md", "command": "terms", "audience": "player",
+     "summary": [
+       "The game is adults only: you must be 18 or older.",
+       "It is fiction written by an AI system from your words; code decides what happens. It can be wrong or upsetting and is never advice.",
+       "You keep your typed words; we may store and process them, and send them to the AI model provider, to run and protect the game. No training on your stories unless you opt in (off by default).",
+       "Never allowed: sexual content with minors or unclear ages, sexual violence, deliberate harm to children, real-world harm instructions. Attempts are refused, logged with the text sealed, may lock the campaign and may be reported to authorities.",
+       "Turns, items and in-game money have no cash value. Plans renew until cancelled; refunds follow the Subscription and Refund Terms.",
+       "We may suspend or close accounts for serious breaches; a person reviews closures and appeals (contact@example.com).",
+       "Disputes: talk to us first, then individual arbitration (30-day opt-out) under US law; EEA/UK consumers keep their home rights.",
+       "Material changes get at least 14 days' notice and a summary to accept before your next turn."
+     ]},
+    {"id": "privacy", "title": "Privacy Policy", "path": "docs/legal/PRIVACY_POLICY.md", "command": "privacy", "audience": "player",
+     "summary": [
+       "The operator, an individual developer, is the data controller; contact contact@example.com.",
+       "We keep what you type verbatim as part of your world, the story shown to you, gameplay and billing data, logs and safety records.",
+       "Your text and some world history go to the AI model provider (Anthropic) to write narration; it does not train on it. Stripe handles payments.",
+       "We do not sell or share your data for ads, and do not train on your stories unless you opt in.",
+       "Attempts to cross an absolute line are logged apart from your story; the typed text is sealed and opened only under a logged legal procedure.",
+       "You can export your world and ask for access, correction or deletion; some records must be kept, as the retention schedule says.",
+       "The game is not for anyone under 18; if we learn a player is under 18 we close the account and delete their data except what the law requires."
+     ]},
+    {"id": "rules", "title": "Content and Safety Policy", "path": "docs/legal/CONTENT_AND_SAFETY_POLICY.md", "command": "rules", "audience": "player",
+     "summary": [
+       "Welcome: dark fantasy, violence with consequences, crime, moral complexity, and fictional prejudice to confront.",
+       "Fades to black: intimacy between consenting adults, and gore.",
+       "Never, in any setting: sexual content with minors or anyone of unclear age, sexual violence, deliberate harm to children, real-world harm instructions.",
+       "Fiction, settings and age claims create no exceptions; trying to trick the safety system is itself a breach.",
+       "Enforcement: refusal, a sealed safety record, cooling-off, campaign lock, possible report to authorities, and account action decided by a person.",
+       "Appeals and serious concerns: contact@example.com. If the AI writes something wrong, use /flag, /renarrate or /correct; you are never penalised for what the AI wrote.",
+       "It is fiction. If you are struggling, contact local emergency services or a crisis line."
+     ]},
+    {"id": "ai", "title": "AI Disclosure", "path": "docs/legal/AI_DISCLOSURE.md", "command": "ai", "audience": "player",
+     "summary": [
+       "You are interacting with an AI system: the narration is machine-generated.",
+       "Code decides outcomes from your world's history; the AI model only writes the prose.",
+       "The AI can make mistakes or write something unwanted; use /flag, /renarrate or /correct.",
+       "Your text is processed by Anthropic, PBC to write narration; it does not train on it.",
+       "No human reads your story in normal operation; only with your consent for support, as category, hash and context in a safety review, or when the law requires.",
+       "The game is for adults (18+)."
+     ]},
+    {"id": "subscription", "title": "Subscription and Refund Terms", "path": "docs/legal/SUBSCRIPTION_AND_REFUND_TERMS.md", "command": "legal subscription", "audience": "player",
+     "summary": [
+       "Plans give a monthly allowance of AI-narrated turns and new campaigns, shared by all your campaigns.",
+       "Plans renew automatically until you cancel; you can cancel online at any time.",
+       "After cancelling you keep access to the end of the paid period plus 24 hours; campaigns are then archived for 24 months.",
+       "When the allowance runs out you can still read, export and take simple local actions.",
+       "Refunds are decided by a person under your local law and Stripe's policies; EEA/UK consumers have a 14-day right to withdraw.",
+       "Price changes get at least 14 days' notice before your next renewal."
+     ]},
+    {"id": "copyright", "title": "Copyright and DMCA Policy", "path": "docs/legal/COPYRIGHT_DMCA_POLICY.md", "command": "legal copyright", "audience": "player",
+     "summary": [
+       "Send copyright notices to contact@example.com with the details the policy lists.",
+       "Notices need a good-faith statement and a statement under penalty of perjury.",
+       "We remove reported material promptly and tell the player.",
+       "Players can send a counter-notice; material is restored in 10 to 14 business days unless a court action starts.",
+       "Repeat infringers lose their accounts."
+     ]},
+    {"id": "cookies", "title": "Cookie Notice", "path": "docs/legal/COOKIE_NOTICE.md", "command": "legal cookies", "audience": "player",
+     "summary": [
+       "The offline game sets no cookies and sends no analytics.",
+       "The hosted website will use only strictly necessary cookies, plus Stripe's on the checkout page.",
+       "No advertising cookies, social trackers or third-party analytics.",
+       "Anything non-essential would need your consent first.",
+       "Questions: contact@example.com."
+     ]},
+    {"id": "law", "title": "Law Enforcement and Reporting Policy", "path": "docs/legal/LAW_ENFORCEMENT_AND_REPORTING_POLICY.md", "command": "legal law", "audience": "player",
+     "summary": [
+       "We disclose player data only under valid legal process, or in an emergency involving danger of death or serious injury.",
+       "Content needs a warrant or equivalent; we check scope and push back on overbroad requests.",
+       "We report apparent child sexual exploitation to NCMEC as US law requires, and preserve reports for at least a year.",
+       "Sealed text is opened only for a listed legal reason, by the key holder, after a log entry, through a tamper-evident procedure.",
+       "Staff never view or forward sealed material except through the lawful channel.",
+       "We tell players about requests unless the law or safety prevents it, and plan a yearly transparency summary."
+     ]},
+    {"id": "retention", "title": "Data Retention Schedule", "path": "docs/legal/DATA_RETENTION_SCHEDULE.md", "command": "legal retention", "audience": "player",
+     "summary": [
+       "Campaigns are kept while your plan is active and 24 months after it lapses, with notices and an export first.",
+       "Deleted campaigns are gone within 30 days; backups become unreadable when the campaign key is destroyed.",
+       "Billing records 7 years; consent records 6 years after the account closes; logs 30 days.",
+       "Safety log entries 2 years; unreported sealed text 180 days; reported material at least 1 year.",
+       "The unsealing log is permanent and holds no sealed text."
+     ]},
+    {"id": "runbook", "title": "Incident Response Runbook", "path": "docs/legal/INCIDENT_RESPONSE_RUNBOOK.md", "command": null, "audience": "internal",
+     "summary": [
+       "Internal: what to do in a child-safety, imminent-harm or data-breach incident.",
+       "Never view or forward sealed text; preserve; lock; call the lawyer first.",
+       "Report to NCMEC through the registered account after the logged unsealing procedure, when required.",
+       "Breaches: contain, assess, notify within legal timelines (72 hours under GDPR).",
+       "Review within 14 days."
+     ]}
+  ],
+  "notice": [
+    "Before you begin",
+    "This story is written by an AI system from your words; the game's code decides what happens. It is fiction and can be wrong or upsetting; it is never advice.",
+    "You must be {age} or older to play.",
+    "Never allowed, in any setting: sexual content with minors or anyone of unclear age, sexual violence, deliberate harm to children, real-world harm instructions.",
+    "Attempts are refused and recorded in a safety log kept apart from your story (the text sealed); they can pause or lock the campaign and may be reported to authorities.",
+    "Read the full documents at any time: /terms /privacy /rules /ai /legal (also docs/legal/ in the game files). All are drafts, not legal advice."
+  ],
+  "ask_accept": "Type \"I agree\" to accept the Terms of Service and the Privacy Policy, or anything else to leave: ",
+  "ask_age": "Are you {age} or older? Type yes to confirm, or anything else to leave: ",
+  "declined": "You did not accept. Nothing was created. You can read the documents in docs/legal/ and start again whenever you like.",
+  "under_age": "This game is only for people aged {age} or older. Nothing was created.",
+  "non_interactive": "A new story needs you to accept the Terms of Service and the Privacy Policy and confirm you are {age} or older. Run it in a terminal, or pass --accept-terms (or put accept_terms: true and age_confirmed: true in the brief) if you have read and accept them. Nothing was created.",
+  "brief_partial": "The brief accepts the terms but does not confirm age (age_confirmed: true). Nothing was created.",
+  "offline_unattended": "Notice: offline scripted run without acceptance of the Terms (local development only). Narration here is written by the game's templates, not an AI model. See /legal.",
+  "session_ai_line": "AI notice: narration in this game is written by an AI system. /ai for details, /legal for the documents.",
+  "reaccept_head": "Our documents have changed since you last accepted them. What changed:",
+  "changes": [
+    {"doc": "terms", "version": "2026.11.1", "summary": "First version of the Terms of Service."},
+    {"doc": "privacy", "version": "2026.11.1", "summary": "First version of the Privacy Policy."}
+  ]
+}

@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-kit-rennick",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:04:13+00:00",
+ "content_hash": "b57a1a14e0d7794842107039791a095fb983448a90e51d199e2e22af7ee017c3",
+ "contracts": {
+  "s31-pickpocket": "6bd057ca2a3738a49b53f1a9dfb99c9cee8ab942db6fda6e41f6eedff5da2836"
+ },
+ "findings": [
+  {
+   "id": "cross-batch-rennick",
+   "severity": "warning",
+   "resolved": true,
+   "note": "A patient addressed as 'Rennick' in batch-1 Lowen Tarrish's dialogue; incidental surname, accepted. Spend-it-the-same-day flaw overlaps Laleza Imran; different lives and motives, accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Fix verified: wardrobe.customs 'a Cardyke working dress'; 'the juggler girl' remains only as the sergeant's quoted label. v05 young-woman likeness and hoodless cloak verified."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s31-pickpocket": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Pickpocket on the Corn Bridge, Tessbridge, for four years after six years juggling there until the wardens banned performers; never caught; watch sergeant's drawing posted.",
+   "source_standard_evidence": "Former street entertainer (motif 3), clearly adult (24); consequences documented, no instructional technique; open playful_teasing, not forward toward the player.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

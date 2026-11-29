@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zhazga-of-the-red-banks",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:33:54+00:00",
+ "content_hash": "fbedf1f351dba556429ce044f18f99d615f1409cdbb06e2f7ac07a106c7d42a5",
+ "contracts": {
+  "s22-market-stall-owner": "01549ed9851c88f8ba9c6ae29cfb8d81381033842cb562a49053b472114cd422"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 19 + 20 = 39 holds; the stall (18 years ago, age 21) predates the end of the marriage (age 26) though the biography narrates it after; Founders' Fair is a registered local fair."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-market-stall-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed stallholder at the Brackwater well pitch eighteen years: rope, buckets, nails, hardware (facts[0], skills).",
+   "source_standard_evidence": "Orc woman apparent 41 (src_women); orc practical-goods stall motif.",
+   "motif_indices": [
+    9
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

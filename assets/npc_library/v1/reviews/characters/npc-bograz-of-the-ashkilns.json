@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-bograz-of-the-ashkilns",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:42:35+00:00",
+ "content_hash": "1b5b7209dd3264240b7e8194f5baee77179060d560daf4c842669f8ebe634480",
+ "contracts": {
+  "s45-carnival-game-operator": "6c07807a8dbf69f42744cc5c9d4d7769456f40c21a139af1767ec518cc8888b8"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-riika-of-the-redshank-sandbar-flight (same role, 0.18): only the role is shared."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-carnival-game-operator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs a hammer-and-bell game twelve years at a copper for three swings (facts[0]); the wedge in the catch (facts[1]); Grimbaud's rigging story and the five-silver bet (facts[2-3]).",
+   "source_standard_evidence": "Strength contest operator motif; orc man 30; a crooked kindness, not a cheat for gain.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

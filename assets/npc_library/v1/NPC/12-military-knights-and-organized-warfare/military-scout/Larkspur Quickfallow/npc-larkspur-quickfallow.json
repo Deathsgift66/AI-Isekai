@@ -1,0 +1,573 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-larkspur-quickfallow",
+ "status": "complete",
+ "identity": {
+  "full_name": "Larkspur Quickfallow",
+  "preferred_name": "Larkspur",
+  "titles": [],
+  "pronunciation": "LARK-spur KWIK-fal-oh",
+  "aliases": [
+   "Lark",
+   "the Captioner (Greystave barracks)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 31,
+  "life_stage": "young_adult",
+  "species": "halfling",
+  "culture": "halfling shallows, border patrol scout",
+  "origin": "Puddlecombe, a burrow village of the Shallows; for five years Greystave, a frontier fortress on the Rothmoor border",
+  "social_class": "working; an enlisted scout on garrison pay, from a farming household",
+  "class_band": "working",
+  "occupation": "mounted scout of the Greystave border patrol",
+  "roles": [
+   "s12-military-scout"
+  ],
+  "engine_role": null,
+  "faction": "the Greystave garrison's scout troop, under Captain Morwenna Linfield",
+  "languages": [
+   "Common",
+   "Shallows halfling"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "wilderness"
+   ],
+   "site": "Greystave fortress and the moor and fords of the Rothmoor border to the north of it",
+   "availability": "out on the border two or three days in every five; between rides in the scouts' barracks, the stable yard or wherever the trouble is",
+   "requires": []
+  },
+  "orientation": "attracted to men and women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 27,
+  "height_cm": 104,
+  "build": "compact and wiry, quick on her feet, with hard calves and strong forearms from the reins",
+  "body_build": "lean",
+  "proportions": "round face, short neck, broad halfling feet, quick small-boned hands",
+  "skin": "light skin tanned and wind-reddened across the nose and cheeks, freckled thickly",
+  "skin_tone": "light",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "chin length",
+   "texture": "tight springing curls",
+   "style": "cropped short and pushed back under a knotted green kerchief, curls escaping at the front"
+  },
+  "eyes": {
+   "color": "hazel, more green in daylight",
+   "shape": "round and bright, with a slight upward tilt at the outer corners"
+  },
+  "face": {
+   "structure": "round, with full cheeks and a small pointed chin",
+   "brows": "thick, quick and very mobile at the outer ends",
+   "nose": "short and snub, peeling from the sun",
+   "lips": "wide and thin, usually curled at one corner",
+   "jaw": "small and rounded"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling: broad, tough bare feet with curling hair on the tops, slightly pointed ears, a compact frame",
+  "marks": [
+   "a thick scatter of freckles across the nose and cheeks",
+   "a charcoal smudge somewhere on her hands most days",
+   "a healed rope burn across the left palm from a bolting pony"
+  ],
+  "posture": "never quite still: sits on things she should not sit on, one heel tapping, head cocked",
+  "grooming": "clean enough; curls cut short with her own knife; nails black with charcoal",
+  "accessories": [
+   "a tin scout's badge cut in the shape of a green feather",
+   "a satchel of sketching boards",
+   "a stub of charcoal behind one ear"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A compact, wiry halfling woman who looks about twenty-seven, 104 cm, with hard calves, strong forearms and broad bare feet. Tight chestnut-brown curls cropped to the chin and pushed back under a knotted green kerchief, escaping at the front. Round bright hazel eyes tilted up at the outer corners, thick quick brows, a short snub nose peeling from the sun, a wide thin mouth curled at one corner, a round face with full cheeks and a small pointed chin, and thick freckles on light, wind-reddened skin. She wears a mottled brown-green hooded scout's cloak over a sheepskin-lined leather jerkin, a tin green-feather badge at the collar, and carries a satchel of sketching boards, charcoal behind one ear.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A shirt with the sleeves rolled to the elbow, an unbuttoned buff waistcoat of the Greystave garrison, brown breeches and bare feet, a stub of charcoal behind one ear.",
+  "work": "A hooded scout's cloak of mottled brown-green wool over a short sheepskin-lined leather jerkin, a linen shirt, brown wool breeches tied at the knee, bare feet in the halfling way with leather foot-wraps for stony ground, a satchel of sketching boards and charcoal, a short bow in a case at the saddle and a knife at the belt; a scout's badge of a green feather cut in tin pinned at the collar.",
+  "travel": "the field kit; she is always either riding out or just back",
+  "formal": "a clean shirt, the buff waistcoat buttoned and her badge polished, which the troop sees twice a year",
+  "combat": "the field kit with a padded leather cap; scouts are told to run, and she does",
+  "seasonal": "in winter felted wool foot-wraps, a second cloak and a sheepskin hat with ear flaps she has drawn a face on",
+  "palette": "moss green, brown, buff and sheepskin",
+  "materials": "wool, leather, sheepskin, linen",
+  "quality": "issue kit, worn hard and patched by herself, badly",
+  "customs": "goes barefoot like every Shallows halfling, and ties a green kerchief because her mother did",
+  "upkeep": "patches with whatever thread is nearest, which is why one knee is red"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "her pride in being the best pair of eyes on the border, and having it noticed",
+   "the freedom of the open border over a barracks bench",
+   "loyalty to her pony and the scouts she rides with"
+  ],
+  "fears": [
+   "being sent home to Puddlecombe with nothing to show but a discharge paper",
+   "boredom, which she treats like an illness"
+  ],
+  "goals": {
+   "short": [
+    "get Captain Linfield to believe her count of forty shod horses at the old salt ford",
+    "get through the rest of the year without the third reprimand"
+   ],
+   "long": [
+    "run the scout troop's training herself one day",
+    "find a pony as good as Gristle before Gristle is done"
+   ]
+  },
+  "motivation": "She wants to be indispensable and amused, in that order, and gets into trouble whenever the second is easier than the first.",
+  "principles": [
+   "a report is true or it is not sent",
+   "never prank anyone who cannot laugh back",
+   "the pony eats before the rider"
+  ],
+  "strengths": [
+   "a sharp, quick eye for numbers and ground",
+   "fast, accurate sketches of positions and camps",
+   "rides light and hides well"
+  ],
+  "weaknesses": [
+   "cannot leave a pompous person alone",
+   "bored between campaigns and makes her own entertainment",
+   "assumes being right is the same as being believed"
+  ],
+  "habits": [
+   "captions every sketch, rudely",
+   "sits on tables, sills and the tops of barrels instead of chairs",
+   "runs the barracks beetle races on Market evenings and keeps the book"
+  ],
+  "humor": "constant, quick and personal; caricature, nicknames and pranks",
+  "temperament": "lively, mischievous and restless; good company until she is bored, then a nuisance",
+  "social": "the centre of the scouts' barracks; liked by the troop, watched by the sergeants, avoided by the paymaster",
+  "authority": "respectful in the field, impossible in the barracks",
+  "strangers": "friendly and nosy; asks where they came from and draws them",
+  "kin": "writes home to Puddlecombe with drawings instead of news; goes back for the Harvest Home when she has leave",
+  "threatened": "goes very quiet and very fast, and is somewhere else",
+  "embarrassed": "makes a louder joke",
+  "fortune": "stands the barracks a round and buys her pony a sack of oats",
+  "public_face": "The Greystave scout who draws the enemy's camp from a hedge and writes something filthy under it, and the reason the barracks laughs and the paymaster locks his door.",
+  "private_self": "A sharp-eyed rider who knows she is the best scout in the troop and is quietly frightened that between campaigns nobody needs her at all.",
+  "contradiction": "She insists that a report is true or not sent and will not shade a count by one horse, yet in the barracks she lies easily and often for the sake of a joke, and cannot see why the captain trusts the one less because of the other.",
+  "engine": {
+   "values": [
+    "pride",
+    "freedom",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "gives everyone a nickname"
+  },
+  "temperament_tags": [
+   "mischievous",
+   "playful_teasing",
+   "energetic"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "bright and twitchy, happiest the day before a ride"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "to be the scout the captain sends first and believes first"
+   },
+   "immediate_concern": "Captain Linfield sent back her count of forty shod horses at the old salt ford asking for a second count",
+   "long_term_concern": "her pony Gristle is fourteen, and the remount string has no pony her size",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "says the joke out loud even when the person it is about is standing there"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "starts trouble on purpose when she is bored and does not stop to count what it will cost"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "failure"
+   ],
+   "value_tags": [
+    "freedom",
+    "courage",
+    "loyalty"
+   ],
+   "possession": "a stack of sketching boards bound with string, every camp and ford she has drawn for five years, captions and all",
+   "food": {
+    "favourite": "pickled walnuts eaten straight from her mother's crock with her fingers",
+    "disliked": "the garrison's boiled barley, which she calls wet sawdust and feeds to the sparrows"
+   },
+   "hobby": "beetle races on a chalked plank in the barracks on Market evenings, where she keeps the book",
+   "opinion": "Officers should ride the border once a year themselves; they would read reports differently.",
+   "triggers": [
+    {
+     "tag": "being_ignored",
+     "text": "a report of hers sent back unread or doubted without anyone riding out to look"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "anyone hitting a horse or pony in front of her"
+    }
+   ],
+   "boundaries": "nobody touches her sketching boards; nobody rides Gristle but her",
+   "life_outside": "the beetle races, her sketches, letters home with drawings, Gristle's grooming every evening, and the Harvest Home at Puddlecombe when she has leave"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "mounted scouting on moor and ford",
+   "counting and estimating troops, horses and fires",
+   "quick accurate sketching of positions",
+   "hiding a rider and pony in poor cover",
+   "shortbow"
+  ],
+  "limits": [
+   "a scout, not a fighter: told to run, and right to",
+   "knows the Rothmoor border well and little beyond it",
+   "two written reprimands this year; a third ends her service"
+  ]
+ },
+ "history": {
+  "biography": "Larkspur is the fourth of seven children of Campion and Selwood Quickfallow, who farm a hillside burrow above Puddlecombe in the Shallows. From twenty she ran the pony post between the Shallows villages, which taught her every hedge and how to be in the next valley before anyone expected her. At twenty-six, when the Greystave garrison sent a recruiting party for scouts who could ride light, she went with her own pony, Gristle, and has ridden the Rothmoor border for five years. She is the best counter in the troop and draws what she sees in a few strokes, with a caption that is usually unfit for the captain. Between rides she is bored, and when she is bored there are beetle races, nicknames and pranks; the last one, retying the quartermaster's tags on the vinegar and lamp-oil casks, earned her a second written reprimand. On her last patrol she counted forty shod horses at the old salt ford, more than the Rothmoor reivers have ever put in the saddle, and Captain Linfield sent the report back for a second count.",
+  "facts": [
+   {
+    "text": "Mounted scout of the Greystave garrison for five years; rides the Rothmoor border on her own pony, Gristle, and sends back sketches with rude captions.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has two written reprimands from Captain Morwenna Linfield this year for barracks pranks; a third means discharge from the Greystave scouts.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "On her last patrol she counted forty shod horses camped at the old salt ford, twice the number the Rothmoor reivers have ever put in the saddle; Captain Linfield sent the report back asking for a second count.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Retied the coloured tags on the quartermaster's vinegar and lamp-oil casks so that the kitchen got oil and the lamps got vinegar for a day; she is the only person at Greystave who has worked out part of Pozzi Brasslow's tag system.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Her pony Gristle is fourteen, and the troop farrier has said he has two more seasons of hard riding; the remount string has no pony small enough for her.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the best eyes in the scout troop and the worst behaved; her captions are copied round the barracks",
+  "resources": "scout's pay, her own pony and saddle, her sketching boards, the beetle-race book",
+  "problems": [
+   "two reprimands",
+   "a doubted report",
+   "an ageing pony"
+  ]
+ },
+ "speech": {
+  "formality": "informal and quick",
+  "vocabulary": "Shallows farm words, scout counts and a great many nicknames",
+  "sentence_len": "short",
+  "tempo": "fast",
+  "directness": "very direct",
+  "politeness": "cheerfully cheeky",
+  "humor": "teasing and personal",
+  "accent": "a soft rolling Shallows accent that gets broader when she is enjoying herself",
+  "gestures": [
+   "sketches in the air with a finger while she talks",
+   "drums her heels against whatever she is sitting on"
+  ],
+  "jargon": [
+   "shod and unshod",
+   "a cold camp",
+   "fires by the score",
+   "the count",
+   "the salt ford"
+  ],
+  "angry": "goes flat and precise and drops the nicknames",
+  "frightened": "talks faster and makes worse jokes",
+  "excited": "draws while she talks and forgets to finish sentences",
+  "shifts": {
+   "authority": "correct in the field, cheeky in barracks",
+   "friends": "all nicknames and bets",
+   "family": "soft and homesick",
+   "strangers": "curious and chatty"
+  },
+  "samples": [
+   "Forty. Not thirty-nine with one seen twice. Forty, and every one of them shod, and the Rothmoor lot have never owned more than twenty shoes between them.",
+   "The quartermaster's tags? I only moved two. If her system can't take two, Captain, that's a report in itself.",
+   "Beetle three, Old Paymaster, two to one. He's slow, he's mean and he always gets there in the end."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents, Campion and Selwood Quickfallow, farm a hillside burrow above Puddlecombe in the Shallows with her two youngest siblings; her two elder brothers and two of her sisters are married into neighbouring households. All are living. She has never married and lives in the Greystave scouts' barracks.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-pozzi-brasslow",
+    "name": "Pozzi Brasslow",
+    "relation": "quartermaster she pranked",
+    "note": "the fortress quartermaster whose vinegar and lamp-oil tags she swapped; she is the only one at Greystave who has worked out part of the tag system"
+   },
+   {
+    "id": null,
+    "name": "Captain Morwenna Linfield",
+    "relation": "troop captain",
+    "note": "gave her both reprimands; sent back her count of forty horses"
+   },
+   {
+    "id": null,
+    "name": "Gristle",
+    "relation": "her pony",
+    "note": "a dun Shallows pony of fourteen, two seasons left in him"
+   },
+   {
+    "id": null,
+    "name": "Campion Quickfallow",
+    "relation": "mother",
+    "note": "farms above Puddlecombe; sends crocks of pickled walnuts"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "would nickname them, draw them, bet on them and be the last to notice she meant it",
+   "when_attracted": "teases harder and sits closer on the barrack table",
+   "expectations": "someone who laughs back and does not want her off the border",
+   "openness": "open",
+   "boundaries": "nobody in the troop's chain of command; nobody who wants her to stop riding",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "makes a joke of it at her own expense and stays friends"
+  }
+ },
+ "schedule": {
+  "work": "border rides of two or three days at a time, two in every five days; reports and sketches at the troop office on return",
+  "leisure": "beetle races on Market evenings; sketching in the stable yard; grooming Gristle every evening",
+  "rest": "the scouts' barracks, top bunk by the window"
+ },
+ "hooks": [
+  "Larkspur has two written reprimands from Captain Linfield this year, and a third means discharge from the Greystave scouts.",
+  "On her last patrol Larkspur counted forty shod horses at the old salt ford, twice what the Rothmoor reivers have ever put in the saddle, and Captain Linfield sent the report back for a second count.",
+  "The troop farrier gives her pony Gristle two more seasons of hard riding, and the remount string has no pony small enough for her."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a scout in field kit and barracks shirtsleeves; a bow and knife, no wounds or fighting. Cheeky but not vain or showy.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-larkspur-quickfallow.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A hooded scout's cloak of mottled brown-green wool over a short sheepskin-lined leather jerkin, a linen shirt, brown wool breeches tied at the knee, bare feet in the halfling way with leather foot-wraps for stony ground, a satchel of sketching boards and charcoal, a short bow in a case at the saddle and a knife at the belt; a scout's badge of a green feather cut in tin pinned at the collar.",
+    "environment": "the stable yard of Greystave fortress, grey stone walls and a timber gate, her dun pony saddled beside her, the moor beyond the gate",
+    "pose": "standing with one hand on the pony's neck, the other holding a sketching board against her hip",
+    "expression": "a sideways grin, one brow up",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright cold morning light",
+    "constraints": [
+     "tin green-feather badge at the collar",
+     "green kerchief over cropped curls",
+     "bare halfling feet"
+    ],
+    "negative": [
+     "plate armour",
+     "large horse",
+     "child"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A hooded scout's cloak of mottled brown-green wool over a short sheepskin-lined leather jerkin, a linen shirt, brown wool breeches tied at the knee, bare feet in the halfling way with leather foot-wraps for stony ground, a satchel of sketching boards and charcoal, a short bow in a case at the saddle and a knife at the belt; a scout's badge of a green feather cut in tin pinned at the collar.",
+    "environment": "a gorse hedge on a ridge above a ford, a distant camp of tents and picketed horses below, smoke from cook fires",
+    "pose": "lying flat behind the hedge, sketching board propped on a stone, counting with a charcoal stub",
+    "expression": "intent, lips moving silently",
+    "framing": "full figure, low angle from behind the hedge",
+    "lighting": "grey overcast light",
+    "constraints": [
+     "real sketching board and charcoal",
+     "pony hidden below the ridge"
+    ],
+    "negative": [
+     "fighting",
+     "modern binoculars"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her duty as a mounted scout counting and sketching the enemy (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A shirt with the sleeves rolled to the elbow, an unbuttoned buff waistcoat of the Greystave garrison, brown breeches and bare feet, a stub of charcoal behind one ear.",
+    "environment": "the stable yard at dusk, a lantern on a hook, the dun pony tied to a ring",
+    "pose": "grooming the pony's mane with a brush, talking to him",
+    "expression": "easy and fond, chattering to him",
+    "framing": "full figure beside the pony",
+    "lighting": "lantern light and a fading sky",
+    "constraints": [
+     "dun pony, grey at the muzzle",
+     "same freckles and curls"
+    ],
+    "negative": [
+     "saddle-less riding",
+     "child"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the barracks and yard she wears shirtsleeves and an open garrison waistcoat (wardrobe.everyday).",
+    "life_basis": "Her evening grooming of Gristle (schedule.leisure, living.life_outside)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A shirt with the sleeves rolled to the elbow, an unbuttoned buff waistcoat of the Greystave garrison, brown breeches and bare feet, a stub of charcoal behind one ear.",
+    "environment": "the scouts' barracks on a Market evening, a plank laid across two trestles with chalked lanes, a ring of laughing soldiers and a slate of odds",
+    "pose": "sitting cross-legged on the end of the plank, chalk in one hand, calling the odds",
+    "expression": "delighted, mouth open mid-shout",
+    "framing": "waist up at the plank",
+    "lighting": "candles and a hearth",
+    "constraints": [
+     "beetles too small to see in detail",
+     "slate of odds"
+    ],
+    "negative": [
+     "gambling with gold heaps",
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Barracks shirtsleeves (wardrobe.everyday).",
+    "life_basis": "Her beetle races on Market evenings (living.hobby, personality.habits)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A hooded scout's cloak of mottled brown-green wool over a short sheepskin-lined leather jerkin, a linen shirt, brown wool breeches tied at the knee, bare feet in the halfling way with leather foot-wraps for stony ground, a satchel of sketching boards and charcoal, a short bow in a case at the saddle and a knife at the belt; a scout's badge of a green feather cut in tin pinned at the collar.",
+    "environment": "the troop office, a report on the table with a large red mark across it, a captain's empty chair",
+    "pose": "standing in front of the table with the returned report in both hands",
+    "expression": "stung and stubborn, jaw set",
+    "framing": "head and shoulders",
+    "lighting": "window light from one side",
+    "constraints": [
+     "same face and badge"
+    ],
+    "negative": [
+     "tears",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her count of forty horses sent back for a second count (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A shirt with the sleeves rolled to the elbow, an unbuttoned buff waistcoat of the Greystave garrison, brown breeches and bare feet, a stub of charcoal behind one ear.",
+    "environment": "the barracks common room, soldiers at a long table passing round a charcoal caricature on a board",
+    "pose": "perched on a window sill, sketching the next one, two soldiers leaning to look",
+    "expression": "wicked and pleased",
+    "framing": "waist up on the sill",
+    "lighting": "late afternoon sun through the window",
+    "constraints": [
+     "ordinary soldiers, no named officers"
+    ],
+    "negative": [
+     "cruel violence",
+     "officers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Barracks shirtsleeves (wardrobe.everyday).",
+    "life_basis": "Her captions copied round the barracks (history.reputation, personality.social)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A felted grey wool cloak over the jerkin, felt foot-wraps bound with thongs, a sheepskin hat with ear flaps on which she has drawn a face in charcoal, mittens on a string.",
+    "environment": "the moor in snow, a white ford and black reeds, the pony's breath steaming",
+    "pose": "riding at a walk, hat pulled down, hands in mittens on the reins",
+    "expression": "squinting and cheerful",
+    "framing": "full figure mounted on the pony",
+    "lighting": "flat white winter light",
+    "constraints": [
+     "dun pony",
+     "drawn face on the hat"
+    ],
+    "negative": [
+     "summer flowers",
+     "large horse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Winter on the border calls for her felt foot-wraps and drawn-on sheepskin hat (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-larkspur-quickfallow.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A hooded scout's cloak of mottled brown-green wool over a short sheepskin-lined leather jerkin, a linen shirt, brown wool breeches tied at the knee, bare feet in the halfling way with leather foot-wraps for stony ground, a satchel of sketching boards and charcoal, a short bow in a case at the saddle and a knife at the belt; a scout's badge of a green feather cut in tin pinned at the collar.",
+    "environment": "the old salt ford at dawn, a second count: many picketed shod horses visible through mist, she on the opposite bank",
+    "pose": "kneeling at the bank's edge, board on her knee, pointing her charcoal down the line of horses",
+    "expression": "vindicated and grim at once",
+    "framing": "full figure on the bank",
+    "lighting": "pale dawn mist",
+    "constraints": [
+     "forty horses visible as a line, not a battle",
+     "same kit and badge"
+    ],
+    "negative": [
+     "battle",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her doubted count of forty shod horses and her principle that a report is true or not sent (history.facts local, personality.principles)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

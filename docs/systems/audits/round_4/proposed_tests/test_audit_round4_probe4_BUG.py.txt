@@ -1,0 +1,19 @@
+"""Candidate bug (audit round 4 / 01): re-learning a claim in the same minute makes the derived index unrebuildable."""
+from runtime.tests import test_p39_watch as T
+
+
+def test_same_minute_relearn_does_not_wedge_the_index():
+    g = T.game()
+    holder = T.npcs(g, 1)[0]
+    cid = T.crime(g)
+
+    def build(st, t, n):
+        evs = []
+        for _ in range(2):                                   # the same claim reaches the same person twice in one minute
+            st, e = g._raw(st, "learn", {"entity": holder, "claim_id": cid, "route": "told"}, t, t, n, parts=[(holder, "actor")])
+            evs.append(e)
+        return st, evs
+    T.commit(g, build)
+    r = g.play("wait an hour")                               # forces the index to catch up
+    assert r.kind != "error", r.text
+    assert g.store.verify()["ok"]

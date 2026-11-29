@@ -1,0 +1,161 @@
+"""Proposed tests from audit round 4 / 01 (test credibility). Each one targets a mutant that survived the 623-test suite."""
+import copy
+import json
+
+import pytest
+
+from runtime import index, knowledge as KN, llm, memory as MEM, narration as N, perception, project, recall as RCL, seed as S, turn
+from runtime.tests.test_audit_core import BRIEF, NOW, claim, npcs, raw
+
+
+
+@pytest.fixture
+def g():
+    game = turn.Game.create(":memory:", BRIEF, "audit4", llm.ScriptedProvider(N.scripted_narrator), now_fn=NOW)
+    game._triples = []
+    return game
+
+
+def pc_loc(st, pc):
+    return st["entities"][pc]["loc"]
+
+
+# --- M08: a private event is perceived only by its named participants, even at the same place
+def test_private_event_is_not_perceived_by_bystanders(g):
+    st = g.state
+    here = pc_loc(st, g.pc)
+    a = npcs(st, 1)[0]
+    st["entities"][a]["loc"] = here
+    ev = {"participants": [{"id": a, "role": "actor"}], "visibility": "private", "location_id": here}
+    seen = perception.perceivers(st, ev, ("npc", "pc"))
+    assert g.pc not in seen and set(seen) == {a}
+    ev["visibility"] = "secret"
+    assert g.pc not in perception.perceivers(st, ev, ("npc", "pc"))
+    ev["visibility"] = "local"
+    assert seen.keys() <= perception.perceivers(st, ev, ("npc", "pc")).keys() and g.pc in perception.perceivers(st, ev, ("npc", "pc"))
+
+
+# --- M16: the projector itself refuses a dead speaker
+def test_dead_speaker_cannot_speak_at_projector_level(g):
+    st = g.state
+    a = npcs(st, 1)[0]
+    st, _ = raw(g, st, "status_change", {"entity": a, "from": "alive", "to": "dead"},
+                changes=[(a, "status", "set", st["entities"][a].get("status"), "dead")])
+    with pytest.raises(project.ProjectError, match="dead_act"):
+        raw(g, st, "utterance", {"speaker": a, "listener": g.pc, "text": "hello", "act": "greet"}, parts=[(a, "actor"), (g.pc, "target")])
+
+
+# --- M23: the relationship clamp is a projector invariant
+def test_relationship_clamp_in_projector(g):
+    st = g.state
+    a = npcs(st, 1)[0]
+    clamp = project.MECH["relationship"]["clamp"]
+    for _ in range(3):
+        st, _ = raw(g, st, "relate", {"a": a, "b": g.pc, "axis": "trust", "delta": clamp, "reason_code": "test"}, parts=[(a, "actor")])
+    assert st["relationships"][f"{a}|{g.pc}"]["trust"] == clamp
+    for _ in range(4):
+        st, _ = raw(g, st, "relate", {"a": a, "b": g.pc, "axis": "trust", "delta": -clamp, "reason_code": "test"}, parts=[(a, "actor")])
+    assert st["relationships"][f"{a}|{g.pc}"]["trust"] == -clamp
+
+
+# --- M14: at most one open belief per (holder, claim) after a re-learn
+def test_relearning_closes_the_old_belief(g):
+    st = claim(g, g.state, "CLM-880002")
+    a = npcs(st, 1)[0]
+    for _ in range(3):
+        st, _ = raw(g, st, "learn", {"entity": a, "claim_id": "CLM-880002", "route": "saw"}, parts=[(a, "actor")])
+    open_ = [b for b in st["beliefs"] if b["holder_id"] == a and b["claim_id"] == "CLM-880002" and b["valid_to"] is None]
+    assert len(open_) == 1
+
+
+# --- M18 / M19: payload and changes must agree (before, delta)
+def test_move_payload_must_agree_with_change_before(g):
+    st = g.state
+    pc = g.pc
+    here = pc_loc(st, pc)
+    dest = next(k for k, e in st["entities"].items() if e.get("type") == "loc" and k != here)
+    other = next(k for k, e in st["entities"].items() if e.get("type") == "loc" and k not in (here, dest))
+    with pytest.raises(project.ProjectError, match="payload_change_mismatch"):
+        raw(g, st, "move", {"entity": pc, "from": other, "to": dest}, parts=[(pc, "actor")], changes=[(pc, "loc", "set", here, dest)])
+
+
+def test_transfer_delta_must_match_qty(g):
+    st = g.state
+    a = npcs(st, 1)[0]
+    have = st["entities"][g.pc].get("inventory", {}).get("copper", 0)
+    assert have >= 2
+    ch = [(g.pc, "inventory.copper", "inc", have, have - 2), (a, "inventory.copper", "inc", st["entities"][a].get("inventory", {}).get("copper"),
+                                                              (st["entities"][a].get("inventory", {}).get("copper") or 0) + 2)]
+    with pytest.raises(project.ProjectError, match="payload_change_mismatch"):
+        raw(g, st, "transfer", {"from": g.pc, "to": a, "itype": "copper", "qty": 1}, parts=[(g.pc, "actor"), (a, "target")], changes=ch)
+
+
+# --- M24: healing cannot exceed hp_max
+def test_heal_cannot_exceed_hp_max(g):
+    st = g.state
+    a = g.pc
+    e = st["entities"][a]
+    hp, mx = e.get("hp"), e.get("hp_max")
+    assert hp is not None and mx is not None
+    with pytest.raises(project.ProjectError):
+        raw(g, st, "heal", {"entity": a, "amount": mx - hp + 1}, parts=[(a, "target")], changes=[(a, "hp", "inc", hp, mx + 1)])
+
+
+# --- M29: tampering with the LAST turn is detected by Store.verify
+def test_verify_detects_tampering_with_the_final_turn(g):
+    g.play("look around", "r1")
+    g.play("wait an hour", "r2")
+    assert g.store.verify()["ok"]
+    last = g.store.last_turn()
+    seq, body = g.store.db.execute("SELECT seq, body FROM event WHERE turn=? ORDER BY seq LIMIT 1", (last,)).fetchone()
+    d = json.loads(body)
+    d["summary"] = d.get("summary", "") + " tampered"
+    g.store.db.execute("UPDATE event SET body=? WHERE seq=?", (project.canonical_json(d), seq))
+    assert not g.store.verify()["ok"]
+
+
+def test_verify_detects_tampering_with_the_final_scene_text(g):
+    g.play("look around", "r1")
+    last = g.store.last_turn()
+    g.store.db.execute("UPDATE scene SET text = text || ' tampered' WHERE turn=?", (last,))
+    assert not g.store.verify()["ok"]
+
+
+# --- M31: the incremental index and a fresh rebuild agree on beliefs after a belief was superseded
+def test_index_matches_rebuild_after_belief_supersession(g):
+    st = claim(g, g.state, "CLM-880003")
+    a = npcs(st, 1)[0]
+    start = len(g._triples)
+    for _ in range(3):                                      # a later, distinct minute each time
+        t = st["clock"] + 5
+        st, e = g._raw(st, "learn", {"entity": a, "claim_id": "CLM-880003", "route": "saw"}, t, t, 99, parts=[(a, "actor")])
+    tail = [x[2] for x in g._triples]
+    cur = project.replay(g.store.events())
+    inc = index.open_db()
+    index.rebuild(inc, cur, g.store.events())
+    for ev in tail:
+        nxt = project.apply(cur, ev)
+        index.update(inc, cur, nxt, ev)
+        cur = nxt
+    full = index.open_db()
+    index.rebuild(full, cur, g.store.events() + tail)
+    assert index.checksums(full)["belief"] == index.checksums(inc)["belief"]
+
+
+# --- M03 / M12: weak memories are dropped from the PC's recall; role weights order strength
+def test_role_weight_orders_strength():
+    s = {m: MEM.strength(m, 2, 3 * 1440, False) for m in ("actor", "witness", "present")}
+    assert s["actor"] > s["witness"] > s["present"]
+
+
+def test_packet_drops_faded_chatter_for_the_pc(g):
+    g.play("go to the market")
+    g.play("talk to the stallholder")
+    g.play('"What news?"')
+    for _ in range(6):
+        g.play("wait 3 days")
+    w = g.world()
+    sid = next(k for k, e in w.state["entities"].items() if e.get("role") == "stallholder")
+    pk = RCL.packet(g.memory, w, g.pc, RCL.cues(w, "", [sid]), 8)
+    assert all(e.strength >= MEM.MR["recall_threshold"] for e in pk)
+    assert not [e for e in pk if e.kind == "utterance"]       # 18 days of silence: small talk has faded from the PC's recall

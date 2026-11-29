@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-brekild-hraldsdottir-of-clan-durnhalt",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:15:39+00:00",
+ "content_hash": "1fdda4bf1a592c87eea9045b4e66ec2ae352986bf58983579e9dab82ace4aec9",
+ "contracts": {
+  "s46-dungeon-loot-appraiser": "edfcc89ed97ea9f822d0e56384f2e09f1dfc7ea4bdd509418693710d16f4feca"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ludgate renamed Pembrick in facts[2], hooks and relationships (namecheck CLEAR). Fix round 1 defects (batch4/review/fix1_*.json) verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-dungeon-loot-appraiser": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed appraiser of the Hollowmouth guild exchange (facts).",
+   "source_standard_evidence": "Actual appraisal tools, ledgers, guild rules and an unlisted find; dwarf woman (src_women); motif 2.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

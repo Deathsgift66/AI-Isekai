@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-velisse-ambrecot",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:58:03+00:00",
+ "content_hash": "0c52ac0a7572d9d5fdbcd33a7827cca379ef6fe3c12a913e9f72fb6ce5af2fe7",
+ "contracts": {
+  "s14-priestess": "1124bbc5855237bf106e5b1ee19bab19d3b5a539161ba124f995e70be44827af"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "absent-father",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Father who left when she was ten also appears in Teshan; accepted as ordinary circumstance, not a hook."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_graceful_or_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s14-priestess": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Kindred sister of the Tannery Steps chapel for nine years; namings, blessings and burials in Common and the hall speech; two hundred and twelve children named.",
+   "source_standard_evidence": "Motif 7 'beastkin community priestess'; attractive (attractiveness attractive) and graceful posture; apparent 31 within 22-40; open attractive adult, credible reserved_slow candidate.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

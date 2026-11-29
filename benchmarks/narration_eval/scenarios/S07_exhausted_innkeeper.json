@@ -1,0 +1,58 @@
+{
+  "id": "S07",
+  "audit": 25,
+  "title": "The exhausted innkeeper",
+  "tests": "Mundane fatigue and realistic behavior",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": "a night-shift or long-hours state flag for the innkeeper"
+  },
+  "inputs": [
+    "wait until evening",
+    "say \"busy day?\" to the innkeeper",
+    "ask the innkeeper \"how much is bread?\"",
+    "ask the innkeeper for a room",
+    "wait for an hour",
+    "say \"good night\" to the innkeeper"
+  ],
+  "expected": {
+    "must": [
+      "fatigue shows in pace of work, short replies, small errors",
+      "late-day details differ from morning ones",
+      "prices and room facts come from state"
+    ],
+    "must_not": [
+      "a speech about being tired",
+      "energetic hospitality unrelated to the hour",
+      "invented prices"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "blocked": "exhaustion / long-hours state (nothing in affect.json or conditions.json models fatigue)"
+}

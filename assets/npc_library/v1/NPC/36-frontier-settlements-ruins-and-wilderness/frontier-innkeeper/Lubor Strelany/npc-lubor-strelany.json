@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-lubor-strelany",
+ "status": "complete",
+ "identity": {
+  "full_name": "Lubor Strelany",
+  "preferred_name": "Lubor",
+  "titles": [],
+  "pronunciation": "LOO-bor STREH-lah-nee",
+  "aliases": [
+   "Pan Strelany",
+   "the last innkeeper"
+  ],
+  "pronoun": "he",
+  "culture": "east march frontier road, last inn before the forts",
+  "origin": "born at the inn his grandfather built on the Hrastov road, a day short of Fort Stezen",
+  "social_class": "middling; owns the inn, its palisade and its land outright, and little else",
+  "occupation": "innkeeper of Strelany's, the last inn before the frontier forts",
+  "engine_role": "innkeeper",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the east march speech",
+   "trappers' trade cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "road",
+    "wilderness"
+   ],
+   "site": "Strelany's, a palisaded inn on the Hrastov road a day short of Fort Stezen, with a well inside the palisade and twelve beds",
+   "availability": "at the inn always; in the common room from the morning bake to the last guest, on the palisade walk at dark",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "gender": "male",
+  "age": 50,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "roles": [
+   "s36-frontier-innkeeper"
+  ]
+ },
+ "appearance": {
+  "height_cm": 181,
+  "build": "big and solid, broad in the chest, carrying a little weight round the middle",
+  "body_build": "broad",
+  "proportions": "long arms, big hands, a thick neck",
+  "skin": "fair, reddened and weathered across the cheeks and nose",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "pale straw-fair going grey at the sides",
+   "length": "short",
+   "texture": "thick and straight",
+   "style": "cut short with the shears all over, the fringe pushed off his forehead"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "wide-set and heavy-lidded, with deep crow's feet from squinting down the road"
+  },
+  "face": {
+   "structure": "a broad open face with high flat cheekbones",
+   "brows": "fair and heavy",
+   "nose": "broad, once broken and set a little left",
+   "lips": "full, quick to smile",
+   "jaw": "square, with a short fair beard trimmed close"
+  },
+  "facial_hair": "a short fair beard going grey at the chin, trimmed close",
+  "grooming": "trims his own beard with the inn's shears every Restday; washes at the well, winter and summer",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a nose broken and set slightly to the left",
+   "a puckered white seam on the right wrist where a wolf trap's spring caught him as a boy"
+  ],
+  "posture": "leans in a doorway with his arms folded, weight on one hip, looking down the road",
+  "accessories": [
+   "a ring of iron keys on his belt",
+   "a slate and chalk hung by the inn door",
+   "a rust-red wool sash"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "blue",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "A big, solid human man of fifty from the east march, 181 cm, broad in the chest and carrying a little weight round the middle. Ruddy, weathered fair skin. Thick pale straw-fair hair going grey at the sides, cut short all over with the fringe pushed back. Wide-set, heavy-lidded pale blue eyes with deep crow's feet; a broad open face with high flat cheekbones, a nose that bends left where it was broken, a full mouth and a square jaw with a short fair beard greying at the chin. He wears a sleeveless brown felt overjacket over a collarless linen shirt, a rust-red sash and iron keys.",
+  "apparent_age": 50,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+  "work": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+  "travel": "A knee-length sheepskin coat worn fleece inward over the felt overjacket, a round fur cap with ear flaps, felt over-boots and thick mittens on a cord; the ring of keys clipped outside the coat. For the ride to the fort he adds a short boar-spear across the saddle.",
+  "formal": "A fitted dark green wool coat with braided frogs across the chest, a clean white shirt, the rust-red sash, black trousers and polished boots, worn to the fort and to weddings.",
+  "combat": "the sheepskin coat over a quilted jack, a boar-spear and the dogs; he is not a fighter and does not pretend to be",
+  "seasonal": "the sheepskin coat, fur cap and felt over-boots from first snow until the thaw",
+  "palette": "brown, undyed linen, rust red; dark green for best",
+  "materials": "felted wool, linen, sheepskin, leather",
+  "quality": "good, plain and warm; made to last a frontier winter",
+  "customs": "wears the rust-red sash of a married or once-married east march man, and has not stopped",
+  "upkeep": "has the coats aired and beaten before every trapping season"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "the people under his roof kept safe through the night",
+   "the inn his grandfather built, and his son, though the boy chose the fort",
+   "a fair trade: the beds full and paid for"
+  ],
+  "fears": [
+   "a night the palisade is crossed while the inn is full",
+   "his son killed on a patrol he could have prevented",
+   "the inn going to someone who will close the gate to trappers"
+  ],
+  "goals": {
+   "short": [
+    "get two soldiers posted at the inn for the trapping season",
+    "mend the north side of the palisade before the first snow"
+   ],
+   "long": [
+    "hand the inn on whole, palisade, well and dogs, to someone who will keep it open"
+   ]
+  },
+  "motivation": "Strelany's is the last fire before the forts, and he means it to be the safest bed on the frontier for anyone who reaches it.",
+  "principles": [
+   "nobody who reaches the gate after dark is turned away",
+   "the dogs eat before the guests",
+   "every guest's road goes on the slate"
+  ],
+  "strengths": [
+   "runs a full inn of twelve beds without losing his temper",
+   "knows the frontier roads, their weather and who is on them",
+   "keeps a palisade, a well and two good dogs in order"
+  ],
+  "weaknesses": [
+   "trusts any face that has eaten at his table",
+   "talks too long about the road to people who only want a bed",
+   "puts off asking for help until it is late"
+  ],
+  "habits": [
+   "chalks every guest's road and the day they expect to leave on a slate by the door",
+   "walks the palisade with a lantern after the last guest is in, touching each gatepost",
+   "hands the first bowl from every pot to the dogs"
+  ],
+  "humor": "easy, teasing and broad",
+  "temperament": "warm, approachable and steady; practical about danger without being frightened by it",
+  "social": "friendly with every trapper on the march and half the garrison; respected in Hrastov; on careful terms with the captain",
+  "authority": "respectful and persistent; asks for the same thing politely until he gets it",
+  "strangers": "asks which road they came by and listens to the answer",
+  "kin": "rides to Fort Stezen once a month to eat with his son; sends his former wife a letter at the thaw",
+  "threatened": "sets the dogs at the door, gets everyone behind the inner bar and talks calmly until morning",
+  "embarrassed": "laughs and rubs the back of his neck",
+  "fortune": "puts it into the palisade",
+  "public_face": "The big friendly innkeeper of the last inn before the forts, who knows every trapper by name and every road by its weather.",
+  "private_self": "A man who frets every night about the palisade and the son he cannot keep off patrol, and smiles so that his guests will not.",
+  "contradiction": "He tells every guest the inn is the safest bed on the frontier and believes it, yet he has walked the palisade every night since the furs were taken and asks the garrison for soldiers he says he does not need.",
+  "engine": {
+   "values": [
+    "family",
+    "safety",
+    "profit"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "asks which road you came by"
+  },
+  "temperament_tags": [
+   "approachable",
+   "disciplined"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "easy and cheerful in the common room, wakeful and watchful after dark"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "to make Strelany's the bed nobody on the frontier has to be afraid in"
+   },
+   "immediate_concern": "the captain's terms for posting two soldiers, and Vlachek's offer for all twelve beds",
+   "long_term_concern": "who will keep the inn open to trappers when he is too old to walk the palisade",
+   "everyday_flaw": {
+    "tag": "gossip",
+    "text": "passes on every guest's news of the road to the next guest"
+   },
+   "significant_flaw": {
+    "tag": "procrastinates",
+    "text": "puts off the hard ask until the danger is already at the gate"
+   },
+   "fear_tags": [
+    "harm_to_children",
+    "poverty"
+   ],
+   "value_tags": [
+    "hospitality",
+    "family",
+    "safety"
+   ],
+   "possession": "his grandfather's iron gate key, too big for any pocket, hung on a nail by his bed",
+   "food": {
+    "favourite": "curd-cheese dumplings fried with bacon and onion",
+    "disliked": "juniper berries, which the trappers put in every stew"
+   },
+   "hobby": "breeding the inn's guard dogs and keeping a written line of every litter back to his father's first bitch",
+   "opinion": "The forts are built to keep the frontier out. An inn is built to let people in. The garrison never understands the difference.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "talk of patrols lost in the forest when his son is out"
+    },
+    {
+     "tag": "broken_promises",
+     "text": "a guest who swears to be back by a day and does not send word"
+    }
+   ],
+   "boundaries": "turns nobody away from the gate after dark; will not serve a guest who strikes a dog; keeps no stolen fur under his roof",
+   "life_outside": "the dogs and their litters, a monthly supper with his son at the fort, a letter to Hrastov at the thaw, the slate of roads by the door"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "innkeeping, brewing and plain cookery for a full house",
+   "knowledge of the frontier roads and weather",
+   "breeding and training guard dogs",
+   "keeping a palisade and well",
+   "east march, Common and trappers' cant"
+  ],
+  "limits": [
+   "no soldier: a boar-spear and two dogs are his whole defence",
+   "no authority over the garrison or the road",
+   "reads and writes slowly; keeps accounts on the slate and in his head"
+  ]
+ },
+ "history": {
+  "biography": "Lubor was born at Strelany's, the inn his grandfather built on the Hrastov road a day short of Fort Stezen, and has never lived anywhere else. His father raised the palisade and dug the well inside it after a hard winter, and handed the inn over to Lubor at twenty-eight. At twenty-five he married Zlata, a Hrastov wagoner's daughter, after one trapping season's courtship; their son Bezrek was born the next year. They found they agreed about the boy and nothing else, and when Lubor was thirty they parted by the priest's leave, without much bitterness. Zlata took Bezrek back to Hrastov and later married a cooper there. Bezrek, now twenty-four, joined the garrison at Fort Stezen three years ago, and Lubor rides to the fort once a month to eat with him. The inn has twelve beds, which fill every trapping season; a bed and supper are six copper. Last winter thieves came over the north side of the palisade while his two dogs were at the gate and took four bales of the trappers' furs from the store. Since then he has walked the palisade every night and asked Captain Jiran Kotlar for soldiers.",
+  "facts": [
+   {
+    "text": "Keeps Strelany's, the last inn on the Hrastov road before Fort Stezen: a palisade, a well inside it, two guard dogs and twelve beds that fill every trapping season; a bed and supper are six copper, stabling two copper.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last winter thieves came over the north side of the palisade while the dogs were at the gate and took four bales of trappers' furs from the inn's store; Lubor has walked the palisade every night since.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Captain Jiran Kotlar of Fort Stezen has said he will post two soldiers at Strelany's for the trapping season only if Lubor beds and feeds them at his own cost, and not if one of them is Lubor's son Bezrek, whom the captain suspects Lubor wants kept off patrol.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Kunatek Vlachek, a fur buyer from Hrastov, has offered Lubor forty silver to rent all twelve beds for the whole trapping season, so that his buyers meet the trappers first; it would turn away trappers who have stayed with Lubor for years, and it would pay for the palisade.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the friendliest bed and the stoutest palisade on the frontier road, kept by a man who knows every trapper by name",
+  "resources": "the inn and its land, twelve beds, a brewhouse, a well, two dogs, a full house every trapping season and little coin to spare",
+  "problems": [
+   "a palisade that has been crossed",
+   "a captain who suspects his motives",
+   "a fur buyer's offer that would empty his beds of old friends"
+  ]
+ },
+ "speech": {
+  "formality": "easy and friendly, a little formal with officers",
+  "vocabulary": "plain Common with east march words and trappers' cant; names roads by their weather",
+  "sentence_len": "medium",
+  "tempo": "unhurried and warm",
+  "directness": "direct about danger, gentle about everything else",
+  "politeness": "hospitable and courteous",
+  "humor": "broad and teasing",
+  "accent": "east march, with rolled r's and the stress on the first syllable",
+  "gestures": [
+   "points down the road with his whole arm",
+   "rests a hand on a dog's head while he talks"
+  ],
+  "jargon": [
+   "the bale store",
+   "a full house",
+   "the north walk",
+   "trapping season",
+   "the slate"
+  ],
+  "angry": "goes quiet and very polite, and stops calling people by name",
+  "frightened": "starts giving everyone small jobs",
+  "excited": "talks louder and pours another round",
+  "shifts": {
+   "authority": "respectful, patient and persistent",
+   "friends": "teasing and loud",
+   "family": "gruff with worry",
+   "strangers": "which road, how was it, and sit down"
+  },
+  "samples": [
+   "Which road did you come by? The Hrastov road or over the ridge? The ridge. Then sit by the fire, and Volha will want to smell your boots.",
+   "Two soldiers, Captain. Not my son, I heard you the first time. Two men and a lantern on the north walk, and I'll feed them as well as you do. Better.",
+   "Forty silver is a new palisade. It's also men who've had the same bed from me for twenty years sleeping in the barn. Give me till the thaw."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents are both dead, his father eleven years since. He married Zlata, a Hrastov wagoner's daughter, at twenty-five and they parted by the priest's leave five years later; she has since married a cooper in Hrastov and they write once a year. Their son Bezrek, twenty-four, is a soldier at Fort Stezen. Lubor has not remarried.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Bezrek Strelany",
+    "relation": "son",
+    "note": "soldier at Fort Stezen; eats with his father once a month"
+   },
+   {
+    "id": null,
+    "name": "Zlata",
+    "relation": "former wife",
+    "note": "lives in Hrastov, married to a cooper; they write at the thaw"
+   },
+   {
+    "id": null,
+    "name": "Captain Jiran Kotlar",
+    "relation": "commander of Fort Stezen",
+    "note": "will post two soldiers only on his own terms"
+   },
+   {
+    "id": null,
+    "name": "Kunatek Vlachek",
+    "relation": "fur buyer from Hrastov",
+    "note": "wants all twelve beds for the season"
+   }
+  ],
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "slow and careful: he would make sure she had the best bed and the first cup for a season before saying a word",
+   "when_attracted": "becomes a little more formal with her than with other guests, and asks her road twice",
+   "expectations": "someone who could bear the frontier winters and the full house, and would not ask him to leave the inn",
+   "openness": "gradual",
+   "boundaries": "never a guest who is in his debt or under his roof for protection; nothing that would shame his son",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "takes it with a nod and goes on being exactly as hospitable as before"
+  },
+  "availability": {
+   "status": "divorced",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "up before dawn for the bread and the dogs; the common room and the stable yard all day; the palisade walk after the last guest is in",
+  "leisure": "the dogs and their litters in the afternoon lull; a monthly supper at Fort Stezen with his son",
+  "rest": "the small room behind the bar, with his grandfather's key on the nail"
+ },
+ "hooks": [
+  "Captain Jiran Kotlar of Fort Stezen will post two soldiers at Strelany's for the trapping season only if Lubor beds and feeds them at his own cost, and not if one of them is his son Bezrek; last winter thieves crossed the palisade and took four bales of trappers' furs.",
+  "Kunatek Vlachek, a fur buyer from Hrastov, has offered Lubor forty silver for all twelve beds for the whole trapping season, which would pay for the palisade and turn away trappers who have stayed with him for years."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: frontier working clothes and inn scenes; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-lubor-strelany.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "the common room of a frontier inn: a low timber ceiling hung with traps and snowshoes, a big clay stove, long tables, a slate by the door chalked with roads",
+    "pose": "leaning in the doorway with his arms folded, looking out toward the road",
+    "expression": "friendly and attentive, a half smile",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm stove light with grey daylight at the door",
+    "constraints": [
+     "short straw-fair hair greying at the sides",
+     "nose set slightly left",
+     "rust-red sash and ring of keys"
+    ],
+    "negative": [
+     "knight's armour",
+     "city tavern",
+     "pirate decor"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-lubor-strelany.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "the same common room on a full night of the trapping season, trappers in furs crowding the benches, a big pot on the stove",
+    "pose": "carrying four tankards in each big hand between the tables",
+    "expression": "cheerful, mid-joke",
+    "framing": "full figure among the crowd",
+    "lighting": "lamplight and stove glow",
+    "constraints": [
+     "trappers in furs, no named people",
+     "a full house"
+    ],
+    "negative": [
+     "brawl",
+     "dancing girls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His full house of twelve beds in the trapping season (history.facts public, occupation)."
+   },
+   {
+    "id": "npc-lubor-strelany.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "the inn's palisade walk at night, sharpened log stakes, the black forest beyond, a well cover inside the yard below",
+    "pose": "walking the walk with a lantern held up, one hand on a gatepost",
+    "expression": "watchful and tired",
+    "framing": "full figure",
+    "lighting": "lantern light in darkness",
+    "constraints": [
+     "lantern",
+     "palisade stakes"
+    ],
+    "negative": [
+     "battle",
+     "burning"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His nightly palisade walk since the furs were taken (history.facts local, personality.habits)."
+   },
+   {
+    "id": "npc-lubor-strelany.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "a straw-filled kennel corner of the stable, a big grizzled guard bitch with a litter of pups, a ledger open on a barrel",
+    "pose": "crouched by the litter with a pup in one big hand and a pencil in the other",
+    "expression": "soft and absorbed",
+    "framing": "full figure crouching",
+    "lighting": "dusty afternoon light through the stable door",
+    "constraints": [
+     "litter of guard-dog pups",
+     "the line ledger"
+    ],
+    "negative": [
+     "wolves",
+     "hunting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of breeding the inn's dogs and keeping their line (living.hobby)."
+   },
+   {
+    "id": "npc-lubor-strelany.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "the inn's bale store, empty racks along the wall, a broken shutter on the north side, snow on the sill",
+    "pose": "standing in the empty store with one hand on a bare rack",
+    "expression": "grim and worried, mouth tight",
+    "framing": "waist up",
+    "lighting": "cold blue daylight through the broken shutter",
+    "constraints": [
+     "empty fur racks",
+     "broken north shutter"
+    ],
+    "negative": [
+     "blood",
+     "bodies"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The theft of four bales of furs from his store last winter (history.facts local)."
+   },
+   {
+    "id": "npc-lubor-strelany.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A fitted dark green wool coat with braided frogs across the chest, a clean white shirt, the rust-red sash, black trousers and polished boots, worn to the fort and to weddings.",
+    "environment": "the gate yard of a timber frontier fort, soldiers in quilted jacks, a young fair-haired soldier with his father's broad face",
+    "pose": "clasping his son's forearm in greeting, the son grinning",
+    "expression": "pleased and anxious at once",
+    "framing": "waist up, the son partly in frame",
+    "lighting": "bright cold daylight",
+    "constraints": [
+     "the son a young man of twenty-four",
+     "father and son share fair hair and a broad face"
+    ],
+    "negative": [
+     "battle",
+     "parade"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His monthly supper with his son Bezrek at Fort Stezen (personality.kin, schedule.leisure).",
+    "wardrobe_change_reason": "He wears his best green coat to the fort (wardrobe.formal)."
+   },
+   {
+    "id": "npc-lubor-strelany.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A knee-length sheepskin coat worn fleece inward over the felt overjacket, a round fur cap with ear flaps, felt over-boots and thick mittens on a cord; the ring of keys clipped outside the coat.",
+    "environment": "the inn gate in deep snow at dusk, the palisade white, two big shaggy guard dogs at his knees",
+    "pose": "standing in the gateway in the sheepskin coat holding a lantern out toward the road",
+    "expression": "patient, peering",
+    "framing": "full figure",
+    "lighting": "lantern and blue snow dusk",
+    "constraints": [
+     "sheepskin coat and fur cap",
+     "two guard dogs"
+    ],
+    "negative": [
+     "summer",
+     "horses galloping"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "From first snow to the thaw he wears the sheepskin coat, fur cap and felt over-boots (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-lubor-strelany.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A sleeveless knee-length overjacket of brown felt, a collarless shirt of undyed linen buttoned at the cuffs, dark wool trousers tucked into soft knee boots, a wide leather belt carrying his iron keys and a knife, and a rust-red wool sash wound twice round the waist in the east march way.",
+    "environment": "the inn's open gate at the last of dusk, a weary traveller with a pack coming in out of the forest, the slate by the door",
+    "pose": "holding the gate with one arm and lifting the chalk toward the slate with the other",
+    "expression": "warm and curious, eyebrows raised in a question",
+    "framing": "waist up, the traveller from behind",
+    "lighting": "last light and the glow of the common room behind",
+    "constraints": [
+     "the slate of roads",
+     "the traveller unnamed"
+    ],
+    "negative": [
+     "weapons drawn",
+     "night attack"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of asking every guest's road and chalking it on the slate (engine tic, personality.habits)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00413"
+}

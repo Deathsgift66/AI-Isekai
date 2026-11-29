@@ -1,0 +1,166 @@
+SUBSET = ["runtime/tests/test_p01_narration.py", "runtime/tests/test_p02_speech.py", "runtime/tests/test_p05_variety.py",
+          "runtime/tests/test_p06_emotion.py", "runtime/tests/test_p07_memory.py", "runtime/tests/test_p08_recall.py",
+          "runtime/tests/test_p09_continuity.py", "runtime/tests/test_p10_context.py", "runtime/tests/test_p12_knowledge.py",
+          "runtime/tests/test_p13_personality.py", "runtime/tests/test_p14_psychology.py", "runtime/tests/test_p15_relationships.py",
+          "runtime/tests/test_p17_social.py", "runtime/tests/test_p21_agency.py", "runtime/tests/test_round4_credibility.py",
+          "runtime/tests/test_round4_npc.py", "runtime/tests/test_hidden_risk.py", "runtime/tests/test_review_fixes.py",
+          "runtime/tests/test_round5_b1_player_words.py", "runtime/tests/test_round5_b2_conversation.py",
+          "runtime/tests/test_round5_b3_memory_returns.py", "runtime/tests/test_round5_b4_world.py",
+          "runtime/tests/test_round5_b5_narrator.py", "runtime/tests/test_round5_integration.py", "runtime/tests/test_round5_tradeless.py",
+          "runtime/tests/test_r7f2_core_kills.py"]   # R7-F2: the tests that kill M03a/M03a2/X05, the survivors of the whole suite
+R = "runtime/"
+
+
+def M(i, d, *edits):
+    return {"id": i, "desc": d, "edits": list(edits)}
+
+
+def defret(file, defline, ret):  # insert an early return right after a one-line def
+    return (file, defline, defline + "\n    return " + ret)
+
+
+MUTANTS = [
+ M("M01a", "voice string blanked in speech plan", (R+"speech.py", "    voice, term = voice_card(npc, w, rng, act)\n", "    voice, term = \"\", None\n")),
+ M("M01c", "narrator view drops speech.voice", (R+"narration.py", 'VIEW_DROP_SPEECH = ("plain", "speaker", "claims", "topic_id", "denied", "habit", "leave_reason", "slots", "idiolect")', 'VIEW_DROP_SPEECH = ("plain", "speaker", "claims", "topic_id", "denied", "habit", "leave_reason", "slots", "idiolect", "voice")')),
+ M("M02a", "plan.recent emptied", (R+"speech.py", "recent = [f\"{'you' if h['speaker'] == w.pc else name}: {h['text']}\" for h in history[-SR[\"history_lines\"]:]]", "recent = []")),
+ M("M02b", "contract.speech_history emptied", (R+"turn.py", 'speech_history={p["id"]: [u["text"] for u in self.store.utterances(p["id"], None, 6)] for p in present},', 'speech_history={},')),
+ M("M02c", "talk history not given to speech.plan", (R+"mechanics.py", "history = w.talk_history(tid) if w.talk_history else []", "history = []")),
+ M("M03a", "recall: no salient (important, old) candidates", (R+"recall.py", 'smin = int(RC["salient_min"])', 'smin = 10**9')),
+ M("M03b", "recall: newest first, no asked-slots", (R+"recall.py", "rows.sort(key=lambda r: (-r[0], -r[1]))", "rows.sort(key=lambda r: -r[1])"), (R+"recall.py", 'if c["targets"] or c["named"]:\n        asked_ids', 'if False:\n        asked_ids')),
+ M("M03c", "recall: salience weight zero in score", (R+"recall.py", 'wts["salience"] * (sal or 0) / 5 + ', '')),
+ M("M03d", "recall: npc_class ranking off", (R+"recall.py", 'score += nc["weight"] * (', 'score += 0 * (')),
+ M("M03e", "recall: fresh-conversation/own-line filter off", (R+"recall.py", 'if fresh or acts.get(seq, (None, None))[1] == viewer:', 'if False:')),
+ M("M03f", "narrator view: remembered emptied", (R+"narration.py", '"context": self.context, "remembered": self.remembered,', '"context": self.context, "remembered": [],')),
+ M("M03g", "contract.remembered empty", (R+"turn.py", "remembered=self._narrator_memory(w, text, list(it.targets), beats, tail),", "remembered=[],")),
+ M("M04", "same voice profile for every NPC", (R+"voice.py", "def profile(npc: dict, w, stage: str | None = None) -> dict:", "def profile(npc, w, stage=None):\n    return {'register': 'plain', 'lexicon': ['thing'], 'stance': 'civil', 'example': 'Aye.', 'sentences': 'medium'}\n\n\ndef _profile_orig(npc: dict, w, stage: str | None = None) -> dict:")),
+ M("M05a", "KN.check_segments off", (R+"narration.py", "f += KN.check_segments(segs, c.knowledge)", "f += []")),
+ M("M05b", "KN.sanitize_beats off (referee beats)", (R+"turn.py", 'out.referee["sanitized"] = KN.sanitize_beats(', 'out.referee["sanitized"] = 0 and KN.sanitize_beats(')),
+ M("M05c", "unmet_names check off", defret(R+"continuity.py", "def unmet_names(segs: list[P.Segment], unmet: dict[str, str], introduced: set[str] = frozenset()) -> list[P.Finding]:", "[]")),
+ M("M05d", "_knows_gone always True", defret(R+"speech.py", "def _knows_gone(w, npc: dict, tgt: dict) -> bool:", "True")),
+ M("M05e", "recall: NPC secrets reach narrator unconditionally", (R+"recall.py", 'if viewer and viewer != w.pc and body.get("visibility") == "secret" and not _pc_knows(mem, w, seq, payload):', 'if False:')),
+ M("M05f", "recall: unperceived events recalled", (R+"recall.py", "            if seq not in obs:", "            if False:")),
+ M("M05g", "mask_names identity", (R+"codex.py", "    return masker(state, met_ids, pc)(text)", "    return text")),
+ M("M05i", "perception: private events seen by all present", (R+"perception.py", 'if ev.get("visibility") in ("public", "local") and ev.get("location_id"):', 'if ev.get("location_id"):')),
+ M("M06a", "plan.stance blank", (R+"speech.py", 'stance=por["stage"] if por["stage"] != "stranger" else ""', 'stance=""')),
+ M("M06b", "refs.stance blank", (R+"turn.py", '"stance": POR.describe(staged, p["id"], self.pc, self.memory.db, self.region)["text"]})   # independent', '"stance": ""})   # independent')),
+ M("M06c", "portrait stage always stranger", (R+"portrait.py", "    name = stage(state, a, b, db)\n    rule", "    name = \"stranger\"\n    rule")),
+ M("M07a", "plan.mood empty", (R+"speech.py", "mood=_mood(env_all)", "mood={}")),
+ M("M07b", "refs.manner blank", (R+"turn.py", '"manner": ", ".join([_an(x) for x in shown] + ([LIFE.signal(p)] if LIFE.signal(p) else [])),', '"manner": "",')),
+ M("M07c", "speech: emotion top ignored", (R+"speech.py", '    top = env.get("top")\n', '    top = None\n')),
+ M("M08a", "SP.plan built for wrong NPC", (R+"mechanics.py", "plan = SP.plan(w, tid, ", 'plan = SP.plan(w, (present[-1]["id"] if present else tid), ')),
+ M("M08b", "refs manner/stance read from first present NPC", (R+"turn.py", 'env = AFF.envelope(staged, p["id"], staged["clock"], self.pc, len(present) > 1)', 'env = AFF.envelope(staged, present[0]["id"], staged["clock"], self.pc, len(present) > 1)'), (R+"turn.py", '"stance": POR.describe(staged, p["id"], self.pc', '"stance": POR.describe(staged, present[0]["id"], self.pc')),
+ M("M08c", "beat speaker id wrong", (R+"mechanics.py", 'plan.plain, anchors=anchors, speaker=tid)]', 'plan.plain, anchors=anchors, speaker=(present[-1]["id"] if present else tid))]')),
+ M("M08d", "speech_history keyed to wrong NPC", (R+"turn.py", 'self.store.utterances(p["id"], None, 6)] for p in present}', 'self.store.utterances(present[0]["id"], None, 6)] for p in present}')),
+ M("M09a", "check_plans off", (R+"narration.py", "f += check_plans(segs, c.beats, c.refs)", "f += []")),
+ M("M09b", "SP.check_lines off", (R+"narration.py", "return (f + SP.check_lines(segs, c.beats, c.speech_history, c.pc_name, c.pc_speech, c.voice_targets)", "return (f")),
+ M("M09c", "_off_plan off", defret(R+"speech.py", "def _off_plan(pl: dict, line: str) -> str:", '""')),
+ M("M10a", "CT.check_prose off", (R+"narration.py", "f += CT.check_prose(", "f += [] and CT.check_prose(")),
+ M("M10b", "CT.check_details off", (R+"narration.py", "f += CT.check_details(", "f += [] and CT.check_details(")),
+ M("M10c", "invented_names off", (R+"narration.py", "for n in invented_names(P.unquoted(sg.text), known):", "for n in []:")),
+ M("M11a", "every settlement draws the same landscape stream", (R+"place.py", 'rng = _stream(seed, sett["id"])', 'rng = _stream(seed, "S-const")')),
+ M("M11b", "place_line constant", defret(R+"place.py", "def place_line(seed, region: dict, place_id: str) -> str:", '"Place: a town."')),
+ M("M12a", "no avoid phrases", (R+"variety.py", '    h.avoid_phrases = worn[:VR["max_avoid_phrases"]]', '    h.avoid_phrases = []')),
+ M("M12b", "no avoid_closing hint", (R+"variety.py", "h.avoid_closing = last[0]", "pass")),
+ M("M12c", "no avoid_opener hint", (R+"variety.py", "h.avoid_opener = top", "pass")),
+ M("M12d", "end_on constant", (R+"variety.py", 'kind = min(opts, key=lambda k: (sum(used.count(x) for x in opts[k]["counts"]), _h(f"{key}:{k}")))', 'kind = sorted(opts)[0]')),
+ M("M12e", "same_closing finding off", (R+"variety.py", "if h.avoid_closing and model_text and closing(model_text) == h.avoid_closing:", "if False:")),
+ M("M12f", "avoid_gestures hint off", (R+"variety.py", "        if over:", "        if False:")),
+ M("M12g", "worn_phrase finding off", (R+"variety.py", "for ph in h.avoid_phrases:", "for ph in []:")),
+ M("M12h", "contract.avoid not sent to narrator", (R+"narration.py", '"sense": self.sense, "familiarity": self.familiarity, "pace": self.pace, "avoid": self.avoid,', '"sense": self.sense, "familiarity": self.familiarity, "pace": self.pace, "avoid": {},')),
+ M("M12i", "end_on not sent to narrator", (R+"narration.py", '"end_on": self.end_on, ', '"end_on": "", ')),
+ M("M13", "decide always accepts", (R+"psychology.py", '    reasons = (pos if choice != "decline" else neg)[:2] or ["their own judgement"]', '    choice = "accept"\n    reasons = (pos if choice != "decline" else neg)[:2] or ["their own judgement"]')),
+ M("M14a", "will-boundary screen off entirely", (R+"prose.py", '    act the player did not state blocks."""\n    out = []\n', '    act the player did not state blocks."""\n    return []\n')),
+ M("M14b", "pc_will verb finding off", (R+"prose.py", "    if lem & WILL and not lem & intent:\n        return \"pc_will\"", "    if False:\n        return \"pc_will\"")),
+ M("M14c", "pc_action_unrequested off", (R+"prose.py", "    if lem & PERCEPTION or lem & opened:\n        return None\n    return \"pc_action_unrequested\"", "    if lem & PERCEPTION or lem & opened:\n        return None\n    return None")),
+ M("M14d", "pc_emotion off", (R+"prose.py", "for m in EMOTION_RE.finditer(text):", "for m in []:")),
+ M("M14e", "pc_speech (quote) off", (R+"prose.py", "for m in PC_QUOTE_RE.finditer(s.text):", "for m in []:")),
+ M("M14f", "possessive_will off", (R+"prose.py", 'for phrase in NR["agency"]["possessive_will"]:', 'for phrase in []:')),
+ M("M15", "narrate always generic template", (R+"narration.py", 'if c.lane == "reflex" or not allow_model:', 'if True:')),
+ M("M16", "geography check off", defret(R+"geography.py", "def check(segs: list[P.Segment], landscape: dict | None) -> list[P.Finding]:", "[]")),
+ M("M17a", "since_last_visit empty", defret(R+"recall.py", "def since_last_visit(mem: MEM.MemoryService, store, w, region: dict, visit: dict | None, staged=None) -> list[str]:", "[]")),
+ M("M17b", "return_diff empty", defret(R+"recall.py", "def return_diff(mem: MEM.MemoryService, w, last_visit_t: int | None) -> list[str]:", "[]")),
+ M("M17c", "since_last_visit not in narrator view", (R+"narration.py", '"since_last_visit": self.return_diff,', '"since_last_visit": [],')),
+ M("M18a", "place_lines removed from for_narrator", (R+"context.py", "    out += [x for x in ctx.place_lines if arriving or x not in shown]", "    pass")),
+ M("M18b", "context removed from narrator view", (R+"narration.py", '"end_on": self.end_on, "context": self.context,', '"end_on": self.end_on, "context": [],')),
+ M("M19", "heard_of_pc never decays", (R+"portrait.py", 'live = {d for d, w in vs if abs(CQ.CQ["deeds"].get(d, 0)) * w >= PR["heard_min"]}', 'live = {d for d, w in vs}')),
+ M("M20", "loop breaker question key dropped", (R+"speech.py", 'tkey = topic_key(topic, said)', 'tkey = topic_key(topic, said) if topic else ""')),
+ # extras from the Round 5 changes
+ M("X01", "voice.want blank", defret(R+"voice.py", "def want(npc: dict, w, *, act: str, guarded: bool, felt_top: str | None, price: bool, rng: random.Random) -> str:", '""')),
+ M("X02", "voice familiar_stage blank", (R+"voice.py", "    return REL.stage(w.state, npc_id, w.pc)", '    return ""')),
+ M("X03", "portrait.stage widening off", (R+"portrait.py", "    base = REL.stage(state, a, b)\n", "    base = REL.stage(state, a, b)\n    return base\n")),
+ M("X04", "portrait gap-days note off", (R+"portrait.py", 'if gap >= PR["gap_days"]:', 'if False:')),
+ M("X05", "false-premise memory accepted", (R+"speech.py", "if not want or want & have:", "if True:")),
+ M("X06", "secret revealed at any trust", (R+"speech.py", 'elif trust >= SR["trust_to_reveal_secret"]:\n            c = next(', 'elif True:\n            c = next(')),
+ M("X07", "secrets never a topic", (R+"speech.py", "if _secret_score(c, low, w) < 2:", "if _secret_score(c, low, w) < 99:")),
+ M("X08", "repeat loop limit off", (R+"speech.py", "if len(repeats) >= limit and act not in", "if False and act not in")),
+ M("X09", "visible_pc line off", (R+"place.py", "        if v:\n            out.append(v)", "        if False:\n            out.append(v)")),
+ M("X10", "journey line off", (R+"turn.py", "c.context = c.context + crowd + [x for x in trip if x]", "c.context = c.context + crowd")),
+ M("X11", "unmet epithet disambiguation off", (R+"place.py", "g[\"epithet\"] = f\"the {g['_adj']} {noun}\"", "pass"), (R+"place.py", 'g["epithet"] = f"{epithet} {look}"', "pass")),
+ M("X12", "age/standing out of manner", (R+"place.py", 'out.append(dict(r, manner=", ".join(bits), _adj=short))', 'out.append(dict(r, manner=r.get("manner", ""), _adj=short))')),
+ M("X13", "geo: figures-of-speech exemption off", (R+"geography.py", "if i + 1 < len(toks) and toks[i + 1][0] in FIGURES:", "if False:")),
+ M("X14", "geo: place-name exemption off", (R+"geography.py", "for name in sorted(_names(landscape), key=len, reverse=True):", "for name in []:")),
+ M("X15", "geo: negator exemption off", (R+"geography.py", "if before & NEGATORS:", "if False:")),
+ M("X16", "follow-up topics off", (R+"speech.py", "if not out and history:", "if False:")),
+ M("X17", "plan.want blank", (R+"speech.py", "guarded=guarded, want=want, subtext=subtext,", "guarded=guarded, want=\"\", subtext=subtext,")),
+ M("X18", "plan.subtext blank", (R+"speech.py", "guarded=guarded, want=want, subtext=subtext,", "guarded=guarded, want=want, subtext=\"\",")),
+ M("X19", "plan.guarded False", (R+"speech.py", "guarded=guarded, want=want,", "guarded=False, want=want,")),
+ M("X20", "repeated_line check off", (R+"speech.py", "for old in ([] if pl and pl.get(\"repeat\") else past):", "for old in []:")),
+ M("X21", "name_address check off", (R+"speech.py", "if name_re and name_re.search(line):", "if False:")),
+ M("X22", "closing_question_habit off", (R+"speech.py", "if len(streak) == SR[\"closing_question_streak\"] and", "if False and")),
+ M("X23", "voice_drift off", (R+"speech.py", "if tgt and len(P.words(line)) >= 8:", "if False:")),
+ M("X24", "speech_too_long off", (R+"speech.py", 'if pl and len(P.words(line)) > pl["max_words"] * 1.5:', 'if False:')),
+ M("X25", "check_interiority off", (R+"narration.py", "f += P.check_interiority(segs, c.refs)", "f += []")),
+ M("X26", "check_structure off", (R+"prose.py", "    f += check_structure(segs, beats, stop, present)", "    pass")),
+ M("X27", "check_leaks off", (R+"prose.py", "    f += check_leaks(segs)", "    pass")),
+ M("X28", "check_forbidden (lines) off", (R+"prose.py", "    f += check_forbidden(segs, lines)", "    pass")),
+ M("X29", "check_echo off", (R+"prose.py", "    f += check_echo(segs, player_text)", "    pass")),
+ M("X30", "check_anchors off", (R+"prose.py", "    f += check_anchors(segs, beats)", "    pass")),
+ M("X31", "fix_naming off", (R+"prose.py", "    f += fix_naming(segs, refs)", "    pass")),
+ M("X32", "voice_targets empty", (R+"turn.py", 'voice_targets={p["id"]: max(3, round(SP.sentence_target(p, self.seed) * AFF.envelope(staged, p["id"], staged["clock"], self.pc,\n                                                                                         len(present) > 1).get("sent_len_scale", 1.0)))\n                           for p in present})', 'voice_targets={})')),
+ M("X33", "time_claim off", defret(R+"continuity.py", "def time_claim(sentence: str, ok: set[str]) -> str | None:", "None")),
+ M("X34", "weather_claim off", defret(R+"continuity.py", "def weather_claim(sentence: str, ok: set[str]) -> str | None:", "None")),
+ M("X35", "unsupported_claims (death/transfer) off", (R+"continuity.py", "    people = People(refs, pc, phrases=ref_phrases)\n    out = []\n", "    return []\n    people = People(refs, pc, phrases=ref_phrases)\n    out = []\n")),
+ M("X36", "injury_claims off", defret(R+"continuity.py", "def injury_claims(text: str, refs, pc: str, allowed: dict, speaker: str | None = None) -> list[str]:", "[]")),
+ M("X37", "heard_lines always empty", defret(R+"portrait.py", "def heard_lines(state: dict, region: dict, pc: str, loc: str, present: list[str], now: int, k: int = 2) -> list[str]:", "[]")),
+ M("X38", "talk_about_pc not shown on arrival/speaking", (R+"context.py", "    if arriving or speaking:", "    if False:")),
+ M("X39", "recall npc history line off", (R+"recall.py", "        hist = _history(mem, w, viewer, c)", "        hist = ''")),
+ M("X40", "refine_refs crowd cap off", (R+"place.py", "extra = [g for g in grp[cap:] if g[\"id\"] not in needed]", "extra = []")),
+]
+
+MUTANTS += [
+ M("M03a2", "recall: no salient (important, old) candidates, by event or by memory-class weight (limit 0)", (R+"recall.py", 'f"ORDER BY e.salience DESC, e.seq DESC LIMIT ?",\n                          (ent, *RC["skip_kinds"], *([viewer] if viewer else []), RC["salient_limit"]))', 'f"ORDER BY e.salience DESC, e.seq DESC LIMIT ?",\n                          (ent, *RC["skip_kinds"], *([viewer] if viewer else []), 0))'),
+    (R+"recall.py", 'f"ORDER BY mc.sal DESC, ee.seq DESC LIMIT ?",\n                          (ent, *RC["skip_kinds"], *([viewer] if viewer else []), RC["salient_limit"]))', 'f"ORDER BY mc.sal DESC, ee.seq DESC LIMIT ?",\n                          (ent, *RC["skip_kinds"], *([viewer] if viewer else []), 0))')),
+ M("M05f2", "recall: unperceived events recalled (as 'present')", (R+"recall.py", "            if seq not in obs:\n                continue", "            if seq not in obs:\n                obs[seq] = 'present'")),
+]
+
+MUTANTS += [
+ M("X41", "plan.remembers blank", (R+"speech.py", "remembers=_clean_memories(w.recall(npc_id, said, [w.pc], 2) if w.recall else []),", "remembers=[],")),
+ M("X45", "pick_sense ignores recently used senses", defret(R+"place.py", "def pick_sense(profile_: dict, weather_state: str, part: str, used: list[str], silent_scenes: int = 0) -> str:", "profile_['signature_sense']")),
+ M("X46", "variety.check not wired into _validate", (R+"narration.py", "+ V.check(segs, h, bs))", "+ [])")),
+ M("X48", "voice outlook (slant) not in voice card", (R+"speech.py", '        parts.append(f"outlook: {slant}")', '        pass')),
+ M("X49", "sentence_target constant", defret(R+"speech.py", "def sentence_target(npc: dict, seed=\"0\") -> int:", "12")),
+ M("X51", "today_line constant", defret(R+"place.py", "def today_line(seed, region: dict, place_id: str, t: int, weather_state: str = \"clear\") -> str:", "'Today: nothing.'")),
+ M("X52", "visit_habit empty", defret(R+"recall.py", "def visit_habit(visit: dict | None, names: list[str]) -> str:", "''")),
+ M("X53", "_narrator_words identity (engine 'the PC' reaches narrator)", defret(R+"narration.py", "def _narrator_words(v):", "v")),
+]
+
+
+# R7-F2 (TST7-12): these ten drifted at HEAD 7f3f83d; their edits are ported to the current code (same intent, not the same program
+# as Round 6 measured). Applied in place so this file is the single source; the staleness guard covers every mutant here.
+PORTED = {
+ "M03e": [(R+"recall.py", "if fresh or own:", "if False:")],
+ "M05a": [(R+"narration.py", "f += KN.check_segments(segs, c.knowledge, everyday=scene_vocabulary(c))", "f += []")],
+ "M07a": [(R+"speech.py", "mood=_plan_mood(w, npc, env_all, stn, act, public, masked, p_act)", "mood={}")],
+ "M12d": [(R+"variety.py", "kind = min(opts, key=rank)", "kind = sorted(opts)[0]")],
+ "X05": [(R+"speech.py", "if not want or want & _stems(body):", "if True:")],
+ "X06": [(R+"speech.py", 'confide = WILL.can_confide(w, npc_id, SR["trust_to_reveal_secret"], coerced, w.state["claims"].get(topic["id"]))[0]   # HUM-04', "confide = True   # HUM-04")],
+ "X07": [(R+"speech.py", '< (1 if hint and c.get("about") == npc["id"] else 2):   # a hint at a secret needs one anchor', "< 99:   # a hint at a secret needs one anchor")],
+ "X13": [(R+"geography.py", "if i + 1 < len(sent) and sent[i + 1] in FIGURES:", "if False:")],
+ "X15": [(R+"geography.py", "if head in NEGATORS or (j >= 1 and sent[j - 1] in NEGATORS):", "if False:")],
+ "X41": [(R+"speech.py", "recent=recent, remembers=rem, remembers_refs=rem_refs,", "recent=recent, remembers=[], remembers_refs=[],")],
+}
+for _m in MUTANTS:
+    if _m["id"] in PORTED:
+        _m["edits"] = PORTED[_m["id"]]
+        if "[ported" not in _m["desc"]:
+            _m["desc"] += " [ported r7]"

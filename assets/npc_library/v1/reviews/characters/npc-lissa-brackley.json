@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-lissa-brackley",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:49:48+00:00",
+ "content_hash": "78170eb7f82b6cabe93f22ecec105833506665c5d72b4d53fcd610c275ee1a5e",
+ "contracts": {
+  "s22-general-store-assistant": "d6012bbcc16b284ea08faa531fddc0bf69e9ca921b97d72ebfa2bd8df50b5121"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (gown rail vs Clothiers' Company) is coherent; coin arithmetic holds (1 silver = 10 copper, 8 copper cloth). Residue: goals.short still says 'learn to say no to extra shifts' though extra shifts left the premise; grandmother's-heirloom possession (batch-1 saturated device). history.reputation 'the kind girl at Grimsey's' is what people call her (history, stays under rule 3)."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. Gown-rail/Clothiers' Company premise coherent; coin arithmetic holds. Residual 'learn to say no to extra shifts' and the extra-shifts everyday flaw are consistent with the new underpricing flaw (not the old device). Grandmother's-thimble possession is a saturated batch-1 device (originality 3). v08 now established."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s22-general-store-assistant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Counter at Grimsey's on Tallow Row, Amberwick: weighing flour, nails, lamp oil, tally slips; twelve copper a week and dinner; may give credit up to five copper without the owner.",
+   "source_standard_evidence": "Friendly young adult female assistant (motif 0), apparent 24 in 20-32; limited purchasing authority explicit.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

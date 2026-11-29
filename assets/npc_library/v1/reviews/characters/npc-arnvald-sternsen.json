@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-arnvald-sternsen",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:10:49+00:00",
+ "content_hash": "610619f62655251a289e30e0e5aee747a4b61c20d277c4102b09defc3adf0b2b",
+ "contracts": {
+  "s46-magical-patent-examiner": "e2a27bc4aec51b7a3b800041aee05c4e2c9b8a298cb3083693b3004c7aa8eff6"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: father renamed Stern Eiriksen in biography and family_note, matching the patronymic."
+  },
+  {
+   "id": "b3-4-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted repetition: tic 'apologises before disagreeing' shares the apologise-before shape with npc-selden-dunscombe and npc-brinna-coalway; trigger and character differ (-0, natural overlap). Second fjord-hold northerner in batch 3, sheep not herring (-1 originality)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-magical-patent-examiner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Examiner at the Isenbury office of the Crown Registry of Enchantments for six years; has refused nine claims from guild masters in that time, none overturned. (facts[0])",
+   "source_standard_evidence": "Motif 'enchantment examiner'; Two per motif; patent institution and actual legal rights must exist, no automatic ownership of ideas. Existing prerequisites: none.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

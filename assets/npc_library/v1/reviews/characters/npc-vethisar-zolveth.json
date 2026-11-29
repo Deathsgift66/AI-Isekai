@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-vethisar-zolveth",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:36:58+00:00",
+ "content_hash": "53aeceb2a0093cd671225f120828685801f83f1068c35ac2e03c24bf2d77efc3",
+ "contracts": {
+  "s46-underground-city-administrator": "bb4a926e41659a85382d7fc7ec08d0488835b5f490b9839c164747db28fc34c3"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs Kauda Orvisdottir (0.02): different devices."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-underground-city-administrator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ledger-keeper of the Works of Shazhereth for sixty years for House Zolveth: cisterns, air shafts, Great Drain; v02, v08.",
+   "source_standard_evidence": "Dark elf, apparent 50; infrastructure-administrator motif; no authority over rationing, knows nothing of the works.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

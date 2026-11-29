@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "thresholds": [0, 5, 15, 35, 70],
+  "rank_names": ["untried", "familiar", "practiced", "skilled", "expert"],
+  "rank_mod": [0, 1, 1, 2, 2],
+  "gain_by_band": {"success": 1, "partial": 1, "failure": 2},
+  "gain_hard_bonus": 1,
+  "easy_teaches_below_rank": 1,
+  "cooldown_minutes": 60,
+  "max_delta": 3,
+  "daily_practice_cap": 3,
+  "teach": {"gain": 3, "minutes": 60, "below_rank": 2, "teacher_rank": 3,
+            "role_skills": {"smith": "craft", "blacksmith": "craft", "carpenter": "craft", "weaver": "craft", "cook": "craft",
+                            "brewer": "craft", "baker": "craft", "guard": "fight", "soldier": "fight", "hunter": "stealth",
+                            "trapper": "stealth", "minstrel": "perform", "bard": "perform", "priest": "lore", "scribe": "lore",
+                            "healer": "lore", "herbalist": "lore", "merchant": "persuade", "stallholder": "persuade",
+                            "innkeeper": "persuade", "farmer": "labor", "porter": "labor", "miller": "labor", "fisher": "endure",
+                            "thief": "sleight", "watchman": "notice", "boatman": "athletics"}},
+  "skill_names": {"notice": "eye for detail", "athletics": "climbing and running", "stealth": "moving unseen",
+                  "persuade": "way with words", "sleight": "light fingers", "labor": "hard work", "fight": "fighting",
+                  "craft": "handiwork", "perform": "performing", "lore": "learning", "endure": "endurance", "other": "knack"}
+}

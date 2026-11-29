@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-quarto",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:42:44+00:00",
+ "content_hash": "fd590d15b6aeba65e94e75ce5746eeeae1814e53dfeec9140f20d91c2a74ae37",
+ "contracts": {
+  "s43-academy-mascot": "86ecba345ea1b9b3268734a24b476d6357a6dd41b9ee4c2abe3aa214805402a4"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 begins with a lower-case letter (-1 technical, cosmetic). Midsummer examinations stated in fact 2. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-academy-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reading-room cat of the Collegium at Eskwith; actual institution; contact with minors only at the porter's lodge with the porter present (fact 4).",
+   "source_standard_evidence": "Animal, kind:cat, PG. Motif 'study-room mascot' (index 4).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

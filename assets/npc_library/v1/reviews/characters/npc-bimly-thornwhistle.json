@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-bimly-thornwhistle",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:51:46+00:00",
+ "content_hash": "b05a17bf448bde3ad82c72cbffc1af8ce5b34fdccb548ed46fdf3a4b008e09f0",
+ "contracts": {
+  "s22-herbalist-shop-owner": "0e1dc5d63755a72b2a2e5c7d9763fd851dfc9de9ac0222f6b173958efc1926ce"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "final-fix-round-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-4 defects fixed: significant_flaw now says she went up to the temple porch once to plead and will not answer Odalind before the congregation, consistent with slot 06 and speech sample 3; biography and facts[3] record the one refused visit; hooks[0] now names Odalind as holder and Marrabel as refuser, matching facts[3] and others[1]. No trace of 'argue it to her face' remains."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-herbalist-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nineteen years selling kitchen herbs, dried teas, hop-and-lavender sleep pillows and dill-water gripe water on Mellowbank high street; drying loft; sends real illness to the temple healer (facts[0], skills).",
+   "source_standard_evidence": "Woman; real botanical stock and uses; trade distinguished from clinical expertise (no tonics or cures, healer for illness); no hazardous remedy instructions. Halfling household-herb seller motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

@@ -1,0 +1,690 @@
+{
+ "_doc": "Mannerism uniqueness (batch-6 review lessons). Read by production_mannerisms.mannerism_findings, wired into `npc_library.py validate`. Fields checked: personality.engine.tic, personality.habits[], speech.gestures[]; each profile counts once per family or key. families: {id, label, all (case-insensitive patterns that must all match one item), exclude (an item matching any is not counted), max_profiles (warn every user once more than this many profiles use the family; 2 = the profile and at most one other), ruling}. key_max_profiles: the same cap for normalised verb:object keys. generic_verbs / generic_objects: plain speech and body language that is never keyed (families carry the distinctive cases). skip_modifiers: words skipped when finding the object. copy_jaccard / copy_min_tokens: two items of different profiles whose content-stem sets overlap at least this much are a near-exact copy (error). grandfathered.items maps 'family:<id>', 'key:<verb>:<object>' and 'copy' to batch 1-5 profiles approved before this check; they are not reported for that item but still count toward its cap.",
+ "key_max_profiles": 2,
+ "copy_jaccard": 0.8,
+ "copy_min_tokens": 3,
+ "generic_verbs": [
+  "say",
+  "says",
+  "ask",
+  "asks",
+  "answer",
+  "answers",
+  "call",
+  "calls",
+  "speak",
+  "speaks",
+  "talk",
+  "talks",
+  "look",
+  "looks",
+  "nod",
+  "nods",
+  "shrug",
+  "shrugs",
+  "smile",
+  "smiles",
+  "laugh",
+  "laughs",
+  "sigh",
+  "sighs",
+  "frown",
+  "frowns",
+  "wink",
+  "winks",
+  "stand",
+  "stands",
+  "sit",
+  "sits",
+  "lean",
+  "leans",
+  "go",
+  "goes",
+  "keep",
+  "keeps",
+  "make",
+  "makes",
+  "use",
+  "uses"
+ ],
+ "generic_objects": [
+  "hand",
+  "hands",
+  "arm",
+  "arms",
+  "head",
+  "finger",
+  "fingers",
+  "thumb",
+  "thumbs",
+  "chin",
+  "ear",
+  "ears",
+  "eye",
+  "eyes",
+  "eyebrow",
+  "brow",
+  "brows",
+  "nose",
+  "mouth",
+  "lip",
+  "lips",
+  "jaw",
+  "teeth",
+  "tongue",
+  "shoulder",
+  "shoulders",
+  "neck",
+  "back",
+  "knuckle",
+  "knuckles",
+  "fist",
+  "fists",
+  "palm",
+  "palms",
+  "foot",
+  "feet",
+  "toe",
+  "toes",
+  "heel",
+  "heels",
+  "knee",
+  "knees",
+  "hip",
+  "hips",
+  "chest",
+  "breath",
+  "throat",
+  "tail",
+  "beard",
+  "moustache",
+  "hair",
+  "whisker",
+  "whiskers",
+  "face",
+  "weight",
+  "everyone",
+  "people",
+  "you",
+  "question",
+  "questions",
+  "whether",
+  "both",
+  "side",
+  "sides",
+  "elbow",
+  "elbows",
+  "wrist",
+  "wrists",
+  "forehead",
+  "cheek",
+  "cheeks",
+  "temple",
+  "nostril",
+  "nostrils",
+  "wing",
+  "wings",
+  "antenna",
+  "antennae",
+  "crest",
+  "horn",
+  "horns",
+  "snout",
+  "muzzle",
+  "tusk",
+  "tusks",
+  "claw",
+  "claws",
+  "scale",
+  "scales",
+  "voice"
+ ],
+ "skip_modifiers": [
+  "both",
+  "whole",
+  "little",
+  "left",
+  "right",
+  "small",
+  "old",
+  "same",
+  "other",
+  "nearest",
+  "first",
+  "last",
+  "few",
+  "several",
+  "new",
+  "two",
+  "three",
+  "four",
+  "one",
+  "flat",
+  "open",
+  "bare",
+  "long",
+  "short",
+  "full",
+  "thick",
+  "half",
+  "quick",
+  "slow",
+  "sharp",
+  "deep",
+  "hour",
+  "hours"
+ ],
+ "families": [
+  {
+   "id": "tap-and-listen",
+   "label": "taps a thing and listens to it",
+   "all": [
+    "\\btap\\w*\\b|\\bknock\\w*\\b|\\brap(?:s|ped|ping)?\\b|\\bflick\\w*\\b|\\bring(?:s|ing)?\\b",
+    "\\blisten\\w*\\b|\\bhear\\w*\\b|\\bthe (?:ring|note|sound)\\b"
+   ],
+   "max_profiles": 2,
+   "ruling": "batch-6 reviews: 'taps a thing and listens' in four or more profiles"
+  },
+  {
+   "id": "animal-by-name",
+   "label": "greets or talks to animals by name",
+   "all": [
+    "\\bby (?:their |its |his |her )?names?\\b|\\bnames? (?:every|each)\\b|\\bintroduces?\\b",
+    "\\b(?:dog|dogs|hound|hounds|hen|hens|chicken|chickens|cow|cows|cattle|ox|oxen|aurochs|horse|horses|pony|ponies|mule|mules|goat|goats|sheep|ewe|ewes|pig|pigs|cat|cats|bird|birds|animal|animals|beast|beasts|bees?|mare|mares)\\b"
+   ],
+   "max_profiles": 2,
+   "ruling": "batch-6 reviews: greeting dogs (and other animals) by name repeated"
+  },
+  {
+   "id": "people-by-name",
+   "label": "greets or asks after everyone by name",
+   "all": [
+    "\\bby (?:their |his |her )?names?\\b",
+    "\\b(?:greet\\w*|asks? after|wish\\w*|knows?|remembers?|hails?|welcomes?)\\b",
+    "\\b(?:every|each|all)\\b|\\bchildren\\b"
+   ],
+   "exclude": [
+    "\\b(?:dog|hound|hen|cow|horse|aurochs|animal|goat|sheep|pig|cat|bird|tree|clock)s?\\b"
+   ],
+   "max_profiles": 2,
+   "ruling": "batch-6 reviews: greeting everyone by name as a signature habit"
+  },
+  {
+   "id": "out-of-ten",
+   "label": "scores things out of ten",
+   "all": [
+    "\\bout of (?:ten|10|a hundred|twenty)\\b|\\b(?:rates?|scores?|marks?|grades?)\\b[^.;]{0,40}\\b(?:aloud|out loud)\\b"
+   ],
+   "max_profiles": 2,
+   "ruling": "batch-6 reviews: scoring things out of ten repeated"
+  },
+  {
+   "id": "flour-dusting",
+   "label": "dusts flour off the hands",
+   "all": [
+    "\\bflour\\w*\\b",
+    "\\b(?:dust\\w*|taps?|tapping|brush\\w*|wipes?|wiping|claps?|clapping|beats?|slaps?|shakes?|pats?)\\b"
+   ],
+   "max_profiles": 2,
+   "ruling": "batch-6 reviews: flour-dusting before speaking repeated"
+  }
+ ],
+ "grandfathered": {
+  "note": "approved before the mannerism check (batches 1-5); owner may order retro-fix. Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+  "items": {
+   "copy": [
+    "npc-ansel-hallowell",
+    "npc-arnvald-sternsen",
+    "npc-bakhir-samun",
+    "npc-bardun-hollowmark",
+    "npc-bendra-heddick",
+    "npc-borgath-of-the-kilnstones",
+    "npc-borvak-veltany",
+    "npc-branwedd-cerrigan",
+    "npc-brug-mortlake",
+    "npc-dedrel-lazany",
+    "npc-dimity-sedgewick",
+    "npc-dorgun-bralsson-of-clan-brekkur",
+    "npc-dorwin-saltash",
+    "npc-dunrick-lorrimer",
+    "npc-duzhar-of-the-inkmere",
+    "npc-felsa-penderel",
+    "npc-ferrath-of-the-sallowbeck",
+    "npc-gerna-deerfold",
+    "npc-gorn-hadley",
+    "npc-grozar-of-the-bellstone",
+    "npc-grusha-wellock",
+    "npc-gwythan-tegach",
+    "npc-haddie-cobblewick",
+    "npc-hamasoke-miyune",
+    "npc-hamasoke-rione",
+    "npc-hamon-bellweather",
+    "npc-hesta-pollard",
+    "npc-hroagan-of-broadfell",
+    "npc-hroan-of-mossholt",
+    "npc-hruoda-of-saltcairn",
+    "npc-iddwal-morgannach",
+    "npc-ilvarae-of-house-senthavel",
+    "npc-ingerd-haldisdottir-of-clan-kerrun",
+    "npc-ingra-thalsdottir-of-clan-bremmar",
+    "npc-ithrel-dunning",
+    "npc-jaharun-zuleira-al-merhani",
+    "npc-kasim-tellaru",
+    "npc-khaira-basmun",
+    "npc-kolvir-lovrany",
+    "npc-lirien-saltmarrow",
+    "npc-lisset-tamsow",
+    "npc-lisweth-copley",
+    "npc-lothwen-of-the-rushwater",
+    "npc-merla-thorpe",
+    "npc-merrit-callard",
+    "npc-morza-bellhouse",
+    "npc-nabir-al-qarem",
+    "npc-nasrin-beyhad",
+    "npc-nebin-hedgerill",
+    "npc-odelle-rookley",
+    "npc-odile-dunmere-of-the-lantern-line",
+    "npc-posy-bramblecote",
+    "npc-qamra-ouzan",
+    "npc-radko-svetlar",
+    "npc-rendal-hatchley",
+    "npc-shavren-kosseth",
+    "npc-siwenna-of-the-hazelbourne",
+    "npc-sixth-of-the-warm-reeds",
+    "npc-solgerd-ivarsdotter",
+    "npc-sythrene-of-house-sorethiel",
+    "npc-tegwal-braddallog",
+    "npc-thaelorin-of-house-vessarael",
+    "npc-thrift-of-the-bloom-court",
+    "npc-tikkel-brassmore",
+    "npc-tovild-hakesdotter",
+    "npc-treek-of-the-skua-cliff-flight",
+    "npc-vashri-kozhessar",
+    "npc-velisse-ambrecot",
+    "npc-yrvild-haskulfsdotter-of-brennvik",
+    "npc-zdirma-hrovany",
+    "npc-zekka-of-lampblack-stair",
+    "npc-zhaveth-seskaroth"
+   ],
+   "family:animal-by-name": [
+    "npc-bramble-rushbrook",
+    "npc-gerna-deerfold",
+    "npc-merla-thorpe",
+    "npc-methra-of-the-ashwillow",
+    "npc-posy-bramblecote",
+    "npc-tegwal-braddallog",
+    "npc-tolman-oakhurst",
+    "npc-ugrash-of-the-redclay"
+   ],
+   "family:flour-dusting": [
+    "npc-tamsel-farrowick",
+    "npc-wisp-pollenby"
+   ],
+   "family:out-of-ten": [
+    "npc-thorvi-eldsen",
+    "npc-tilda-farrowick",
+    "npc-trinkle-gaslow"
+   ],
+   "family:people-by-name": [
+    "npc-bakhir-samun",
+    "npc-comfrey-tallowfield",
+    "npc-velisse-ambrecot",
+    "npc-zafrune-safiya-al-qorrani"
+   ],
+   "family:tap-and-listen": [
+    "npc-gisla-colley",
+    "npc-halvik-durnsson-of-clan-hurnmark",
+    "npc-hedwen-pindar",
+    "npc-khaira-basmun",
+    "npc-maggra-crombie",
+    "npc-oleia-of-the-samphire-inlet",
+    "npc-radovan-halvany",
+    "npc-rowald-stallard",
+    "npc-tasso-ninebells",
+    "npc-turvey-bramblecote",
+    "npc-vigmar-steinarsen"
+   ],
+   "key:chalk:mark": [
+    "npc-hulvi-jorundsdottir-of-clan-delvhammer",
+    "npc-kasimira-sobrany",
+    "npc-snabbik-of-underspan",
+    "npc-tibald-tunstall"
+   ],
+   "key:check:reflection": [
+    "npc-idony-barrow",
+    "npc-isveth-kazhrane",
+    "npc-linnet-scrope",
+    "npc-stavko-mirany",
+    "npc-zehaira-ambeq-al-fusani"
+   ],
+   "key:correct:number": [
+    "npc-dorrin-farrowick",
+    "npc-teska-lednar",
+    "npc-zekka-of-lampblack-stair"
+   ],
+   "key:correct:word": [
+    "npc-ilex-of-the-frost-court",
+    "npc-osmund-tanfield-of-the-quire-line",
+    "npc-rosild-dunmow"
+   ],
+   "key:count:day": [
+    "npc-nyrsha-velkanoth",
+    "npc-odelle-rookley"
+   ],
+   "key:crouch:talk": [
+    "npc-tegwal-braddallog",
+    "npc-zorgha-of-the-sourgrass"
+   ],
+   "key:dat:everyth": [
+    "npc-borvak-veltany",
+    "npc-kazimor-lovrany",
+    "npc-vezhan-askoreth"
+   ],
+   "key:draw:glov": [
+    "npc-ilzhara-senvoreth"
+   ],
+   "key:drink:beer": [
+    "npc-hald-brennsson-of-clan-vettrig",
+    "npc-wendel-marsh"
+   ],
+   "key:duck:doorway": [
+    "npc-hroan-of-mossholt",
+    "npc-huuro-of-steepfold",
+    "npc-morzhuk-of-the-tallsmoke",
+    "npc-oadra-of-greyhowe"
+   ],
+   "key:eat:midday": [
+    "npc-dargha-of-the-ashflat",
+    "npc-vigmar-steinarsen"
+   ],
+   "key:eat:stand": [
+    "npc-bresana-mlynar",
+    "npc-ceinwedd-dyffrell",
+    "npc-falsen-copsewood",
+    "npc-gorran-pike",
+    "npc-grozhan-of-the-scorchford",
+    "npc-haruf-khalem-al-tarifi",
+    "npc-hruna-of-kettlecairn",
+    "npc-kauda-orvisdottir-of-clan-shalebrook",
+    "npc-rosild-dunmow",
+    "npc-vaesa-redfern",
+    "npc-yrvild-haskulfsdotter-of-brennvik"
+   ],
+   "key:eat:supper": [
+    "npc-draska-velkar",
+    "npc-iddwal-morgannach",
+    "npc-zdivan-gredesk",
+    "npc-zevrish-oskanth"
+   ],
+   "key:greet:dog": [
+    "npc-nell-rushford",
+    "npc-posy-bramblecote",
+    "npc-tolman-oakhurst"
+   ],
+   "key:hold:cloth": [
+    "npc-brizzo-vatmere",
+    "npc-hamasoke-rione",
+    "npc-nolsa-brightrow"
+   ],
+   "key:hum:low": [
+    "npc-ambrose-penwarden",
+    "npc-hruna-of-kettlecairn",
+    "npc-morza-bellhouse"
+   ],
+   "key:jingl:key": [
+    "npc-ilthea-merriott",
+    "npc-odelle-rookley",
+    "npc-qamra-ouzan"
+   ],
+   "key:measur:air": [
+    "npc-ansel-hallowell",
+    "npc-borri-raggason-of-clan-keldmoor",
+    "npc-dorgun-bralsson-of-clan-brekkur",
+    "npc-nebin-hedgerill"
+   ],
+   "key:measur:everyth": [
+    "npc-muara-of-hoarbarrow",
+    "npc-selden-dunscombe",
+    "npc-ulei-of-the-bladderwrack"
+   ],
+   "key:pat:whatever": [
+    "npc-eskil-vegsen",
+    "npc-hedwen-pindar",
+    "npc-ugrash-of-the-redclay"
+   ],
+   "key:plant:staff": [
+    "npc-borgath-of-the-kilnstones",
+    "npc-duzhar-of-the-inkmere",
+    "npc-thorvi-eldsen",
+    "npc-zharessa-of-the-cinder-line"
+   ],
+   "key:point:ladl": [
+    "npc-aldwin-corrie-of-the-furrow-line",
+    "npc-bramble-rushbrook",
+    "npc-mabbel-marrowdale"
+   ],
+   "key:point:road": [
+    "npc-lubor-strelany",
+    "npc-ravin-wexley",
+    "npc-sefira-daoud"
+   ],
+   "key:polish:spectacl": [
+    "npc-ambrose-penwarden",
+    "npc-dibbo-inkwhistle",
+    "npc-fizzet-ledgerby",
+    "npc-torlak-eyvindsen"
+   ],
+   "key:predict:worst": [
+    "npc-radomek-lednar",
+    "npc-radovan-halvany",
+    "npc-zevrish-oskanth"
+   ],
+   "key:pull:cap": [
+    "npc-nebin-hedgerill",
+    "npc-tovild-hakesdotter",
+    "npc-vannulf-yrvildsen-of-brennvik"
+   ],
+   "key:push:spectacl": [
+    "npc-arnvald-sternsen",
+    "npc-borvak-veltany",
+    "npc-dimity-sedgewick",
+    "npc-dorwin-saltash",
+    "npc-haddie-cobblewick",
+    "npc-iddwal-morgannach",
+    "npc-ithrel-dunning",
+    "npc-plimbee-wheelcombe",
+    "npc-pozzi-brasslow",
+    "npc-tikkel-brassmore",
+    "npc-vashri-kozhessar",
+    "npc-zdirma-hrovany"
+   ],
+   "key:read:aloud": [
+    "npc-varzhok-of-the-kiln-line"
+   ],
+   "key:repeat:word": [
+    "npc-branwedd-cerrigan",
+    "npc-gwythan-tegach",
+    "npc-hanagi-suzu",
+    "npc-jaharun-zuleira-al-merhani",
+    "npc-kasim-tellaru",
+    "npc-lothwen-of-the-rushwater"
+   ],
+   "key:ring:brass": [
+    "npc-bramble-rushbrook",
+    "npc-cryddan-gwaunell",
+    "npc-tamiza-harab"
+   ],
+   "key:sketch:air": [
+    "npc-borvak-veltany",
+    "npc-ilhaza-mureb-al-saffani",
+    "npc-larkspur-quickfallow"
+   ],
+   "key:slap:tabl": [
+    "npc-bazra-of-the-cairns",
+    "npc-bruzha-of-the-kettle-ford",
+    "npc-gurzak-kell",
+    "npc-ruzha-mattock"
+   ],
+   "key:sleep:sitt": [
+    "npc-jamaila-sefet",
+    "npc-karveth-of-the-clinker-line"
+   ],
+   "key:sniff:air": [
+    "npc-bardun-hollowmark",
+    "npc-dornan-heddick",
+    "npc-drovan-mudhollow",
+    "npc-hjalma-ormsdotter",
+    "npc-lirien-saltmarrow",
+    "npc-oswin-fennimore",
+    "npc-rishun-zumrad"
+   ],
+   "key:sniff:wind": [
+    "npc-aelwen-tanllog",
+    "npc-dunrick-lorrimer",
+    "npc-gwenllis-morrach",
+    "npc-hruoda-of-saltcairn",
+    "npc-lirien-saltmarrow",
+    "npc-ruthild-grenner"
+   ],
+   "key:start:sentenc": [
+    "npc-gwennol-brannach",
+    "npc-mabbel-marrowdale",
+    "npc-nesyth-braddallog"
+   ],
+   "key:stat:sum": [
+    "npc-ingra-thalsdottir-of-clan-bremmar",
+    "npc-vesrik-thalaneth",
+    "npc-zhakara-of-the-saltglass-line"
+   ],
+   "key:tap:brass": [
+    "npc-barnet-lowry",
+    "npc-jaharun-zuleira-al-merhani",
+    "npc-maerwen-tanniford",
+    "npc-merrold-hemlock",
+    "npc-wendric-pennyrue"
+   ],
+   "key:tap:counter": [
+    "npc-meadowsweet-of-the-bloom-court",
+    "npc-ostrum-haldsson-of-clan-vettrig",
+    "npc-saefrel-gantry"
+   ],
+   "key:tap:ledger": [
+    "npc-barzid-hunnar",
+    "npc-dorwin-saltash",
+    "npc-skorri-vandsson-of-clan-ulmvar",
+    "npc-toben-rushwhit"
+   ],
+   "key:tap:satchel": [
+    "npc-karveth-of-the-clinker-line",
+    "npc-kazimor-lovrany",
+    "npc-ravin-wexley",
+    "npc-zhakara-of-the-saltglass-line"
+   ],
+   "key:tap:silver": [
+    "npc-grisold-pilsworth",
+    "npc-lisanvel-of-house-varethiel",
+    "npc-rishun-zumrad"
+   ],
+   "key:tap:slat": [
+    "npc-bakhir-samun",
+    "npc-bresana-mlynar",
+    "npc-bruan-steinholt",
+    "npc-zdirma-hrovany",
+    "npc-zekka-of-lampblack-stair"
+   ],
+   "key:tast:pot": [
+    "npc-brugash-of-the-broadmere",
+    "npc-haruf-khalem-al-tarifi"
+   ],
+   "key:tie:knot": [
+    "npc-grozhan-of-the-scorchford",
+    "npc-methra-of-the-ashwillow",
+    "npc-pozzi-brasslow",
+    "npc-seventh-of-the-ferry-silt",
+    "npc-stillest-of-the-bulrush-causeway"
+   ],
+   "key:tip:hat": [
+    "npc-ingulf-sakarsen",
+    "npc-nyrsha-velkanoth"
+   ],
+   "key:touch:key": [
+    "npc-merrit-callard",
+    "npc-sythrene-of-house-sorethiel",
+    "npc-thomasin-grail"
+   ],
+   "key:trac:lin": [
+    "npc-kirrik-of-the-harrier-bluff-flight",
+    "npc-sethrik-vonkaleth",
+    "npc-treek-of-the-skua-cliff-flight"
+   ],
+   "key:turn:hat": [
+    "npc-dedrel-lazany",
+    "npc-gwythan-tegach"
+   ],
+   "key:walk:boundary": [
+    "npc-eilwedd-braddallog",
+    "npc-zorka-lednar"
+   ],
+   "key:walk:hall": [
+    "npc-jaharun-zuleira-al-merhani",
+    "npc-zhagren-of-the-flint-wash",
+    "npc-zharessa-of-the-cinder-line"
+   ],
+   "key:walk:harbour": [
+    "npc-yrvild-haskulfsdotter-of-brennvik",
+    "npc-zafrune-safiya-al-qorrani"
+   ],
+   "key:walk:length": [
+    "npc-eyvor-tolfsdotter",
+    "npc-olvard-brandsen",
+    "npc-smudge"
+   ],
+   "key:weigh:coin": [
+    "npc-ameth-of-the-thornglade",
+    "npc-halvik-durnsson-of-clan-hurnmark",
+    "npc-ingra-thalsdottir-of-clan-bremmar",
+    "npc-sverrik-arnasen"
+   ],
+   "key:whistl:not": [
+    "npc-dunrick-lorrimer",
+    "npc-tegwedd-penlladd"
+   ],
+   "key:writ:dat": [
+    "npc-celandine-of-the-bloom-court",
+    "npc-dulcie-hartshorn",
+    "npc-orrilde-quenstead",
+    "npc-ragga-valdottir-of-clan-keldmoor",
+    "npc-zdivan-gredesk"
+   ],
+   "key:writ:day": [
+    "npc-barnabel-oatridge",
+    "npc-halvik-durnsson-of-clan-hurnmark",
+    "npc-lannet-hurley",
+    "npc-zhakara-of-the-saltglass-line"
+   ],
+   "key:writ:letter": [
+    "npc-sewold-kilnsey",
+    "npc-tiberon-vauclair-of-the-damask-line",
+    "npc-wilmer-harrowley"
+   ],
+   "key:writ:lin": [
+    "npc-ilvarae-of-house-senthavel",
+    "npc-marisel-tunstead",
+    "npc-morza-bellhouse",
+    "npc-wennith-hatch"
+   ],
+   "key:writ:not": [
+    "npc-benedin-ravensby",
+    "npc-brodwin-mosswick",
+    "npc-harriot-seffen",
+    "npc-teshan-graylatch",
+    "npc-ysveline-of-house-saelvaris"
+   ],
+   "key:writ:wax": [
+    "npc-tedrin-gale",
+    "npc-torvunn-gormsen-of-myrrholt",
+    "npc-ysveline-of-house-saelvaris"
+   ]
+  }
+ }
+}

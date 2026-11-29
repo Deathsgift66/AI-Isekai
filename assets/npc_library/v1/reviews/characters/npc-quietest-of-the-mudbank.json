@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-quietest-of-the-mudbank",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:37:37+00:00",
+ "content_hash": "de9a3bf552c5ceb1b918791c49f8e05db3bc0e2f39332e848f04ba121df6ece5",
+ "contracts": {
+  "s38-monster-settlement-diplomat": "afa3d4271b02fcbabcea544a10bc8b3fe718ab1998b327c2df76c94c9d1a6f61"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-monster-settlement-diplomat": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reedhythe's speaker to the human county for sixteen years (facts[0]); keeper of the written customs book (facts[2]).",
+   "source_standard_evidence": "Scholarly envoy: the Inkclaw pool agreement (facts[1]); drainage scheme and Old Grizz's ban backed by facts[3]-[4]. Lizardfolk clutch-name translated, native form Shuhessik in aliases. Shared drainage pressure with Smallest-of-the-Reedmarsh accepted as the species' world condition (rules/species.json) with different stakes.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

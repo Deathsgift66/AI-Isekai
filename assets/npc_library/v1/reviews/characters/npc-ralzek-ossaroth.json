@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-ralzek-ossaroth",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:41:13+00:00",
+ "content_hash": "632806e874b3369f71268acc1972f7411114c9bc890c8ddda432772eb8da6e95",
+ "contracts": {
+  "s45-fireworks-alchemist": "dbb016d7ae62b2ec893ca6d0e8c2bc105e4d4836d8d81bdb2984b42944e0e6c4"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-krek-of-sootlane (same role, 0.20): only the role is shared."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open attractive adult reviewed as a credible romance candidate; confident_direct but never forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s45-fireworks-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fires the Calmarrow Midwinter Feast display nine years at thirty gold (facts[0]); Mewton matched his colours (facts[1]); two salt-weighers suspected (facts[2]); house contract and the Third Signatory (facts[3-4]).",
+   "source_standard_evidence": "Ceremonial display artisan motif; dark elf man 120, apparent 40; no magic, craft colours.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

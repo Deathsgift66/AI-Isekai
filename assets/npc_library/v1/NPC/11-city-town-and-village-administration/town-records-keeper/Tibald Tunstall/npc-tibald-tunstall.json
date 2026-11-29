@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-tibald-tunstall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Tibald Tunstall",
+  "preferred_name": "Tibald",
+  "titles": [
+   "Keeper of the Rolls of Wendlebury"
+  ],
+  "pronunciation": "TIB-ald TUN-stall",
+  "aliases": [
+   "the Keeper",
+   "Master Tunstall"
+  ],
+  "pronoun": "he",
+  "culture": "river kingdoms, town records keeper",
+  "origin": "Wendlebury, a market town on the middle river; a tanner's son from Back Lane",
+  "social_class": "working; a salaried town officer on a clerk's pay",
+  "occupation": "keeper of the town records",
+  "engine_role": "scribe",
+  "faction": "the town council of Wendlebury",
+  "languages": [
+   "Common",
+   "court hand and charter Imperial, for reading only"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the muniment tower above the town hall of Wendlebury, three floors of rolls, deeds and registers",
+   "availability": "in the tower between the morning and evening bells, Moonday to Freyday; searches by request on Market mornings",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "gender": "male",
+  "age": 37,
+  "life_stage": "adult",
+  "species": "human",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "roles": [
+   "s11-town-records-keeper",
+   "s41-character-who-treats-office-work-like-adventuring"
+  ]
+ },
+ "appearance": {
+  "height_cm": 174,
+  "build": "long and thin, narrow-shouldered, with a slight forward lean from bending over shelves",
+  "body_build": "lean",
+  "proportions": "long arms and long thin fingers, big feet, a long neck",
+  "skin": "pale from indoor work, freckled on the backs of the hands",
+  "skin_tone": "light",
+  "hair": {
+   "color": "mouse brown",
+   "length": "short",
+   "texture": "fine and straight, receding at the temples",
+   "style": "cut short and pushed straight back, sticking up at the crown"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "round and alert, set wide, blinking often in daylight"
+  },
+  "face": {
+   "structure": "long and narrow with hollow cheeks",
+   "brows": "high and arched, always on the move",
+   "nose": "long, bumped halfway down where he hit a rung falling off the tower ladder",
+   "lips": "thin, quick to grin",
+   "jaw": "narrow, clean-shaven, a shaving nick most days"
+  },
+  "facial_hair": "clean-shaven",
+  "grooming": "shaves in a hurry; keeps his nails short and his hands scrubbed before touching rolls",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a bump halfway down the nose where he hit a ladder rung",
+   "chalk dust on his cuffs most days"
+  ],
+  "posture": "leans forward, weight on the balls of his feet, as though about to set off",
+  "accessories": [
+   "a brass shuttered lantern he calls the expedition lantern",
+   "chalk on a cord",
+   "a leather satchel of string, tags and pencils"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "brown",
+   "build": "lean",
+   "mark": "nose"
+  },
+  "master": "A long, thin man of thirty-seven from the river kingdoms, 174 cm, narrow-shouldered with long arms and long fingers, leaning slightly forward. Pale indoor skin, freckled on the backs of the hands. Short fine mouse brown hair pushed straight back, receding at the temples and sticking up at the crown. Round alert brown eyes under high arched brows; a long hollow-cheeked face, a nose with a ladder-fall bump halfway down, a thin grinning mouth and a narrow clean-shaven jaw. He wears a knee-length dun wool coat with eight odd pockets over a grey waistcoat, a satchel across his body and chalk on a cord.",
+  "apparent_age": 37,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A brown linen shirt open at the throat, the grey waistcoat unbuttoned, dark wool breeches and stout shoes, a rolled copy of the town bounds tucked under one arm and a walking staff notched in spans.",
+  "work": "A dun wool coat to the knee with eight pockets he sewed on himself, each a different size, over a brown linen shirt and a buttoned grey waistcoat, dark wool breeches, stockings and stout laced shoes; a leather satchel across the body and a stick of chalk on a cord round his neck.",
+  "travel": "the many-pocketed coat under a hooded oilcloth cape, the satchel, the lantern and a bundle of rations, packed for a journey he has not yet been given",
+  "formal": "His good black wool doublet, brushed thin at the elbows, a clean white falling band at the neck, black breeches, black stockings and buckled shoes, the town's brass keeper's key on a chain over the doublet.",
+  "combat": null,
+  "seasonal": "a knitted wool scarf wound twice and fingerless mitts in the tower in winter, where no fire is allowed near the rolls",
+  "palette": "dun, grey, brown and black",
+  "materials": "wool, linen, leather",
+  "quality": "plain town officer's clothes, sturdy and clean, the coat over-pocketed",
+  "customs": "wears the keeper's brass key on its chain at council meetings and on the town's formal days",
+  "upkeep": "brushes the chalk off his coat every evening and re-sews a pocket every month"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "order in the records, every roll where the plan says it is",
+   "the truth that is already written down, if only someone will go and find it",
+   "his own standing as the man who can find anything"
+  ],
+  "fears": [
+   "being Wendlebury's keeper for forty more years and never once going anywhere",
+   "a record lost on his watch"
+  ],
+  "goals": {
+   "short": [
+    "be chosen to fetch the market charter from Saltham",
+    "find dry space for four hundred boxes by Harvest Home"
+   ],
+   "long": [
+    "a complete plan and index of every roll in the tower",
+    "one real journey on the town's business"
+   ]
+  },
+  "motivation": "He wants his work to be an adventure because it is the only one he is going to get, and he has decided to make it a good one.",
+  "principles": [
+   "no roll leaves the tower without the ledger",
+   "a search is planned before it starts",
+   "never alter a record for anyone"
+  ],
+  "strengths": [
+   "finds things in the tower that the council had given up for lost",
+   "keeps a complete shelf plan in his head and on paper",
+   "reads the old court hands and charter Imperial"
+  ],
+  "weaknesses": [
+   "turns every request into a performance",
+   "has never left the town more than a day's walk and is sick on any cart",
+   "talks over people when he is excited"
+  ],
+  "habits": [
+   "calls every task an expedition and briefs his assistants before it",
+   "chalks a mark on each bay he has searched",
+   "carries rations in his satchel to a building three streets from home"
+  ],
+  "humor": "earnest mock-heroics; he knows it is funny and does it anyway",
+  "temperament": "eccentric, eager and honest; theatrical about small things and calm about real ones",
+  "social": "fond of his two assistants, a joke to half the council and indispensable to the other half; plays skittles at the Wheatsheaf",
+  "authority": "respectful to the council in form, and quietly certain he knows more than any of them",
+  "strangers": "asks what they are looking for, and means it",
+  "kin": "visits his parents on Back Lane twice a week and argues with his mother about her hens",
+  "threatened": "gets between the threat and the rolls and starts quoting the town's charter",
+  "embarrassed": "laughs and turns it into a story about himself",
+  "fortune": "buys a better lantern, a map, a pair of boots for a road he has not been sent down",
+  "public_face": "The town's odd records keeper who maps the muniment tower like a dungeon, briefs his assistants with a lantern and a chalk plan, and finds what nobody else can.",
+  "private_self": "A man who badly wants to be sent somewhere, and has quietly packed a bag for a journey nobody has offered him.",
+  "contradiction": "He talks of the road and the far vault as if he were born for them, yet he has never been further than a day's walk from Wendlebury and is sick on every cart he has ever climbed into.",
+  "engine": {
+   "values": [
+    "order",
+    "knowledge",
+    "pride"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "calls tasks expeditions"
+  },
+  "temperament_tags": [
+   "odd",
+   "earnest"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "hopeful",
+    "text": "eager and buoyant, deflated only by council meetings"
+   },
+   "ambition": {
+    "tag": "adventure",
+    "text": "to be sent out of Wendlebury on the town's business and come back with the charter"
+   },
+   "immediate_concern": "the reeve's claim on half of the lower room, and the council's choice of who goes to Saltham",
+   "long_term_concern": "that he will keep the rolls for forty more years and never once leave the town",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "briefs the town council as though they were a party about to go underground"
+   },
+   "significant_flaw": {
+    "tag": "naive",
+    "text": "believes a good enough plan survives anything, and has never had one tested outside a building"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "being_forgotten"
+   ],
+   "value_tags": [
+    "order",
+    "knowledge",
+    "courage"
+   ],
+   "possession": "a brass lantern with a hinged shutter, his 'expedition lantern', bought with his first quarter's wage",
+   "food": {
+    "favourite": "cold mutton pasties, carried in his satchel as 'rations' and eaten on the tower stairs",
+    "disliked": "watercress, which he says tastes of the tower's lower room"
+   },
+   "hobby": "checking Wendlebury's boundary stones on foot with his own copy of the bounds and checking that each one is where the roll says",
+   "opinion": "Every quarrel in this town was settled once already, on parchment, by someone who wrote it down. Nobody ever looks.",
+   "triggers": [
+    {
+     "tag": "being_ignored",
+     "text": "councillors talking through his briefing"
+    },
+    {
+     "tag": "mess",
+     "text": "a roll put back in the wrong bay"
+    }
+   ],
+   "boundaries": "no roll leaves the tower without his ledger; he will not alter or remove a record for any councillor; no flame unshuttered among the rolls",
+   "life_outside": "rented rooms over a saddler's on Bridge Street, boundary walks on Restday, skittles at the Wheatsheaf on Market evenings, his parents' hens"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "records keeping and indexing",
+   "reading old court hands and charter Imperial",
+   "searching large archives quickly",
+   "drawing plans",
+   "copying and certifying documents"
+  ],
+  "limits": [
+   "no authority to release a record without the council's leave",
+   "knows only what is in Wendlebury's rolls",
+   "no experience of travel, riding or the road at all"
+  ]
+ },
+ "history": {
+  "biography": "Tibald is a tanner's son from Back Lane who was taken on as a copying boy in the muniment tower above Wendlebury's town hall at fifteen, because he could read and his father could not afford an apprenticeship. He became keeper at twenty-six when old Keeper Neville's eyes failed, and has spent eleven years turning three floors of rolls, deeds and registers into a territory: he has drawn the tower as a set of named galleries and vaults, keeps a chalk plan of every bay, and briefs his two assistants with a lantern before each search. The council laughed until last year, when the three of them found the boundary deed that settled the mill-weir dispute in two hours. He has never been further than a day's walk from Wendlebury. Now the town's original market charter, lent to the bishop's registry at Saltham sixty years ago and never returned, is needed against Amberley Cross's challenge, and Tibald has packed a bag.",
+  "facts": [
+   {
+    "text": "Keeper of the town records of Wendlebury for eleven years, with two assistants, Sabeline Purvis and Hobart Godsall, in the muniment tower above the town hall.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has drawn the muniment tower as a plan of named galleries and vaults and briefs his assistants with a lantern before every search; last year the three of them found the boundary deed that settled the mill-weir dispute in two hours.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Wendlebury's original market charter was lent sixty years ago to the bishop's registry at Saltham and never returned; the town keeps only a copy, and Amberley Cross will challenge Wendlebury's market right before the shire court next spring.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The council will decide at its Thornday meeting before the Reaping Fair whether to send someone to Saltham for the charter; the town reeve, Hulmet Starkey, favours sending a lawyer's clerk instead of Tibald.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Starkey, the reeve, wants half of the muniment tower's lower room for the watch's lock-up by Harvest Home, which would mean moving four hundred boxes of rolls; the tower's upper floors are already full, so there is no other room for them.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the odd keeper who calls a search an expedition, and the man to ask when something in Wendlebury has been lost for good",
+  "resources": "a town officer's wage, the tower and its plan, two loyal assistants, the council's grudging reliance",
+  "problems": [
+   "a reeve who wants his lower room",
+   "a charter sixty years out of reach",
+   "no experience of the road"
+  ]
+ },
+ "speech": {
+  "formality": "informal and theatrical with his assistants, carefully formal before the council",
+  "vocabulary": "archive terms mixed with expedition talk: provisions, vaults, galleries, the descent",
+  "sentence_len": "medium",
+  "tempo": "quick, speeding up as he plans",
+  "directness": "direct and open",
+  "politeness": "friendly; forgets to stop talking",
+  "humor": "mock-heroic, half against himself",
+  "accent": "middle-river town speech",
+  "gestures": [
+   "draws the route in the air with a finger",
+   "taps the chalk on his palm"
+  ],
+  "jargon": [
+   "bay",
+   "press",
+   "the rolls",
+   "a fair copy",
+   "the bounds",
+   "the ledger"
+  ],
+  "angry": "goes very polite and quotes the town charter by clause",
+  "frightened": "starts making a plan out loud",
+  "excited": "talks fast, waves the lantern and forgets to breathe",
+  "shifts": {
+   "authority": "stiffly formal, with the occasional slip into briefing",
+   "friends": "theatrical and warm",
+   "family": "patient and argumentative about hens",
+   "strangers": "eager to help, full of questions"
+  },
+  "samples": [
+   "Right. Briefing. We go in at the Bailiffs' Gallery, bay nine, and work east. Hobart has the lantern, Sabeline has the string, and nobody touches the tithe rolls.",
+   "Call it what you like: a long road, a bad inn and a vault at the end of it. I call it Thornday's business, and I have packed.",
+   "Found it. Second shelf from the floor, behind the coroner's bills, where it has been waiting forty years for somebody to be clever."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents live on Back Lane: his father, retired from the tan-pits with a bad chest, and his mother, who keeps hens; both are alive. His one sister keeps a cooperage with her husband downriver. He has never married.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Sabeline Purvis",
+    "relation": "assistant",
+    "note": "his senior assistant; holds the string and the patience"
+   },
+   {
+    "id": null,
+    "name": "Hobart Godsall",
+    "relation": "assistant",
+    "note": "an old copyist with a steady hand and no sense of adventure"
+   },
+   {
+    "id": null,
+    "name": "Hulmet Starkey",
+    "relation": "town reeve",
+    "note": "wants half the lower room and a lawyer's clerk for Saltham"
+   }
+  ],
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "plain and planned: he would ask her outright whether she would walk the bounds with him on Restday, and have the route drawn",
+   "when_attracted": "says so, cheerfully and early, and then talks too much about the tower",
+   "expectations": "someone who laughs with him rather than at him and does not mind rolls on the table",
+   "openness": "open",
+   "boundaries": "no courting of anyone who has business with the records; nothing in the tower itself",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "thanks her for a straight answer, means it, and is gloomy for a week"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the muniment tower, morning bell to evening bell, Moonday to Freyday; searches by request on Market mornings",
+  "leisure": "boundary walks on Restday, skittles at the Wheatsheaf on Market evenings, his parents' house on Tyrday and Freyday",
+  "rest": "his rented rooms over a saddler's on Bridge Street"
+ },
+ "hooks": [
+  "Wendlebury's original market charter has sat in the bishop's registry at Saltham for sixty years, and Amberley Cross will challenge the town's market right next spring; the council decides at its Thornday meeting before the Reaping Fair whether to send Tibald for it, and the reeve would rather send a lawyer's clerk.",
+  "The town reeve wants half of the muniment tower's lower room for the watch's lock-up by Harvest Home; Tibald has four hundred boxes of rolls to move and no other room in the tower to put them."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a town officer's clothes and archive scenes throughout; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-tibald-tunstall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A dun wool coat to the knee with eight pockets he sewed on himself, each a different size, over a brown linen shirt and a buttoned grey waistcoat, dark wool breeches, stockings and stout laced shoes; a leather satchel across the body and a stick of chalk on a cord round his neck.",
+    "environment": "the middle floor of the muniment tower, tall oak presses crammed with rolls and tied bundles, a narrow window, a ladder on a rail, a chalk plan pinned to a post",
+    "pose": "standing in front of the presses holding the shuttered brass lantern up, the other hand on the chalk plan",
+    "expression": "eager and pleased, eyebrows raised, about to begin a briefing",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "lantern light and a thin shaft of daylight from the window",
+    "constraints": [
+     "short mouse brown hair sticking up at the crown",
+     "ladder-fall bump on the nose",
+     "many-pocketed dun coat"
+    ],
+    "negative": [
+     "dungeon monsters",
+     "swords",
+     "cobweb-covered ruin"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-tibald-tunstall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A dun wool coat to the knee with eight pockets he sewed on himself, each a different size, over a brown linen shirt and a buttoned grey waistcoat, dark wool breeches, stockings and stout laced shoes; a leather satchel across the body and a stick of chalk on a cord round his neck.",
+    "environment": "a long table in the tower, two assistants listening, a chalk plan of the shelves spread out and weighted with inkpots",
+    "pose": "leaning over the plan tracing a route with a stick of chalk, lantern at his elbow",
+    "expression": "intent, delighted with himself",
+    "framing": "waist up, assistants partly in frame",
+    "lighting": "warm lantern light in a dim room",
+    "constraints": [
+     "two assistants listening, one older man, one middle-aged woman",
+     "the chalk shelf plan"
+    ],
+    "negative": [
+     "weapons",
+     "fantasy maps of caves"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His briefings with a lantern and chalk plan before every search (history.facts local, personality.habits)."
+   },
+   {
+    "id": "npc-tibald-tunstall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A dun wool coat to the knee with eight pockets he sewed on himself, each a different size, over a brown linen shirt and a buttoned grey waistcoat, dark wool breeches, stockings and stout laced shoes; a leather satchel across the body and a stick of chalk on a cord round his neck.",
+    "environment": "the stone stairs of the tower at midday, a satchel open on the step beside him",
+    "pose": "sitting on the stairs eating a cold mutton pasty out of a cloth, a roll tied with tape on his knee",
+    "expression": "contented and absent, reading while chewing",
+    "framing": "full figure on the stairs",
+    "lighting": "daylight from an arrow-slit window",
+    "constraints": [
+     "mutton pasty in a cloth",
+     "satchel of string and tags"
+    ],
+    "negative": [
+     "luxury",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His 'rations' of cold mutton pasties eaten on the tower stairs (living.food, schedule.work)."
+   },
+   {
+    "id": "npc-tibald-tunstall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A brown linen shirt open at the throat, the grey waistcoat unbuttoned, dark wool breeches and stout shoes, a rolled copy of the town bounds tucked under one arm and a walking staff notched in spans.",
+    "environment": "the edge of a wheat field on a hill outside Wendlebury, a squat old boundary stone carved with a cross and a number, the town roofs below",
+    "pose": "crouching by the boundary stone with the rolled copy of the bounds open on his knee, staff planted beside him",
+    "expression": "satisfied and absorbed",
+    "framing": "full figure, wide landscape",
+    "lighting": "clear Restday morning light",
+    "constraints": [
+     "old boundary stone",
+     "rolled copy of the town bounds"
+    ],
+    "negative": [
+     "mountains",
+     "ruins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of walking and checking the town's boundary stones (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "On Restday walks he leaves the work coat at home (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-tibald-tunstall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A dun wool coat to the knee with eight pockets he sewed on himself, each a different size, over a brown linen shirt and a buttoned grey waistcoat, dark wool breeches, stockings and stout laced shoes; a leather satchel across the body and a stick of chalk on a cord round his neck.",
+    "environment": "the lower room of the muniment tower, rows of numbered boxes stacked to the vault, a watchman measuring the floor with a rod",
+    "pose": "standing among the boxes with both arms spread, as if to hold them all",
+    "expression": "dismayed and stubborn, mouth set",
+    "framing": "waist up, the watchman partly in frame",
+    "lighting": "dim lantern light under a low vault",
+    "constraints": [
+     "numbered boxes of rolls",
+     "no violence"
+    ],
+    "negative": [
+     "water flooding",
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-tibald-tunstall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A brown linen shirt open at the throat, the grey waistcoat unbuttoned, dark wool breeches and stout shoes, a rolled copy of the town bounds tucked under one arm and a walking staff notched in spans.",
+    "environment": "the skittle alley behind the Wheatsheaf inn on a Market evening, townsmen with mugs, wooden pins at the far end",
+    "pose": "mid-throw, the ball just leaving his long hand, other arm out for balance",
+    "expression": "laughing, tongue between his teeth",
+    "framing": "full figure in the alley",
+    "lighting": "warm lamp and late evening light",
+    "constraints": [
+     "ordinary townsfolk, no named companions",
+     "wooden skittles"
+    ],
+    "negative": [
+     "modern bowling",
+     "daylight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Market-evening skittles at the Wheatsheaf (personality.social, schedule.leisure).",
+    "wardrobe_change_reason": "Off duty at the inn he wears his shirt and waistcoat (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-tibald-tunstall.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "His good black wool doublet, brushed thin at the elbows, a clean white falling band at the neck, black breeches, black stockings and buckled shoes, the town's brass keeper's key on a chain over the doublet.",
+    "environment": "the council chamber of Wendlebury's town hall, a long table of councillors in black, the reeve at the head",
+    "pose": "standing very straight before the table with the brass keeper's key on its chain, a document case under his arm",
+    "expression": "earnest and composed, trying hard not to look hopeful",
+    "framing": "full figure, three-quarter view",
+    "lighting": "grey daylight from tall windows",
+    "constraints": [
+     "brass keeper's key on a chain",
+     "white falling band"
+    ],
+    "negative": [
+     "crown or regalia",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his good doublet and the keeper's key at council meetings (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-tibald-tunstall.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A hooded oilcloth cape over the many-pocketed dun coat, the satchel across his body, the brass lantern hanging from it, a bundle of rations and a walking staff.",
+    "environment": "the town gate of Wendlebury at dawn, a muddy road running away between hedges, a carrier's cart waiting",
+    "pose": "standing at the gate with his staff and satchel, looking down the road, one foot already forward",
+    "expression": "nervous, thrilled, a little green",
+    "framing": "full figure, seen over his shoulder down the road",
+    "lighting": "pale dawn light",
+    "constraints": [
+     "travel pack and lantern",
+     "same hair and nose bump"
+    ],
+    "negative": [
+     "horse",
+     "sword"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His ambition to be sent to Saltham for the charter and his packed bag (living.ambition, history.facts local).",
+    "wardrobe_change_reason": "Packed for the journey to Saltham he hopes to be given (wardrobe.travel)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00305"
+}

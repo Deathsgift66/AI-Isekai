@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-gwenlor-tirallach",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:55:12+00:00",
+ "content_hash": "5dbca2ce7e5b3dbe13d3fa26ccb03db13c3cf38ad7c810df22f252a7519a83ff",
+ "contracts": {
+  "s08-exiled-princess": "92e864e2195dd4443261b0c9eebc5a885347a866526c86b906d53bd16a309b19"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Smoked trout with horseradish duplicates Ailith Brennard (-1 originality; accepted as ordinary food)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s08-exiled-princess": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Owner of Tirallach's coach yard by Corrabey's north gate, six coaches and twenty horses (facts[1]); the mail-coach tender (facts[4]).",
+   "source_standard_evidence": "Human woman 29 (bracket 20-40); princess rebuilding independently motif: the purge, seal and envoy are backed (facts[0], facts[3]); refuses the Moorsworn (facts[2]). Single, open, attractive, confident_direct but not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

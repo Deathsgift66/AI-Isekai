@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-kresna-volkany",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:06:52+00:00",
+ "content_hash": "e2a6c621beeee81da54bdb4e731c0794706f46ffda1375d34d84816b145a8f3c",
+ "contracts": {
+  "s22-market-stall-owner": "01549ed9851c88f8ba9c6ae29cfb8d81381033842cb562a49053b472114cd422"
+ },
+ "findings": [
+  {
+   "id": "two-samples",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Only two speech samples."
+  },
+  {
+   "id": "name-the-price",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'Names a price before she is asked' echoes the reference Gammet's signature habit."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-market-stall-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Third pitch under the clock-arch on Vlasek Square: tin and iron pots, ladles, Mirnek pottery seconds; buys Moonday, sells Tyrday and Market.",
+   "source_standard_evidence": "Outspoken bargain merchant (motif 3), woman, distinct niche and schedule.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

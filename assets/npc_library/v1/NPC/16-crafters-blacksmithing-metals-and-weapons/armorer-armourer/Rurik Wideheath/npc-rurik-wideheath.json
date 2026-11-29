@@ -1,0 +1,550 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-rurik-wideheath",
+ "status": "complete",
+ "identity": {
+  "full_name": "Rurik Wideheath",
+  "preferred_name": "Rurik",
+  "titles": [],
+  "pronunciation": "ROO-rik WIDE-heeth",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "beastkin",
+  "kindred": "wolf beastkin",
+  "culture": "wolf-kindred, frontier town smithy",
+  "origin": "the Wideheath steading on the moor road above Gorse Gate",
+  "social_class": "working; owner of a one-forge armoury",
+  "class_band": "working",
+  "occupation": "armourer, fitting beastkin bodies",
+  "roles": [
+   "s16-armorer-armourer"
+  ],
+  "engine_role": "smith",
+  "faction": "the beastkin hall-moot of Gorse Gate; supplier to the frontier garrison",
+  "languages": [
+   "Common",
+   "Kindred-speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "town"
+   ],
+   "site": "Wideheath's armoury beside the north gate, Gorse Gate",
+   "availability": "in the fitting room and forge from the morning bell to dusk, Moonday to Market; at the hall-moot on the first Restday of the month",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 186,
+  "build": "deep-chested and heavy-shouldered, thick arms, a slight stoop from bending over fittings",
+  "body_build": "muscular",
+  "proportions": "long arms and long back, broad hands with short dark claws he files blunt",
+  "skin": "tanned, with a dusting of dun-brown fur along the forearms and the backs of the hands",
+  "skin_tone": "tan",
+  "hair": {
+   "color": "dun-brown, darker along the crown",
+   "length": "collar-length",
+   "texture": "thick and coarse",
+   "style": "pushed straight back from the brow, left loose round the ears"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "round and wide-set, reflective in low light"
+  },
+  "face": {
+   "structure": "broad and long, a strong muzzle-like jaw",
+   "brows": "thick and dun-brown, raised in worry most of the time",
+   "nose": "broad and dark-tipped",
+   "lips": "full, quick to smile",
+   "jaw": "long and heavy, the canines long"
+  },
+  "facial_hair": "short dun-brown stubble along the jaw that never quite becomes a beard",
+  "species_features": "wolf beastkin: tall upright furred dun-brown ears, a thick bushy dun-brown tail, amber reflective eyes, long canines, short dark claws",
+  "marks": [
+   "a bare patch in the fur of the left forearm where a hot rivet burned him",
+   "the tip of the right ear bent forward from an old fold"
+  ],
+  "posture": "leans in when he listens, ears turned forward, tail low and slow",
+  "grooming": "brushes the scale and grit out of his tail every night; files his claws blunt every Restday",
+  "accessories": [
+   "a knotted measuring cord round his neck",
+   "a stub of tailor's chalk behind the right ear"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "ear"
+  },
+  "master": "A tall, deep-chested wolf beastkin man, 186 cm, heavy-shouldered and thick-armed with a slight stoop. Tanned skin with dun-brown fur on the forearms and backs of the hands; broad hands with short dark claws filed blunt. Thick coarse dun-brown hair, darker along the crown, pushed straight back and loose round tall upright furred ears; the tip of the right ear bends forward. Wide-set round amber eyes, thick worried dun-brown brows, a broad dark-tipped nose, a long heavy jaw with short stubble and long canines, a quick smile. A thick bushy dun-brown tail. He wears a buff leather apron over a faded blue linen shirt, grey wool breeches slit for the tail, a tool belt of awls and rivet sets, and scuffed ankle boots.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A faded blue linen shirt under a brown wool waistcoat, grey wool breeches slit for the tail, a knotted measuring cord round his neck and scuffed ankle boots.",
+  "work": "A heavy buff leather apron with a split skirt over a faded blue linen shirt, sleeves pushed to the elbow, grey wool breeches with a slit let into the seat for his tail, a tool belt hung with awls, rivet sets and a tape of knotted cord, and scuffed ankle boots.",
+  "travel": "a long oiled-wool coat with a vent at the back for his tail, and a wide-brimmed hat pushed back behind his ears",
+  "formal": "A dark brown wool doublet with horn buttons, clean grey breeches, a tail-cuff of plain bronze and his good boots, for the hall-moot.",
+  "combat": "a mail shirt of his own cut, with a tail-guard of overlapping plates, which he has worn only to show customers how it moves",
+  "seasonal": "a sheepskin-lined jerkin in winter and a felt hat with earholes cut in it",
+  "palette": "faded blue, buff, grey, brown",
+  "materials": "linen, wool, leather",
+  "quality": "sturdy, well mended",
+  "customs": "wolf-kindred men at the hall-moot wear a plain metal tail-cuff as a sign of a free family",
+  "upkeep": "darns his own shirts badly"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": -1,
+   "sociability": 1
+  },
+  "values": [
+   "armour that lets a body move the way it was born to",
+   "his customers' safety more than their coin",
+   "the Wideheath family name his grandparents chose"
+  ],
+  "fears": [
+   "a fitting he got wrong costing someone their life",
+   "being taken for the hired hand in his own shop"
+  ],
+  "goals": {
+   "short": [
+    "name a price for the garrison's fourteen mail shirts by the next Market day",
+    "paint his own name on the shop sign"
+   ],
+   "long": [
+    "a pattern book of beastkin armour fittings that other armourers can use",
+    "a second forge and a beastkin apprentice"
+   ]
+  },
+  "motivation": "He wants beastkin fighters to have armour that fits them as well as human armour fits humans, and to be known as the one who made it.",
+  "principles": [
+   "every piece is fitted on the body that will wear it",
+   "a tail-guard that stops a tail from moving is worse than none",
+   "never send a customer out in something that pinches"
+  ],
+  "strengths": [
+   "fits mail and plate to tails, muzzles, long arms and digitigrade legs",
+   "patient with nervous customers",
+   "a quick, clean riveter"
+  ],
+  "weaknesses": [
+   "cannot name a price without hedging and dropping it",
+   "lets people talk over him in his own shop",
+   "agrees to more work than he can finish"
+  ],
+  "habits": [
+   "hums under his breath before he answers a question",
+   "measures everyone he meets with his eyes, arms, shoulders, tail",
+   "rubs the bent tip of his right ear when he is embarrassed"
+  ],
+  "humor": "gentle and self-deprecating, mostly at his own expense",
+  "temperament": "friendly, patient and eager to please; flusters easily and apologises too much",
+  "social": "liked across the town; friends with the beastkin hall-moot, the garrison's scouts and the tanner Ysolt Merrick",
+  "authority": "polite to the garrison officers and anxious to keep their custom",
+  "strangers": "a big smile and a question about what they need",
+  "kin": "visits his parents at the Wideheath steading every month and brings them news of the town",
+  "threatened": "flattens his ears and steps back, then holds his ground if anyone else is in danger",
+  "embarrassed": "rubs the bent tip of his ear and laughs",
+  "fortune": "buys a second anvil and takes on an apprentice",
+  "public_face": "The friendly wolf-kindred armourer by the north gate who can fit mail to a tail and a muzzle, and who will talk your ear off about it.",
+  "private_self": "A man who still flinches when a human customer walks past him to ask his journeyman for the master, and who has never once corrected them.",
+  "contradiction": "He wants to be known as the master of his own shop, yet every time a customer mistakes his journeyman for the master he lets it stand rather than cause a moment's awkwardness.",
+  "engine": {
+   "values": [
+    "safety",
+    "family",
+    "pride"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "hums before he answers"
+  },
+  "temperament_tags": [
+   "friendly",
+   "shy"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "cheerful and busy, anxious only around money and being overlooked"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "a pattern book of beastkin fittings that outlives him"
+   },
+   "immediate_concern": "the garrison quartermaster wants a price for fourteen mail shirts for wolf- and bear-kindred scouts by the next Market day, and he has not named one",
+   "long_term_concern": "whether his shop will ever be known by his name rather than as the place with the human journeyman",
+   "everyday_flaw": {
+    "tag": "indecisive",
+    "text": "hedges every price, then drops it before the customer has even asked"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "lets customers and officers walk over him rather than risk displeasing them"
+   },
+   "fear_tags": [
+    "failure",
+    "being_ordinary"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "compassion",
+    "family"
+   ],
+   "possession": "a canvas roll of paper patterns for tails, ears and muzzles, every one traced from a real customer",
+   "food": {
+    "favourite": "venison sausage black with pepper, grilled on the forge coals",
+    "disliked": "sugared almonds, which stick in his teeth"
+   },
+   "hobby": "playing a battered hurdy-gurdy on the armoury bench of an evening, badly",
+   "opinion": "Most beastkin who die in mail die because it was cut for a human and they could not turn their heads.",
+   "triggers": [
+    {
+     "tag": "being_ignored",
+     "text": "a customer asking his journeyman where the master is"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "someone forcing a beastkin into a human helmet with the ears folded"
+    }
+   ],
+   "boundaries": "will not fit anyone in a hurry; will not discuss his grandparents' collar-years with strangers",
+   "life_outside": "his hurdy-gurdy, the hall-moot, monthly visits to his parents' steading, and long evenings drinking cider with Ysolt Merrick"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "mail and plate fitting for beastkin anatomy",
+   "riveting and mail repair",
+   "leather strapping and padded arming wear",
+   "measuring and pattern-cutting"
+  ],
+  "limits": [
+   "cannot forge a breastplate from a single sheet; buys his plate rough from a town smith",
+   "hopeless at quoting and bargaining",
+   "keeps poor accounts"
+  ]
+ },
+ "history": {
+  "biography": "Rurik was born at the Wideheath steading on the moor road above Gorse Gate, the son of a wolf-kindred drover and a weaver. His grandparents chose the name Wideheath at the Collarbreak, for the open heath where they first slept free. He was apprenticed at fifteen to a human armourer in Gorse Gate who made helmets that crushed beastkin ears, and spent his evenings re-cutting the pieces for the scouts. At twenty-six he opened his own armoury beside the north gate, twelve years ago, fitting mail and plate to tails, muzzles and long arms. Last spring he hired a human journeyman, Benet Larrow, to keep up with the garrison work, and since then human customers have walked past Rurik to ask Benet for the master; Rurik has never corrected them. This month the garrison quartermaster, Maud Tennick, asked him for a price on fourteen mail shirts with tail-guards for the wolf- and bear-kindred scouts, to be delivered by Long Light, and wants his figure by the next Market day.",
+  "facts": [
+   {
+    "text": "Has kept Wideheath's armoury beside the north gate of Gorse Gate for twelve years, fitting armour to beastkin bodies.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The garrison quartermaster, Maud Tennick, has asked him for a price on fourteen mail shirts with tail-guards for the wolf- and bear-kindred scouts, to be delivered by Long Light, and wants his figure by the next Market day; he has not named one.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Since he hired the human journeyman Benet Larrow last spring, human customers have often asked Benet for the master; Rurik has never corrected them.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Bought a pot of sign paint at Thaw to put his own name above the door, and has not yet opened it.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "friendly, careful, slow to quote and the only armourer on the frontier who fits beastkin properly",
+  "resources": "a one-forge armoury and fitting room, a roll of patterns, a modest stock of mail and padded jacks",
+  "problems": [
+   "a garrison price he cannot bring himself to name",
+   "a shop customers think belongs to his journeyman",
+   "too much work"
+  ]
+ },
+ "speech": {
+  "formality": "friendly and familiar; tries for formal with officers and loses it",
+  "vocabulary": "fitting words, body parts, rivets and straps; plain otherwise",
+  "sentence_len": "short",
+  "tempo": "quick",
+  "directness": "hesitant about money, direct about fit",
+  "politeness": "very polite",
+  "humor": "gentle, at his own expense",
+  "accent": "moorland Common with the soft growl of the wolf-kindred",
+  "gestures": [
+   "rubs the bent tip of his ear",
+   "holds his arms out to show how a piece should move"
+  ],
+  "jargon": [
+   "tail-guard",
+   "lames",
+   "gusset",
+   "arming jack",
+   "the turn of the neck"
+  ],
+  "angry": "his ears go flat and he speaks very slowly",
+  "frightened": "talks faster and apologises",
+  "excited": "his tail moves and he forgets to stop talking",
+  "shifts": {
+   "authority": "polite and over-eager",
+   "friends": "chatty and teasing",
+   "family": "easy and affectionate",
+   "strangers": "warm and curious"
+  },
+  "samples": [
+   "Mm. Turn your head for me? All the way. There. That's where the mail will bite you, see. I'll put a gusset in.",
+   "The price? Well. It depends. Say ... no, that's too much. Let me think about it.",
+   "No, no, Benet's my journeyman. I'm the ... it's my shop. Sorry. What did you need?"
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried. His parents, Hroth, a retired drover, and Ama, a weaver, live at the Wideheath steading on the moor road; his elder sister Kesta drives cattle on the southern road and is seldom home. His grandparents, who chose the Wideheath name at the Collarbreak, are buried at the steading.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Benet Larrow",
+    "relation": "journeyman",
+    "note": "human journeyman hired last spring; often mistaken for the master"
+   },
+   {
+    "id": null,
+    "name": "Maud Tennick",
+    "relation": "garrison quartermaster",
+    "note": "wants his price on fourteen mail shirts by the next Market day"
+   },
+   {
+    "id": null,
+    "name": "Ysolt Merrick",
+    "relation": "friend",
+    "note": "tanner who supplies his strapping leather and drinks cider with him"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would offer to fix something of hers, then take three weeks to work up to asking her to the hall-moot supper",
+   "when_attracted": "talks even more, drops things, and his tail gives him away",
+   "expectations": "someone patient, who does not mind forge burns and long evenings of bad music",
+   "openness": "gradual",
+   "boundaries": "will not court a customer while a fitting is unfinished; will not be laughed at for his kindred",
+   "jealousy": "low",
+   "marriage_interest": "eager",
+   "rejection": "apologises for asking, goes red under the fur, and is just as friendly the next day"
+  }
+ },
+ "schedule": {
+  "work": "the fitting room and forge from the morning bell to dusk, Moonday to Market",
+  "leisure": "the hurdy-gurdy on the armoury bench of an evening; cider with Ysolt Merrick on Freyday nights; the hall-moot on the first Restday of the month",
+  "rest": "the room behind the armoury; his parents' steading one Restday a month"
+ },
+ "hooks": [
+  "The garrison quartermaster wants his price for fourteen mail shirts with tail-guards, to be delivered by Long Light, by the next Market day, and he still has not named one.",
+  "Human customers keep asking his journeyman Benet for the master, and Rurik has never corrected them."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an armourer at work; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-rurik-wideheath.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A heavy buff leather apron with a split skirt over a faded blue linen shirt, sleeves pushed to the elbow, grey wool breeches with a slit let into the seat for his tail, a tool belt hung with awls, rivet sets and a tape of knotted cord, and scuffed ankle boots.",
+    "environment": "Wideheath's armoury by the north gate, a mail shirt with a tail-guard on a wooden form, helmets with ear-housings on pegs",
+    "pose": "standing beside the armour form with one hand on its shoulder, ears forward",
+    "expression": "open and friendly, a little anxious",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "daylight from a wide shop window",
+    "constraints": [
+     "bent tip of the right ear",
+     "bushy dun-brown tail",
+     "amber eyes",
+     "chalk behind the ear"
+    ],
+    "negative": [
+     "full plate on himself",
+     "drawn weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-rurik-wideheath.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A heavy buff leather apron with a split skirt over a faded blue linen shirt, sleeves pushed to the elbow, grey wool breeches with a slit let into the seat for his tail, a tool belt hung with awls, rivet sets and a tape of knotted cord, and scuffed ankle boots.",
+    "environment": "the fitting room, a fox-kindred scout standing in a half-fitted mail shirt",
+    "pose": "kneeling to mark a tail-guard with chalk while the scout turns",
+    "expression": "absorbed, tongue at the corner of his mouth",
+    "framing": "full figure, two figures",
+    "lighting": "bright fitting-room daylight",
+    "constraints": [
+     "the scout unnamed",
+     "chalk marks on the mail"
+    ],
+    "negative": [
+     "combat",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Fitting armour to beastkin bodies (history.facts public, personality.principles)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt under a brown wool waistcoat, grey wool breeches slit for the tail, a knotted measuring cord round his neck and scuffed ankle boots.",
+    "environment": "the small room behind the armoury at night, a cot, a lamp, patterns pinned to the wall",
+    "pose": "sitting on the cot brushing grit out of his tail",
+    "expression": "tired and peaceful",
+    "framing": "full figure",
+    "lighting": "lamplight",
+    "constraints": [
+     "the canvas pattern roll on the wall"
+    ],
+    "negative": [
+     "luxury furnishings"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home after work, apron off.",
+    "life_basis": "His nightly grooming habit and his room behind the shop (appearance.grooming, schedule.rest)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt under a brown wool waistcoat, grey wool breeches slit for the tail, a knotted measuring cord round his neck and scuffed ankle boots.",
+    "environment": "the armoury bench outside the shop at dusk, the north gate behind",
+    "pose": "cranking a battered hurdy-gurdy with eyes half shut",
+    "expression": "happy, unbothered by the sound",
+    "framing": "full figure",
+    "lighting": "dusk, a lantern on the bench",
+    "constraints": [
+     "battered hurdy-gurdy"
+    ],
+    "negative": [
+     "audience",
+     "stage"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Evening clothes after the forge is closed.",
+    "life_basis": "His evening hurdy-gurdy playing (living.hobby)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A heavy buff leather apron with a split skirt over a faded blue linen shirt, sleeves pushed to the elbow, grey wool breeches with a slit let into the seat for his tail, a tool belt hung with awls, rivet sets and a tape of knotted cord, and scuffed ankle boots.",
+    "environment": "the shop counter, a human customer's back turned to him, speaking to a young human journeyman",
+    "pose": "standing a step behind with his ears flattened and his hand at the bent tip of his ear",
+    "expression": "embarrassed and hurt, trying to smile",
+    "framing": "head and shoulders",
+    "lighting": "daylight",
+    "constraints": [
+     "the customer and journeyman unnamed"
+    ],
+    "negative": [
+     "anger",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Customers mistaking his journeyman for the master (history.facts local, living.triggers)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt under a brown wool waistcoat, grey wool breeches slit for the tail, a knotted measuring cord round his neck and scuffed ankle boots.",
+    "environment": "the Gorse Gate beastkin hall, a long table, wolf, fox and bear kindred at supper",
+    "pose": "laughing with a bear-kindred scout, a mug in his hand",
+    "expression": "relaxed and loud",
+    "framing": "waist up, several figures",
+    "lighting": "warm hall lamplight",
+    "constraints": [
+     "other kindred unnamed"
+    ],
+    "negative": [
+     "humans only"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Supper clothes for the hall, out of the forge apron.",
+    "life_basis": "The beastkin hall-moot and his friends among the scouts (personality.social, schedule.leisure)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark brown wool doublet with horn buttons, clean grey breeches, a plain bronze tail-cuff and polished boots.",
+    "environment": "the hall-moot chamber, benches, a speaker's stool",
+    "pose": "standing to speak, holding his notes and rubbing his ear",
+    "expression": "nervous but determined",
+    "framing": "waist up",
+    "lighting": "lamplight",
+    "constraints": [
+     "bronze tail-cuff"
+    ],
+    "negative": [
+     "crown",
+     "noble robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His good doublet and tail-cuff for the monthly hall-moot (wardrobe.formal).",
+    "life_basis": "Wolf-kindred custom of the tail-cuff at the hall-moot (wardrobe.customs)."
+   },
+   {
+    "id": "npc-rurik-wideheath.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A heavy buff leather apron with a split skirt over a faded blue linen shirt, sleeves pushed to the elbow, grey wool breeches with a slit let into the seat for his tail, a tool belt hung with awls, rivet sets and a tape of knotted cord, and scuffed ankle boots.",
+    "environment": "the shop doorway, a ladder, a freshly painted sign reading WIDEHEATH",
+    "pose": "standing at the foot of the ladder with a paint pot, looking up at his own name",
+    "expression": "shy, proud, almost disbelieving",
+    "framing": "full figure",
+    "lighting": "morning light",
+    "constraints": [
+     "the painted sign"
+    ],
+    "negative": [
+     "crowd cheering"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The pot of sign paint he has not yet opened (history.facts private, goals.short)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

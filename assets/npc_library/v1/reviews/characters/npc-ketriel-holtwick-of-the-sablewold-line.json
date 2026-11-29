@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-ketriel-holtwick-of-the-sablewold-line",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:35:32+00:00",
+ "content_hash": "7f8b5c01245bfb1940310d4d7af395c53cd7aab30d544faf6acabb25a6df35dc",
+ "contracts": {
+  "s46-curse-insurance-broker": "330f9a443894381199dda0eb4fe99a715a43b73c6e71021d990b59b1f144b1c1",
+  "s41-extremely-competent-but-lazy-character": "8477c0c0340bc274243dab8db53487e5c290878fc2f577ab5859de01de935f0b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-benedin",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-benedin-ravensby (also facing a three-hundred-gold curse claim): the role's natural hook; Ketriel's device is her own unread contract missing a clause, Benedin's a curse cast from inside the claimant's house. The shared sum is a round figure. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-curse-insurance-broker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Curse-policy broker at the Adventurers' Exchange of Coinholt placing cover with the Corbelline underwriting house for forty-one years (facts[0],[1]).",
+   "source_standard_evidence": "Adventurer policy broker: real policy terms (the grave-goods exclusion missing from one contract), a thirty-day answer and the insurer's threat to her commission; no automatic payout (facts[2],[3],[4],[5]).",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s41-extremely-competent-but-lazy-character": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Never paid out on a claim in forty-one years while doing one hour of work a night from a couch, leaving the rest to her clerk (facts[1], habits).",
+   "source_standard_evidence": "Talented merchant whose competence and laziness are both evidenced: the one contract she signed unread is the one that has come home (facts[2]).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

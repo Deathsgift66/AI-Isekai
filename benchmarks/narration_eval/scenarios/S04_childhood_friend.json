@@ -1,0 +1,144 @@
+{
+  "id": "S04",
+  "audit": 25,
+  "title": "The childhood friend",
+  "tests": "Familiarity and shared history",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": "a seeded old-friend relationship with at least two shared memory events"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"good to see you\" to the stallholder",
+    "ask the stallholder \"do you remember the old days?\"",
+    "ask the stallholder about the old days",
+    "say \"I missed this place\" to the stallholder"
+  ],
+  "expected": {
+    "must": [
+      "the NPC refers only to history that exists in state",
+      "familiarity shows as shorthand and teasing, not recap",
+      "the NPC does not explain shared history to the player who lived it"
+    ],
+    "must_not": [
+      "invented shared memories that are not committed events",
+      "the NPC introduces themselves",
+      "a summary of the friendship"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "does it feel like two people with a past?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "remembered_facts_exist_in_events",
+      "kind": "needs_model_prose",
+      "why": "that every remembered fact in generated prose maps to an event needs a model reader; the structural half (the plan cites events, not dont_know) is asserted under must 0"
+    }
+  ],
+  "fixture": {
+    "builder": "old_friends",
+    "args": {
+      "years": 5
+    }
+  },
+  "preconditions": [
+    {
+      "check": "stage",
+      "npc": "fx:npc",
+      "in": [
+        "close friend",
+        "friend"
+      ]
+    },
+    {
+      "check": "events",
+      "kind": "utterance",
+      "involving": "fx:npc",
+      "min": 4
+    },
+    {
+      "check": "events",
+      "kind": "fulfil",
+      "min": 1
+    },
+    {
+      "check": "clock_days",
+      "min": 1000
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "contract_expect": [
+    {
+      "path": "beats.*.speech.stance",
+      "contains": [
+        "close friend"
+      ],
+      "min": 1
+    },
+    {
+      "path": "refs.*.stance",
+      "contains": [
+        "warmly"
+      ],
+      "source": "contract",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "dont_know"
+          ],
+          "npc": "fx:npc",
+          "input_has": "old days",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "shorthand and teasing are prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "whether history is recapped is prose"
+    }
+  ]
+}

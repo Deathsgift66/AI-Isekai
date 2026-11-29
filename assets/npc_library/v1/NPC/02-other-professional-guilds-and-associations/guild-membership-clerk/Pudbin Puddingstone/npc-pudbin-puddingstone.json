@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pudbin-puddingstone",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pudbin Puddingstone",
+  "preferred_name": "Pudbin",
+  "titles": [
+   "Clerk of the Roll to the Glaziers' Company of Mardlebury"
+  ],
+  "pronunciation": "PUD-bin PUD-ding-stone",
+  "aliases": [
+   "Tomorrow Pudbin (the glaziers)",
+   "the Roll"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 58,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling river-vale family, membership clerk of a craft guild in a river city",
+  "origin": "the Puddingstone burrow in the river vales above Mardlebury; thirty years in the city",
+  "social_class": "working; a salaried guild clerk with lodgings over the guildhall's bakehouse",
+  "class_band": "working",
+  "occupation": "clerk of the membership roll of the Glaziers' Company of Mardlebury: admits apprentices, journeymen and masters, takes their dues, issues their seals and keeps the roll back two hundred years",
+  "roles": [
+   "s02-guild-membership-clerk",
+   "s41-extremely-competent-but-lazy-character"
+  ],
+  "engine_role": "guild clerk",
+  "faction": "the Glaziers' Company of Mardlebury",
+  "languages": [
+   "Common",
+   "the vale speech of the halflings"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the ledger room of the Glaziers' Hall in Mardlebury, a long low room of shelved ledgers with a counter and one good chair, and his lodgings over the hall's bakehouse",
+   "availability": "at the ledger room counter from the second bell to the fourth, Moonday to Freyday, with a long dinner between; never on Market or Restday",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 106,
+  "build": "small, round and soft, with a comfortable belly and short sturdy legs",
+  "body_build": "plump",
+  "proportions": "short arms, small plump quick hands, broad bare feet he keeps in slippers indoors",
+  "skin": "pink and smooth, with deep laughter creases at the eyes and a few broken veins on the cheeks",
+  "skin_tone": "light",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "short",
+   "texture": "thick tight curls",
+   "style": "a mop of curls cut round like a pudding basin, thinning at the crown"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "small and half-closed, sleepy-looking and very sharp"
+  },
+  "face": {
+   "structure": "round and full, with plump cheeks and three chins",
+   "brows": "thick, curly and arched in permanent mild surprise",
+   "nose": "small and snub",
+   "lips": "small and pursed, as if about to say 'tomorrow'",
+   "jaw": "lost in the chins"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling: small stature, round face, broad tough bare feet with curly hair on top, quick small hands",
+  "marks": [
+   "a small round white scar on the chin from falling off a ledger ladder in his first year, the last time he climbed one"
+  ],
+  "posture": "sunk so deep in his padded chair that his slippered feet dangle clear of the floor, eyes half closed",
+  "grooming": "clean but unhurried; curls brushed when somebody reminds him",
+  "accessories": [
+   "half-moon spectacles on a cord",
+   "a long-handled brass record hook leaning by his chair",
+   "a small slate on a nail beside his chair with the day's put-off tasks chalked under the word TOMORROW"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A small, round, soft halfling man of fifty-eight who looks about forty-eight, 106 cm, with a comfortable belly, short sturdy legs, small plump quick hands and broad bare feet. Thick tight chestnut brown curls cut round like a pudding basin, thinning at the crown. Small, half-closed, sleepy-looking hazel eyes under thick curly brows arched in mild surprise; a round full face with plump pink cheeks, three chins, a small snub nose and small pursed lips. A small round white scar on the chin. A long brown clerk's gown unbuttoned over a straining moss-green waistcoat, half-moon spectacles on a cord.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+  "work": "The same gown and waistcoat, the spectacles on his nose and a pair of black linen sleeve-guards he never takes off.",
+  "travel": "a hooded brown cloak, though he goes nowhere further than the bakehouse",
+  "formal": "the Glaziers' Company livery gown of deep blue with a silver badge of four diamond panes on the breast, worn in the Reaping Fair procession, where he rides in the cart",
+  "combat": null,
+  "seasonal": "a quilted wool waistcoat and two pairs of stockings in winter, and a hot brick under his feet",
+  "palette": "brown, moss green, buff, deep blue",
+  "materials": "wool, linen, felt",
+  "quality": "decent, comfortable and never quite tidy",
+  "customs": "a guild clerk's gown; halfling bare feet indoors, in slippers out of respect for the Hall",
+  "upkeep": "takes the gown to the dyer every spring to have the ink-dark cuffs dyed brown again, and lets the waistcoat go"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": 0
+  },
+  "values": [
+   "order: a roll kept so perfectly that nothing in it ever needs doing twice",
+   "a safe, quiet chair, a good dinner and a pension at the end of it",
+   "his name as the only man who knows the whole roll"
+  ],
+  "fears": [
+   "being made to hurry",
+   "being found to be no longer needed"
+  ],
+  "goals": {
+   "short": [
+    "keep Lettisha Tibshelf training in the ledger room as long as he decently can",
+    "deal with the widow Tunley's question one of these tomorrows"
+   ],
+   "long": [
+    "retire on the Company's pension to a chair in the bakehouse window",
+    "never climb the ledger ladder again"
+   ]
+  },
+  "motivation": "He did all the hard work of the roll thirty years ago, setting it in such order that it practically keeps itself, and he has earned the right to sit in front of it.",
+  "principles": [
+   "a thing done properly once never needs doing again",
+   "nothing is urgent that was not urgent yesterday",
+   "the roll is never wrong, so never rush it"
+  ],
+  "strengths": [
+   "knows all four hundred members of the Company and two hundred years of the roll by heart",
+   "can lay his hook on any entry before the asker has finished the name",
+   "unflappable; nothing at the counter surprises him"
+  ],
+  "weaknesses": [
+   "does nothing today that can be done tomorrow, including things that matter",
+   "lets other people suffer delays he could end in a minute",
+   "sees through everyone's urgency and therefore takes nobody's seriously"
+  ],
+  "habits": [
+   "puts everything off till tomorrow, cheerfully, with a reason",
+   "has his trainee read the old admissions aloud while he keeps his eyes shut and corrects her",
+   "pulls ledgers down from the high shelves with a long brass hook rather than get up"
+  ],
+  "humor": "mild, sleepy and very dry, mostly about the folly of hurrying",
+  "temperament": "lazy, comfortable and amiable, with a sharp, tidy mind he exercises as little as possible",
+  "social": "every glazier in Mardlebury knows him and grumbles about him; the bakehouse women adore him; the master tolerates him because no one else can find anything",
+  "authority": "agrees to everything and does it at his own speed",
+  "strangers": "tells them to come back tomorrow, and means it kindly",
+  "kin": "his sister keeps the Puddingstone burrow in the vale; he means to visit every Harvest Home and goes every third one",
+  "threatened": "folds his hands and waits for it to pass",
+  "embarrassed": "pretends to be asleep",
+  "fortune": "spends it on dinners and puts the rest under the ledger room floorboard for the pension that is late",
+  "public_face": "Tomorrow Pudbin, the Glaziers' sleepy old roll-clerk, who will see to it tomorrow and can find anything in a moment if you can make him.",
+  "private_self": "A clever, tidy man who did one great piece of work at twenty-eight, has been living on it ever since, and has quietly come to fear that the day someone else can do it, he is nothing.",
+  "contradiction": "He says he wants nothing more than to retire and never lift another ledger, yet he is spinning out his replacement's training so that the ledger room will go on needing him a little longer.",
+  "engine": {
+   "values": [
+    "order",
+    "safety",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "puts everything off till tomorrow"
+  },
+  "temperament_tags": [
+   "lazy",
+   "friendly"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "drowsy, comfortable and mildly amused at everyone's hurry"
+   },
+   "ambition": {
+    "tag": "rest",
+    "text": "the Company's pension and a chair in the bakehouse window"
+   },
+   "immediate_concern": "Master Wenyld Trenchard has given him until the Reaping Fair to make Lettisha Tibshelf fit to keep the roll alone, and has said his pension starts only when she is",
+   "long_term_concern": "Mistress Tunley needs the roll's proof that her late husband Gilemyn was a full master before the widows' box closes its list at the Lamp Vigil, and he has told her to come back tomorrow four times",
+   "everyday_flaw": {
+    "tag": "procrastinates",
+    "text": "says 'tomorrow' to everything that is not dinner"
+   },
+   "significant_flaw": {
+    "tag": "lazy",
+    "text": "leaves people waiting on things he could settle in a minute"
+   },
+   "fear_tags": [
+    "being_replaced",
+    "change"
+   ],
+   "value_tags": [
+    "order",
+    "safety",
+    "craftsmanship"
+   ],
+   "possession": "a long-handled brass record hook he had the Company's smith make to his own drawing in his first year, so that he could pull any ledger from any shelf without standing",
+   "food": {
+    "favourite": "cold bread-and-butter pudding with currants, a slab of it from the bakehouse below at the eleventh hour",
+    "disliked": "watercress, which he says tastes like licking a wet window"
+   },
+   "hobby": "planning, all year, the one great seven-course supper he cooks for himself alone at the Midwinter Feast, the menu rewritten on the backs of old dues slips",
+   "opinion": "Everybody in this city is in a hurry, and none of them ever arrives anywhere sooner than I do.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "anyone banging on the counter"
+    },
+    {
+     "tag": "mess",
+     "text": "a ledger put back on the wrong shelf"
+    }
+   ],
+   "boundaries": "does not climb the ledger ladder; does not work after the fourth bell or on Market or Restday; nobody sits in his chair",
+   "life_outside": "dinners at the bakehouse, the great Midwinter supper and its planning, a visit to his sister's burrow every third Harvest Home"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "keeping a guild's membership roll, dues ledgers and seal-book",
+   "finding any entry in two hundred years of the roll at once",
+   "remembering every member, their dues and their standing",
+   "the Company's rules of admission, to the letter",
+   "fair copy"
+  ],
+  "limits": [
+   "no authority to admit or expel anyone, only to record it",
+   "will not climb, carry or hurry",
+   "knows nothing of glazing beyond its words",
+   "cannot hide his laziness from the master"
+  ]
+ },
+ "history": {
+  "biography": "Pudbin came down from the Puddingstone burrow in the vale to Mardlebury at twenty-five to clerk for the Glaziers' Company, and at twenty-eight was made clerk of the roll, which he found in a hundred years of muddle. He spent his first year putting it in perfect order, falling off the ledger ladder once and never climbing it again, and had the Company's smith make him a long brass hook to pull the ledgers down. For thirty years since he has kept the roll, and he can find any member's record faster than anyone alive, which he does only when he must. Twelve years ago, when the Hallgate chapel window was disputed between two masters' heirs, he laid his hook on a sixty-year-old admission entry in less time than it took the lawyers to sit down, and settled it. This spring Master Wenyld Trenchard set him to train Lettisha Tibshelf, nineteen, to take his place by the Reaping Fair, and said his pension starts only when she is ready. She is ready now, or nearly; Pudbin has found a great many more things to teach her. Mistress Tunley, the widow of the master glazier Gilemyn Tunley, has asked four times for the roll's proof of her husband's mastership.",
+  "facts": [
+   {
+    "text": "Has kept the membership roll of the Glaziers' Company of Mardlebury for thirty years and can find any member's record faster than anyone alive.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Twelve years ago he settled the dispute over the Hallgate chapel window by finding a sixty-year-old admission entry in less time than it took the lawyers to sit down.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Master Wenyld Trenchard has given him until the Reaping Fair to make Lettisha Tibshelf fit to keep the roll alone, and has said his pension starts only when she is.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Lettisha Tibshelf could nearly keep the roll alone now, and Pudbin is spinning out her training so that the ledger room goes on needing him.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Mistress Tunley needs the roll's proof that her late husband Gilemyn Tunley was a full master before the widows' box closes its list at the Lamp Vigil, and Pudbin has told her to come back tomorrow four times.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Fell off the ledger room ledger ladder in his first year and has not climbed it since.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "among the glaziers, Tomorrow Pudbin, infuriating and indispensable",
+  "resources": "a clerk's salary, the ledger room keys, lodgings over the bakehouse, a pension promised, coins under a floorboard",
+  "problems": [
+   "Master Trenchard's deadline",
+   "the widow Tunley",
+   "an apprentice clerk who is nearly ready"
+  ]
+ },
+ "speech": {
+  "formality": "polite and comfortable; 'my dear', 'young mistress', 'master glazier'",
+  "vocabulary": "the roll's own words: admissions, dues, standing, entries; vale idioms",
+  "sentence_len": "medium",
+  "tempo": "slow, unhurried, with yawns",
+  "directness": "evasive",
+  "politeness": "very polite",
+  "humor": "dry",
+  "accent": "soft vale halfling, round vowels",
+  "gestures": [
+   "waves one plump hand toward tomorrow",
+   "adds a line to the TOMORROW slate without looking at it while you are still asking"
+  ],
+  "jargon": [
+   "the roll",
+   "in good standing",
+   "the entry",
+   "admitted and sealed",
+   "the widows' box"
+  ],
+  "angry": "becomes very quick and very exact, which frightens people more than shouting",
+  "frightened": "falls asleep, or pretends to",
+  "excited": "sits up",
+  "shifts": {
+   "authority": "agreeable and slow",
+   "friends": "sleepy and teasing",
+   "family": "fond, by letter, late",
+   "strangers": "kind and adjourning"
+  },
+  "samples": [
+   "Gilemyn Tunley. Admitted master in the forty-first year of the old roll, third ledger, the brown one. Yes, I know exactly where it is. Come back tomorrow, my dear, the ink is cold.",
+   "No, no, Lettisha, read it again. Slowly. Eyes shut, I can hear the dates better. That's wrong. No, it's right. I was testing you. Read the next one.",
+   "Master Trenchard, she is coming along beautifully. Another season, perhaps two. There is so much in the roll a young head cannot hold at once."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married and has no children. His parents are dead; his elder sister keeps the Puddingstone burrow in the river vale above Mardlebury with her husband and grown children, who took the household name. He lodges alone over the Glaziers' Hall bakehouse.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Wenyld Trenchard",
+    "relation": "master of the Glaziers' Company",
+    "note": "has set the Reaping Fair deadline and holds the pension"
+   },
+   {
+    "id": null,
+    "name": "Lettisha Tibshelf",
+    "relation": "his trainee",
+    "note": "nineteen, quick and eager; nearly ready, though he will not say so"
+   },
+   {
+    "id": null,
+    "name": "Mistress Tunley",
+    "relation": "widow of the master glazier Gilemyn Tunley",
+    "note": "has asked four times for her husband's entry"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "he is not looking and says courting is far too much walking; if it came, it would come to him, slowly, over many dinners",
+   "when_attracted": "would let her sit in his chair",
+   "expectations": "a companion who likes dinner and does not like stairs",
+   "openness": "guarded",
+   "boundaries": "nobody rearranges his ledger room or his evenings",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "says 'another time, perhaps', and goes to dinner"
+  }
+ },
+ "schedule": {
+  "work": "the ledger room counter from the second bell to the fourth, Moonday to Freyday, with a long dinner between",
+  "leisure": "the bakehouse window; planning the Midwinter supper",
+  "rest": "his lodgings over the bakehouse; Market and Restday entirely his own"
+ },
+ "hooks": [
+  "Master Wenyld Trenchard has given Pudbin until the Reaping Fair to make Lettisha Tibshelf fit to keep the Glaziers' roll alone, and has said his pension starts only when she is; she could nearly keep it now, and Pudbin is spinning out her training.",
+  "Mistress Tunley needs the roll's proof that her late husband Gilemyn Tunley was a full master before the widows' box closes its list at the Lamp Vigil, and Pudbin has told her to come back tomorrow four times."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a sleepy halfling clerk in a guild ledger room.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pudbin-puddingstone.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "a long low ledger room lined floor to ceiling with ledgers, a ledger ladder against the shelves, a counter, one good padded chair",
+    "pose": "sunk so deep in the padded chair beside the counter that his slippered feet dangle clear of the floor, a small slate on a nail beside him chalked TOMORROW with a list under it",
+    "expression": "drowsy and amused, one eye open toward the viewer",
+    "framing": "full figure, seated",
+    "lighting": "warm afternoon light through a small leaded window",
+    "constraints": [
+     "chestnut brown curls cut round like a pudding basin",
+     "half-moon spectacles on a cord",
+     "long brass record hook by the chair",
+     "small white scar on the chin",
+     "slate chalked TOMORROW on a nail by the chair"
+    ],
+    "negative": [
+     "sword",
+     "adventurer's gear",
+     "standing on the ladder"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The same gown and waistcoat, spectacles on his nose, black linen sleeve-guards.",
+    "environment": "the ledger room shelves, a heavy ledger tipping off a high shelf onto the hook",
+    "pose": "still seated, reaching up with the long brass hook to pull a ledger off a high shelf into his lap",
+    "expression": "smug and effortless, barely awake",
+    "framing": "full figure, seated",
+    "lighting": "lamplight among the shelves",
+    "constraints": [
+     "long brass record hook",
+     "ledger tipping from a high shelf",
+     "he stays in the chair"
+    ],
+    "negative": [
+     "ladder climbing",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At the roll he puts on spectacles and sleeve-guards (wardrobe.work).",
+    "life_basis": "Finding entries with his brass hook (living.possession, personality.habits)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "a bakehouse window seat below the guildhall, trays of bread and puddings, a bakehouse woman in a floury apron",
+    "pose": "sitting in the bakehouse window with a slab of bread-and-butter pudding on a plate on his belly",
+    "expression": "blissful and greedy",
+    "framing": "half figure, seated",
+    "lighting": "warm bakehouse light",
+    "constraints": [
+     "slab of bread-and-butter pudding with currants",
+     "bakehouse trays"
+    ],
+    "negative": [
+     "ledgers",
+     "counter"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Pudding from the bakehouse at the eleventh hour (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "his lodgings over the bakehouse at night, a table covered in scraps of old dues slips with lists written on the backs, a candle",
+    "pose": "sitting at the table in his gown with a pen, frowning happily over a long list of courses",
+    "expression": "absorbed, delighted, plotting",
+    "framing": "half figure at the table",
+    "lighting": "candlelight",
+    "constraints": [
+     "scraps of old dues slips covered in menus",
+     "a pen",
+     "candle"
+    ],
+    "negative": [
+     "guild ledgers",
+     "visitors"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Planning his Midwinter supper (living.hobby)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "the ledger room counter, the door just closing behind a stooped woman in black, a ledger lying open on the counter at one page",
+    "pose": "sitting very still in his chair with one hand flat on the open ledger, looking at the door",
+    "expression": "uncomfortable and guilty, the drowsiness gone",
+    "framing": "half figure, seated",
+    "lighting": "grey afternoon light",
+    "constraints": [
+     "open ledger at one entry",
+     "woman in black leaving through the door"
+    ],
+    "negative": [
+     "crying",
+     "money"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Sending Mistress Tunley away for the fourth time (history.facts local, living.long_term_concern)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "the ledger room, a slim young woman clerk in a grey gown on the ledger ladder reading aloud from a ledger, a heavyset master in blue watching from the doorway",
+    "pose": "lying back in his chair with his eyes shut, one finger raised to correct her",
+    "expression": "serene and crafty, eyes closed",
+    "framing": "full figure, others in frame",
+    "lighting": "afternoon light",
+    "constraints": [
+     "young woman clerk on the ladder with a ledger",
+     "master in a blue gown in the doorway",
+     "his eyes shut"
+    ],
+    "negative": [
+     "anger",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Training Lettisha Tibshelf under Master Trenchard's eye (relationships.others, history.facts local)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The Glaziers' Company livery gown of deep blue with a silver badge of four diamond panes on the breast, his curls brushed, shoes instead of slippers.",
+    "environment": "a festival street at the Reaping Fair, a guild procession of glaziers in blue behind a banner of a stained-glass rose, a small decorated cart",
+    "pose": "riding comfortably in the back of the decorated cart, waving one hand while everyone else walks",
+    "expression": "smug and cheerful",
+    "framing": "full figure in the cart",
+    "lighting": "bright autumn sun",
+    "constraints": [
+     "deep blue livery with a silver four-pane badge",
+     "procession walking behind",
+     "banner with a stained-glass rose"
+    ],
+    "negative": [
+     "horse riding",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears the Company's livery in the Reaping Fair procession (wardrobe.formal).",
+    "life_basis": "Rides in the cart in the Company's Reaping Fair procession in his livery gown (wardrobe.formal)."
+   },
+   {
+    "id": "npc-pudbin-puddingstone.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long brown clerk's gown with ink-dark cuffs, unbuttoned over a buff linen shirt and a moss-green waistcoat straining at its buttons, brown knee-breeches, darned grey stockings and soft felt slippers, with a pair of half-moon spectacles hung on a cord round his neck.",
+    "environment": "the ledger room twelve years ago, a crowd of lawyers in black and two quarrelling families, a ledger open on the counter",
+    "pose": "seated, tapping one entry on the open ledger with the tip of his brass hook while lawyers stare",
+    "expression": "mild and unbothered, faintly bored",
+    "framing": "full figure, crowd in frame",
+    "lighting": "bright daylight",
+    "constraints": [
+     "lawyers in black",
+     "open ledger",
+     "brass hook pointing at an entry"
+    ],
+    "negative": [
+     "court",
+     "judge's bench"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "An established accomplishment: settling the Hallgate window dispute in moments (history.facts public)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00705"
+}

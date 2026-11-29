@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-olvard-brandsen",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:51:30+00:00",
+ "content_hash": "7250cb36b3fd520f35c5167c9546372c0af8bd8f64e97d0bc948bd991a7be080",
+ "contracts": {
+  "s40-ruthless-merchant-magnate": "e8559a67027b881ae0967761315dc0902079f9c0d0a412b280300ecadfda0905"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 counting loft in smock-coat, jersey and sealskin cap, father's bailer (possession); smock-off reason gone; fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-ruthless-merchant-magnate": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Owner of Brandsen and Son, three boats in four on the Hallervik fjord and notes on a third of its houses; only buyer of the catch.",
+   "source_standard_evidence": "Motif 3 'debt-focused merchant'; honest to the letter, merciless in effect; Rennarsen note and son's lapsed debts as facts.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

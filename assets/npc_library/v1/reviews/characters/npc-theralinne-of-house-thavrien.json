@@ -1,0 +1,74 @@
+{
+ "character_id": "npc-theralinne-of-house-thavrien",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:47:30+00:00",
+ "content_hash": "b9544f100383b0490c6d12ea15419f1cf7442950fd070478b29bc5607aeac781",
+ "contracts": {
+  "s20-head-chef": "e0ff27e3c0245ae16d5ca922743fff2f6c35b82bfcae0748ab74c78791895eba",
+  "s42-royal-chef-who-cannot-cook-ordinary-food": "8f3597c0e6a4d4ad604de3925b699cbd7c03306df2a033284649b8d8e90c6cf3"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open, attractive adult reviewed as a credible romance candidate; shy and slow, never forward toward the player."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Habit of repeating the last word of a read step under her breath is near the 'repeats your last words' family but is a working habit, not her tic; validate's mannerism check passes. Accepted."
+  },
+  {
+   "id": "b8-3-note-3",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ages: kitchens at 95, Rite-Cook at 130 for ninety years, left at 220, envoy house eight years, Kelderwyn twelve, 240."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-head-chef": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head chef of the Kelderwyn, Chadderly's grandest inn, for twelve years with a brigade of fourteen (facts[0]).",
+   "source_standard_evidence": "Motif 4 elegant elven fine-dining chef: former Rite-Cook to Queen Sairessa, 212 written rites (facts[1], facts[2]).",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s42-royal-chef-who-cannot-cook-ordinary-food": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The overlay lives inside the same kitchen: she cannot cook a dish that has no rite (facts[3]).",
+   "source_standard_evidence": "Motif 2 ceremonial cook: thirty-one drafts of a rite for a plain pork-and-apple pie (facts[4]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

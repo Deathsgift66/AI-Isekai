@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s06-alchemy-professor",
+   "source_digest": "cfefe5cb7c165a7f86596313dac320f97d672b6c0aaec3eb6df6127d1f217264",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:26:17+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 22: Alchemy Professor, 5 people. Standard: \"Laboratory robes, labels, instruments and safety; distinguish alchemy from potion-only craft.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 06: adult staff need actual age >= max(18, adult_at) and apparent >=18; adult-only visuals need apparent >=20; apparent-age column '30\u201365 adult' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 65] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'gnome; dwarf; human; wood_elf; dark_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "5 motifs (Eccentric gnome laboratory professor; dwarf mineral specialist; human practical alchemist; wood elf botanical expert; dark elf rare-reagent scholar) each minimum 1; sum 5 <= qty 5, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational academy role as primary; faculty teaching duties, student roles and non-academic staff kept distinct (gate 3); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 06: late-medieval age-appropriate uniforms, no modern school outfits; adult faculty/student boundaries; minors PG in every field and visual",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'distinguish alchemy from potion-only craft' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "eb24ea9a1f6e2a41d3d2155717d67db3822da9c912af85850b8f6e7def60e95b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

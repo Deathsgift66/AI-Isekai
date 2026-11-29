@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-ameth-of-the-thornglade",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:00:45+00:00",
+ "content_hash": "4cde5e6e7ec804d2e17d13e9a8c37b33c5b1cbd6d2c5b1a67a1d0eaf59dd9149",
+ "contracts": {
+  "s22-market-stall-owner": "01549ed9851c88f8ba9c6ae29cfb8d81381033842cb562a49053b472114cd422"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Tresham and Master Amyas Pargate replace Hessford and Quennell; hook 0, facts[2] and limits all say 'about half' of the human names."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Alias now 'the forest woman', agreeing with reputation; v05 in primary clothing, waist-up framing shows the hand at the braid token and the cooper's cart."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s22-market-stall-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps a forest-goods stall at the third pitch from the pump under the corn exchange arcade in Tresham on Market and Tyrday mornings: mushrooms, birch-bark and pine-needle tea, forest honey, hazelnuts and beeswax. (facts[0])",
+   "source_standard_evidence": "Motif 'wood elf natural-goods stall'; 48 slots, four distinct profiles per motif. Each has a defined merchandise niche, stall location, market schedule and actual goods; target mixed genders with at least 24 women across ages. Avoid identical products or personalities. Single, open, attractive adult with a defined courtship style and boundaries (reviewed_romance_candidate).",
+   "motif_indices": [
+    10
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

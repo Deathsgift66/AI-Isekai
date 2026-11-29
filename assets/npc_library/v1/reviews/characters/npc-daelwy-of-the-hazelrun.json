@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-daelwy-of-the-hazelrun",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:25:42+00:00",
+ "content_hash": "6c3dc27d1c5d8b4e6ce820fe0ff63b084ac7a0ef1ce79029cb7499deb3ba769b",
+ "contracts": {
+  "s24-small-family-farmer": "e2c53474002383558760a0d78745bb7e6eba38f5d8c88d2b6851d1177bb107fd"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-6 defect fixed: slot 03 now shows her seated on the stile watching bees work the clover at noon, matching personality.habits and schedule.leisure; no bread/cheese/apple-slicing pose remains in any visual. Favourite food (cheese with sour apples in the orchard) is a food item, not the replaced midday-on-the-stile mannerism. New-moon hazel switch and bee-watching habits unique in the library."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-small-family-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Farms the Hazelrun's orchard, hazel coppice and bee meadows, held by band right and tithed to the county (biography, facts[0]).",
+   "source_standard_evidence": "Wood elf sustainable grower: the fourteen-cant round never cut twice (facts[0]); tithe roll and hurdle order backed by facts[1]-[5]; counts toward src_women; reciprocal spouse link with Saemor.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

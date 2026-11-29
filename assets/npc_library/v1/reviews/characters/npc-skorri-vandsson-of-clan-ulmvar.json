@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-skorri-vandsson-of-clan-ulmvar",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:02:38+00:00",
+ "content_hash": "e3a426aeb66c5f9e8e1fcece06cab20a04583547b3467d782c540fee051d02a3",
+ "contracts": {
+  "s01-guild-treasurer": "5c30add7708b002aa1a4dbd71fdf51f3f02e06ec594c189b075dbe10f6b52fd4"
+ },
+ "findings": [
+  {
+   "id": "hook-undocumented-detail",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted as a scored judgement, not a defect to fix: Hook 1 adds 'the master is not pleased'; facts[3] records the petition and the council date, not the master's reaction. Put it in the fact or drop it."
+  },
+  {
+   "id": "cleanup-confirmed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Mutual id link with Khaira Basmun confirmed."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is in a history.facts entry; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s01-guild-treasurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Vault custodian: witnessed counts, assay by weight and touch, payout chits, two embezzlers caught on his ledgers; v02 counterweights.",
+   "source_standard_evidence": "Adult dwarf man, actual 188, apparent 58; dwarf vault custodian motif; temperament tags disciplined/serious only (treasurer cohort categories kept distinct).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-bralan-oxlade",
+ "status": "complete",
+ "identity": {
+  "full_name": "Bralan Oxlade",
+  "preferred_name": "Bralan",
+  "titles": [],
+  "pronunciation": "BRAL-an OX-lade",
+  "aliases": [
+   "the talking wherry (what the Fishgate stairs call his boat)",
+   "House Vethaz (his family's house name, used only among demonkin)"
+  ],
+  "pronoun": "he",
+  "culture": "demonkin family of a river city, wherryman on its main channel",
+  "origin": "born in the Gullstair lanes of Marlhithe, a river city, to a demonkin net-maker and a demonkin lamplighter; on the water since he was fourteen",
+  "social_class": "poor; rents his wherry, owns his sculls, and lives on coppers",
+  "occupation": "wherryman: rows passengers across Marlhithe's main channel between the Fishgate stairs and the Tannery stairs for a copper a crossing",
+  "engine_role": "ferryman",
+  "faction": "the Watermen's Company of Marlhithe",
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "Marlhithe, a river city: the Fishgate stairs and the Tannery stairs on either side of the main channel, the Watermen's Company hall, and a rented room in the Gullstair lanes",
+   "availability": "on the water between the Fishgate and Tannery stairs from the first bell to dark, every day but Restday",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 29,
+  "life_stage": "adult",
+  "species": "demonkin",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "age_class": "mortal",
+  "orientation": "attracted to women",
+  "roles": [
+   "s37-demonkin-civilian"
+  ]
+ },
+ "appearance": {
+  "apparent_age": 29,
+  "height_cm": 180,
+  "build": "broad-backed and deep-chested, with a rower's heavy shoulders and forearms on a narrow waist",
+  "body_build": "muscular",
+  "proportions": "long arms, big hands calloused across the palms, short thick neck",
+  "skin": "deep brick red, darker freckles across the nose and cheekbones, weathered by the river",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "thick tight curls",
+   "style": "cropped close all over, curling round the base of his horns"
+  },
+  "eyes": {
+   "color": "warm amber, one colour from rim to pupil",
+   "shape": "wide and round, under brows that go up easily"
+  },
+  "face": {
+   "structure": "broad and square, with round cheeks and a cleft chin",
+   "brows": "thick, black and mobile, quick to rise",
+   "nose": "broad and short, slightly flattened",
+   "lips": "wide and generous, often open mid-argument",
+   "jaw": "square and broad, a cleft in the chin"
+  },
+  "facial_hair": "a day or two of black stubble",
+  "grooming": "shaves on Restday, and on the eve of anything important",
+  "species_features": "demonkin: two short, thick, blunt horns rising straight up from his forehead, deep brick-red skin, eyes of one warm amber colour, a slender red tail he keeps tucked through his belt on the water",
+  "marks": [
+   "darker red freckles across his nose and cheekbones"
+  ],
+  "posture": "sits forward on the thwart with his elbows on his oars, leaning toward whoever is talking",
+  "accessories": [
+   "the Watermen's Company tin badge on his cap",
+   "a pair of ash sculls he owns outright"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": null,
+   "mark": "freckles"
+  },
+  "master": "A broad-backed demonkin man of twenty-nine, 180 cm, deep-chested with a rower's heavy shoulders, sitting forward with his elbows on his oars, leaning toward the viewer. Thick, tightly curled black hair cropped close round two short, thick, blunt horns rising straight up from his forehead. Wide, round eyes of one warm amber colour under thick black brows raised in a question. A broad square face with round cheeks, a broad short nose, a wide mouth open mid-word, and a cleft chin with black stubble. Deep brick-red skin with darker freckles across the nose. A faded blue canvas smock, a shiny leather jerkin and a flat cap with a tin badge.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The faded blue smock untucked over the brown breeches, the tarred shoes, the cap stuffed in his pocket and a grey wool muffler wound round his neck.",
+  "work": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+  "travel": "the smock and jerkin with an oilskin cape and hood over everything when it rains on the river",
+  "formal": "His one good coat, a brown wool coat with horn buttons a size too large, over a clean white shirt buttoned to the neck, brown breeches, grey stockings and blacked shoes, the cap with its tin badge in his hand.",
+  "combat": null,
+  "seasonal": "the muffler and oilskin from Frostfall to Thaw; bare arms all summer",
+  "palette": "faded blue, brown, river grey",
+  "materials": "canvas, leather, wool, oilskin, tin",
+  "quality": "poor and much mended; one good coat bought second-hand",
+  "customs": "wears the Company badge on his cap as every licensed waterman must",
+  "upkeep": "tars his shoes and oils the jerkin on Restday; his mother darns the smock"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": -1,
+   "sociability": 2
+  },
+  "values": [
+   "mercy and a fair fare for the poor folk who cross the river every day",
+   "freedom to say what he thinks to anyone in his boat",
+   "his family in the Gullstair lanes, who think he is mad to stand"
+  ],
+  "fears": [
+   "standing for the council and making a fool of himself in front of the whole Company",
+   "winning, and finding he cannot change anything"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to stand on the last Freyday of Reaping",
+    "keep Bregowine Chubbuck's support without promising to raise the fare"
+   ],
+   "long": [
+    "see the crossing kept at one copper for as long as he rows"
+   ]
+  },
+  "motivation": "He has argued about how Marlhithe should be run with every fare for nine years, and he cannot quite believe that someone is now asking him to do something about it.",
+  "principles": [
+   "one copper a crossing, for everyone",
+   "argue with anyone, insult no one",
+   "nobody is put off the boat for disagreeing with him"
+  ],
+  "strengths": [
+   "knows what every kind of person in Marlhithe thinks, because they have all told him",
+   "strong, steady and safe on any water",
+   "liked by nearly everyone on both stairs"
+  ],
+  "weaknesses": [
+   "thinks he is not clever enough for the council and says so too often",
+   "lets the boat drift while he argues",
+   "cannot say no to an old comrade"
+  ],
+  "habits": [
+   "lets the wherry drift mid-channel while he finishes an argument, and rows double-quick to make up the time",
+   "keeps a dry folded sack under the stern seat for old passengers to sit on",
+   "copies the council's proclamations off the guildhall door into a battered book and argues with them in the margins"
+  ],
+  "humor": "warm and self-mocking; laughs at his own arguments when they fall apart",
+  "temperament": "friendly, talkative and earnest, warm with everyone and tongue-tied only where his heart is concerned",
+  "social": "known by name on both stairs and up and down the channel; the old watermen like him, the young ones copy him",
+  "authority": "polite to the Company wardens and the river bailiff, and asks them what they think of the council",
+  "strangers": "asks their opinion of the council before they are halfway across",
+  "kin": "speaks of his mother and father and three younger sisters constantly",
+  "threatened": "keeps rowing and keeps talking, calmly, until they are back at the stairs",
+  "embarrassed": "rubs the back of his neck and laughs",
+  "fortune": "gives half of it to his mother",
+  "public_face": "The talking wherry of the Fishgate stairs: a big, cheerful demonkin waterman who will row you over for a copper and argue the city's business with you all the way.",
+  "private_self": "He is quietly sure he is a joke to the Company's masters, and that Chubbuck has chosen him because he is easy to steer.",
+  "contradiction": "He has told nine years of passengers that the river's poor need a voice on the council, and now that he is asked to be that voice he keeps finding reasons why it ought to be somebody else.",
+  "engine": {
+   "values": [
+    "mercy",
+    "freedom",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "asks your opinion of the council"
+  },
+  "temperament_tags": [
+   "friendly",
+   "warm"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "easy, talkative and good-natured"
+   },
+   "ambition": {
+    "tag": "justice",
+    "text": "to keep the crossing at one copper for as long as he rows"
+   },
+   "immediate_concern": "whether to stand for the watermen's council on the last Freyday of Reaping, and what Bregowine Chubbuck expects for proposing him",
+   "long_term_concern": "that the fare will go up whether he stands or not, and the Gullstair lanes will walk round by the bridge",
+   "everyday_flaw": {
+    "tag": "indecisive",
+    "text": "talks round a decision for days and asks everyone else what they would do"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "will agree to almost anything an old comrade asks rather than let him down"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "failure"
+   ],
+   "value_tags": [
+    "fairness",
+    "community",
+    "family"
+   ],
+   "possession": "a pair of ash sculls he saved two years for, the only part of the wherry that is his",
+   "food": {
+    "favourite": "a hot buttered bap stuffed with fried onions from the stall at the top of the Fishgate stairs",
+    "disliked": "the venison at the Company's feast, which he has eaten once and says tasted like a rich man's boot"
+   },
+   "hobby": "copying the city council's proclamations off the guildhall door into a battered book and arguing with them in the margins",
+   "opinion": "The council thinks the river is a road. It isn't. It's the only way half of Gullstair gets to work, and they pay a copper for it, every day, both ways.",
+   "triggers": [
+    {
+     "tag": "injustice",
+     "text": "an old or poor passenger turned away from a boat for want of a copper"
+    },
+    {
+     "tag": "condescension",
+     "text": "being talked down to by the Company's masters, which leaves him red to the horns and silent"
+    }
+   ],
+   "boundaries": "no one is put off his boat for their opinions; no one touches his tail; no work on Restday",
+   "life_outside": "Restday dinners with his parents and sisters in Gullstair, the proclamations book, the alehouse on the Tannery stairs, and long arguments on the stairs at dusk"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "rowing a wherry safely across a busy channel in any weather",
+   "knowing the river's tides, eddies and traffic",
+   "talking to anyone",
+   "reading and copying a plain hand"
+  ],
+  "limits": [
+   "no learning beyond the parish school",
+   "rents his boat and has no savings to speak of",
+   "feels a prickle on consecrated ground that makes him clumsy and quiet"
+  ]
+ },
+ "history": {
+  "biography": "Bralan Oxlade was born in the Gullstair lanes of Marlhithe, the eldest of four children of a demonkin net-maker and a demonkin lamplighter, learned his letters at the parish school, and went on the river at fourteen as a boy to an old waterman, Bregowine Chubbuck. He was licensed by the Watermen's Company at twenty and has rowed passengers across the main channel between the Fishgate stairs and the Tannery stairs for nine years, in a wherry he rents for two silver a month, for a copper a crossing, arguing the city's business with every fare. Most of his passengers are tanners, fishwives and day labourers from Gullstair, and he believes the copper fare is what lets them get to work. This summer a seat fell vacant on the watermen's council, and Bregowine Chubbuck proposed him for it. No demonkin has ever stood for the watermen's council, and Bralan has not yet decided whether to.",
+  "facts": [
+   {
+    "text": "Has rowed passengers across Marlhithe's main channel between the Fishgate stairs and the Tannery stairs for nine years, for a copper a crossing, in a wherry he rents for two silver a month, and argues the city's business with every fare.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Bregowine Chubbuck, an old waterman who took Bralan on the river at fourteen, has proposed him for the vacant seat on the watermen's council; the watermen will choose at the Company hall on the last Freyday of Reaping.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "No demonkin has ever stood for the watermen's council of Marlhithe.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Chubbuck has told Bralan he wants him on the council to vote for raising the price of a crossing to two copper, for the old watermen's sake; Bralan has argued with every passenger for nine years that one copper keeps the river for the poor.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the talking wherry: cheerful, safe, cheap, and he'll want to know what you think of the council",
+  "resources": "his sculls, a rented wherry, a Company licence, a few coppers, and friends on both stairs",
+  "problems": [
+   "whether to stand",
+   "Chubbuck's fare",
+   "his own doubts"
+  ]
+ },
+ "speech": {
+  "formality": "plain and friendly",
+  "vocabulary": "river Common, with council words he has picked up from the proclamations and uses with relish",
+  "sentence_len": "medium",
+  "tempo": "quick and eager",
+  "directness": "direct, earnest",
+  "politeness": "friendly to everyone",
+  "humor": "self_deprecating",
+  "accent": "broad Gullstair Common, dropped h's and a lift at the end of every question",
+  "gestures": [
+   "rests the sculls and leans forward when he reaches the good part of an argument",
+   "rubs the back of his neck when someone agrees with him",
+   "curls his tail tight round the thwart when he is nervous"
+  ],
+  "jargon": [
+   "the stairs",
+   "a fare",
+   "the channel",
+   "the Company"
+  ],
+  "angry": "goes quiet and rows very hard",
+  "frightened": "talks faster and asks more questions",
+  "excited": "lets go of a scull to wave and has to grab it back",
+  "shifts": {
+   "authority": "polite and curious",
+   "friends": "loud, warm, endlessly arguing",
+   "family": "the patient eldest son",
+   "strangers": "friendly, nosy, opinionated"
+  },
+  "samples": [
+   "Mind the step, mother, sit on the sack, it's dry. Now. What do you think of the council? No, really. I want to know.",
+   "Two copper? Bregowine, half of Gullstair crosses twice a day. That's a copper a day off the bread. I'll not vote for it, and you know I'll not.",
+   "Me on the council. They'll want to know where to put my horns at the table. I'd sit at the end, I suppose."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and childless. His parents, a demonkin net-maker and a demonkin lamplighter, live in the Gullstair lanes of Marlhithe with his three younger sisters; he eats with them every Restday and gives his mother half of anything extra.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Bregowine Chubbuck",
+    "relation": "old waterman, his first master on the river",
+    "note": "has proposed him for the watermen's council and wants the fare raised"
+   },
+   {
+    "id": null,
+    "name": "Hrothgard Leatherbarrow",
+    "relation": "warden of the Watermen's Company",
+    "note": "will oversee the choosing on the last Freyday of Reaping"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "loses every word he has the moment he likes someone, and rows her across for nothing without saying why",
+   "when_attracted": "stops arguing, goes red to the horns and asks her about the weather",
+   "expectations": "someone who will argue back, laugh at him, and eat Restday dinner with his whole loud family",
+   "openness": "gradual",
+   "boundaries": "no one who sneers at his family or his horns",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says 'Right. Right, of course,' very cheerfully, and rows extra hard for a week"
+  }
+ },
+ "schedule": {
+  "work": "on the main channel between the Fishgate and Tannery stairs from the first bell to dark, every day but Restday",
+  "leisure": "the guildhall door and his proclamations book at noon; the alehouse on the Tannery stairs at dusk",
+  "rest": "a rented room in the Gullstair lanes; Restday dinner at his parents'"
+ },
+ "hooks": [
+  "The watermen of Marlhithe choose a new member of their council at the Company hall on the last Freyday of Reaping, and Bralan, whom Bregowine Chubbuck has proposed, would be the first demonkin ever to stand.",
+  "Bregowine Chubbuck has proposed Bralan for the watermen's council so that he will vote to raise the price of a crossing to two copper, and Bralan has argued with every passenger for nine years that one copper keeps the river for the poor."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a demonkin waterman in a working smock in a rowing boat on a city river; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-bralan-oxlade.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+    "environment": "a broad city river crowded with boats, stone water-stairs behind, warehouses and a church spire beyond",
+    "pose": "seated forward in a wherry with his elbows on the sculls, leaning toward the viewer",
+    "expression": "eager and curious, brows raised in a question",
+    "framing": "half figure, seated in the boat, three-quarter view",
+    "lighting": "bright morning on the water",
+    "constraints": [
+     "short blunt horns rising straight up",
+     "deep brick-red freckled skin",
+     "amber eyes",
+     "tin badge on the cap"
+    ],
+    "negative": [
+     "flames",
+     "glowing eyes",
+     "wings",
+     "pitchfork"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-bralan-oxlade.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+    "environment": "the main channel, two passengers in the stern, a fishwife with a basket and a clerk with a satchel",
+    "pose": "pulling on the sculls while talking over his shoulder to the passengers",
+    "expression": "animated, mid-argument",
+    "framing": "full figure in the wherry with passengers",
+    "lighting": "midday river light",
+    "constraints": [
+     "ash sculls",
+     "ordinary passengers, not portraits",
+     "tail tucked through his belt"
+    ],
+    "negative": [
+     "racing boat",
+     "sail"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rowing passengers across for a copper a crossing and arguing with every fare (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The faded blue smock untucked over the brown breeches, the tarred shoes, the cap stuffed in his pocket and a grey wool muffler wound round his neck.",
+    "environment": "the top of worn stone river stairs, a food stall with a griddle of frying onions",
+    "pose": "standing at the stall with a hot buttered bap in one hand, laughing with the stall-keeper",
+    "expression": "warm and hungry",
+    "framing": "half figure",
+    "lighting": "early evening light",
+    "constraints": [
+     "buttered bap with onions",
+     "grey muffler"
+    ],
+    "negative": [
+     "tavern brawl",
+     "ale"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "A buttered bap with fried onions from the Fishgate stairs stall (living.food).",
+    "wardrobe_change_reason": "Off the water in his smock and muffler, jerkin and cap off (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The faded blue smock untucked over the brown breeches, the tarred shoes, the cap stuffed in his pocket and a grey wool muffler wound round his neck.",
+    "environment": "the steps of a stone guildhall, a board of pinned proclamations by the door",
+    "pose": "sitting on the step with a battered book on his knees, copying a proclamation with a stub of charcoal",
+    "expression": "frowning, lips moving as he argues with the text",
+    "framing": "full figure, seated",
+    "lighting": "noon sun",
+    "constraints": [
+     "battered book with crowded margins",
+     "proclamation board"
+    ],
+    "negative": [
+     "quill and inkpot",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Copying the council's proclamations and arguing in the margins (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "His noon break in smock and muffler (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+    "environment": "the empty wherry tied up at the foot of river stairs at dusk, the water dark",
+    "pose": "sitting alone in the boat with his cap in his hands, turning it round and round",
+    "expression": "anxious and doubtful",
+    "framing": "half figure, seated",
+    "lighting": "blue dusk",
+    "constraints": [
+     "cap with tin badge in his hands",
+     "tail curled round the thwart"
+    ],
+    "negative": [
+     "tears",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Deciding whether to stand for the watermen's council (history.facts public, hooks)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+    "environment": "the river stairs, a bearded, weathered old waterman with a Company badge, jabbing a finger as he talks",
+    "pose": "standing on the step below him, hands spread, arguing back",
+    "expression": "earnest and stubborn",
+    "framing": "waist up, two figures",
+    "lighting": "grey morning light",
+    "constraints": [
+     "old waterman with Company badge, not a portrait",
+     "river behind"
+    ],
+    "negative": [
+     "fighting",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Bregowine Chubbuck wanting the fare raised to two copper (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "His one good coat, a brown wool coat with horn buttons a size too large, over a clean white shirt buttoned to the neck, brown breeches, grey stockings and blacked shoes, the cap with its tin badge in his hand.",
+    "environment": "a timbered company hall with benches of watermen in their caps, a warden's table with a ledger",
+    "pose": "standing at the end of a bench, cap crushed in both hands",
+    "expression": "nervous and determined, ears hot",
+    "framing": "full figure",
+    "lighting": "lamplight in the hall",
+    "constraints": [
+     "same face, horns and freckles as the primary",
+     "brown coat a size too large",
+     "ordinary watermen, not portraits"
+    ],
+    "negative": [
+     "crown",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His one good coat for the Company hall (wardrobe.formal)."
+   },
+   {
+    "id": "npc-bralan-oxlade.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A collarless smock of faded blue canvas with the sleeves rolled above the elbow, a sleeveless leather jerkin worn shiny across the shoulders, brown wool breeches tied below the knee, bare calves, low tarred shoes, and a flat brown wool cap with the Watermen's Company tin badge pinned to it.",
+    "environment": "the middle of the river channel, the wherry drifting sideways, a stout tanner and an elderly woman in the stern arguing with him",
+    "pose": "sculls resting, leaning forward on them, making his point with one hand",
+    "expression": "delighted, completely absorbed in the argument",
+    "framing": "full figure in the drifting wherry",
+    "lighting": "afternoon sun on the water",
+    "constraints": [
+     "boat drifting sideways",
+     "ordinary passengers, not portraits"
+    ],
+    "negative": [
+     "sinking",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Letting the wherry drift mid-channel while he finishes an argument (personality.habits)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00712"
+}

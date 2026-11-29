@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "max_input_chars": 500,
+  "raw_input_factor": 4,
+  "brief_caps": {"tone": 200, "items": 20, "item": 40, "anchor": 300,
+    "world_rules": 16, "brief_world_rules": 12, "world_rule": 160, "pc_name": 60, "pc_background": 600,
+    "title": 120, "inventory_qty": 10000},
+  "turns_per_minute": 20,
+  "protocol_tags": [
+    "narrate",
+    "speech",
+    "texture",
+    "stop",
+    "action",
+    "pcsay",
+    "detail"
+  ],
+  "chain_key_env": "ISEKAI_CHAIN_KEY",
+  "id_pattern": "^[a-z0-9_-]{1,64}$",
+  "require_chain_key": false
+}

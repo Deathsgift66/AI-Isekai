@@ -1,0 +1,5 @@
+{
+  "_doc": "Absent-town catch-up (owner decision D2; docs/proposals/absent_town_catchup_v1.md). Not read by replay, so not part of rules_version. Stage 0-1 (batch W1-CU): far towns are caught up by the daily kernel (offscreen.advance_daily) whenever something touches their people (Game.sync); the 400-day cap per catch-up stays in agendas.json max_catchup_days until stage 2 brings the season-plan kernel.",
+  "kernel": "daily",
+  "batch_apply": true
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-thalren-wharley",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:27:36+00:00",
+ "content_hash": "950797f0db88a4aa31c31cc03ba62d7b4426115845528ad2661cdeec1672832a",
+ "contracts": {
+  "s28-harbor-master": "cd1a7f540cab63f7179b2f695022f32b0a76b9dec451875ad341a7e8d7ce1d70"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: the departed-elf-father device replaced; his father Ithrendal, a high elf secretary at the envoy house, never married Hesta but stayed in Ellastre and sups with him every Restday; origin, biography, family_note, others[], kin, disliked food, boundaries and schedule.rest swept; no 'went home/did not come' trace. Ithrendal namecheck CLEAR, in claimed_names."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-harbor-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Harbour master of the free port of Ellastre for twenty-three years, appointed by the merchant council; six nations' ships; the treaty requiring one posted fee list by the Reaping Fair (facts).",
+   "source_standard_evidence": "Answerable to the council, authority only inside the moles, two pilot boats and twelve watchmen, cannot refuse a treaty berth (abilities.limits). Half-elf international port steward motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

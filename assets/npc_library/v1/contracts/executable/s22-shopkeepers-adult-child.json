@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s22-shopkeepers-adult-child",
+   "source_digest": "0ca0cd6363f8846c1c18af0b0e6ba29b081d596a571d494dbe6d9539d5fe630f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:07:35+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      40
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "mixed_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 49: 6 people 'Shopkeeper's Adult Child'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '20\u201340' is a plain range, now compiled as hard bracket apparent_age between [20, 40] for every holder; it is narrower than the floor, which is kept and does not replace it. Row 'Six actual adult family relationships; mixed genders and separate ambitions, no automatic inheritance, employment, affection or romance.' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): mixed_women>=1 [gender in [\"female\", \"woman\"]]; mixed_men>=1 [gender in [\"male\", \"man\"]]. 'Mixed/varied genders' = at least one of each (NPC-18).",
+    "canonical_species_and_world_features": "Favoured species (human; halfling; dwarf; half_elf; beastkin; high_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 22 retail: real shop/stall, stock, suppliers, prices and financial limits; trade distinct from manufacture, magic, healing and combat; engine owns transactions. Row specifics: Six actual adult family relationships; mixed genders and separate ambitions, no automatic inheritance, employment, affection or romance. Family links must be actual reciprocal household relationships (NPC-09), checked at household review.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [
+    {
+     "id": "kinship-review",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Row requires actual family links but the compiler emits no people_relationship for this role (not a reviewer-strengthenable field); reciprocal kinship is checked at household/character review (NPC-09)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "aba9e8bffb1ca662dfeaaf29edba4dfba96fbc9d27112dc72d05fb766c9e4d56",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

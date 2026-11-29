@@ -1,0 +1,61 @@
+{
+ "character_id": "npc-hepa-sedgecroft",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:52:47+00:00",
+ "content_hash": "35197a791d37ede87ede416e6b1ff24c5105c73a9615e4b79e2a992eda24d352",
+ "contracts": {
+  "s21-town-baker": "f06321deb64ecccc92be110cc291c459f914b051c3137a3a7bdcecd6545d9bc3",
+  "s42-former-assassin-who-now-runs-a-bakery": "3be352662807b162689c399f9f5c27363e3a8b218a482f2ada34aaed31396163"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "final-fix-round-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 defects fixed: riddle hobby replaced by threading painted-bead fly-curtains for the lane's doorways (unique in NPC/), backed by new public fact and swept through hobby, life_outside, schedule.leisure, placement, social, skills[4], slot 04 and biography; Talvane Grellan now approaches at the chickpea stall at noon (facts, hook[0], immediate_concern, slot 05), not the hatch; disliked food now candied peel for a trade reason, not tied to her former masters (Lirasse Saxby likes candied peel: no conflict). Slot 03 now her doorstep-sweeping habit. No 'riddle', 'alehouse', 'copper spoon' or 'burnt-sugar' remains."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-town-baker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The Sedge Oven on Pipkin Lane, Burrowside of Saltbourne: seed buns a copper, cream horns two copper, hatch dawn to noon Moonday to Market, baking from the third hour after midnight, sixty loaves a night, flour on monthly credit now ending (facts[0], facts[5], limits).",
+   "source_standard_evidence": "Real shop, products, prices, shifts and stock; beastkin district baker motif.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s42-former-assassin-who-now-runs-a-bakery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nine years as Quiet of the Lamplit Table of Ostwen; left when the watch broke the guild with the Grellan contract undone (facts[2], facts[3]).",
+   "source_standard_evidence": "Actual former occupation and bakery; no automatic relapse (boundaries: will not hold a weapon; sample 3 refuses the work). Cheerful pastry specialist motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

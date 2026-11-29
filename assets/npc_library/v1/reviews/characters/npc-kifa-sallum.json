@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kifa-sallum",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:36:20+00:00",
+ "content_hash": "9efec38352dfddb42e74193fa1bffa95d143f30d7e0c6f137d32774722ef6f3c",
+ "contracts": {
+  "s31-gang-enforcer": "2c19ef1b2ee56186c0181bd3291272b6d3b43c64ef318ad2057af11f839b6023"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fact 4 backs hook 1's concealment. Signature constraint 'no eyebrow scar yet' correct for age 22. alternative_appearance lacks life_basis (-1 technical). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gang-enforcer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Debt-runner for the Bell for nine years (fact 0); capable female enforcer who found the missing debtor with her own cousin (facts 2-4).",
+   "source_standard_evidence": "Adult human woman apparent 31 (counts toward src_women). Motif 'capable female enforcer' (index 2).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

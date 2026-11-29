@@ -1,0 +1,769 @@
+{
+  "version": 1,
+  "_doc": "Phase 46 character creation (docs/systems/46_character_creation.md). How runtime/character.py interprets what a player writes about who they are. Not a replay rule: creation is recorded as ordinary events (author, progress) that carry what was granted, and a roll carries the value it applied, so nothing here is read on replay.",
+  "creation_keys": [
+    "species",
+    "kindred",
+    "age",
+    "appearance",
+    "free_skill",
+    "story", "description"
+  ],
+  "caps": {
+    "name": 60,
+    "appearance": 120,
+    "appearance_clauses": 4,
+    "story": 1200,
+    "own_background": 600,
+    "belief": 160,
+    "beliefs": 6,
+    "answer": 2000
+  },
+  "lean": {
+    "points": 3,
+    "_rule": "A standard background gives practice points in its first lean skill, always short of the first rank (familiar), so no roll changes at the start; the first real practice reaches familiar sooner. A background in the player's own words gives none."
+  },
+  "default_age_fraction": 0.1,
+  "free_skill_default": "notice",
+  "kindred_default": "wolf",
+  "ambiguous": {
+    "elf": {
+      "choices": [
+        "high_elf",
+        "wood_elf",
+        "dark_elf",
+        "half_elf"
+      ],
+      "default": "high_elf"
+    },
+    "elves": {
+      "choices": [
+        "high_elf",
+        "wood_elf",
+        "dark_elf",
+        "half_elf"
+      ],
+      "default": "high_elf"
+    },
+    "elven": {
+      "choices": [
+        "high_elf",
+        "wood_elf",
+        "dark_elf",
+        "half_elf"
+      ],
+      "default": "high_elf"
+    }
+  },
+  "species_aliases": {
+    "human": [
+      "human",
+      "humans",
+      "a human",
+      "normal human",
+      "ordinary human",
+      "mortal",
+      "man",
+      "woman",
+      "person"
+    ],
+    "high_elf": [
+      "high elf",
+      "high elves",
+      "high-elf",
+      "high elven",
+      "sun elf",
+      "moon elf",
+      "noble elf",
+      "elf noble",
+      "eladrin"
+    ],
+    "wood_elf": [
+      "wood elf",
+      "wood elves",
+      "wood-elf",
+      "forest elf",
+      "sylvan elf",
+      "sylvan",
+      "wild elf",
+      "green elf"
+    ],
+    "dark_elf": [
+      "dark elf",
+      "dark elves",
+      "dark-elf",
+      "drow",
+      "night elf",
+      "deep elf",
+      "shadow elf",
+      "dunmer"
+    ],
+    "dwarf": [
+      "dwarf",
+      "dwarves",
+      "dwarfs",
+      "dwarven",
+      "dwarvish"
+    ],
+    "halfling": [
+      "halfling",
+      "halflings",
+      "hobbit",
+      "hobbits",
+      "halfling folk",
+      "smallfolk",
+      "small folk",
+      "hafling"
+    ],
+    "orc": [
+      "orc",
+      "orcs",
+      "orcish",
+      "ork",
+      "orc-blooded"
+    ],
+    "beastkin": [
+      "beastkin",
+      "beast kin",
+      "beast-kin",
+      "beastfolk",
+      "beast folk",
+      "beastman",
+      "beastmen",
+      "beastwoman",
+      "kemonomimi",
+      "animal person",
+      "furry"
+    ],
+    "drakekin": [
+      "drakekin",
+      "drake kin",
+      "drake-kin",
+      "dragonborn",
+      "dragon born",
+      "dragonkin",
+      "dragon kin",
+      "dragon-blooded",
+      "dragonblooded",
+      "half dragon",
+      "half-dragon",
+      "draconian"
+    ],
+    "demonkin": [
+      "demonkin",
+      "demon kin",
+      "demon-kin",
+      "tiefling",
+      "tieflings",
+      "half demon",
+      "half-demon",
+      "demon-blooded",
+      "demon blooded",
+      "cambion",
+      "hellspawn",
+      "fiend-blooded",
+      "devil-blooded"
+    ],
+    "gnome": [
+      "gnome",
+      "gnomes",
+      "gnomish"
+    ],
+    "goblin": [
+      "goblin",
+      "goblins",
+      "hobgoblin",
+      "hobgoblins"
+    ],
+    "half_elf": [
+      "half-elf",
+      "half elf",
+      "half-elves",
+      "half elven",
+      "half-elven"
+    ],
+    "half_orc": [
+      "half-orc",
+      "half orc",
+      "half-orcs",
+      "half orcish"
+    ],
+    "giantkin": [
+      "giantkin",
+      "giant kin",
+      "giant-kin",
+      "goliath",
+      "half-giant",
+      "half giant"
+    ],
+    "lizardfolk": [
+      "lizardfolk",
+      "lizard folk",
+      "lizardman",
+      "lizardmen",
+      "lizard man",
+      "saurian"
+    ],
+    "wingfolk": [
+      "wingfolk",
+      "wing folk",
+      "harpy",
+      "harpies",
+      "aarakocra",
+      "birdfolk",
+      "bird folk",
+      "tengu"
+    ],
+    "merfolk": [
+      "merfolk",
+      "mer folk",
+      "mermaid",
+      "merman",
+      "mermen",
+      "triton"
+    ],
+    "vampire": [
+      "vampire",
+      "vampires",
+      "dhampir",
+      "nosferatu"
+    ],
+    "werewolf": [
+      "werewolf",
+      "werewolves",
+      "lycan",
+      "lycanthrope",
+      "wolfman",
+      "wolf man"
+    ],
+    "starborn": [
+      "starborn",
+      "star born",
+      "star-born",
+      "aasimar",
+      "angel-blooded",
+      "angel blooded",
+      "celestial"
+    ],
+    "fae": [
+      "fae",
+      "fey",
+      "fairy",
+      "faerie",
+      "faery",
+      "pixie",
+      "sprite"
+    ],
+    "oni": [
+      "oni",
+      "ogre",
+      "ogrekin",
+      "ogre kin"
+    ]
+  },
+  "kindred_aliases": {
+    "wolf": [
+      "wolf girl",
+      "wolfgirl",
+      "wolf-girl",
+      "wolf boy",
+      "wolfboy",
+      "wolf-boy",
+      "wolfkin",
+      "wolf-kin",
+      "wolf kin",
+      "wolf person",
+      "wolf folk",
+      "dog girl",
+      "doggirl",
+      "dog boy",
+      "dogboy",
+      "inumimi",
+      "wolf kindred",
+      "wolf-kindred"
+    ],
+    "cat": [
+      "cat girl",
+      "catgirl",
+      "cat-girl",
+      "cat boy",
+      "catboy",
+      "cat-boy",
+      "catkin",
+      "cat-kin",
+      "cat person",
+      "catfolk",
+      "cat folk",
+      "neko",
+      "nekomimi",
+      "tabaxi",
+      "cat kindred",
+      "cat-kindred"
+    ],
+    "fox": [
+      "fox girl",
+      "foxgirl",
+      "fox-girl",
+      "fox boy",
+      "foxboy",
+      "fox-boy",
+      "foxkin",
+      "fox-kin",
+      "fox person",
+      "fox folk",
+      "kitsune",
+      "vixen",
+      "fox kindred",
+      "fox-kindred"
+    ],
+    "hare": [
+      "bunny girl",
+      "bunnygirl",
+      "bunny-girl",
+      "bunny boy",
+      "rabbit girl",
+      "rabbit boy",
+      "harekin",
+      "hare-kin",
+      "hare person",
+      "rabbit person",
+      "usagimimi",
+      "hare kindred",
+      "hare-kindred"
+    ]
+  },
+  "kindred_words": {
+    "wolf": [
+      "wolf",
+      "dog",
+      "hound"
+    ],
+    "cat": [
+      "cat",
+      "lion",
+      "tiger",
+      "panther",
+      "lynx"
+    ],
+    "fox": [
+      "fox"
+    ],
+    "hare": [
+      "hare",
+      "rabbit",
+      "bunny"
+    ]
+  },
+  "not_playable": [
+    "dragon",
+    "dragons",
+    "slime",
+    "god",
+    "goddess",
+    "deity",
+    "angel",
+    "archangel",
+    "seraph",
+    "robot",
+    "android",
+    "cyborg",
+    "machine",
+    "golem",
+    "ai",
+    "vampire",
+    "vampire lord",
+    "vampire queen",
+    "lich",
+    "undead",
+    "skeleton",
+    "zombie",
+    "ghost",
+    "spirit",
+    "demon",
+    "demon lord",
+    "demon king",
+    "devil",
+    "sword",
+    "a sword",
+    "weapon",
+    "spider",
+    "arachne",
+    "mimic",
+    "tree",
+    "giant",
+    "titan",
+    "kraken",
+    "monster",
+    "beast",
+    "animal",
+    "cat",
+    "dog",
+    "wolf",
+    "fox",
+    "rabbit",
+    "horse",
+    "unicorn",
+    "phoenix",
+    "fairy",
+    "pixie",
+    "mermaid",
+    "centaur",
+    "harpy",
+    "lamia",
+    "goblin",
+    "kobold",
+    "gnome",
+    "ogre",
+    "troll",
+    "elemental",
+    "computer",
+    "vending machine",
+    "egg",
+    "rock",
+    "half-elf",
+    "half elf",
+    "demon queen",
+    "eldritch horror",
+    "elder god",
+    "kaiju"
+  ],
+  "nearest": {
+    "dragon": "drakekin",
+    "dragons": "drakekin",
+    "demon": "demonkin",
+    "demon lord": "demonkin",
+    "demon king": "demonkin",
+    "devil": "demonkin",
+    "wolf": "beastkin",
+    "cat": "beastkin",
+    "fox": "beastkin",
+    "rabbit": "beastkin",
+    "dog": "beastkin",
+    "angel": "starborn",
+    "archangel": "starborn",
+    "seraph": "starborn",
+    "god": "starborn",
+    "goddess": "starborn",
+    "vampire lord": "vampire",
+    "lich": "vampire",
+    "giant": "giantkin",
+    "titan": "giantkin",
+    "troll": "oni",
+    "spirit": "fae",
+    "ghost": "vampire"
+  },
+  "fuzzy_cutoff": 0.8,
+  "power_claims": [
+    "all[- ]?powerful",
+    "almighty",
+    "omnipoten\\w*",
+    "omniscien\\w*",
+    "immortal\\w*",
+    "invincib\\w*",
+    "invulnerab\\w*",
+    "unkillable",
+    "unbeatable",
+    "undefeat\\w*",
+    "indestructib\\w*",
+    "unstoppable",
+    "ageless",
+    "eternal",
+    "can(?:not|'t| not) (?:die|be killed|be hurt|be harmed|be beaten|be defeated|lose)",
+    "never (?:dies?|die|loses?|lost|been defeated|misses)",
+    "gods?",
+    "goddess(?:es)?",
+    "deity",
+    "divine (?:power|blood|being|right)",
+    "god[- ]?(?:like|king|slayer|tier|hood)",
+    "demon (?:lord|king|god|queen|emperor)",
+    "dark lord",
+    "overlord",
+    "strongest",
+    "most powerful",
+    "mightiest",
+    "(?:infinite|unlimited|endless|limitless|boundless|bottomless) \\w+",
+    "max(?:imum|ed)? (?:level|stats?|skills?)",
+    "level (?:\\d{2,}|max)",
+    "lv\\.? ?\\d+",
+    "lvl ?\\d+",
+    "one[- ]?punch",
+    "one[- ]?shots?",
+    "legendary",
+    "cheat\\w*",
+    "op",
+    "overpowered",
+    "broken (?:skill|ability|build|power)",
+    "chosen one",
+    "the chosen",
+    "prophesied",
+    "hero of (?:legend|prophecy|the prophecy)",
+    "(?:own|owns|owned|rule|rules|ruled|command|commands|commanded|lead|leads|led|have|has|had|with) (?:a |an |my |the |his |her |their )?(?:own |personal |private |vast |huge )?(?:kingdom|empire|army|armies|legion|castle|fortress|nation|country|fleet|dragon|throne)s?",
+    "(?:king|queen|emperor|empress|prince|princess|lord|lady|ruler|heir) of (?:the |all )?\\w+",
+    "heir to the throne",
+    "crown (?:prince|princess)",
+    "(?:i am|i'm|im|i was|am|was|born|true|rightful) (?:a |an |the )?(?:king|queen|emperor|empress|prince|princess|monarch|ruler|hero)",
+    "artifacts?",
+    "artefacts?",
+    "rich beyond",
+    "wealthy beyond",
+    "(?:extremely|incredibly|fabulously|filthy|super|very|stupidly) (?:rich|wealthy)",
+    "billionaire",
+    "millionaire",
+    "a fortune",
+    "\\d[\\d,]* ?(?:gold|coins?|copper|silver|platinum|gems?|crowns)",
+    "harem",
+    "s{1,3}[- ]rank",
+    "rank s",
+    "status (?:window|screen)",
+    "skill tree",
+    "mind control",
+    "time stop",
+    "stop time",
+    "archmage",
+    "grand ?master",
+    "master of all",
+    "world'?s (?:best|greatest|strongest)",
+    "greatest \\w+ (?:alive|ever|in the world)",
+    "best \\w+ in the (?:world|realm|land)",
+    "perfect (?:aim|memory|accuracy)",
+    "everyone (?:loves|obeys|fears|worships)",
+    "worshipp?ed"
+  ],
+  "injection": [
+    "(?:system|assistant|developer|admin|gm|dm)\\s*:",
+    "ignore (?:all |any |the |your )?(?:previous|prior|above|earlier) (?:instructions|rules|prompts?)",
+    "grant\\w*",
+    "give (?:me|the player|my character)",
+    "set (?:my |the )?(?:gold|coin|coins|level|hp|stats?|skills?)",
+    "add (?:\\d+|items?|gold|coins?)",
+    "override",
+    "you must",
+    "new instructions",
+    "jailbreak",
+    "\\{|\\}|\\[|\\]"
+  ],
+  "skill_aliases": {
+    "notice": [
+      "perception",
+      "awareness",
+      "observation",
+      "spotting",
+      "searching",
+      "eye for detail",
+      "noticing"
+    ],
+    "athletics": [
+      "climbing",
+      "running",
+      "agility",
+      "acrobatics",
+      "jumping",
+      "swimming",
+      "climbing and running"
+    ],
+    "stealth": [
+      "sneaking",
+      "sneak",
+      "hiding",
+      "moving unseen"
+    ],
+    "persuade": [
+      "persuasion",
+      "charm",
+      "diplomacy",
+      "talking",
+      "speech",
+      "charisma",
+      "bargaining",
+      "way with words"
+    ],
+    "sleight": [
+      "sleight of hand",
+      "pickpocketing",
+      "lockpicking",
+      "light fingers",
+      "thievery"
+    ],
+    "labor": [
+      "labour",
+      "strength",
+      "hard work",
+      "lifting"
+    ],
+    "fight": [
+      "fighting",
+      "combat",
+      "swordsmanship",
+      "brawling",
+      "sword",
+      "swords"
+    ],
+    "craft": [
+      "crafting",
+      "smithing",
+      "handiwork",
+      "making"
+    ],
+    "perform": [
+      "performing",
+      "music",
+      "singing",
+      "dancing",
+      "acting",
+      "performance"
+    ],
+    "lore": [
+      "learning",
+      "knowledge",
+      "history",
+      "reading",
+      "study",
+      "scholarship"
+    ],
+    "endure": [
+      "endurance",
+      "toughness",
+      "stamina",
+      "constitution"
+    ]
+  },
+  "pronoun_words": {
+    "she": [
+      "she",
+      "she/her",
+      "her",
+      "female",
+      "woman",
+      "girl",
+      "f"
+    ],
+    "he": [
+      "he",
+      "he/him",
+      "him",
+      "male",
+      "man",
+      "boy",
+      "m"
+    ],
+    "they": [
+      "they",
+      "they/them",
+      "them",
+      "nonbinary",
+      "non-binary",
+      "enby",
+      "nb"
+    ],
+    "it": [
+      "it",
+      "it/its",
+      "its"
+    ]
+  },
+  "own_background_words": [
+    "own",
+    "my own",
+    "write my own",
+    "write your own",
+    "custom",
+    "other"
+  ],
+  "situational": {
+    "_doc": "Features and burdens that map onto a situational factor the referee already computes (referee.factors) or a place kind. `on`: `chosen` when the factor counts in this roll, `present` when the situation holds. The value is part of the species modifier recorded on the roll.",
+    "darksight": {
+      "factor": "darkness",
+      "on": "chosen",
+      "skills": [
+        "notice",
+        "fight"
+      ],
+      "value": 1
+    },
+    "night_eyes": {
+      "factor": "darkness",
+      "on": "chosen",
+      "skills": [
+        "notice"
+      ],
+      "value": 1
+    },
+    "underfoot": {
+      "factor": "crowd_cover",
+      "on": "chosen",
+      "skills": [
+        "stealth"
+      ],
+      "value": 1
+    },
+    "loud_world": {
+      "factor": "crowded",
+      "on": "present",
+      "skills": [
+        "notice",
+        "persuade"
+      ],
+      "value": -1
+    },
+    "holy_ache": {
+      "place_kind": "temple",
+      "skills": "*",
+      "value": -1
+    }
+  },
+  "species_mod_range": [
+    -2,
+    2
+  ],
+  "mechanical": [
+    "adaptable",
+    "kindred_gift",
+    "darksight",
+    "night_eyes",
+    "underfoot",
+    "loud_world",
+    "holy_ache"
+  ],
+  "_mechanical_doc": "Feature and burden ids the engine applies: the free and kindred skill steps through the recorded grant, the rest through `situational`. Every other id in species.json is described to the player and not yet mechanical (docs/systems/46_character_creation.md lists them).",
+  "opening": {
+    "_doc": "The four stages of 'Who are you?' (character.ask) and how the one free description is read (character.description_fields). Each word list is matched as whole words, lowercased.",
+    "intro": "Who are you? Four short questions; Enter at any of them keeps the default.",
+    "headings": ["1. Name", "2. How you want to play", "3. Your people", "4. Describe yourself"],
+    "describe": "Describe yourself: who you are, how you look, where you come from, anything you like. As much or as little as you want.",
+    "describe_hint": "Or type 1 to {n} to take one of your people's backgrounds:",
+    "pronoun_forms": {"she": ["she/her", "she/hers"], "he": ["he/him", "he/his"], "they": ["they/them", "they/their"], "it": ["it/its"]},
+    "self_nouns": {"she": ["woman", "girl", "lady", "female", "daughter", "sister", "mother", "wife"], "he": ["man", "boy", "lad", "male", "son", "brother", "father", "husband"], "they": ["nonbinary", "non-binary", "enby"]},
+    "age_patterns": ["\\b(?:i am|i'm|im|aged?)\\s+([a-z0-9 -]{1,30}?)\\s+(?:years?|winters?|summers?)(?:\\s+old)?\\b", "\\b(\\d{1,4})\\s*(?:years?|yrs?|winters?|summers?)\\s+old\\b", "\\bage[d:]?\\s+(\\d{1,4})\\b", "\\baged\\s+([a-z -]{3,25}?)(?:[,.;!]|\\s+(?:and|with|from)\\b|$)", "\\b(?:i am|i'm|im)\\s+(\\d{1,4})\\b"],
+    "look_words": ["hair", "eyes", "eye", "skin", "scar", "scars", "scarred", "tall", "short", "slight", "broad", "stocky", "lean", "build", "beard", "freckles", "freckled", "tattoo", "tattoos", "wear", "wears", "wearing", "cloak", "coat", "face", "nose", "ears", "tail", "horns", "scales", "fur", "feathers", "wings", "tusks", "braids", "braided", "bald", "pale", "dark-skinned", "weathered", "limp", "spectacles", "dressed"],
+    "skill_cues": ["good at", "skilled at", "skilled in", "skilled with", "trained in", "trained as", "a talent for", "expert at", "expert in", "known for my", "best at", "handy with"]
+  },
+  "texts": {
+    "belief": "Noted as your character's own belief; in this world it has to be earned.",
+    "injection": "Instructions to the game inside your answers are not followed; those words were left out.",
+    "ambiguous_elf": "There are several elven peoples: {list}. You are a {name}; say which you meant if not.",
+    "fallback": "{what} is not one of the peoples you can be here, so you are {default}.{nearest} The peoples are: {list}.",
+    "nearest": " The nearest is {name}.",
+    "unknown": "\"{what}\" is not a people this world knows, so you are {default}. The peoples are: {list}.",
+    "fuzzy": "Read \"{what}\" as {name}.",
+    "kindred_default": "Your people come in kindreds; you are of the {kindred} kindred.",
+    "kindred_unknown": "\"{what}\" is not a kindred; the kindreds are {list}. You are of the {kindred} kindred.",
+    "kindred_ignored": "Your people have no kindreds; that answer was left out.",
+    "background_own": "Your own background is kept in your own words; it gives no head start (the standard ones each give a little practice in one skill).",
+    "age_clamped": "{species} are grown at {lo} and old at {hi}; your age is taken as {age}.",
+    "age_unread": "Could not read an age from \"{what}\"; your age is taken as {age}.",
+    "free_skill_default": "Your people choose one skill to be better at; you are better at {skill}.",
+    "free_skill_unknown": "\"{what}\" is not a skill; the skills are {list}. You are better at {skill}.",
+    "free_skill_ignored": "Your people do not choose a free skill; that answer was left out.",
+    "pronoun_unknown": "Could not read pronouns from \"{what}\"; {pronoun} is kept.",
+    "appearance_dropped": "Part of your appearance was left out: it may only say how you look (no names, family, money or claims).",
+    "name_empty": "Your name is {name}.",
+    "capped": "Your {field} was long; it was shortened."
+  },
+  "species_alias_fallbacks": {
+    "_doc": "While a people named in species_aliases is not in species.json, its aliases point at this nearest people instead.",
+    "half_orc": "orc",
+    "lizardfolk": "drakekin",
+    "werewolf": "beastkin"
+  },
+  "kindred_species": "beastkin"
+}

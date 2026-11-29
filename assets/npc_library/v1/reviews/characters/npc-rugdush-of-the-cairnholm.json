@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-rugdush-of-the-cairnholm",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:43:57+00:00",
+ "content_hash": "475546413e67f1914ad7c2edb35de2c56473271e2b8d66b2dfe39e3a053f130e",
+ "contracts": {
+  "s39-time-displaced-traveler": "a67bf764be4850403f987207af761b9aba428c5f35ccd3b79aa03f976808d21a"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Whistle-training animals also appears as npc-wynedon-lamander's hobby (cob vs collies) within batch 8, no other library instance. Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature scene is the established defining moment (waking under the sheepfold)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-time-displaced-traveler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "A Cairnholm sentry who slept two hundred years among the barrow dead and woke at Thaw (facts[0], facts[2]).",
+   "source_standard_evidence": "Motif 4 former soldier: still standing the east-wall watch, awaiting relief and judgement (facts[4], facts[5], facts[7]).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

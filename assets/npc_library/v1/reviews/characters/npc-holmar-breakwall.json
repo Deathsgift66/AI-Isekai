@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-holmar-breakwall",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:11:01+00:00",
+ "content_hash": "25cbfb57a48e84b3867f9e69362ebabf46aaebcf239faeb91063d6dae3ea47cd",
+ "contracts": {
+  "s26-demolition-specialist": "f379d4e1c9202f3ee0c7ed0fd715cff22693ca4fb8d5ef22902e59d728c5139c"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-demolition-specialist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs a six-man dismantling crew by Office of Works warrant twelve years, hand top-down dismantling, never lost a man (facts[0]).",
+   "source_standard_evidence": "Motif 'gnome or beastkin selective demolition specialist': wolf-kindred; no right to remove occupants (abilities.limits).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

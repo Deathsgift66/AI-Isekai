@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s42-skeletal-bard-entertainer",
+   "source_digest": "24db61420d02d9bab56222ade52c287ea5e622bc7e27a3586b6004a8dbf84a4f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:28+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:skeleton",
+      "kind:lich",
+      "kind:revenant",
+      "kind:ghost",
+      "kind:vampire_spawn",
+      "vampire"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:skeleton",
+      "kind:lich"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Skeletal Bard / Entertainer: 8 people. Source: 'Two per motif; actual sentience and supported performance; PG nonhumanoid'. Re-review of the recompiled contract: changes species checked against the row; all prior approved rules retained or strengthened. Strengthened here: rating eq PG (source 'PG nonhumanoid'); identity.species in kind:skeleton/kind:lich (role title 'Skeletal Bard' and motif 'skeletal storyteller': the compiled undead list also admits vampire, vampire_spawn, revenant and ghost (ghost needs the spirits gate the role lacks), which are not skeletal; narrowed to skeleton/lich (both undead-gated)).",
+    "demographics_and_maturity": "Apparent-age column 'mature-equivalent' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. Adult floor apparent_age gte 20 kept. Mandatory: identity.species in kind:skeleton/kind:lich/kind:revenant/kind:ghost/kind:vampire_spawn/vampire; rating eq PG; identity.species in kind:skeleton/kind:lich. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species column 'enabled undead definition' compiled as mandatory identity.species in kind:skeleton/kind:lich/kind:revenant/kind:ghost/kind:vampire_spawn/vampire AND identity.species in kind:skeleton/kind:lich; each kind/pack carries its own gate in packs.json and the role keeps requires ['undead']; unsupported definitions block generation. [RF] species predicate(s): identity.species in kind:skeleton/kind:lich/kind:revenant/kind:ghost/kind:vampire_spawn/vampire; identity.species in kind:skeleton/kind:lich; requires undead.",
+    "motif_minimums_and_distinctness": "4 motifs, minimums [2, 2, 2, 2] (sum 8 of 8) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; mandatory rating PG on the character and every variant; no romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "rf-strengthen-species",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: identity.species in kind:skeleton/kind:lich (carried from r9: title 'Skeletal Bard' and motif 'skeletal storyteller'; vampire, vampire_spawn, revenant and ghost are not skeletal)."
+    },
+    {
+     "id": "rf-pg",
+     "severity": "note",
+     "text": "rating eq PG now compiled from 'PG nonhumanoid' (compiler fix); matches source; mature-equivalent maturity via adult_only skeleton/lich kinds (packs.json min_apparent_age 20) plus apparent_age gte 20."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8c95d80750f4bcbdd2ca7192a826228ad42aa2f7e383f278c5c424a094fe3fb1",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

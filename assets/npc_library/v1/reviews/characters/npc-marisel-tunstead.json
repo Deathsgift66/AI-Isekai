@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-marisel-tunstead",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:50:02+00:00",
+ "content_hash": "2ed6cf68aad027bff7fdce493ced8948f65f9e706461f607397a98cc48bdd9af",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 4 re-score: only canonical weekdays, no weekday stand-ins, no real-world coins or feasts (festivals from place.json); every hook detail is stated in a history.facts entry; validate shows 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing in the profile or variants is forward toward the player."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Veterans'-desk clerk who makes captains complete their forms and argues parties' records at grading from notebooks she never shows; v02 and v08 carry the work.",
+   "source_standard_evidence": "Adult half-elf woman, actual 31, apparent 26 (inside 20-28); attractive; teasing witty attendant motif in every sample line; guarded romance, nothing at the desk.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

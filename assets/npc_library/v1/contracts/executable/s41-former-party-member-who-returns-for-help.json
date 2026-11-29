@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-former-party-member-who-returns-for-help",
+   "source_digest": "fe85b028b9fca3ce031962088346c10c4a57ddd7c044dc74af252e057df2f172",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:15:54+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Former Party Member Who Returns for Help: 16 people. Source: 'Two per motif; actual former affiliation and request; player-specific tie only if established'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '20\u201365' is a plain range, now a hard bracket appearance.apparent_age between 20/65 (NPC-18/19), with the gte 20 adult floor. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species mapping 'adventurer species' is favoured guidance, not a hard rule; actual canonical species/kindred required. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "No conditional modes; conditional wording (conditional_language) concerns world support or applicability, enforced by gates and per-character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

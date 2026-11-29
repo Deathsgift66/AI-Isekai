@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s43-fairy-companion",
+   "source_digest": "c511f0fde19a7d2023166506595977d0da9d41ef9f23e9bd262c27bc4d75453f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:50+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "fae"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Fairy Companion: 20 people. Source: 'Four per motif; canonical fae phenotype, rarity and Bargain Laws; actual companionship, clearly adult if humanoid'. Re-review of the recompiled contract: changes PG-only, species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'adult equivalent' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. Mandatory: identity.species in fae. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species column 'fae' compiled as mandatory identity.species in fae; each kind/pack carries its own gate in packs.json and the role keeps requires []; unsupported definitions block generation. [RF] species predicate(s): identity.species in fae; requires none.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [4, 4, 4, 4, 4] (sum 20 of 20) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Companion catalogue role; actual care/owner/bond, institution or household links required, no automatic taming, loyalty or recruitment.",
+    "naming_visuals_and_safety": "Original names per species convention. NPC-26: section 43 no longer blanket PG; the former mandatory rating eq PG is removed by owner ruling. allowed kinds fae: beast/construct/pg_only kinds and every nonhumanoid physical_form are PG via production_entities.pg_only; an adult humanoid form (where the kind supports one) follows standard adult rules (r_allowed: intelligent, humanoid form, apparent 20+, canonical adulthood). No romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "No conditional modes; conditional wording (conditional_language) concerns world support or applicability, enforced by gates and per-character review."
+   },
+   "findings": [
+    {
+     "id": "rf-npc26",
+     "severity": "note",
+     "text": "rating eq PG removed per owner ruling NPC-26 (not a compiler weakening). allowed kinds fae: beast/construct/pg_only kinds and every nonhumanoid physical_form are PG via production_entities.pg_only; an adult humanoid form (where the kind supports one) follows standard adult rules (r_allowed: intelligent, humanoid form, apparent 20+, canonical adulthood)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1160699a328a99ca3074894d3bb0bdf539e9576d844b15eef846c18d2996ca39",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

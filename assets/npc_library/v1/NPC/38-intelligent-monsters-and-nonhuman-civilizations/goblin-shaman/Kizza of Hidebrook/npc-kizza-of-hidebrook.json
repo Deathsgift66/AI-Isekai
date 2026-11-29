@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-kizza-of-hidebrook",
+ "status": "complete",
+ "identity": {
+  "full_name": "Kizza of Hidebrook",
+  "preferred_name": "Kizza",
+  "titles": [
+   "Tale-keeper of Hidebrook"
+  ],
+  "pronunciation": "KIZ-za of HIDE-brook",
+  "aliases": [
+   "Kizza Big-Voice",
+   "the tale-keeper"
+  ],
+  "pronoun": "she",
+  "culture": "goblin warren beside a tannery town, keeper of its tales",
+  "origin": "born in the upper alcoves of Hidebrook warren, in the bank of the Hide brook under the Cleeve tannery",
+  "social_class": "poor; the warren's tale-keeper, fed by the warren and scraping hides for the tannery between tellings",
+  "occupation": "tale-keeper of Hidebrook warren: tells its tales of where it came from, how it survived and who wronged it at every birth, naming and burial",
+  "engine_role": "crier",
+  "faction": null,
+  "languages": [
+   "the warren speech of Hidebrook",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the round gathering chamber at the heart of Hidebrook warren, the scraping benches by the tannery's soaking pits, and the Sally Hole, the warren's first entrance on the brook",
+   "availability": "at the scraping benches most mornings; in the gathering chamber at every birth, naming and burial; at the Sally Hole at dusk",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 36,
+  "life_stage": "middle_aged",
+  "species": "goblin",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "roles": [
+   "s38-goblin-shaman"
+  ]
+ },
+ "appearance": {
+  "height_cm": 98,
+  "build": "small, round-bellied and strong-armed, quick on her feet",
+  "body_build": "plump",
+  "proportions": "short legs, a deep chest for her voice, long strong arms and broad hands",
+  "skin": "olive green, darker and leathery on the hands from the scraping benches",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "iron grey streaked with black",
+   "length": "long",
+   "texture": "coarse and wiry",
+   "style": "wound into two thick coils over the ears and tied with red thread, bits of bone threaded through"
+  },
+  "eyes": {
+   "color": "yellow-green",
+   "shape": "large and round night-eyes, bright and never still"
+  },
+  "face": {
+   "structure": "broad and flat, with heavy cheeks and a wide forehead",
+   "brows": "bushy, grey and very mobile",
+   "nose": "short, wide and upturned",
+   "lips": "very wide and thin, quick to split in a sharp-toothed laugh",
+   "jaw": "broad and square for a goblin"
+  },
+  "facial_hair": "none",
+  "grooming": "rubs goose grease into her hands after scraping; otherwise does not fuss",
+  "species_features": "goblin: olive-green skin, long pointed ears hung with little brass rings, large night-eyes, small sharp teeth",
+  "marks": [
+   "a gap between her two front teeth that whistles on her s's",
+   "a white lime burn on the back of her right hand, got at the tannery pits"
+  ],
+  "posture": "stands with her feet apart and her arms wide, as if about to start a tale, which she usually is",
+  "accessories": [
+   "a goatskin tale-bag of small objects",
+   "strings of bone, brass and fox-tooth charms",
+   "brass rings in both ears"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "green",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A small, round-bellied, strong-armed goblin woman of thirty-six who looks nearer thirty-eight, 98 cm, with short legs, a deep chest and long strong arms. Olive-green skin, leathery on the hands, with a white lime burn on the back of the right hand. Coarse iron-grey hair streaked with black, wound into two thick coils over the ears, tied with red thread and threaded with bits of bone. Large round yellow-green night-eyes, bushy grey brows, a broad flat face with heavy cheeks, a short upturned nose and a very wide thin mouth gapped between the two front teeth. Brass rings hang in her long pointed ears.",
+  "apparent_age": 38,
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "The undyed linen shift with the sleeves tied up, a leather scraping apron, bare feet, and a cloth bound round her hair.",
+  "work": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+  "travel": "The undyed linen shift with the sleeves tied up, a leather scraping apron, bare feet, and a cloth bound round her hair.",
+  "formal": "the patchwork tale-robe with every charm she owns and a crown of brook rushes, for burials",
+  "combat": null,
+  "seasonal": "a goat-hair cloak over the robe in winter, pinned with a fox jaw",
+  "palette": "patchwork of tannery colours: oak brown, madder red, woad blue, ochre",
+  "materials": "hide, linen, goat hair, bone, brass",
+  "quality": "worn, much mended, and loud",
+  "customs": "the tale-keeper's robe is patched with a scrap of hide from every warren birth since the warren began; Kizza adds one at each naming",
+  "upkeep": "sews a new patch on the robe at every naming; washes the shift in the brook"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "the warren's family of tales kept whole and told right",
+   "the pride of Hidebrook, which never ran",
+   "loyal memory of every wrong and every promise"
+  ],
+  "fears": [
+   "the Sally Hole filled in and its tale forgotten",
+   "Snub of Limepit's version of the founding being the one children remember",
+   "losing her voice"
+  ],
+  "goals": {
+   "short": [
+    "stop Temperance Wetherby filling in the Sally Hole",
+    "out-tell Snub of Limepit at the Thaw Day naming"
+   ],
+   "long": [
+    "have a young keeper who knows every tale by heart before her voice goes"
+   ]
+  },
+  "motivation": "She keeps the old tales so her people remember where they came from, who helped them and who wronged them, and she means it to stay remembered.",
+  "principles": [
+   "a tale told wrong is a lie",
+   "every birth gets its tale, every burial gets its tale",
+   "the loudest true tale wins"
+  ],
+  "strengths": [
+   "remembers every tale of Hidebrook word for word",
+   "can hold a whole warren silent with her voice",
+   "fearless with officials and strangers"
+  ],
+  "weaknesses": [
+   "cannot answer anything without a tale first",
+   "loud, quick-tempered and fond of a feud",
+   "too sure her tales are the only true record"
+  ],
+  "habits": [
+   "tells a short tale before answering any question",
+   "pulls an object out of the goatskin bag to start each tale",
+   "sews a patch of hide onto the robe at every naming"
+  ],
+  "humor": "loud, earthy and teasing",
+  "temperament": "energetic, loud and warm; happiest with a crowd and a tale",
+  "social": "the heart of every warren gathering; dreaded by the boss, beloved by the children",
+  "authority": "tells the boss a tale about a boss who forgot something, and makes her point",
+  "strangers": "asks who their grandmother was and tells them who hers was",
+  "kin": "the whole warren is her family; she has a tale about every one of them",
+  "threatened": "gets louder and starts the tale of who wronged Hidebrook last",
+  "embarrassed": "laughs at herself before anyone else can",
+  "fortune": "spends it on red thread, brass rings and a feast for a naming",
+  "public_face": "Kizza Big-Voice, the warren's tale-keeper, who tells a tale before she will tell you the time.",
+  "private_self": "A woman frightened that the warren's past lives only in her head, and that one bad winter could take it.",
+  "contradiction": "She says a tale told wrong is a lie, yet she adds a little to the tale of the flood cut every time she tells it, because the warren likes it better.",
+  "engine": {
+   "values": [
+    "family",
+    "pride",
+    "loyalty"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "tells a short tale before answering"
+  },
+  "temperament_tags": [
+   "energetic",
+   "warm"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "loud, busy and glad of company; fierce when the warren's past is touched"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to keep every tale alive and pass them whole to a young keeper"
+   },
+   "immediate_concern": "Temperance Wetherby's plan to fill in the Sally Hole before the Reaping Fair",
+   "long_term_concern": "that no young goblin in Hidebrook will sit still long enough to learn the tales by heart",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells the tale of who wronged the warren in front of the people who did it"
+   },
+   "significant_flaw": {
+    "tag": "holds_grudges",
+    "text": "keeps every slight to Hidebrook alive in a tale for generations, and will not let a feud with Limepit end"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "change"
+   ],
+   "value_tags": [
+    "tradition",
+    "community",
+    "loyalty"
+   ],
+   "possession": "a bulging goatskin tale-bag of small objects, each one a tale: a tannery nail, a brass button from old Master Henshaw's coat, a fox's tooth, a flood-smoothed stone",
+   "food": {
+    "favourite": "brook snails roasted in their shells in the alcove fire until they hiss",
+    "disliked": "the tannery town's white cheese, which smells to her of the lime pits"
+   },
+   "hobby": "water-beetle races in the brook shallows with the warren children on summer evenings, with a tale invented for the winner",
+   "opinion": "The tanners write things on paper and lose the paper. We tell it. Nobody has lost a tale of ours in sixty years.",
+   "triggers": [
+    {
+     "tag": "broken_promises",
+     "text": "anyone going back on a promise made to Hidebrook"
+    },
+    {
+     "tag": "a_rival_named",
+     "text": "the name of Snub of Limepit"
+    }
+   ],
+   "boundaries": "never shortens a tale at a burial; never tells a warren tale to an outsider without the warren's leave; never lets a promise to Hidebrook be forgotten",
+   "life_outside": "the scraping benches in the morning, the gathering chamber at every naming and burial, beetle races with the children, dusk at the Sally Hole"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "oral tradition: every tale of Hidebrook word for word",
+   "commanding a gathering with her voice",
+   "hide scraping",
+   "leading the warren's rites of birth, naming and burial"
+  ],
+  "limits": [
+   "no magic: the rites are tales and custom, not spells",
+   "cannot read or write",
+   "her tales are the warren's account, not a written proof",
+   "a voice that has begun to crack after long tellings"
+  ]
+ },
+ "history": {
+  "biography": "Kizza was born in the upper alcoves of Hidebrook, the warren under the Cleeve tannery, and was the loudest child in it. Her great-aunt, the old tale-keeper, chose her at nine because she could not keep quiet and could remember anything, and at twenty-two, when the old keeper died, Kizza took the tale-bag. She has kept it fourteen years and told the warren's tales at every birth, naming and burial: where Hidebrook came from, how it survived and who wronged it. The tale the warren loves best is the Flood Cut: sixty-one years ago, in a spring flood, the goblins of the brook bank dug a relief channel that saved the new tannery's pits, and old Master Henshaw, who founded the tannery, promised them the Sally Hole, their first entrance on the brook, for as long as the brook runs. Nothing was written. Last year Henshaw's grandson sold the tannery to Temperance Wetherby, who means to fill in the Sally Hole for a lime store. Upstream, Snub, tale-keeper of the Limepit warren, tells the same founding as a tale of cowards who hid in the tanner's empty bark sheds.",
+  "facts": [
+   {
+    "text": "Tale-keeper of Hidebrook warren for fourteen years; tells the warren's tales at every birth, naming and burial, and answers every question with a short tale first.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Her tales say that sixty-one years ago old Master Henshaw, who founded the Cleeve tannery, promised the Sally Hole to Hidebrook for as long as the brook runs, after the warren dug the flood cut that saved his pits. Nothing was written down.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Temperance Wetherby, who bought the Cleeve tannery from Henshaw's grandson last year, means to fill in the Sally Hole to build a lime store before the Reaping Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Comfort Henshaw, old Master Henshaw's daughter, is eighty and lives in Cleeve; she was a girl at the time of the flood, and Kizza hopes she heard the promise made.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Snub, tale-keeper of the Limepit warren upstream, tells the Hidebrook founding as a tale of cowards who hid in the tanner's empty bark sheds; both keepers will tell the founding at the joint naming of the two warrens at Thaw Day.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "Kizza Big-Voice, Hidebrook's tale-keeper, who has a tale for everything and a grudge for every tale",
+  "resources": "the tale-bag, the warren's ear, a scraper's share of the tannery wages, and sixty years of tales",
+  "problems": [
+   "a tannery owner filling in the Sally Hole",
+   "a rival keeper telling Hidebrook as cowards",
+   "a voice beginning to crack"
+  ]
+ },
+ "speech": {
+  "formality": "informal and booming, with a ritual cadence when she tells",
+  "vocabulary": "rich warren speech, old words and tale-phrases; Common when she must, with the same cadence",
+  "sentence_len": "medium",
+  "tempo": "fast and rolling, slowing for the ending",
+  "directness": "never straight to the point, but always arriving at it",
+  "politeness": "warm, loud and cheerfully rude",
+  "humor": "earthy and teasing",
+  "accent": "the Hidebrook warren voice at full chest, whistling on her s's through the gap in her teeth",
+  "gestures": [
+   "pulls an object from the tale-bag and holds it up",
+   "spreads her long arms wide at the start of a tale"
+  ],
+  "jargon": [
+   "the tale says",
+   "so it was told",
+   "the Flood Cut",
+   "the Sally Hole",
+   "a naming"
+  ],
+  "angry": "tells the tale of the last person who crossed Hidebrook, very loudly, at them",
+  "frightened": "starts a tale and loses the thread",
+  "excited": "tells two tales at once and laughs in the middle of both",
+  "shifts": {
+   "authority": "a pointed tale about a boss or a tanner who forgot something",
+   "friends": "teasing, loud, full of gossip told as tales",
+   "family": "the whole warren; tender at births and burials",
+   "strangers": "who was your grandmother?"
+  },
+  "samples": [
+   "You want to know the way to the tannery? There was a goblin once who asked the way to the tannery, and she was told, and she went, and she's still scraping. Up the bank, left at the lime pits.",
+   "(She holds up a brass button.) This was on old Master Henshaw's coat the day he said 'for as long as the brook runs.' Is the brook still running? Go and look. I'll wait.",
+   "Snub of Limepit says we hid in the bark sheds. Snub of Limepit's grandmother hid in a barrel. I have a tale about the barrel."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her mother and father, hide-scrapers, are alive and live in the upper alcoves of Hidebrook with her two younger brothers' families; her great-aunt, the old tale-keeper, died fourteen years ago. She has no partner and no children, and calls the warren her family.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Temperance Wetherby",
+    "relation": "new owner of the Cleeve tannery",
+    "note": "means to fill in the Sally Hole for a lime store"
+   },
+   {
+    "id": null,
+    "name": "Comfort Henshaw",
+    "relation": "old Master Henshaw's daughter, eighty, in Cleeve",
+    "note": "may have heard the promise made at the flood"
+   },
+   {
+    "id": null,
+    "name": "Snub of Limepit",
+    "relation": "tale-keeper of the Limepit warren upstream",
+    "note": "tells Hidebrook's founding as cowardice; her rival at the Thaw Day naming"
+   },
+   {
+    "id": "npc-gotch-of-hidebrook",
+    "name": "Gotch of Hidebrook",
+    "relation": "the warren's night guard",
+    "note": "she listens to his reports of noises in the old drain without laughing, and has told him the tale of when the tannery dug it"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would make up a tale about the person and tell it at three namings before saying anything plain",
+   "when_attracted": "quietens, for her, and gives the person the best seat at a telling",
+   "expectations": "someone who will listen to a tale to the end",
+   "openness": "gradual",
+   "boundaries": "not looking for anyone; the warren and the tales come first",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, says it will make a good tale, and never tells it"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "scraping hides at the tannery benches most mornings; telling at every birth, naming and burial in the gathering chamber",
+  "leisure": "beetle races with the children in the brook shallows; dusk at the Sally Hole",
+  "rest": "her alcove in the upper warren"
+ },
+ "hooks": [
+  "Temperance Wetherby means to fill in the Sally Hole for a lime store before the Reaping Fair; Kizza's tales say old Master Henshaw promised it to the warren for as long as the brook runs, nothing was written, and his daughter Comfort Henshaw, now eighty, may have heard the promise made.",
+  "Snub of Limepit tells the Hidebrook founding as a tale of cowards who hid in the tanner's empty bark sheds, and at the Thaw Day naming of the two warrens both keepers will tell it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin tale-keeper at warren gatherings; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-kizza-of-hidebrook.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+    "environment": "the round gathering chamber of a goblin warren, earth walls hung with hides, a fire pit, goblins of all ages sitting in a ring",
+    "pose": "standing in the centre with her long arms flung wide, a brass button held up in one hand",
+    "expression": "fierce and joyful, mouth wide in mid-tale",
+    "framing": "full figure, three-quarter view, the ring of listeners blurred behind",
+    "lighting": "firelight from below",
+    "constraints": [
+     "patchwork tale-robe",
+     "goatskin tale-bag",
+     "brass rings in her ears",
+     "gap between the front teeth"
+    ],
+    "negative": [
+     "spell casting",
+     "glowing magic",
+     "war paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+    "environment": "a burial in the warren's lower chamber, a shrouded small body on a hide, mourners holding rushlights",
+    "pose": "kneeling at the head of the body with a flood-smoothed stone in her hands, telling",
+    "expression": "grave and tender, voice low for once",
+    "framing": "waist up, mourners around her",
+    "lighting": "rushlight",
+    "constraints": [
+     "shrouded body, no face shown",
+     "rushlights"
+    ],
+    "negative": [
+     "skeleton",
+     "gore"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Telling the warren's tales at every burial (occupation, principles, history.facts public)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The undyed linen shift with the sleeves tied up, a leather scraping apron, bare feet, and a cloth bound round her hair.",
+    "environment": "the tannery scraping benches beside the soaking pits, hides stretched on beams, other goblins scraping",
+    "pose": "scraping a stretched hide with a two-handled blade, talking over her shoulder to the next bench",
+    "expression": "busy and laughing",
+    "framing": "waist up",
+    "lighting": "hazy morning light, steam from the pits",
+    "constraints": [
+     "scraping blade",
+     "stretched hide",
+     "white lime burn on the right hand"
+    ],
+    "negative": [
+     "blood",
+     "carcass"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Scraping hides at the tannery benches most mornings (schedule.work, social_class).",
+    "wardrobe_change_reason": "At the scraping benches she wears her shift and a leather apron, not the tale-robe (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The undyed linen shift with the sleeves tied up, a leather scraping apron, bare feet, and a cloth bound round her hair.",
+    "environment": "the brook shallows on a summer evening, a line of goblin children crouched on stones, a race of water beetles between two twigs",
+    "pose": "crouched among the children, slapping the water and shouting at a beetle",
+    "expression": "delighted and loud",
+    "framing": "full figure, children around her",
+    "lighting": "golden evening light",
+    "constraints": [
+     "water beetles racing",
+     "goblin children"
+    ],
+    "negative": [
+     "fish",
+     "drowning"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of beetle races with the warren children (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "In the brook shallows on a summer evening she wears her shift with the sleeves tied up (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+    "environment": "the Sally Hole on the brook bank at dusk, an old round entrance edged with flat stones, wooden survey stakes with rag flags driven beside it",
+    "pose": "standing at the entrance with one hand on the stone edge, looking at the stakes",
+    "expression": "stricken and angry, jaw set, eyes bright",
+    "framing": "waist up, the entrance and stakes in frame",
+    "lighting": "dusk light",
+    "constraints": [
+     "survey stakes with rag flags",
+     "the old stone-edged entrance",
+     "patchwork tale-robe",
+     "brass rings in her ears"
+    ],
+    "negative": [
+     "digging",
+     "fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Temperance Wetherby's plan to fill in the Sally Hole (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+    "environment": "a cottage parlour in the town of Cleeve, a very old human woman in a shawl in a high-backed chair",
+    "pose": "sitting on a low stool before the old woman, holding up a brass button for her to see",
+    "expression": "hopeful and eager, leaning forward",
+    "framing": "waist up, the old woman in frame",
+    "lighting": "soft window light",
+    "constraints": [
+     "brass button",
+     "elderly human woman"
+    ],
+    "negative": [
+     "argument",
+     "money changing hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Seeking out Comfort Henshaw, who may have heard the promise (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The patchwork tale-robe under a goat-hair cloak pinned at the throat with a fox jaw, the red sash, the charms, bare feet on frozen ground and a crown of brook rushes on her coiled hair.",
+    "environment": "a frosty meadow by the brook at the joint naming of two warrens, goblins gathered in a crowd, a fire",
+    "pose": "standing on a stump to be seen, arms raised, mid-tale",
+    "expression": "triumphant and theatrical",
+    "framing": "full figure, crowd below",
+    "lighting": "pale cold morning light and firelight",
+    "constraints": [
+     "goat-hair cloak with fox-jaw pin",
+     "crown of rushes",
+     "same face and grey coils"
+    ],
+    "negative": [
+     "battle",
+     "snow storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At the Thaw Day naming in the cold she wears her cloak and a crown of rushes (wardrobe.seasonal, wardrobe.formal)."
+   },
+   {
+    "id": "npc-kizza-of-hidebrook.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of patchwork hide in every colour the tannery dyes, belted with a red sash, over a loose undyed linen shift; strings of bone, brass and fox-tooth charms round her neck; bare feet; and a bulging goatskin tale-bag on a strap across her body.",
+    "environment": "the warren's gathering chamber at a naming, a goblin mother holding a newborn wrapped in hide, the ring of listeners",
+    "pose": "sewing a small square of new hide onto the hem of her robe with a bone needle while she tells",
+    "expression": "warm and proud, smiling as she sews",
+    "framing": "waist up, mother and baby in frame",
+    "lighting": "firelight",
+    "constraints": [
+     "new hide patch being sewn on",
+     "newborn wrapped in hide"
+    ],
+    "negative": [
+     "baby's face shown close",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her custom of sewing a patch onto the tale-robe at every naming (wardrobe.customs, personality.habits)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00513"
+}

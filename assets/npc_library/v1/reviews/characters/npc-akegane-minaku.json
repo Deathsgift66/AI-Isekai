@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-akegane-minaku",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:27:51+00:00",
+ "content_hash": "07f114547d92f364ed6a0ef81cd407c8199a65ac071a21878daa8e248fb9e256",
+ "contracts": {
+  "s46-magical-contract-lawyer": "92430400ca0e8ecc1d280644062577ec42bf9b3d037cb38cf8164d2540137ebf"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "habits[2] copy-into-pocket-book replaced by greeting the fae surety by title before spell-bound hearings; no trace of the old wording remains; unique in the library; fits an oni compact mediator whose compacts carry a fae surety (relationships.others: Lord Rimewort)."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-magical-contract-lawyer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Mediator licensed by the Kesterhithe Compact Court for thirteen years for sworn and spell-bound contracts; v02, v08.",
+   "source_standard_evidence": "Oni woman, apparent 45; dispute-mediator motif; no magic, cannot lift a forfeit herself, settlements bind only when both sign.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

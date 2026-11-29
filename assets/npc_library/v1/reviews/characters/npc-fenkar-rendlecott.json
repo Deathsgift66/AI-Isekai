@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-fenkar-rendlecott",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:29:20+00:00",
+ "content_hash": "04e2e1dbb68e627e302b483f50ff8526b507678e63a9de30122e040e4e0b6027",
+ "contracts": {
+  "s26-well-digger": "3bfb8d14b9c6ed2b859a3d30260744a72311d8d57592ba54c6389e280f34f9fa",
+  "s33-single-father": "25f33bd50b496b2b9052615e90a756971d331d7e318715520fc48b5ec838afd5"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-household-tension",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: the unbacked 'Haddimer stops working the windlass' line is removed from hh-rendlecott-ford tensions; profile and household now agree (Haddimer at the windlass)."
+  },
+  {
+   "id": "premise-thurzak",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-thurzak-of-the-bitter-scree (0.175, same role): different conflicts (fort contract and the reeve's tannery-side mark vs rented gear and a brackish well). Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-well-digger": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twenty-four years digging and dry-stone lining farm wells round Quellbury, prices by the arm-length, lowers a flame before descending, never digs off the reeve's mark (facts[0-1], abilities).",
+   "source_standard_evidence": "Real limits: cannot promise water or its quality, needs a trusted windlass man; beastkin regional well specialist motif.",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s33-single-father": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Raises Silkara (14) and Kesten (7) at the ford house, sharing the week with their mother Velith across the river (family_note, hh-rendlecott-ford).",
+   "source_standard_evidence": "Father sharing parenting responsibilities: Velith has the children Thornday and Freyday, and the fort offer turns on her taking one more night (facts[3],[5]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

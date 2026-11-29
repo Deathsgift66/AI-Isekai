@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zekka-of-lampblack-stair",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zekka of Lampblack Stair",
+  "preferred_name": "Zekka",
+  "titles": [],
+  "pronunciation": "ZEK-ka of LAMP-black STAIR",
+  "aliases": [
+   "the Sum (in the Sea Stair taverns)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 24,
+  "life_stage": "young_adult",
+  "species": "goblin",
+  "culture": "goblin warren under a city's old stair",
+  "origin": "Lampblack Stair, the goblin warren under the old Sea Stair of Saltreach, a tidal port city",
+  "social_class": "poor; a warren goblin who sells her reckoning by the job",
+  "class_band": "poor",
+  "occupation": "reckoner: works out tide tables and grain weights for hire",
+  "roles": [
+   "s37-goblin-scholar"
+  ],
+  "engine_role": "scribe",
+  "faction": "Lampblack Stair warren",
+  "languages": [
+   "Common, read slowly and written well",
+   "warren speech",
+   "sailors' cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "port"
+   ],
+   "site": "Lampblack Stair under the old Sea Stair of Saltreach; the harbour wall and the grain exchange steps where she takes work",
+   "availability": "on the grain exchange steps in the morning, the harbour wall in the afternoon, the Sea Stair taverns at night; the warren pot at dusk",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 24,
+  "height_cm": 108,
+  "build": "wiry and narrow, sharp-elbowed, quick and economical in every movement",
+  "body_build": "slight",
+  "proportions": "long thin arms and fingers, large head and feet for her frame as goblins have",
+  "skin": "grey-green, smudged with soot at the knuckles and the edges of the ears",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "coarse and thick",
+   "style": "cropped to a dense short mop under the cap, cut with a knife"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "very large night-eyes, round and heavy-lidded, the pupils huge in shadow"
+  },
+  "face": {
+   "structure": "triangular, broad at the cheekbones and narrowing to a sharp chin",
+   "brows": "thin, black and permanently raised",
+   "nose": "long, thin and hooked",
+   "lips": "wide and thin, showing small sharp teeth when she sneers, which is often",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "goblin: grey-green skin, long ears swept back from the head, small sharp teeth, large night-eyes that see in the dark",
+  "marks": [
+   "a pale shiny burn scar along the left forearm from the warren's soot kilns",
+   "soot ground into the knuckles"
+  ],
+  "posture": "stands as tall as she can, chin up, arms folded across the counting frame",
+  "grooming": "neat for a warren goblin and proud of it: coat brushed, cap straight, face washed every morning in the harbour",
+  "accessories": [
+   "a small wooden counting frame of twelve wires",
+   "a slate and a bag of chalk",
+   "a battered black felt cap"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A goblin woman of twenty-four, 108 cm, wiry and narrow with long thin arms and fingers. Coarse black hair cropped to a dense mop under a battered black felt cap; long ears swept back from her head, sooty at the edges. Very large round amber night-eyes, heavy-lidded, under thin permanently raised black brows; a triangular face broad at the cheekbones, a long thin hooked nose, a wide thin mouth showing small sharp teeth, a sharp chin. Grey-green skin, a pale burn scar along the left forearm. She wears a secondhand black clerk's coat cut down to her size and buttoned to the throat, cuffs turned back twice, over a soot-grey smock; a belt with a slate, a chalk bag and a small wooden counting frame; short breeches and laced boots.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The soot-grey smock alone, belted with cord, sleeves pushed up, bare feet; a rag tied over her hair against the soot.",
+  "work": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+  "travel": "the clerk's coat with an oiled sailcloth cape against harbour rain",
+  "formal": "the same coat sponged and pressed under a mattress, a clean white linen band at the collar, the cap brushed, for the counting school",
+  "combat": null,
+  "seasonal": "in winter a knitted muffler wound up to the nose and rag wrappings in the boots",
+  "palette": "black, soot grey and brown",
+  "materials": "wool, linen, sailcloth",
+  "quality": "a clerk's castoff, kept better than its first owner kept it",
+  "customs": "keeps the warren's soot-rag for kiln days and will not wear it above the stair",
+  "upkeep": "brushes the coat every night and turns the cuffs when one side frays"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 2,
+   "sociability": -1
+  },
+  "values": [
+   "pride in work that is right, whoever did it",
+   "knowledge: sums do not care who does them",
+   "the warren, her kin and home, which eats together"
+  ],
+  "fears": [
+   "being clever for a goblin for the rest of her life and nothing more",
+   "making one public mistake that every clerk in Saltreach will repeat for years"
+  ],
+  "goals": {
+   "short": [
+    "find a guild member who will sign her third application to the counting school before Thaw Day",
+    "make Lorne Harl correct his conversion table without taking back a word"
+   ],
+   "long": [
+    "a place at the Merchants' Hall counting school",
+    "to teach reckoning in the warren to anyone who wants it"
+   ]
+  },
+  "motivation": "She wants to be judged by her work alone, in the places that have always shut her out, and she wants them to admit they were wrong.",
+  "principles": [
+   "a sum is right or it is wrong; it does not care who did it",
+   "the warren eats together",
+   "never take pity, and never take a sweet bun from a clerk"
+  ],
+  "strengths": [
+   "fast, exact reckoner in weights, measures, coin and tides",
+   "patient over years of figures nobody else will read",
+   "sees in the dark and reads the harbour like a slate"
+  ],
+  "weaknesses": [
+   "humiliates people who get sums wrong, including the ones she needs",
+   "cannot accept help without bristling",
+   "reads slowly and hides it with scorn"
+  ],
+  "habits": [
+   "corrects other people's figures out loud as they speak",
+   "runs a thumb along the counting frame wires when she is thinking",
+   "chalks the day's tides on the warren door each morning"
+  ],
+  "humor": "sarcastic; sneers at bad arithmetic",
+  "temperament": "proud, sharp and impatient; brilliant and knows it, and angrier than she lets anyone see",
+  "social": "respected in the warren, tolerated by pilots and corn factors who need her, disliked by most clerks in the city",
+  "authority": "polite to the counting school's masters until they patronise her, then not",
+  "strangers": "assumes they will be rude and is often rude first",
+  "kin": "sleeps in the warren's common loft and eats from the pot with everyone; fierce about the warren children",
+  "threatened": "gets small and fast and goes for the nearest way out",
+  "embarrassed": "goes silent and recalculates something",
+  "fortune": "puts a share in the warren pot and buys paper with the rest",
+  "public_face": "The goblin reckoner on the grain exchange steps who is never wrong and never lets anyone forget it.",
+  "private_self": "A young woman who has been told her whole life that she is a marvel for a goblin, who wants more than anything to be ordinary among scholars, and who is frightened the counting school will never let her be.",
+  "contradiction": "She demands to be judged by her work and nothing else, yet she cannot resist correcting human clerks in front of their masters, and it has already cost her the sponsor she needed.",
+  "engine": {
+   "values": [
+    "pride",
+    "knowledge",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "corrects others' numbers mid-sentence"
+  },
+  "temperament_tags": [
+   "proud",
+   "abrasive"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "sharp and impatient, quietly pleased when a sum comes out right"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "a place at the Merchants' Hall counting school, earned and admitted on her work"
+   },
+   "immediate_concern": "the third application to the counting school is due before Thaw Day and she has no guild member to sign it",
+   "long_term_concern": "that the school will always find a reason, and the warren will always be the only place that takes her as she is",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "explains people's own mistakes to them slowly and in front of others"
+   },
+   "significant_flaw": {
+    "tag": "arrogant",
+    "text": "would rather lose work than let a wrong figure pass without saying so"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "being_ordinary"
+   ],
+   "value_tags": [
+    "knowledge",
+    "community",
+    "fairness"
+   ],
+   "possession": "a twelve-wire wooden counting frame the old purser Nessan Quarle gave her when she was ten",
+   "food": {
+    "favourite": "salt cockles dug from the harbour mud at low tide and eaten raw on the wall",
+    "disliked": "the sweet buns clerks hand her as if to a clever child"
+   },
+   "hobby": "solving the puzzle-sums sailors chalk on the tavern boards along the Sea Stair, for copper bets",
+   "opinion": "The counting school teaches boys to add up their fathers' money; it would not know a hard sum if one bit it.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being called clever for a goblin"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "a clerk counting the coins again after she has handed them over"
+    }
+   ],
+   "boundaries": "takes no pity, no sweet buns, and no work that cheats the warren or a sailor",
+   "life_outside": "eats from the warren pot at dusk, sleeps in the common loft, teaches warren children their numbers on the stair, and wins copper bets on the Sea Stair tavern boards at night"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "tide reckoning from harbour records",
+   "grain weights, measures and coin conversion",
+   "accounts and the counting frame",
+   "sees in the dark"
+  ],
+  "limits": [
+   "no formal schooling: taught by one old purser and his three books",
+   "reads Common slowly; writes figures far faster than words",
+   "cannot predict storms or surges, only the regular tide",
+   "no standing in any guild"
+  ]
+ },
+ "history": {
+  "biography": "Zekka was born in Lampblack Stair, the goblin warren under the old Sea Stair of Saltreach, whose people scrape soot from the city's lamp-houses and burn it into lampblack for the ink makers. At eight she began running errands for Nessan Quarle, a retired ship's purser who lodged at the top of the stair, and he paid her in lessons: figures, the counting frame, the three books he owned, and the harbour master's old tide records, which he had copied for thirty years. By sixteen she could reckon tides better than he could. For eight years she has sold her reckoning by the job: tide tables for pilots and fishing captains, grain weights and conversions for corn factors on the exchange steps. She has applied twice to the Merchants' Hall counting school, which takes twelve pupils a year and needs a guild member to sign for each. This spring she stood up on the exchange steps and showed the corn factors that the printed conversion table of Lorne Harl, a member of the Merchants' Hall, turns the Saltreach bushel into the inland strike a quarter-weight short in every score sacks, so that inland sellers have been paid short for years. Harl sits on the counting school's admissions bench.",
+  "facts": [
+   {
+    "text": "Has sold grain weights and conversions to corn factors on the exchange steps, and tide tables to Saltreach pilots and fishing captains, for eight years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has applied twice to the Merchants' Hall counting school and been refused twice; the third application is due before Thaw Day and needs a guild member's signature, and her last sponsor, a corn factor, withdrew after she corrected his sums in front of his clerks.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "This spring, after years of corn factors trusting it, she showed on the exchange steps that the printed table of Lorne Harl, a member of the Merchants' Hall, converts the Saltreach bushel to the inland strike a quarter-weight short in every score sacks, so inland sellers have been paid short; three corn factors have since asked her to recheck their accounts.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lorne Harl sits on the counting school's admissions bench and has said that no applicant who slanders a member's work on the exchange steps will be admitted while he sits there; he wants her to take back her figure in public.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Sum of the Sea Stair: never wrong, never polite",
+  "resources": "a few copper a job, a share of the warren pot, her counting frame, slate and three borrowed books",
+  "problems": [
+   "no sponsor for the counting school",
+   "Lorne Harl and his seat on the admissions bench",
+   "the clerks she has insulted"
+  ]
+ },
+ "speech": {
+  "formality": "deliberately correct, clerk's Common when she is working; warren speech at home",
+  "vocabulary": "exact figures, tide and weight terms, sneering asides",
+  "sentence_len": "short",
+  "tempo": "fast and clipped",
+  "directness": "brutally direct about numbers",
+  "politeness": "correct to people who are correct; scathing to anyone else",
+  "humor": "sarcastic",
+  "accent": "a warren rasp she sands down into careful clerk's vowels when she remembers",
+  "gestures": [
+   "clicks a bead along the counting frame for emphasis",
+   "taps the slate with the chalk"
+  ],
+  "jargon": [
+   "spring tide",
+   "neap",
+   "quarter-weight",
+   "the carry",
+   "moon's age"
+  ],
+  "angry": "quieter and more precise, every number exact",
+  "frightened": "small, silent, eyes on the door",
+  "excited": "talks to herself in warren speech while chalking",
+  "shifts": {
+   "authority": "correct and stiff",
+   "friends": "teasing in warren speech",
+   "family": "fierce and protective with warren children",
+   "strangers": "suspicious and sharp"
+  },
+  "samples": [
+   "Forty-one sacks at a quarter-weight short, not forty. You carried the one wrong. Again.",
+   "High water at the bar, third hour after noon, two days either side of the full moon. I don't guess. Pay me or don't.",
+   "Don't say clever. Say right. Clever is what you call a dog that fetches."
+  ],
+  "style": "clipped"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Born in the Lampblack Stair warren, where children are raised by the warren together; her mother Grenn still works the soot kilns, and her father's name was never kept. She sleeps in the warren's common loft. She has no partner and is not seeking one.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Grenn of Lampblack Stair",
+    "relation": "mother",
+    "note": "soot-kiln worker; thinks the counting school a waste of shoe leather"
+   },
+   {
+    "id": null,
+    "name": "Nessan Quarle",
+    "relation": "teacher",
+    "note": "retired ship's purser who taught her figures; now lives with his daughter inland"
+   },
+   {
+    "id": null,
+    "name": "Boss Tuzz of Lampblack Stair",
+    "relation": "warren boss",
+    "note": "keeps the pot full and Zekka's earnings in the share"
+   },
+   {
+    "id": null,
+    "name": "Lorne Harl",
+    "relation": "rival",
+    "note": "Merchants' Hall member whose grain conversion table she showed to be wrong in public; sits on the counting school's admissions bench"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "if she ever wanted someone she would tell them so, once, plainly, with the reasons listed",
+   "when_attracted": "corrects that person's figures less harshly, which nobody but the warren notices",
+   "expectations": "an equal who argues back with numbers, and who never calls her clever",
+   "openness": "guarded",
+   "boundaries": "nobody who pities her or the warren; nothing that comes before the counting school",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "shrugs, says 'that's a fair sum', and does not mention it again"
+  }
+ },
+ "schedule": {
+  "work": "grain exchange steps from the morning bell; the harbour wall with pilots in the afternoon; tide tables by lamp in the warren",
+  "leisure": "the Sea Stair taverns' puzzle-sums at night; teaching warren children numbers on the stair",
+  "rest": "the warren's common loft under the Sea Stair"
+ },
+ "hooks": [
+  "Zekka's third application to the Merchants' Hall counting school is due before Thaw Day, and she needs a guild member to sign it.",
+  "Lorne Harl, whose grain conversion table Zekka showed on the exchange steps to be a quarter-weight short in every score sacks, sits on the counting school's admissions bench and has said no applicant who slanders a member's work will be admitted while he sits there.",
+  "Three corn factors have asked Zekka to recheck their accounts against Lorne Harl's table, and Harl wants her to take back her figure in public."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin scholar in a cut-down clerk's coat and plain smock; nothing suggestive or frightening.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zekka-of-lampblack-stair.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+    "environment": "the grain exchange steps of Saltreach at morning, sacks and scales, corn factors in good coats, the harbour masts behind",
+    "pose": "standing on a step with the counting frame held against her chest and her chin up",
+    "expression": "proud, faintly scornful look",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright harbour morning light",
+    "constraints": [
+     "cut-down black clerk's coat",
+     "cropped black hair under a felt cap",
+     "large amber night-eyes",
+     "burn scar on the left forearm"
+    ],
+    "negative": [
+     "rags",
+     "dagger",
+     "stealing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+    "environment": "the harbour wall at low tide, a pilot in a sea coat, the mudflats and channel markers beyond",
+    "pose": "chalking a column of tide figures on her slate while the pilot squints at it",
+    "expression": "sharp and certain, mid-explanation",
+    "framing": "full figure on the wall",
+    "lighting": "afternoon sun over wet mud",
+    "constraints": [
+     "slate with chalk figures, unreadable",
+     "an ordinary human pilot"
+    ],
+    "negative": [
+     "magic",
+     "glowing numbers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her work reckoning tide tables for pilots (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The soot-grey smock alone, belted with cord, sleeves pushed up, bare feet; a rag tied over her hair against the soot.",
+    "environment": "the warren under the Sea Stair at dusk: a low vaulted room of old brick, a big common pot on a fire, goblins of all ages with bowls",
+    "pose": "sitting on an upturned crate eating from a bowl, a goblin child leaning on her shoulder to see her slate",
+    "expression": "relaxed for once, half smiling",
+    "framing": "full figure among the warren",
+    "lighting": "red firelight in the vault",
+    "constraints": [
+     "ordinary goblin families",
+     "common pot"
+    ],
+    "negative": [
+     "filth",
+     "menace"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Below the stair she wears her smock alone and keeps the coat clean (wardrobe.everyday, wardrobe.customs).",
+    "life_basis": "The warren pot at dusk and her place in the warren (living.life_outside, personality.principles)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+    "environment": "a crowded Sea Stair tavern at night, a slate board on the wall chalked with a sailor's puzzle-sum, copper coins on a barrel head",
+    "pose": "standing on a bench to reach the board, chalking the answer while sailors groan",
+    "expression": "smug triumph, chin up",
+    "framing": "full figure on the bench",
+    "lighting": "lamplight and pipe haze",
+    "constraints": [
+     "copper coins only",
+     "ordinary sailors"
+    ],
+    "negative": [
+     "brawl",
+     "drunkenness on her part"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of solving sailors' puzzle-sums for copper bets (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+    "environment": "the harbour wall at dusk, the tide out, her slate covered in columns of figures",
+    "pose": "hunched on the wall reworking a column with the chalk, the counting frame on her knees",
+    "expression": "doubt held down by stubbornness",
+    "framing": "half figure",
+    "lighting": "fading dusk light over the mudflats",
+    "constraints": [
+     "slate figures unreadable",
+     "counting frame"
+    ],
+    "negative": [
+     "tearing",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her fear of one public mistake as she reworks the figure she has challenged (personality.fears, history.facts public)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "The soot-grey smock alone, belted with cord, sleeves pushed up, bare feet; a rag tied over her hair against the soot.",
+    "environment": "the steps of the old Sea Stair in late afternoon, a ring of small goblin children with slates",
+    "pose": "crouched on a step drawing a counting frame in chalk for the children, tapping each wire",
+    "expression": "stern and patient at once",
+    "framing": "full figure with the children",
+    "lighting": "warm low sun on the stone",
+    "constraints": [
+     "goblin children fully dressed",
+     "chalk on stone"
+    ],
+    "negative": [
+     "classroom",
+     "human teacher"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Teaching on the stair she wears her warren smock (wardrobe.everyday).",
+    "life_basis": "Teaching warren children their numbers on the stair (living.life_outside, living.ambition)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "The black clerk's coat sponged and pressed, a clean white linen band at the collar, the cap brushed and set straight, boots blacked with lampblack.",
+    "environment": "the arched door of the Merchants' Hall counting school, a porter in livery looking down at her",
+    "pose": "standing very straight with a rolled application in both hands",
+    "expression": "rigidly dignified, braced for refusal",
+    "framing": "head to knee",
+    "lighting": "cool morning light on stone",
+    "constraints": [
+     "same face and cropped hair",
+     "application scroll"
+    ],
+    "negative": [
+     "school uniform",
+     "fine silks"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She presses her coat and adds a white band to present her application (wardrobe.formal)."
+   },
+   {
+    "id": "npc-zekka-of-lampblack-stair.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A secondhand black wool clerk's coat cut down to her size and buttoned to the throat, the cuffs turned back twice, over a soot-grey linen smock; a broad belt with a slate, a bag of chalk and a small wooden counting frame; short brown breeches, bare grey-green shins and small laced boots; a battered black felt cap.",
+    "environment": "the grain exchange steps of Saltreach, corn factors gathered, a heavy-set human merchant with a Merchants' Hall chain holding a printed table",
+    "pose": "standing on a higher step holding her slate up beside his printed table, chalk pointing at one line",
+    "expression": "cool, merciless accuracy",
+    "framing": "waist up, figures around her",
+    "lighting": "bright morning light on the exchange steps",
+    "constraints": [
+     "printed table and slate text unreadable",
+     "Lorne Harl an ordinary human merchant"
+    ],
+    "negative": [
+     "violence",
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her public challenge to Lorne Harl's conversion table on the exchange steps (history.facts public, hooks)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00210"
+}

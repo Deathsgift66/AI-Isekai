@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-pobbik-of-abbeygarth",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:33:39+00:00",
+ "content_hash": "83b5bf3857c3288a6cb6430f79fd2b72d68a4769cbe9518dece51d4dca3bc9a2",
+ "contracts": {
+  "s38-goblin-civilian": "54d5bc08066dca34c76c4881d3bc715d90efceaa6f0ba1c64300da328f59b048"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: slot 05 window lights while he is already up, agreeing with living.boundaries; habit now hand-picking slugs (distinct from the slate-label hobby; unique)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The warren's grower: abbey-cellar mushroom beds and cistern leeks; three years reviving the walled garden by night (facts[0]).",
+   "source_standard_evidence": "Gardener motif; goblin man apparent 29 (balanced_men, men).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

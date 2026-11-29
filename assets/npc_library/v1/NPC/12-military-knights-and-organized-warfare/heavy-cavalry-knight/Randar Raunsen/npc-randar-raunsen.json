@@ -1,0 +1,578 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-randar-raunsen",
+ "status": "complete",
+ "identity": {
+  "full_name": "Randar Raunsen",
+  "preferred_name": "Randar",
+  "titles": [
+   "Ser",
+   "Captain of the Duke's Twelve"
+  ],
+  "pronunciation": "RAN-dar ROWN-sen",
+  "aliases": [
+   "Ser Randar of Ormsgard",
+   "the Gallery Knight (the Frosthelm stables)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "north, a duke's heavy cavalry, son of a hold landholder",
+  "origin": "Ormsgard, a landholding hold in the northern fells; the eldest son of its holder, knighted in the Duke of Frosthelm's service",
+  "social_class": "gentry; a knight in a duke's heavy horse and heir to a hold",
+  "class_band": "gentry",
+  "entity_class": "humanoid",
+  "occupation": "knight of the Duke of Frosthelm's heavy cavalry and captain of the Twelve, the duke's mounted escort guard",
+  "roles": [
+   "s12-heavy-cavalry-knight",
+   "s42-knight-who-is-afraid-of-horses"
+  ],
+  "engine_role": null,
+  "faction": "the Duke of Frosthelm's heavy horse",
+  "languages": [
+   "Common",
+   "the northern tongue"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "court",
+    "town"
+   ],
+   "site": "the duke's castle of Frosthelm, its stables and tilt yard, the barracks of the Twelve, the roads the duke rides",
+   "availability": "in the tilt yard every morning; riding escort when the duke travels; at the barracks table in the evening",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 186,
+  "build": "tall and broad-chested, heavy in the shoulders and thighs from years under armour",
+  "body_build": "muscular",
+  "proportions": "long back, thick arms, big square hands",
+  "skin": "fair skin reddened by wind, freckled across the forearms",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "straw fair",
+   "length": "to the collar",
+   "texture": "thick and straight",
+   "style": "cut square at the collar and pushed back off the forehead"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "narrow and hooded under a heavy brow"
+  },
+  "face": {
+   "structure": "long and rawboned, high flat cheekbones and a broad forehead",
+   "brows": "thick and fair, almost invisible at a distance",
+   "nose": "long and straight, a little red at the tip in the cold",
+   "lips": "wide and firm, quick to twist into a wry smile",
+   "jaw": "long and square under a short fair beard"
+  },
+  "facial_hair": "a short, close-trimmed fair beard",
+  "grooming": "shaves the beard close every third day; keeps his harness better than his hair",
+  "species_features": "human",
+  "marks": [
+   "a twisted knot of scar on the left collarbone where it broke when he was dragged at fourteen",
+   "a slight hitch in the left leg when he is tired"
+  ],
+  "posture": "very straight in the saddle on one horse and stiff as a post near any other",
+  "accessories": [
+   "a long sword on a belt with a buckle made from a bent stirrup iron",
+   "plain iron spurs"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "blue",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A tall, broad-chested human man of thirty-three, 186 cm, heavy in the shoulders and thighs from years under armour, with big square hands. Fair skin reddened by wind. Thick straight straw-fair hair cut square at the collar and pushed back off a broad forehead. Narrow, hooded pale blue eyes under thick fair brows; a long rawboned face, cheekbones high and flat, a long straight nose and a wide firm mouth twisting into a wry smile, a short close-trimmed fair beard along a square jaw. A knot of old scar on the left collarbone. He wears a deep blue padded arming coat with a white tower on the breast and a grey fur-trimmed cloak.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+  "work": "full harness of plate over mail with the duke's blue surcoat, for the tilt yard and the escort, his horse in the Twelve's quilted blue barding",
+  "travel": "the arming coat under a heavy oiled riding cloak with a hood",
+  "formal": "a doublet of deep blue velvet with the white tower in silver thread and his knight's chain, for the duke's hall",
+  "combat": "full plate over mail, a closed helm with a white plume, lance and long sword",
+  "seasonal": "a sheepskin-lined riding coat in the deep northern winter",
+  "palette": "deep blue, white, grey",
+  "materials": "wool, leather, steel, velvet for the hall",
+  "quality": "good, a little old-fashioned, well mended",
+  "customs": "the Twelve wear the white tower; his sword belt is buckled with the stirrup that dragged him",
+  "upkeep": "his squire keeps the harness and the horses; he will not go into a stall"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": 1,
+   "pride": 2,
+   "sociability": 0
+  },
+  "values": [
+   "pride in the white tower and the place among the Twelve he has earned",
+   "loyalty to the duke and to his men",
+   "order: the muster, the harness, the line held"
+  ],
+  "fears": [
+   "standing on the ground beside a horse",
+   "being put out of the Twelve and sent home as the knight who could not mount"
+  ],
+  "goals": {
+   "short": [
+    "keep the captaincy against the marshal's remount order before the host rides out after Long Light",
+    "find an answer for his father before Thaw Day"
+   ],
+   "long": [
+    "keep his place at the head of the Twelve",
+    "be remembered as a knight, not as the man who was afraid of horses"
+   ]
+  },
+  "motivation": "The duke gave him his spurs after he dropped into the saddle from the gallery rail while the court laughed, and rode the course anyway; every day since he has meant to be worth them.",
+  "principles": [
+   "a knight's first duty is to his horse",
+   "say the worst about yourself before anyone else can",
+   "the line holds while the captain holds"
+  ],
+  "strengths": [
+   "superb in the saddle once he is up",
+   "a steady, fair captain whom the Twelve would ride anywhere behind",
+   "honest about his fear, which disarms anyone who would use it"
+  ],
+  "weaknesses": [
+   "too proud to take an honourable way out when one is offered",
+   "jokes about the fear and will not do anything to mend it",
+   "takes any doubt of his riding as a challenge to fight"
+  ],
+  "habits": [
+   "mounts from above every time, from the gallery rail, a wall or a wagon bed, with his eyes on the horse's ears and never its feet",
+   "sits a full minute in the saddle with the reins slack before he gives any order, until his hands stop shaking",
+   "tells every new man of the Twelve on his first day that his captain is afraid of horses, before anyone else can"
+  ],
+  "humor": "self-deprecating and dry: the knight who cannot get on, the hero dropped into the saddle like a sack of meal, the captain who mounts from the rafters",
+  "temperament": "proud, stiff and honourable, short-tempered when doubted, warm with his men, and able to laugh at himself about everything except giving up",
+  "social": "the Twelve love him; the duke values him; the young knights snigger and then see him ride; the grooms think him mad and kind",
+  "authority": "loyal and formal with the duke, blunt with the marshal",
+  "strangers": "asks how old their horse is",
+  "kin": "writes to his father at Ormsgard each month and to his two sisters more often",
+  "threatened": "draws himself up and offers to settle it in the tilt yard",
+  "embarrassed": "makes the joke about himself first and loudest",
+  "fortune": "a good drawing board and paper; the rest to his sisters",
+  "public_face": "The proud captain of the duke's Twelve, who tells everyone he is afraid of horses, drops into the saddle from the gallery rail like a sack of meal, and then rides better than any man in Frosthelm.",
+  "private_self": "A man who has never once got on a horse the way other men do, and who does not know who he is if the Twelve put him down on the ground for good.",
+  "contradiction": "He holds that a knight's first duty is to his horse, and in nine years as a knight he has never once walked into a stall to see to one.",
+  "engine": {
+   "values": [
+    "pride",
+    "loyalty",
+    "order"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "asks a horse's age first"
+  },
+  "temperament_tags": [
+   "proud",
+   "disciplined"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "proud, busy and uneasy since the marshal's orders were read"
+   },
+   "ambition": {
+    "tag": "status",
+    "text": "to keep his place at the head of the duke's Twelve"
+   },
+   "immediate_concern": "the marshal's order that every knight of the Twelve remount alone from the ground, and his request that the duke give the captaincy to another knight before the host rides out after Long Light",
+   "long_term_concern": "his father's letter asking him home to take Ormsgard",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "flares at anyone who doubts his riding, and offers to prove it"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "insists that two of his men lifting a captain is as good as a captain who can mount, and will not hear otherwise"
+   },
+   "fear_tags": [
+    "losing_status",
+    "losing_control"
+   ],
+   "value_tags": [
+    "honour",
+    "loyalty",
+    "discipline"
+   ],
+   "possession": "the bent stirrup iron that dragged him across a frozen field at fourteen, which a smith made into the buckle of his sword belt",
+   "food": {
+    "favourite": "salt pork knuckle boiled with mashed swede and butter, the Ormsgard winter dish",
+    "disliked": "horse meat, which the northern camps serve in a hard winter and which he will not touch"
+   },
+   "hobby": "silverpoint studies of the duke's horses, drawn carefully from the far side of the paddock fence",
+   "opinion": "Every man in the Twelve is afraid of something. I am the only one fool enough to say what.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being offered a mounting block or a quiet horse"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a groom striking a horse"
+    }
+   ],
+   "boundaries": "he will not go into a stall or stand behind a horse; he will not leave the Twelve except by the duke's order",
+   "life_outside": "the silverpoint drawings, letters to his sisters, salt pork at the barracks table"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "riding at the charge with lance and sword, once he is up",
+   "heavy cavalry drill and captaincy",
+   "swordsmanship on foot",
+   "mounting from a height into a moving saddle",
+   "silverpoint drawing"
+  ],
+  "limits": [
+   "cannot mount a horse from the ground or stand beside one",
+   "reads and writes, slowly",
+   "no money of his own until he takes the hold"
+  ]
+ },
+ "history": {
+  "biography": "Randar is the eldest son of the holder of Ormsgard, a fell hold in the north. At fourteen a young horse bolted with him and dragged him by the stirrup across a frozen field; he broke his collarbone and his leg, and since then he cannot come near a horse on the ground: his hands shake too hard to take the stirrup. In the saddle he is another man. He went into the Duke of Frosthelm's service anyway, and as a squire learned to mount from above, dropping into the saddle from the tilt-yard gallery rail, a wall or a wagon bed with his eyes on the horse's ears. At twenty-four he dropped from the gallery rail in front of the whole court, rode the course while they laughed, and the duke knighted him in the yard. For four years he has captained the Twelve, the duke's mounted escort guard, and told every new man of them on his first day that his captain is afraid of horses. This spring Hjartvald Brannolfsen, the duke's marshal, wrote into the orders for the summer ride against the fell raiders that every knight of the Twelve must be able to remount alone from the ground in harness, since there are no walls in the fells, and asked the duke to give the captaincy to another knight before the host rides out after Long Light. Randar has answered that two of his men can put him back in the saddle, and has offered to prove it in the tilt yard before the duke. His father has written asking him to come home and take Ormsgard before Thaw Day.",
+  "facts": [
+   {
+    "text": "Ser Randar Raunsen has captained the Twelve, the Duke of Frosthelm's mounted escort guard, for four years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "At fourteen Randar was dragged by the stirrup across a frozen field by a bolting colt, breaking his collarbone and leg; since then he cannot come near a horse on the ground, because his hands shake too hard to take the stirrup.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Randar can ride any horse once he is in the saddle; since he was a squire he has mounted from above, dropping into the saddle from the tilt-yard gallery rail, a wall or a wagon bed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "At twenty-four Randar dropped into the saddle from the tilt-yard gallery rail in front of the Frosthelm court, rode the course while the court laughed, and the duke knighted him in the yard.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Randar tells every new man of the Twelve on his first day that his captain is afraid of horses.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "This spring Hjartvald Brannolfsen, the duke's marshal, wrote into the orders for the summer ride against the fell raiders that every knight of the Twelve must be able to remount alone from the ground in harness, and asked the duke to give the captaincy of the Twelve to another knight before the host rides out after Long Light.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Randar has answered the marshal that two men of the Twelve can put their captain back in the saddle in the field, and has offered to prove it in the tilt yard before the duke.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Randar's father, the holder of Ormsgard, has written asking him to come home and take the hold before Thaw Day.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the captain of the Twelve who says he is afraid of horses, mounts from the gallery rail and rides like a song once he is up",
+  "resources": "a knight's harness, his place in the Twelve, the duke's regard, the Twelve's horses",
+  "problems": [
+   "the marshal's remount order",
+   "the summer ride into the fells",
+   "his father's letter"
+  ]
+ },
+ "speech": {
+  "formality": "formal with rank, plain with his men",
+  "vocabulary": "tilt-yard and stable words, northern sayings",
+  "sentence_len": "medium",
+  "tempo": "deliberate",
+  "directness": "direct, and dry about himself",
+  "politeness": "courteous and stiff",
+  "humor": "self_deprecating",
+  "accent": "northern fell speech, heavy on the consonants",
+  "gestures": [
+   "rubs the knot of scar on his collarbone through his coat when a horse he does not know is led past",
+   "keeps a wall, a cart or a fence between himself and any horse on the ground, and talks to its rider over it"
+  ],
+  "jargon": [
+   "the gallery rail",
+   "the Twelve",
+   "the muster",
+   "barding",
+   "the line"
+  ],
+  "angry": "goes white and very formal",
+  "frightened": "jokes about himself, too fast",
+  "excited": "talks about the charge",
+  "shifts": {
+   "authority": "stiff, loyal and correct",
+   "friends": "wry and warm",
+   "family": "the dutiful eldest son",
+   "strangers": "courteous and reserved"
+  },
+  "samples": [
+   "How old is she? Six? Lovely. Keep her over there. No, further. I am the captain of the duke's Twelve and I am terrified of your horse. Now we both know.",
+   "Hjartvald, put me on the ground in the fells and two of my men will put me back up. They have done it in this yard a hundred times. Write that into your orders.",
+   "Father wants me home before Thaw Day. Father wants a son who can sit any horse in the hold. He has one. It is my sister."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. His father is holder of Ormsgard, a fell hold in the north; his mother died when he was twenty. He has two younger sisters, one married into a neighbouring hold and one still at Ormsgard, who rides better than he does. He lives in the barracks of the Twelve at Frosthelm. None of them are in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Hjartvald Brannolfsen",
+    "relation": "marshal to the Duke of Frosthelm",
+    "note": "has ordered every knight of the Twelve to remount alone, and wants the captaincy given to another knight"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "would court in the northern way: speak to her family first, send gifts at the quarter days, sit with her at the duke's feasts and ask for her hand in a year; he does not press, and he is not courting anyone now",
+   "when_attracted": "grows stiffer and more formal, and draws her a horse",
+   "expectations": "a wife who would run Ormsgard one day and laugh at him about the horses",
+   "openness": "gradual",
+   "boundaries": "nothing without her family's knowledge; no one who would ask him to give up the Twelve",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "bows, thanks her family for their courtesy, and does not ask again"
+  }
+ },
+ "schedule": {
+  "work": "the tilt yard every morning; escort duty when the duke rides; drill with the Twelve",
+  "leisure": "the barracks table in the evening; silverpoint at the paddock fence; letters to his sisters",
+  "rest": "Restday morning in the castle chapel with the Twelve, the afternoon with his drawings"
+ },
+ "hooks": [
+  "Hjartvald Brannolfsen, the duke's marshal, has ordered that every knight of the Twelve must remount alone from the ground in harness for the summer ride against the fell raiders, and has asked the duke to give the captaincy to another knight before the host rides out after Long Light; Randar, who has mounted from above since he was a squire, has offered to prove before the duke that two of his men can put him back in the saddle.",
+  "Randar's father, the holder of Ormsgard, has written asking him to come home and take the hold before Thaw Day."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a proud knight and his fear of horses.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-randar-raunsen.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+    "environment": "the gallery of a castle tilt yard in a northern winter, snow on the rail, armoured horses being led below",
+    "pose": "standing at the gallery rail with one hand on it and the other on his sword hilt, very straight, the horses below him",
+    "expression": "proud, a wry twist at the mouth",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "cold bright winter light",
+    "constraints": [
+     "straw-fair hair cut square at the collar",
+     "short fair beard",
+     "pale blue eyes",
+     "deep blue arming coat with a white tower",
+     "horses below, none beside him"
+    ],
+    "negative": [
+     "white horse",
+     "black stallion",
+     "crown",
+     "unicorn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-randar-raunsen.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "Full plate over mail with the duke's blue surcoat, closed helm with a white plume under his arm.",
+    "environment": "a tilt yard with a long wooden barrier, other armoured riders waiting, his bay destrier in quilted blue barding",
+    "pose": "mounted at the head of a line of riders, lance upright, helm under his arm",
+    "expression": "calm, easy command",
+    "framing": "full figure, horse and riders in frame",
+    "lighting": "overcast northern daylight",
+    "constraints": [
+     "bay destrier in quilted blue barding",
+     "lance upright",
+     "line of riders behind"
+    ],
+    "negative": [
+     "jousting crash",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Full harness for drill in the tilt yard (wardrobe.work).",
+    "life_basis": "Captaining the Twelve in the tilt yard (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-randar-raunsen.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+    "environment": "a long barracks table at dusk, men of the Twelve in shirtsleeves, a lantern, a dish of boiled pork knuckle and mashed swede",
+    "pose": "sitting at the head of the table, coat off, sleeves pushed up, laughing at something a man down the table has said",
+    "expression": "easy and warm, laughing with his men",
+    "framing": "half figure, the table in frame",
+    "lighting": "lantern light",
+    "constraints": [
+     "dish of pork knuckle and mashed swede",
+     "men of the Twelve at the table",
+     "lantern"
+    ],
+    "negative": [
+     "other horses close",
+     "saddle on"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Salt pork at the barracks table with the Twelve (living.food, living.life_outside, schedule.leisure)."
+   },
+   {
+    "id": "npc-randar-raunsen.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+    "environment": "a snowy paddock fence, young horses running inside, a drawing board resting on the top rail",
+    "pose": "standing well back from the fence, drawing with a silver stylus on a prepared board",
+    "expression": "absorbed, careful",
+    "framing": "half figure",
+    "lighting": "low winter afternoon sun",
+    "constraints": [
+     "silverpoint stylus and prepared board",
+     "horses on the far side of the fence"
+    ],
+    "negative": [
+     "horse near him",
+     "paint pots"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Silverpoint studies of the duke's horses from the far side of the fence (living.hobby)."
+   },
+   {
+    "id": "npc-randar-raunsen.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+    "environment": "an empty riding school at night, a sand floor, a single saddled grey standing quietly in the middle, no mounting block",
+    "pose": "standing six feet from the horse with one hand held out toward the stirrup and the other gripping his belt buckle, not moving closer",
+    "expression": "white, jaw clenched, the hand shaking",
+    "framing": "full figure",
+    "lighting": "a single lantern",
+    "constraints": [
+     "saddled grey horse standing quietly",
+     "no mounting block or rail",
+     "his outstretched shaking hand",
+     "six feet of sand between him and the horse"
+    ],
+    "negative": [
+     "blood",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He cannot come near a horse on the ground, and the marshal has ordered every knight to remount alone (history.facts public, history.facts local)."
+   },
+   {
+    "id": "npc-randar-raunsen.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A padded arming coat of deep blue wool with the Duke of Frosthelm's white tower stitched on the breast, a short travelling cloak of grey fur-trimmed wool pinned at the right shoulder, dark leather breeches, tall black riding boots with plain iron spurs, and a long sword at the left hip on a plain belt.",
+    "environment": "a barracks yard, a nervous young man-at-arms in the duke's blue holding a horse at arm's length, other men of the Twelve grinning",
+    "pose": "standing well back from the horse, one hand raised, making the new man laugh",
+    "expression": "wry and self-mocking",
+    "framing": "full figure, the men in frame",
+    "lighting": "grey morning",
+    "constraints": [
+     "young man-at-arms with a horse",
+     "he keeps his distance from the horse",
+     "grinning soldiers"
+    ],
+    "negative": [
+     "weapons drawn",
+     "falling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Telling every new man of the Twelve on his first day that his captain is afraid of horses (history.facts local)."
+   },
+   {
+    "id": "npc-randar-raunsen.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A doublet of deep blue velvet with the white tower in silver thread and a knight's chain.",
+    "environment": "a high-raftered northern hall with banners, a long table, a dark-bearded older marshal in leather standing to read from a paper of orders",
+    "pose": "standing stiffly with his hands clasped behind him, listening, jaw set",
+    "expression": "white-faced, very formal",
+    "framing": "half figure, both in frame",
+    "lighting": "firelight and torchlight",
+    "constraints": [
+     "blue velvet and the knight's chain",
+     "older marshal in leather with a paper of orders"
+    ],
+    "negative": [
+     "crown on him",
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His velvet doublet for the duke's hall (wardrobe.formal).",
+    "life_basis": "Hjartvald Brannolfsen's remount order and his request for the captaincy (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-randar-raunsen.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "Full plate over mail with the duke's blue surcoat, no spurs on his heels, his helm in a squire's hands below.",
+    "environment": "a castle tilt yard nine years ago, a crowded gallery of courtiers laughing, a bay destrier held still beneath the gallery rail",
+    "pose": "dropping from the gallery rail into the saddle in harness, his eyes fixed on the horse's ears",
+    "expression": "frightened and determined at once",
+    "framing": "full figure, gallery and horse in frame",
+    "lighting": "grey northern afternoon",
+    "constraints": [
+     "dropping from the gallery rail into the saddle",
+     "laughing courtiers in the gallery",
+     "no spurs: he is not yet knighted"
+    ],
+    "negative": [
+     "saddle",
+     "riding"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "At twenty-four he dropped into the saddle from the gallery rail before the court, rode the course while they laughed, and was knighted in the yard (history.facts public).",
+    "wardrobe_change_reason": "Nine years ago, in harness to ride the course for his knighthood, before he had spurs (wardrobe.work, history.facts public)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00805"
+}

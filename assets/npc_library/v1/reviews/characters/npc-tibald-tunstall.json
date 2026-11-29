@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-tibald-tunstall",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:14:10+00:00",
+ "content_hash": "e6ec68baf0a1018752fdcfcada2f75e218ff5d7d794ab2bc0328c0e531e40f14",
+ "contracts": {
+  "s11-town-records-keeper": "07bfb8dabddef337850a750f175f12b1d7b8899d1ed12f4aa297c89f517a20af",
+  "s41-character-who-treats-office-work-like-adventuring": "84433f3618d26c8bf575cc109df4d33491c424ba4aba09027553425776ed38a0"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: facts[4] now states the upper floors are already full, backing hook 2's 'no other room'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-town-records-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the town records of Wendlebury for eleven years, with two assistants, Sabeline Purvis and Hobart Godsall, in the muniment tower above the town hall. (facts[0])",
+   "source_standard_evidence": "Motif 'Meticulous human registrar'; Records preservation, access, indexing and accuracy; distinguish dedicated archive work from general clerk. No omniscient records.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-character-who-treats-office-work-like-adventuring": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the town records of Wendlebury for eleven years, with two assistants, Sabeline Purvis and Hobart Godsall, in the muniment tower above the town hall. (facts[0])",
+   "source_standard_evidence": "Motif 'strategic records keeper'; Two per motif; actual administrative role, no invented quests. Existing prerequisites: none.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

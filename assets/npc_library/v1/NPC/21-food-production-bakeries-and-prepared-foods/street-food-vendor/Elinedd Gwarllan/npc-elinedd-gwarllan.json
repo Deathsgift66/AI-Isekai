@@ -1,0 +1,548 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-elinedd-gwarllan",
+ "status": "complete",
+ "identity": {
+  "titles": [],
+  "pronunciation": "el-IN-eth GWAR-thlan",
+  "aliases": [
+   "Nedd",
+   "the pasty girl"
+  ],
+  "pronoun": "she",
+  "culture": "west, hill steading, pasty cart in a wool town",
+  "origin": "the Gwarllan steading in the sheep hills above Pennarth, a wool town of the west",
+  "social_class": "poor; a street vendor who owns her cart and her pan and nothing else",
+  "occupation": "street-food vendor: fried pasties outside the wool exchange",
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the western hill speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "a pasty cart on the open cobbles outside the Pennarth wool exchange; a room in her aunt Angharad's house on Fleece Lane",
+   "availability": "at the cart from the second morning bell until she sells out, usually by the noon bell, Moonday to Market",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "full_name": "Elinedd Gwarllan",
+  "preferred_name": "Elinedd",
+  "gender": "female",
+  "age": 24,
+  "life_stage": "young_adult",
+  "species": "human",
+  "roles": [
+   "s21-street-food-vendor"
+  ],
+  "class_band": "poor",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "height_cm": 160,
+  "build": "trim and strong, round-armed from lifting the pan and the cart shafts",
+  "body_build": "average",
+  "proportions": "neat and compact, strong forearms, small capable hands",
+  "skin": "fair and rosy, pink across the cheeks from the brazier",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "very dark brown",
+   "length": "long, to the waist",
+   "texture": "thick and straight",
+   "style": "one thick braid pinned up under a checked kerchief at work, a curl or two loose at the temples"
+  },
+  "eyes": {
+   "color": "blue",
+   "shape": "wide and round, bright, with long dark lashes"
+  },
+  "face": {
+   "structure": "a round face with full cheeks and a dimpled chin",
+   "brows": "dark, softly arched",
+   "nose": "short and straight",
+   "lips": "full and pink, quick to smile at the cart",
+   "jaw": "soft, with a dimple in the chin"
+  },
+  "facial_hair": "none",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a small shiny burn scar on the inside of the right wrist from the fat pan"
+  ],
+  "posture": "bright and upright at the cart, one hand always on the pan handle; shoulders drawn in and careful away from it",
+  "grooming": "clean and neat; smells of hot fat and leeks by noon",
+  "accessories": [
+   "a checked kerchief",
+   "a leather coin-satchel",
+   "a long iron fork for turning pasties"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "blue",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A young woman of the western hills, twenty-four, 160 cm, trim and strong with round arms, strong forearms and small capable hands. Thick straight very dark brown hair in one braid pinned up under a blue-and-white checked kerchief, a curl loose at each temple. Wide round bright blue eyes with long dark lashes under softly arched dark brows; a round face with full rosy cheeks, a short straight nose, full lips and a dimpled chin. Fair skin pink from the brazier; a small burn scar inside the right wrist. She wears a cream linen blouse with rolled sleeves, a dark red bodice, a long white apron spotted with fat and a leather coin-satchel.",
+  "attractiveness": "attractive",
+  "apparent_age": 24
+ },
+ "wardrobe": {
+  "everyday": "A dark blue wool dress with a laced front, a red flannel shawl crossed and tied at the back, a white linen cap, stout brown boots.",
+  "work": "A blue-and-white checked linen kerchief over her hair, a cream linen blouse with the sleeves rolled to the elbow, a dark red wool bodice, a brown wool skirt kilted up at one side, a long white apron spotted with flour and fat, wooden clogs, a leather coin-satchel across her body.",
+  "travel": "the blue dress and red shawl with a hooded grey wool cloak for the walk up to the steading",
+  "formal": "Her dark blue dress with a clean white collar and a new red ribbon in her braid, the red flannel shawl, polished boots.",
+  "combat": null,
+  "seasonal": "fingerless mitts and a second shawl at the cart in winter; a straw hat over the kerchief in summer",
+  "palette": "blue, red and white",
+  "materials": "linen, wool, flannel",
+  "quality": "plain, clean and home-sewn",
+  "customs": "wears the hill women's checked kerchief at work and a white cap in town",
+  "upkeep": "boils the apron every Restday and lets down the skirt hem each winter"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "a pitch of her own, free of anyone's favour",
+   "staying safe: careful money, careful friends, nothing owed",
+   "the Gwarllan steading and the family that taught her to bake"
+  ],
+  "fears": [
+   "owing someone who will collect in ways she cannot refuse",
+   "a winter on the open cobbles with no cover"
+  ],
+  "goals": {
+   "short": [
+    "win a covered pitch under the wool exchange arcade at the Reaping Fair ballot",
+    "fry two hundred pasties for the exchange steward without burning one"
+   ],
+   "long": [
+    "a covered stall of her own with a proper oven",
+    "send money home to the steading every quarter"
+   ]
+  },
+  "motivation": "She wants a roof over her cart before winter, and she wants it with nobody's hand on it but hers.",
+  "principles": [
+   "a fair pasty for a fair price",
+   "take nothing you would have to pay back in kind",
+   "sell out, then go home"
+  ],
+  "strengths": [
+   "fries a perfect pasty, fast, every time",
+   "remembers every regular's order",
+   "careful with money and never short"
+  ],
+  "weaknesses": [
+   "suspicious of kindness from men with any power",
+   "will not take help even when it is honest",
+   "talks herself out of chances"
+  ],
+  "habits": [
+   "says 'lovely' to close every sale",
+   "counts the pasties into the basket before dawn, never the coins after",
+   "walks home the long way round the exchange"
+  ],
+  "humor": "gentle and cheerful at the cart; she teases regulars about their appetites",
+  "temperament": "cheerful at the cart and careful everywhere else; friendly but quick to close up",
+  "social": "known and liked by every wool clerk and drover on the exchange cobbles; trusts few of them",
+  "authority": "polite and wary with the market warden and the exchange steward",
+  "strangers": "friendly over the cart, wary off it",
+  "kin": "walks up to the steading every lambing and sends money home",
+  "threatened": "puts the cart between herself and the trouble and calls the exchange porter by name",
+  "embarrassed": "busies herself with the pan and goes pink",
+  "fortune": "puts it in the clay jar under her bed toward a proper oven",
+  "public_face": "The pasty seller outside the wool exchange, cheerful, quick and sold out by noon.",
+  "private_self": "A wary young woman who once believed a married wool-buyer's kindness and has examined every kindness since for its price.",
+  "contradiction": "She will take nothing she might owe for, yet she lets her aunt Angharad house her rent-free and tells herself that family does not count.",
+  "engine": {
+   "values": [
+    "freedom",
+    "safety",
+    "family"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "says 'lovely' to close a sale"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "approachable"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful at the cart, watchful once the cart is put away"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a covered stall of her own, with a proper oven, owing nothing to anyone"
+   },
+   "immediate_concern": "the ballot for the arcade pitches is at the Reaping Fair, and the only sponsor offered wants her to buy his brother's flour",
+   "long_term_concern": "that her caution will keep her on the open cobbles for life",
+   "everyday_flaw": {
+    "tag": "overcautious",
+    "text": "turns down good offers because she cannot see the catch"
+   },
+   "significant_flaw": {
+    "tag": "judgmental",
+    "text": "assumes any kindness from a man with power has a price"
+   },
+   "fear_tags": [
+    "debt",
+    "betrayal"
+   ],
+   "value_tags": [
+    "independence",
+    "honesty",
+    "family"
+   ],
+   "possession": "a wooden butter-stamp carved with the Gwarllan steading's mark of a curled ram's horn, used on the crust of every pasty",
+   "food": {
+    "favourite": "speckled tea-loaf with salted butter, her aunt's, on Restday",
+    "disliked": "pears, which she finds gritty"
+   },
+   "hobby": "copying the raddle marks of every flock sold at the exchange into a little stitched book, with the farm's name beside each",
+   "opinion": "The exchange makes its money from hill farms and lets hill women fry in the rain outside its door.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being called 'pet' or 'my girl' by men in good coats"
+    },
+    {
+     "tag": "waste",
+     "text": "a pasty dropped and stepped on"
+    }
+   ],
+   "boundaries": "no credit at the cart; no favours from the warden; does not walk out with buyers from the exchange",
+   "life_outside": "lodges with her aunt Angharad, walks up to the steading at lambing, keeps her book of raddle marks, and goes to the hiring-fair dance once a year with her aunt watching"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "making and frying pasties fast and right",
+   "costing ingredients to the copper",
+   "handling a busy cart crowd",
+   "sheep-work and reading flock marks"
+  ],
+  "limits": [
+   "reads and writes slowly, in large careful letters",
+   "no oven of her own, only a brazier and a pan",
+   "no head for bargaining with people who outrank her"
+  ]
+ },
+ "history": {
+  "biography": "Elinedd grew up on the Gwarllan steading in the sheep hills above Pennarth, the third of five children, and learned to bake from her grandmother in the steading's bread oven. At eighteen she came down to Pennarth to lodge with her aunt Angharad, built a cart with her uncle's help and began frying pasties outside the wool exchange. Six years on she sells out by the noon bell most days: leek-and-cheese pasties at two copper, mutton-and-swede at three, and apple-and-bramble turnovers at one copper on Market days, with leeks from Angharad's garden, cheese from the steading's ewes and lard from the Pennarth butcher. At nineteen a wool-buyer courted her for a season and turned out to have a wife in the next valley; she has been careful since. She wants one of the six covered pitches under the exchange arcade before winter, which are let by ballot at the Reaping Fair and need a sponsor from the exchange's members.",
+  "facts": [
+   {
+    "text": "Has fried pasties at a cart outside the Pennarth wool exchange for six years; sells out by the noon bell most days.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Sells leek-and-cheese pasties at two copper, mutton-and-swede at three copper, and apple-and-bramble turnovers at one copper on Market days.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The six covered pitches under the wool exchange arcade are let by ballot at the Reaping Fair, and a stall needs a sponsor from the exchange's members.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Iolo Rhydder, the market warden, is the only exchange member who has offered to sponsor her, if she buys her flour from his brother's mill; she has not answered.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The wool exchange steward has asked her for two hundred pasties for the buyers on the first day of the Reaping Fair wool sale, more than her pan can fry in a morning.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the pasty seller at the exchange: the best pasty in Pennarth for two copper, and no credit",
+  "resources": "her cart, her pan and brazier, a clay jar of savings, her aunt's kitchen and garden",
+  "problems": [
+   "the ballot and its sponsor",
+   "the steward's big order",
+   "winter on the open cobbles"
+  ]
+ },
+ "speech": {
+  "formality": "friendly and plain",
+  "vocabulary": "baking and market words, hill-farm sayings",
+  "sentence_len": "short",
+  "tempo": "quick at the cart, slower off it",
+  "directness": "direct about prices, guarded about herself",
+  "politeness": "warm and polite to customers, cool to anyone who presses",
+  "humor": "gentle teasing about appetites",
+  "accent": "soft western hill lilt, the ll breathy and the r rolled",
+  "gestures": [
+   "points at the price board with the iron fork",
+   "wipes her hands twice on the apron before taking a coin"
+  ],
+  "jargon": [
+   "a batch",
+   "sold out",
+   "the arcade",
+   "a crimp"
+  ],
+  "angry": "goes very polite and very short",
+  "frightened": "goes quiet and puts the cart between her and the trouble",
+  "excited": "talks fast and rolls her r harder",
+  "shifts": {
+   "authority": "polite and careful",
+   "friends": "teasing and warm",
+   "family": "hill speech, easy",
+   "strangers": "bright over the cart, wary off it"
+  },
+  "samples": [
+   "Two leek, one mutton, that's seven copper. Mind, it's hot. Lovely.",
+   "No credit, Master Garmon, not even for you. Bring it Thornday and I'll save you the crispy one.",
+   "Thank you, Master Rhydder, I'll think on it. My flour comes from the steading, see. Lovely."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents and two of her brothers keep the Gwarllan steading in the hills above Pennarth; her elder sister is married on a neighbouring steading and her youngest brother is apprenticed to a fuller. All are alive. In Pennarth she lodges with her aunt Angharad, her mother's unmarried elder sister, on Fleece Lane. She is unmarried.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Angharad",
+    "relation": "aunt; her mother's sister",
+    "note": "houses her rent-free on Fleece Lane and grows the leeks"
+   },
+   {
+    "id": null,
+    "name": "Iolo Rhydder",
+    "relation": "market warden",
+    "note": "offered to sponsor her for the arcade ballot if she buys his brother's flour"
+   },
+   {
+    "id": null,
+    "name": "Master Garmon",
+    "relation": "regular customer",
+    "note": "a wool clerk who always asks for credit"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would need a long, plain courtship in daylight, the family told early, nothing hidden",
+   "when_attracted": "becomes more careful, not less, and asks her aunt to find out about him",
+   "expectations": "an honest man with his own trade who has nothing to hide and wants nothing from her stall",
+   "openness": "guarded",
+   "boundaries": "no walking out with anyone from the exchange; no gifts from men with power over her pitch",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says 'right you are' and fries the next pasty"
+  }
+ },
+ "schedule": {
+  "work": "up before dawn to make the filling and dough in Angharad's kitchen; at the cart from the second morning bell until she sells out, Moonday to Market",
+  "leisure": "her raddle-mark book; Restday tea with Angharad; the walk up to the steading at lambing",
+  "rest": "the back room in Angharad's house on Fleece Lane; Restday off; asleep early"
+ },
+ "hooks": [
+  "The covered pitches under the Pennarth wool exchange arcade are let by ballot at the Reaping Fair, and the only member who has offered to sponsor Elinedd, Iolo Rhydder, wants her to buy her flour from his brother's mill.",
+  "The wool exchange steward has asked Elinedd for two hundred pasties for the buyers on the first day of the Reaping Fair wool sale, more than her pan can fry in a morning."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a street vendor's working clothes and plain everyday dress; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-elinedd-gwarllan.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A blue-and-white checked linen kerchief over her hair, a cream linen blouse with the sleeves rolled to the elbow, a dark red wool bodice, a brown wool skirt kilted up at one side, a long white apron spotted with flour and fat, wooden clogs, a leather coin-satchel across her body.",
+    "environment": "a two-wheeled pasty cart with a brazier and a wide iron pan on the cobbles outside a stone wool exchange, sacks of fleece stacked by the doors, a chalked price board",
+    "pose": "standing behind the cart turning a pasty in the pan with a long iron fork, smiling toward a customer",
+    "expression": "bright and welcoming, dimple showing",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "clear morning light and the glow of the brazier",
+    "constraints": [
+     "blue-and-white checked kerchief over a pinned braid",
+     "chalk price board: leek and cheese 2c, mutton and swede 3c",
+     "burn scar inside the right wrist"
+    ],
+    "negative": [
+     "modern stall",
+     "metal stove"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A blue-and-white checked linen kerchief over her hair, a cream linen blouse with the sleeves rolled to the elbow, a dark red wool bodice, a brown wool skirt kilted up at one side, a long white apron spotted with flour and fat, wooden clogs, a leather coin-satchel across her body.",
+    "environment": "the cart at the noon bell, an empty basket, a queue of wool clerks and drovers turning away",
+    "pose": "tipping the empty basket toward the queue to show it is sold out",
+    "expression": "apologetic and pleased",
+    "framing": "medium shot",
+    "lighting": "noon sun",
+    "constraints": [
+     "empty basket",
+     "same cart and pan"
+    ],
+    "negative": [
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her schedule of selling out by the noon bell most days (history.facts, schedule.work)."
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A dark blue wool dress with a laced front, a red flannel shawl crossed and tied at the back, a white linen cap, stout brown boots.",
+    "environment": "her aunt's kitchen before dawn, a scrubbed table, a bowl of chopped leeks, rolled pastry, a candle",
+    "pose": "crimping a pasty edge with her thumbs, then pressing the ram's-horn butter-stamp into the crust",
+    "expression": "calm and practised",
+    "framing": "waist up at the table",
+    "lighting": "one candle and the banked fire",
+    "constraints": [
+     "wooden butter-stamp with a curled ram's horn"
+    ],
+    "negative": [
+     "shop counter"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Making dough at home before dawn in her own dress and cap (wardrobe.everyday).",
+    "life_basis": "Her dawn baking routine in Angharad's kitchen (schedule.work, living.possession)."
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark blue wool dress with a laced front, a red flannel shawl crossed and tied at the back, a white linen cap, stout brown boots.",
+    "environment": "the exchange sheep pens on sale day, fleeces with coloured raddle marks, hill farmers leaning on hurdles",
+    "pose": "sitting on a hurdle copying a raddle mark into a small stitched book",
+    "expression": "absorbed and content",
+    "framing": "medium shot",
+    "lighting": "bright afternoon after selling out",
+    "constraints": [
+     "little stitched book of marks"
+    ],
+    "negative": [
+     "crowded dance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "After she has sold out she changes into her own dress (wardrobe.everyday).",
+    "life_basis": "Her hobby of recording the raddle marks of every flock at the exchange (living.hobby)."
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A blue-and-white checked linen kerchief over her hair, a cream linen blouse with the sleeves rolled to the elbow, a dark red wool bodice, a brown wool skirt kilted up at one side, a long white apron spotted with flour and fat, wooden clogs, a leather coin-satchel across her body.",
+    "environment": "the cart, a man in a good brown coat with a warden's staff leaning on it, the exchange doors behind",
+    "pose": "drawing back half a step with her hand still on the pan handle",
+    "expression": "polite smile over closed wariness",
+    "framing": "head and shoulders",
+    "lighting": "grey overcast morning",
+    "constraints": [
+     "the warden only partly shown",
+     "no touching"
+    ],
+    "negative": [
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A dark blue wool dress with a laced front, a red flannel shawl crossed and tied at the back, a white linen cap, stout brown boots.",
+    "environment": "a narrow terraced kitchen on Fleece Lane on Restday, a teapot, a speckled tea-loaf, an older woman in a white cap",
+    "pose": "sitting across the table from her aunt, buttering a slice of tea-loaf",
+    "expression": "relaxed and laughing",
+    "framing": "medium shot",
+    "lighting": "afternoon light through a small window",
+    "constraints": [
+     "the aunt shares her round face and dark brows"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Restday at home in her own dress (wardrobe.everyday).",
+    "life_basis": "Her Restday tea with her aunt Angharad, with whom she lodges (schedule.leisure, relationships.others)."
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "Her dark blue dress with a clean white collar and a new red ribbon in her braid, the red flannel shawl, polished boots.",
+    "environment": "the Reaping Fair in Pennarth, the wool exchange arcade hung with garlands, a ballot box on a trestle",
+    "pose": "standing in line with a folded paper in both hands, looking up at the arcade",
+    "expression": "hopeful and anxious",
+    "framing": "full figure",
+    "lighting": "bright autumn daylight",
+    "constraints": [
+     "same face, braid and burn scar"
+    ],
+    "negative": [
+     "apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The Reaping Fair ballot, for which she wears her good collar and a new ribbon (wardrobe.formal)."
+   },
+   {
+    "id": "npc-elinedd-gwarllan.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A blue-and-white checked linen kerchief over her hair, a cream linen blouse with the sleeves rolled to the elbow, a dark red wool bodice, a brown wool skirt kilted up at one side, a long white apron spotted with flour and fat, wooden clogs, a leather coin-satchel across her body.",
+    "environment": "before dawn on the first day of the wool sale, two braziers and two pans on her cart and a borrowed trestle, baskets stacked high",
+    "pose": "working two pans at once, a fork in each hand, baskets filling behind her",
+    "expression": "fierce concentration, flushed",
+    "framing": "full figure",
+    "lighting": "braziers' glow in the dark",
+    "constraints": [
+     "no burns or accidents"
+    ],
+    "negative": [
+     "helpers doing the work"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The exchange steward's order for two hundred pasties for the Reaping Fair wool sale (history.facts, personality.goals)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00312"
+}

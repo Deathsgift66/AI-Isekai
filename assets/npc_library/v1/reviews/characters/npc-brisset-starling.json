@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-brisset-starling",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:15:52+00:00",
+ "content_hash": "5a3a086efbaceb6b2003a2705f01849a8d5bb97dcc4c28439f554ed2fa2e99e0",
+ "contracts": {
+  "s46-memory-mage": "b4a8a00c14046e56f18c5c196fc52fbc1abe20c3c50805f8a13832ba81a67085"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Wendleford renamed Harnfield everywhere (namecheck CLEAR); biography now fills the gap with six years' training at the healing house (20+6+11=37). Fix round 1 defects (batch4/review/fix1_*.json) verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-memory-mage": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sister of the Lantern Rite doing the setting-aside in a temple-lent house for eleven years (biography, facts).",
+   "source_standard_evidence": "Memory work with stated limits (cannot recover memories, not erasure) and canonical starborn; motif 3.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

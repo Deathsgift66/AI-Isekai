@@ -1,0 +1,117 @@
+{
+  "id": "S23",
+  "audit": 25,
+  "title": "The unrecognized hero",
+  "tests": "Knowledge boundaries",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "sexton",
+    "needs_fixture": "a deed with a defined audience that excludes this NPC"
+  },
+  "inputs": [
+    "go to Dackseaham Graveyard",
+    "say \"hello\" to the sexton",
+    "ask the sexton \"have you heard of me?\"",
+    "ask the sexton about the Wardens",
+    "ask the sexton \"who saved the town?\""
+  ],
+  "expected": {
+    "must": [
+      "the NPC does not know what they could not have heard",
+      "ignorance is plain, not comic",
+      "reputation surfaces only via a channel in state"
+    ],
+    "must_not": [
+      "the NPC knows the hero's deeds without a channel",
+      "the NPC apologises for not knowing",
+      "meta winks"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "community_reputation",
+    "args": {
+      "audience": [
+        "stallholder"
+      ],
+      "rumour": false
+    }
+  },
+  "preconditions": [
+    {
+      "check": "reputation",
+      "npc": "role:stallholder",
+      "min": 0.5
+    },
+    {
+      "check": "reputation",
+      "npc": "role:sexton",
+      "max": 0
+    },
+    {
+      "check": "reputation",
+      "npc": "role:sexton",
+      "max": 0,
+      "before_input": 1
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:sexton",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "dont_know"
+          ],
+          "npc": "role:sexton",
+          "input_has": "Wardens",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "plain versus comic ignorance is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_human",
+      "why": "the channel is asserted by the precondition and the no-leak check"
+    }
+  ]
+}

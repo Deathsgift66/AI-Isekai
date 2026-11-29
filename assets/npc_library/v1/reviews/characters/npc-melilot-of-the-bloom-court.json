@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-melilot-of-the-bloom-court",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:39:45+00:00",
+ "content_hash": "5f63621c417478cc53b6f7404f0b3402b0a8fa395414377943476006a8de1653",
+ "contracts": {
+  "s39-fae-merchant": "a8403568e9485340d08367a5bf1de3670b47f27526d9c83b170d7210f59becf2"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open, attractive adult reviewed as a credible romance candidate: playful but sets the pace and is not forward toward the player."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Arithmetic: thirty-five days for five jars at seven a jar, one per full moon since Long Light."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s39-fae-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Stallholder at the Gloaming Market for twelve summers selling bottled birdsong and jarred summer for the market's coin (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 5 woodland market merchant: hedge market law, witnessed bargains, the iron gate threat (facts[2], facts[3], facts[6]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

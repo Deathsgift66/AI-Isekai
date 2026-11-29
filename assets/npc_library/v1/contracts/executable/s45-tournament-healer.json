@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s45-tournament-healer",
+   "source_digest": "337ca75ea1235db238519f76693e50a2b3be150495ba799acfee17612ae64e3b",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:32:26+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_attractive_women_apparent_22_38",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        38
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Tournament Healer: 16 people. Source: 'Two per motif; at least ten women, six attractive adults apparent 22\u201338; actual skills, supplies and supported healing; no automatic restoration'. Re-review of the recompiled contract: changes apparent-age bracket (column or row), row-level demographic quotas (NPC-18) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '22\u201365' is a plain range, now a hard bracket appearance.apparent_age between 22/65 (NPC-18/19), with the gte 20 adult floor. Quotas: src_women >= 10 [identity.gender in female/woman]; src_attractive_women_apparent_22_38 >= 6 [identity.gender in female/woman; appearance.apparent_age between 22/38] evidence reviewed_attractive_presentation.",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "g9-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Carried from prior review: Drafted attractive quota restricts the six to women apparent 22\u201338; source says 'six attractive adults'. The stricter reading (six of the ten women) is kept, since rules cannot be weakened; it is satisfiable."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ebff58eedae6913840b61b0da5db9aa2c5e03c14519a0624b689373243ab5f76",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

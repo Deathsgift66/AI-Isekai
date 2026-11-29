@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-tobimura-gen",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:53:11+00:00",
+ "content_hash": "97de6d04b70d5cd83b15cc173f69cf6038fb06b736f14b5f5baa34086d42f809",
+ "contracts": {
+  "s03-martial-artist": "5074f9dfa3ce806089c983b8839746e5f55f104d5c53b5991397c87bca0a0288"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 re-staged: hands pressed round the wrapped right knee with wraps kept on, liniment pot on the floor; proportions give the thicker right knee; fixed."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s03-martial-artist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Open-handed Storm Isle ring-wrestler for prize purses and iron-rank guild hand for eight years.",
+   "source_standard_evidence": "Motif 4 'oni powerhouse martial artist': muscular 204 cm, enormous strength, failing knee as limit; mixed_men (male). Open, attractive adult: credible playful_teasing romance candidate.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

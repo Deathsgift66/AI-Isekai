@@ -1,0 +1,555 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-tozik-of-barrelhoop",
+ "status": "complete",
+ "identity": {
+  "full_name": "Tozik of Barrelhoop",
+  "preferred_name": "Tozik",
+  "titles": [],
+  "pronunciation": "TOH-zik of BARREL-hoop",
+  "aliases": [
+   "Hoops",
+   "the loud one under Callander's"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 30,
+  "life_stage": "adult",
+  "species": "goblin",
+  "culture": "goblin warren under a cooperage yard in a river port",
+  "origin": "born in the Barrelhoop warren under Master Callander's cooperage yard in Wrayhaven, a river port; has dealt in scrap since he was twelve",
+  "social_class": "poor; deals scrap for his own living and pays his share into the warren pot",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "scrap dealer: buys broken barrels, hoops and staves from the cooperage and sells the iron to smiths and the oak to joiners",
+  "roles": [
+   "s38-goblin-merchant"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "goblin warren-cant",
+   "Common",
+   "quay-side boatmen's slang"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "port",
+    "town"
+   ],
+   "site": "the back of Callander's cooperage yard in Wrayhaven, where he sorts scrap under a lean-to; the smithies and joiners' shops along Staveyard Lane",
+   "availability": "in the cooperage yard from dawn; doing the rounds of the smithies and joiners in the afternoon; at the warren pot at dusk",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 30,
+  "height_cm": 104,
+  "build": "small, wiry and pot-bellied, with arms like knotted rope from hauling hoop-iron",
+  "body_build": "lean",
+  "proportions": "long ropy arms, big hands, short bandy legs, long pointed ears",
+  "skin": "yellow-green and blotched darker on the forearms, rust-stained to the elbows",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "none",
+   "length": "none",
+   "texture": "none; shaved scalp",
+   "style": "head shaved smooth with a cooper's razor every few days"
+  },
+  "eyes": {
+   "color": "pale green",
+   "shape": "large round night-eyes that never stay on one thing"
+  },
+  "face": {
+   "structure": "wide-mouthed and round-cheeked, with a short pointed chin",
+   "brows": "thin, very mobile and nearly always raised",
+   "nose": "short, flat and upturned",
+   "lips": "a wide mouth, usually open and talking",
+   "jaw": "small, with a mouthful of small sharp teeth"
+  },
+  "facial_hair": "none",
+  "grooming": "shaves his head and scrubs the rust off his arms on Restday only",
+  "species_features": "goblin: yellow-green skin, long pointed ears, large night-eyes, small sharp teeth",
+  "marks": [
+   "a hooked pale scar on the right cheek from a sprung barrel hoop",
+   "rust stains ground into both forearms"
+  ],
+  "posture": "bounces on the balls of his feet; never stands still while anyone is talking",
+  "accessories": [
+   "a hoop-driver with a cracked handle bound in wire",
+   "a small iron mallet"
+  ],
+  "look": {
+   "hair": null,
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small wiry goblin man of thirty, 104 cm, pot-bellied, with long ropy arms, big hands and short bandy legs. Yellow-green skin blotched darker and rust-stained to the elbows. A shaved smooth head, long pointed ears, a round-cheeked wide-mouthed face with a short pointed chin, a flat upturned nose and a mouthful of small sharp teeth. Large pale green night-eyes under thin raised brows. A hooked pale scar on his right cheek. He wears a tar-blackened cooper's leather apron over a red wool shirt cut off at the elbow, baggy canvas trousers tied at the shin and bare feet, with a wire-bound hoop-driver and a small mallet hanging from the apron straps.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+  "work": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+  "travel": "the apron off, a short oiled-canvas coat over the red shirt, and a handcart",
+  "formal": "a green wool waistcoat with odd brass buttons over a washed linen shirt, borrowed boots, for anything that needs a signature",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin and rag-wrapped feet in winter, though he is usually too warm from hauling",
+  "palette": "red, tar-black, canvas",
+  "materials": "leather, wool, canvas",
+  "quality": "cheap, mended with rivets",
+  "customs": "Barrelhoop goblins wear red, after the cooperage's red-painted gate",
+  "upkeep": "rivets his apron when it tears; the waistcoat is kept wrapped in sacking"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "a good profit made fast and made honestly, by goblin standards",
+   "the freedom to sell where big folk sell",
+   "his share in the Barrelhoop pot, paid on time"
+  ],
+  "fears": [
+   "the warren eating thin because of his bid",
+   "being a yard-goblin all his life"
+  ],
+  "goals": {
+   "short": [
+    "find a second citizen surety before the licensing day at the Reaping Fair",
+    "sell the drowned shed's hoop-iron and pay back the warren pot by the Midwinter Feast"
+   ],
+   "long": [
+    "a licensed stall in Wrayhaven's daytime scrap market, the first a goblin has held"
+   ]
+  },
+  "motivation": "He wants the same piece of paper the human dealers carry, with his name on it in ink, and he wants it this year.",
+  "principles": [
+   "a weighed hundredweight is a hundredweight, even to a human",
+   "pay the pot first",
+   "never sell a smith rotten iron twice"
+  ],
+  "strengths": [
+   "can tell sound oak and good iron by the weight of it in his hand and the colour of the break",
+   "knows every smith and joiner on Staveyard Lane and what each pays",
+   "tireless and fast"
+  ],
+  "weaknesses": [
+   "commits before he has counted",
+   "too loud for most customers",
+   "cannot walk away from an auction"
+  ],
+  "habits": [
+   "declares a deal done before the other side has agreed to it",
+   "straightens every bent nail he finds in the yard between two hoop-irons and drops it in his apron pocket to sell",
+   "pats his belly twice when the price is good"
+  ],
+  "humor": "loud teasing and bad puns on barrels",
+  "temperament": "impulsive, loud and quick, straight in his weights and reckless with his word",
+  "social": "liked by the smiths, tolerated by the joiners, loved by the warren young ones, avoided by the quay clerks",
+  "authority": "grins and talks too much",
+  "strangers": "tries to sell them something within the first breath",
+  "kin": "the warren is his family; he shares his pot-money and his noise with all of them",
+  "threatened": "shouts back, then thinks",
+  "embarrassed": "laughs louder and changes the subject to iron prices",
+  "fortune": "would bid it at the next auction",
+  "public_face": "The loud goblin in the tarry apron who buys your broken barrels and tells you the deal is done before you have said yes.",
+  "private_self": "A man who knows he has bid the Barrelhoop pot on a shed of rusty hoops and lies awake doing the sums he never does before a bid.",
+  "contradiction": "He would not give a smith a short hundredweight for any money, and he gambled the Barrelhoop pot on a shed he had not even looked inside.",
+  "engine": {
+   "values": [
+    "profit",
+    "freedom",
+    "loyalty"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "declares a deal done before it is"
+  },
+  "temperament_tags": [
+   "impulsive",
+   "brash"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "loud, restless and cheerful, with a knot of worry underneath"
+   },
+   "ambition": {
+    "tag": "status",
+    "text": "his own name written on the Wrayhaven reeve's licence roll, the first goblin name it has ever held"
+   },
+   "immediate_concern": "he needs a second citizen to stand surety for him before the licensing day at the Reaping Fair",
+   "long_term_concern": "that the daytime market will never let a goblin in whatever the rules say",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "talks over customers and closes deals they have not agreed to"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "bids money he does not have on lots he has not seen, including the Barrelhoop pot"
+   },
+   "fear_tags": [
+    "poverty",
+    "being_ordinary",
+    "failure"
+   ],
+   "value_tags": [
+    "independence",
+    "honesty",
+    "community"
+   ],
+   "possession": "a cooper's hoop-driver with a cracked handle he rebound in copper wire, which Master Callander threw out ten years ago",
+   "food": {
+    "favourite": "the burnt sugar the quay toffee-boiler scrapes from the bottom of her pan at closing, a copper a lump, cracked between his back teeth",
+    "disliked": "cooperage small beer, because he knows what the barrels have held before"
+   },
+   "hobby": "bowling old barrel hoops down Staveyard Lane with a stick against the warren young ones, and losing on purpose less often than he should",
+   "opinion": "The daytime market says goblins steal; the daytime market buys stolen iron from humans every Market day.",
+   "triggers": [
+    {
+     "tag": "accused_of_theft",
+     "text": "being asked where he got iron he bought fairly"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "being told to wait his turn when he has been waiting all day"
+    }
+   ],
+   "boundaries": "will not buy iron he knows is stolen; will not sell to the watch's informers; will not short the warren pot",
+   "life_outside": "hoop races on Staveyard Lane, the warren young ones, burnt sugar from the toffee-boiler's pan, sitting on the cooperage roof watching the river barges"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "grading scrap iron and barrel oak by eye, by weight and by the break",
+   "haggling in Common and boatmen's slang",
+   "stripping and bundling hoops and staves fast",
+   "running a handcart through crowded lanes"
+  ],
+  "limits": [
+   "reads figures and a few words",
+   "no licence and no standing in the daytime market",
+   "small: a full hundredweight needs the handcart"
+  ]
+ },
+ "history": {
+  "biography": "Tozik was born in the Barrelhoop warren under Master Callander's cooperage in Wrayhaven, where the warren lives in the old stave-cellars and earns its keep sweeping shavings. At twelve he started buying the cooperage's broken hoops for a copper a bundle and selling them on to the smiths of Staveyard Lane, and in eighteen years he has become the yard's whole scrap trade: hoops and nails to the smiths, sound oak to the joiners, the rest for kindling. He is loud, quick and straight in his weights, and he wants a stall in the port's daytime scrap market by the quay, which has never licensed a goblin. Seaby, the market reeve, says the rules ask only for two citizens to stand surety. Master Callander has said he will stand one. This summer Tozik also bid seven silver of the warren pot, with Zogga's leave, against the human dealer Mintram for the contents of a drowned cooper's shed, and won a shed full of rusted hoop-iron that he has not yet sold.",
+  "facts": [
+   {
+    "text": "Has bought the Callander cooperage's broken hoops, nails and staves and sold them on for eighteen years, since he was twelve.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Seaby, the market reeve of Wrayhaven, has said the daytime scrap market will license any trader who brings two citizens to stand surety on licensing day at the Reaping Fair; Master Callander will stand one for Tozik, and he has no second.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The daytime scrap market by the Wrayhaven quay has never licensed a goblin.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Bid seven silver of the Barrelhoop warren pot, with the boss Zogga's leave, against the dealer Mintram for a drowned cooper's shed of rusted hoop-iron, and has promised to pay it back to the pot by the Midwinter Feast.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "loud, honest weights, closes deals you have not agreed to",
+  "resources": "a handcart, a lean-to in the cooperage yard, a shed of rusted hoop-iron, a few coppers",
+  "problems": [
+   "the second surety",
+   "the seven silver owed to the warren pot"
+  ]
+ },
+ "speech": {
+  "formality": "informal with everyone",
+  "vocabulary": "scrap and cooper's words, prices and weights, boatmen's slang",
+  "sentence_len": "medium",
+  "tempo": "fast and loud",
+  "directness": "very direct",
+  "politeness": "cheerfully rude",
+  "humor": "barrel puns and teasing",
+  "accent": "goblin cant with the quay's drawl on top",
+  "gestures": [
+   "claps his hands once to close a deal",
+   "jerks his chin at the handcart to mean the goods are there"
+  ],
+  "jargon": [
+   "a hundredweight",
+   "sound oak",
+   "hoop-iron",
+   "a sprung stave"
+  ],
+  "angry": "loud and fast and then, suddenly, silent",
+  "frightened": "talks even faster",
+  "excited": "claps, pats his belly and offers the other side a better price than he meant to",
+  "shifts": {
+   "authority": "too familiar",
+   "friends": "loud and teasing",
+   "family": "boisterous",
+   "strangers": "a sales patter"
+  },
+  "samples": [
+   "Six bundles of hoop, sound, rust on the outside only, two silver and four copper, done. Done! You nodded. I saw a nod.",
+   "You want oak for a coffin lid, master joiner, you want this stave. Heft it. Feel that. That is a stave that will outlast whoever is inside.",
+   "Two citizens. Two. I have Callander, and Callander is worth three, but the reeve counts heads, not worth."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Goblins mark no kin but the warren; Tozik was raised in common by the Barrelhoop warren under the Callander cooperage and counts it his family. He is single and has never had a partner.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Master Callander",
+    "relation": "cooper whose yard the warren lives under",
+    "note": "sells him the scrap and will stand surety for him"
+   },
+   {
+    "id": null,
+    "name": "Zogga",
+    "relation": "boss of the Barrelhoop warren",
+    "note": "let him bid the pot money"
+   },
+   {
+    "id": null,
+    "name": "Seaby",
+    "relation": "market reeve of Wrayhaven",
+    "note": "holds the licensing day"
+   },
+   {
+    "id": null,
+    "name": "Mintram",
+    "relation": "human scrap dealer",
+    "note": "lost the drowned shed to him and would like the stall rule kept as it is"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "slow and oddly quiet for him: long walks along the quay, sitting on the cooperage roof, little gifts of useful scrap",
+   "when_attracted": "goes quiet, which is so unlike him that the whole warren notices before the other person does",
+   "expectations": "someone who laughs at him and with him, and will share a warren pot",
+   "openness": "gradual",
+   "boundaries": "not with customers, and never with anyone who calls the warren vermin",
+   "jealousy": "moderate",
+   "marriage_interest": "open_to_it",
+   "rejection": "loud and cheerful about it in public, quiet on the roof for a week"
+  }
+ },
+ "schedule": {
+  "work": "sorting scrap in the cooperage yard from dawn; the smithies and joiners in the afternoon with the handcart",
+  "leisure": "hoop races on Staveyard Lane at dusk; the toffee-boiler's stall on the quay at closing; the cooperage roof on warm nights",
+  "rest": "a niche in the old stave-cellar of the Barrelhoop warren"
+ },
+ "hooks": [
+  "Wrayhaven's dealers' licence has never been granted to a goblin; Seaby, the reeve, will grant it to anyone who brings two citizens to swear surety at the Reaping Fair, and Tozik has Master Callander and no second.",
+  "Tozik bid seven silver of the Barrelhoop pot on a drowned cooper's shed of rusted hoop-iron and has promised to pay it back by the Midwinter Feast; he has not yet sold a hoop of it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin tradesman in a working apron; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-tozik-of-barrelhoop.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "the back of a cooperage yard in a river port: stacks of barrels, heaps of rusted hoops and broken staves under a lean-to, a red-painted gate, masts beyond the wall",
+    "pose": "standing on a heap of hoops with one hand on his hip and a wire-bound hoop-driver held up like a pointer",
+    "expression": "wide grin, mid-sentence",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright morning sun",
+    "constraints": [
+     "shaved head, long pointed ears",
+     "hooked pale scar on the right cheek",
+     "pale green night-eyes",
+     "rust-stained forearms"
+    ],
+    "negative": [
+     "gold teeth",
+     "jewellery",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "a smithy on Staveyard Lane, a human smith in a leather apron at the anvil, a handcart of hoop-iron at the door",
+    "pose": "holding up a bundle of hoop-iron for the smith to heft, hand already out to shake",
+    "expression": "eager, talking fast",
+    "framing": "waist up, the smith partly in frame",
+    "lighting": "forge glow and doorway daylight",
+    "constraints": [
+     "smith ordinary and unnamed",
+     "rusted hoop-iron bundles"
+    ],
+    "negative": [
+     "fighting",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Selling hoop-iron to the smiths of Staveyard Lane (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "the stone quay of Wrayhaven at closing time, a toffee-boiler's stall with a big copper pan, barges and gulls",
+    "pose": "walking along the quay cracking a dark lump of burnt sugar between his back teeth, talking with his mouth full to a passing boatman",
+    "expression": "cheerful and sticky-fingered",
+    "framing": "full figure",
+    "lighting": "low evening light off the water",
+    "constraints": [
+     "boatman and toffee-boiler ordinary and unnamed"
+    ],
+    "negative": [
+     "ships of war"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His favourite burnt sugar from the toffee-boiler at closing and his walk along the quay (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "the cobbled slope of Staveyard Lane at dusk, three goblin young ones running alongside barrel hoops they are bowling with sticks",
+    "pose": "running downhill bowling a big barrel hoop with a stick, a step ahead of the young ones",
+    "expression": "shouting with laughter",
+    "framing": "full figure, running",
+    "lighting": "orange dusk",
+    "constraints": [
+     "young ones small, clearly children, ordinary clothes"
+    ],
+    "negative": [
+     "carts",
+     "falls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of racing hoops down Staveyard Lane with the warren young ones (living.hobby)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "a dim boathouse by the river, a heap of rusted hoop-iron filling it to the roof, water stains on the walls",
+    "pose": "standing alone in the doorway looking up at the rusted heap, hands hanging at his sides",
+    "expression": "sudden worry, the grin gone",
+    "framing": "full figure in the doorway",
+    "lighting": "grey river light behind him",
+    "constraints": [
+     "rust heavy on the iron"
+    ],
+    "negative": [
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The drowned cooper's shed he bought with the warren pot's money (history.facts local)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "the stave-cellar of the Barrelhoop warren at the evening pot, goblins sitting round a big pot on barrel-ends",
+    "pose": "perched on a barrel-end with a bowl, telling a story with both hands while goblins around him laugh",
+    "expression": "loud and delighted",
+    "framing": "full figure, goblins partly in frame",
+    "lighting": "warm firelight",
+    "constraints": [
+     "goblins ordinary and unnamed"
+    ],
+    "negative": [
+     "drunkenness",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His place at the warren pot (personality.kin, schedule.rest)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A green wool waistcoat with odd brass buttons over a washed linen shirt, his canvas trousers, a pair of borrowed boots too big for him, the hoop-driver left behind.",
+    "environment": "the reeve's table under an awning at the edge of the daytime scrap market, human dealers with stalls behind, a clerk with a ledger",
+    "pose": "standing very straight before the table, boots too big, holding his hat in both hands",
+    "expression": "trying to look respectable and grinning anyway",
+    "framing": "full figure",
+    "lighting": "bright daylight under the awning",
+    "constraints": [
+     "clerk and dealers unnamed",
+     "same face and scar"
+    ],
+    "negative": [
+     "guards seizing him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his waistcoat and borrowed boots for anything that needs a signature (wardrobe.formal).",
+    "life_basis": "The licensing day at the Reaping Fair he is preparing for (goals.short, history.facts local)."
+   },
+   {
+    "id": "npc-tozik-of-barrelhoop.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A cooper's leather apron, scarred and black with tar, over a red wool shirt with the sleeves cut off at the elbow and baggy canvas trousers tied at the shin, a hoop-driver and a small iron mallet hanging from the apron straps, and bare feet.",
+    "environment": "a river auction on a muddy bank, a drowned shed dragged half out of the water, a crowd of human dealers, a tall man in a grey coat glaring",
+    "pose": "with his hand shot up high above the crowd, bouncing on his toes to be seen, mouth open shouting a bid",
+    "expression": "wild-eyed, reckless joy",
+    "framing": "full figure among the crowd",
+    "lighting": "flat grey morning light",
+    "constraints": [
+     "crowd ordinary and unnamed",
+     "the tall man ordinary, unarmed"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Outbidding Mintram for the drowned cooper's shed with the warren pot's seven silver (history.facts local), an established event."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00608"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-cowslip-of-the-bloom-court",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:47:48+00:00",
+ "content_hash": "b66ae453e88bda0609b4a4429a4125dc86c535c770acebeeb449c7d6d32a3443",
+ "contracts": {
+  "s46-dream-interpreter": "8c2f6c3249706abb706551b5c945cfa34777009e2202884d27f18b110135c275"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 dawn river-mark check beside the booth, barefoot, shawl at the hip, cowslips in loose hair; old shawl-over-head/coat reason removed; grounded in the Drusilla fact."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-dream-interpreter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dream-reader at a curtained booth by the Candle Street bridge in Isenbury for twenty-six years (facts[0]); the licensing bylaw and the flood dream (facts[1], facts[2]).",
+   "source_standard_evidence": "Fae woman 140, apparent 35; use-name only, no true name written; skeptical interpreter motif: says plainly she has no power to see into dreams.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

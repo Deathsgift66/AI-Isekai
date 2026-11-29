@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-brakka-ledbetter",
+ "status": "complete",
+ "identity": {
+  "full_name": "Brakka Ledbetter",
+  "preferred_name": "Brakka",
+  "titles": [],
+  "pronunciation": "BRAK-ka LED-bet-ter",
+  "aliases": [
+   "Hook (her old crew)",
+   "Guard Ledbetter"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 35,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc father, raised on harbour boats, now a harbour guard",
+  "origin": "born and raised on the lighters of Oxenhythe harbour, a walled sea port at a river mouth; her father an orc lighterman, her mother a human net-mender",
+  "social_class": "working; a sworn harbour guard on a guard's wage, under a good-behaviour bond",
+  "class_band": "working",
+  "occupation": "harbour guard at Oxenhythe: walks the quays, wharves and bonded sheds at night, checks cargo against tallies and watches for goods run past the customs",
+  "roles": [
+   "s13-former-criminal-turned-guard"
+  ],
+  "engine_role": "night watchman",
+  "faction": "the Oxenhythe harbour guard under Captain Leckie",
+  "languages": [
+   "Common",
+   "Orcish (her father's, spoken badly)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "port"
+   ],
+   "site": "the quays, bonded sheds and Salt Steps of Oxenhythe harbour, the guard house by the chain tower, and her parents' lighter at the inner basin",
+   "availability": "on the night watch from dusk to the morning bell; asleep at her lodging until midday; on the water with the guard's gig on Restday afternoons",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 35,
+  "height_cm": 186,
+  "build": "tall, broad-shouldered and heavy-armed, thick through the waist, with a lighterman's back",
+  "body_build": "muscular",
+  "proportions": "long arms, big square hands, a short neck and wide stance",
+  "skin": "grey-olive skin weathered rough on the hands, cheeks and forearms",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short at the sides, longer on top",
+   "texture": "thick and coarse",
+   "style": "the sides cropped close, the top pulled back into one short thick braid"
+  },
+  "eyes": {
+   "color": "dark brown",
+   "shape": "small and deep-set under a heavy brow ridge"
+  },
+  "face": {
+   "structure": "broad and square, with a heavy jaw and flat cheekbones",
+   "brows": "thick and black, almost meeting",
+   "nose": "broad and flat, broken once and healed wide",
+   "lips": "wide and thin, drawn back over two small lower tusks",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "none",
+  "species_features": "half-orc: grey-olive skin, a heavy jaw and brow ridge, two small lower tusks, the left one chipped off square",
+  "marks": [
+   "the left lower tusk chipped off square, from a cargo block that swung loose when she was nineteen",
+   "rope-burn scars across both palms"
+  ],
+  "posture": "stands square with her feet wide and her thumbs in her sash, leaning a little forward as if about to step onto a boat",
+  "grooming": "clean enough; braid retied every evening; nails short and black at the edges with tar",
+  "accessories": [
+   "a painted tin anchor badge on the guard's sash",
+   "an iron hand-hook on her belt",
+   "a horn lantern"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A tall, broad half-orc woman of thirty-five, 186 cm, heavy-armed and thick through the waist, standing square with her thumbs in a faded blue sash. Thick coarse black hair cropped close at the sides and pulled into one short braid on top. A broad square face with a heavy brow ridge, thick black brows that almost meet, a flat nose broken once and healed wide, and small deep-set dark brown eyes. Rough grey-olive skin; a wide thin mouth drawn back over two small lower tusks, the left one chipped off square. Rope-burn scars on both palms. She wears a sleeveless studded leather jerkin over a blue wool shirt, tarred canvas breeches, sea boots and an iron hand-hook at her belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+  "work": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+  "travel": "she does not travel; on the water she wears the guard clothes with an oilskin cape and leaves the boots in the gig",
+  "formal": "a clean blue wool shirt, a brushed jerkin, the sash pressed and the badge polished, for the harbour court and the guard's yearly muster",
+  "combat": "the studded jerkin, the ash cudgel and the hand-hook; no blade, which the bond forbids her to carry",
+  "seasonal": "in winter a thick oiled-wool watch coat over the jerkin and a knitted cap pulled down to the brows",
+  "palette": "faded blue, brown leather, tar black, oatmeal",
+  "materials": "leather, wool, tarred canvas, horn, iron",
+  "quality": "guard issue, worn hard and patched by her mother",
+  "customs": "the lighter families of Oxenhythe wear a red kerchief on the boats for luck; she wears it at home and never on duty",
+  "upkeep": "greases her boots before every watch; her mother patches the jerkin"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": -1,
+   "temper": 2,
+   "pride": -1,
+   "sociability": 0
+  },
+  "values": [
+   "loyalty to the people who stood by her: her mother, her captain, and once her crew",
+   "her family on the lighter",
+   "order on the quays, now that she has sworn to it"
+  ],
+  "fears": [
+   "going back inside",
+   "her mother losing the five gold she put up for her"
+  ],
+  "goals": {
+   "short": [
+    "get through the harbour court hearing in ten days without being convicted of assault",
+    "decide what to do about Davit Larrabee's lighter at the Salt Steps on her watch"
+   ],
+   "long": [
+    "keep the guard post until the bond ends next spring and be a guard with no bond at all",
+    "be made a corporal of the harbour guard one day"
+   ]
+  },
+  "motivation": "She wants to prove to her mother, Captain Leckie and herself that she can be on the right side of the harbour without stopping being who she is.",
+  "principles": [
+   "never grass on the people who taught you",
+   "never let a cargo hide where she would have hidden it",
+   "never hit first, which she breaks regularly"
+  ],
+  "strengths": [
+   "knows every hiding place, false bottom and tide trick on the Oxenhythe quays",
+   "strong enough to haul a man out of the harbour one-handed",
+   "the dockers and lightermen talk to her because she was one of them"
+  ],
+  "weaknesses": [
+   "hits first and thinks after",
+   "cannot tell when she is being used by people she likes",
+   "says the first thing that comes into her head"
+  ],
+  "habits": [
+   "walks the very lip of the quay stones on her rounds",
+   "spits on her palm before any heavy lift",
+   "sings lighter shanties under her breath on the long watches"
+  ],
+  "humor": "loud and earthy; laughs at herself before anyone else can",
+  "temperament": "impulsive, open and quick-tempered; cheerful when nothing is going wrong, which is not often",
+  "social": "friendly with the dockers and lighter families, wary of the other guards, close to her mother and her captain",
+  "authority": "salutes Captain Leckie and argues with everyone else in a blue sash",
+  "strangers": "looks them up and down and then at whatever they are carrying",
+  "kin": "eats with her parents on their lighter every Restday and lets her father tell her she has gone soft",
+  "threatened": "steps in close and lets the tusks show",
+  "embarrassed": "goes red-grey across the cheeks and laughs too loud",
+  "fortune": "pays her mother back toward the bond every month and has nothing left to spend",
+  "public_face": "The big half-orc in the guard's sash who used to run spirits past the customs and now walks the Salt Steps at night with a cudgel.",
+  "private_self": "A lighterman's daughter who loved her old crew, served three years for them without giving a name, and still does not know whether the guard is where she belongs.",
+  "contradiction": "She tells the guard house she owes her old crew nothing now, and she has watched their lighter load at the Salt Steps on her watch three times this month without raising her lantern.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "family",
+    "order"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "checks the bottom of every crate she passes"
+  },
+  "temperament_tags": [
+   "impulsive",
+   "warm"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "cheerful and twitchy, never quite settled on the right side of the quay"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "to wear the guard's sash without a bond, and one day a corporal's knot on it"
+   },
+   "immediate_concern": "the assault complaint at the harbour court in ten days, which could cost her mother the five gold bond",
+   "long_term_concern": "that Davit Larrabee's crew will keep using her watches until someone else sees them first",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "hits or shoves before she has finished deciding to"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "acts on loyalty or anger without thinking where it leaves her, or her mother's money"
+   },
+   "fear_tags": [
+    "imprisonment",
+    "betrayal"
+   ],
+   "value_tags": [
+    "loyalty",
+    "family",
+    "courage"
+   ],
+   "possession": "the iron hand-hook her father forged for her first season on the lighters, which she now carries on her guard belt",
+   "food": {
+    "favourite": "a whole crab boiled in sea water and cracked open on the quay steps with the back of the hand-hook",
+    "disliked": "barley gruel, which she ate twice a day for three years in the Oxenhythe bridewell"
+   },
+   "hobby": "pulling stroke oar in the harbour guard's six-oared gig against the pilots' crew on Restday afternoons",
+   "opinion": "The customs men take more off honest lightermen in a year than her old crew ever ran past them.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "anyone kicking a dog on the quays"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "a guard calling her 'the smuggler' in front of dockers"
+    }
+   ],
+   "boundaries": "will not name anyone from her old life to the court; will not carry a blade; will not set foot in the Lantern and Oar, her old crew's tavern",
+   "life_outside": "the guard's gig, Restday on her parents' lighter, crab on the quay steps, and a rented room above a sailmaker's loft"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "handling lighters, skiffs and a six-oared gig",
+   "knowing every hiding place, false floor and tide trick on the Oxenhythe quays",
+   "checking cargo against tallies",
+   "lifting and hauling",
+   "brawling with a cudgel"
+  ],
+  "limits": [
+   "a harbour guard may stop, search and detain on the quays, not arrest beyond the harbour wall",
+   "under a good-behaviour bond that forfeits on any conviction before next spring",
+   "reads slowly and writes only her name and numbers",
+   "no say in the guard's orders; she is the newest in the guard house"
+  ]
+ },
+ "history": {
+  "biography": "Brakka was born on a lighter in the inner basin of Oxenhythe to Gharzun, an orc lighterman who came down the river on a timber raft and stayed, and Wynflead Ledbetter, a net-mender; she took her mother's family name as the port expects. She grew up hauling cargo between ships and quays and could row before she could read. At eighteen she joined Davit Larrabee's crew, who ran salt and spirits past the harbour customs in false-floored lighters, and for ten years she was the best hand they had. At twenty-eight the customs caught her alone on a loaded lighter at the Salt Steps; she gave no names and served three years in the Oxenhythe bridewell. When she came out at thirty-one, Captain Leckie of the harbour guard, who had arrested her, offered her a place because no one knew the quays better. She was sworn in at thirty-two under a good-behaviour bond of five gold, posted by her mother, which forfeits if she is convicted of any offence before it ends next spring. She has walked the night watch for three years. This month Davit's crew has started loading at the Salt Steps on her watches, and last week she knocked a mate off a southern grain ship into the harbour for kicking a dog. She has never married.",
+  "facts": [
+   {
+    "text": "Ran salt and spirits past the Oxenhythe customs with Davit Larrabee's crew for ten years, was caught alone at the Salt Steps at twenty-eight, gave no names and served three years in the Oxenhythe bridewell.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Sworn into the harbour guard by Captain Leckie three years ago under a good-behaviour bond of five gold, posted by her mother, which forfeits if she is convicted of any offence before it ends next spring.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "A mate off a southern grain ship has sworn a complaint of assault against her at the harbour court, to be heard in ten days, after she knocked him into the harbour last week for kicking a dog.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Captain Leckie has promised a corporal's place to the guard who stops the night spirits running at the Salt Steps.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Davit Larrabee's crew has loaded a false-floored lighter at the Salt Steps on her watch three times this month, betting she will not turn them in; she has not reported it to anyone.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the former smuggler in the harbour guard, honest now as far as anyone can tell, and quick with her fists",
+  "resources": "a guard's wage, most of which goes to her mother toward the bond; a rented room over a sailmaker's loft; her hand-hook and cudgel",
+  "problems": [
+   "an assault complaint that could forfeit her mother's five gold",
+   "her old crew loading on her watch",
+   "a promotion that depends on catching them"
+  ]
+ },
+ "speech": {
+  "formality": "plain and rough; dock talk",
+  "vocabulary": "boat, cargo and tide words, lighter shanties, a few orc oaths from her father",
+  "sentence_len": "short",
+  "tempo": "fast and loud",
+  "directness": "blunt",
+  "politeness": "rough but not unkind",
+  "humor": "earthy",
+  "accent": "broad Oxenhythe dock speech",
+  "gestures": [
+   "kicks or taps the bottom of a crate as she passes it",
+   "jerks her chin at whatever she means instead of pointing"
+  ],
+  "jargon": [
+   "a false floor",
+   "the Steps",
+   "the bond",
+   "running it",
+   "a dry cargo"
+  ],
+  "angry": "goes loud and steps in close",
+  "frightened": "goes very quiet and very still, which no one who knows her has seen often",
+  "excited": "laughs, slaps the nearest shoulder and starts toward the trouble",
+  "shifts": {
+   "authority": "short and straight-backed with the captain, sulky with sergeants",
+   "friends": "loud and joking",
+   "family": "rough and fond, teasing her father in his own tongue",
+   "strangers": "brusque, eyes on their cargo"
+  },
+  "samples": [
+   "That crate's light at the bottom. Open it, or I will, and I'm worse with a lid than you are.",
+   "Ten days. Ten days and a judge who's never seen a man kick a dog. My mother's five gold, Captain, and all I did was give him a swim.",
+   "Da, I'm not soft. I'm in a sash. It's different."
+  ],
+  "style": "blunt"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her father Gharzun, an orc lighterman, and her mother Wynflead Ledbetter, a human net-mender, are married and live on their lighter in the inner basin of Oxenhythe; her mother posted her five-gold bond. She has two younger brothers who work the lighter with their father. Brakka has never married, has no children, and rents a room above a sailmaker's loft.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Wynflead Ledbetter",
+    "relation": "mother",
+    "note": "a net-mender; posted the five-gold good-behaviour bond"
+   },
+   {
+    "id": null,
+    "name": "Gharzun",
+    "relation": "father",
+    "note": "an orc lighterman; teases her about going soft"
+   },
+   {
+    "id": null,
+    "name": "Captain Leckie",
+    "relation": "captain of the harbour guard",
+    "note": "arrested her at twenty-eight and took her on at thirty-two"
+   },
+   {
+    "id": null,
+    "name": "Davit Larrabee",
+    "relation": "former crew boss",
+    "note": "runs salt and spirits past the customs; his crew is loading on her watch"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not notice she was being courted until someone told her twice; she is not looking",
+   "when_attracted": "offers to carry things and challenges the person to a race in the gig without knowing why",
+   "expectations": "someone who would not ask what she did before the sash and would come out on the water",
+   "openness": "open",
+   "boundaries": "nobody from her old crew; nobody in the guard house",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "shrugs, says 'fair enough', and is hurt for a week without saying so"
+  }
+ },
+ "schedule": {
+  "work": "the night watch from dusk to the morning bell: the quays, the bonded sheds and the Salt Steps; report at the guard house at the morning bell",
+  "leisure": "the guard's gig on Restday afternoons; Restday supper on her parents' lighter; crab on the quay steps",
+  "rest": "sleeps from the morning bell to midday in her room over the sailmaker's loft"
+ },
+ "hooks": [
+  "Davit Larrabee's crew has loaded a false-floored lighter at the Salt Steps on Brakka's watch three times this month, betting she will not turn them in, and she has not reported it to anyone.",
+  "A mate off a southern grain ship has sworn a complaint of assault against Brakka at the harbour court, to be heard in ten days; a conviction would forfeit the five-gold bond her mother posted.",
+  "Captain Leckie has promised a corporal's place to the guard who stops the night spirits running at the Salt Steps."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a harbour guard on watch; nothing beyond rough work and a cudgel at her belt.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-brakka-ledbetter.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the stone quay of Oxenhythe harbour at dusk, moored lighters and a chain tower behind her",
+    "pose": "standing square with her feet wide and her thumbs in her sash, facing the viewer",
+    "expression": "blunt and watchful, mouth drawn back over the tusks in a half grin",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "orange dusk light off the water",
+    "constraints": [
+     "short black braid on top, sides cropped",
+     "chipped left tusk",
+     "tin anchor badge on the sash"
+    ],
+    "negative": [
+     "swords",
+     "plate armour",
+     "long loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-brakka-ledbetter.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "a bonded shed on the Oxenhythe quay at night, crates and barrels stacked to the rafters",
+    "pose": "crouched by a crate tapping its bottom boards with the hand-hook, the lantern set on the floor",
+    "expression": "intent, listening to the sound of the wood",
+    "framing": "full figure crouched",
+    "lighting": "a single horn lantern on the floor",
+    "constraints": [
+     "horn lantern",
+     "iron hand-hook",
+     "crates with chalked tallies"
+    ],
+    "negative": [
+     "daylight",
+     "other guards"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She checks cargo on the night watch and taps the bottom of every crate (identity.occupation, personality.engine.tic)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the worn stone steps of the quay at morning, gulls on the bollards, the harbour flat and grey",
+    "pose": "sitting on the steps cracking a boiled crab open with the back of her hand-hook",
+    "expression": "content and hungry, end of a long night",
+    "framing": "full figure on the steps",
+    "lighting": "pale early morning light",
+    "constraints": [
+     "boiled red crab",
+     "hand-hook used as a tool"
+    ],
+    "negative": [
+     "tavern",
+     "ale"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her favourite food after the night watch (living.food, schedule.rest)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the open harbour on a Restday afternoon, the guard's six-oared gig racing the pilots' boat, spray coming over the bow",
+    "pose": "pulling the stroke oar, braced and leaning back, mouth open in a shout",
+    "expression": "fierce and delighted",
+    "framing": "waist up in the gig",
+    "lighting": "bright afternoon sun and spray",
+    "constraints": [
+     "other rowers in blue sashes",
+     "the pilots' boat close alongside"
+    ],
+    "negative": [
+     "sails",
+     "sea monsters"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Pulling stroke in the guard's gig against the pilots on Restday afternoons (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the Salt Steps at night, the dark water below, a lighter's lantern far off at the foot of the steps",
+    "pose": "standing at the top of the steps with her own lantern lowered, not moving",
+    "expression": "torn and uneasy, jaw tight, eyes on the distant lantern",
+    "framing": "full figure at the top of the steps",
+    "lighting": "her lowered horn lantern and a far small light on the water",
+    "constraints": [
+     "the lantern held low and shuttered",
+     "chipped tusk"
+    ],
+    "negative": [
+     "fighting",
+     "boats close up"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her old crew loading at the Salt Steps on her watch, which she has not reported (history.facts private, personality.contradiction)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the Oxenhythe guard house at the morning bell, guards in blue sashes signing off, a captain at a table with a tally book",
+    "pose": "standing in the line of guards with her hands behind her back as Captain Leckie looks up at her",
+    "expression": "straight-faced and slightly defiant",
+    "framing": "waist up in the line",
+    "lighting": "grey morning light through an open door",
+    "constraints": [
+     "other guards in blue sashes",
+     "tally book on the table"
+    ],
+    "negative": [
+     "chains",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Reporting at the guard house under Captain Leckie and the promised corporal's place (schedule.work, history.facts local)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A patched oatmeal wool smock over a striped canvas shirt, rolled canvas trousers, bare feet in clogs, and a red kerchief knotted round her neck, as the lighter families of Oxenhythe dress on their boats.",
+    "environment": "the deck of her parents' lighter in the inner basin on Restday evening, a cook-pot on a brazier, nets hung to dry, an orc lighterman laughing beside her",
+    "pose": "sitting cross-legged on the deck with a bowl, arguing with her father in his own tongue",
+    "expression": "relaxed and teasing, laughing",
+    "framing": "full figure on the deck",
+    "lighting": "warm brazier light and sunset over the basin",
+    "constraints": [
+     "red kerchief knotted at her neck",
+     "short black braid"
+    ],
+    "negative": [
+     "guard sash",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On Restday she eats on her parents' lighter in the lighter families' clothes and red kerchief, never the guard's sash (wardrobe.customs, personality.kin)."
+   },
+   {
+    "id": "npc-brakka-ledbetter.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A sleeveless studded leather jerkin over a blue wool shirt with the sleeves rolled to the elbow, the harbour guard's faded blue sash across her chest with a painted tin anchor badge, tarred canvas breeches, high greased sea boots, a short ash cudgel and an iron hand-hook on her belt, and a horn lantern on a strap.",
+    "environment": "the guard house of Oxenhythe three years ago, a plain room with a table, a bond paper with a seal and a human net-mender in a shawl beside her",
+    "pose": "standing straight as Captain Leckie fastens the blue sash across her chest, her mother watching",
+    "expression": "proud and uncertain at once, trying not to grin",
+    "framing": "waist up, the captain and her mother at the edges of the frame",
+    "lighting": "clear morning light from a window",
+    "constraints": [
+     "new unfaded blue sash",
+     "bond paper with a wax seal on the table"
+    ],
+    "negative": [
+     "crowds",
+     "ceremony with banners"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The day she was sworn into the harbour guard under a five-gold bond posted by her mother (history.facts local, history.biography)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

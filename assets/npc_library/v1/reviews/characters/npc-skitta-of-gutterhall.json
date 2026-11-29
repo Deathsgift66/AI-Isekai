@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-skitta-of-gutterhall",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:32:46+00:00",
+ "content_hash": "a5e2a77f381f1cbcd1d8538ceb83b212f324929c1b7ff3ff3d07ad633de4d08f",
+ "contracts": {
+  "s31-pickpocket": "6bd057ca2a3738a49b53f1a9dfb99c9cee8ab942db6fda6e41f6eedff5da2836"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite juggling -> paper likenesses carried through every field, slot and sample; device unique in the library. Side names Euston and Krotch still cost a naming point as in the prior review."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-pickpocket": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Pickpocket in the Cauldwick market crowds for five years, former market juggler (facts[0-1]).",
+   "source_standard_evidence": "Clearly adult goblin; distinct history and consequences (branding, warren); no instructional technique; former street entertainer motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 8,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

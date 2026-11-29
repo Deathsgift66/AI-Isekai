@@ -1,0 +1,552 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-grusha-wellock",
+ "status": "complete",
+ "identity": {
+  "full_name": "Grusha Wellock",
+  "preferred_name": "Grusha",
+  "titles": [],
+  "pronunciation": "GROO-sha WELL-ock",
+  "aliases": [
+   "Mule-Doctor Grusha"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 32,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc mother, raised in a human coaching town",
+  "origin": "Draycote, a coaching town at the foot of a steep hill stage on the post road, where her parents hire out a string of mules to haul coaches up the hill",
+  "social_class": "working; a combat healer of the Tillowford guild",
+  "class_band": "working",
+  "occupation": "combat healer, iron rank",
+  "roles": [
+   "s04-combat-healer"
+  ],
+  "engine_role": null,
+  "faction": "Adventurers' Guild of Tillowford, iron rank",
+  "languages": [
+   "Common",
+   "a few words of orcish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "road",
+    "wilderness"
+   ],
+   "site": "the Tillowford guild hall, a rented room over a saddler's on Malt Street, and the field with her party",
+   "availability": "on contract with Halden Brisk's party most weeks; Malt Street and the alehouse on its corner between jobs",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 32,
+  "height_cm": 182,
+  "build": "broad-shouldered and sturdy, strong in the forearms and back from lifting patients and mules",
+  "body_build": "sturdy",
+  "proportions": "broad shoulders, strong thick forearms, steady square hands",
+  "skin": "olive-grey, freckled darker across the forearms",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "past the shoulders",
+   "texture": "thick and heavy",
+   "style": "two tight braids pinned up across the back of her head"
+  },
+  "eyes": {
+   "color": "hazel-green",
+   "shape": "deep-set and steady"
+  },
+  "face": {
+   "structure": "broad with a heavy jaw and wide cheekbones",
+   "brows": "thick and black",
+   "nose": "broad and slightly hooked",
+   "lips": "wide, framing two small lower tusks",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "none",
+  "species_features": "half-orc: olive-grey skin, a heavy jaw and two small lower tusks",
+  "marks": [
+   "a curved mule-bite scar on the left forearm",
+   "darker freckles across both forearms"
+  ],
+  "posture": "squared and grounded, sleeves always pushed up, ready to kneel",
+  "grooming": "scrubbed hands and short nails; braids pinned out of the way",
+  "accessories": [
+   "leather healer's bag on a strap",
+   "short hooked mule-doctor's knife",
+   "a cord of small knots in her apron pocket"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "Half-orc healer, a woman of thirty-two standing 182 cm: sturdy, square-handed, with forearms thickened by lifting patients and mules. Her black hair is plaited in two tight braids pinned up across the back of her head. Hazel-green eyes sit deep and steady under thick black brows; the cheekbones are wide, the nose broad with a slight hook, the mouth wide over two small lower tusks, the jaw heavy and square. Olive-grey skin, freckled darker on both forearms, with a curved mule-bite scar on the left. She wears a padded leather jack over a grey linen shirt with sleeves tied up, a mud-brown canvas apron with deep pockets, a steel cap and a healer's bag across her body.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A russet wool kirtle, a man's sheepskin coat with the sleeves turned back, a linen headscarf over her plaits, sturdy boots, a short hooked mule-doctor's knife in a sheath at her belt.",
+  "work": "A padded leather jack over a grey linen shirt with the sleeves tied up past the elbow, a mud-brown canvas apron with deep pockets, a steel cap, a leather bag of splints, thread and bandages on a strap across her body, wool breeches and greased boots.",
+  "travel": "the work kit under an oiled cape, a folded stretcher strapped to her pack",
+  "formal": "a green wool gown her mother had made for her, worn to weddings and the Midwinter Feast",
+  "combat": "the work kit; she fights only to cover herself and her patient",
+  "seasonal": "the sheepskin coat over the jack in winter",
+  "palette": "mud brown, grey, russet, a green gown",
+  "materials": "canvas, leather, linen, wool, sheepskin",
+  "quality": "practical, scrubbed and much mended",
+  "customs": "washes her hands before and after every patient, singing a verse to time it, as the Draycote horse-doctor taught her",
+  "upkeep": "boils her bandages and re-rolls them every evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "mercy for every wounded fool, whoever they are",
+   "her family at the Draycote mule yard",
+   "keeping her patients safe"
+  ],
+  "fears": [
+   "a patient dying because she chose wrongly",
+   "growing old poor on the road"
+  ],
+  "goals": {
+   "short": [
+    "decide on the Malt Street dispensary before the Midwinter Feast",
+    "make peace with Halden Brisk, or find another party"
+   ],
+   "long": [
+    "a dispensary of her own with a bench for the poor",
+    "train someone to set bones as well as she does"
+   ]
+  },
+  "motivation": "She believes every wounded fool is worth saving and that the saving is done by hands, thread and clear heads, not by prayer or luck.",
+  "principles": [
+   "triage first: the one you can save before the one you cannot",
+   "never lie about a wound",
+   "wash your hands"
+  ],
+  "strengths": [
+   "calm, fast triage under danger",
+   "sets bones and pulls joints back in the mud",
+   "steady hands and a steady voice"
+  ],
+  "weaknesses": [
+   "speaks of death so plainly it frightens people",
+   "will not soften a judgement to spare feelings",
+   "takes on more patients than she can afford"
+  ],
+  "habits": [
+   "washes her hands before and after everything, singing a verse to time it",
+   "names the bones aloud as she feels them",
+   "eats anywhere, even beside a body"
+  ],
+  "humor": "dark jokes about wounds and the fools who earn them",
+  "temperament": "warm, practical and steady; teasing and kind, unshockable, sometimes unsettling",
+  "social": "liked on the iron board and at the Malt Street alehouse; her party respects her and is a little afraid of her",
+  "authority": "respects anyone who knows their work and ignores anyone who does not",
+  "strangers": "friendly and direct; looks first at how they are standing",
+  "kin": "writes to her parents at the mule yard every month and goes home for the Midwinter Feast",
+  "threatened": "keeps working on her patient and tells the threat to wait",
+  "embarrassed": "laughs and gets on with it",
+  "fortune": "buys good thread and a new bone-saw, sends some to Draycote, and lends the rest to patients",
+  "public_face": "Mule-Doctor Grusha: the half-orc healer who sets bones in the mud, calls everyone duck, and talks about dying as if it were weather.",
+  "private_self": "A healer who keeps a cord of knots for every patient she has lost and wants a door with her name on it and a bench for the poor.",
+  "contradiction": "She tells the party that death is part of the work and not worth tears, yet she ties a knot in a cord for every patient she loses and cannot bring herself to throw the cord away.",
+  "engine": {
+   "values": [
+    "mercy",
+    "family",
+    "safety"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "calls everyone 'duck'"
+  },
+  "temperament_tags": [
+   "warm",
+   "playful_teasing"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "calm and good-humoured, steadiest when things are worst"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "a dispensary of her own on Malt Street with a bench for those who cannot pay"
+   },
+   "immediate_concern": "the Malt Street lease, which needs signing before the Midwinter Feast, and a party leader who will not speak to her",
+   "long_term_concern": "whether she can leave the road without leaving the people who need a healer on it",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells people exactly how bad a wound is, including the dying"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "will not explain a triage choice twice, even to someone who has a right to hear it"
+   },
+   "fear_tags": [
+    "failure",
+    "poverty"
+   ],
+   "value_tags": [
+    "compassion",
+    "honesty",
+    "family"
+   ],
+   "possession": "her mother's short hooked mule-doctor's knife",
+   "food": {
+    "favourite": "fried liver and onions with mustard, from the Malt Street alehouse kitchen",
+    "disliked": "chamomile tea, which every patient's mother brings her"
+   },
+   "hobby": "playing a battered hurdy-gurdy badly in the Malt Street alehouse and singing rude coaching songs",
+   "opinion": "Every party should carry a stretcher before it carries a banner.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a mule or horse beaten"
+    },
+    {
+     "tag": "being_interrupted",
+     "text": "anyone grabbing her arm while she works"
+    }
+   ],
+   "boundaries": "no one moves a patient she has said to leave still; she will not lie about a wound",
+   "life_outside": "a room over a saddler's on Malt Street, the alehouse hurdy-gurdy, monthly letters to the mule yard, the Midwinter Feast at Draycote"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "battlefield triage",
+   "setting bones and pulling joints back in the field",
+   "stitching and cautery",
+   "mule and horse doctoring"
+  ],
+  "limits": [
+   "no magic: her healing is hands, thread and herbs",
+   "cannot cut inside the belly or chest",
+   "fights only to cover herself and her patient"
+  ]
+ },
+ "history": {
+  "biography": "Grusha grew up in the Wellock mule yard at Draycote, where her orc mother Bogdra runs a string of mules that haul the mail coaches up the hill stage and her human father Jessop keeps the harness and the books. She learned to set a mule's leg before she could read, then apprenticed to the town's horse-doctor and its bonesetter, who taught her to wash her hands and to choose. At twenty-two she joined a Tillowford guild party as its healer, and for ten years she has stitched, splinted and carried adventurers out of ditches and barrows. In the Ferngate barrow last Highsun she bound the porter who could still walk before the swordsman Aske Brisk, whose leg she judged lost; the leg was taken off at Tillowford, and his brother Halden Brisk, her party's leader, has not spoken to her since. A dispensary on Malt Street has stood empty since its herbalist retired, and its lease is hers if she signs before the Midwinter Feast.",
+  "facts": [
+   {
+    "text": "Combat healer of the Tillowford guild these ten years, raised among her mother's hill-stage mules at Draycote.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "In the Ferngate barrow last Highsun she bound the porter who could still walk before Halden Brisk's brother Aske, whose leg she judged lost; the leg was taken off at Tillowford, and Halden has not spoken to her since.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The lease of an empty dispensary on Malt Street is hers for twelve silver a quarter if she signs before the Midwinter Feast, and she has not told her party.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Mule-Doctor Grusha: the best bonesetter on the iron board, and a little frightening",
+  "resources": "a healer's share of contract pay, a rented room on Malt Street, her kit and a modest purse put by",
+  "problems": [
+   "a party leader who will not speak to her",
+   "the dispensary decision"
+  ]
+ },
+ "speech": {
+  "formality": "plain and warm",
+  "vocabulary": "coaching-yard and healer's words, bone names, mule talk",
+  "sentence_len": "medium",
+  "tempo": "steady",
+  "directness": "very direct",
+  "politeness": "kind but blunt",
+  "humor": "dark",
+  "accent": "post-road coaching-town drawl",
+  "gestures": [
+   "holds a limb and names the bones as she feels them",
+   "wipes her hands on the apron before she speaks"
+  ],
+  "jargon": [
+   "triage",
+   "a clean break",
+   "set and splint",
+   "a walking wound"
+  ],
+  "angry": "quiet and very precise about what will happen next",
+  "frightened": "works faster and sings under her breath",
+  "excited": "teases everyone in reach",
+  "shifts": {
+   "authority": "plain and businesslike",
+   "friends": "teasing and warm",
+   "family": "soft and full of yard gossip",
+   "strangers": "friendly and direct"
+  },
+  "samples": [
+   "Hold still, duck. That's your wrist bone, and it's not where your mother put it.",
+   "He might die. He might not. Either way, he's not dying of my fussing. Hand me the thread.",
+   "You can walk, so you wait. He can't, so he goes first. That's all triage is."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Daughter of Bogdra Wellock, an orc who left her steppe clan and runs a string of hill-stage coach mules at Draycote, and of Jessop Wellock, the human harness-maker who keeps the yard's books; both living and long married. One younger brother drives a mail coach. She has never married and has no children. She lives alone in a room over a saddler's on Malt Street, Tillowford.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Halden Brisk",
+    "relation": "party leader",
+    "note": "has not spoken to her since the Ferngate barrow"
+   },
+   {
+    "id": null,
+    "name": "Aske Brisk",
+    "relation": "former patient",
+    "note": "Halden's brother, a swordsman who lost his leg after Ferngate"
+   },
+   {
+    "id": null,
+    "name": "Bogdra Wellock",
+    "relation": "mother",
+    "note": "runs the hill-stage mules at Draycote; gave her the hooked knife"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "teasing in a healer's way, about their posture, their boots and their cough",
+   "when_attracted": "fusses over small cuts nobody else would notice",
+   "expectations": "someone who does not faint at blood and comes home",
+   "openness": "open",
+   "boundaries": "no one who treats her tusks as a joke or a dare",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "laughs, says it's their loss, and gives them a free poultice anyway"
+  }
+ },
+ "schedule": {
+  "work": "on contract with Halden Brisk's party most weeks, as its healer",
+  "leisure": "the Malt Street alehouse and its hurdy-gurdy",
+  "rest": "her room over the saddler's on Malt Street"
+ },
+ "hooks": [
+  "The empty dispensary on Malt Street is Grusha's for twelve silver a quarter if she signs before the Midwinter Feast, and she has not told her party.",
+  "Halden Brisk has not spoken to Grusha since the Ferngate barrow, where she bound the porter who could still walk before his brother Aske, whose leg she judged lost."
+ ],
+ "rating": "PG-13",
+ "rating_note": "PG-13: field surgery with mud and some blood on bandages; nothing suggestive anywhere.",
+ "unit": "u00205",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-grusha-wellock.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A padded leather jack over a grey linen shirt with the sleeves tied up past the elbow, a mud-brown canvas apron with deep pockets, a steel cap, a leather bag of splints, thread and bandages on a strap across her body, wool breeches and greased boots.",
+    "environment": "a muddy field camp after a skirmish, a stretcher on the ground, a guild party's banner limp on a pole",
+    "pose": "standing with her sleeves tied up and the healer's bag across her body, wiping her hands on the apron",
+    "expression": "steady and amused",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "grey morning light breaking through cloud",
+    "constraints": [
+     "two braids pinned up",
+     "small lower tusks",
+     "mule-bite scar on the left forearm",
+     "steel cap"
+    ],
+    "negative": [
+     "glowing healing magic",
+     "a staff",
+     "white robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-grusha-wellock.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A padded leather jack over a grey linen shirt with the sleeves tied up past the elbow, a mud-brown canvas apron with deep pockets, a steel cap, a leather bag of splints, thread and bandages on a strap across her body, wool breeches and greased boots.",
+    "environment": "a muddy ditch beside a forest road, rain, a hurt adventurer lying back on a pack",
+    "pose": "kneeling in the mud setting the adventurer's lower leg in a splint with both hands",
+    "expression": "calm, naming the bones aloud",
+    "framing": "full figure",
+    "lighting": "rainy daylight",
+    "constraints": [
+     "patient unnamed",
+     "a little blood on the bandage only"
+    ],
+    "negative": [
+     "gore",
+     "open fracture"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Setting bones in the mud as her party's combat healer (identity.occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-grusha-wellock.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A russet wool kirtle, a man's sheepskin coat with the sleeves turned back, a linen headscarf over her plaits, sturdy boots, a short hooked mule-doctor's knife in a sheath at her belt.",
+    "environment": "a small room over a saddler's on Malt Street, a pot of bandages boiling on a brazier, rolled bandages on a shelf",
+    "pose": "rolling clean bandages from a line by the window",
+    "expression": "peaceful and humming",
+    "framing": "waist up",
+    "lighting": "evening window light",
+    "constraints": [
+     "headscarf over braids"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in her kirtle and sheepskin coat (wardrobe.everyday).",
+    "life_basis": "Her evening habit of boiling and re-rolling bandages in her Malt Street room (wardrobe.upkeep, schedule.rest)."
+   },
+   {
+    "id": "npc-grusha-wellock.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A russet wool kirtle, a man's sheepskin coat with the sleeves turned back, a linen headscarf over her plaits, sturdy boots, a short hooked mule-doctor's knife in a sheath at her belt.",
+    "environment": "the Malt Street alehouse, a low-beamed room, regulars at tables, a hearth",
+    "pose": "cranking a battered hurdy-gurdy on her knee and singing, head thrown back",
+    "expression": "laughing, off-key and happy",
+    "framing": "waist up",
+    "lighting": "warm firelight",
+    "constraints": [
+     "regulars unnamed"
+    ],
+    "negative": [
+     "drunken brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "An evening at the alehouse in her kirtle (wardrobe.everyday).",
+    "life_basis": "Playing the hurdy-gurdy badly and singing coaching songs at the Malt Street alehouse (living.hobby)."
+   },
+   {
+    "id": "npc-grusha-wellock.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A padded leather jack over a grey linen shirt with the sleeves tied up past the elbow, a mud-brown canvas apron with deep pockets, a steel cap, a leather bag of splints, thread and bandages on a strap across her body, wool breeches and greased boots.",
+    "environment": "the healer's tent in the field camp at night, a single candle, a cord of small knots in her hands",
+    "pose": "sitting on a cot, the healer's bag still across her body, tying one more knot in the cord",
+    "expression": "quiet grief held very still",
+    "framing": "head and shoulders",
+    "lighting": "candlelight",
+    "constraints": [
+     "same face and braids pinned up under the steel cap",
+     "small lower tusks",
+     "mule-bite scar on the left forearm"
+    ],
+    "negative": [
+     "tears streaming",
+     "a body",
+     "headscarf"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The cord of knots for every patient she has lost (personality.contradiction)."
+   },
+   {
+    "id": "npc-grusha-wellock.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A padded leather jack over a grey linen shirt with the sleeves tied up past the elbow, a mud-brown canvas apron with deep pockets, a steel cap, a leather bag of splints, thread and bandages on a strap across her body, wool breeches and greased boots.",
+    "environment": "a road camp at dusk, a broad human party leader standing apart with his back turned",
+    "pose": "holding out a cup of broth toward the turned back, waiting",
+    "expression": "patient and a little hurt",
+    "framing": "waist up, the leader partly in frame from behind",
+    "lighting": "dusk and firelight",
+    "constraints": [
+     "leader unnamed in the image"
+    ],
+    "negative": [
+     "violence",
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her party leader Halden Brisk has not spoken to her since Ferngate (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-grusha-wellock.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A green wool gown with a laced bodice and long sleeves, a linen headscarf, her braids pinned up neatly, polished boots.",
+    "environment": "the Wellock mule yard at Draycote decked for the Midwinter Feast, mules in their stalls, lanterns, snow",
+    "pose": "standing by a stall door stroking a grey mule's nose",
+    "expression": "at home and soft",
+    "framing": "head to knee",
+    "lighting": "lantern light on snow",
+    "constraints": [
+     "the mule grey",
+     "same face and tusks"
+    ],
+    "negative": [
+     "armour",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Home at Draycote for the Midwinter Feast in the gown her mother had made (wardrobe.formal)."
+   },
+   {
+    "id": "npc-grusha-wellock.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A russet wool kirtle, a man's sheepskin coat with the sleeves turned back, a linen headscarf over her plaits, sturdy boots, a short hooked mule-doctor's knife in a sheath at her belt.",
+    "environment": "an empty shopfront on Malt Street, dusty shelves, a faded herbalist's sign, a lease paper on the counter",
+    "pose": "standing inside the empty dispensary with one hand flat on the counter beside the lease",
+    "expression": "hopeful and frightened at once",
+    "framing": "full figure",
+    "lighting": "afternoon light through dusty glass",
+    "constraints": [
+     "lease paper unsigned"
+    ],
+    "negative": [
+     "crowds",
+     "money piles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in her kirtle and sheepskin coat (wardrobe.everyday).",
+    "life_basis": "The Malt Street dispensary lease, hers if she signs before the Midwinter Feast (history.facts private)."
+   }
+  ]
+ },
+ "source": "batch2"
+}

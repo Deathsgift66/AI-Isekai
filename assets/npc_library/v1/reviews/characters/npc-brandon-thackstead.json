@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-brandon-thackstead",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:54:53+00:00",
+ "content_hash": "f161f1ecb3cd3324d86ebc0784ec63b8be746e884dc500ec7c040e56347cef6c",
+ "contracts": {
+  "s39-demon-scholar": "9171770faca06b5053aad8d3b21629ad107aac895298ef6b765dd01fb78ff9cb"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 gesture 'hooks his spectacles by their cord over one horn' is unique in the library; the old push-up-spectacles mannerism is gone from gestures and slot 05. Hands-flat-on-a-page habit and avoiding the register office (unexplained, -1 technical) unchanged and accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reader in Oath Law at the University of Lindquay for twenty-one years; reads the old demonkin pact rolls; v02, v08.",
+   "source_standard_evidence": "Demonkin, apparent 52; legal-scholar motif; no under-power or magic, short-sighted, cannot read parchment under the words.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

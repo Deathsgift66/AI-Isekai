@@ -1,0 +1,571 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-kromek-lisenek",
+ "status": "complete",
+ "identity": {
+  "full_name": "Kromek Lisenek",
+  "preferred_name": "Kromek",
+  "titles": [
+   "Keeper of the Drevnik Chase"
+  ],
+  "pronunciation": "KRO-mek LEE-seh-nek",
+  "aliases": [
+   "Old Lisenek",
+   "the White Stag's keeper"
+  ],
+  "pronoun": "he",
+  "culture": "east march, gamekeeper of a baron's chase",
+  "origin": "born in a forester's cottage on the edge of the Drevnik Chase in the east march, son and grandson of the baron's keepers",
+  "social_class": "working; holds the keeper's cottage and a wage from the baron as long as he holds the post",
+  "occupation": "gamekeeper of the Drevnik Chase, the deer forest and pheasant coverts of Baron Ostromir Valecek",
+  "engine_role": null,
+  "faction": "the household of Baron Ostromir Valecek",
+  "languages": [
+   "Common",
+   "the east march speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "wilderness"
+   ],
+   "site": "the Drevnik Chase, the keeper's cottage at its north gate, and the alehouse in Drevnik village",
+   "availability": "walking the chase from before dawn; at the cottage at midday; on the boundary wall in the afternoons; rarely at the alehouse, and leaving it early",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 56,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "roles": [
+   "s25-gamekeeper",
+   "s41-hero-skeptic"
+  ]
+ },
+ "appearance": {
+  "height_cm": 178,
+  "build": "tall and heavy-boned, gone thick in the middle, round-shouldered from years of stooping under branches",
+  "body_build": "heavy",
+  "proportions": "long arms, big knuckled hands, a thick neck, a slight forward stoop",
+  "skin": "weathered and reddened, deeply lined across the forehead, broken veins over the cheeks",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "iron-grey",
+   "length": "short",
+   "texture": "thick and coarse",
+   "style": "cut short with shears by himself, flattened by his hat"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "heavy-lidded and drooping at the outer corners, with dark pouches beneath"
+  },
+  "face": {
+   "structure": "a long heavy face with jowls",
+   "brows": "thick grey brows that hang over the eyes",
+   "nose": "long, heavy and red-veined",
+   "lips": "a downturned mouth under a drooping iron-grey moustache",
+   "jaw": "heavy and jowled"
+  },
+  "facial_hair": "a long drooping iron-grey moustache and a day's grey stubble",
+  "grooming": "shaves on Restday and when the baron sends for him; trims his moustache never",
+  "species_features": "human of the east march",
+  "marks": [
+   "two lower front teeth gone, kicked out by a hind he was freeing from a fence",
+   "deep lines across the forehead"
+  ],
+  "posture": "stands stooped with his hands in his coat pockets and his weight on one leg, looking at the ground as if it had disappointed him",
+  "accessories": [
+   "an old yew-and-horn crossbow across his back",
+   "a brass-bound horn at the belt"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A tall, heavy-boned man of fifty-six, 178 cm, thick in the middle and round-shouldered, with long arms and big knuckled hands. Weathered, reddened skin, deep lines across the forehead and broken veins over the cheeks. Short, coarse iron-grey hair flattened by a shapeless brown felt hat. Heavy-lidded brown eyes drooping at the corners over dark pouches, under hanging grey brows; a long, jowled face, a heavy red-veined nose, a long drooping iron-grey moustache over a downturned mouth, and a gap where two lower front teeth were. A drab green-brown keeper's coat and an old crossbow across his back.",
+  "apparent_age": 56,
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+  "work": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+  "travel": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+  "formal": "The baron's hunt livery: a dark green wool coat faced with buff and brass buttons, buff breeches, polished riding boots, a cocked green hat with a pheasant's tail feather and the horn on a green cord across the chest.",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin under the coat and a wool scarf wound twice in the winter months",
+  "palette": "drab green-brown, grey, leather, the baron's green for the hunt",
+  "materials": "wool, leather, felt, horn",
+  "quality": "plain, sturdy and old; the crossbow is older than anything else he owns",
+  "customs": "the Drevnik keeper wears the baron's green livery at a hunt and the horn on a green cord",
+  "upkeep": "waxes the crossbow string every evening and oils the stock every Restday"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": -1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "the deer and the chase kept in good order, as his father kept them",
+   "loyalty to the baron's household, which has housed three generations of Liseneks",
+   "the safety of his post and his cottage at fifty-six"
+  ],
+  "fears": [
+   "being found out as the man who made the White Stag ballad true",
+   "losing the post and the cottage at his age"
+  ],
+  "goals": {
+   "short": [
+    "get through the hero's hunt on the first of Frostfall without penning a stag for him",
+    "keep Ludvar Smolik away from the old men in the alehouse"
+   ],
+   "long": [
+    "hand the chase on to his daughter's husband in good order and die in the cottage"
+   ]
+  },
+  "motivation": "He wants the chase kept right and his own quiet life, and he wants no part of anybody's legend ever again.",
+  "principles": [
+   "a wounded beast is followed till it is dead, whoever wounded it",
+   "a deer is not a prop",
+   "say less"
+  ],
+  "strengths": [
+   "knows every deer in the Drevnik Chase and where it lies up",
+   "tracks a wounded beast by night",
+   "cannot be hurried and cannot be flattered"
+  ],
+  "weaknesses": [
+   "expects the worst of everyone, and especially of heroes",
+   "says nothing when saying something would help",
+   "drinks alone when the alehouse sings"
+  ],
+  "habits": [
+   "is out in the chase an hour before first light every day, whatever the weather",
+   "gets up and leaves the alehouse the moment anyone starts a ballad",
+   "piles every cast antler he finds on the heap behind the cottage, which is taller than he is"
+  ],
+  "humor": "deadpan and bleak; he predicts the worst in a level voice and is usually right",
+  "temperament": "gloomy, taciturn and steady; slow to speak, slow to hope, decent in a grudging way",
+  "social": "respected by the beaters and the village, avoided at weddings, trusted by the deer",
+  "authority": "does what the baron says, slowly, and says what he thinks of it to the dog",
+  "strangers": "looks at their boots to see if they will frighten the deer",
+  "kin": "walks to his daughter's on Restday and says very little at her table",
+  "threatened": "goes still and silent, which unsettles people",
+  "embarrassed": "pulls his hat down and looks at the ground",
+  "fortune": "expects to lose it",
+  "public_face": "The Drevnik Chase's gloomy old keeper, who guided the summoned hero on the hunt the ballad sings of and will not talk about it.",
+  "private_self": "A man who admired a hero once, saw him close, and then lied to make the song come true, and who has despised both of them ever since.",
+  "contradiction": "He snorts at every legend sung in the alehouse, yet the most famous one in the east march, the White Stag of Drevnik, is his own lie, told to a ballad-maker because he still wanted the hero to be real.",
+  "engine": {
+   "values": [
+    "order",
+    "loyalty",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "bitter",
+   "tic": "snorts at the word 'legend'"
+  },
+  "temperament_tags": [
+   "gloomy",
+   "reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "melancholy",
+    "text": "gloomy, quiet and resigned; worse in hunting season"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to hand the Drevnik Chase on to his daughter's husband in good order"
+   },
+   "immediate_concern": "the hero's hunt on the first of Frostfall and the baron's order to make sure he kills something",
+   "long_term_concern": "that the truth about the White Stag comes out and costs him the post and the cottage",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "expects the worst of every guest, every season and every hero"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has let a lie stand for eight years rather than say one hard sentence"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "losing_status"
+   ],
+   "value_tags": [
+    "duty",
+    "nature",
+    "honesty"
+   ],
+   "possession": "an old yew-and-horn crossbow that was his father's keeper's bow, with which he finished the White Stag eight years ago",
+   "food": {
+    "favourite": "a hot onion-and-pork pasty from the Drevnik alehouse oven, eaten on the bench outside before anyone can start singing",
+    "disliked": "the cream-and-honey pastries the baron's cook sends down after every hunt, which he gives to the beaters"
+   },
+   "hobby": "drystone walling: in the afternoons he rebuilds the fallen stretches of the old chase boundary wall, stone by stone, without mortar, alone",
+   "opinion": "A legend is a thing that happened to somebody else, told by somebody who wasn't there.",
+   "triggers": [
+    {
+     "tag": "the_past_raised",
+     "text": "the White Stag ballad sung or asked about"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a wounded beast left in the forest"
+    }
+   ],
+   "boundaries": "will not leave a wounded beast; will not sing; will not court or marry again",
+   "life_outside": "the boundary wall, his daughter's table on Restday, the antler heap, the alehouse bench before the singing starts"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "keeping deer and pheasant: feeding, culling, counting and breeding",
+   "tracking a wounded beast by night",
+   "the crossbow",
+   "reading the chase's weather and the deer's lie-ups"
+  ],
+  "limits": [
+   "no magic, no hero's gifts; an ordinary keeper",
+   "a poor talker; cannot argue with the baron",
+   "his knees are going on the steep coverts"
+  ]
+ },
+ "history": {
+  "biography": "Kromek was born in the keeper's cottage of the Drevnik Chase, son and grandson of the barons' keepers, and has kept its deer and pheasant for thirty-four years. Eight years ago the crown's famous summoned hero, Talvo Restrand, came to hunt the chase, and Kromek, who had listened to the ballads of his deeds for years, guided him. The hero was loud, impatient and careless; he put a bolt into the haunch of the great white stag of the chase and rode back to dinner. Kromek followed the stag all night and finished it at dawn with his own crossbow. The next day the ballad-maker Ludvar Smolik came to ask how the hero had done it, and Kromek, still wanting the man to be what the songs said, told him the hero had killed the stag clean with one bolt. The White Stag of Drevnik is now sung from one end of the east march to the other, and the stag's head hangs in the baron's hall under the hero's name. He has told no one the truth, not the baron, not his daughter. His wife died of a winter fever eleven years ago. Now Talvo Restrand is coming back to hunt on the first of Frostfall, with Ludvar Smolik to make a second ballad, and the baron, Ostromir Valecek, has told Kromek to make sure the hero kills something: to pen a stag in the old deer-pen at the Oak covert and have it driven to the hero's stand.",
+  "facts": [
+   {
+    "text": "Keeper of the Drevnik Chase for thirty-four years, son and grandson of the barons' keepers; holds the keeper's cottage with the post.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Eight years ago he guided the summoned hero Talvo Restrand on the hunt sung of in the ballad of the White Stag of Drevnik; the stag's head hangs in the hall of the baron, Ostromir Valecek, under the hero's name.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The hero put a bolt into the white stag's haunch and rode back to dinner; Kromek followed it all night and finished it at dawn with his own crossbow, then told the ballad-maker Ludvar Smolik the hero had killed it clean with one bolt. He has told no one the truth, not the baron and not his daughter.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Talvo Restrand is coming back to hunt the Drevnik Chase on the first of Frostfall, with Ludvar Smolik to make a second ballad.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The baron, Ostromir Valecek, has told Kromek to make sure the hero kills something: to pen a stag in the old deer-pen at the Oak covert and have it driven to the hero's stand.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "His wife died of a winter fever eleven years ago; he has not courted since and does not mean to.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the gloomy old keeper who was there for the White Stag, and who leaves the alehouse when it is sung",
+  "resources": "the keeper's cottage and wage, his father's crossbow, thirty-four years of the chase, the beaters' respect",
+  "problems": [
+   "the baron's order to stage a kill",
+   "a ballad-maker coming back",
+   "a lie eight years old"
+  ]
+ },
+ "speech": {
+  "formality": "plain and sparing",
+  "vocabulary": "keeper's words for deer, ground and weather; very few others",
+  "sentence_len": "short",
+  "tempo": "slow, with long silences",
+  "directness": "blunt when he speaks at all",
+  "politeness": "civil to the baron, grudging to guests",
+  "humor": "deadpan",
+  "accent": "the flat, heavy east march country speech",
+  "gestures": [
+   "jerks his chin at the thing he is talking about instead of pointing",
+   "rubs the back of his neck before he answers the baron"
+  ],
+  "jargon": [
+   "the lie-up",
+   "a royal (a stag of twelve points)",
+   "the covert",
+   "a blood trail",
+   "the cull",
+   "a stand"
+  ],
+  "angry": "says less, then nothing",
+  "frightened": "goes out to the wall",
+  "excited": "nobody has seen it",
+  "shifts": {
+   "authority": "yes, my lord, slowly",
+   "friends": "grunts and nods",
+   "family": "a few words more",
+   "strangers": "looks at their boots"
+  },
+  "samples": [
+   "Legend. Hm. It'll rain by noon. Keep your dogs on the lead in the Oak covert.",
+   "A deer's not a prop, my lord. You pen a stag and drive it at a man, that's not a hunt. That's a butcher's yard with music.",
+   "He's coming back on the first of Frostfall. I give it till the second before somebody gets shot. Probably a beater."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father and grandfather were keepers of the Drevnik Chase before him; both are dead in the ordinary course of years. His wife died of a winter fever eleven years ago. His daughter is married to a forester in Drevnik village, with two small sons; he eats at her table on Restday. He does not mean to marry again.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ostromir Valecek",
+    "relation": "baron of Drevnik, his lord and owner of the chase",
+    "note": "has ordered him to pen a stag for the hero"
+   },
+   {
+    "id": null,
+    "name": "Talvo Restrand",
+    "relation": "the crown's summoned hero",
+    "note": "whom Kromek once admired and guided; coming back to hunt on the first of Frostfall"
+   },
+   {
+    "id": null,
+    "name": "Ludvar Smolik",
+    "relation": "the ballad-maker who made the White Stag of Drevnik",
+    "note": "coming back with the hero for a second ballad"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none; he courted his wife for two years by walking her home, and has not courted since",
+   "when_attracted": "he is not looking; if someone showed interest he would say so in as few words as possible",
+   "expectations": "none; a quiet life in the cottage",
+   "openness": "closed",
+   "boundaries": "not looking for a partner and says so; will not discuss his wife",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "grunts and looks relieved"
+  },
+  "availability": {
+   "status": "widowed",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the boundary walk before dawn, feeding racks and coverts through the morning, the cull in season",
+  "leisure": "the old boundary wall in the afternoons; his daughter's table on Restday",
+  "rest": "the keeper's cottage at the north gate of the chase"
+ },
+ "hooks": [
+  "The baron, Ostromir Valecek, has told Kromek to make sure the summoned hero Talvo Restrand kills something when he hunts the Drevnik Chase on the first of Frostfall: to pen a stag in the old deer-pen at the Oak covert and drive it to the hero's stand.",
+  "The White Stag of Drevnik, sung across the east march as the hero's clean kill, was finished at dawn by Kromek's own crossbow after the hero wounded it and rode back to dinner; he has told no one, and the ballad-maker Ludvar Smolik is coming back with the hero to make a second ballad."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gamekeeper in working dress; hunting shown without wounds or blood.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-kromek-lisenek.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "the edge of a deer forest in autumn: old oaks, bracken turning brown, a wooden feeding rack, deer far off in a glade",
+    "pose": "standing stooped with his hands in his coat pockets and his weight on one leg, looking at the ground",
+    "expression": "gloomy, heavy-lidded and unimpressed",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "grey overcast autumn light",
+    "constraints": [
+     "drooping iron-grey moustache",
+     "gap of two lower front teeth",
+     "old yew-and-horn crossbow across the back",
+     "shapeless brown felt hat"
+    ],
+    "negative": [
+     "armour",
+     "longbow",
+     "heroic pose",
+     "cape"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-kromek-lisenek.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "a glade in the chase at first light, a feeding rack of hay, hoof-marked mud, a few hinds at the trees' edge",
+    "pose": "crouching by the rack with one hand flat on a hoof-print in the mud, the other on his knee",
+    "expression": "intent and quiet",
+    "framing": "full figure crouching",
+    "lighting": "pale misty dawn light",
+    "constraints": [
+     "hinds distant",
+     "hoof-prints in mud"
+    ],
+    "negative": [
+     "dead deer",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He keeps and counts the deer of the Drevnik Chase and walks it from before dawn (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-kromek-lisenek.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "a bench outside a timbered village alehouse at midday, a hot pasty on a cloth, the alehouse door open behind",
+    "pose": "sitting on the bench eating a pasty with his hat pushed back",
+    "expression": "as near content as he gets",
+    "framing": "full figure on the bench",
+    "lighting": "flat midday light",
+    "constraints": [
+     "alehouse door open behind",
+     "pasty"
+    ],
+    "negative": [
+     "singing crowd in focus",
+     "feast"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He eats a pasty on the alehouse bench before anyone can start singing (living.food, personality.habits)."
+   },
+   {
+    "id": "npc-kromek-lisenek.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "His grey wool shirt with the sleeves rolled, leather breeches and gaiters, heavy boots, the felt hat; the coat folded on the wall top.",
+    "environment": "an old drystone boundary wall running through autumn woodland, a fallen stretch half rebuilt, stones heaped on the grass",
+    "pose": "lifting a big flat stone into place on the wall with both hands, his back bent",
+    "expression": "absorbed and almost peaceful",
+    "framing": "full figure at the wall",
+    "lighting": "low golden afternoon light",
+    "constraints": [
+     "no mortar",
+     "coat folded on the wall"
+    ],
+    "negative": [
+     "masonry tools",
+     "brick"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "In the afternoons he rebuilds the fallen stretches of the old chase boundary wall alone (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "At the wall he takes off the heavy keeper's coat and rolls his sleeves."
+   },
+   {
+    "id": "npc-kromek-lisenek.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "the great hall of a baron's manor, a huge white stag's head mounted high on the panelled wall above a carved name board, hunting trophies around",
+    "pose": "standing stooped with his hands in his coat pockets, looking up at the white stag's head",
+    "expression": "bitter, ashamed and tired",
+    "framing": "head to knee, the stag's head above",
+    "lighting": "cold light from tall windows",
+    "constraints": [
+     "no readable writing on the name board",
+     "white stag's head"
+    ],
+    "negative": [
+     "blood",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The White Stag's head hangs in the baron's hall under the hero's name, though Kromek finished it himself (history.facts public, history.facts secret)."
+   },
+   {
+    "id": "npc-kromek-lisenek.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "a smoky village alehouse in the evening, a fiddler standing up to sing, drinkers turning to listen",
+    "pose": "getting up from a corner table and reaching for his hat, his back to the fiddler",
+    "expression": "sour and closed",
+    "framing": "half figure, the fiddler and drinkers behind",
+    "lighting": "warm firelight and tallow candles",
+    "constraints": [
+     "drinkers unnamed",
+     "his back to the singer"
+    ],
+    "negative": [
+     "brawl",
+     "dancing on tables"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He leaves the alehouse the moment anyone starts a ballad (personality.habits, living.triggers)."
+   },
+   {
+    "id": "npc-kromek-lisenek.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The baron's hunt livery: a dark green wool coat faced with buff and brass buttons, buff breeches, polished riding boots, a cocked green hat with a pheasant's tail feather and the horn on a green cord across the chest.",
+    "environment": "a manor courtyard on a hunt morning, horses and hounds milling, grooms holding bridles",
+    "pose": "standing at the edge of the courtyard in livery with the horn on its cord, hands behind his back",
+    "expression": "resigned and long-suffering",
+    "framing": "head to boots",
+    "lighting": "crisp autumn morning light",
+    "constraints": [
+     "same drooping moustache and tooth gap",
+     "green livery"
+    ],
+    "negative": [
+     "armour",
+     "banner with lettering"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The Drevnik keeper wears the baron's green livery at a hunt (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-kromek-lisenek.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long coat of drab green-brown wool with deep game pockets and horn buttons, a grey wool shirt, leather breeches and laced leather gaiters over heavy boots, a broad belt with a brass-bound horn and a hanger knife, a shapeless brown felt hat, and an old yew-and-horn crossbow slung across his back.",
+    "environment": "a misty birch hollow in the chase at dawn, a great white stag lying exhausted in the bracken, a faint trail through the frost behind",
+    "pose": "kneeling on one knee a few paces from the stag with the old crossbow lowered across his knee, his hat in his other hand",
+    "expression": "grief and stern respect",
+    "framing": "full figure kneeling, the stag in frame",
+    "lighting": "grey-gold dawn mist",
+    "constraints": [
+     "no blood or wound shown",
+     "the stag lying still in the bracken"
+    ],
+    "negative": [
+     "gore",
+     "trophy pose",
+     "hero in frame"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Eight years ago he followed the wounded white stag all night and finished it at dawn with his own crossbow (history.facts secret)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00805"
+}

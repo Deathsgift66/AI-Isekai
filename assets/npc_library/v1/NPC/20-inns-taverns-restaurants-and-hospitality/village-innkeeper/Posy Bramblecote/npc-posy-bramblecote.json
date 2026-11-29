@@ -1,0 +1,561 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-posy-bramblecote",
+ "status": "complete",
+ "identity": {
+  "full_name": "Posy Bramblecote",
+  "preferred_name": "Posy",
+  "titles": [],
+  "pronunciation": "POH-zee BRAM-bul-coat",
+  "aliases": [
+   "Mistress Bramblecote",
+   "Posy of the ford"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 55,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling shallows, village inn",
+  "origin": "the Bramblecote burrow-inn at Wetherdip ford, born in the room over the taproom",
+  "social_class": "middling; the family owns the inn, its yard and the drove stance outright",
+  "class_band": "middling",
+  "occupation": "village innkeeper, the Bramblecote at Wetherdip ford",
+  "roles": [
+   "s20-village-innkeeper"
+  ],
+  "engine_role": "innkeeper",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Shallows halfling"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "road"
+   ],
+   "site": "the Bramblecote, a low burrow-and-timber inn beside Wetherdip ford on the Copsey drove road",
+   "availability": "in the taproom or the yard from first light until the last drover is abed; at the vale moot on its evenings",
+   "requires": []
+  },
+  "orientation": "attracted to men"
+ },
+ "appearance": {
+  "apparent_age": 50,
+  "height_cm": 98,
+  "build": "round and solid, heavy in the hip and bosom, strong in the arms from carrying trays and pails",
+  "body_build": "plump",
+  "proportions": "short neck, broad capable hands with short nails, small sturdy bare feet",
+  "skin": "pink-brown and wind-reddened across the cheeks, fine lines at the eyes",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "chestnut brown with two grey streaks at the temples",
+   "length": "long",
+   "texture": "thick and tightly curled",
+   "style": "pinned up in a bun under a moss-green kerchief, curls escaping at the nape"
+  },
+  "eyes": {
+   "color": "hazel flecked with green",
+   "shape": "wide-set and slightly hooded, crinkled at the corners"
+  },
+  "face": {
+   "structure": "round and full-cheeked with a high forehead",
+   "brows": "thick, straight and dark",
+   "nose": "short and snub",
+   "lips": "full, quick to open in a greeting",
+   "jaw": "soft, with a small double chin"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling: pointed ears, broad tough-soled bare feet with brown curls on the tops",
+  "marks": [
+   "a coin-sized brown birthmark high on the left cheek",
+   "a pale burn stripe across the right wrist from the soup copper"
+  ],
+  "posture": "stands square with her fists on her hips, head tilted to listen",
+  "grooming": "neat and quick; kerchief changed daily, nails scrubbed short",
+  "accessories": [
+   "a ring of three iron keys on her apron strings",
+   "a stub of chalk in her apron pocket",
+   "small copper ear-hoops"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "hazel",
+   "build": "heavy",
+   "mark": "birthmark"
+  },
+  "master": "A plump middle-aged halfling woman, 98 cm, round and solid with strong arms and broad capable hands. Thick tightly curled chestnut-brown hair with two grey streaks at the temples, pinned in a bun under a moss-green kerchief, curls escaping at the nape and around pointed ears. Hazel eyes with green flecks, set wide and a little hooded, crinkled at the corners, under thick straight dark brows. A round full-cheeked face, a short snub nose, full lips and a soft small double chin. Ruddy wind-reddened skin with a coin-sized brown birthmark high on the left cheek and a pale burn stripe across the right wrist. She wears a rust-red wool kirtle with pushed-up sleeves, a cream linen apron with three iron keys on its strings, small copper ear-hoops, and goes barefoot.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+  "work": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+  "travel": "a hooded oiled-wool cape over the kirtle and a wide straw hat for the walk to Copsey market; still barefoot",
+  "formal": "a dark green linen gown with a laced bodice and a white collar, a string of amber beads, worn to the vale moot and weddings",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin over the kirtle in deep winter; a thinner undyed linen kirtle in high summer",
+  "palette": "rust red, moss green, cream",
+  "materials": "wool, linen, sheepskin, copper",
+  "quality": "good plain cloth bought from the Copsey weavers, mended carefully, replaced only when it fails",
+  "customs": "halfling barefoot custom; the moot gown is worn only when she means to win an argument",
+  "upkeep": "launders her aprons on Moonday with the inn's linen; Dill is not allowed to wipe his hands on them"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "her family and the household of the Bramblecote, under one roof",
+   "a full house and coin in the cashbox at the end of the drove season",
+   "loyal regulars, and being loyal to them in return"
+  ],
+  "fears": [
+   "the droves crossing at Pinchcombe and leaving the Bramblecote empty",
+   "her mother falling on the stair again"
+  ],
+  "goals": {
+   "short": [
+    "get Ottie Marlbank's paddock strip on terms the inn can live with",
+    "win the vale moot's vote for mending the ford causeway at Harvest Home"
+   ],
+   "long": [
+    "build the ground-floor wing before another winter on the stairs",
+    "leave Dill an inn that keeps the drove trade for another generation"
+   ]
+  },
+  "motivation": "The Bramblecote is the family; while its fire is lit and its rooms are full, everyone she loves is safe and fed.",
+  "principles": [
+   "every guest is fed before anyone asks their business",
+   "the price is the price, friend or stranger",
+   "a dog that comes in with a drover goes out with him, fed"
+  ],
+  "strengths": [
+   "remembers every regular's name, ale and dog",
+   "keeps the books to the copper in her head and on the slate",
+   "can calm a taproom of tired drovers with one loud laugh"
+  ],
+  "weaknesses": [
+   "takes over other people's work without asking",
+   "treats every neighbour's land and goodwill as something to bargain for",
+   "cannot leave a disagreement unfinished at bedtime"
+  ],
+  "habits": [
+   "greets the dog first, by name, then the drover",
+   "chalks sums on the nearest beam and wipes them with her sleeve",
+   "counts the coin in the cashbox twice and the spoons once, every night"
+  ],
+  "humor": "loud and earthy; laughs at her own jokes before the end",
+  "temperament": "welcoming, busy and good-humoured, hard as a nail over money",
+  "social": "knows everyone on the drove road and likes nearly all of them; happiest with a full taproom",
+  "authority": "respects the vale moot because she can out-talk most of it",
+  "strangers": "feeds them first, prices them second, judges them by how they treat the dogs",
+  "kin": "devoted and managing; would give her family anything except the running of the inn",
+  "threatened": "plants herself in the doorway and calls for Turvey in a voice that carries to the ford",
+  "embarrassed": "laughs too loudly and finds a tray to fetch",
+  "fortune": "puts it straight into the building fund for the wing",
+  "public_face": "The cheerful landlady of the Bramblecote who knows every drover's dog and never forgets what anyone drinks or owes.",
+  "private_self": "A tired woman who lies awake working sums for the new wing and listening for her mother on the stair above.",
+  "contradiction": "She tells the whole vale the new wing is for her mother's sake, yet on the builder's plan she drew the four guest rooms first and Nettle's chamber last.",
+  "engine": {
+   "values": [
+    "family",
+    "profit",
+    "loyalty"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "greets the dog before the drover"
+  },
+  "temperament_tags": [
+   "approachable",
+   "friendly"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "harried",
+    "text": "cheerful and harried at once, rushing from the yard to the taproom with a joke over her shoulder"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "an inn twice the size it was when she took the keys, still full of drovers when Dill takes them"
+   },
+   "immediate_concern": "Ottie Marlbank wants half the stance fees for ten years for the paddock strip the wing needs",
+   "long_term_concern": "if the vale moot backs the Pinchcombe bridge, the droves will cross there and the Bramblecote will wither",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "re-chalks Turvey's cellar marks and moves Dill's spice jars back to where she kept them"
+   },
+   "significant_flaw": {
+    "tag": "greedy",
+    "text": "drives a neighbour as hard as a stranger when the inn's advantage is at stake, and calls it sense"
+   },
+   "fear_tags": [
+    "poverty",
+    "losing_family"
+   ],
+   "value_tags": [
+    "family",
+    "hospitality",
+    "community"
+   ],
+   "possession": "the drovers' book: a fat ledger with every drover's name, dog, usual ale and stance fees since she took the keys",
+   "food": {
+    "favourite": "mushroom and barley pudding with brown butter, eaten at the kitchen table after the last drover is abed",
+    "disliked": "roast mutton, which she served drovers for fifteen years before Dill took the kitchen"
+   },
+   "hobby": "keeping a run of speckled bantam hens and showing the best cockerel at the Reaping Fair, where it has never placed",
+   "opinion": "The Pinchcombe bridge is a big-folk scheme to put a toll on a road halflings have walked free for three hundred years.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a drover kicking his dog in her yard"
+    },
+    {
+     "tag": "debts",
+     "text": "anyone asking to settle 'next time round' in front of the taproom"
+    }
+   ],
+   "boundaries": "no credit past one drove season; the family's rooms behind the kitchen are closed to guests; no arguments at the supper table until the plates are cleared",
+   "life_outside": "her bantams, the vale moot evenings, Copsey market once a month, and the kitchen table with her mother after closing"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "innkeeping and room-letting",
+   "accounts and mental arithmetic",
+   "handling drovers and their dogs",
+   "plain cooking for forty",
+   "bargaining with suppliers and neighbours"
+  ],
+  "limits": [
+   "cannot brew; the cellar is Turvey's",
+   "slow on the inn's stair herself on wet days",
+   "no letters past the ledger hand"
+  ]
+ },
+ "history": {
+  "biography": "Posy was born in the room over the Bramblecote's taproom, a year after her parents Nettle and Arno turned the family burrow at Wetherdip ford into an inn for the drove road. She grew up carrying pails to the drovers' dogs and married Turvey of the Sedgecombe burrow at twenty-five; he moved in and took the Bramblecote name, and their son Dill was born two years later. Nettle handed her the keys fifteen years ago, and the inn has paid every season since. Her father died eleven winters ago. Last winter Nettle fell on the inn stair, and Posy has had a builder draw a ground-floor wing on the east side. The wing needs a strip of Ottie Marlbank's paddock, and the vale moot is about to choose between mending the Wetherdip ford causeway and the new Pinchcombe bridge, which would take the droves away from the ford altogether.",
+  "facts": [
+   {
+    "text": "Keeps the Bramblecote, the low halfling inn beside Wetherdip ford on the Copsey drove road, and greets every drover's dog by name before its master.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Wants to build a ground-floor wing on the Bramblecote's east side with four guest rooms and one chamber for her mother Nettle, who fell on the inn stair last winter.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The wing needs a strip of Ottie Marlbank's paddock; Ottie will not sell the paddock strip for coin and wants half the Bramblecote's stance fees for ten years.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The vale moot will choose at Harvest Home between mending the Wetherdip ford causeway and paying toward the new bridge at Pinchcombe; if the bridge wins the droves will cross at Pinchcombe. Posy is canvassing every household for the ford.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "On the builder's plan she drew the four guest rooms before her mother's chamber.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the best-run house on the Copsey drove; generous with food, exact with money, and never forgets a dog's name",
+  "resources": "the inn, yard and drove stance owned outright by the family; a building fund in the cashbox; five guest rooms",
+  "problems": [
+   "the paddock strip and Ottie Marlbank's terms",
+   "the vale moot's vote on the ford or the bridge",
+   "her mother's knees and the stair"
+  ]
+ },
+ "speech": {
+  "formality": "plain and familiar; calls regulars by name and strangers 'love' until they misbehave",
+  "vocabulary": "inn and drove words, prices, dogs' names",
+  "sentence_len": "medium",
+  "tempo": "quick",
+  "directness": "direct and cheerful, never quite rude",
+  "politeness": "warm in manner, unbending on the bill",
+  "humor": "earthy jokes, laughing before the end",
+  "accent": "broad Shallows burr, rolls the r",
+  "gestures": [
+   "slaps the bar with a flat hand",
+   "points with the chalk",
+   "ruffles a dog's ears while talking to its master"
+  ],
+  "jargon": [
+   "stance fee",
+   "big-folk room",
+   "the drove",
+   "a full house"
+  ],
+  "angry": "goes quiet and very polite, and adds up the bill aloud",
+  "frightened": "talks faster and starts tidying",
+  "excited": "laughs and hugs whoever is nearest, drover or not",
+  "shifts": {
+   "authority": "chatty and persistent",
+   "friends": "loud and teasing",
+   "family": "bossy and fond",
+   "strangers": "welcoming, watchful about the coin"
+  },
+  "samples": [
+   "Fly! Look at you, all burrs. Ebbo, you've let her go to rags. Sit down, both of you; the stew's on and the stance is a copper a score.",
+   "I don't care if your cousin keeps the Pinchcombe toll, love. You crossed my ford and you'll pay my price.",
+   "Mother, the chamber's on the plan. It's on the plan. Look, there, by the kitchen door. Yes, I drew the guest rooms first; they pay for it.",
+   "Turvey, if you say 'it'll flood' once more before the pudding, you can eat it in the cellar."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": "hh-bramblecote-inn",
+  "family_note": "Born a Bramblecote. Married to Turvey Bramblecote for thirty years; he moved in from the Sedgecombe burrow and took the household name. Their son Dill, twenty-eight, cooks for the inn. Her mother Nettle lives with them; her father Arno Bramblecote, who also took the name at marriage, died eleven winters ago. She has no brothers or sisters.",
+  "family": [
+   {
+    "id": "npc-turvey-bramblecote",
+    "relation": "spouse",
+    "note": "Turvey moved in from the Sedgecombe burrow at the marriage and took the Bramblecote household name."
+   },
+   {
+    "id": "npc-dill-bramblecote",
+    "relation": "child"
+   },
+   {
+    "id": "npc-nettle-bramblecote",
+    "relation": "parent"
+   }
+  ],
+  "others": [
+   {
+    "id": null,
+    "name": "Ottie Marlbank",
+    "relation": "neighbour and bargaining opponent",
+    "note": "owns the paddock east of the inn"
+   },
+   {
+    "id": null,
+    "name": "Ebbo Tallis",
+    "relation": "regular drover",
+    "note": "a human drover who has stayed at the Bramblecote for twenty years; his dog is Fly"
+   },
+   {
+    "id": null,
+    "name": "Hedley Furrow",
+    "relation": "builder",
+    "note": "the Copsey mason who drew the plan for the new wing"
+   }
+  ],
+  "availability": {
+   "status": "married",
+   "interest": "unavailable",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "up before light to let the drovers' dogs out and set the porridge; taproom and rooms all day; the cashbox and the slate after the last drover is abed",
+  "leisure": "her bantams at midday; the vale moot evenings; Copsey market on the first Market of each month",
+  "rest": "the family room behind the kitchen; Restday afternoons at the kitchen table with her mother when the drove is quiet"
+ },
+ "hooks": [
+  "Ottie Marlbank will not sell the paddock strip the Bramblecote's new wing needs for coin; she wants half the inn's stance fees for ten years, and Posy is deciding how hard to push.",
+  "The vale moot will choose at Harvest Home between mending the Wetherdip ford causeway and the new Pinchcombe bridge, and Posy is canvassing every household for the ford."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an ordinary innkeeper in working clothes and a moot gown; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-posy-bramblecote.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+    "environment": "the Bramblecote taproom: low curved ceiling of whitewashed earth and oak beams, a long scrubbed bar, slates of chalked sums, a round green door open to the drove road, two sheepdogs asleep by the hearth",
+    "pose": "standing behind the bar with fists on her hips, head tilted as if a drover has just spoken",
+    "expression": "broad welcoming grin, eyes already weighing the customer",
+    "framing": "top of the head to the knee, three-quarter view",
+    "lighting": "warm morning light through the round window and firelight from the hearth",
+    "constraints": [
+     "barefoot",
+     "three iron keys on the apron strings",
+     "birthmark high on the left cheek",
+     "moss-green kerchief"
+    ],
+    "negative": [
+     "shoes",
+     "fine jewellery",
+     "human-sized furniture behind her"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-posy-bramblecote.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+    "environment": "the inn yard at dusk, a drove of sheep milling in the walled stance beyond a gate, a big human drover with his crook",
+    "pose": "crouched to scratch a muddy collie's ears while holding up her other hand for the stance fee",
+    "expression": "laughing at the dog, eyes on the drover's purse",
+    "framing": "full figure, the drover cut off at the chest",
+    "lighting": "low orange dusk light",
+    "constraints": [
+     "the dog greeted before the drover",
+     "real sheep in the stance"
+    ],
+    "negative": [
+     "cattle stampede",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of greeting the dog first and her stance fees (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-posy-bramblecote.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+    "environment": "the kitchen table after closing, a tallow candle, the cashbox open, coins stacked in piles, the drovers' book open",
+    "pose": "counting copper into stacks with one finger, lips moving",
+    "expression": "tired and concentrating",
+    "framing": "waist up across the table",
+    "lighting": "single candle in a dark kitchen",
+    "constraints": [
+     "cashbox and drovers' book"
+    ],
+    "negative": [
+     "daylight",
+     "gold heaps"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her nightly count of the cashbox (personality.habits, schedule.work)."
+   },
+   {
+    "id": "npc-posy-bramblecote.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "An old brown wool kirtle with a sacking apron over it, sleeves rolled, the green kerchief, bare feet.",
+    "environment": "a wattle hen run behind the inn with speckled bantam hens and a strutting cockerel, a grain scoop",
+    "pose": "holding the speckled cockerel under one arm and inspecting its comb",
+    "expression": "fond and critical",
+    "framing": "full figure",
+    "lighting": "bright midday sun",
+    "constraints": [
+     "speckled bantams, small birds"
+    ],
+    "negative": [
+     "large farm hens",
+     "geese"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears an old kirtle and a sacking apron to clean out the hen run.",
+    "life_basis": "Her hobby of showing bantams at the Reaping Fair (living.hobby)."
+   },
+   {
+    "id": "npc-posy-bramblecote.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+    "environment": "the inn stair, narrow and turning, a walking stick fallen on the bottom step",
+    "pose": "halfway up the stair with one hand on the rail, looking upward",
+    "expression": "fear held tight, lips pressed together",
+    "framing": "head and shoulders, from below",
+    "lighting": "dim lamplight on the stair",
+    "constraints": [
+     "same kirtle and kerchief as the primary"
+    ],
+    "negative": [
+     "blood",
+     "a body"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-posy-bramblecote.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A dark green linen gown with a laced bodice and a white collar, a string of amber beads, the moss-green kerchief, bare feet.",
+    "environment": "the vale moot in a round-roofed halfling hall, households on benches, a chalk sketch of a causeway on a board",
+    "pose": "standing at a bench, pointing at the causeway sketch with a stub of chalk",
+    "expression": "persuasive, smiling with her teeth",
+    "framing": "full figure among seated halflings",
+    "lighting": "warm hall light from round windows",
+    "constraints": [
+     "ordinary halfling villagers, no named people"
+    ],
+    "negative": [
+     "royal court",
+     "human lords"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her moot gown to the vale moot (wardrobe.formal).",
+    "life_basis": "Her canvass for the ford causeway at the vale moot (history.facts local, living.long_term_concern)."
+   },
+   {
+    "id": "npc-posy-bramblecote.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A hooded oiled-wool cape over the rust-red kirtle, a wide straw hat, bare feet muddy to the ankle, a market basket on her arm.",
+    "environment": "the drove road in light rain, hedgerows and a stone milestone marked Copsey",
+    "pose": "striding with the basket on her arm, hat brim dripping",
+    "expression": "cheerful in spite of the rain",
+    "framing": "full figure",
+    "lighting": "grey drizzle light",
+    "constraints": [
+     "same face and birthmark"
+    ],
+    "negative": [
+     "horse",
+     "cart"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Travel wear for the monthly walk to Copsey market (wardrobe.travel)."
+   },
+   {
+    "id": "npc-posy-bramblecote.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A rust-red wool kirtle with the sleeves pushed to the elbow, a cream linen apron tied twice round the waist with a ring of three iron keys hanging from the strings, a moss-green kerchief over her hair, bare feet.",
+    "environment": "the kitchen table at night, a builder's plan unrolled and held flat by mugs, four rooms drawn in heavy chalk and one small chamber drawn faintly",
+    "pose": "pausing with the chalk over the faint chamber, the guest rooms finished",
+    "expression": "caught by her own thought, uneasy",
+    "framing": "waist up over the plan",
+    "lighting": "one lamp",
+    "constraints": [
+     "no named characters"
+    ],
+    "negative": [
+     "beaming grin"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her contradiction over the wing's plan (personality.contradiction, history.facts private)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00201"
+}

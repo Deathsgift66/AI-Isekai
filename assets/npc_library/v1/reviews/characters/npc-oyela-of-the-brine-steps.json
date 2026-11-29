@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-oyela-of-the-brine-steps",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:58:40+00:00",
+ "content_hash": "29658ff9e4311b5708d51ca3bf70e16d039f7c7026b8b63002c10d0e201d9b6a",
+ "contracts": {
+  "s37-merfolk-healer": "5aaeee903bb533b79c87395c3892b3aad0c1714223ab6d3429b7a41f8d6e5cbf"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "motif-fit",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Motif 0 'beautiful adult reef healer' is met by a very attractive merfolk healer of the rocky tidal shore; the setting is a tidal rock pool below a fish market rather than a reef, so role 14."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s37-merfolk-healer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Healer of the Low Pool below Skerrow fish market for fourteen years: stitching, drowning rescue, kelp dressings; no magic.",
+   "source_standard_evidence": "Motif 0 'beautiful adult reef healer': very attractive, apparent 30 (24-40), female; actual remedies, no automatic magic; open attractive adult, credible reserved_slow candidate.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

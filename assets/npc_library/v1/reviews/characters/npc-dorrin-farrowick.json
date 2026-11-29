@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-dorrin-farrowick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:06:36+00:00",
+ "content_hash": "0483fec5f31e8fce27fed4d0e908e2b6d0d0f5428b1bf6f4372272ba3b650312",
+ "contracts": {
+  "s21-bakers-son": "648d2ae1597d8c926b15612e253b3fb3cace10bb2a718cbb73113969ac9a4c40"
+ },
+ "findings": [
+  {
+   "id": "real-world-constellation",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Speech sample names 'the Plough', a real-world constellation name; consider an in-world name."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-bakers-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Baker's son who sweeps and shutters the shop, shapes honey rings on festival mornings; schooling at the Lantern temple; no adult labour.",
+   "source_standard_evidence": "Minor 14 (motif 4), PG throughout, both parents in household; independent aim (copyist) set against family oven.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

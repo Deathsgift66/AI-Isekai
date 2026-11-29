@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-shiranome-tamuro",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:35:09+00:00",
+ "content_hash": "b30133888b129c820e311694133bee910cd1ca06eae0f6dc4cbf1f06088ac403",
+ "contracts": {
+  "s08-younger-prince": "fa2f4e7da03a293541c179f7e62cbb44cfc3f61979bf2fba9cb1a98fd48ef3bc"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "unit-secret-ruling",
+   "severity": "warning",
+   "resolved": true,
+   "note": "u00801 secret-fact breach ruled and assigned to Ayuse, Yunoha and Odaku; Tamuro holds no secret fact and is unaffected."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-younger-prince": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The queen's second child and only son, thirteen; morning lessons with tutor Yorozane Hibu, tide tables, ship plans, a hoped-for naval-school place refused by his mother (facts[0-4]).",
+   "source_standard_evidence": "PG minor in ordinary island clothes in every slot, both parents as guardians, education and play; serious pupil motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

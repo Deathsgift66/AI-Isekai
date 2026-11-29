@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-benedin-ravensby",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:14:24+00:00",
+ "content_hash": "168006b8bef877e50f875625902a60eeeb0b9198bd26fb77735122f8c245a428",
+ "contracts": {
+  "s46-curse-insurance-broker": "330f9a443894381199dda0eb4fe99a715a43b73c6e71021d990b59b1f144b1c1"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-curse-insurance-broker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Writes curse policies for noble households fifteen years for the Aldermoor Assurance (facts[0]).",
+   "source_standard_evidence": "Motif 'noble household broker'; cannot lift or cast curses; the master decides claims (abilities.limits).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

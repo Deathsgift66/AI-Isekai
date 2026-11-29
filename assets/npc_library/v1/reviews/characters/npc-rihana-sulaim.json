@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-rihana-sulaim",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:59:34+00:00",
+ "content_hash": "7e43b0e1fe8ff19b5adc683d48e814bf588fba2724c70b19e848498dfaaec1d6",
+ "contracts": {
+  "s32-royal-spy": "dcb6650d953914a9286bc22351d7f1bf350cf2466d9fd679be5b737c6aa6ff53"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: 'walks the harbour wall' (walk:harbour family, 3 profiles) replaced by Restday mornings at her embroidery frame in habits[2], life_outside and schedule.rest; no harbour-wall residue in any field; embroidery is her established hobby and possession. Earlier note: office 'Master of Keys' echoes Junaid's booth sign; accepted."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Tibald Tunstall (0.154) role adjacency only."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s32-royal-spy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lady of the Dowager Princess's chamber for fifteen years and paid listener for the Master of Keys for nine; never writes reports; v02, v08.",
+   "source_standard_evidence": "Human woman, apparent 31, very attractive (src_women, src_attractive_women_apparent_22_35); sophisticated court-operative motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

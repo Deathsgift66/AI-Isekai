@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-maoru-of-the-glimmershoal",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:57:39+00:00",
+ "content_hash": "db204a3725e848e1088c32718313944bf2ad5de5beb70941eb2abab7f30c9671",
+ "contracts": {
+  "s28-mermaid-merman-diplomat": "24b64f572b64b1a1dbcde59aa0f92c072f0511bd6c5745e7a964353c006959ac"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate",
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s28-mermaid-merman-diplomat": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Land-speaker of the Glimmershoal to three harbour towns for eleven years (facts[0],[1]).",
+   "source_standard_evidence": "Pragmatic merfolk trade negotiator: the net line, the toll share and the mussel shelf his mandate forbids (facts[3],[4],[5]). Open, attractive, not forward.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

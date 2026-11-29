@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-durgash-of-the-iron-ferry",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:06:40+00:00",
+ "content_hash": "8df27fb7ee3bbfe64e4d908257a458d1c4d284bf34ff5bc418bf843e004cdf19",
+ "contracts": {
+  "s38-orc-civilian": "911f3c1f94cb225104d277358c2b6f3e5d46959588bb83bb1a0e13a06f9d9e3e"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Both hook specifics (half the children; renewal next year) now in facts; Restday; real contradiction; river renamed Kesh."
+  },
+  {
+   "id": "wardrobe",
+   "severity": "warning",
+   "resolved": true,
+   "note": "everyday and work wardrobe are identical text (technical 4). Fixed: work wardrobe now distinct (children's yard apron, chalk, slates)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired Iron Ferry crossing guard (28 years) with a ferry-chain hip injury; minds the clan's children and teaches them letters from the old toll lease.",
+   "source_standard_evidence": "Motif 4 'retired guard'; ordinary clan life, no automatic hostility; counts toward balanced_men/men.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

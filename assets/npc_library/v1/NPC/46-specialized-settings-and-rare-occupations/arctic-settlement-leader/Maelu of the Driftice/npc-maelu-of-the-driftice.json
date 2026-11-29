@@ -1,0 +1,563 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-maelu-of-the-driftice",
+ "status": "complete",
+ "identity": {
+  "full_name": "Maelu of the Driftice",
+  "preferred_name": "Maelu",
+  "titles": [
+   "Ice-reader of Frostharrow"
+  ],
+  "pronunciation": "MY-loo of the DRIFT-ice",
+  "aliases": [
+   "Maelu-who-counts-tides (the settlement children)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 70,
+  "life_stage": "adult",
+  "species": "merfolk",
+  "culture": "merfolk cold-coast shoal, leader of a mixed human and merfolk hunting settlement",
+  "origin": "raised in the Driftice, a small cold-water merfolk shoal off the northern ice coast; at the settlement of Frostharrow for forty years",
+  "social_class": "working; a hunter and the settlement's chosen leader, with no more goods than any other household",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "arctic settlement leader: leads Frostharrow, a cold-coast hunting settlement of humans and merfolk living on seal, cod and the oil trade, and decides each spring where the hunt may go",
+  "roles": [
+   "s46-arctic-settlement-leader"
+  ],
+  "engine_role": null,
+  "faction": "the settlement of Frostharrow",
+  "languages": [
+   "Common",
+   "the merfolk song-speech",
+   "the northern human speech"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "hamlet",
+    "frontier",
+    "sea"
+   ],
+   "site": "Frostharrow, a cluster of turf-and-whalebone longhouses on a shingle spit of the cold coast, its drying racks and oil house, the sea ice and the cold water beyond",
+   "availability": "on the shingle at low tide; on the ice edge with the hunters in spring; in the moot house in the evenings; in the water at dusk",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "height_cm": 181,
+  "build": "sleek, heavy-shouldered and deep-chested, thick through the neck, lean in the hips",
+  "body_build": "athletic",
+  "proportions": "very broad shoulders, long arms, large webbed hands, a thick neck",
+  "skin": "pale blue-grey and smooth, small dark scales scattered over the brow-line and the backs of the arms, three gill-slits low on each side of the throat",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black streaked with grey",
+   "length": "long",
+   "texture": "heavy and slick",
+   "style": "pulled back and bound in a single long tail with a sinew cord"
+  },
+  "eyes": {
+   "color": "black",
+   "shape": "large, round and dark all through, with a faint shine like a seal's"
+  },
+  "face": {
+   "structure": "wide and flat-boned, a heavy brow",
+   "brows": "thin and dark",
+   "nose": "short and blunt with narrow nostrils",
+   "lips": "a thin grave mouth",
+   "jaw": "wide and square"
+  },
+  "facial_hair": "none",
+  "grooming": "keeps his skin wet from the water bag every hour on land; smells of the sea and seal oil",
+  "species_features": "merfolk: dark scales over the brow-line and the backs of the arms, webbed hands, gill-slits low on the throat, legs on land that he must keep wet, a tail only in deep water",
+  "marks": [
+   "a ragged white scar across the right shoulder and upper arm from a walrus tusk, half hidden by the parka"
+  ],
+  "posture": "stands with his feet planted wide as if on moving ice, turned a little toward the sea",
+  "accessories": [
+   "a sealskin water bag on a cord at his hip",
+   "a bone-handled flensing knife",
+   "a whalebone net-needle in his parka"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "black",
+   "build": null,
+   "mark": "scar"
+  },
+  "attractiveness": "average",
+  "master": "A sleek, heavy-shouldered merfolk man of seventy with the look of forty-five, 181 cm tall, thick in the neck and chest, with long arms and large webbed hands. Pale blue-grey skin, small dark scales scattered over the brow-line and the backs of his arms, three gill-slits low on each side of the throat. A wide, flat-boned face with a heavy brow, a short blunt nose and a thin grave mouth. Large round eyes black all through, with a seal's faint shine. Long heavy black hair streaked with grey, bound in one tail with sinew. He wears a hooded grey sealskin parka with a white fox collar, sealskin trousers and boots, a water bag at his hip and a bone-handled knife."
+ },
+ "wardrobe": {
+  "everyday": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+  "work": "for the ice edge, the same with a white canvas over-smock against seal eyes; in the water a close sleeveless sealskin diving tunic, his sinew belt and knife",
+  "travel": "the same parka with a second fur and snow goggles of slotted bone, for the long sledge runs",
+  "formal": "a long coat of pale grey seal belly, sewn by his late wife with patterns of white and dark fur, for the spring moot and the oil traders",
+  "combat": null,
+  "seasonal": "in the short summer a light sealskin tunic without the parka",
+  "palette": "grey, white, dark brown",
+  "materials": "sealskin, fox fur, sinew, bone",
+  "quality": "well sewn, mended by the settlement's needlewomen",
+  "customs": "cold-coast hunter's dress, shared by the human and merfolk households alike",
+  "upkeep": "oils his skins himself at the start of the dark season"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "the safety of the whole settlement, human and merfolk",
+   "the old way the moot decides together in proper order",
+   "knowledge of the ice and the water, read with his own eyes"
+  ],
+  "fears": [
+   "leading the settlement onto ice that breaks",
+   "being the leader under whom Frostharrow splits in two"
+  ],
+  "goals": {
+   "short": [
+    "decide at the moot where the spring hunt goes",
+    "dive the Whalebone Shelf himself before he says anything about it"
+   ],
+   "long": [
+    "keep humans and merfolk in one settlement through the warming years",
+    "leave a reckoning of the ice that the next leader can read"
+   ]
+  },
+  "motivation": "Forty years ago the human hunters of Frostharrow pulled him out of a breaking floe; he means to see that the settlement that saved him does not break.",
+  "principles": [
+   "decide on what the sea shows, not on what you hope",
+   "the moot decides; the leader reads the ice",
+   "no one goes onto the ice alone"
+  ],
+  "strengths": [
+   "reads ice, current and weather better than anyone on the coast",
+   "patient and fair at the moot; both peoples trust him",
+   "a strong diver and seal hunter still"
+  ],
+  "weaknesses": [
+   "slow to decide and slower to tell anyone",
+   "keeps his own counsel until it is late",
+   "cannot bear to choose between the two peoples"
+  ],
+  "habits": [
+   "wets his forearms and neck from the sealskin water bag every hour he is on land",
+   "faces the sea when he speaks at the moot, with his back to the people",
+   "squats on his heels on the shingle rather than sit on any bench"
+  ],
+  "humor": "very rare and very dry; laughs once, at the sea",
+  "temperament": "serious, patient, grave and watchful",
+  "social": "respected by both peoples of Frostharrow; the human children follow him on the shingle; the oil traders find him hard to bargain with",
+  "authority": "is the authority and wears it heavily",
+  "strangers": "waits a full tide before he decides about them",
+  "kin": "widowed eleven years; a grown daughter in a merfolk shoal-city to the south sends news with the oil ships",
+  "threatened": "goes into the water",
+  "embarrassed": "looks out to sea",
+  "fortune": "shares it at the moot",
+  "public_face": "The grave merfolk leader of Frostharrow, who measures everything in tides, reads the ice for both peoples and decides each spring where the hunt may go.",
+  "private_self": "A widower who does not want to leave the cold water where his wife is buried under the cairn, and who is afraid his wish to stay is deciding for him.",
+  "contradiction": "He has told the moot all his life to decide on what the sea shows and not on what they hope, and he is keeping back a hopeful report of a new cod bank because he has not dived it and wants it to be true.",
+  "engine": {
+   "values": [
+    "safety",
+    "order",
+    "knowledge"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "measures time in tides"
+  },
+  "temperament_tags": [
+   "serious",
+   "stoic"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "grave and watchful, heavier every spring"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "Frostharrow kept whole, both peoples together, through the warming years"
+   },
+   "immediate_concern": "the moot when the ice breaks, Oddrun's call to move south, and Ylai's untested cod bank",
+   "long_term_concern": "that the ice will go altogether, and the settlement with it",
+   "everyday_flaw": {
+    "tag": "secretive",
+    "text": "keeps what he knows until he is sure, which is often too late"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "cannot choose between the two peoples, and lets the year choose for him"
+   },
+   "fear_tags": [
+    "change",
+    "responsibility"
+   ],
+   "value_tags": [
+    "community",
+    "nature",
+    "duty"
+   ],
+   "possession": "the whalebone net-needle his wife Weisa used for thirty years of nets, which he carries in his parka",
+   "food": {
+    "favourite": "raw seal liver cut warm on the ice the moment a seal is landed, shared round the hunters",
+    "disliked": "the traders' bread, which he says is sand you are meant to be grateful for"
+   },
+   "hobby": "laying a beach stone on the shingle every spring on the morning the ice breaks, with the tide-count since midwinter scratched on it; there are forty in the row",
+   "opinion": "The ice does not care what we want. We can choose what we do about it.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "being made to decide before the ice has shown itself"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "Weisa named at the moot to win an argument"
+    }
+   ],
+   "boundaries": "no one goes onto the spring ice without his word; no one moves the stones in his row",
+   "life_outside": "the cold water at dusk, his row of stones, the moot house, the cairn on the point where Weisa lies, news from his daughter with the oil ships"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "reading sea ice, current and weather",
+   "diving and seal hunting in cold water",
+   "leading a moot of two peoples",
+   "flensing and rendering seal oil"
+  ],
+  "limits": [
+   "must keep his skin wet; dries and sickens after a day on land without water",
+   "the land cold still bites him through the skins like anyone else",
+   "cannot read or write; keeps his reckoning in stones"
+  ]
+ },
+ "history": {
+  "biography": "Maelu was raised in the Driftice, a small merfolk shoal of the cold water off the northern ice coast. Forty years ago, at thirty, he was caught on a breaking floe in a spring gale, and human seal hunters from Frostharrow pulled him off it. He stayed. He married Weisa, a human net-maker of the settlement, and brought other Driftice merfolk to hunt with the humans: the merfolk dive for cod and seal under the ice, the humans hunt the floe and render the oil. For nineteen years the settlement's moot has chosen him leader. Weisa died eleven years ago of a chest sickness in the dark season and lies under the cairn on the point. Every spring he has laid a stone on the shingle the morning the ice breaks, and the row shows the ice going out a month earlier than when he came.",
+  "facts": [
+   {
+    "text": "Maelu of the Driftice has led Frostharrow, a hunting settlement of about ninety humans and fifty merfolk on the cold coast, for nineteen years, and decides each spring where the hunt may go.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The sea ice off Frostharrow now breaks up about a month earlier than when Maelu came forty years ago; his row of forty beach stones, one laid each spring, shows it.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The land-hunters, through Oddrun Ulfketilsdottir, want the settlement moved south to Kjalvik bay, three days' sail; the merfolk will not leave the cold water; the moot meets to decide when the ice breaks.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ylai of the Driftice, a merfolk diver, has told Maelu of a new cod bank on the Whalebone Shelf two days north in colder water; Maelu has not dived it himself and has not told the moot.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Maelu's wife Weisa, a human net-maker, died eleven years ago of a chest sickness in the dark season and is buried under the cairn on the point.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "the Ice-reader of Frostharrow: slow, fair, trusted by both peoples, and never wrong about the ice yet",
+  "resources": "a share of the settlement's catch and oil like any household, his longhouse, his kayak and harpoons, his row of stones",
+  "problems": [
+   "the moot and the move south",
+   "the untested cod bank",
+   "the early ice"
+  ]
+ },
+ "speech": {
+  "formality": "grave and plain",
+  "vocabulary": "ice words: the floe edge, a lead, rotten ice, the break-up, slack water",
+  "sentence_len": "short",
+  "tempo": "slow, with long pauses that are part of the sentence",
+  "directness": "plain",
+  "politeness": "courteous to everyone in the same measure",
+  "humor": "deadpan",
+  "accent": "Common with the merfolk lilt, the s's soft and the vowels long",
+  "gestures": [
+   "spreads one webbed hand flat and tilts it like a floe",
+   "points out to sea with his chin"
+  ],
+  "jargon": [
+   "the floe edge",
+   "a lead",
+   "rotten ice",
+   "the break-up",
+   "slack water"
+  ],
+  "angry": "very slow, each word separate",
+  "frightened": "goes to the water",
+  "excited": "counts the tides aloud",
+  "shifts": {
+   "authority": "the voice of the moot",
+   "friends": "a few more words and a rare dry joke",
+   "family": "gentle and short",
+   "strangers": "one question and a long look"
+  },
+  "samples": [
+   "Two hundred tides since midwinter, and the lead is already open past the point. When I came it held till three hundred.",
+   "Oddrun, I hear you. Kjalvik is warm. Kjalvik is three days. My people will not breathe in Kjalvik water.",
+   "Ylai says cod. Ylai is young and wants it to be cod. So do I. That is why I will go and look before I say it."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Maelu is a widower: his wife Weisa, a human net-maker of Frostharrow, died eleven years ago of a chest sickness in the dark season. Their one daughter, grown, lives in a merfolk shoal-city to the south and sends news with the oil ships. His own parents are dead; cousins remain in the Driftice shoal. He lives alone in his longhouse at Frostharrow and is not looking to marry again.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Oddrun Ulfketilsdottir",
+    "relation": "spokeswoman of the land-hunters",
+    "note": "wants the settlement moved south to Kjalvik"
+   },
+   {
+    "id": null,
+    "name": "Ylai of the Driftice",
+    "relation": "young merfolk diver",
+    "note": "reported the cod bank on the Whalebone Shelf"
+   },
+   {
+    "id": null,
+    "name": "Weisa",
+    "relation": "late wife",
+    "note": "human net-maker; buried under the cairn on the point"
+   }
+  ],
+  "availability": {
+   "status": "widowed",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "with Weisa it was a winter of mending her nets in silence beside her before he spoke; he is not looking now",
+   "when_attracted": "sits near the person in silence and brings them the first fish",
+   "expectations": "someone who would let him be quiet",
+   "openness": "closed",
+   "boundaries": "widowed and not seeking; does not discuss it",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "not looking; he would say so and look out to sea"
+  }
+ },
+ "schedule": {
+  "work": "the shingle and the drying racks at low tide; the floe edge with the hunters in spring; the oil house in summer when the traders come; the moot house in the evenings",
+  "leisure": "the cold water at dusk; his row of stones; the cairn on the point",
+  "rest": "his longhouse, by the seal-oil lamp; in the water when the land air dries him"
+ },
+ "hooks": [
+  "The sea ice off Frostharrow now breaks up about a month earlier than when Maelu came; the land-hunters, through Oddrun Ulfketilsdottir, want the settlement moved south to Kjalvik bay, three days' sail, the merfolk will not leave the cold water, and the moot meets to decide when the ice breaks.",
+  "Ylai of the Driftice has told Maelu of a new cod bank on the Whalebone Shelf two days north in colder water, which could feed Frostharrow without a move; Maelu has not dived it himself and has not told the moot."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a settlement leader in furs on the ice and the shore.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-maelu-of-the-driftice.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "a grey shingle spit on a cold coast, turf-and-whalebone longhouses and fish-drying racks behind, broken sea ice on dark water",
+    "pose": "standing with his feet planted wide, turned a little toward the sea, hood down",
+    "expression": "grave, watchful, measuring the ice",
+    "framing": "half figure",
+    "lighting": "low pale arctic light",
+    "constraints": [
+     "pale blue-grey skin",
+     "gill-slits low on the throat",
+     "webbed hands",
+     "grey-streaked black hair in one long tail",
+     "black eyes with a faint shine"
+    ],
+    "negative": [
+     "tail",
+     "fins",
+     "armour",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "the edge of sea ice over black water, hunters in white smocks with harpoons spread along the floe, a seal breathing-hole",
+    "pose": "crouched at the floe edge with a harpoon, watching the water, one hand raised to hold the others still",
+    "expression": "utter stillness and focus",
+    "framing": "full figure, crouching",
+    "lighting": "cold blue morning",
+    "constraints": [
+     "white canvas over-smock over the parka"
+    ],
+    "negative": [
+     "blood",
+     "dead seals"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "White over-smock for the hunt at the floe edge (wardrobe.work).",
+    "life_basis": "Leading the spring hunt at the ice edge (history.facts public, occupation)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "inside a long turf-and-whalebone house, a stone seal-oil lamp burning, nets hanging from the rafters",
+    "pose": "sitting cross-legged by the lamp, wetting his forearms from the sealskin water bag",
+    "expression": "tired and quiet",
+    "framing": "full figure, seated",
+    "lighting": "yellow oil-lamp glow",
+    "constraints": [
+     "parka hood down",
+     "water bag in hand"
+    ],
+    "negative": [
+     "windows",
+     "furniture"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Keeping his skin wet every hour on land (personality.habits, abilities.limits)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "a shingle beach at dawn after the ice has broken, a long row of rounded stones laid in a line, floes drifting offshore",
+    "pose": "kneeling at the end of the row, setting down a new stone, a bone scratcher in his other hand",
+    "expression": "solemn and private",
+    "framing": "full figure, kneeling",
+    "lighting": "grey dawn",
+    "constraints": [
+     "the stones scratched with tally marks"
+    ],
+    "negative": [
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Laying a stone each spring the morning the ice breaks (living.hobby)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "a rocky point above the sea at dusk, a stone cairn, open water beyond",
+    "pose": "standing beside the cairn with one webbed hand on its top stone, looking north over the water",
+    "expression": "grief and doubt held still",
+    "framing": "half figure",
+    "lighting": "cold blue dusk over the water",
+    "constraints": [
+     "same parka, collar, water bag and knife as the primary"
+    ],
+    "negative": [
+     "tears",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Weisa's cairn and the untested cod bank to the north (history.facts private, personality.private_self)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "a crowded moot house of turf and whalebone, humans in sealskin and merfolk in seal-belly coats seated round a central lamp, a broad human woman standing to speak",
+    "pose": "standing with his back to most of the room, facing the smoke-hole toward the sea, listening",
+    "expression": "grave, weighing every word",
+    "framing": "half figure, the moot in frame",
+    "lighting": "lamp glow and smoke",
+    "constraints": [
+     "both peoples present",
+     "the human woman a strong middle-aged hunter"
+    ],
+    "negative": [
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The moot where Oddrun Ulfketilsdottir argues for Kjalvik (history.facts local)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A close-fitting sleeveless sealskin diving tunic, a sinew belt with his bone-handled knife, his hair bound back.",
+    "environment": "under clear cold water beneath sea ice, pale light coming through the ice above, a shoal of cod below",
+    "pose": "swimming down strongly, his legs become a long grey merfolk tail in the deep water, one webbed hand reaching ahead",
+    "expression": "at ease and fully alive",
+    "framing": "full figure underwater",
+    "lighting": "green light through the ice",
+    "constraints": [
+     "the deep-water tail grey and finely scaled",
+     "gill-slits open on the throat"
+    ],
+    "negative": [
+     "bubbles from the mouth",
+     "parka"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "A sealskin diving tunic for the water (wardrobe.work).",
+    "life_basis": "Diving under the ice with the merfolk hunters (abilities.skills, schedule.leisure)."
+   },
+   {
+    "id": "npc-maelu-of-the-driftice.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long hooded parka of grey sealskin, the fur turned out, belted with plaited sinew over a sealskin tunic and close trousers, knee-high sealskin boots with soles of bearded-seal hide, a fringed collar of white fox at the hood, a sealskin water bag slung on a cord at his hip, and a short bone-handled flensing knife at his belt.",
+    "environment": "a spring gale forty years ago, a breaking ice floe tipping in dark heaving water, human hunters in a skin boat reaching out",
+    "pose": "a younger Maelu clinging to the tilting floe edge, reaching for a human hunter's outstretched hand",
+    "expression": "desperate, fierce",
+    "framing": "full figure, the boat in frame",
+    "lighting": "storm light",
+    "constraints": [
+     "shown at thirty, hair all black",
+     "merfolk legs, not tail, on the ice"
+    ],
+    "negative": [
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Being pulled off a breaking floe by the Frostharrow hunters, the reason he stayed (history.biography, personality.motivation)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00708"
+}

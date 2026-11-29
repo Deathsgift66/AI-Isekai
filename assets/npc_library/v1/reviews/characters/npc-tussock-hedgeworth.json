@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-tussock-hedgeworth",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:52:39+00:00",
+ "content_hash": "0974f39a2e4e611f1951056eb50a8ef88d38fa10f00a7b536140f68c31ba60f9",
+ "contracts": {
+  "s06-academy-groundskeeper": "426c32fb1a739bc52cc76f008e027d6257fda2613bc0d8f9d7f75d95227527b8"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Engine tic \"says 'in a bit'\" is identical to npc-gorn-hadley (different role; -1 originality, accepted as cross-role flag)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "living.long_term_concern describes last month's broken wrist, an immediate matter (-1 personality)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-groundskeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head groundskeeper of the Carrowmede walled gardens for twenty years after twelve as under-gardener (facts[0]); potting shed, gourd patch and the orchard wall.",
+   "source_standard_evidence": "Halfling man 61, apparent 55; horticultural caretaker motif with the lazy temperament the brief asks for (the second gardener, the unreported orchard wall: facts[2], facts[4]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

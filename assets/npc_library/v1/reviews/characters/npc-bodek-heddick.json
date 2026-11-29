@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-bodek-heddick",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:51:31+00:00",
+ "content_hash": "55c450705fd2788d779771c9ee1f8502f9e055354356aeb1479f6be98a9b2774",
+ "contracts": {
+  "s35-town-child": "361001c87f6d9c4a35d496dd08a3a0dc23326269461f4a23a77b333724e3ed95"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Brinemouth throughout; Dannick Marsden matches Dornan's file."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-town-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the games of tag and stick-ball in the alley behind Pail Lane and changes the rules when his side is losing. (facts[0])",
+   "source_standard_evidence": "Motif 'energetic games enthusiast'; Three variants per motif; balanced genders; actual neighborhood and guardian.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

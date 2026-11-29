@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-dorozha-of-the-willowgarth",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-8",
+ "timestamp": "2026-11-26T17:00:02+00:00",
+ "content_hash": "4f2150163b36e9935f9725679ee620d685416b81409824eeaff868f77da4e215",
+ "contracts": {
+  "s15-physician-doctor": "9a876eb816ca44c830aa437c00d91a02f27e3ae266a9d1715fa4742a1ef6b741",
+  "s42-gentle-giant-orc-healer": "6eb0d62e48da7602f5b3e1d8f3f98b8744bde8b50e9b50d7a1a381dbc26e5c86"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b8-8, whole profile read after final fix rounds, compared with git b64dbd43..working tree): canonical weekdays only; every hook backed by explicit history.facts; no fabricated past; slot 05 clothing equals slot 01; no juvenile terms for an adult; slot 08 canon label honest; no residue of replaced wording; no new repetition."
+  },
+  {
+   "id": "fix-slot08",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 is the established Tenpenny Lock night (facts[3]); pose and constraint now kneel at the bedside, matching posture, habits[0] and tic; wardrobe_change_reason cites wardrobe.work; PG negatives."
+  },
+  {
+   "id": "fix-premise",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Licensing premise replaced by the burial club vote and Hettel Ebbrell's charge, unique in NPC/; all hook details in facts[3]-[6]."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-physician-doctor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Physician of the free Lockyards clinic, trained twelve years under Bellamine Quintrell, twenty-one years there (facts[0-1]); triage on the Tenpenny Lock night (facts[3],[6]).",
+   "source_standard_evidence": "Motif 3 'urban clinic doctor'; apparent 40, adult.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s42-gentle-giant-orc-healer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Enormous orc (208 cm) who kneels or sits on her stool at every patient's height, soft-voiced, free clinic healer (appearance.posture, habits[0], tic).",
+   "source_standard_evidence": "Motif 2 'soft-spoken clinic healer'; canonical orc anatomy (tusks, grey-green skin); medicine from physicians' books, no magic.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

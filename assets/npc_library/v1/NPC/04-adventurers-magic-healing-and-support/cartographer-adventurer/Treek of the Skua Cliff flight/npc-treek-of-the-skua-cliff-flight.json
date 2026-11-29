@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-treek-of-the-skua-cliff-flight",
+ "status": "complete",
+ "identity": {
+  "titles": [],
+  "pronunciation": "TREEK of the SKEW-a CLIFF flight",
+  "aliases": [
+   "Treek the Surveyor"
+  ],
+  "pronoun": "he",
+  "culture": "wingfolk sea-cliff flight, adventuring out of a guild city",
+  "origin": "the Skua Cliff eyrie on the western sea-cliffs",
+  "social_class": "working; a copper-rank cartographer paid by the survey, now at half fee",
+  "occupation": "guild cartographer and route surveyor, copper rank",
+  "engine_role": null,
+  "faction": "Adventurers' Guild of Tessering, copper rank; sells surveys to the guild library",
+  "languages": [
+   "Common",
+   "the wingfolk call-speech of the western eyries"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "wilderness"
+   ],
+   "site": "a rented attic room with a roof hatch on Chandlers' Steps, Tessering; the guild library; the Quarrel Cut ravine on his free days",
+   "availability": "surveying for hire on weekdays when there is work; at the Quarrel Cut on every free day",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "full_name": "Treek of the Skua Cliff flight",
+  "preferred_name": "Treek",
+  "gender": "male",
+  "age": 29,
+  "life_stage": "young_adult",
+  "species": "wingfolk",
+  "roles": [
+   "s04-cartographer-adventurer",
+   "s05-adventurer-searching-for-a-former-party"
+  ],
+  "class_band": "working",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "height_cm": 168,
+  "build": "light and narrow, long-armed, hollow-boned",
+  "body_build": "slender",
+  "proportions": "long arms with wing-membranes from wrist to flank, a narrow chest, thin strong legs ending in taloned feet",
+  "skin": "pale weathered tan on the face, the rest covered in fine feathers",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "dark brown",
+   "length": "a crest of feathers to the nape",
+   "texture": "stiff flight-feathers",
+   "style": "a swept-back crest of dark brown feathers flecked with cream, flattened when he is ashamed"
+  },
+  "eyes": {
+   "color": "black",
+   "shape": "round and very bright, with a fine pale ring round each"
+  },
+  "face": {
+   "structure": "narrow and sharp, with high cheekbones",
+   "brows": "short dark feathered brows",
+   "nose": "long and thin with a slight hook",
+   "lips": "thin and pale",
+   "jaw": "narrow, tapering to a small chin"
+  },
+  "facial_hair": "none",
+  "species_features": "wingfolk feathered crest and forearms in skua brown flecked with cream, wing-membranes from arm to flank, taloned feet",
+  "marks": [
+   "a healed notch torn from the trailing edge of the left wing-membrane",
+   "ink stains on the feathers of his right forearm"
+  ],
+  "posture": "stands slightly forward on the balls of his feet, head tilted to look at things with one eye",
+  "grooming": "preens his crest every morning; feathers neat except when he has been in the Cut",
+  "accessories": [
+   "brass sighting compass with a cracked lid",
+   "flat leather map-case",
+   "copper rank plate"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "black",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A wingfolk man of twenty-nine, 168 cm, light and narrow and long-armed, with brown wing-membranes from wrist to flank and thin legs ending in taloned feet. A swept-back crest of dark brown feathers flecked with cream; feathered forearms the same skua brown. Round, very bright black eyes with a fine pale ring; a narrow sharp face with high cheekbones, a long thin slightly hooked nose and thin pale lips. Weathered pale tan face; a healed notch torn from the left wing-membrane and ink on his right forearm feathers. He wears a brown oiled-leather jerkin laced open at the sides, a flat map-case across his chest and a brass compass on a cord.",
+  "attractiveness": "average",
+  "apparent_age": 29
+ },
+ "wardrobe": {
+  "everyday": "A long open-sided grey wool tabard belted over a cream linen shirt cut for wings, leather breeches, bare taloned feet, a satchel of paper and inks.",
+  "work": "A short sleeveless jerkin of brown oiled leather laced at the sides so the wing-membranes hang free, a cream linen shirt with the sleeves cut away at the shoulder, close leather breeches, bare taloned feet, a flat leather map-case across his chest and a brass sighting compass on a cord.",
+  "travel": "the work kit with a short oiled cape fastened at the throat that he sheds before gliding, and a rope and pitons in a bag",
+  "formal": "a grey linen tabard embroidered at the hem with the Skua Cliff flight's wave pattern, worn to the eyrie's singing-out",
+  "combat": "the work kit; he carries a long knife and avoids fighting",
+  "seasonal": "a quilted vest under the jerkin in winter; feathers fluffed out on cold ridges",
+  "palette": "brown, cream and grey",
+  "materials": "oiled leather, linen, wool",
+  "quality": "plain and well cut for wings, by a tailor who serves the courier-roost",
+  "customs": "owns only what he can carry aloft, in the wingfolk way; his maps are the exception",
+  "upkeep": "oils the jerkin after every wet day in the Cut"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 2,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": -1,
+   "sociability": -1
+  },
+  "values": [
+   "loyalty to the party he failed, which means finding Gunnora whatever it costs",
+   "a map that shows what is there and nothing else, which is order of a kind",
+   "learning the ground properly, by eye and on foot"
+  ],
+  "fears": [
+   "that Gunnora Coldstream is dead in the Quarrel Cut because of his survey",
+   "that he will never trust his own maps again"
+  ],
+  "goals": {
+   "short": [
+    "follow the ferryman's sighting at Haig's Ford",
+    "re-survey the Quarrel Cut so the library pays him full fee again"
+   ],
+   "long": [
+    "find out what happened to Gunnora Coldstream",
+    "map the whole Wealdmarch from the ridges, honestly"
+   ]
+  },
+  "motivation": "He made one mark on one map that may have killed someone, and he cannot do anything else until he knows.",
+  "principles": [
+   "mark only what you have seen yourself",
+   "date every line on a map",
+   "a missing person is missing until there is a body"
+  ],
+  "strengths": [
+   "reads ground from a height better than anyone at the guild",
+   "patient, exact draughtsman",
+   "far sight: can read a banner at a mile on a clear day"
+  ],
+  "weaknesses": [
+   "spends every free day and every coin on the search",
+   "doubts his own work now, and slows to a crawl",
+   "will not ask for help, and pays for it instead"
+  ],
+  "habits": [
+   "names the wind before answering",
+   "dates every line he draws",
+   "preens his crest flat when he is ashamed"
+  ],
+  "humor": "gentle and rare; mostly about the stupidity of walking",
+  "temperament": "earnest, serious and quiet; dutiful to the point of exhausting himself",
+  "social": "liked by the guild library staff and few others; most parties find him grim since the Cut",
+  "authority": "respectful and honest, even when honesty costs him",
+  "strangers": "polite, looks at them with one eye, asks where they have walked",
+  "kin": "sends a summary of each season's surveys to the Skua Cliff wind-reader, as is owed",
+  "threatened": "goes up: to a roof, a tree, a ledge",
+  "embarrassed": "flattens his crest and looks at the floor",
+  "fortune": "spends it on the search: ropes, Dulcie's fee, a ferry",
+  "public_face": "The wingfolk surveyor whose maps the library used to trust, now out at the Quarrel Cut every free day.",
+  "private_self": "A man who reads his own survey of the Cut every night looking for the mistake, and has not found one.",
+  "contradiction": "He insists a map must show only what was seen, yet he searches the Cut on the strength of a buckle and a ferryman's story he has seen nothing of.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "order",
+    "knowledge"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "names the wind before answering"
+  },
+  "temperament_tags": [
+   "earnest",
+   "quiet"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "quiet and preoccupied, steadier with a pen in his hand"
+   },
+   "ambition": {
+    "tag": "redemption",
+    "text": "to find out what happened to Gunnora Coldstream and to make maps people trust again"
+   },
+   "immediate_concern": "the guild library pays him half fee until he re-surveys the Quarrel Cut, and the search is eating what is left",
+   "long_term_concern": "that he will be the surveyor who got a swordswoman killed for the rest of his life",
+   "everyday_flaw": {
+    "tag": "overcautious",
+    "text": "checks a line three times and misses delivery dates"
+   },
+   "significant_flaw": {
+    "tag": "self_pity",
+    "text": "quietly believes he deserves every bit of the blame and will not hear otherwise"
+   },
+   "fear_tags": [
+    "failure",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "honesty",
+    "loyalty",
+    "duty"
+   ],
+   "possession": "a brass sighting compass with a cracked lid, bought with his first survey fee",
+   "food": {
+    "favourite": "hard-boiled gull eggs with coarse salt, as on the Skua Cliff",
+    "disliked": "roast pigeon, which he says is too near to eating a cousin"
+   },
+   "hobby": "brewing his own inks from oak galls, soot and iron, and testing them against rain on the roof",
+   "opinion": "Parties pay for maps and then do not read the dates on them.",
+   "triggers": [
+    {
+     "tag": "the_past_raised",
+     "text": "the Quarrel Cut mentioned as a joke"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "false sightings sold to him for coin"
+    }
+   ],
+   "boundaries": "will not sell a survey he has not walked; will not be shut in a room without a window",
+   "life_outside": "brews inks on his attic roof, sits on the courier-roost tower with other wingfolk, and glides the Quarrel Cut from the ridge on every free day"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "surveying from ridges and towers, and gliding valleys to see the ground below",
+   "map drawing and route notes",
+   "far sight and reading coming weather",
+   "rope work on cliffs"
+  ],
+  "limits": [
+   "glides but cannot climb the air or carry anyone; every glide means a walk back up",
+   "maps only what he has seen; no magic",
+   "poor fighter"
+  ]
+ },
+ "history": {
+  "biography": "Treek was hatched and raised on the Skua Cliff, a sea-cliff eyrie of the western coast, where he learned to read wind and ground before he could write. At twenty-two he came to Tessering with the courier-roost and stayed to survey routes for the guild, selling his surveys to the guild library. For three years he travelled as surveyor with the Pikestaff party. Fourteen months ago, crossing the Quarrel Cut on the line his survey had marked safe, the party's swordswoman Gunnora Coldstream went down a side gully after a sound and did not come back. No body was found. The Pikestaff party broke up within the season. The guild library marked his surveys unreliable and now pays him half fee for them. Since then he has spent every free day at the Cut, gliding the valley from the ridge and walking back up, following whatever he can learn.",
+  "facts": [
+   {
+    "text": "Copper-rank surveyor of the Tessering guild for seven years; three years with the Pikestaff party.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Fourteen months ago Gunnora Coldstream vanished in the Quarrel Cut, on the line Treek's survey had marked safe to cross; no body was found.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The guild library marked his surveys unreliable and pays him half fee for them until he re-surveys the Quarrel Cut.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "A charcoal-burner found a sword-belt buckle stamped with Gunnora's mark in the stream below the Cut last month.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ludo Haig, the ferryman at Haig's Ford, says a tall woman with her arm in a sling crossed two weeks after Gunnora vanished and paid in copper.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Pays Dulcie Hartshorn two silver a day to rope down the walls of the Quarrel Cut on his search days.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a good surveyor with one bad map; respected, pitied, avoided",
+  "resources": "half-fee surveys, a compass, a roof hatch, the goodwill of the library clerks",
+  "problems": [
+   "half pay",
+   "the cost of the search",
+   "a guilt he will not set down"
+  ]
+ },
+ "speech": {
+  "formality": "careful and correct",
+  "vocabulary": "surveyor's terms, wind and ground words",
+  "sentence_len": "medium",
+  "tempo": "slow and deliberate",
+  "directness": "honest to a fault",
+  "politeness": "consistently courteous",
+  "humor": "rare, gentle, about walking",
+  "accent": "the clipped wingfolk call-speech, sharp on the t and k, long on the ee",
+  "gestures": [
+   "tilts his head to look with one eye",
+   "traces lines in the air with one finger"
+  ],
+  "jargon": [
+   "bearing",
+   "ridge line",
+   "dead ground",
+   "marked safe"
+  ],
+  "angry": "goes silent and leaves by the nearest high place",
+  "frightened": "speaks very precisely",
+  "excited": "talks fast about ground and lines, and forgets to eat",
+  "shifts": {
+   "authority": "formal and exact",
+   "friends": "softer, more humour",
+   "family": "call-speech, brief and dutiful",
+   "strangers": "polite and watchful"
+  },
+  "samples": [
+   "West wind, dropping. The line I marked runs here, along the shelf. She went down there, into the gully, which I never marked at all.",
+   "I will not sell you that route. I have not walked it since the spring floods. Come back in a week.",
+   "Two silver a day, Dulcie, and I hold the rope myself. I check it before you do."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His parents and four siblings live on the Skua Cliff eyrie with the rest of the flight; all are alive. He sends the flight's wind-reader a summary of his surveys each season. Unmarried; he lives alone in an attic on Chandlers' Steps.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-dulcie-hartshorn",
+    "name": "Dulcie Hartshorn",
+    "relation": "hired to rope down the Cut on search days",
+    "note": "pays her two silver a day; trusts her work more than she does"
+   },
+   {
+    "id": null,
+    "name": "Gunnora Coldstream",
+    "relation": "former party-mate, missing",
+    "note": "the Pikestaff party's swordswoman, missing in the Quarrel Cut for fourteen months"
+   },
+   {
+    "id": null,
+    "name": "Ludo Haig",
+    "relation": "ferryman at Haig's Ford",
+    "note": "says a tall woman with her arm in a sling crossed after Gunnora vanished"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would show someone a view he found, and later a map of it with her name in the margin",
+   "when_attracted": "talks more, and about ground and weather, which is how he says anything",
+   "expectations": "someone who does not mind a roof hatch left open and long absences on ridges",
+   "openness": "guarded",
+   "boundaries": "nothing until he knows what happened to Gunnora; he does not court a party-mate",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "nods, says he understands, and goes up onto the roof for the evening"
+  }
+ },
+ "schedule": {
+  "work": "surveys for hire on workdays when the library or a party will pay; delivers to the guild library on Midweek",
+  "leisure": "the Quarrel Cut on every free day; brewing inks on the roof in the evenings",
+  "rest": "his attic on Chandlers' Steps with the roof hatch open; asleep late, up at first light"
+ },
+ "hooks": [
+  "Ludo Haig, the ferryman at Haig's Ford, says a tall woman with her arm in a sling crossed two weeks after Gunnora Coldstream vanished in the Quarrel Cut, and a charcoal-burner found a buckle stamped with her mark in the stream below the Cut last month.",
+  "The guild library pays Treek half fee for his surveys until he re-surveys the Quarrel Cut, which his survey had marked safe to cross."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: work leathers and plain clothes; no injury shown beyond an old notch in a wing.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of brown oiled leather laced at the sides so the wing-membranes hang free, a cream linen shirt with the sleeves cut away at the shoulder, close leather breeches, bare taloned feet, a flat leather map-case across his chest and a brass sighting compass on a cord.",
+    "environment": "the roof of a city tower above Tessering, chimneys and a river below, map-case open on the parapet",
+    "pose": "crouched on the parapet with one wing-membrane half spread for balance, compass raised to one eye",
+    "expression": "intent, head tilted, one eye on the distance",
+    "framing": "full figure, three-quarter view",
+    "lighting": "clear morning with long shadows",
+    "constraints": [
+     "dark brown crest flecked with cream",
+     "notch in the left wing-membrane",
+     "taloned bare feet"
+    ],
+    "negative": [
+     "true flight high in the sky",
+     "bird head",
+     "feathered wings growing from the back"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of brown oiled leather laced at the sides so the wing-membranes hang free, a cream linen shirt with the sleeves cut away at the shoulder, close leather breeches, bare taloned feet, a flat leather map-case across his chest and a brass sighting compass on a cord.",
+    "environment": "a ridge above a forested valley, a wide view, a drawing board pinned with paper on a flat rock",
+    "pose": "seated on the rock drawing a contour line, glancing up at the valley",
+    "expression": "absorbed in the line he is drawing",
+    "framing": "medium shot",
+    "lighting": "bright high-country daylight",
+    "constraints": [
+     "real survey paper with dated lines"
+    ],
+    "negative": [
+     "magic map"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His survey work for the guild library (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long open-sided grey wool tabard belted over a cream linen shirt cut for wings, leather breeches, bare taloned feet, a satchel of paper and inks.",
+    "environment": "his attic room, a roof hatch open to the sky, maps pinned on every beam, a narrow bed",
+    "pose": "standing at the table reading an old survey sheet by lamplight, crest flattened",
+    "expression": "tired and searching",
+    "framing": "waist up",
+    "lighting": "lamplight with night sky through the hatch",
+    "constraints": [
+     "the Quarrel Cut survey on the table"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in the evening in his everyday tabard (wardrobe.everyday).",
+    "life_basis": "His nightly re-reading of the Cut survey (personality.private_self)."
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long open-sided grey wool tabard belted over a cream linen shirt cut for wings, leather breeches, bare taloned feet, a satchel of paper and inks.",
+    "environment": "his attic roof, small clay pots of black ink lined on the leads, strips of paper weighted with stones",
+    "pose": "kneeling and dabbing ink on a paper strip, a rain cloud coming",
+    "expression": "quietly content",
+    "framing": "full figure",
+    "lighting": "grey light before rain",
+    "constraints": [
+     "oak galls in a bowl"
+    ],
+    "negative": [
+     "modern pens"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Home on the roof in his everyday tabard (wardrobe.everyday).",
+    "life_basis": "His hobby of brewing inks and testing them against rain (living.hobby)."
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of brown oiled leather laced at the sides so the wing-membranes hang free, a cream linen shirt with the sleeves cut away at the shoulder, close leather breeches, bare taloned feet, a flat leather map-case across his chest and a brass sighting compass on a cord.",
+    "environment": "the floor of a narrow rocky ravine, a stream, a side gully choked with fallen stones",
+    "pose": "standing at the mouth of the gully with his wings folded tight, one hand on the rock",
+    "expression": "grief held very still, crest flat",
+    "framing": "head and shoulders",
+    "lighting": "cold shadow in the ravine",
+    "constraints": [
+     "no body",
+     "same face and crest"
+    ],
+    "negative": [
+     "tears streaming"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long open-sided grey wool tabard belted over a cream linen shirt cut for wings, leather breeches, bare taloned feet, a satchel of paper and inks.",
+    "environment": "the courier-roost on a Tessering tower, wingfolk couriers resting on perches and ledges, satchels",
+    "pose": "perched on a ledge among the couriers, listening, his knees drawn up",
+    "expression": "quiet, half smiling",
+    "framing": "medium shot",
+    "lighting": "late afternoon sun",
+    "constraints": [
+     "ordinary courier wingfolk, no named companions"
+    ],
+    "negative": [
+     "flight in the sky"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "An evening with the couriers in his everyday tabard (wardrobe.everyday).",
+    "life_basis": "His evenings with the other wingfolk at the courier-roost (living.life_outside)."
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A grey linen tabard embroidered at the hem with the Skua Cliff flight's wave pattern, belted with a plaited cord, bare taloned feet, his crest preened smooth.",
+    "environment": "a windy sea-cliff ledge above white water, other wingfolk gathered in a ring",
+    "pose": "standing in the ring with his hands open, about to sing his season's account",
+    "expression": "formal and nervous",
+    "framing": "full figure",
+    "lighting": "bright sea light",
+    "constraints": [
+     "same crest colours and notched membrane"
+    ],
+    "negative": [
+     "map-case"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The eyrie's singing-out, for which he wears the flight's tabard (wardrobe.formal)."
+   },
+   {
+    "id": "npc-treek-of-the-skua-cliff-flight.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A short sleeveless jerkin of brown oiled leather laced at the sides so the wing-membranes hang free, a cream linen shirt with the sleeves cut away at the shoulder, close leather breeches, bare taloned feet, a flat leather map-case across his chest and a brass sighting compass on a cord.",
+    "environment": "the lip of the Quarrel Cut at dawn, mist in the ravine below, the far ridge lit",
+    "pose": "launching into a glide from the edge, wing-membranes spread wide, map-case strapped tight",
+    "expression": "set and determined",
+    "framing": "full figure, wide view of the ravine",
+    "lighting": "dawn light",
+    "constraints": [
+     "a downward glide, not climbing flight"
+    ],
+    "negative": [
+     "soaring above clouds"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His free-day search of the Quarrel Cut by gliding the valley (schedule.leisure, abilities.limits)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00304"
+}

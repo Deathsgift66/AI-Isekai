@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-myrevan-of-house-vaesoril",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:10:21+00:00",
+ "content_hash": "bad184b0c59b92f1f33e94215a833297ae3ee3947d455aaa921a0be639fe395e",
+ "contracts": {
+  "s25-resin-collector": "c75cf0f8fe3794758c2375ff1c30dd4d93386394134794fe89be625a0cd4114e"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s25-resin-collector": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Taps Lowbarrow larches for clear resin forty years, sells to factor Belcourt (facts[0]); handshake tapping rights (facts[1]).",
+   "source_standard_evidence": "Motif 'beastkin or high elf specialty-resin gatherer': high elf; no magic in the resin (abilities.limits).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

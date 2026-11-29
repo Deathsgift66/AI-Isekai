@@ -1,0 +1,35 @@
+{
+ "_example": "EXAMPLE character review body for `review-character`. Animals carry no romance, availability, attractiveness or adult evidence token (NPC-12). Scores are the NPC-28 rubric sheet (the tool computes the total and status).",
+ "evidence": [],
+ "role_evidence": {
+  "s43-inn-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The inn cat of a named inn with a named caregiver; actual behaviour (ratting, territory, routine) recorded in the nature block.",
+   "source_standard_evidence": "kind:cat from packs.json (animal class, library-only, never deployable); an ordinary cat with no speech or magic; the inn cat motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "findings": [
+  {
+   "id": "library-only-kind",
+   "severity": "warning",
+   "resolved": true,
+   "note": "kind:cat is a packs.json kind: authored and counted as library content, never deployable (NPC-13)."
+  }
+ ],
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ }
+}

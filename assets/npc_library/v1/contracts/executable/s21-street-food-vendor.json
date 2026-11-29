@@ -1,0 +1,182 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s21-street-food-vendor",
+   "source_digest": "8c9958e3cf937d5ccdf48f506df98ce8d8c0b9e2f5df976b8a6e02e68afae115",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:28:40+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 14,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_attractive_women_apparent_22_35",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "attractive_adult_women",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "male_vendors",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "older_vendors",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "gte",
+       "value": 36
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 21 (food production, bakeries): 41 roles; adults except mixed-age baker's daughter/son; ordinary vs magical/monster cuisine distinct; inventory, prices and effects engine-owned. Row: Street Food Vendor.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201370 is a plain range, now compiled as hard mandatory apparent_age between 22\u201370 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women>=14; women apparent 22\u201335>=8 with token reviewed_attractive_presentation; women apparent 22\u201335 presentation attractive>=8 with token reviewed_attractive_presentation; men>=1; apparent >=36>=1.",
+    "canonical_species_and_world_features": "Favored species human, halfling, beastkin, dwarf, orc, half_elf, gnome, wood_elf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "12 motifs (cheerful young adult female vendor; elderly family-recipe vendor; hardworking male vendor; halfling snack seller; beastkin regional stall cook; dwarf hearty-food vendor; orc outdoor cook; inventive gnome street-food artisan; traveling festival vendor; practical budget-meal seller; otherworld-inspired food vendor where supported; reserved skilled vendor); minimums [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2], sum 24 <= qty 24; two distinct representative(s) per motif as the row states.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 24 (source line 46). Row standard: '24 slots, two per motif. Target 14/24 women, including eight attractive adults apparent 22\u201335; ordinary older and male vendors also required. Actual stall, menu, prices, ingredients and schedule.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: no graphic occupational imagery or hazardous real-world food/beverage/chemical instructions, no sentient-species meat; friendliness is not romantic availability; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "'otherworld-inspired food vendor where supported' needs an established origin or learning per category; substitute an equivalent canonical motif otherwise."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201370 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "853ee99ebc745c10a56fcc162036c110bc3c7ff731e3f9c7e7bf6da8603f9fc3",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

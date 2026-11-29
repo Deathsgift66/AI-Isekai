@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tallow",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:35:46+00:00",
+ "content_hash": "e41c0ddf40aa2c953e5990d61c67424cbf25e154b9a6c6124fd6d6e9128f4a6c",
+ "contracts": {
+  "s43-guild-mascot": "18cb114a42bb2d93e8708625413cde2ca75d162bdaf910861884eba6a2b0d3be"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (lamplighter's hound, sea fog) consistent: yearling + 7 years + 3 years = 11; fog seven winters ago at four matches slot 08 constraint; scar moved to haunch everywhere; no stale tracking-hound text."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hooks are gentle and low-stakes for a mascot; -1 hooks."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-guild-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired tracking hound of the Sallow Road Company living under the Seldmouth guild hall's front bench; fed and walked by the porter.",
+   "source_standard_evidence": "Motif 4 'retired adventurer animal'; kind:hound, ordinary animal cognition, PG, library-only.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

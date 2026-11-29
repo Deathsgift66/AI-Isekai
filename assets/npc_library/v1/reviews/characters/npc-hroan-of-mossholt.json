@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-hroan-of-mossholt",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:02:24+00:00",
+ "content_hash": "39643c17963baa486f06c96b7bf70144cd6330ad5baec149bf87dbf7b9ba6e97",
+ "contracts": {
+  "s20-tavern-bouncer": "0b586e639e8c63e84a1bbf91ff6b86aba8e920868d895d65b4ef5119e1221864"
+ },
+ "findings": [
+  {
+   "id": "birdwatching",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Bird-watching hobby shared with Kaiska and Lenno (same author)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s20-tavern-bouncer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Door of the Gull and Capstan on Fennick Quay for a widow landlady; lifts people out, no blades inside, out until tomorrow.",
+   "source_standard_evidence": "Giantkin doorkeeper (motif 6); body_build muscular supports the sturdy-or-muscular quota; limited authority, no automatic violence.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-sufara-khidun",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:35:05+00:00",
+ "content_hash": "c72e477f930d0b906c0b5048d3cddfb271ad2c91258cebb843eaaab05ce6f61a",
+ "contracts": {
+  "s45-festival-food-vendor": "dcbfae046d3035e9677240f2b57be3d6d346b312bb3cc8d9b766934657b47b02"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: fair-warden/ice-pit/sickness premise and 'two of three gold' savings removed (grep clean); new hooks (unclaimed girl Nusa, foundling-house choice by the Reaping Fair; brother Ilbar demanding the wedding canopy) each backed by facts[1],[2]; unique in the library. Contradiction now coherent. Timeline: married 21, son next year, divorced 41 ten years ago, canopy thirty years."
+  },
+  {
+   "id": "b7-5-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Look changed (pomegranate-red dress, cream headscarf wound high, green beads, chipped tooth, no mole); residual overlap only a pomegranate-red sash on npc-tarzim-juhaim and a common chipped-tooth mark (-1 appearance)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-festival-food-vendor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sells cut melon, figs and cold citrus water at the inland summer fairs, Flower Fair to Reaping Fair, with prices (facts[0]); ice-packed coast fruit; fair children and stallholders.",
+   "source_standard_evidence": "Fruit stall motif: coast fruit carried inland on her own wagon; woman apparent 51.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

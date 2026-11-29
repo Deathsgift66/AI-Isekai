@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-hulvi-jorundsdottir-of-clan-delvhammer",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:34:34+00:00",
+ "content_hash": "fc64d053b0b81f4a66a534e1bec2b3a55584e6697c48a3ae66dc23d5ba4257b3",
+ "contracts": {
+  "s20-tavern-waiter-waitress": "80c6310beb7021e1e197e2c850355271d5de71204be9d466a7d068d1823592da"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 55 + 15 = 70 holds; 'for the lad' is dialogue."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-tavern-waiter-waitress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fifteen years serving at the Slag Kettle: exact tallies, order among drunk smelters, barring a violent customer.",
+   "source_standard_evidence": "Adult dwarf woman (70; dwarves adult at 40), apparent 29 (20-30); attractive; hardworking dwarf server motif.",
+   "motif_indices": [
+    11
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

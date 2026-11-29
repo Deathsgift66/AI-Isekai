@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-saefrel-gantry",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:52:14+00:00",
+ "content_hash": "decccca9dc153586aea434a0b1f6d3286c2961628081193b07d1e509713e7886",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 2 'desk clerk(s)', 'young clerks', 'pretty young women' read correctly in goals, contradiction, concern, opinion, biography and fact 3; no juvenile term left for adults; 22+12=34."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Registration and fees counter clerk at Kesmere for twelve years; trained Ragvei; passed over three times for registrar.",
+   "source_standard_evidence": "Motif 8 'older career clerk': half-elf age 34, apparent 28 (20-28), attractive, single/open/attractive; sarcastic_impatient.",
+   "motif_indices": [
+    8
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

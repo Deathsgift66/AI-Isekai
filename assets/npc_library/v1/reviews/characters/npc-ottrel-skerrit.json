@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-ottrel-skerrit",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:34:11+00:00",
+ "content_hash": "ded67c9c2387e2ecc7b7b630d157a84ab947604fb4c49b6ca11fe6881314aad1",
+ "contracts": {
+  "s15-hospital-orderly": "455ff2cb1605a2ecfc4f481379f8402b539293998b82dd6046230de9fad9a338"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline 20+9=29 agrees; 'a boy behind the counter' is another person. Signature scene hypothetical although the established refusal on the ward floor would rank first."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-hospital-orderly": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Orderly on the long ward of the Almonry Hospital for nine years (facts[0]).",
+   "source_standard_evidence": "Actual duties (lifting, turning, carrying, dispensary runs) and limits (never gives medicine); orderly motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

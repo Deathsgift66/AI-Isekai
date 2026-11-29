@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s34-homeless-resident",
+   "source_digest": "77314754236c0acfcf6e83fb7c7fba6e5bf08cfbe963a1a6a96791063a7b9ce1",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:29:01+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s34-homeless-resident: 8 people, requires none; standard: \"Actual housing and resources; no default criminality, helplessness or forced quest.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 34 all adults (actual >= max(18, species adult_at)); NPC-19 floor apparent >= 20 kept. Mandatory: apparent_age gte 20; apparent_age between (20, 75). Quotas: none. Column '20\u201375 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 20-75.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; beastkin; dwarf; halfling; orc) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 8); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Ordinary civilian/social role; may overlay an existing compatible identity without duplication; actual residence, livelihood and evidence-limited social claims reviewed per character; people unit, no pair relationship types.",
+    "naming_visuals_and_safety": "Original names per species conventions; adult visuals per AUTHORING.md; no invented player ties, friendship or romance.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no default criminality, helplessness or forced quest) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "985a84cd57c617b490d96f91fe93b1a3fcae9bbc9578f7aa14e53b851d659713",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

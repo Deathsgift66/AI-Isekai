@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-hruoda-of-saltcairn",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:16:54+00:00",
+ "content_hash": "eb2339ddbabd10ba7fc9327e51d8492b281cdb1f7a2a1e8a8c6111a61d21e880",
+ "contracts": {
+  "s24-goat-herder": "5a7ac305edd4a8bf939af25cb356538d633c4440f264e005025943f71c26bf3c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ambrecourt renamed Wolvercote everywhere (namecheck CLEAR); the crook is now her own cutting the summer she took the herd. Fix round 1 defects (batch4/review/fix1_*.json) verified fixed in substance; no new defect introduced."
+  },
+  {
+   "id": "naming-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Reserved name Hruoda of Saltcairn echoes npc-hruna-of-kettlecairn (not the author's to change); side and place names around her are distinct. Wolvercote is a minor real-world place name: one naming point."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-goat-herder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Saltcairn's herder for nineteen years: two hundred goats, forty wheels of hard cheese a summer (facts[0]).",
+   "source_standard_evidence": "Actual herd, pasture, cheese trade and a land dispute; giantkin stead; motif 0.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

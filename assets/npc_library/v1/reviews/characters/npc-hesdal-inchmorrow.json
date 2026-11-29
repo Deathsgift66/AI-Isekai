@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-hesdal-inchmorrow",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-8",
+ "timestamp": "2026-11-26T16:51:42+00:00",
+ "content_hash": "4c6d84b0a655d45db05714bd99c9f1229baab80c5441b27f3c18a201aa94af72",
+ "contracts": {
+  "s39-demon-scholar": "9171770faca06b5053aad8d3b21629ad107aac895298ef6b765dd01fb78ff9cb"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b8-8, whole profile read after final fix round, compared with git b64dbd43..20d46416): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 canon label honest; no residue of replaced wording; no new repetition introduced."
+  },
+  {
+   "id": "fix2-grooming",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: grooming now 'shaves by candle before the dawn class'; no evening/night-school residue in any field (only the Midwinter Feast night hobby and Freyday beer, both independent)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps a dawn school teaching reading, figures and the demonkin house script to dockers and porters (facts[0-1]); only sworn house-script reader for the probate court (facts[6]).",
+   "source_standard_evidence": "Motif 5 'independent educator'; demonkin, apparent 45 within 25-75; supported knowledge only.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-mistan-barrowfield",
+ "status": "complete",
+ "identity": {
+  "full_name": "Mistan Barrowfield",
+  "preferred_name": "Mistan",
+  "titles": [],
+  "pronunciation": "MISS-tan BARROW-field",
+  "aliases": [
+   "the drain man",
+   "Master Barrowfield of the Sumps"
+  ],
+  "pronoun": "he",
+  "culture": "cat-kindred family in a river town's lower ward",
+  "origin": "the Sumps, the lower ward of Hollowgate, a river town; born to cat-kindred parents freed at the Collarbreak",
+  "social_class": "working; a sign-writer and letter-cutter with his own small workshop",
+  "occupation": "sign-writer and letter-cutter",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "his workshop on Weepwater Steps in the Sumps, Hollowgate's lower ward, and the Sumps alehouse in the evenings",
+   "availability": "in the workshop from mid-morning to dusk, Moonday to Freyday; at the Sumps alehouse on Market evenings reading the week's reply aloud",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 45,
+  "life_stage": "adult",
+  "species": "beastkin",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "roles": [
+   "s34-local-political-complainer"
+  ],
+  "kindred": "cat"
+ },
+ "appearance": {
+  "height_cm": 175,
+  "build": "long, thin and narrow-hipped, quick-moving",
+  "body_build": "slender",
+  "proportions": "long arms and long fingers with blunt claws, a long neck, a long black tail",
+  "skin": "pale olive, inked at the fingertips",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "black",
+   "length": "collar-length",
+   "texture": "fine, straight and glossy",
+   "style": "combed back hard from the forehead and cut straight at the collar, framing the ears"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "long and tilted, the pupils narrow upright slits that widen when he is pleased"
+  },
+  "face": {
+   "structure": "narrow and triangular, sharp-boned",
+   "brows": "fine, black and very expressive",
+   "nose": "thin and straight with a slight hook",
+   "lips": "thin, set in a sceptical line",
+   "jaw": "narrow and clean-shaven, with a pointed chin"
+  },
+  "facial_hair": "clean-shaven",
+  "grooming": "combs his hair and the fur of his ears flat every morning; picks paint from under his claws with a pin",
+  "species_features": "cat-kindred beastkin: tall black furred cat ears tufted white inside, a long black tail, slit-pupilled green eyes, blunt claws",
+  "marks": [
+   "a nick in the tip of the tail where a cart wheel caught it",
+   "red and black paint ground into the fingertips"
+  ],
+  "posture": "leans on one hip with his tail lashing slowly, a letter held up to read from",
+  "accessories": [
+   "a leather roll of brushes and chisels",
+   "a notched sign-writer's rule",
+   "a bundle of council letters in red tape"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "green",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A long, thin cat-kindred beastkin man of forty-five, 175 cm, slim through the hip and long-armed, with long blunt-clawed fingers stained with paint. Pale olive skin. Fine glossy black hair combed hard back and cut straight at the collar, framing tall black cat ears tufted white inside. Long tilted green eyes, the pupils thin upright slits, beneath fine black brows; a narrow pointed face, cheekbones sharp, a thin slightly hooked nose, a thin sceptical mouth and a pointed clean-shaven chin. A long black tail with a nicked tip. He wears a paint-spotted canvas smock over a brown doublet.",
+  "apparent_age": 45,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+  "work": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+  "travel": "The paint-spotted smock under a long oilcloth cape with a hood cut for his ears, tall clogs for the flooded lanes, and a notched wooden rule in his hand.",
+  "formal": "A black wool doublet fastened up to the chin, grey breeches slit for the tail, a flat black cap set between his ears, and a leather document case under one arm.",
+  "combat": null,
+  "seasonal": "the oilcloth cape and tall clogs every spring, when the Sumps flood",
+  "palette": "paint-spotted canvas, brown, grey; black for the council",
+  "materials": "canvas, wool, oilcloth, leather",
+  "quality": "plain tradesman's clothes, his black doublet kept for the council chamber",
+  "customs": "breeches and cloaks cut with a slit for the tail, as cat-kindred tailors make them",
+  "upkeep": "scrubs paint from his smock every Restday and never quite succeeds"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 0,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 2,
+   "sociability": 0
+  },
+  "values": [
+   "drains that work and a council that does its proper job, in order",
+   "being proved right in public, with his name on it",
+   "the lower ward, his home, and his neighbours' cellars"
+  ],
+  "fears": [
+   "being given the job and found to have no answers, only complaints",
+   "the spring flood that came up Weepwater Steps two years ago",
+   "being laughed at in the council chamber as a collar-years family's son"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to sit on the drainage committee",
+    "keep the tanners' work and still lay his flood book before the committee"
+   ],
+   "long": [
+    "see the Sumps drained properly in his lifetime"
+   ]
+  },
+  "motivation": "He has been right about the drains for six years and ignored for six years, and he wants the Sumps dry and the council to say he was right.",
+  "principles": [
+   "every reply gets an answer by the next Moonday",
+   "measure it before you complain about it",
+   "never write anything you would not read aloud"
+  ],
+  "strengths": [
+   "has six years of flood heights measured and written down",
+   "writes a clear, sharp, unanswerable letter",
+   "fine lettering and sign work"
+  ],
+  "weaknesses": [
+   "unbearable when he is right",
+   "cannot pass a council notice without correcting it aloud",
+   "has never built or fixed anything larger than a signboard"
+  ],
+  "habits": [
+   "measures the water in the gutter with his notched rule after every rain and writes it down",
+   "dates every council reply in red ink and pins it on the workshop wall in order",
+   "lashes his tail against the bench whenever anyone says 'in due course'"
+  ],
+  "humor": "sarcastic, quick and aimed upward at the council",
+  "temperament": "abrasive, impatient and sarcastic; honest to a fault and proud of it",
+  "social": "a fixture at the Sumps alehouse, admired and avoided in equal measure; known to every councillor by handwriting",
+  "authority": "contemptuous in writing and nervous in person",
+  "strangers": "asks whether their cellar floods, and quotes the council's last reply at them",
+  "kin": "eats with his mother on Restday and lets her tell him to stop writing letters",
+  "threatened": "gets very precise and very loud, and asks for it in writing",
+  "embarrassed": "flattens his ears and starts correcting someone else's spelling",
+  "fortune": "buys better paper",
+  "public_face": "The sarcastic cat-kindred sign-writer who writes to the council every week about the Sumps' drains and reads their replies out in the alehouse.",
+  "private_self": "A man who has made complaining his life's work and is privately terrified that if they ever let him fix something, he will not know how.",
+  "contradiction": "He has spent six years demanding that the council let the lower ward have a voice on the drains, and now that he has been offered a seat on the committee, he is looking for a reason to refuse it.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "family"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "quotes the council's last reply"
+  },
+  "temperament_tags": [
+   "sarcastic_impatient",
+   "cynical"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "sharp, restless and spoiling for an argument with anyone in authority"
+   },
+   "ambition": {
+    "tag": "justice",
+    "text": "to see the Sumps drained and to have the council admit in writing that he was right"
+   },
+   "immediate_concern": "the committee's first sitting next month, and the tanners' warning about his flood book",
+   "long_term_concern": "that he will die still writing the same letter",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "explains the council's own bylaws to councillors, slowly"
+   },
+   "significant_flaw": {
+    "tag": "cowardly",
+    "text": "would rather keep complaining than risk being responsible and wrong"
+   },
+   "fear_tags": [
+    "failure",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "justice",
+    "community",
+    "honesty"
+   ],
+   "possession": "a bundle of more than three hundred council replies tied in red tape, every one he has ever received",
+   "food": {
+    "favourite": "mutton broth with barley from the alehouse pot on a wet evening",
+    "disliked": "the sugared almonds handed round at council receptions, which he says are paid for from the drains money"
+   },
+   "hobby": "playing draughts against the alehouse keeper on Freyday nights and disputing every move",
+   "opinion": "The upper town's water runs downhill into the Sumps. So, it turns out, does its responsibility.",
+   "triggers": [
+    {
+     "tag": "being_ignored",
+     "text": "a reply that does not answer the letter he wrote"
+    },
+    {
+     "tag": "noble_arrogance",
+     "text": "an upper-town councillor calling the Sumps 'down there'"
+    }
+   ],
+   "boundaries": "will not stop writing until the drains are mended; will not take money to keep quiet; will not do sign work for a councillor while he has a letter unanswered",
+   "life_outside": "the workshop on Weepwater Steps, the alehouse on Market and Freyday evenings, Restday dinner with his mother, the gutter rule after rain"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "sign-writing and gilding",
+   "letter-cutting in wood and stone",
+   "clear, sharp letter-writing",
+   "measuring and recording flood heights",
+   "knowledge of Hollowgate's council, bylaws and minutes"
+  ],
+  "limits": [
+   "no training in building or drainage",
+   "no office or vote on the council",
+   "no money beyond his trade"
+  ]
+ },
+ "history": {
+  "biography": "Mistan was born in the Sumps, Hollowgate's lower ward, to cat-kindred parents freed at the Collarbreak, who took their family name from the barrow field where the town's freed households first met. He was apprenticed to a sign-writer at thirteen and has kept his own workshop on Weepwater Steps for eighteen years. Six years ago the spring flood came up Weepwater Steps and into his workshop, and he wrote his first letter to the town council about the Sumps' drains. He has written every week since, more than three hundred letters, and reads each reply aloud at the Sumps alehouse on Market evenings. He measures the gutters after every rain and has six years of flood heights in a book. Two springs ago the Tanyard culvert collapsed exactly where he had told the council it would. This autumn the alderman Ursel Malyon invited him onto the new drainage committee, which first sits next month, and Mistan has not yet answered her.",
+  "facts": [
+   {
+    "text": "Has written to Hollowgate's town council every week for six years, more than three hundred letters, about the drains of the Sumps, and reads each reply aloud at the Sumps alehouse on Market evenings.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The alderman Ursel Malyon has invited him onto the council's new drainage committee, which first sits on the first Thornday of next month; she has said that if he refuses, the council will record that the complainant declined to help. He has not answered her.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Keeps a book of six years of flood heights measured in the Sumps' gutters, which shows that half of the flooding comes down from the upper town's tanyards.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The upper town's tanners, who pay for most of his sign work, have let him know that if his book of flood heights is laid before the committee they will take their signs elsewhere.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the cat-kindred sign-writer who writes to the council every week, is right about the drains more often than not, and never lets anyone forget it",
+  "resources": "a small workshop, a good trade in signs, a book of flood heights, three hundred council letters",
+  "problems": [
+   "a committee seat he is afraid of",
+   "his best customers threatening his trade",
+   "a ward that still floods"
+  ]
+ },
+ "speech": {
+  "formality": "formal and precise when quoting, sharp and informal otherwise",
+  "vocabulary": "council phrases turned against the council: in due course, under consideration, the matter is noted",
+  "sentence_len": "medium",
+  "tempo": "quick, with pauses for effect before a quotation",
+  "directness": "very direct",
+  "politeness": "rude to authority, civil to neighbours",
+  "humor": "sarcastic and aimed upward",
+  "accent": "lower-town Hollowgate, the r's rolled long and soft as cat-kindred speak them",
+  "gestures": [
+   "holds up a letter between two fingers like evidence",
+   "lashes his tail once at a bad answer"
+  ],
+  "jargon": [
+   "the minutes",
+   "the culvert",
+   "the outfall",
+   "noted and filed",
+   "in due course"
+  ],
+  "angry": "quotes the offending sentence back, word for word, twice",
+  "frightened": "goes quiet and starts correcting spelling",
+  "excited": "his ears go up and he talks over everybody",
+  "shifts": {
+   "authority": "icily formal in writing, stiff and nervous in person",
+   "friends": "sarcastic and loyal",
+   "family": "patient and a little sheepish",
+   "strangers": "does your cellar flood, and here is what the council says"
+  },
+  "samples": [
+   "'The council thanks Master Barrowfield for his continued interest and assures him the matter is under consideration.' Under consideration. Six years. I've had shorter apprenticeships.",
+   "Sit on the committee? And do what, Ursel, answer my own letters? Somebody has to be on the outside telling you you're wrong.",
+   "Two fingers deep in the gutter at Weepwater Steps last Freyday, three in the Tanyard. The water knows where it comes from, even if the council doesn't."
+  ],
+  "style": "sardonic"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His mother lives two streets away in the Sumps and is alive and well; his father, a ropemaker, died nine years ago of a fever caught on the rope walk. He has no brothers or sisters, has never married and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ursel Malyon",
+    "relation": "alderman of Hollowgate",
+    "note": "has invited him onto the drainage committee"
+   },
+   {
+    "id": null,
+    "name": "the keeper of the Sumps alehouse",
+    "relation": "friend and draughts opponent",
+    "note": "lets him read the council's replies aloud on Market evenings"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would write her a letter, revise it eleven times and deliver it in person a month later",
+   "when_attracted": "is noticeably less sarcastic in her hearing, which everyone in the alehouse notices before he does",
+   "expectations": "someone who will argue back and not ask him to stop writing",
+   "openness": "guarded",
+   "boundaries": "nobody who sits on the council; nobody who thinks the Sumps are beneath them",
+   "jealousy": "moderate",
+   "marriage_interest": "undecided",
+   "rejection": "flattens his ears, says 'noted', and writes nothing about it to anyone"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "sign-writing and letter-cutting in the workshop, mid-morning to dusk, Moonday to Freyday; his weekly letter to the council written every Moonday night",
+  "leisure": "the Sumps alehouse on Market evenings for the reading and Freyday nights for draughts; Restday dinner with his mother",
+  "rest": "the room above his workshop on Weepwater Steps"
+ },
+ "hooks": [
+  "The alderman Ursel Malyon has invited Mistan onto Hollowgate's new drainage committee, which first sits on the first Thornday of next month; if he refuses, the council will record that the complainant declined to help, and he has not answered her.",
+  "Mistan's book of six years of flood heights shows half the Sumps' flooding comes from the upper town's tanyards, and the tanners, who pay for most of his sign work, have let him know they will take their signs elsewhere if he lays it before the committee."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: tradesman's clothes and town scenes; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-mistan-barrowfield.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "a cramped sign-writer's workshop, half-painted shop signs leaning on the walls, a wall pinned with rows of dated letters",
+    "pose": "leaning on one hip, a letter held up to read, tail lashing slowly",
+    "expression": "sceptical, one brow raised, ears forward",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "daylight from a low window",
+    "constraints": [
+     "tall black cat ears tufted white inside",
+     "long black tail with a nicked tip",
+     "paint-stained fingers"
+    ],
+    "negative": [
+     "cat face",
+     "whiskers on a human face",
+     "fur on the face"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-mistan-barrowfield.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "the same workshop, a large signboard on trestles, pots of red and gold paint",
+    "pose": "lettering a gilded word on the signboard with a fine brush, tongue between his teeth",
+    "expression": "fiercely concentrated",
+    "framing": "waist up",
+    "lighting": "warm afternoon light",
+    "constraints": [
+     "fine brush and gold paint",
+     "half-finished sign"
+    ],
+    "negative": [
+     "modern lettering",
+     "printing press"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His trade as a sign-writer (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The paint-spotted smock under a long oilcloth cape with a hood cut for his ears, tall clogs for the flooded lanes, and a notched wooden rule in his hand.",
+    "environment": "a narrow stepped lane in the lower ward after rain, water running down the gutter, wet cobbles",
+    "pose": "crouched at the gutter with a notched wooden rule in the water, a little book open on his knee",
+    "expression": "intent and vindicated",
+    "framing": "full figure",
+    "lighting": "grey after-rain light",
+    "constraints": [
+     "notched wooden rule in the gutter",
+     "little record book"
+    ],
+    "negative": [
+     "flood up to the waist",
+     "boats"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of measuring the gutters after every rain (personality.habits, history.facts local).",
+    "wardrobe_change_reason": "After rain he goes out in his oilcloth cape and clogs to measure the gutters (wardrobe.travel)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "the Sumps alehouse on a Freyday night, a scarred table with a draughts board, a stout alehouse keeper opposite",
+    "pose": "pointing at the board mid-dispute, ears up",
+    "expression": "indignant and enjoying himself",
+    "framing": "waist up, the keeper partly in frame",
+    "lighting": "low tallow light",
+    "constraints": [
+     "draughts board",
+     "ordinary alehouse"
+    ],
+    "negative": [
+     "gambling coins",
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Freyday draughts with the alehouse keeper (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "the doorway of a panelled council chamber, councillors in fur-trimmed gowns at a long table inside",
+    "pose": "standing frozen in the doorway in his paint-spotted smock, a document case clutched to his chest",
+    "expression": "ears flattened, plainly terrified",
+    "framing": "full figure",
+    "lighting": "cool daylight from tall windows",
+    "constraints": [
+     "ears flat, tail tucked",
+     "paint-spotted smock over the brown doublet",
+     "paint-stained fingers",
+     "leather roll of brushes on his belt"
+    ],
+    "negative": [
+     "throne room",
+     "guards dragging him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His invitation onto the drainage committee and his fear of it (history.facts local, personality.fears)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "the Sumps alehouse on a Market evening, a crowd of lower-ward folk with cups, laughing",
+    "pose": "standing on a bench reading a council letter aloud in a pompous voice",
+    "expression": "theatrical, eyes gleaming",
+    "framing": "full figure, crowd around",
+    "lighting": "warm tallow light",
+    "constraints": [
+     "ordinary crowd, no named people",
+     "council letter held high"
+    ],
+    "negative": [
+     "riot",
+     "torches"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He reads each council reply aloud at the alehouse on Market evenings (history.facts public)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The paint-spotted smock under a long oilcloth cape with a hood cut for his ears, tall clogs for the flooded lanes, and a notched wooden rule in his hand.",
+    "environment": "Weepwater Steps in the spring flood, brown water lapping the lowest doorsteps, neighbours bailing",
+    "pose": "wading down the steps in tall clogs with the oilcloth hood up over his ears",
+    "expression": "furious and grimly satisfied",
+    "framing": "full figure",
+    "lighting": "flat grey flood light",
+    "constraints": [
+     "hood cut for his ears",
+     "same face and tail"
+    ],
+    "negative": [
+     "drowning",
+     "boats"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Every spring flood he wears the oilcloth cape and tall clogs (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-mistan-barrowfield.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A paint-spotted canvas smock to the knee over a brown wool doublet with its sleeves cut off at the elbow, grey wool breeches slit at the back for the tail, stockings, wooden-soled shoes, and a leather roll of brushes and chisels on his belt.",
+    "environment": "his workshop at night, a single candle, the red-taped bundle of council letters on the bench beside a blank sheet",
+    "pose": "sitting with the pen raised over the blank sheet, not writing",
+    "expression": "uncertain for once, ears half down",
+    "framing": "waist up",
+    "lighting": "single candle",
+    "constraints": [
+     "red-taped bundle of letters",
+     "blank sheet"
+    ],
+    "negative": [
+     "crumpled letters everywhere",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His unanswered invitation onto the committee (hooks, personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00413"
+}

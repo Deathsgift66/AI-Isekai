@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-toben-rushwhit",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:57:04+00:00",
+ "content_hash": "3ef5467d7cc39a8c644865ce803758825b3c08c647c9c5d4aa51b0edbf873ea6",
+ "contracts": {
+  "s37-beastkin-merchant": "333557ac31a2f67a1c84c32eb84bcb543aeb843c3352eb958f92fe2baca16db4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-beastkin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Owner of Rushwhit's Provisions at Wickenby fourteen years: dried fruit, oats, rations (facts[0], skills).",
+   "source_standard_evidence": "Hare beastkin man apparent 40 (kindred_hare); hare provisions trader motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

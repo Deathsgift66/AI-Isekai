@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-lisweth-copley",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:34:25+00:00",
+ "content_hash": "632c94150391741908be3cb4cb6384828dbf40a3bde69e14ec10c9b2587698b2",
+ "contracts": {
+  "s22-herbalist-shop-owner": "0e1dc5d63755a72b2a2e5c7d9763fd851dfc9de9ac0222f6b173958efc1926ce"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: father died thirty years ago at 28; widowed two winters; hook backed."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Single hook, two speech samples, mother unnamed (batch-1 depth); accepted with deductions."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-herbalist-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Copley's Herbs on Narrow Street: dried chamomile, mint, sage, thyme, lime-flower, elderflower, yarrow, teas, comfrey and calendula salves; wildcrafters; serious cases sent to the chapel healer.",
+   "source_standard_evidence": "Gentle adult female herbal shopkeeper (motif 0); trade kept distinct from clinical work; no hazardous instructions.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 8,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

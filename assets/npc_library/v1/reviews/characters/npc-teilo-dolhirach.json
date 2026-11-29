@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-teilo-dolhirach",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:57:59+00:00",
+ "content_hash": "5ba4315635e830f716089c696f21155aa09abdda67dda3058b56c5919d36e2cb",
+ "contracts": {
+  "s20-innkeepers-spouse-business-partner": "17363065c6f1303dbbebfefb6fbb5f48bea0669ac88104e857fd8aba351ff96d",
+  "s44-supportive-parent": "747d317f2dca118e4e9acff0af5e789d0bbfa0b60c1ca6122732e401a36d694f"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Earlier defect fixed: the dog-greeting tic and habit are gone from every field (public_face, reputation, sample 1, slots); new tic 'hails people by the town they came from', dried-pea promise jar and good-night-to-the-field habit are unique in the library. Gatepost slap is a single gesture, not the table-slap family."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-spouse-business-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Heledd's husband of sixteen years and the inn's yard man: takes horses, handles the drovers' beasts, wants to build a shoeing crush in the yard (facts[0-2]).",
+   "source_standard_evidence": "Reciprocal spouse link with Heledd; own responsibilities and independent goal (the crush, three silver); cheerful spouse handling guests motif.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s44-supportive-parent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Listens to Delyth's evening reading and has promised to speak to Heledd for her curate's lessons (facts[3], habits); walks Gwion at the back of the drove.",
+   "source_standard_evidence": "Actual child links to Delyth and Gwion; encouraging father motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

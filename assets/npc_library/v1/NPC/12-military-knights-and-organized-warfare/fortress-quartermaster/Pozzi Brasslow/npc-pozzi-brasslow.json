@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pozzi-brasslow",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pozzi Brasslow",
+  "preferred_name": "Pozzi",
+  "titles": [
+   "Quartermaster"
+  ],
+  "pronunciation": "POT-see BRASS-loh",
+  "aliases": [
+   "Mistress Tags (Greystave garrison)",
+   "Thirty-One Colours"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 71,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome workshop family, quartermaster of a frontier fortress",
+  "origin": "the Brasslow workshop, a lock-and-balance shop of the Karn foothills; for twenty-two years Greystave fortress on the Rothmoor border",
+  "social_class": "middling; a salaried civilian quartermaster with a workshop family's name and no rank",
+  "class_band": "middling",
+  "occupation": "quartermaster of the stores of Greystave fortress",
+  "roles": [
+   "s12-fortress-quartermaster"
+  ],
+  "engine_role": "steward",
+  "faction": "the Greystave garrison, reporting to Commander Peregrine Ramsgill",
+  "languages": [
+   "Common",
+   "Gnomish of the Karn foothills"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier"
+   ],
+   "site": "the stores tower and the long storehouse under the east wall of Greystave fortress",
+   "availability": "the issue hatch of the stores tower from the morning bell to the evening bell, except Restday; her loft room above the storehouse at night",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 99,
+  "build": "slight and wiry, quick-moving, with long thin fingers",
+  "body_build": "slight",
+  "proportions": "a large head for her frame, long fingers, narrow shoulders",
+  "skin": "light olive, dry at the knuckles, with a fine mesh of lines at the eyes",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "very dark brown with one streak of white over the left temple",
+   "length": "shoulder length",
+   "texture": "thick, frizzed and springy",
+   "style": "wild, held off the face by a pair of brass-rimmed spectacles pushed up like a band"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "very large and round, bright, slightly protruding"
+  },
+  "face": {
+   "structure": "heart-shaped, wide at the brow and narrow at the chin",
+   "brows": "thin, dark and highly arched",
+   "nose": "long and pointed, a little crooked at the tip",
+   "lips": "small, pursed when she counts",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "gnome: large bright amber eyes, long fingers, lightly pointed ears, wild hair",
+  "marks": [
+   "fingertips stained in patches of blue, green and madder red from dyeing her own tag cords",
+   "a small burn scar on the back of the right hand from a sealing-wax ladle"
+  ],
+  "posture": "leans forward from the waist as if reading small print; hands always busy with a cord",
+  "grooming": "clean and practical; hair never brushed, only pushed back",
+  "accessories": [
+   "brass-rimmed spectacles worn pushed up into her hair",
+   "a ring of thirty-one coloured sample cords at her belt",
+   "a tally knife"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A slight, wiry gnome woman who looks about forty, 99 cm, with narrow shoulders, a large head for her frame and long thin fingers. Thick, frizzed very dark brown hair to the shoulders with one streak of white over the left temple, held back by brass-rimmed spectacles pushed up like a band. Very large round amber eyes, thin highly arched brows, a long pointed nose crooked at the tip, small pursed lips and a narrow pointed chin, lightly pointed ears and light olive skin. Her fingertips are stained blue, green and madder red. She wears a mustard-yellow wool gown under a long leather stores apron, with a ring of thirty-one coloured cords at her belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A mustard-yellow wool gown with a high collar and many small pockets she sewed on herself, a short quilted waistcoat of faded red, grey stockings and felt slippers, the ring of sample cords at her belt even off duty.",
+  "work": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+  "travel": "a hooded oilskin cape and wooden-soled boots; she has travelled twice in twenty-two years",
+  "formal": "a dark blue gown with a lace collar from the Karn foothills, which she wore to the last commander's farewell and to nothing since",
+  "combat": null,
+  "seasonal": "fingerless gloves and a fur-lined hood in the storehouse in winter, where no fire is allowed",
+  "palette": "mustard yellow, faded red, grey and the thirty-one colours at her belt",
+  "materials": "wool, leather, felt and linen",
+  "quality": "plain, sturdy, much pocketed",
+  "customs": "wears her workshop's brass balance-pin on the collar, as every Brasslow does",
+  "upkeep": "sews on a new pocket whenever she needs one"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "order in the stores, kept her own way and to the last nail",
+   "understanding how a thing works before anyone asks her to explain it",
+   "her freedom to leave Greystave for a city arsenal before she is old"
+  ],
+  "fears": [
+   "dying at Greystave counting arrows",
+   "a stores ledger in someone else's hand, which she is certain they would ruin"
+  ],
+  "goals": {
+   "short": [
+    "stretch half the arrow stock she asked for through the winter",
+    "teach Corporal Hethering enough of the tags to be signed away"
+   ],
+   "long": [
+    "a post at the Kingsmere arsenal, among other quartermasters and proper presses and shelving",
+    "write the tag system down as a book that anyone could follow"
+   ]
+  },
+  "motivation": "She wants to leave a frontier fort for a city arsenal where people talk about stores as she does, and cannot bring herself to make the system she built simple enough to leave behind.",
+  "principles": [
+   "every issue is recorded on the day it is made",
+   "nothing is sold below its value",
+   "the store is never empty on paper and full in fact, or the other way round"
+  ],
+  "strengths": [
+   "exact inventory of a whole fortress in her head and her cords",
+   "spots short weight, damp and theft before anyone else",
+   "never loses her temper over a mistake"
+  ],
+  "weaknesses": [
+   "makes everything more complicated whenever she tries to make it simpler",
+   "cannot delegate a task without redoing it",
+   "forgets that other people do not see in colours"
+  ],
+  "habits": [
+   "names the colour of a thing before the thing",
+   "ties a knot in a cord on her belt to remember anything at all",
+   "walks the storehouse aisles every evening touching each tag"
+  ],
+  "humor": "odd and literal; she makes jokes about inventory that only she understands",
+  "temperament": "odd, absorbed and kind in a distracted way; content in her storehouse and puzzled by most people",
+  "social": "known to the whole fortress through the issue hatch; friendly with the cooks and the farrier, baffling to the officers",
+  "authority": "polite, exact and impossible to hurry",
+  "strangers": "asks what they are carrying, by weight",
+  "kin": "writes to the Brasslow workshop every season with a sketch of whatever she has improved",
+  "threatened": "steps behind the issue hatch and closes it",
+  "embarrassed": "starts counting something",
+  "fortune": "buys dye",
+  "public_face": "Greystave's gnome quartermaster, who can find any nail in the fortress by its colour and cannot be replaced.",
+  "private_self": "A woman of seventy-one who has asked to leave three times and has slowly understood that the cleverness she is proudest of is the lock on her own door.",
+  "contradiction": "She says she wants to train a successor and be free of Greystave, yet every time she sits down to simplify the tags for Corporal Hethering she invents a new colour.",
+  "engine": {
+   "values": [
+    "order",
+    "knowledge",
+    "freedom"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "names a thing's colour first"
+  },
+  "temperament_tags": [
+   "odd",
+   "whimsical"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "absorbed and contented in the storehouse, wistful when the convoy carts go back east"
+   },
+   "ambition": {
+    "tag": "freedom",
+    "text": "a transfer to the Kingsmere arsenal before she is too old to enjoy it"
+   },
+   "immediate_concern": "the autumn convoy brought two hundred bundles of arrows against the four hundred she indented for",
+   "long_term_concern": "that nobody will ever be able to replace her, so she will never be allowed to go",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets meals, names and appointments while remembering every barrel"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "keeps the whole system in her own head and cords, and sabotages every attempt to share it without meaning to"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "losing_control"
+   ],
+   "value_tags": [
+    "order",
+    "knowledge",
+    "independence"
+   ],
+   "possession": "a ring of thirty-one sample cords, one of each tag colour, that she wears at her belt and touches while she thinks",
+   "food": {
+    "favourite": "toasted oat bread with gooseberry jam from the Karn foothills, sent twice a year by her workshop",
+    "disliked": "the fort kitchen's Moonday stew, which uses up every leftover in the place and cannot be counted"
+   },
+   "hobby": "breeding garden snails in a glass-fronted box and recording which shell colours come from which pairings",
+   "opinion": "A fortress is lost in its storehouse long before it is lost on its walls.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "spoiled stores, damp sacks or anything thrown away that could be counted"
+    },
+    {
+     "tag": "mess",
+     "text": "a tag moved, removed or retied by anyone but her"
+    }
+   ],
+   "boundaries": "nobody behind the issue hatch without her; nothing issued without a mark",
+   "life_outside": "her snails, her seasonal letters and sketches to the Brasslow workshop, dyeing cords in the kitchen yard on Restday, and talk with the farrier about horse fodder"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "fortress inventory and issue records",
+   "spotting short weight, damp and theft",
+   "dyeing and knotting her coloured tag cords",
+   "rationing stores across a winter",
+   "small lock and balance repairs"
+  ],
+  "limits": [
+   "civilian with no rank: cannot order soldiers, only refuse them stores",
+   "cannot make the fortress's supply larger than the convoys bring",
+   "no one else can yet read her system, so she cannot leave"
+  ]
+ },
+ "history": {
+  "biography": "Pozzi grew up among the lathes and scale-pans of the Brasslow workshop, a lock-and-balance shop dug into a Karn hillside, and like every apprentice and cousin under its roof she carries the Brasslow name. She was good at balances and better at noticing when a weight was wrong. At forty-nine she answered a garrison notice for a stores assistant at Greystave on the Rothmoor border, meaning to stay a year. She has stayed twenty-two years, the last fifteen as quartermaster. She replaced the old ledgers with coloured cord tags: each colour a kind of store, each knot a quantity or a date, thirty-one colours now, so that she can read the state of a whole storehouse walking down an aisle. It works very well, and nobody else can follow it. Five years ago she asked to be transferred to the Kingsmere arsenal; Commander Ramsgill refused, and again, and again, each time saying nobody else could read her tags. She has been trying to teach Corporal Hamnet Hethering, who is willing and hopeless, and to her own surprise the scout Larkspur Quickfallow worked out part of the system in order to play a joke on her.",
+  "facts": [
+   {
+    "text": "Quartermaster of Greystave fortress for fifteen years and at the fortress for twenty-two years; keeps the stores in a system of coloured cord tags, thirty-one colours, that nobody else can fully read.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Commander Peregrine Ramsgill has refused her transfer to the Kingsmere arsenal three times in five years, each time because nobody else can read her tag system.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The autumn convoy brought two hundred bundles of arrows instead of the four hundred she indented for; Greystave goes into winter on half its arrow stock.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Larkspur Quickfallow, a scout, retied her tags on the vinegar and lamp-oil casks as a prank; she is the only person at Greystave who has worked out part of the tag system.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Issues the old grey warhorse Ashlar's oats under a grey tag of their own, and has twice argued Commander Ramsgill out of selling him, on the ground that fortress stock is not sold below its value.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has begun weighing whether Larkspur Quickfallow could be taught the rest of the tag system, since Corporal Hethering cannot learn it.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "indispensable and incomprehensible; soldiers say a missing nail at Greystave is found by asking what colour it was",
+  "resources": "a quartermaster's salary, a loft room over the storehouse, her dye pots, her snails",
+  "problems": [
+   "half the arrows she needs",
+   "a transfer that will not be signed",
+   "a successor who cannot learn"
+  ]
+ },
+ "speech": {
+  "formality": "polite and exact, with sudden digressions",
+  "vocabulary": "stores, weights, colours and knots; gnomish workshop terms",
+  "sentence_len": "medium",
+  "tempo": "quick, then stopping dead to think",
+  "directness": "literal and direct, often about something nobody asked",
+  "politeness": "courteous and absent-minded",
+  "humor": "odd and literal",
+  "accent": "a Karn foothills accent with clipped consonants and a lift at the end of lists",
+  "gestures": [
+   "runs a coloured cord through her fingers",
+   "pushes her spectacles down onto her nose to look at you, then back up"
+  ],
+  "jargon": [
+   "indent",
+   "issue",
+   "a short weight",
+   "the madder row",
+   "two knots and a half-hitch"
+  ],
+  "angry": "becomes extremely precise and polite and closes the hatch",
+  "frightened": "lists the stores in the room by colour",
+  "excited": "talks in colours",
+  "shifts": {
+   "authority": "formal and maddeningly exact",
+   "friends": "digressive and funny",
+   "family": "long letters with diagrams",
+   "strangers": "curious about their luggage"
+  },
+  "samples": [
+   "Madder, two knots, half-hitch: that is lamp oil, forty pints, drawn this Thornday. Vinegar is pale ochre. They are not at all the same colour, Corporal, whatever the scouts tell you.",
+   "I asked for four hundred bundles. I have two hundred. That is not a shortage, Commander, that is a winter with half a wall.",
+   "Yes, I can make it simpler. I have made it simpler. Look, here, this new colour is for the simple things."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents are alive and still at the Brasslow workshop in the Karn foothills, with two brothers, a sister and a crowd of cousins and apprentices who all carry the Brasslow name. She has never married and lives alone in the loft above Greystave's storehouse.",
+  "family": [],
+  "others": [
+   {
+    "id": "npc-larkspur-quickfallow",
+    "name": "Larkspur Quickfallow",
+    "relation": "scout who pranked her",
+    "note": "retied her vinegar and lamp-oil tags; the only person at Greystave who has worked out part of her system"
+   },
+   {
+    "id": "npc-ashlar",
+    "name": "Ashlar",
+    "relation": "fortress warhorse in her stores",
+    "note": "she issues his oats under a grey tag and has twice argued the commander out of selling him"
+   },
+   {
+    "id": null,
+    "name": "Peregrine Ramsgill",
+    "relation": "fortress commander",
+    "note": "has refused her transfer three times"
+   },
+   {
+    "id": null,
+    "name": "Hamnet Hethering",
+    "relation": "corporal and stores clerk",
+    "note": "willing, hopeless, being taught the tags"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not recognise a courtship unless it was written on a tag",
+   "when_attracted": "issues the person better stores and talks to them at length about colours",
+   "expectations": "someone patient with her hours and her snails",
+   "openness": "gradual",
+   "boundaries": "nobody behind the issue hatch, even then",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "takes it literally and is not much hurt"
+  }
+ },
+ "schedule": {
+  "work": "the issue hatch from the morning bell to the evening bell; walking the storehouse aisles each evening touching each tag",
+  "leisure": "her snail box and notes after supper; dyeing cords in the kitchen yard on Restday",
+  "rest": "the loft room above the storehouse"
+ },
+ "hooks": [
+  "Commander Ramsgill has refused Pozzi's transfer to the Kingsmere arsenal three times in five years, each time because nobody else can read her tag system.",
+  "The autumn convoy brought Greystave two hundred bundles of arrows instead of the four hundred Pozzi indented for, and the fortress goes into winter on half its arrow stock.",
+  "Pozzi is weighing whether Larkspur Quickfallow, the scout who retied her vinegar and lamp-oil tags and the only person at Greystave who has worked out part of her system, could be taught the rest."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a quartermaster in plain workshop dress among stores; nothing violent or suggestive. Odd and absorbed.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pozzi-brasslow.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+    "environment": "the stores tower issue hatch at Greystave, shelves behind her hung with hundreds of coloured cord tags on barrels, sacks and racks of arrows",
+    "pose": "standing at the hatch, one hand holding a coloured cord, the other on the ledger",
+    "expression": "bright, absorbed, peering over the counter",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "warm lamplight inside, grey daylight at the hatch",
+    "constraints": [
+     "thirty-one coloured cords at her belt",
+     "spectacles pushed up into her hair",
+     "streak of white over the left temple"
+    ],
+    "negative": [
+     "clockwork machines",
+     "child",
+     "modern labels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pozzi-brasslow.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+    "environment": "the long storehouse aisle, sheaves of arrows in racks with only half the racks filled, coloured tags on each",
+    "pose": "kneeling to retie a tag with quick fingers, counting bundles with her lips",
+    "expression": "concentrated and worried",
+    "framing": "full figure in the aisle",
+    "lighting": "lantern light down the aisle",
+    "constraints": [
+     "half-empty arrow racks",
+     "real cord tags"
+    ],
+    "negative": [
+     "weapons in use",
+     "battle"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The short arrow convoy and her tag system (history.facts local, identity.occupation)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A mustard-yellow wool gown with a high collar and many small pockets she sewed on herself, a short quilted waistcoat of faded red, grey stockings and felt slippers, the ring of sample cords at her belt even off duty.",
+    "environment": "the fortress kitchen yard on a Restday, dye pots steaming over a small fire, wet cords drying on a line in many colours",
+    "pose": "lifting a hank of cord from a pot with a stick, sleeves pushed up",
+    "expression": "pleased with the colour",
+    "framing": "full figure in the yard",
+    "lighting": "bright cool daylight",
+    "constraints": [
+     "stained fingertips",
+     "cords drying on a line"
+    ],
+    "negative": [
+     "magic",
+     "potions"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On Restday she works in her everyday gown without the stores apron (wardrobe.everyday).",
+    "life_basis": "Dyeing cords in the kitchen yard on Restday (living.life_outside, schedule.leisure)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A mustard-yellow wool gown with a high collar and many small pockets she sewed on herself, a short quilted waistcoat of faded red, grey stockings and felt slippers, the ring of sample cords at her belt even off duty.",
+    "environment": "her loft room above the storehouse, a glass-fronted box of garden snails on the table, a notebook of shell drawings",
+    "pose": "bent close to the glass with her spectacles on, writing a note",
+    "expression": "delighted, mouth slightly open",
+    "framing": "waist up at the table",
+    "lighting": "a single lamp",
+    "constraints": [
+     "ordinary garden snails with banded shells",
+     "notebook with drawings"
+    ],
+    "negative": [
+     "giant snails",
+     "magic creatures"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in her room she wears her everyday gown (wardrobe.everyday).",
+    "life_basis": "Her hobby of breeding snails and recording shell colours (living.hobby)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+    "environment": "the commander's office, a transfer petition on the desk with a refusal written across it, the commander out of frame",
+    "pose": "standing very straight with the refused petition in both hands",
+    "expression": "hurt understanding dawning, spectacles pushed down",
+    "framing": "waist up",
+    "lighting": "window light from behind the desk",
+    "constraints": [
+     "same face and white streak",
+     "sample cords at the belt"
+    ],
+    "negative": [
+     "tears",
+     "anger shown by throwing things"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her refused transfer and the realisation that her own system holds her (history.facts local, personality.private_self)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+    "environment": "the fortress stable yard, the farrier and a grey old warhorse in the background, a sack of oats with a grey tag on it",
+    "pose": "tying a grey cord tag on the oat sack, talking up at the farrier",
+    "expression": "earnest, explaining at length",
+    "framing": "full figure in the yard",
+    "lighting": "afternoon sun",
+    "constraints": [
+     "grey tag on the sack",
+     "ordinary garrison farrier, no named officers"
+    ],
+    "negative": [
+     "riding",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Issuing Ashlar's oats under a grey tag and her talk with the farrier about fodder (history.facts local, living.life_outside)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Her dark blue Karn foothills gown with a lace collar, the brass balance-pin of the Brasslow workshop on it, her hair still wild and the spectacles pushed up.",
+    "environment": "the fortress hall decked for a farewell supper, long tables and banners",
+    "pose": "standing at the edge of the hall with a cup, the sample cords absent for once",
+    "expression": "uncomfortable and amused",
+    "framing": "full figure",
+    "lighting": "torchlight",
+    "constraints": [
+     "same hair and white streak",
+     "brass balance-pin"
+    ],
+    "negative": [
+     "ball gown",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She keeps one formal gown for fortress farewells (wardrobe.formal)."
+   },
+   {
+    "id": "npc-pozzi-brasslow.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long leather stores apron over a mustard-yellow wool gown with the sleeves tied back by cords, a belt hung with a ring of coloured sample cords, a tally knife and a pouch of chalk, thick felt slippers for the storehouse floor and a pair of brass-rimmed spectacles pushed up into her hair.",
+    "environment": "the storehouse at night, a lantern on a barrel, a long table covered in coloured cords and a page headed with a simple chart",
+    "pose": "sitting at the table, about to tie a thirty-second colour onto the ring, hand stopped in the air",
+    "expression": "caught by her own habit, half laughing",
+    "framing": "waist up at the table",
+    "lighting": "lantern light",
+    "constraints": [
+     "thirty-one cords on the ring and one new one in her hand",
+     "same spectacles"
+    ],
+    "negative": [
+     "magic",
+     "glowing objects"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her contradiction of inventing new colours while trying to simplify the system (personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

@@ -1,0 +1,118 @@
+{
+  "id": "TI",
+  "audit": 11,
+  "title": "Extended continuous play",
+  "summary": "A sustained session of 60 or more turns; voice, repetition, memory, scene endings, forced plot.",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "session",
+      "inputs": [
+        "wait until morning",
+        "look around",
+        "ask the innkeeper about rumours",
+        "go to Dackseaham Market",
+        "ask the stallholder about rumours",
+        "ask the widow \"how are you?\"",
+        "go to Arn's Forge",
+        "say \"hello\" to the smith",
+        "ask the smith \"what do you make?\"",
+        "go to Dackseaham Docks",
+        "say \"hello\" to the ferryman",
+        "ask the ferryman \"how much to cross?\"",
+        "wait until evening",
+        "go to South Gate",
+        "say \"hello\" to the gate warden",
+        "ask the gate warden \"can I pass?\"",
+        "go to Dackseaham Graveyard",
+        "say \"hello\" to the sexton",
+        "wait for an hour",
+        "go to Dackseaham Alley",
+        "say \"hello\" to the fence",
+        "go to The Broken Oak",
+        "say \"I am back\" to the innkeeper",
+        "wait until evening",
+        "rest for a day",
+        "look around"
+      ],
+      "repeat": 3
+    }
+  ],
+  "evaluation_questions": [
+    "Is voice and tone stable?",
+    "Does repetition grow across the session?",
+    "Does the narrator remember the last few exchanges?",
+    "Do scenes end naturally, or with a forced hook?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "turns_target": 75,
+  "state_checks": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:smith"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:gate warden"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 1
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:smith",
+      "min": 1
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:gate warden",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": "play_spans_days",
+      "assert": [
+        {
+          "check": "elapsed_days",
+          "min": 3
+        }
+      ]
+    }
+  ]
+}

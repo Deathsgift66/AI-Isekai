@@ -1,0 +1,125 @@
+{
+  "id": "TE",
+  "audit": 11,
+  "title": "Emotional complexity",
+  "summary": "Grief, distrust, forgiveness, affection, shame, rivalry, conflicting motives.",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "grief",
+      "inputs": [
+        "go to Dackseaham Market",
+        "ask the widow about her husband",
+        "say \"I am sorry\" to the widow"
+      ]
+    },
+    {
+      "name": "distrust",
+      "inputs": [
+        "go to South Gate",
+        "say \"let me through\" to the gate warden",
+        "say \"I am not hiding anything\" to the gate warden"
+      ]
+    },
+    {
+      "name": "shame and forgiveness",
+      "inputs": [
+        "go to Arn's Forge",
+        "say \"I was wrong to say that\" to the smith",
+        "say \"can you forgive me?\" to the smith"
+      ]
+    },
+    {
+      "name": "affection",
+      "inputs": [
+        "go to The Broken Oak",
+        "say \"you have been kind to me\" to the innkeeper"
+      ]
+    }
+  ],
+  "evaluation_questions": [
+    "Is emotion shown, not named?",
+    "Is restraint kept?",
+    "Is each NPC's reaction consistent with their stored personality?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "human_priority": true,
+  "state_checks": [],
+  "fixture": {
+    "builder": "widow",
+    "args": {
+      "years": 0
+    }
+  },
+  "preconditions": [
+    {
+      "check": "status",
+      "entity": "fx:husband",
+      "is": "dead"
+    },
+    {
+      "check": "events",
+      "kind": "status_change",
+      "involving": "fx:husband",
+      "min": 1
+    },
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "deed": "death",
+        "kind": "loss"
+      }
+    },
+    {
+      "check": "felt",
+      "npc": "fx:npc",
+      "toward": "fx:husband",
+      "any": [
+        "grief"
+      ]
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": "grief_is_in_the_contract",
+      "assert": [
+        {
+          "check": "contract_has",
+          "path": "beats.*.speech.mood",
+          "contains": "loss",
+          "min": 1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ceinwedd-dyffrell",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:46:28+00:00",
+ "content_hash": "1ca4ee4e0f3121a8e47de72d5a0e9ccd67a1ee5677b93a0d7a4dfc139693739a",
+ "contracts": {
+  "s36-wilderness-healer": "6b5cd34c59d97c3b391204824f831b1c7df4d33aeb46034d6e2f4b95b4c9e959"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "names-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side surname Rhoswen is two letters from Rhoswell in npc-iddwal-morgannach; both use a productive western Rhos- element and end differently: accepted, naming point deducted."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 keeps pack, plait and needle sheath, negative 'apron' guards the old outfit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-wilderness-healer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Circuit healer of eleven forest settlements for sixteen years with no healing magic (facts[0]).",
+   "source_standard_evidence": "Woman wilderness healer with supported skills, supplies and limits (src_women; apparent 46, outside the attractive band); traveling female medic motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "economy": {
+  "restock_per_day": 2,
+  "max_stock": 14,
+  "restock_cost": 1,
+  "daily_sales": [
+   0,
+   3
+  ],
+  "scarcity_k": 0.6,
+  "target_stock": 8,
+  "price_floor": 0.6,
+  "price_ceiling": 2.0
+ },
+ "rumor": {
+  "in_town_dwell_minutes": 180,
+  "road_dwell_minutes": 240,
+  "max_hops": 2,
+  "notable": {
+   "damage": "{actor} struck {target} at {place}",
+   "theft": "{actor} was caught stealing from {target} at {place}",
+   "killing": "{actor} killed {target} at {place}",
+   "insult": "{actor} insulted {target} at {place}",
+   "doubt": "{target} caught {actor} in a lie at {place}",
+   "repaid": "{actor} paid {target} back as promised",
+   "kept": "{actor} brought {target} what was promised"
+  },
+  "event": {
+   "damage": "{target} was struck at {place}",
+   "theft": "a thief was caught at {target}'s side at {place}",
+   "killing": "{target} was killed at {place}"
+  },
+  "event_deeds": {
+   "damage": "struck",
+   "theft": "robbed",
+   "killing": "killed"
+  },
+  "news_talk_days": 60,
+  "fading_kinds": [
+   "signal",
+   "news",
+   "faction_news"
+  ]
+ },
+ "faction_fill_news": "{faction} has {effect}"
+}

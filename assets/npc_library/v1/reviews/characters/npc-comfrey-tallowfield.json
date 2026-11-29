@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-comfrey-tallowfield",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:03+00:00",
+ "content_hash": "a869e7caacd6ab6046500be920e84fb5e4de123494e95692c7022c3b1bef43d0",
+ "contracts": {
+  "s11-mayor": "8b1ba97271cd6e978f667e0e955a34560037ca00d8702f2567c43b63ab35c0d4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Apple grafting is the third grafting hobby in the library (-1 originality; accepted as orchard-country life). 'Mother Badge' alias pattern shared with Qamra Ouzan's 'Mother Keys' noted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-mayor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Mayor of Russetbank in her third two-year term, first elected six years ago (facts[0]); council in the granary back room (facts[1]); the toll-road route (facts[2]).",
+   "source_standard_evidence": "Halfling woman 58, apparent 52; halfling agricultural-town leader motif: orchards, pig farms, pannage quarrel (facts[5], facts[6]) and the fishing-rights trade (facts[3], facts[4]).",
+   "motif_indices": [
+    10
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

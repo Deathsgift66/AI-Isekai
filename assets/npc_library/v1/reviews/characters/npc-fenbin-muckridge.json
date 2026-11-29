@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-fenbin-muckridge",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:26:45+00:00",
+ "content_hash": "714d6a5888a0a47cb792fa78dccbfad2c524e0c05c487e8938055b7d2be80de8",
+ "contracts": {
+  "s30-poet": "8795fdd47bf2791d13e7da3b1556fe38dc553ef78f094d8136fa0e74364f386c"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: motivation now says twenty years, agreeing with biography and facts[0]-[1]; the hat 'worn for thirty years' is a separate, consistent detail."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-poet": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Comic versifier who recites satires of Pennaburrow's gentry in taverns for drinks (biography, facts).",
+   "source_standard_evidence": "Motif 4 halfling humorous poet: twenty years of comic verse and the alderman's paid elegy.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

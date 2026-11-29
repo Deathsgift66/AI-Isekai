@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-osgred-fenmore-of-the-lamplight-line",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:33:57+00:00",
+ "content_hash": "4b57b63bc3942ec89d8581e3b7d042f328fff453323100de8f4ad71f366450c4",
+ "contracts": {
+  "s14-theologian": "381fd445058f59beccbb4ebd5638fe7bfd2a4411504893e5c839efa1096a1f4d"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline 50+230=280; archbishop 84, refusal sixty-one years ago, thirty years in office agree. Signature scene hypothetical although the established expulsion would rank first."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-theologian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Theologian and petition-writer of the Aldmere cathedral close; four hundred and twelve letters in forty volumes (facts[1],[3]).",
+   "source_standard_evidence": "Reformist thinker: argues the Rite's mercy extends to the blood-bound; Archbishop Hamby, the sealed petition, the disputation (facts[2],[4],[5]). Undying age_class with age_basis.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

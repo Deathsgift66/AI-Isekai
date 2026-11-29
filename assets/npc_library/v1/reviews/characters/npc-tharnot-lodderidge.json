@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tharnot-lodderidge",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:32:39+00:00",
+ "content_hash": "5245df937cf63509ff73525066332d017bfef92450daa12022e46a1748a6055e",
+ "contracts": {
+  "s34-reclusive-neighbor": "ae3f017615fb91542916c81c5d1aaab6ab6ee424258b6b5e9c3fd310d351471e"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: romance.when_attracted now agrees (cottage to himself the seven years since his mother went to the almshouse); Brindlemere renamed Ketchbury everywhere, CLEAR, no trace left in NPC/ or households."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-reclusive-neighbor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "medicinal herb grower: grows, dries and sells herbs to the town's apothecaries and its midwife through a hatch in his gate; Tharnot Lodderidge has grown medicinal herbs behind the wall at the end of Cheswell Lane for eleven years and sells them to apothecaries through a hatch in his gate.",
+   "source_standard_evidence": "Motif 4 'secluded gardener' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

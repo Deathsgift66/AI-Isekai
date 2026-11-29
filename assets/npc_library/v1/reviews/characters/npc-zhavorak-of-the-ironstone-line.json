@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-zhavorak-of-the-ironstone-line",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:59:11+00:00",
+ "content_hash": "40ee3cc45697915ee690d536754d52f651ca2ef381173cc7d84d2188e3d38df2",
+ "contracts": {
+  "s12-heavy-cavalry-knight": "61c9f046f632179395246b1f0a92d3e360e7e7655bbf0c71aa1caacea6b7082f",
+  "s42-knight-who-is-afraid-of-horses": "8efa9cce0d45159f90d8ca2fa86ed17d431815e26ffb6b8bd2560d552f01e64e"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-2 defects fixed: the squire-leaving device (Velenka Dolany) is replaced by Ser Herewulf's offer of the novices' riding school in place of the transfer petition (facts[2], hook 2, goals, long_term_concern, sample 3, slot 06); Lefled is now only an unthanked squire; 'compline' replaced by 'the chapter's last bell'. The squire-whispering trigger is generic fear of exposure; accepted."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Velenka Dolany (s42) adjudicated: shared overlay, distinct hooks after the fix."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-heavy-cavalry-knight": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ten years in the first line of the Order of Quellmere's heavy horse on a bought lance (facts[0], facts[3]); v02.",
+   "source_standard_evidence": "Adult drakekin man, heavy lancer motif; PG.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s42-knight-who-is-afraid-of-horses": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sick before every mount for ten years, unseen; secret petition for transfer to the foot company (facts[1], facts[3]); v05.",
+   "source_standard_evidence": "Overlay shared with Velenka Dolany by design; devices now distinct.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-branwedd-cerrigan",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:34:21+00:00",
+ "content_hash": "a47abb3fa8e15a38d7deb354b6a7e07732203761a951ba56d081c5def49fcfe7",
+ "contracts": {
+  "s06-academy-dean": "d974f2ee9e3d06051d36a18db16b582b9d302241df2a566c2c0d933fedc2977a"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 17/22/27, scandal at 38, divorce 19 years ago, dean at 49 all hold; tic shared with npc-jaharun-zuleira-al-merhani (originality)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-dean": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dean of Faculties of the Carrowmede Academy for nine years (facts[0]); mediates the Southfen dispute between two faculties (facts[2]) and keeps the apology notebook (facts[4]).",
+   "source_standard_evidence": "Human woman apparent 58; diplomatic faculty mediator motif: the charter clause, the deputy she suspects (facts[1], facts[5]) and the fen ruling are institutional governance, not spellcraft.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

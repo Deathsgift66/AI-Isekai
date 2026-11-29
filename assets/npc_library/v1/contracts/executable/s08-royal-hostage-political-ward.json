@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s08-royal-hostage-political-ward",
+   "source_digest": "aced5d218e5ca79b199839cd0e8086d1114c124042e4ff2e42637fb58a73dd7a",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g2",
+   "reviewed_at": "2026-11-25T15:03:31+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "adult_wards",
+     "minimum": 2,
+     "predicates": [],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false
+    },
+    {
+     "id": "minor_wards",
+     "minimum": 2,
+     "predicates": [],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": true
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s08-royal-hostage-political-ward (4 people, source line 45): \"Explain legal and political dependence, custody, guardians and agency. Minors PG; no romance or sexualized vulnerability.\" These occupational duties, limits and exclusions are semantic checks at character review; quantity 4 unchanged. Added adult_wards>=2 (adult_only) and minor_wards>=2 (minor_only): the four motifs explicitly split two adult (diplomatic ward, political hostage) and two minor (protected minor ward, minor at allied court), so age class is reserved before authoring.",
+    "demographics_and_maturity": "Mixed-age role ('explicit age; adult or minor'): age_policy=mixed_age requires a canonical adult or a PG household minor; default-adult guidance is not an exclusion of minors, so no apparent-age floor is compiled. Motif-stated age classes reserved by the added adult_only/minor_only quotas.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, dwarf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each needing a distinct representative (category rule); draft motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; family/marriage/succession links are household evidence checked at character and household review (RELATIONSHIP_STANDARDS reciprocity), not a pair contract.",
+    "naming_visuals_and_safety": "Category 08: original names, houses, heraldry and clothing, no franchise copying; minors PG with no adult-coded visuals or hooks; adult visual rules otherwise. Role-specific exclusion: 'no romance or sexualized vulnerability.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5976ee68a47ad990fe5430ebe6b1ed0a880285761237867764fc70874af4ea33",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

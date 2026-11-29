@@ -1,0 +1,71 @@
+{
+ "character_id": "npc-mazira-hadeen",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b3-3",
+ "timestamp": "2026-11-25T22:51:16+00:00",
+ "content_hash": "d2033bd8d175f769587901d1f2fd7a8fe6e258dedd9f9e410d032d8f19293ad2",
+ "contracts": {
+  "s20-tavern-waiter-waitress": "80c6310beb7021e1e197e2c850355271d5de71204be9d466a7d068d1823592da"
+ },
+ "findings": [
+  {
+   "id": "stock-phrase",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'sharp tongue' appears in values and reputation (NPC-14 stock list); harmless, accepted."
+  },
+  {
+   "id": "own-business-shape",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Author G gives four people an 'open my own business by a festival deadline' ambition (Ozharek, Ulvik, Mazira, Elinedd). Mazira keeps it (debt refusal and the stew secret make it distinct); the fix is required on Ozharek and Ulvik."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Teasing is for tips and stops at the table's edge; no courting at work."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Checklist confirmed: canonical weekdays only; festivals from rules/place.json; copper/silver/gold only; no metric units in prose; every hook backed by an explicit history fact with its specifics; no fabricated past; ages and durations add up."
+  },
+  {
+   "id": "side-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side and place names checked against all 300 profiles (equal or one edit away): no clash beyond intended shared places of the same cast."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-tavern-waiter-waitress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eight years the best server at the Copper Ewer: six tankards at once, teasing traded for tips, firm boundaries with customers.",
+   "source_standard_evidence": "Adult woman, apparent 25 (20-30); attractive; confident witty waitress motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

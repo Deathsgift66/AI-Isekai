@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-mirvanka-lovrany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:09:22+00:00",
+ "content_hash": "d446e181b0c3bf37b384bd728829fb42d3061cb1fb9168f88509fca80292867b",
+ "contracts": {
+  "s19-candle-maker": "cf6b3103a9975d7f59fa6c833ff01ba10ea5fc0ddc8fa31d8025f4bb34ed97e8",
+  "s44-supportive-parent": "747d317f2dca118e4e9acff0af5e789d0bbfa0b60c1ca6122732e401a36d694f"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 is an established yearly custom (Lamp Vigil tapers, a registered festival) rather than a defining moment; acceptable under the priority order since her life has no single defining event on record. Bee-smoker possession appears in one other profile (pozzlin-combwhistle), within the one-other limit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-candle-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twelve years keeping the Lovrany chandlery: renders and dips tallow in four weights, moulds beeswax chapel tapers, makes banded hour-candles nobody else in Brezhodar makes; spring tallow price is the year's pressure.",
+   "source_standard_evidence": "Adult woman, apparent 41 (22-70); src_women; real fuels (mutton/beef tallow, Lipnar beeswax), customers' wick lengths, original products (hour-candles, scented Lamp Vigil tapers).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s44-supportive-parent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Tells Drenka weekly the chandlery need not be her life and means it, while quietly pricing an indenture; shares the house with both children and their guardianship.",
+   "source_standard_evidence": "Adult mother, apparent 41 (30-85); gendered_motif_women, encouraging mother; actual family links (Drenka, Bratek, Kolvir) and resources (six-silver reserve).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

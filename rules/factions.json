@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "act_every_days": 7,
+  "start_treasury": [
+    40,
+    90
+  ],
+  "start_influence": 30,
+  "kind_goals": {
+    "guild": {
+      "corner_market": 1.0,
+      "win_office": 0.8,
+      "pass_law": 0.7
+    },
+    "trade": {
+      "corner_market": 1.2,
+      "win_office": 0.6,
+      "pass_law": 0.5
+    },
+    "faith": {
+      "win_office": 0.7,
+      "pass_law": 1.0,
+      "corner_market": 0.2
+    },
+    "watch": {
+      "win_office": 1.0,
+      "pass_law": 1.2,
+      "corner_market": 0.1
+    }
+  },
+  "standing": {
+    "retaliate_at": -30,
+    "recruit_at": 30,
+    "exposed": -25,
+    "rival_exposed": 10,
+    "errand_for_member": 10,
+    "crime_against_member": -15,
+    "amends_per_copper": 1,
+    "joined": 20,
+    "deserted": -40
+  },
+  "plans": {
+    "corner_market": {
+      "needs": {
+        "treasury": 30,
+        "goods_sellers": 1,
+        "treasury_below": 250
+      },
+      "steps": [
+        {
+          "id": "stockpile",
+          "days": 3,
+          "cost": 20,
+          "signal": "carts loaded at {home} day and night, for {faction}",
+          "effect": "none"
+        },
+        {
+          "id": "squeeze",
+          "days": 3,
+          "cost": 0,
+          "signal": "{faction} men have been leaning on the stallholders",
+          "effect": "squeeze",
+          "harm": true
+        },
+        {
+          "id": "sell_dear",
+          "days": 4,
+          "cost": 0,
+          "signal": "bread is dear, and plenty of it sits in {faction}'s stores",
+          "effect": "profit",
+          "gain": 45
+        }
+      ]
+    },
+    "win_office": {
+      "needs": {
+        "treasury": 40,
+        "no_office": "council seat"
+      },
+      "steps": [
+        {
+          "id": "gifts",
+          "days": 4,
+          "cost": 30,
+          "signal": "gifts from {faction} all over {town}",
+          "effect": "influence",
+          "influence": 10
+        },
+        {
+          "id": "endorse",
+          "days": 3,
+          "cost": 0,
+          "signal": "people of standing speak well of {faction}",
+          "effect": "influence",
+          "influence": 5
+        },
+        {
+          "id": "vote",
+          "days": 1,
+          "cost": 0,
+          "signal": "the council seat of {town} is to be decided",
+          "effect": "vote",
+          "office": "council seat"
+        }
+      ]
+    },
+    "pass_law": {
+      "needs": {
+        "office": "council seat"
+      },
+      "steps": [
+        {
+          "id": "propose",
+          "days": 3,
+          "cost": 10,
+          "signal": "talk of a new law in {town}, pressed by {faction}: {law}",
+          "effect": "none"
+        },
+        {
+          "id": "enact",
+          "days": 1,
+          "cost": 0,
+          "signal": "the new law in {town} is about to be proclaimed: {law}",
+          "effect": "law"
+        }
+      ]
+    },
+    "retaliate": {
+      "needs": {
+        "pc_standing_at_most": -30
+      },
+      "steps": [
+        {
+          "id": "warn",
+          "days": 2,
+          "cost": 0,
+          "signal": "talk that {pc} has worn out the patience of {faction}",
+          "effect": "warn"
+        },
+        {
+          "id": "shun",
+          "days": 3,
+          "cost": 0,
+          "signal": "{faction} members turn their backs on {pc}",
+          "effect": "shun",
+          "harm": true
+        },
+        {
+          "id": "bar",
+          "days": 1,
+          "cost": 0,
+          "signal": "talk that {pc} will be barred from {home}",
+          "effect": "bar",
+          "harm": true,
+          "bar_days": 30
+        }
+      ]
+    },
+    "recruit": {
+      "needs": {
+        "pc_standing_at_least": 30
+      },
+      "steps": [
+        {
+          "id": "approach",
+          "days": 2,
+          "cost": 0,
+          "signal": "questions about {pc}, asked on behalf of {faction}",
+          "effect": "invite"
+        }
+      ]
+    }
+  },
+  "laws": {
+    "faith": {
+      "id": "curfew",
+      "text": "no one abroad in the streets at night",
+      "parts": [
+        "night",
+        "deep night"
+      ],
+      "exempt_kinds": [
+        "inn",
+        "temple"
+      ]
+    },
+    "watch": {
+      "id": "curfew",
+      "text": "no one abroad in the streets at night",
+      "parts": [
+        "night",
+        "deep night"
+      ],
+      "exempt_kinds": [
+        "inn",
+        "gate"
+      ]
+    },
+    "guild": {
+      "id": "banned_goods",
+      "text": "no arrows sold without the guild's mark",
+      "goods": [
+        "arrow"
+      ]
+    },
+    "trade": {
+      "id": "banned_goods",
+      "text": "no rope sold but the Company's",
+      "goods": [
+        "rope"
+      ]
+    }
+  },
+  "join_words": "\\b(?:i'?ll join|i accept|count me in|i will join|i'?m with you)\\b",
+  "expose_words": "\\b(?:scheme|plot|plan|up to|behind|expose|they are|they're)\\b",
+  "news": {
+    "plan_done": "{faction} got their way in {town}",
+    "exposed": "{faction}'s scheme came out, and it fell through",
+    "office": "{faction} won the council seat of {town}",
+    "law": "a new law in {town}: {law}",
+    "joined": "{pc} has joined {faction}"
+  },
+  "rest_days": 60,
+  "treasury_cap": 250,
+  "news_on_done": [
+    "corner_market",
+    "retaliate"
+  ],
+  "dues_per_member_monthly": 1
+}

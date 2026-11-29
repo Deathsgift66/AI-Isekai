@@ -1,0 +1,143 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-butler",
+   "source_digest": "a294267c7d177462100cd93472192e8461253c6c1867999e256a112e8a6c6f50",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:35:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_apparent_40_70",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        40,
+        70
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mature_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        40,
+        70
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-butler: 8 people, requires none; standard: \"Six men and two women; at least four apparent 40\u201370. Actual appointment, household staff, protocol, duties and wages; no automatic combat skill, absolute obedience or secret knowledge.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Section 33 adult templates actual >= max(18, species adult_at) with NPC-19 floor apparent >= 20; explicit minor cohorts PG, actual < 18. Mandatory: apparent_age gte 20; apparent_age between (28, 75). Quotas: src_men >= 6 [gender in ('male', 'man')]; src_women >= 2 [gender in ('female', 'woman')]; src_apparent_40_70 >= 4 [apparent_age between (40, 70)]; mature_men >= 4 [gender in ('male', 'man'), apparent_age between (40, 70)] adult_only. Column '28\u201375 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 28-75. Combined demographics (gender + age band + evidence) are single joint quotas, as the source states them. Earlier approved quotas are re-issued (renamed src_* where sourced from the row) with the same predicates and minimums; nothing weakened. Earlier reviewer strengthening (mature_men) is now compiled from demographic_rules.json.",
+    "canonical_species_and_world_features": "Species guidance (human; dwarf; half_elf; high_elf; gnome; halfling) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 8); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Household/family role (section 33 inherits RELATIONSHIP_STANDARDS.md): actual reciprocal family, guardian or employment links are verified at character/household review; no executable relationship field on people units.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no automatic combat skill, absolute obedience or secret knowledge) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row); approved strengthening carried (curated); row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

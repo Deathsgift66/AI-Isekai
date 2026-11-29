@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-pomma-mallowmead",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:31:15+00:00",
+ "content_hash": "d4774a696e2f7c6249d16fb4599f5412847c87fc20b6bfe2446f326620ee5959",
+ "contracts": {
+  "s40-crime-syndicate-mastermind": "b7da9b285233173ae8cb786efa3aedeb9740c31072b9cfbb41df9af84903bed9"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Alias 'Dimpsey's girl' replaced by 'Half-a-Dimpsey'; no present-tense juvenile term left (reputation and social say Dimpsey's daughter)."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-crime-syndicate-mastermind": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "head of the Mallowmead counting house: moneylending, fencing and river smuggling on the Slowbrook; Pomma Mallowmead keeps the Mallowmead counting house on the wharf lane at Puddlecross on the Slowbrook, lending money and buying in goods.",
+   "source_standard_evidence": "Motif 4 'inherited syndicate leader' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-bormund-krafsson-of-clan-dolgrim",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:33:46+00:00",
+ "content_hash": "15a21b0d5f4c9903fae8f3b0f206863b313cc6767d5b0e26d4315e9968667328",
+ "contracts": {
+  "s31-fence-stolen-goods-dealer": "f99f01015c47b3c035d0f09de5bff9129e9806976a3121f4e70d3178ed56db7c"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 80 / 95 / 122 / 137 / 142 checked. Kept over Hapwell Quillbrook for the shared 'guild rejection -> revenge on the guild' beat (rewrite assigned to Hapwell). 'The duke's men asking questions' appears only in goals/problems, not a hook (-1 continuity). Slot 08 forty years back in today's apron: acceptable."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-fence-stolen-goods-dealer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Buys, breaks and recuts stolen jewellery in the back room of his lamp shop for twenty years (facts[3]).",
+   "source_standard_evidence": "Former craftsperson motif: master goldsmith struck off by the Hall; dwarf patronymic plus clan.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

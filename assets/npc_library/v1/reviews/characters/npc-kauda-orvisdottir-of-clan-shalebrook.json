@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kauda-orvisdottir-of-clan-shalebrook",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:57:02+00:00",
+ "content_hash": "eeb086102bdbcc9523321244d94cee94b34603813ab7bb153e57190c36d06c9b",
+ "contracts": {
+  "s46-underground-city-administrator": "bb4a926e41659a85382d7fc7ec08d0488835b5f490b9839c164747db28fc34c3"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample 2 now Deepwinter (one month after Frostfall, matching the biography); slot 05 waist up; v08 backed by new facts[2]; father now a cistern mason. Linnet-breeding hobby shares a bird with three linnet keepers but is an occupational air-test practice; accepted on reading."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-underground-city-administrator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Administrator of the Six-Hundred quarter of Dolmrund for twenty-two years: air shafts, water courses and lift cages (facts[0]); the shaft-seven inquiry (facts[1]).",
+   "source_standard_evidence": "Motif 'underground infrastructure and air safety administrator'; the guild's thin stone and the copied tally give an investigation hook.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

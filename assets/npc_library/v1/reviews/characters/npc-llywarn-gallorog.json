@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-llywarn-gallorog",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:32:15+00:00",
+ "content_hash": "84ba6b1a026796825b988605783cd4038ad18fbfc99ab5ae20e09561e1008b88",
+ "contracts": {
+  "s31-smuggler": "520bf973237aeac3935673688d6a1616b9b4ba9c3b0a55946ee29aaccc196da8"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed NPC-30 rule 3: reputation 'quiet young post rider' and alias 'the post rider'; no 'lad' left. Slot 07 life_basis added. Post-horn possession kept (one of two kept-insignia holders)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-smuggler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Carries untaxed parcels over the Cefnhir pass on his own mare (occupation, facts 4-5).",
+   "source_standard_evidence": "Impoverished former courier motif: post rider for three years from 22, let go a year ago when House Caddoran bought the mail-run; age 26 sums.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

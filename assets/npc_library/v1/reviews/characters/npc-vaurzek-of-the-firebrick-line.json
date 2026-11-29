@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-vaurzek-of-the-firebrick-line",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:40:53+00:00",
+ "content_hash": "7bb53b5349f9e28abe7f22656bb49e9d3a9bd78efd7cd6ee3459e102a50610a8",
+ "contracts": {
+  "s20-tavern-cook": "d79918c54a7e03c1600d206723e0131fb1e0a19746f5fccbe7009604310c6042",
+  "s41-enormous-character-with-a-gentle-personality": "899882c89cf64507821fc5b4c916a18b13a6bfc22419a443bd3a04122a6e4b27"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Line oath at twenty is species canon, shared culture with Thazava rather than a copied device. alternative_appearance lacks life_basis (-1 technical). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-tavern-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cook at the Wendcross tavern after twenty years on nineteen caravan roads (fact 0); innovative traveller cook; enormous (213 cm, heavy) and gentle, written into the same kitchen life.",
+   "source_standard_evidence": "Adult drakekin man apparent 40; once-a-day ember breath kept within species and limits. Motif 'innovative traveler cook' (index 7).",
+   "motif_indices": [
+    7
+   ]
+  },
+  "s41-enormous-character-with-a-gentle-personality": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cook at the Wendcross tavern after twenty years on nineteen caravan roads (fact 0); innovative traveller cook; enormous (213 cm, heavy) and gentle, written into the same kitchen life.",
+   "source_standard_evidence": "Adult drakekin man apparent 40; once-a-day ember breath kept within species and limits. Motif 'friendly cook' (index 3).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

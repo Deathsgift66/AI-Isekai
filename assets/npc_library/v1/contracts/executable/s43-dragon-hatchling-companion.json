@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s43-dragon-hatchling-companion",
+   "source_digest": "80ec75190f7ace3f970d0135d8b90509e2b9073da3113cef340a0444986659ff",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:47+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:dragon"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Dragon Hatchling Companion: 20 people. Source: 'Four per motif; juvenile PG only, actual caregiver, supported growth and needs; no adult roles or ratings'. Re-review of the recompiled contract: changes PG-only, species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'juvenile per species' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. Mandatory: identity.species in kind:dragon; rating eq PG. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species column 'enabled dragon definition' compiled as mandatory identity.species in kind:dragon; each kind/pack carries its own gate in packs.json and the role keeps requires ['dragons']; unsupported definitions block generation. [RF] species predicate(s): identity.species in kind:dragon; requires dragons.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [4, 4, 4, 4, 4] (sum 20 of 20) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Companion catalogue role; actual care/owner/bond, institution or household links required, no automatic taming, loyalty or recruitment.",
+    "naming_visuals_and_safety": "Original names per species convention; mandatory rating PG on the character and every variant; no romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "rf-strengthen-rating",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: rating eq PG (source 'juvenile PG only'; compiler dropped it because the same row says 'no adult roles or ratings' (pg_text requires no 'adult' word in the row); dragon kind is not pg_only in packs.json, so the validator alone does not cover a hatchling)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1160699a328a99ca3074894d3bb0bdf539e9576d844b15eef846c18d2996ca39",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

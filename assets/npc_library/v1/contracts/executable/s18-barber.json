@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s18-barber",
+   "source_digest": "4fd91f46f016f4b4406cc9947be97815546794810849448d4402398df73b30f9",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:14:15+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 18 (clothing, fashion, jewelry, decorative arts): 40 adult roles; clothes fit role/class/species; ornament distinct from enchantment; female-majority proposals only where the row states counts. Row: Barber.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201370 is a plain range, now compiled as hard mandatory apparent_age between 22\u201370 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, halfling, beastkin are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "8 motifs (sociable town barber; elderly village barber; dwarf beard specialist; capable female barber; beastkin fur groomer; halfling family shop owner; reserved luxury barber; traveling barber); minimums [2, 2, 2, 2, 2, 2, 2, 2], sum 16 <= qty 16; two distinct representative(s) per motif as the row states.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 16 (source line 45). Row standard: '16 slots two per motif; no automatic access to gossip.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: no compulsory flirtation or sexualized occupational attire, body-art roles adult professionals; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: no automatic access to gossip."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201370 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "f356dab8080919439c47a59a93ac2e3c13815c0697e097959aa0e2eb70537487",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

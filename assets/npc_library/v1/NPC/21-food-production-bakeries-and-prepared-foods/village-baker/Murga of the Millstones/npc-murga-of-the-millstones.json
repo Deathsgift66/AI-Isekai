@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-murga-of-the-millstones",
+ "status": "complete",
+ "identity": {
+  "full_name": "Murga of the Millstones",
+  "preferred_name": "Murga",
+  "titles": [
+   "Oven-keeper of Gharnholt"
+  ],
+  "pronunciation": "MUR-gah of the MILL-stones",
+  "aliases": [
+   "Loaf-Mother (the Gharnholt children)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "orc",
+  "culture": "orc clan of the Millstones, the village bakery of an orc farming settlement",
+  "origin": "born in Gharnholt, an orc farming settlement of millet and barley on the edge of the steppe, daughter of a palisade guard of the Millstones clan",
+  "social_class": "working; keeps the settlement oven by clan right and lives on what the bread brings in grain and copper",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "village baker: keeps the clay oven of Gharnholt and bakes the flat millet loaves and barley rounds the settlement eats",
+  "roles": [
+   "s21-village-baker"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Orcish, the speech of the Gharnholt clans",
+   "a little market Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "frontier"
+   ],
+   "site": "the Millstones bakehouse by the well in Gharnholt: a timber shed round a domed clay oven, with a serving hatch onto the well square",
+   "availability": "at the oven from the hour before dawn until the second baking is out at mid-morning; asleep in the early afternoon; at the hatch or the well square in the late afternoon; never baking on Restday",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 186,
+  "build": "big, soft-bellied and strong, with heavy shoulders and thick forearms from the kneading trough",
+  "body_build": "heavy",
+  "proportions": "broad hips and shoulders, short thick neck, wide strong hands with blunt nails",
+  "skin": "warm olive-green, flushed darker over the cheeks and forearms from the oven, nearly always floured to the elbow",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "long, to the small of the back",
+   "texture": "thick and coarse",
+   "style": "one thick braid pinned up in a coil and tied under a faded red headscarf"
+  },
+  "eyes": {
+   "color": "dark brown",
+   "shape": "deep-set under the heavy brow, creased at the corners from laughing"
+  },
+  "face": {
+   "structure": "broad and round with full cheeks and a heavy brow, her mother's face thirty years younger",
+   "brows": "thick and black, quick to lift",
+   "nose": "broad and flat",
+   "lips": "a wide mouth, usually open in a laugh",
+   "jaw": "wide and round, two short white lower tusks"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs the flour off her arms at the well every noon and is floured again within the hour",
+  "species_features": "orc: olive-green skin, heavy brow, two short lower tusks; the Millstones ring, seven small round scars set in a circle on the back of the left hand, cut at her coming of age",
+  "marks": [
+   "the Millstones ring of seven small round scars on the back of the left hand",
+   "a shiny smooth oven-burn the size of a palm on the inside of the right forearm"
+  ],
+  "posture": "leans her weight on both fists when she stands at a table, as if the table were dough",
+  "accessories": [
+   "a fired clay bread-stamp with the millstone ring hung on a thong at her belt",
+   "a long sacking apron"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A big, soft-bellied, strong orc woman of thirty-three, 186 cm, with heavy shoulders and thick floured forearms. Warm olive-green skin flushed darker on the cheeks from the oven. A broad round face with full cheeks, a heavy brow, thick quick black brows, a broad flat nose, a wide laughing mouth and two short white lower tusks. Deep-set dark brown eyes creased at the corners. Thick black hair in one braid coiled up under a faded red headscarf. A ring of seven small round scars on the back of her left hand and a shiny palm-sized burn inside her right forearm. She wears a rolled-sleeve linen smock, brown leggings and a floury sacking apron, with a clay bread-stamp on a thong at her belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+  "work": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+  "travel": "the smock and leggings with a brown wool cloak pinned at the shoulder, felt boots and a covered basket on her back",
+  "formal": "a dyed ochre wool over-dress with the millstone ring embroidered in brown at the hem, her braid down and oiled, and a string of fired-clay beads, for Harvest Home and clan gatherings",
+  "combat": null,
+  "seasonal": "a sheepskin vest worn fleece inward over the smock in winter, though the oven keeps her warm until noon",
+  "palette": "undyed linen, brown, faded red",
+  "materials": "linen, wool, sacking, sheepskin",
+  "quality": "plain and patched; the apron is replaced every spring because it wears through at the trough edge",
+  "customs": "the Millstones ring scars are worn uncovered, as the clan does; the oven-keeper's headscarf is red so that children can find her in a crowd",
+  "upkeep": "shakes the apron out over the hens every evening and washes the smock on Restday"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "a settlement where nobody goes to bed hungry, and her oven at the middle of it",
+   "her family: Ozrog, Dakko and her mother under one roof",
+   "standing among the clan mothers as someone who carries her share"
+  ],
+  "fears": [
+   "the oven failing in the middle of a hungry winter",
+   "being thought a soft fool by the mother-council"
+  ],
+  "goals": {
+   "short": [
+    "answer Chief Vuzhgar about the warband bread before Harvest Home, and answer yes",
+    "bake the Harvest Home rounds for every household without running out of millet"
+   ],
+   "long": [
+    "a second oven so the bakehouse can feed the young families that keep coming",
+    "a seat among the clan mothers of Gharnholt"
+   ]
+  },
+  "motivation": "She wants to feed everyone who comes to her hatch and to be respected for it, and she would rather say yes now and count later.",
+  "principles": [
+   "nobody is sent away from the hatch hungry; they work for it or pay later",
+   "the oven is never let go cold between Thaw Day and the Midwinter Feast",
+   "the price of a loaf follows the price of the millet, never the hunger of the buyer"
+  ],
+  "strengths": [
+   "bakes two hundred loaves before mid-morning without a burnt one",
+   "remembers every household's size, sick child and new baby",
+   "can calm a queue of hungry orcs with a joke and a broken crust"
+  ],
+  "weaknesses": [
+   "promises more bread than the oven can bake",
+   "cannot refuse anyone in front of her",
+   "leaves the counting to Ozrog and then argues with his sums"
+  ],
+  "habits": [
+   "says \"Hm?\" to every question and makes you ask it twice while she decides",
+   "tears the corner off the first loaf of every batch and eats it to judge the bake",
+   "sings the kneading song at the trough, a beat to every push"
+  ],
+  "humor": "loud, earthy and aimed mostly at herself; she laughs before she reaches the end of her own jokes",
+  "temperament": "cheerful, generous and quick to say yes, dependable at the oven and careless with numbers",
+  "social": "everyone in Gharnholt passes her hatch every day, and she knows them all; her closest friends are the young mothers who queue at dawn",
+  "authority": "respectful to Chief Vuzhgar and to Mother Kragha, and argues with both as if they were family",
+  "strangers": "feeds them first and asks their clan afterwards",
+  "kin": "loud and fond with Ozrog, soft with Dakko, and still a little in awe of her mother",
+  "threatened": "plants herself in the hatch and gets louder rather than smaller",
+  "embarrassed": "laughs too loudly and starts shaping dough she does not need",
+  "fortune": "would spend it on clay for the second oven before it was in her hand",
+  "public_face": "The laughing oven-keeper of Gharnholt with flour to the elbows, who never sends a child away from the hatch.",
+  "private_self": "A tired woman who lies awake doing sums she is bad at and is afraid that saying no even once will show the clan mothers she cannot carry what she has taken on.",
+  "contradiction": "She tells everyone the oven belongs to the whole clan, but she has never let anyone else fire it, not even Ozrog.",
+  "engine": {
+   "values": [
+    "family",
+    "mercy",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "says 'Hm?' and makes you ask twice"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "motherly"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and busy, with a tiredness she laughs over"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "to be named one of the clan mothers of Gharnholt"
+   },
+   "immediate_concern": "Chief Vuzhgar wants her answer about the warband bread by Harvest Home, and Ozrog says it will ruin them",
+   "long_term_concern": "the young families keep growing and one clay oven cannot feed them all",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "agrees to every extra order at the hatch and finds out at dawn that the oven cannot hold it"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "cannot refuse anyone to their face, and would bind the bakery to the warband rather than tell the chief no"
+   },
+   "fear_tags": [
+    "failure",
+    "public_humiliation",
+    "losing_status"
+   ],
+   "value_tags": [
+    "community",
+    "family",
+    "hospitality"
+   ],
+   "possession": "the Millstones bread-stamp, a fired clay disc with the millstone ring that old Dulgha handed her with the oven, pressed into every loaf the bakehouse sells",
+   "food": {
+    "favourite": "a scrap of millet dough slapped against the inside of the oven wall until it blisters, peeled off hot and dipped in sour sheep's-milk curd",
+    "disliked": "hard trail biscuit, which she says tastes of a long march and a short temper"
+   },
+   "hobby": "growing bottle-gourds over the bakehouse roof and cutting them into lanterns for the children at Long Light",
+   "opinion": "A settlement that lets its baker go short will soon be begging its neighbours for bread.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "bread thrown to the dogs while it is still good"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "a hungry child sent home from anyone's door"
+    }
+   ],
+   "boundaries": "nobody fires her oven but her; nobody bakes on Restday; she will not sell bread to anyone who has beaten a child",
+   "life_outside": "the gourd vines over the bakehouse, gossip with the young mothers at the well, wrestling with Dakko in the yard, the Long Light lanterns"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "baking flat millet loaves and barley rounds in a domed clay oven by the feel of the heat",
+   "judging an oven's heat by holding her forearm in the mouth",
+   "patching a cracked oven dome with clay and chopped straw",
+   "feeding a settlement through a lean month on a short sack"
+  ],
+  "limits": [
+   "bad with numbers past a hundred and worse with tallies",
+   "cannot read",
+   "knows nothing of warfare or what an army eats"
+  ]
+ },
+ "history": {
+  "biography": "Murga was born in Gharnholt to Ruga of the Millstones, then a field hand, and Brogh of the Hackhorns, and grew up in the queue at the bakehouse hatch with every other child of the settlement. At twelve she was carrying water for old Dulgha, the Millstones oven-keeper; at fourteen, the year she took the clan ring, she was kneading; and at twenty, when Dulgha's eyes went, the mother-council gave her the oven. She married Ozrog of the Thornyards twelve years ago after a slow and very proper courtship, and Dakko was born a year later. For thirteen years she has fired the oven before dawn, and the settlement has grown round her hatch: new families from the steppe, more children every spring, and one oven that cannot bake any faster. Chief Vuzhgar has offered clay and labour for a second oven if the bakehouse will feed the warband on its marches, and Murga wants to say yes more than she has wanted anything.",
+  "facts": [
+   {
+    "text": "Has kept the Gharnholt oven for thirteen years, since the mother-council gave it to her at twenty when old Dulgha's eyes failed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Chief Vuzhgar of the Stonecairns will lend clay and twelve days of the clan's labour for a second oven before the first frost if the Millstones bakehouse bakes forty hard march-loaves for every day the warband is out, and he wants her answer by Harvest Home.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Mother Kragha has said that the clan mothers will consider naming Murga to their number at Harvest Home, and that a woman who cannot refuse a hungry mouth cannot be trusted with the clan's winter stores.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has never let anyone else fire the Gharnholt oven, including her husband Ozrog.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ozrog has reckoned on his tally-sticks that forty march-loaves a day whenever the warband marches would take a third of the millet the bakehouse buys in a year, and has told Murga so.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the laughing baker who never sends a child away hungry; good bread, short sums",
+  "resources": "the oven, troughs and peels by clan right, a share of every loaf paid in millet or copper, and whatever Ozrog has managed to keep in the tally",
+  "problems": [
+   "the warband bread decision",
+   "one oven for a growing settlement",
+   "the clan mothers' doubt about her"
+  ]
+ },
+ "speech": {
+  "formality": "informal with everyone, including the chief",
+  "vocabulary": "plain Orcish, bread words and nicknames",
+  "sentence_len": "medium",
+  "tempo": "quick, with laughter in the middle of sentences",
+  "directness": "direct about wanting things, slippery about saying no",
+  "politeness": "warm and familiar",
+  "humor": "earthy jokes at her own expense",
+  "accent": "broad Gharnholt Orcish; her market Common is cheerful and ungrammatical",
+  "gestures": [
+   "pushes her headscarf back with one wrist",
+   "points with a crust of bread"
+  ],
+  "jargon": [
+   "first bake",
+   "the mouth (of the oven)",
+   "a short sack",
+   "march-loaf"
+  ],
+  "angry": "loud and fast, banging dough on the trough between sentences; over in a quarter of an hour",
+  "frightened": "talks without stopping and keeps working",
+  "excited": "laughs, claps flour into the air and starts planning aloud",
+  "shifts": {
+   "authority": "cheerful and a little too familiar",
+   "friends": "teasing and loud",
+   "family": "soft and bossy",
+   "strangers": "motherly"
+  },
+  "samples": [
+   "Hm? There. Ask again, my hands were in the trough. Two rounds and a flat loaf? Take three, the third is burnt on one side and nobody will tell.",
+   "Ozrog says forty loaves a day will empty us by midwinter. Ozrog said the same about Dakko, and look at him, still eating.",
+   "Off you go, the lot of you. The second bake is not out until I say so, and I say so when the crust sings."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": "hh-millstones-bakery",
+  "family_note": "Daughter of Ruga of the Millstones, who lives with her; her father, Brogh of the Hackhorns, died of a winter fever nine years ago. Married twelve years to Ozrog of the Thornyards, who keeps his own clan name; their son Dakko belongs to the Millstones, his mother's clan, as orc children do. Murga is her mother's only child; Ozrog's people are in the Thornyards' settlement two days east.",
+  "family": [
+   {
+    "id": "npc-ozrog-of-the-thornyards",
+    "relation": "spouse",
+    "note": "Ozrog keeps his birth clan, the Thornyards; orc spouses do not take each other's clan name."
+   },
+   {
+    "id": "npc-dakko-of-the-millstones",
+    "relation": "child"
+   },
+   {
+    "id": "npc-ruga-of-the-millstones",
+    "relation": "parent"
+   }
+  ],
+  "others": [
+   {
+    "id": null,
+    "name": "Dulgha of the Millstones",
+    "relation": "former oven-keeper and teacher",
+    "note": "her mother's elder cousin, sixty-four and half blind, who sits by the hatch most mornings and criticises the crust"
+   },
+   {
+    "id": null,
+    "name": "Vuzhgar of the Stonecairns",
+    "relation": "clan chief of Gharnholt",
+    "note": "wants the bakehouse to feed the warband"
+   },
+   {
+    "id": null,
+    "name": "Mother Kragha",
+    "relation": "eldest of the clan mothers",
+    "note": "likes her, doubts her, and says both"
+   }
+  ],
+  "availability": {
+   "status": "married",
+   "interest": "unavailable",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "courted in the proper Gharnholt way: Ozrog asked her mother first, brought gifts for a full year, and she made him wait for the answer until Harvest Home",
+   "when_attracted": "feeds the person and teases them in front of everyone",
+   "expectations": "a partner who stays, works and argues honestly; she has that and is not looking for anything else",
+   "openness": "open",
+   "boundaries": "married and not looking; she laughs off flirtation and tells Ozrog about it the same evening",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "would laugh it off and bake something"
+  }
+ },
+ "schedule": {
+  "work": "fires the oven the hour before dawn; first bake out at sunrise, second at mid-morning; at the hatch with Ozrog until the bread is gone",
+  "leisure": "the gourd vines in the late afternoon, the well square at dusk, wrestling with Dakko in the yard",
+  "rest": "asleep in the early afternoon and again soon after dark; Restday the oven stays banked and she sleeps late"
+ },
+ "hooks": [
+  "Chief Vuzhgar will lend clay and twelve days of labour for a second oven if the Millstones bakehouse bakes forty march-loaves for every day the warband is out, and Murga means to say yes at Harvest Home over Ozrog's sums.",
+  "Mother Kragha says the clan mothers may name Murga to their number at Harvest Home, but not if she cannot refuse a hungry mouth."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a floury working baker in a plain smock and apron; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-murga-of-the-millstones.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the Millstones bakehouse in Gharnholt: a domed clay oven glowing behind her, a long kneading trough, stacks of flat millet loaves on reed trays, the serving hatch open onto a dusty well square",
+    "pose": "standing behind the trough with both fists resting on a slab of dough, leaning her weight on them, head turned to the viewer",
+    "expression": "broad laughing grin, brows lifted",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "warm orange oven glow mixed with grey dawn light from the hatch",
+    "constraints": [
+     "ring of seven small round scars on the back of the left hand",
+     "palm-sized shiny burn inside the right forearm",
+     "faded red headscarf over a coiled black braid",
+     "clay bread-stamp on a thong at the belt"
+    ],
+    "negative": [
+     "white human bakery",
+     "weapons",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the mouth of the domed clay oven at dawn, a long wooden peel, rows of flat millet loaves on the oven floor",
+    "pose": "sliding a peel of loaves into the oven mouth, her other forearm held near the opening to judge the heat",
+    "expression": "intent, lips pressed together",
+    "framing": "waist up, side view at the oven mouth",
+    "lighting": "bright orange firelight on her face and arms",
+    "constraints": [
+     "the oven a clay dome, not brick",
+     "flour on both forearms"
+    ],
+    "negative": [
+     "iron range",
+     "chimney stack"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Firing and judging the oven by the heat on her forearm (abilities.skills, schedule.work)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the stone well square of Gharnholt at noon, young orc mothers with babies on their hips filling jars, the timber bakehouse behind",
+    "pose": "scrubbing the flour off her arms in a bucket at the well, laughing over her shoulder at one of the mothers",
+    "expression": "loud and delighted",
+    "framing": "waist up, other women partly in frame",
+    "lighting": "hard bright midday sun",
+    "constraints": [
+     "other women ordinary, unnamed",
+     "the same smock and apron"
+    ],
+    "negative": [
+     "market stalls",
+     "human townsfolk"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Scrubbing off at the well at noon and her friendships with the young mothers (appearance.grooming, personality.social)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the low thatched roof of the bakehouse in late summer, heavy bottle-gourd vines with pale green and yellow gourds hanging over the eaves, a ladder against the wall",
+    "pose": "standing on the ladder with a gourd cradled in one arm, cutting its stem with a small knife",
+    "expression": "pleased and absorbed",
+    "framing": "full figure on the ladder",
+    "lighting": "low golden late-afternoon sun",
+    "constraints": [
+     "gourds pale green and yellow",
+     "ladder of lashed poles"
+    ],
+    "negative": [
+     "pumpkins",
+     "carved faces"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of growing bottle-gourds over the bakehouse roof for Long Light lanterns (living.hobby)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the bakehouse at night, the oven banked to a dull glow, a slate of tally marks on the trough edge",
+    "pose": "sitting on the trough edge with the tally slate on her knees, one floury hand pressed to her forehead",
+    "expression": "worried and tired, the grin gone",
+    "framing": "full figure, seated",
+    "lighting": "dim red glow of the banked oven",
+    "constraints": [
+     "tally slate with scratched marks, no readable writing"
+    ],
+    "negative": [
+     "tears",
+     "candles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her private fear and the sums she lies awake over (personality.private_self, living.immediate_concern)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the serving hatch at sunrise, a queue of orc children and young mothers outside, a tall gloomy orc man beside her at the tally board",
+    "pose": "leaning out of the hatch handing a flat loaf down to a small child, the man beside her marking the board",
+    "expression": "beaming at the child",
+    "framing": "waist up through the hatch, the man partly in frame",
+    "lighting": "early golden sunlight",
+    "constraints": [
+     "the man tall and lean in a brown tunic",
+     "children ordinary and fully clothed"
+    ],
+    "negative": [
+     "coins thrown",
+     "crowd fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Selling at the hatch with Ozrog every morning (schedule.work, relationships.family)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dyed ochre wool over-dress with a brown millstone ring embroidered at the hem, her black braid down her back and oiled, a string of fired-clay beads, the Millstones ring scars bare on her left hand.",
+    "environment": "the Gharnholt threshing floor at Harvest Home, sheaves of millet stacked, long tables of round loaves, lanterns on poles",
+    "pose": "carrying a great basket of barley rounds on her hip toward the tables",
+    "expression": "proud and flushed",
+    "framing": "full figure",
+    "lighting": "evening lantern light and the last of the sunset",
+    "constraints": [
+     "same face, tusks and scars",
+     "braid down, no headscarf"
+    ],
+    "negative": [
+     "crowns",
+     "gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her ochre over-dress with the braid down for Harvest Home and clan gatherings (wardrobe.formal).",
+    "life_basis": "Baking the Harvest Home rounds for every household (goals.short)."
+   },
+   {
+    "id": "npc-murga-of-the-millstones.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A knee-length undyed linen smock with the sleeves rolled to the elbow over brown wool leggings, a long sacking apron dusted white with flour and tied twice round the waist, a faded red headscarf knotted at the nape over her braid, and bare feet on the earth floor.",
+    "environment": "the bakehouse hatch before dawn in a lean winter, frost on the well square, a line of thin orc children holding out their hands",
+    "pose": "breaking the first hot loaf of the bake into pieces and handing them out along the line",
+    "expression": "fierce, cheerful tenderness",
+    "framing": "waist up through the hatch",
+    "lighting": "orange oven glow against blue pre-dawn dark",
+    "constraints": [
+     "children ordinary, warmly dressed",
+     "steam rising from the bread"
+    ],
+    "negative": [
+     "snowstorm",
+     "adults fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her rule that nobody is sent from the hatch hungry and her thirteen years at the oven (principles, history.facts public); an established habit."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00602"
+}

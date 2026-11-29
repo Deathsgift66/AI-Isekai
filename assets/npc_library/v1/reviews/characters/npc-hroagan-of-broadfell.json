@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-hroagan-of-broadfell",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:13:22+00:00",
+ "content_hash": "78b55c0fb8a747e523901e18985aec286fd3a39420a9dbca685dc3c6cfb57707",
+ "contracts": {
+  "s06-academy-dormitory-supervisor": "16ac760a8b6abb2dde17121921164d171f407218cec124ecc27d35bbeab52ea2"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 2 parallels Kolvir Lovrany's (keeping a young person's infraction from authority); motives and stakes differ; accepted. Liesel Bellasis is nineteen, an adult. Apple-tree hobby shared with one other profile (krasko-drobany); within the limit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-dormitory-supervisor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sixteen years housemaster of Low House: eighty scholarship students, curfew at the door by name, house book, welfare; fighting the bursar's stables plan with a damp survey.",
+   "source_standard_evidence": "Adult giantkin man, apparent 51 (25-65); stern but fair housemaster; safeguarding boundaries explicit (no student in his rooms with the door closed; never anyone among the students).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

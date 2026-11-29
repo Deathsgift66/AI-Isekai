@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-nettle-bramblecote",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:34:07+00:00",
+ "content_hash": "ef99d3b2cb6d0cdb45a853a8d1c582cfa86c1f604878bc5d8253cc94e812a128",
+ "contracts": {
+  "s20-innkeepers-parent-elder-relative": "304a127751155d4afeecf06c05feb100bc45316ff2bb62ad375ae8ffe851eada"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 25 + 3 + 41 = 69, + 15 = 84 holds; three hooks each backed by a fact."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-parent-elder-relative": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Founder of the Bramblecote who ran it forty-one years, now by the taproom fire (facts[0]).",
+   "source_standard_evidence": "Elder halfling woman apparent 76, widowed; halfling family elder motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

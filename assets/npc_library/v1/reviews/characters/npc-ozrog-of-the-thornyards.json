@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-ozrog-of-the-thornyards",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:36:01+00:00",
+ "content_hash": "ed8aab47aa537c6b52fb50fababc8ae6d451346e7be0aa1ab6109bc281535c42",
+ "contracts": {
+  "s21-bakers-spouse-business-partner": "7c444c5514781a5aff3042ba8f558e79aae5da343a12db6bbf6efcb536d12b3e"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-bakers-spouse-business-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sells the bread at the Millstones hatch and keeps the grain-and-copper tallies for twelve years (facts[0]).",
+   "source_standard_evidence": "Spouse managing customers; keeps the Thornyards clan name as orc husbands do; barley rust and the tally reckoning backed by facts[1]-[3]; reciprocal spouse link with Murga.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

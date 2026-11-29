@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-tokawa-hanzu",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:59:35+00:00",
+ "content_hash": "fc9cedca293f31c66a985778e17c53651fd49a6df472150e7c9723c5d51626a9",
+ "contracts": {
+  "s14-monk": "b6e4f6453be3de82a80fe9f63b6e2d978e95f39317a7f38f93feca5054dfca22"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "reviewer-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "One sample line addresses the abbot and a novice at once; minus one dialogue."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-monk": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of staff forms at Shirasawa monastery for twenty years, twenty-two novices (facts[0],[1]).",
+   "source_standard_evidence": "Disciplined martial monk: forms as prayer, the Cullingford tournament request and shrine roof (facts[3],[5]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95
+}

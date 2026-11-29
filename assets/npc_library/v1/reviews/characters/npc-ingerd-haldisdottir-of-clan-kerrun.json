@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-ingerd-haldisdottir-of-clan-kerrun",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:49:18+00:00",
+ "content_hash": "e8b79705a7267a2e6b1adb3ae5ad97f4ccdb2b9a10b749a7b598fb2bb9e2bacc",
+ "contracts": {
+  "s16-dwarven-master-smith": "6400bbca4ac8129d70eba3f6c7272de69163cec70a88d0b4279b313aae4be128"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix round: the hammer vote is now the Hammerhouse bench where sworn smiths of every clan vote, so Vagn of Clan Tolmeir voting as a sworn journeyman is consistent with clan law; hammer (sixty years) and head of floor by clan moot (forty years) stated in facts[0] and biography; private_self aligned."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-dwarven-master-smith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Hammer-master of the Kerrun Hammerhouse sixty years, head of its floor forty: bridge chain, great ironwork (facts[0], skills).",
+   "source_standard_evidence": "Dwarf woman apparent 58, body_build sturdy (reviewed_sturdy_or_muscular); respected female dwarf master motif filling gendered_motif_women; matronymic and clan per NAMING_CONVENTIONS.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

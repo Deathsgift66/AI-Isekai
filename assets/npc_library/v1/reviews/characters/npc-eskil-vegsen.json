@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-eskil-vegsen",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:47:14+00:00",
+ "content_hash": "c1e8c4af00f0a8774b5b64135de828e642a27ff3cb730ac372f843ebc3612117",
+ "contracts": {
+  "s34-ordinary-village-resident": "6780f41ea6613d7337fd04ce05b37463fae7ee90f2027a8073ff8c1327686bba"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-reviewed after fix round: herring food and herring-fleet arrival replaced (now a hired northern roofing crew; rye flatbread with sour cream and dill); side name Oswin changed to Aubert. Timeline 19+17=36 holds; hooks backed."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 moved to late autumn, negative 'winter coat'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-ordinary-village-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Village thatcher at Ashmere seventeen years, at every work party (facts[0], skills).",
+   "source_standard_evidence": "Northern man apparent 36 (balanced_men), open and reserved_slow; cheerful adult neighbor motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-dornan-heddick",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:52:46+00:00",
+ "content_hash": "d8347d248b752c09e61e4e3f4f3b0cba828fc29b22ba06774ec003ec38082171",
+ "contracts": {
+  "s26-fire-brigade-captain": "ef7a164af9f2ab32f3dba471b512c3a804f77ec4f696633f7970ec7709aeb4aa"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: 33+8=41; married 15 years, Kirna 13 turning 14; Kirna's wish to run is in her own household file."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature is a hypothetical tallow-barrel scene though an established defining moment (elected captain, first up the ladder) exists; accepted as minor; -2 technical."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-fire-brigade-captain": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Captain of the Sumpside brigade of Brinemouth for eight years, elected by its firemen and confirmed by the town council; he commands four paid firemen, fourteen volunteers, one hand-pumped engine and the station house on Pail Lane, where his family lives above the engine shed. (facts[0])",
+   "source_standard_evidence": "Motif 'beastkin or half-elf community brigade leader'; Five distinct leaders; actual appointment, staff, training and resources. No automatic authority over all emergency services or guaranteed outcomes.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 3
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

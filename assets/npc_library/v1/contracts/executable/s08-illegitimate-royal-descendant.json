@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s08-illegitimate-royal-descendant",
+   "source_digest": "3c38f68d950ecc9add15f4c6b3cf1eee5ed663cba8f8801b215febcdacc8ba01",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:09:42+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "age_majority_20_45",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        45
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s08-illegitimate-royal-descendant (4 people): \"Descent and legal status distinct; no moral judgment from birth. Any minor variation remains PG.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age column majority quota, row-level demographic quotas (NPC-18)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 3, capacity 4).",
+    "demographics_and_maturity": "Category 08: canonical adulthood; explicit minor roles PG-only; mixed-age roles declare exact age and life stage; adult beauty/handsomeness targets are hard minimums (NPC-18 'Target') and never apply to older monarchs or minors. Apparent-age column 'explicit age; default adult 20\u201345' is qualified, so compiled as a majority quota (>50% of 4, adult_only) per the brief; mixed-age entries declare exact age and life stage, minors PG. Quotas: age_majority_20_45>=3 [apparent_age between (20, 45)] ADULT.",
+    "canonical_species_and_world_features": "Favored species human, half_elf, high_elf, dwarf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; family/marriage/succession links are household evidence checked at character and household review (RELATIONSHIP_STANDARDS reciprocity), not a pair contract.",
+    "naming_visuals_and_safety": "Category 08: original names, houses, heraldry and clothing, no franchise copying; minors PG with no adult-coded visuals or hooks; adult visual rules otherwise. Role-specific exclusion: 'no moral judgment from birth.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [
+    {
+     "id": "adult-motif-subsumed",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Earlier strengthening adult_descendant>=1 is subsumed by age_majority_20_45>=3 (adult_only); nothing weakened."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5976ee68a47ad990fe5430ebe6b1ed0a880285761237867764fc70874af4ea33",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

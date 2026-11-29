@@ -1,0 +1,566 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-arwethen-of-the-hazelrun",
+ "status": "complete",
+ "identity": {
+  "full_name": "Arwethen of the Hazelrun",
+  "preferred_name": "Arwethen",
+  "titles": [
+   "Elder"
+  ],
+  "pronunciation": "ar-WETH-en of the HAY-zel-run",
+  "aliases": [
+   "the old woman in the tree store"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 398,
+  "life_stage": "elder",
+  "species": "wood_elf",
+  "culture": "wood elf band of the Hazelrun, a hill farm of orchards and coppice on the edge of a human county",
+  "origin": "born on the Hazelrun above Tewsbury three hundred and ninety-eight years ago, when the band still lived in the oak platforms",
+  "social_class": "working; a retired band farmer and the holding's elder",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "retired farmer of the Hazelrun and keeper of its history and records",
+  "roles": [
+   "s24-elderly-farm-relative",
+   "s33-grandmother"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Ysmeric",
+   "old band script"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "village"
+   ],
+   "site": "the old tree-house store on the Hazelrun, a timber store-room built up in the trunk and lower boughs of a great oak",
+   "availability": "in the tree store most of the day, asleep in her hammock in the afternoon; walking the orchard at dusk",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 72,
+  "height_cm": 159,
+  "build": "small, lean and bony, slightly bent at the hip, quick in the hands",
+  "body_build": "slight",
+  "proportions": "thin wrists and long fingers, narrow shoulders, a stooped back",
+  "skin": "deep brown with a green-bronze cast, finely wrinkled all over like dry leaf",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "iron grey streaked with white",
+   "length": "very long",
+   "texture": "thin and wiry",
+   "style": "many thin braids gathered into one loose rope down her back, nine carved beads of the dead worked into them"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "large, hooded and bright, with deep folds at the outer corners"
+  },
+  "face": {
+   "structure": "small triangular face with sharp cheekbones and sunken cheeks",
+   "brows": "thin, white and wild",
+   "nose": "small and sharp, a little hooked",
+   "lips": "thin, pursed, always about to say something",
+   "jaw": "small and pointed"
+  },
+  "facial_hair": "none",
+  "grooming": "rebraids one braid each morning, a different one every day, and leaves the rest alone",
+  "species_features": "wood elf: long pointed ears, green-bronze skin, nine mourning beads braided into the hair",
+  "marks": [
+   "a raised pale knot of scar on the right shin from a falling bough a century ago"
+  ],
+  "posture": "bent a little at the hip, head pushed forward, peering; leans on a hazel stick when she walks",
+  "accessories": [
+   "horn-rimmed reading lenses on a cord",
+   "a hazel walking stick worn smooth at the grip",
+   "nine carved mourning beads in her braids"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small, bony old wood elf woman who looks about seventy-two, 159 cm, slightly bent at the hip, with thin wrists and quick long fingers. Very long thin wiry iron-grey hair streaked white, worn in many thin braids gathered into one rope down her back with nine carved beads in it. Large hooded bright hazel eyes with deep folds at the corners; thin wild white brows. A small triangular face, sharp cheekbones, sunken cheeks, a small sharp nose, thin pursed lips. Long pointed ears. Deep brown green-bronze skin, finely wrinkled. She wears an ankle-length faded rust-red wool gown, a grey linen apron with stuffed pockets, a crossed brown shawl and horn reading lenses on a cord, and leans on a hazel stick.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+  "work": "the gown with the sleeves pinned back and a pair of gardening gloves, for the days she still walks the orchard with a knife",
+  "travel": "a long hooded cloak of grey felt and wooden-soled clogs, for the rare walk down to Tewsbury",
+  "formal": "an old band gown of deep green wool embroidered with the hazel-leaf hem, two centuries old and let out twice",
+  "combat": null,
+  "seasonal": "two shawls and a fur hood in winter; the apron over her shift and nothing else in the summer heat of the store",
+  "palette": "rust red, grey, brown, old green",
+  "materials": "wool, linen, felt",
+  "quality": "old, good and patched",
+  "customs": "old wood elf band dress; the mourning beads of nine kin",
+  "upkeep": "mends nothing herself and lets Saemor see to the slippers"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "knowing exactly what happened on the hill and when",
+   "her granddaughter's freedom to choose",
+   "the band's right to its own land"
+  ],
+  "fears": [
+   "the history of the Hazelrun dying with her",
+   "outliving her own wits"
+  ],
+  "goals": {
+   "short": [
+    "get the hedge roll read and believed at the county's autumn court",
+    "see Thenwis into her apprenticeship before Frostfall"
+   ],
+   "long": [
+    "finish writing the whole history of the Hazelrun in Common so that humans can read it",
+    "live to see the north orchard's new trees bear"
+   ]
+  },
+  "motivation": "She has spent four centuries learning one hill and believes that what is remembered precisely cannot be taken; she wants it all written before she goes.",
+  "principles": [
+   "a thing is true when, and where, and who planted it",
+   "every young tree must be let grow crooked if it wants to",
+   "humans believe what is written; so write it"
+  ],
+  "strengths": [
+   "remembers the planting, grafting, flooding and boundary history of every corner of the holding",
+   "reads the old band script that almost no one alive can",
+   "patient, curious and hard to shock"
+  ],
+  "weaknesses": [
+   "wanders off any subject into a story three centuries long",
+   "meddles in her daughter's household without saying so",
+   "stiff in the hip and short-sighted, and furious about both"
+  ],
+  "habits": [
+   "sleeps every afternoon in a hammock slung in the top room of the tree store",
+   "pushes an apple pip into any bare ground she passes",
+   "corrects any mispronounced band name, even a guest's, and then thanks them in band speech for the trouble"
+  ],
+  "humor": "odd and mischievous; she enjoys saying true things that sound mad",
+  "temperament": "odd, cheerful and stubborn; not frail and not cosy",
+  "social": "the oldest person anyone in Tewsbury has met; visited by curious townsfolk, talked about more than talked to",
+  "authority": "treats human officials like clever children who have not been told the whole story yet",
+  "strangers": "asks them where they were born and then tells them what was planted on the Hazelrun that year",
+  "kin": "argues history with Daelwy daily and loves her fiercely; conspires with Thenwis; is fond of Saemor, who brings her slippers and listens",
+  "threatened": "tells the threatener, at length, what became of the last person who tried",
+  "embarrassed": "pretends to be deaf",
+  "fortune": "gives it away to her granddaughter or spends it on parchment",
+  "public_face": "The odd old elf woman in the tree store on the Hazelrun, who dates everything by which tree went in that year and talks to visitors for an afternoon about a hedge.",
+  "private_self": "A sharp, lonely old woman who knows exactly how much of the hill exists now only in her head, and who has begun to choose very deliberately what she will spend the rest of her time on.",
+  "contradiction": "She has spent three centuries teaching that the Hazelrun must be kept whole and its round unbroken, and she is quietly paying for her granddaughter to leave it.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "family",
+    "freedom"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "dates things by which tree was planted"
+  },
+  "temperament_tags": [
+   "odd",
+   "whimsical"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and busy, with flashes of temper at her own body"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to write the whole history of the Hazelrun in Common before she dies"
+   },
+   "immediate_concern": "getting the hedge roll accepted at the autumn court, and keeping her help to Thenwis hidden until Thenwis has spoken",
+   "long_term_concern": "her failing near sight, and the half of the history still unwritten",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets meals, slippers and the present day while she is deep in an old record"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "arranges other people's lives behind their backs and calls it helping"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "growing_old"
+   ],
+   "value_tags": [
+    "knowledge",
+    "independence",
+    "family"
+   ],
+   "possession": "the hedge roll, a long deerskin roll in old band script recording every hedge, field and grant on the Hazelrun for four hundred years, with a human lord's wax seal hanging from it",
+   "food": {
+    "favourite": "medlars bletted soft on the store shelf, scooped out with a spoon in Frostfall",
+    "disliked": "the new nursery apples the Tewsbury growers sell, which she says have no history to taste of"
+   },
+   "hobby": "the lute, badly: old band tunes on a battered instrument a Tewsbury carter left in payment for a cider debt, very slowly and very badly",
+   "opinion": "The trouble with humans is not that they live short lives but that they write down only the end of everything.",
+   "triggers": [
+    {
+     "tag": "the_past_raised",
+     "text": "anyone getting a date on the Hazelrun wrong"
+    },
+    {
+     "tag": "condescension",
+     "text": "being spoken to slowly because she is old"
+    }
+   ],
+   "boundaries": "nobody touches the hedge roll without washing their hands; nobody wakes her from the afternoon hammock",
+   "life_outside": "the tree store and its records, the hammock, the lute, the orchard at dusk, Saemor's evening visits, Thenwis at night over the rolls"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "reading and writing old band script",
+   "the full planting, grafting, flood and boundary history of the Hazelrun",
+   "orchard and coppice work, though she no longer does it",
+   "teaching"
+  ],
+  "limits": [
+   "no magic, and no knowledge of weather or harvests beyond long experience",
+   "short-sighted; cannot read without her lenses",
+   "a stiff hip; she cannot climb to the top of the store without the hammock rope"
+  ]
+ },
+ "history": {
+  "biography": "Arwethen was born on the Hazelrun three hundred and ninety-eight years ago, when the band still lived on platforms in the oaks and was only beginning to plant apples. Her aunts Tirwy and Lenwy laid out the hazel coppice in fourteen cants when she was a young woman, and she took the holding from them three hundred years ago, at ninety-eight. She married Ferith of the Brackenmere and bore Daelwy two hundred and fourteen years ago; they divorced two hundred years ago, when Daelwy was fourteen, because, she says, they agreed about everything and it bored them both, and Ferith went home to his band. Her second husband, Wethol of the Mosswater, a band singer, was married to her for seventy years until he left, amicably, seventy years ago, to live among humans in the free cities. She farmed the Hazelrun for two hundred and eighty years and gave it to Daelwy twenty years ago, at three hundred and seventy-eight, and moved into the old tree store with the records. She has been writing the holding's history in Common ever since, and since Bloom she has also been helping her granddaughter.",
+  "facts": [
+   {
+    "text": "Arwethen keeps the hedge roll, a deerskin roll in old band script that records a grant two hundred and ten years ago by the county's lord of that day, under his seal, of the Hazelrun hill to the band \"as wood and orchard for ever\" in return for ten hurdles a year.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The clerk of the county's autumn court has told Arwethen the court will hear the hedge roll only in a written Common translation sworn by a clerk of the county, and no clerk of the county can read band script.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Arwethen has begun writing the Common translation of the hedge roll herself and means to bring it to the court in Reaping whether the clerk allows it or not.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Arwethen gave Thenwis one of the two gold for her surveyor's chain and has been teaching her the old band measures and charters in the tree store at night, without telling Daelwy.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Arwethen farmed the Hazelrun for two hundred and eighty years and handed it to her daughter Daelwy twenty years ago, at a band gathering, on Daelwy's promise to her that the holding would be kept whole and never sold or divided.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "the oldest elf on the hill: odd, sharp and full of stories, and the only one alive who can read the band's oldest records",
+  "resources": "the tree store and the records in it, a small pension of the holding's produce, a few gold saved over centuries",
+  "problems": [
+   "the court will not read the hedge roll",
+   "her near sight",
+   "her secret help to Thenwis"
+  ]
+ },
+ "speech": {
+  "formality": "old-fashioned and precise",
+  "vocabulary": "dates by trees, old field names, band script terms, long words she enjoys",
+  "sentence_len": "medium",
+  "tempo": "brisk, with sudden detours",
+  "directness": "direct about facts, sly about plans",
+  "politeness": "courteous in the old band manner, then rude in the middle of it",
+  "humor": "odd and sly",
+  "accent": "old Hazelrun Common, every vowel long",
+  "gestures": [
+   "taps the table with a long finger at every date",
+   "peers over the top of her lenses"
+  ],
+  "jargon": [
+   "the hedge roll",
+   "the Long Russet year",
+   "cants",
+   "band script",
+   "the grant"
+  ],
+  "angry": "speaks very fast and very precisely",
+  "frightened": "tells a story about something worse",
+  "excited": "stands up without her stick and regrets it",
+  "shifts": {
+   "authority": "patient and condescending",
+   "friends": "chatty and odd",
+   "family": "sharp, fond and meddling",
+   "strangers": "curious and long-winded"
+  },
+  "samples": [
+   "That hedge went in the year the Long Russet by the gate was planted, and the man who planted it was a liar, and his lord was worse. Write that down.",
+   "Young man, I was cutting this coppice before your county had a clerk. I will translate it myself. Where do I sign?",
+   "Thenwis, a band rod is sixteen and a half of your human feet, near enough. Your mistress will be impressed. Say nothing to your mother.",
+   "Daelwy, the hazel will grow whether we watch it or not. Sit down. Eat a medlar."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": "hh-hazelrun-farm",
+  "family_note": "Divorced twice. Her first husband, Ferith of the Brackenmere, is Daelwy's father; they divorced two hundred years ago and he lives with his own band in the forest beyond the county. Her second husband, Wethol of the Mosswater, left amicably seventy years ago to live in the free cities. Neither is in the library. She lives in the old tree store on the Hazelrun with her daughter Daelwy, Daelwy's husband Saemor of the Elmbrake and their daughter Thenwis close by in the farmhouse. Her aunts Tirwy and Lenwy, who laid out the coppice, and her parents are long dead.",
+  "family": [
+   {
+    "id": "npc-daelwy-of-the-hazelrun",
+    "relation": "child"
+   },
+   {
+    "id": "npc-saemor-of-the-elmbrake",
+    "relation": "in_law"
+   },
+   {
+    "id": "npc-thenwis-of-the-hazelrun",
+    "relation": "grandchild"
+   }
+  ],
+  "others": [
+   {
+    "id": null,
+    "name": "Ferith of the Brackenmere",
+    "relation": "first former husband, Daelwy's father",
+    "note": "lives with the Brackenmere band"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "the old band way, slow and over many seasons of gifts and work; she has done it twice and says that is enough for anyone",
+   "when_attracted": "not looking; at three hundred and ninety-eight she has no wish to marry again and treats any suggestion of it as a joke",
+   "expectations": "none; she wants company at the hearth and an audience for her stories, nothing more",
+   "openness": "gradual",
+   "boundaries": "not seeking; courting talk is answered with the history of her two divorces until the speaker leaves",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "not applicable; she does not court and laughs off anyone who tries"
+  }
+ },
+ "schedule": {
+  "work": "writing the history in the tree store each morning; teaching Thenwis at night; walking the orchard at dusk",
+  "leisure": "the lute after supper; Saemor's visits at the store hearth",
+  "rest": "the hammock every afternoon; early to bed and up before dawn"
+ },
+ "hooks": [
+  "The clerk of the county's autumn court will hear Arwethen's hedge roll, which records the old lord's grant of the Hazelrun \"as wood and orchard for ever\", only in a Common translation sworn by a county clerk, and no county clerk reads band script; she means to bring her own translation to the court in Reaping whether he allows it or not.",
+  "Arwethen gave Thenwis one of the two gold for her surveyor's chain and has been teaching her the old band measures at night in the tree store, without telling Daelwy, to whom she handed the holding twenty years ago on Daelwy's promise that it would be kept whole."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an old farm elder among her records and her family.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "the inside of an old timber store-room built in the trunk of a great oak, shelves of rolls and jars, apples drying on strings",
+    "pose": "standing leaning on a hazel stick, peering over horn lenses",
+    "expression": "bright, sly and amused",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm light from a small round window",
+    "constraints": [
+     "many thin grey braids gathered in one rope with carved beads",
+     "long pointed ears",
+     "horn lenses on a cord",
+     "hazel stick"
+    ],
+    "negative": [
+     "wand",
+     "crown",
+     "magic glow",
+     "short hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "a table in the tree store piled with parchment, an unrolled deerskin roll covered in angular band script with a wax seal hanging from it",
+    "pose": "seated at the table copying from the roll onto parchment with a quill, lenses on her nose",
+    "expression": "concentrating, lips moving",
+    "framing": "half figure",
+    "lighting": "lamplight and morning window light",
+    "constraints": [
+     "seal hanging from the roll",
+     "quill and ink"
+    ],
+    "negative": [
+     "glowing runes",
+     "books in modern bindings"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Writing the Common translation of the hedge roll (history.facts private)."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "the top room of a tree store under the oak boughs, a canvas hammock slung between two beams, afternoon sun through leaves",
+    "pose": "lying in the hammock with her stick hooked over the rope and her lenses pushed up on her forehead",
+    "expression": "asleep, mouth a little open",
+    "framing": "full figure",
+    "lighting": "dappled afternoon light",
+    "constraints": [
+     "hammock",
+     "stick hooked over the rope"
+    ],
+    "negative": [
+     "blankets piled",
+     "company"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her afternoon sleep in the hammock (personality.habits, schedule.rest)."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "the store hearth on an evening, an old lute with two pegs mended with string",
+    "pose": "seated on a stool picking slowly at the lute, tongue between her teeth",
+    "expression": "fierce concentration",
+    "framing": "half figure",
+    "lighting": "firelight",
+    "constraints": [
+     "plain old lute"
+    ],
+    "negative": [
+     "audience",
+     "fine instrument"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Picking out old band tunes on the lute (living.hobby)."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "the door of the tree store at dusk, looking down across the orchard to the farmhouse where a light burns",
+    "pose": "standing in the doorway leaning on her stick, one hand at her throat",
+    "expression": "worried and sad, a long look at the farmhouse",
+    "framing": "waist up",
+    "lighting": "dusk light",
+    "constraints": [
+     "farmhouse light far off"
+    ],
+    "negative": [
+     "tears",
+     "rain"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her secret help to Thenwis kept from Daelwy (history.facts secret)."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "the tree store at night, a young elf woman bent over a roll beside her",
+    "pose": "pointing a long finger at a line of band script, explaining",
+    "expression": "eager and conspiratorial",
+    "framing": "half figure, the young woman at frame edge",
+    "lighting": "single lamp",
+    "constraints": [
+     "young woman indistinct",
+     "roll and lamp"
+    ],
+    "negative": [
+     "magic",
+     "coins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Teaching Thenwis the old band measures at night (history.facts secret, roles s33-grandmother)."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A long hooded cloak of grey felt over the rust-red gown, wooden-soled clogs, lenses on their cord.",
+    "environment": "a steep lane down into a human market town, the town wall and rooftops below",
+    "pose": "walking downhill with her stick, the roll in a leather case under her arm",
+    "expression": "determined, chin up",
+    "framing": "full figure",
+    "lighting": "grey autumn morning",
+    "constraints": [
+     "leather roll case",
+     "stick"
+    ],
+    "negative": [
+     "carriage",
+     "guards"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her felt cloak and clogs for the walk to Tewsbury (wardrobe.travel).",
+    "life_basis": "Taking her translation to the autumn court in Reaping (history.facts private); hypothetical, the walk has not happened yet."
+   },
+   {
+    "id": "npc-arwethen-of-the-hazelrun.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long loose gown of faded rust-red wool to the ankle, an apron of grey linen with deep pockets full of apple pips and scraps of parchment, a shawl of brown knitted wool crossed and tied behind, felt slippers, and a pair of round horn-rimmed reading lenses on a cord round her neck.",
+    "environment": "an old orchard on a hillside in autumn, an apple tree with a carved planting mark in its bark, a small knot of visitors from the town listening",
+    "pose": "standing by the tree with one hand on its bark, the other raised mid-story",
+    "expression": "delighted, eyes bright",
+    "framing": "full figure, the visitors at frame edge",
+    "lighting": "golden afternoon light",
+    "constraints": [
+     "visitors indistinct",
+     "carved mark on the bark"
+    ],
+    "negative": [
+     "magic",
+     "feast"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of dating everything by its tree and telling visitors the holding's history (engine tic, personality.strangers, public_face), her defining way of being."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00603"
+}

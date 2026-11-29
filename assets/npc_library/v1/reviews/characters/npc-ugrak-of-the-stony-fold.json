@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-ugrak-of-the-stony-fold",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:57:33+00:00",
+ "content_hash": "a726be44e1e5d3851534bedfefc7fe6c4d94d9d7f2244e25b9ca1f2d3c018cf5",
+ "contracts": {
+  "s24-sheep-herder": "eba1bcf468e8c032047a9b527169d667f88244fab1e26fa23d610df1690cf2a5"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "pattern-absent-orc-father",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Father of another clan who returned to it echoes Grozar and Gorn; accepted as orc clan custom in background only. Originality scored 3."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-sheep-herder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the Stony Fold clan's high flock of 140 ewes alone six years (facts[0], skills).",
+   "source_standard_evidence": "Orc man apparent 30; orc hardy-flock keeper motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95
+}

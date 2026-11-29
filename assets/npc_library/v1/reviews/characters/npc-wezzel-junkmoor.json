@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-wezzel-junkmoor",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:42:47+00:00",
+ "content_hash": "b3e0ebfb0be859566653336fd6884a338d5a373bf1a73a10b6496bfef14f3073",
+ "contracts": {
+  "s30-failed-washed-up-performer": "2fed588a679827ca6c72188159ea213c58af4b46d2e70f7a68a39d9bd38c0473"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hobby repeats the third habit (failure book); minor."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-failed-washed-up-performer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Showman-inventor whose Tin Cormorant toured eight years and whose four shows since failed on first nights; lives by mending fair machinery; v02, v08.",
+   "source_standard_evidence": "Gnome, apparent 55; gnome failed show inventor motif; no magic, springs and gears only.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

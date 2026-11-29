@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-stavrin-brodzany",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:42:02+00:00",
+ "content_hash": "909c753268a5ae002d526591e9a73046ae9ceb410cbc849f587910d5993171be",
+ "contracts": {
+  "s21-town-baker": "f06321deb64ecccc92be110cc291c459f914b051c3137a3a7bdcecd6545d9bc3",
+  "s42-former-assassin-who-now-runs-a-bakery": "3be352662807b162689c399f9f5c27363e3a8b218a482f2ada34aaed31396163"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Barley groats with fried onion is close to Radomek Lednar's buckwheat groats; two profiles, within the limit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-town-baker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Baker of the Low Oven in Saltgrave for twelve years: rye loaf at a copper, half the guild price, hatch from dawn; v02, v08.",
+   "source_standard_evidence": "Human, apparent 51; budget bread supplier motif; plain baking only, guild price order.",
+   "motif_indices": [
+    11
+   ]
+  },
+  "s42-former-assassin-who-now-runs-a-bakery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Former assassin written into the same life: twelve years killing for the Zdravek steward, seven dead, one spared; the cheap loaf is his penance; v05, v08.",
+   "source_standard_evidence": "Remorseful bread baker motif; actual former occupation and bakery; will not fight, no criminal relapse. Distinct from Sabeth Farrowick.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

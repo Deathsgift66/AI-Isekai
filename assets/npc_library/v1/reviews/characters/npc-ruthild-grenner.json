@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ruthild-grenner",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:50:27+00:00",
+ "content_hash": "c4ce891844ce561e89ffa62100e2cd56bfe74bc24027a81318fa88b864566a9a",
+ "contracts": {
+  "s36-frontier-homesteader": "470c8372890906fdad855d2a5f35870007bffba994447878c330d685a031f39a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Rewritten: turned at nineteen by her own brother, sent away with him by their parents, refuses his pack; contains herself on a lake islet she rows to, not a chained cellar; hooks are the coming freeze and a stray killing sheep with a hired wolf-hunter due. No longer echoes npc-hjalma-ormsdotter or npc-osgar-wenlow. Timeline 19+14+5=38 holds; every hook detail in facts[3-4]."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 at the ice in the primary's jerkin and hood; negative excludes winter wear."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-frontier-homesteader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Frontier homesteader five years on a forty-acre claim at Thornwater lake: clearing, pigs, charcoal for the post (facts[0], skills).",
+   "source_standard_evidence": "Werewolf woman apparent 38 (balanced_women), human-born, no pack name written; practical female settler motif; PG-13 with person-shape only.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

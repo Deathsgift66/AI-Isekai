@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-reekta-of-the-shrike-scar-flight",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:59:24+00:00",
+ "content_hash": "a4c5a2a3b099e443dd5f8c71d2c76c66ee4b420ff2c545c7d5013354ecb78732",
+ "contracts": {
+  "s34-retired-adventurer": "122a6bae7108b3152b87379a0437cae4fd1cfbc40d4bdefdc1558ded8065803f"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Advance scout for nineteen years with three named parties to silver rank; retired at thirty-eight by a crossbow bolt through the wing; sells route sketches on the hall steps.",
+   "source_standard_evidence": "Motif 3 'former scout'; src_women (female). 19 = 5+8+6 years and 19+19+8 = 46 check.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

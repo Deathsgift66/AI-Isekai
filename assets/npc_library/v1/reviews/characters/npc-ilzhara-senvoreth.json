@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-ilzhara-senvoreth",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:13:32+00:00",
+ "content_hash": "85e71ecfa8b03c3eed6ce9ac8962f2a33a68fbc6737b3df216847705f67e342e",
+ "contracts": {
+  "s18-cosmetics-maker": "caae3912f41b6ae9c26970c0b48fb5b24962625ac8893fba5f29db1796cb3b80"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s18-cosmetics-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "House Senvoreth's cosmetics shop on Silverside twenty-eight years (facts[0]); the Lady Mayoress commission (facts[1]); supplier contract (facts[3]).",
+   "source_standard_evidence": "Motif 'dark elf cultural specialist': under-city pigments and kohl; woman (src_women).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

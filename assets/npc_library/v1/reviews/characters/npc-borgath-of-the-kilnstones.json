@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-borgath-of-the-kilnstones",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:13+00:00",
+ "content_hash": "3a0c23c5999ac4968abbf363cbd12d810a2beb00ab2c33aa2416176b374e4e56",
+ "contracts": {
+  "s11-village-elder": "a523b472cd3fef64044ccdf928cfb7a81fc441240a62ccebb632bf39a2c7d59b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "hooks[0] says the young men 'no longer listen to him'; the biography says they listen less and no fact states it (-1 hooks)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-village-elder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Oldest man of the Kilnstones at fifty-six, counsel at the clan fire (facts[0]); barley strip and kiln turns in the schedule.",
+   "source_standard_evidence": "Orc man 56; orc clan elder motif: the young men's meetings (facts[2]), the boundary claim (facts[4]) and the raid he regrets (facts[5]).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

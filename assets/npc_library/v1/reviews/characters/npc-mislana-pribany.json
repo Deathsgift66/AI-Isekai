@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-mislana-pribany",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:43:34+00:00",
+ "content_hash": "0576de15e712397f04f51133ec455a0fc50e49579a60623ae43f85ec313f0970",
+ "contracts": {
+  "s18-dyer": "01fcf99f0bb8215ee0eb84a141f952e2344a1ee6f976b263cf048bccb793ec23"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-brizzo",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-brizzo-vatmere (0.15, same role, words madder/vats): different device and stakes. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-dyer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Forty-five years dyeing with woad, weld and madder in three vats below the Lesnava weir; every guild bolt of the valley (facts[0-1]).",
+   "source_standard_evidence": "Actual dyes and fabrics, plant dyes and alum only, no hazardous recipe; elderly traditional dyer motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-marta-fernsby",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:34:55+00:00",
+ "content_hash": "0c1c48048a2d73805ebfd6116182bb36e8451460b12b68437705a51496624ecc",
+ "contracts": {
+  "s31-reformed-criminal": "6661949a57c9a70542f79f0414ca210d79d544f5667b898dcc426a0558f4f5fb"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 12 / 22 / 25-28 / 29 / 33 / 40 checked. Both hooks lean on the same bloodied coat (-1 hooks). Differs from Lucan Vey (one-more-job) in device and personality."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-reformed-criminal": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Three years in Hollesby gaol for receiving, seven years running Fernsby's Laundry straight (facts[0-1]).",
+   "source_standard_evidence": "Former female gang member motif (Pomfret Street crew runner and lookout from twelve).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

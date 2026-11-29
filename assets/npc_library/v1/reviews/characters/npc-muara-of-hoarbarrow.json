@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-muara-of-hoarbarrow",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:57:11+00:00",
+ "content_hash": "355b0229216cac3528ac8781679cb365c9fc6b81a1c41b19ee5c00cb4539b0b0",
+ "contracts": {
+  "s37-giantkin-farmer": "59c981bf4d08dd70640d7f06b1f72f8fc01a6765e8a8bff88c3e90692c30c8ca"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "pattern-divorce-would-not-leave",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Divorce because she would not leave her work for the husband's move also appears in npc-gisla-colley; accepted as background only, originality scored 3."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure kneeling'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-giantkin-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Works the eleven Hoarbarrow terraces alone: oats, barley, peas (facts[0], skills).",
+   "source_standard_evidence": "Giantkin woman apparent 45; female smallholder motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

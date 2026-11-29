@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-sewold-kilnsey",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:09:31+00:00",
+ "content_hash": "9ee4b26da072d45cd4e0d43f7d8844a0f85493441377c7c86ca957edab8fbd85",
+ "contracts": {
+  "s13-prison-chaplain": "9ef230eef2827b2446668da586dfaba90893f54be45c3d6187549e1c256f8fe3"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-prison-chaplain": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Chaplain of Gauntley county gaol fifteen years; letters for prisoners and the last night with the condemned (facts[0-1]); the sealed confession (facts[5]).",
+   "source_standard_evidence": "Motif 'Compassionate chaplain'; starborn born to his own family, temple-name in titles as the assignment requires.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

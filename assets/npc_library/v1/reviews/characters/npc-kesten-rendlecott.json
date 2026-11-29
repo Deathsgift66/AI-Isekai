@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-kesten-rendlecott",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:38:19+00:00",
+ "content_hash": "4a03dae4842115078b7e4d3dfb3189ea5d19065cc78628668bb851d90350deca",
+ "contracts": {
+  "s35-town-child": "361001c87f6d9c4a35d496dd08a3a0dc23326269461f4a23a77b333724e3ed95"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-town-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seven, at the dame school on Tanner Lane, the ford house and Widow Ottersby's kitchen in Quellbury; guardian his father (facts[0-3], family_note).",
+   "source_standard_evidence": "balanced_men quota: a boy; actual neighbourhood and guardian; shy child motif (silent at school two years, whispers to his sister).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

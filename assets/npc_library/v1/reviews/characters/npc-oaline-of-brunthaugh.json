@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-oaline-of-brunthaugh",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:43:56+00:00",
+ "content_hash": "8582d0ab34bcd5c07529c336bd4d398d8ee34ef8ec9667ee801af938e41087b6",
+ "contracts": {
+  "s37-giantkin-farmer": "59c981bf4d08dd70640d7f06b1f72f8fc01a6765e8a8bff88c3e90692c30c8ca",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Crottle lichen dyeing is duplicated by npc-velhild-baudsdotter (batch 7); Oaline's is tied to her own fleece and shawl and is kept; Velhild is asked to change her hobby."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slots 02-03 add an apron in constraints while clothing equals slot 01 (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-giantkin-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bred the Brunthaugh long-wool line forty years from six ewes (facts[0-1]); the Fulbridge guild's offer (facts[2-3]); two silver toward the lime (facts[4]).",
+   "source_standard_evidence": "Livestock keeper motif; giantkin woman 71; proud breeder with a secret.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married fifty years to Tuurmar, reciprocal spouse links in hh-brunthaugh-stead; goes behind him on the lime, a conflict backed in both files and in Duumo's.",
+   "source_standard_evidence": "Older established partners motif (11).",
+   "motif_indices": [
+    11
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

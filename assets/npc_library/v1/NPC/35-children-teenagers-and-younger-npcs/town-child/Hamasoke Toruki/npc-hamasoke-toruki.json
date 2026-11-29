@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-hamasoke-toruki",
+ "status": "complete",
+ "identity": {
+  "full_name": "Hamasoke Toruki",
+  "preferred_name": "Toruki",
+  "titles": [],
+  "pronunciation": "hah-mah-SOH-keh toh-ROO-kee",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 7,
+  "life_stage": "child",
+  "species": "oni",
+  "culture": "oni families of a river port, the clan dye yard by the tanners' bridge",
+  "origin": "born at the dye yard by the Tanners' Bridge, in the upstairs room his sister now shares with him; crosses the river to his father's ferry house two nights a week",
+  "social_class": "working; the younger child of a dye-yard family",
+  "class_band": "working",
+  "occupation": "a town child of the tanners' lane: plays all day, fetches and carries in the dye yard when caught, learns his letters at the temple school on the quay in the mornings",
+  "roles": [
+   "s35-town-child"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "the island oni speech",
+   "learning his letters at the temple school on the quay"
+  ],
+  "tier": "named",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "town",
+    "city"
+   ],
+   "site": "the Hamasoke dye yard by the Tanners' Bridge, the tanners' lane behind it, and the temple school on the quay",
+   "availability": "at the temple school in the mornings; running in the drying field and the tanners' lane every afternoon; at his father's ferry house on Midweek and Thornday",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 7,
+  "height_cm": 132,
+  "build": "tall and solid for seven, all knees and elbows, always moving",
+  "body_build": "sturdy",
+  "proportions": "a young oni child, big-handed and long in the leg",
+  "skin": "slate-grey oni skin like his mother's, scabbed at both knees, a faint blue tide-mark round his ankles from the rinse troughs",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "thick and stiff",
+   "style": "cropped short and standing up in tufts round the horn-buds"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "round and wide-open, quick to look away to the next thing"
+  },
+  "face": {
+   "structure": "round-cheeked, with his mother's flat broad cheekbones",
+   "brows": "thick black brows like his uncle's, always moving",
+   "nose": "short and wide",
+   "lips": "wide mouth, usually open and shouting",
+   "jaw": "small and round, two lower tusk-buds just showing"
+  },
+  "facial_hair": "none",
+  "grooming": "washed by force at the yard pump every evening; never clean by noon",
+  "species_features": "oni: two horn-buds the size of thumb-tips at the hairline; tusk-buds; slate-grey skin; big for his age",
+  "marks": [
+   "scabbed knees",
+   "a blue tide-mark round his ankles from the rinse troughs"
+  ],
+  "posture": "never still: up on his toes, leaning forward, ready to run",
+  "accessories": [
+   "a reed whistle on a cord round his neck",
+   "a madder-red head-tie"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": null,
+   "mark": null
+  },
+  "master": "A tall, solid oni boy of seven, 132 cm, all knees and elbows and up on his toes. Slate-grey skin, scabbed knees and a faint blue tide-mark round his ankles. Two horn-buds the size of thumb-tips at the hairline, tusk-buds just showing. Thick stiff black hair cropped short and standing in tufts, a madder-red cloth tied round his head between the horn-buds. Round, wide-open brown eyes, thick black brows always moving, round cheeks over flat broad cheekbones like his mother's, a short wide nose and a wide open mouth. A patched indigo wrap jacket, knee-length hemp shorts, bare feet, and a reed whistle on a cord round his neck."
+ },
+ "wardrobe": {
+  "everyday": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+  "work": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+  "travel": "the same with straw sandals, which he takes off at the first puddle",
+  "formal": "a small knee-length indigo coat belted over a plain grey shirt for naming-days, which he has been told twice not to run in",
+  "combat": null,
+  "seasonal": "a padded jacket and wool leggings in winter, and still bare feet when nobody is looking",
+  "palette": "indigo, madder red, undyed hemp",
+  "materials": "cotton, hemp, straw",
+  "quality": "sturdy, patched, outgrown every season",
+  "customs": "he wears the clan indigo like everyone at the yard, and a red head-tie because his uncle said red is the colour of a banner-sergeant",
+  "upkeep": "none of his own; his mother patches the elbows"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "being free to run wherever the game goes",
+   "his family, his uncle most of all",
+   "a game where getting caught counts, even when it is him"
+  ],
+  "fears": [
+   "being sent indoors while the game goes on without him",
+   "being made to sit still"
+  ],
+  "goals": {
+   "short": [
+    "do the piling hop at low water to prove Oriel Wyclif wrong about him",
+    "learn to swim before Long Light, as his uncle promised"
+   ],
+   "long": [
+    "be a banner-sergeant like his uncle",
+    "invent a game every child in Ostwick plays"
+   ]
+  },
+  "motivation": "He wants the next game to start now, with him in front of it.",
+  "principles": [
+   "never let the lane see you scared",
+   "if you're caught you're caught, even if it's you",
+   "never tell on a friend"
+  ],
+  "strengths": [
+   "invents a new game out of anything",
+   "fast and tireless",
+   "makes friends with any child in a minute",
+   "brave in a way that frightens adults"
+  ],
+  "weaknesses": [
+   "does not think before he jumps",
+   "cannot sit through a lesson",
+   "shouts indoors"
+  ],
+  "habits": [
+   "races anyone to the next doorway",
+   "blows his reed whistle to start a game",
+   "dips a thumb in the rinse trough before every game of Colour Catch, so he can mark whoever he catches"
+  ],
+  "humor": "loud, silly and physical; falls over on purpose to make people laugh",
+  "temperament": "loud, impulsive and cheerful, quick to cry and quicker to stop",
+  "social": "leader of a gang of tanners' children in the lane, best friends with Oriel Wyclif one day and enemies the next",
+  "authority": "obeys his uncle at once, his mother after the second time, his teacher sometimes",
+  "strangers": "asks their name, then races them to the corner",
+  "kin": "worships his uncle, wrestles his sister's patience, runs to his mother when he is hurt",
+  "threatened": "shouts and stands his ground, then runs to his uncle",
+  "embarrassed": "runs away",
+  "fortune": "spends it on sugar twists for the whole gang",
+  "public_face": "Rione's loud boy, the one who fell in the rinse trough, twice.",
+  "private_self": "A small boy who is scared of the deep water under the bridge and goes there anyway, because the others watch him do it.",
+  "contradiction": "He is more frightened of the deep water under the Tanners' Bridge than of anything else he knows, and he has promised the whole lane he will hop across the old pilings above it at the next spring low water, sooner than let them see he is scared.",
+  "engine": {
+   "values": [
+    "freedom",
+    "loyalty",
+    "family"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "races you to the next doorway"
+  },
+  "temperament_tags": [
+   "impulsive",
+   "energetic"
+  ],
+  "humor_style": "slapstick",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "loud, busy and happy, always half out of the door"
+   },
+   "ambition": {
+    "tag": "adventure",
+    "text": "to be a banner-sergeant like his uncle and lead the biggest game in Ostwick"
+   },
+   "immediate_concern": "the piling hop he has promised Oriel Wyclif he will do at the next spring low water",
+   "long_term_concern": "learning to swim, so the bridge stops being frightening",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "runs off in the middle of anything that takes longer than a song"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "goes where he has been told not to go when other children are watching"
+   },
+   "fear_tags": [
+    "deep_water",
+    "abandonment"
+   ],
+   "value_tags": [
+    "courage",
+    "loyalty",
+    "community"
+   ],
+   "possession": "a reed whistle his father cut for him from the ferry-landing reeds",
+   "food": {
+    "favourite": "the crisp burnt rice scraped from the bottom of the pot",
+    "disliked": "bony little smelts, which take too long to eat before he can go out"
+   },
+   "hobby": "inventing games for the tanners' children: drying-line races, Vat Kings on the rinse-trough edges, and Colour Catch, where whoever is caught gets a blue thumbprint on the nose",
+   "opinion": "A game nobody can lose is just running about. You have to be able to get dyed.",
+   "triggers": [
+    {
+     "tag": "being_ignored",
+     "text": "grown-ups talking over his game"
+    },
+    {
+     "tag": "injustice",
+     "text": "a child who says they were not caught when everyone saw it"
+    }
+   ],
+   "boundaries": "nobody takes his whistle; he will not pretend he was not caught",
+   "life_outside": "the tanners' lane gang, the drying field, the temple school mornings, his father's ferry two nights a week, and his uncle"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "running and climbing",
+   "inventing and teaching games",
+   "knowing every alley and plank between the yard and the quay"
+  ],
+  "limits": [
+   "cannot swim",
+   "reads only his name and a few words",
+   "cannot sit still through a lesson"
+  ]
+ },
+ "history": {
+  "biography": "Toruki was born upstairs in the timber house at the back of his mother's yard, the younger child of Rione and a ferryman of the west bank, and carries the Hamasoke name because his mother's clan claimed him at his naming. He was four when his parents divorced and has crossed to his father's ferry house on Midweek and Thornday ever since. He runs a gang of tanners' children in the lane behind the yard, and invents most of its games. He has fallen into a rinse trough twice, the first time in Embertide and the second in Reaping. His uncle Kanemu, who came to live with them when Toruki was three, is the person he most wants to be. The old pilings of the Tanners' Bridge stand clear of the river at low water, and his mother has forbidden him to go near them.",
+  "facts": [
+   {
+    "text": "Toruki leads a gang of tanners' children in the lane behind the Hamasoke dye yard and invents most of its games.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Toruki has fallen into a rinse trough at the dye yard twice, the first time in Embertide and the second in Reaping.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Rione has forbidden Toruki to go near the old pilings of the Tanners' Bridge, and he goes there every week when the river is low.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Oriel Wyclif, a tanner's daughter of eight, has told the whole lane Toruki is too scared to do the piling hop across the old pilings, and he has promised her he will do it at the next spring low water.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "His uncle Kanemu has promised to teach Toruki to swim before Long Light.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the loud oni boy from the dye yard who fell in the trough, twice",
+  "resources": "a reed whistle, a few copper for sugar twists, the run of the lane",
+  "problems": [
+   "his promise to Oriel",
+   "the pilings",
+   "cannot swim"
+  ]
+ },
+ "speech": {
+  "formality": "none",
+  "vocabulary": "small-boy words, the names of his games, and camp words copied from his uncle",
+  "sentence_len": "short",
+  "tempo": "rapid",
+  "directness": "says whatever comes into his head",
+  "politeness": "polite only when his sister glares",
+  "humor": "loud and silly",
+  "accent": "river-port Common at the top of his voice, island words for anything to eat",
+  "gestures": [
+   "blows his whistle",
+   "points at the next doorway and runs",
+   "two-finger salute copied from his uncle"
+  ],
+  "jargon": [
+   "Colour Catch",
+   "Vat Kings",
+   "the piling hop",
+   "banner-sergeant",
+   "you're dyed"
+  ],
+  "angry": "shouts, stamps, and forgets about it in a minute",
+  "frightened": "goes very quiet and holds someone's sleeve",
+  "excited": "grabs the nearest child by the sleeve and runs them off to try a new game",
+  "shifts": {
+   "authority": "fidgety",
+   "friends": "bossy and loud",
+   "family": "clingy with his uncle, noisy with his sister, good for his mother until he forgets",
+   "strangers": "curious, then a race"
+  },
+  "samples": [
+   "Got you! Blue thumb, see? You're dyed, you're on blue now. Oriel, you're the vat. Go, go, go!",
+   "Race you to the door! No, the other door! I win!",
+   "Uncle says swimming is just falling in slowly. I've fallen in twice. So I'm nearly there."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": "hh-hamasoke-dye-yard",
+  "family_note": "His mother Rione is his guardian, and he lives with her at her yard by the Tanners' Bridge. Toruki was four when his parents divorced, and he sleeps at his father's ferry house across the river two nights a week, on Midweek and Thornday; his father, the ferryman, is not a library character. The Hamasoke name is his because the Hamasoke clan claimed him when he was named. Miyune, sixteen, is his sister; Uncle Kanemu, the elder brother of his mother, shares the house. His grandparents on his mother's side live on the Storm Isles.",
+  "family": [
+   {
+    "id": "npc-hamasoke-rione",
+    "relation": "parent"
+   },
+   {
+    "id": "npc-hamasoke-kanemu",
+    "relation": "aunt_uncle"
+   },
+   {
+    "id": "npc-hamasoke-miyune",
+    "relation": "sibling"
+   }
+  ],
+  "others": [
+   {
+    "id": null,
+    "name": "his father",
+    "relation": "father",
+    "note": "the ferryman on the west bank; cut him a reed whistle; has him on Midweek and Thornday"
+   },
+   {
+    "id": null,
+    "name": "Oriel Wyclif",
+    "relation": "friend and rival",
+    "note": "a tanner's daughter of eight in the lane; told the lane he was too scared for the piling hop"
+   }
+  ]
+ },
+ "schedule": {
+  "work": "the temple school on the quay in the mornings; fetching for the yard when caught",
+  "leisure": "games in the drying field and the tanners' lane all afternoon; the riverbank when nobody is looking",
+  "rest": "the small upper room he shares with his sister behind a paper screen; his father's ferry house on Midweek and Thornday"
+ },
+ "hooks": [
+  "Oriel Wyclif has told the whole lane Toruki is too scared to do the piling hop across the old pilings, and he has promised her he will do it at the next spring low water, though his mother has forbidden him the pilings.",
+  "Toruki cannot swim, and his uncle Kanemu has promised to teach him before Long Light."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a seven-year-old in ordinary patched clothes playing in a dye yard and a lane; all eight views are PG and suitable for his age (NPC-11).",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-hamasoke-toruki.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the drying field of a dye yard, lines of blue and rust cloth on poles, packed earth",
+    "pose": "up on his toes about to run, one hand on his reed whistle",
+    "expression": "huge gap-toothed grin",
+    "framing": "full figure, three-quarter view",
+    "lighting": "bright afternoon light",
+    "constraints": [
+     "thumb-tip horn-buds",
+     "cropped tufty black hair",
+     "madder-red head-tie",
+     "brown eyes",
+     "scabbed knees"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hamasoke-toruki.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the tanners' lane behind the dye yard, timber sheds, a group of human and oni children gathered round",
+    "pose": "standing on an upturned bucket blowing his reed whistle to start a game, one arm flung out to point the way",
+    "expression": "bossy and delighted",
+    "framing": "full figure",
+    "lighting": "afternoon light in a narrow lane",
+    "constraints": [
+     "children unnamed, ordinary clothes",
+     "upturned bucket"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Leading the tanners' children and inventing their games (history.facts, living.hobby)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the yard pump in the evening, a wooden bucket, his uncle's big grey arm in frame",
+    "pose": "being scrubbed at the pump, eyes squeezed shut, mouth open in protest",
+    "expression": "outraged, spluttering at the cold water",
+    "framing": "full figure",
+    "lighting": "golden evening light",
+    "constraints": [
+     "yard pump",
+     "a big adult arm with a cloth, partly in frame"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Washed at the yard pump every evening (appearance.grooming)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the drying field, long lines of hanging blue cloth in rows",
+    "pose": "running flat out between two rows of hanging cloth, arms tucked in so as not to touch it",
+    "expression": "fierce concentration",
+    "framing": "full figure, motion",
+    "lighting": "bright afternoon",
+    "constraints": [
+     "rows of hanging cloth",
+     "other children chasing in the background"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His drying-line races and Colour Catch (living.hobby)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the edge of a stone rinse trough in the dye yard, blue water",
+    "pose": "sitting on the edge of the trough soaking wet and dripping, holding his whistle",
+    "expression": "sulky and trying not to cry",
+    "framing": "full figure, seated on the trough edge",
+    "lighting": "afternoon light",
+    "constraints": [
+     "stone rinse trough with blue water"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Falling into a rinse trough twice (history.facts)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "a temple school room on the quay, low tables, slates, other children cross-legged",
+    "pose": "fidgeting at a low table with a slate, half turned round to whisper to another child",
+    "expression": "restless and mischievous",
+    "framing": "full figure",
+    "lighting": "morning window light",
+    "constraints": [
+     "slates",
+     "children unnamed",
+     "teacher out of frame"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Mornings at the temple school where he learns his letters (identity.languages, schedule.work)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A small knee-length indigo coat belted over a plain grey shirt, clean straw sandals, the red head-tie, the whistle tucked inside the jacket.",
+    "environment": "the front of a small clan shrine with paper lanterns, his sister beside him",
+    "pose": "standing very straight with his hands together, one foot already turned toward the door",
+    "expression": "trying hard to be solemn",
+    "framing": "full figure",
+    "lighting": "lantern light",
+    "constraints": [
+     "paper lanterns",
+     "tall teenage oni girl beside him in a long jacket"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His naming-day jacket for the clan rites (wardrobe.formal)."
+   },
+   {
+    "id": "npc-hamasoke-toruki.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short wrap jacket of indigo cotton patched at both elbows, knee-length hemp shorts, bare feet or straw sandals, and a strip of madder-red cloth tied round his head between the horns, with a reed whistle on a cord round his neck.",
+    "environment": "the yard gate onto the tanners' lane, the gate post, a younger child and a bigger child watching",
+    "pose": "leaping through the yard gate first with both arms up, having raced everyone to it",
+    "expression": "triumphant shout",
+    "framing": "full figure, wide view",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "yard gate",
+     "two other children unnamed"
+    ],
+    "negative": [
+     "shoes",
+     "jewellery",
+     "weapons",
+     "long hair",
+     "a dye apron"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of racing everyone to the next doorway (personality.habits, engine tic)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00502"
+}

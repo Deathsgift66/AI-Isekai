@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s11-town-council-member",
+   "source_digest": "d73e3c26dd85dccc2001386b595d0321e1db126d8172661bdf29fcf844ecb81f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:24:13+00:00",
+   "conditional_mode": "double_if_feasible",
+   "conditional_evidence": "Source: 'at least two independently designed representatives for each motif if feasible'. Feasible: 12 motifs x 2 = 24 = role quantity, no species pack or requires tag limits the pool, and the seven favored species are all canonical. Council institution availability is a world/campaign activation question (NPC-13), not library feasibility. Re-approved after recompile: branch now also carries apparent_age 25-70.",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s11-town-council-member (24 people): \"24 templates; at least two independently designed representatives for each motif if feasible. Different constituencies, votes, private interests and terms. No council membership where the world lacks that institution.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row), conditional mode must be re-approved); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 24).",
+    "demographics_and_maturity": "Category 11: all adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); no universal beauty quota; clerk demographic is a stated preference only. Plain range '25\u201370' compiled as hard bracket (25, 70); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, halfling, half_elf, gnome, beastkin, high_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "12 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1] (sum 12 <= qty 24).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; reporting lines and delegation are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 11: original names, appearances and histories, no franchise copying; practical professional attire, no universal beauty quota; adult visual rules. Role-specific exclusion: 'No council membership where the world lacks that institution.'.",
+    "conditional_requirements_and_exclusions": "Conditional 'at least two ... for each motif if feasible': mode double_if_feasible (12 motifs x 2 = 24 = qty; no species or requires gate limits the pool). Branch carries motif_minimums [2]*12 plus the new 25-70 bracket. Council institution presence is a world activation question (NPC-13)."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9d948252f85e1ed5203ff3cc49d5d06555b3fc5fd50e874b5314accb8956fa1e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

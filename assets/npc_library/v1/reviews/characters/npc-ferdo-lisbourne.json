@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ferdo-lisbourne",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:26:06+00:00",
+ "content_hash": "9a73559d110732c332de01267487bc822cf5cfbd02b2c2f8a44e90f82f82f2b9",
+ "contracts": {
+  "s45-traveling-carnival-worker": "3b860759edee0b7d665281b04a1f476ed6e07690725ed5ffe1950a8d73f139ba"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-5 defect fixed: the Grisewold rival-show offer is gone from hooks, facts, goals, immediate_concern, problems, others, sample and hook 2 (no Grisewold/double-wage/offer residue). New hook 1 (rope-walker Jacomina Fanshaw refuses the comet tail; Mother Lovegrove orders it cut or painted off the river bills) is backed by facts[3]-[4] and swept into goals.short, immediate_concern, problems, others and sample 2. Names Jacomina/Fanshaw unique. Accepted overlap: Hruoald of Steadmoor's 'false horses painted off the billboards' shares only circus-bill wording; the device (a performer's costume dispute vs an owner's false claims) differs."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-traveling-carnival-worker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Costume hand of the Copperwheel Carnival: mends, sews and invents the performers' costumes (occupation, facts[1], facts[4]).",
+   "source_standard_evidence": "Costume assistant: the comet costume and the tail dispute (facts[3]-[4]); unpaid wages (facts[2]); starborn kept from the temple (facts[0]).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

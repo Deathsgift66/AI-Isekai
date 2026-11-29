@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ravin-wexley",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:59:05+00:00",
+ "content_hash": "4be7b30c188aa9d7c4f4e9f67848c2637f4765435cf6768bcb6c433e146eebdf",
+ "contracts": {
+  "s27-caravan-guard": "274ec63cd64a41d3eef26493b93aa73c607277639429745d615883a845dd9544"
+ },
+ "findings": [
+  {
+   "id": "half-elf-parent",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Elf parent who returned to his own people is shared by most library half-elves; accepted as the canonical 'raised by a human mother' background (rules/species.json half_elf backgrounds). Library note: future half-elves should use the witness-house or elven-house backgrounds."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-caravan-guard": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Contract guard for the Haverel and Pask salt and wool caravans on the Long Downs road for thirteen years: boar spear, crossbow, second watch, wagon checks, weekly wage of two silver, written log of every run.",
+   "source_standard_evidence": "Half-elf professional guard (motif 8): real employer, duties, route, skills and limits; no adventurer rank or monster training.",
+   "motif_indices": [
+    8
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

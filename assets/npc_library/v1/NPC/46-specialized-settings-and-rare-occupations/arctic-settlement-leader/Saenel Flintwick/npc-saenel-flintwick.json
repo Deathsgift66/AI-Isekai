@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-saenel-flintwick",
+ "status": "complete",
+ "identity": {
+  "full_name": "Saenel Flintwick",
+  "preferred_name": "Saenel",
+  "titles": [
+   "Commander of Rimeholt"
+  ],
+  "pronunciation": "SAY-nel FLINT-wick",
+  "aliases": [
+   "the Commander",
+   "Snow-depth Flintwick (the garrison)"
+  ],
+  "pronoun": "she",
+  "culture": "high elf mother and a human soldier father from a lake town, commander of a crown outpost on a frozen pass",
+  "origin": "born in Sennowick, a lake town of the river kingdoms, to a human soldier and a high elf mother who left her house to marry him",
+  "social_class": "middling; a crown officer's pay and quarters, with a pension due after forty years' service",
+  "occupation": "commander of Rimeholt, the crown outpost on the frozen Ulmenvald Pass, with forty soldiers and trappers under her and the trappers' families wintering under its wall",
+  "engine_role": "gate warden",
+  "faction": "the crown's northern command",
+  "languages": [
+   "Common",
+   "the high elf tongue, learned from her mother",
+   "the trappers' northern speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "wilderness"
+   ],
+   "site": "Rimeholt, a palisaded stone outpost at the head of the Ulmenvald Pass, its gate, its stores and the trappers' huts under its wall",
+   "availability": "at the gate with the snow gauge at first light; in the stores and on the wall through the day; on her round of every hut's stove at dusk",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 60,
+  "life_stage": "adult",
+  "species": "half_elf",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "roles": [
+   "s46-arctic-settlement-leader",
+   "s44-adult-who-does-not-want-a-romantic-relationship"
+  ]
+ },
+ "appearance": {
+  "height_cm": 177,
+  "build": "tall, long-limbed and lean, straight-backed, hardened by nearly forty northern winters",
+  "body_build": "lean",
+  "proportions": "long legs, square shoulders, long hands, a long neck",
+  "skin": "fair and weather-burned, wind-reddened across the cheekbones, with a pale patch of old frostbite on the left cheek",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "pale blond",
+   "length": "long",
+   "texture": "fine and straight",
+   "style": "in a single tight braid pinned in a coil at the nape, under the fur hat"
+  },
+  "eyes": {
+   "color": "pale grey",
+   "shape": "long and level, slightly tilted, narrowed against the snow glare"
+  },
+  "face": {
+   "structure": "a long oval face, fine-boned like her mother's",
+   "brows": "straight, pale and level",
+   "nose": "straight and narrow, reddened at the tip by cold",
+   "lips": "a firm, narrow mouth",
+   "jaw": "fine and firm"
+  },
+  "facial_hair": "none",
+  "grooming": "rebraids her hair at dawn by the stove; greases her face against the wind before the gate",
+  "species_features": "half-elf: tall and fine-boned, ears longer than a human's and lightly pointed, a face that looks forty at sixty",
+  "marks": [
+   "a pale patch of old frostbite scar on the left cheek",
+   "wind-reddened cheekbones"
+  ],
+  "posture": "stands very straight with her mittened hands clasped in front of her and her chin up, as if on parade in a gale",
+  "accessories": [
+   "the crown's blue sash with a commander's brass badge",
+   "a brass snow-gauge rod at her hip"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A tall, lean, straight-backed half-elf woman of sixty who looks about forty, 177 cm, long-limbed and square-shouldered. Fair skin burned by weather, wind-reddened over the cheekbones, with a pale patch of old frostbite on the left cheek. Fine, pale blond hair in a single tight braid coiled at the nape under a fur hat. Long, level, pale grey eyes narrowed against snow glare, under straight pale brows; a long fine-boned oval face, a straight narrow nose reddened at the tip, a firm narrow mouth, and lightly pointed ears. A sheepskin-lined grey greatcoat with the crown's blue sash.",
+  "apparent_age": 40,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+  "work": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+  "travel": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+  "formal": "The crown's dress uniform for officers of the northern command: a fitted dark blue wool coat with silver buttons and a high collar, grey breeches, polished black boots, the blue sash and badge, her braid pinned up bare-headed.",
+  "combat": "Her greatcoat over a mail shirt, a steel cap under the fur hat, a sword and a round shield with the crown's mark.",
+  "seasonal": "in the short summer, a grey wool tunic and breeches with the sash, no coat, the fur hat swapped for a felt cap",
+  "palette": "grey, crown blue, sheepskin cream, brass",
+  "materials": "wool, sheepskin, sealskin, felt, brass",
+  "quality": "crown issue, well kept and much mended",
+  "customs": "a crown commander wears the blue sash at every muster; officers of the northern command go bare-headed in dress uniform even in frost",
+  "upkeep": "mends her own mittens; has the greatcoat relined every third autumn"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "order on the pass: the gate, the stores, the stoves, kept by rule",
+   "the safety of everyone who winters under her wall, soldier or not",
+   "loyalty to the crown she has served forty years, as long as she can square it"
+  ],
+  "fears": [
+   "fifty-three people under the wall with no fire in Deepwinter",
+   "being the commander who walked away"
+  ],
+  "goals": {
+   "short": [
+    "persuade the northern command to leave the families the outpost and its fuel",
+    "answer Eiskar Vaddasen before the Midwinter Feast"
+   ],
+   "long": [
+    "keep Rimeholt open and fed for as long as people winter on the pass"
+   ]
+  },
+  "motivation": "She likes this work better than anything she has ever done, and she will not let a pen in the south undo it with fifty-three people under the wall.",
+  "principles": [
+   "snow depth first, then everything else",
+   "no one under the wall goes without fire",
+   "an order is obeyed or resigned, never ignored"
+  ],
+  "strengths": [
+   "twelve winters commanding a frozen pass without losing a soul to cold",
+   "knows every stove, store and family under her wall",
+   "steady and decisive in a blizzard"
+  ],
+  "weaknesses": [
+   "runs everyone by the rules she keeps herself",
+   "cannot leave a decision to anyone else",
+   "dry to the point of seeming cold"
+  ],
+  "habits": [
+   "plants the brass snow-gauge outside the gate at first light and reads the depth aloud before she says good morning",
+   "goes round the stove of every hut at dusk, the trappers' huts as well as the barracks",
+   "stands in the gateway each evening and watches the pass until the last light goes off the peaks"
+  ],
+  "humor": "dry; a report delivered so flatly that the garrison takes a moment to laugh",
+  "temperament": "disciplined, level and decisive; reserved with everyone, kind in action rather than word",
+  "social": "respected and a little feared by the garrison, trusted by the trappers, regarded in the south as stubborn",
+  "authority": "obeys the crown to the letter and writes it long, plain letters when the letter is wrong",
+  "strangers": "tells them the snow depth and asks what they have for fuel",
+  "kin": "writes to her parents in Sennowick every month the pass is open",
+  "threatened": "states the order she is acting under and does not move",
+  "embarrassed": "reports the snow depth",
+  "fortune": "spends it on lamp oil and fuel for the huts",
+  "public_face": "The crown's commander at Rimeholt, who reports the snow depth before good morning, keeps forty men and every family under the wall alive through the winters, and has refused two postings south.",
+  "private_self": "A woman who found in her late forties that she loved this cold, hard post more than anything she had done, who has no wish for any partner, and who will not know who she is without it.",
+  "contradiction": "She holds that an order is obeyed or resigned and never ignored, yet she has already sent the crown two letters asking it not to do what it has ordered, and is counting fuel for a winter she has been ordered not to spend here.",
+  "engine": {
+   "values": [
+    "order",
+    "safety",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "reports the snow depth first"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "reserved"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "level, alert and contented in the work; tight-lipped since the order came"
+   },
+   "ambition": {
+    "tag": "duty",
+    "text": "to keep Rimeholt open and fed for as long as anyone winters on the pass"
+   },
+   "immediate_concern": "the crown's order to withdraw by the Midwinter Feast and the fifty-three trappers' kin under the wall",
+   "long_term_concern": "what she will be at sixty with no post, no pass and no wish for anything else",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "checks every stove, store and sentry herself, and does not let others check for her"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "once she has decided the right thing she will not bend, whatever it costs her"
+   },
+   "fear_tags": [
+    "harm_to_children",
+    "change"
+   ],
+   "value_tags": [
+    "duty",
+    "discipline",
+    "community"
+   ],
+   "possession": "a brass snow-gauge rod marked in fingers, made to her order by the Sennowick smith when she took command, which she plants outside the gate every dawn",
+   "food": {
+    "favourite": "hot salted ptarmigan broth from the cookhouse at the end of her dawn round, drunk from the bowl",
+    "disliked": "the crown's pease-and-barley meal, which comes up the pass in casks every autumn and tastes of the cask"
+   },
+   "hobby": "making snowshoes through the dark months: steaming ash frames, lacing them with rawhide by the stove; she has shod most of the trappers' children",
+   "opinion": "The south thinks a pass is a line on a map. It's sixty people and a woodpile.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "orders written by people who have never seen the pass"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "a child without fire or boots"
+    }
+   ],
+   "boundaries": "does not court and does not want a partner; says so once and expects it to be heard; will not leave anyone outside the gate in a blizzard; will not ignore an order",
+   "life_outside": "snowshoe frames by the stove, her monthly letters to Sennowick, the trappers' children's boots, the long white silence of the pass at dawn"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "commanding a garrison in deep cold",
+   "keeping fuel, food and shelter through a frozen winter",
+   "reading snow, avalanche ground and weather on the pass",
+   "snowshoe-making"
+  ],
+  "limits": [
+   "no magic and no cold immunity; she freezes like anyone and plans for it",
+   "cannot overrule the crown's order, only obey it or resign",
+   "no head for politics in the south"
+  ]
+ },
+ "history": {
+  "biography": "Saenel was born in Sennowick, a lake town of the river kingdoms, to a human soldier and a high elf mother whose house cut her off when she married him. She enlisted in the crown's border foot at twenty-two and has served for thirty-eight years, the last twelve as commander of Rimeholt, the outpost on the frozen Ulmenvald Pass. Forty soldiers and trappers serve under her, and every winter eleven trappers' families, fifty-three people, winter in huts under the outpost's wall for its fire and its stores. Six winters ago she led the garrison out in a blizzard to dig a trapper family out of an avalanche at Hrimsgap and brought all seven back alive. She has refused two postings south, nine years ago and three years ago, because she likes this work better than anything she has done. She has never wanted a partner and has never married. This autumn Major Cassivane of the northern command brought the crown's order: Rimeholt is to be abandoned, its garrison withdrawn by the Midwinter Feast and its gate burned so that outlaws cannot use it. The trappers' families have nowhere else to winter. Their headman, Eiskar Vaddasen, has asked her to stay the winter as their warden without crown pay, which would mean resigning her commission two years short of her pension.",
+  "facts": [
+   {
+    "text": "Has served the crown thirty-eight years, the last twelve as commander of Rimeholt on the frozen Ulmenvald Pass; forty soldiers and trappers serve under her.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Every winter eleven trappers' families, fifty-three people, winter in huts under Rimeholt's wall for its fire and its stores.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Six winters ago she led the garrison out in a blizzard to dig a trapper family out of an avalanche at Hrimsgap and brought all seven back alive.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has refused two postings south, nine years ago and three years ago, because she likes the work at Rimeholt better than anything she has done.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "This autumn Major Cassivane of the northern command brought the crown's order: Rimeholt is to be abandoned, its garrison withdrawn by the Midwinter Feast and its gate burned so outlaws cannot use it. She has written to the command twice asking it to leave the families the outpost.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The trappers' headman Eiskar Vaddasen has asked her to stay the winter as their warden without crown pay, which would mean resigning her commission two years short of her pension.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Has no wish for a partner and has never wed; she has said so plainly to her mother and to the garrison.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the snow-depth commander of Rimeholt, who has never lost anyone to the cold and will not go south",
+  "resources": "her pay and quarters, the outpost's stores and fuel while she holds it, forty soldiers, the trappers' trust",
+  "problems": [
+   "an order to abandon the pass",
+   "fifty-three people with nowhere to go",
+   "a pension two years away"
+  ]
+ },
+ "speech": {
+  "formality": "formal and clipped; a commander's report",
+  "vocabulary": "military plainness, weather and snow terms, exact numbers",
+  "sentence_len": "short",
+  "tempo": "even and unhurried",
+  "directness": "very direct",
+  "politeness": "correct and courteous, never warm",
+  "humor": "dry",
+  "accent": "the flat northern lake speech, with her mother's elvish lilt on long vowels",
+  "gestures": [
+   "pulls off one mitten to shake a hand, whatever the cold",
+   "lifts two fingers to stop a report she has heard enough of"
+  ],
+  "jargon": [
+   "the depth",
+   "a cornice",
+   "the wood store",
+   "a muster",
+   "the stove round",
+   "white-out"
+  ],
+  "angry": "becomes very formal and quotes the regulation",
+  "frightened": "gives orders faster and more exactly",
+  "excited": "reports a figure twice",
+  "shifts": {
+   "authority": "correct, exact and immovable",
+   "friends": "dry and brief",
+   "family": "dutiful letters",
+   "strangers": "snow depth, then fuel"
+  },
+  "samples": [
+   "Three foot two at the gate, drifting four on the north wall. Good morning. Major, you'll want your boots dried before you ride.",
+   "The order says withdraw by the Midwinter Feast and burn the gate. It doesn't say where fifty-three people sleep in Deepwinter. I've written to ask. Twice.",
+   "No. Thank you. I'm not looking for anyone, Sergeant, and I'll thank you to tell the cook so too."
+  ],
+  "style": "clipped"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her father, a retired crown soldier, and her mother, a high elf whose house cut her off when she married him, both live in Sennowick on the lake; Saenel writes to them every month the pass is open. She is their only child. She has never married and does not want a partner.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Major Cassivane",
+    "relation": "officer of the crown's northern command",
+    "note": "brought the order to abandon Rimeholt"
+   },
+   {
+    "id": null,
+    "name": "Eiskar Vaddasen",
+    "relation": "headman of the trappers who winter under the wall",
+    "note": "has asked her to stay the winter as their warden without crown pay"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none; she does not court and does not want to",
+   "when_attracted": "she is not looking; if someone shows interest she says plainly, once, that she does not want a partner",
+   "expectations": "none; respect for her command and her work, and friendship if it is offered",
+   "openness": "closed",
+   "boundaries": "does not want a romantic partner or marriage; the post comes first; says so once and expects it to be heard",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "takes a persistent suitor off her list of people she speaks to off duty"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the gate and the snow gauge at first light; stores, wall and drills through the day; the stove round of every hut at dusk",
+  "leisure": "snowshoe frames by her stove in the evening; her monthly letter to Sennowick",
+  "rest": "the commander's room over the gatehouse, boots by the stove"
+ },
+ "hooks": [
+  "The crown's order brought by Major Cassivane says Rimeholt is to be abandoned, its garrison withdrawn by the Midwinter Feast and its gate burned, and the eleven trappers' families, fifty-three people, who winter under its wall have nowhere else to go; Saenel has written to the command twice asking it to leave them the outpost.",
+  "The trappers' headman Eiskar Vaddasen has asked Saenel to stay the winter as their warden without crown pay, which would mean resigning her commission two years short of her pension after thirty-eight years' service."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a frontier commander in winter uniform.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-saenel-flintwick.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "the gate of a palisaded stone outpost high on a frozen mountain pass, deep snow, icicles on the gate beam, white peaks behind",
+    "pose": "standing very straight before the gate with her mittened hands clasped in front of her, chin up",
+    "expression": "level, composed and watchful",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "hard, clear early-morning snow light",
+    "constraints": [
+     "pale blond braid coiled under a fur hat",
+     "lightly pointed ears",
+     "pale frostbite patch on the left cheek",
+     "crown blue sash with brass badge"
+    ],
+    "negative": [
+     "tiara",
+     "flowing gown",
+     "jewellery",
+     "summer greenery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-saenel-flintwick.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "outside the outpost gate at first light, untouched snow, the gate half open behind her, a sentry with a lantern",
+    "pose": "pushing the brass snow-gauge rod down into the snow and reading the marks, her breath steaming",
+    "expression": "intent and businesslike",
+    "framing": "full figure in the snow",
+    "lighting": "blue dawn light and lantern glow",
+    "constraints": [
+     "brass snow-gauge rod marked in fingers",
+     "sentry unnamed"
+    ],
+    "negative": [
+     "magic",
+     "sled dogs"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She plants the snow gauge outside the gate at first light and reads the depth before good morning (personality.habits, living.possession)."
+   },
+   {
+    "id": "npc-saenel-flintwick.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "a low log hut under a stone wall, a trapper family inside round a small iron stove, children in furs",
+    "pose": "crouching at the open stove door to look at the fire, one mitten off, the family watching",
+    "expression": "practical and gentle",
+    "framing": "half figure crouching, the family behind",
+    "lighting": "orange stove light in a dim hut",
+    "constraints": [
+     "family unnamed",
+     "small iron stove"
+    ],
+    "negative": [
+     "feast",
+     "luxurious furnishings"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She goes round the stove of every hut at dusk, the trappers' huts as well as the barracks (personality.habits, schedule.work)."
+   },
+   {
+    "id": "npc-saenel-flintwick.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A grey wool tunic and breeches with the sleeves pushed up, felt boots, no coat, her braid down her back.",
+    "environment": "the commander's small room over a gatehouse at night: a stove, a bench, steamed ash frames and coils of rawhide, finished snowshoes on pegs",
+    "pose": "sitting on the bench lacing rawhide through an ash snowshoe frame across her knees",
+    "expression": "calm and absorbed",
+    "framing": "full figure seated on the bench",
+    "lighting": "warm stove light and a single lamp",
+    "constraints": [
+     "ash frame and rawhide",
+     "snowshoes on pegs"
+    ],
+    "negative": [
+     "bed in focus",
+     "wine"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She makes snowshoes by the stove through the dark months and has shod most of the trappers' children (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "In her own room by the stove she takes off the greatcoat and sash."
+   },
+   {
+    "id": "npc-saenel-flintwick.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "the outpost yard, a weary officer in a southern blue cloak holding out a folded paper with a heavy seal",
+    "pose": "standing very straight with her hands clasped, not yet taking the paper, looking at the seal",
+    "expression": "cold, controlled anger, jaw set",
+    "framing": "head to knee, the officer from the side",
+    "lighting": "flat grey afternoon light under snow cloud",
+    "constraints": [
+     "seal without readable lettering",
+     "officer unnamed in the image"
+    ],
+    "negative": [
+     "tearing the paper",
+     "drawn swords"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Major Cassivane brought the crown's order to abandon Rimeholt (history.facts local)."
+   },
+   {
+    "id": "npc-saenel-flintwick.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "the huts and smoke of a trappers' winter camp under an outpost's stone wall, children dragging a sled of firewood, dogs, drying furs",
+    "pose": "walking between the huts with a bearded trapper headman, listening, her head turned to him",
+    "expression": "grave and attentive",
+    "framing": "full figure, the camp around",
+    "lighting": "low winter afternoon sun",
+    "constraints": [
+     "headman and families unnamed in the image",
+     "huts under the wall"
+    ],
+    "negative": [
+     "market",
+     "summer"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Eleven trappers' families winter under Rimeholt's wall, and their headman has asked her to stay (history.facts local, history.facts private)."
+   },
+   {
+    "id": "npc-saenel-flintwick.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The crown's dress uniform for officers of the northern command: a fitted dark blue wool coat with silver buttons and a high collar, grey breeches, polished black boots, the blue sash and badge, her braid pinned up bare-headed.",
+    "environment": "the outpost's small stone hall set for a muster, the garrison drawn up in two lines, a crown banner without lettering",
+    "pose": "standing bare-headed before the lines with her hands clasped behind her",
+    "expression": "formal and severe",
+    "framing": "head to boots",
+    "lighting": "cold light through a high window",
+    "constraints": [
+     "same pale blond braid and frostbite patch",
+     "banner without lettering"
+    ],
+    "negative": [
+     "crown on her head",
+     "ball"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Officers of the northern command wear dress uniform bare-headed at a muster (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-saenel-flintwick.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long grey wool greatcoat lined with sheepskin and belted, the crown's blue sash across it with a commander's brass badge, a fur hat with the flaps tied up, sealskin mittens on a cord, felt-lined boots to the knee, a sword on a plain belt and a brass snow-gauge rod in a loop at the hip.",
+    "environment": "a steep snow slope in a blizzard, soldiers with shovels and ropes digging at an avalanche spill, a buried hut roof showing",
+    "pose": "up to her knees in snow at the head of the line, pointing the diggers with one arm, the other holding a rope",
+    "expression": "fierce, absolutely certain",
+    "framing": "full figure in the storm, soldiers around",
+    "lighting": "white-out light with snow driving sideways",
+    "constraints": [
+     "no bodies shown",
+     "soldiers unnamed"
+    ],
+    "negative": [
+     "magic fire",
+     "monster"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Six winters ago she led the garrison out in a blizzard to dig a trapper family out of an avalanche at Hrimsgap and brought all seven back alive (history.facts local)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00805"
+}

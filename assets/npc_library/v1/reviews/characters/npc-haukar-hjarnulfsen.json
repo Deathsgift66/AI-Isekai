@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-haukar-hjarnulfsen",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:30:50+00:00",
+ "content_hash": "faf8c574a1d22c83168fa14bee1d1b30b6bd6461563960ebdcdc672022644e4f",
+ "contracts": {
+  "s35-town-child": "361001c87f6d9c4a35d496dd08a3a0dc23326269461f4a23a77b333724e3ed95"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: drawing now on the top head of a spare hogshead stood on end as a taproom table, consistent in facts[1], biography, hooks[1], v06, v08 (no 'inside head'/'open end' left). Slapstick cohort warning cleared via npc-tilda-farrowick."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-town-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eight-year-old in the temple school who draws on everything (facts[0]); the reeve caricature on the Lakegate hogshead (facts[1]).",
+   "source_standard_evidence": "Artistic child motif; minor 8, PG, both parents in hh-hjarnulf-cooperage.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 8,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

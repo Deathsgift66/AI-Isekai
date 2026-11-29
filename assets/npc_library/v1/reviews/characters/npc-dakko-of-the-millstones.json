@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-dakko-of-the-millstones",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:36:25+00:00",
+ "content_hash": "6d9f92f5f03c75032f0c6f14090c61d0dc47112c7b7e12edc35db99abb0ebaed",
+ "contracts": {
+  "s21-bakers-son": "648d2ae1597d8c926b15612e253b3fb3cace10bb2a718cbb73113969ac9a4c40"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-bakers-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Carries the Millstones morning bread round since he was eight (facts[0]).",
+   "source_standard_evidence": "Playful school-age son, 11, PG minor with both parents as guardians; the eleven traded loaves are a history fact (facts[1]) and agree with Ruga's facts[3]; the sling-throw ambition backed by facts[2].",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

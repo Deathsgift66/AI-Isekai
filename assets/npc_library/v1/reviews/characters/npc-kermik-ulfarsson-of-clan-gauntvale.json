@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kermik-ulfarsson-of-clan-gauntvale",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:43:11+00:00",
+ "content_hash": "ed29b44d688448d964fe43c972b75279772e2b2cb8396b0c23cde94df20e2531",
+ "contracts": {
+  "s36-wilderness-scout": "a9823e2754867ec6f231e1d3bff34eeacfd12411eb3528c5c399770d202b95dc"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Arithmetic of the docked fee (3 gold less 2 gold 8 silver = 2 silver) checked. Timeline 60 + 35 = 95. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-wilderness-scout": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Pass scout for prospecting parties for thirty-five years; terrain expertise and limits (no maps, no underground) (facts 0-4).",
+   "source_standard_evidence": "Dwarf man age 95, apparent 40; patronymic plus clan naming. Motif 'dwarf mountain scout' (index 4).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

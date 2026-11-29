@@ -146,3 +146,13 @@ def test_the_cost_report_uses_the_recorded_cost_of_live_calls(tmp_path):
     assert acct.cost_report()["gameplay_usd"] == round(0.004 * n, 6)
     acct.db.execute("UPDATE provider_call SET simulated=1")                   # simulated calls keep the estimate
     assert acct.cost_report()["gameplay_usd"] == round(0.0025 * n, 6)
+
+
+def test_review_commands_are_named_as_the_review_router_matches_them():
+    """P1 (third round): the review router matches /review at a word boundary, so '/review"..."' runs a review; the account
+    must name it `review` too, or the review skips the lapse check, the reservation and the exhausted-allowance block."""
+    from runtime import review as RV
+    for line in ('/review"Good morning"', "/review: I meant the north road", "/REVIEW", "/reinterpret,now"):
+        assert RV.is_review(line)
+        assert ACC.command_of(line) in RV.RV["commands"], line
+    assert ACC.command_of("/reviews") == "reviews"                 # no word boundary: not the review command

@@ -99,10 +99,12 @@ def command_of(text: str) -> str | None:
     """The command a request names, or None for gameplay input. `/do <action>` is gameplay, as in the turn engine. Read from
     the line the engine will run (security.clean_input: NFKC, invisible characters, tabs), never the raw text, so admission
     and the engine always see the same command (PR 1 review)."""
-    from . import security as SEC
+    from . import review as RV, security as SEC
     t = SEC.clean_input(text or "")[0]
     if not t.startswith("/") or re.match(r"/do\s+\S", t, re.I):
         return None
+    if RV.is_review(t):                                  # routed at a word boundary (review._CMD), not at the first space
+        return re.match(r"/(\w+)", t).group(1).lower()
     return t[1:].partition(" ")[0].lower()
 
 

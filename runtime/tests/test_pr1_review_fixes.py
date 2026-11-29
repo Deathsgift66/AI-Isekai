@@ -323,3 +323,29 @@ def test_a_request_id_commits_at_most_once_even_on_the_new_head(tmp_path, monkey
         g.store.commit_turn(request_id="dup-1", turn=last + 1, base_seq=head, events=[], scene_text="again", segments=[],
                             scene_meta={}, usage=[], response={"kind": "turn", "text": "again"})
     assert g.store.db.execute("SELECT count(*) FROM scene WHERE request_id='dup-1'").fetchone()[0] == 1
+
+
+def test_a_harm_checker_sharing_the_narrators_provider_is_never_blocked(tmp_path, monkeypatch):
+    """P1 (review of the harm-check fix): sharing the narrator's Recorder put the harm checker behind the block a spent
+    allowance sets in local-only mode, so every borderline check failed into its fallback label."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1hblk")
+    acct.attach(g)
+    g.harm_checker = g.provider.inner                      # as runtime/play.py: one live provider for both
+    monkeypatch.setattr(acct, "_exhausted", lambda period: True)
+    assert acct.rules["exhaustion_mode"] == "local_only"
+    seen, real_play = [], g.play
+
+    def play(text, rid=None, *a, **kw):
+        try:
+            g.harm_checker.complete(llm.ModelRequest("harm_check", "claude-haiku-5-5", [llm.Block("x")],
+                                                     [{"role": "user", "content": "x"}], 8))
+            seen.append("ok")
+        except llm.ProviderError:
+            seen.append("blocked")
+        return real_play(text, rid, *a, **kw)
+
+    g.play = play
+    acct.play(g, AI_TURN, request_id="hblk-1")
+    assert seen == ["ok"]

@@ -551,10 +551,13 @@ class Account:
         # The borderline harm check may use its own provider (runtime/play.py hands it the live one): its calls are
         # recorded in the same log, so their provider request ids reach provider_call. It is never blocked: a spent
         # allowance must not switch off a safety check.
+        # Always its own recorder, even over the narrator's provider: the narrator's is blocked when the allowance is spent.
         hc = getattr(game, "harm_checker", None)
+        if hc is rec:
+            hc = rec.inner
         if hc is not None and not isinstance(hc, Recorder):
-            game.harm_checker = hc = rec if hc is rec.inner else Recorder(hc)
-        hc_rec = hc if isinstance(hc, Recorder) and hc is not rec else None
+            game.harm_checker = hc = Recorder(hc)
+        hc_rec = hc if isinstance(hc, Recorder) else None
         if hc_rec is not None:
             hc_rec.log = rec.log
         saved = (game._breaker.get("open_until", 0.0), game.interpreter)

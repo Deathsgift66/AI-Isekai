@@ -156,3 +156,17 @@ def test_review_commands_are_named_as_the_review_router_matches_them():
         assert RV.is_review(line)
         assert ACC.command_of(line) in RV.RV["commands"], line
     assert ACC.command_of("/reviews") == "reviews"                 # no word boundary: not the review command
+
+
+def test_an_account_managed_game_still_stops_at_the_campaign_token_cap(tmp_path, monkeypatch):
+    """P2 (review of the turn-cap fix): COST.admit returns "turns" before it checks tokens, so clearing that refusal for
+    an account-managed game must recheck the token cap on its own."""
+    from runtime import cost as COST
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    monkeypatch.setattr(COST, "admit", lambda config, month: "turns")
+    real_tier = COST.tier
+    monkeypatch.setattr(COST, "tier", lambda config: (real_tier(config)[0], {**real_tier(config)[1], "token_cap": 0}))
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1tok")
+    acct.attach(g)
+    assert acct.play(g, AI_TURN).kind == "limit"

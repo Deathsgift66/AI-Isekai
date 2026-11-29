@@ -669,7 +669,9 @@ class Game:
         month = COST.ledger(self.store, self.now_fn())
         refused = COST.admit(self.config, month)
         if refused == "turns" and getattr(self, "account_admitted", False):
-            refused = None                                  # Account.play already admitted it against the account's allowance
+            # Account.play already admitted it against the account's allowance; only the legacy turn cap is lifted, and
+            # COST.admit returns "turns" before it looks at tokens, so the token cap is checked here on its own
+            refused = "tokens" if month["tokens"] >= COST.tier(self.config)[1]["token_cap"] else None
         if refused == "turns" and review is not None and review["free"]:
             refused = None                                  # a free reinterpretation uses no turn of the plan
         if refused == "turns" and review is None and not asked and RV.free_left(self.store) > 0 \

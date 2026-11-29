@@ -349,3 +349,16 @@ def test_a_harm_checker_sharing_the_narrators_provider_is_never_blocked(tmp_path
     g.play = play
     acct.play(g, AI_TURN, request_id="hblk-1")
     assert seen == ["ok"]
+
+
+def test_texture_packs_stop_at_the_token_cap_even_when_the_turn_cap_is_also_spent(monkeypatch):
+    """P2 (sixth round): texture.prepare checked admit(...) == "tokens", but admit returns "turns" first when both caps
+    are spent, so a paid texture call could follow a turn the token cap had refused."""
+    from runtime import narration as N, texture as TEX, turn
+    from runtime.tests.test_p01_narration import BRIEF, NOW
+    from runtime.tests.test_p40_offscreen import Live
+    calls = []
+    g = turn.Game.create(":memory:", BRIEF, "pr1tex", Live(lambda req: calls.append(req.purpose) or N.scripted_narrator(req)),
+                         now_fn=NOW)
+    _caps_spent(monkeypatch)
+    assert TEX.prepare(g) == [] and "texture" not in calls

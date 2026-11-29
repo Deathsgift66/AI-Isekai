@@ -674,7 +674,7 @@ class Game:
         if refused == "turns" and (getattr(self, "account_admitted", False) or (review is not None and review["free"]) or (
                 review is None and not asked and RV.free_left(self.store) > 0
                 and RV.answers_pending(self.store.get_meta("pending_confirm"), text))):
-            refused = "tokens" if month["tokens"] >= COST.tier(self.config)[1]["token_cap"] else None
+            refused = "tokens" if COST.over_token_cap(self.config, month) else None
         if refused:                                         # before any model call: nothing is spent or billed
             return self._refuse(request_id, TurnResult("limit", "This month's turns are used up for your plan." if refused == "turns"
                                                      else "This month's play allowance is used up for your plan."))
@@ -3854,7 +3854,7 @@ class Game:
         if not last or not narrated or last["turn"] != narrated[-1]["turn"]:
             return TurnResult("command", "Only the most recent scene can be re-narrated.")
         # the token safety cap holds here too, checked on its own: COST.admit returns "turns" before it looks at tokens
-        if COST.ledger(self.store, self.now_fn())["tokens"] >= COST.tier(self.config)[1]["token_cap"]:
+        if COST.over_token_cap(self.config, COST.ledger(self.store, self.now_fn())):
             return TurnResult("limit", "This month's play allowance is used up for your plan.")
         day = cal.day(self.state["clock"])
         if COST.renarrate_left(self.store, day) <= 0:

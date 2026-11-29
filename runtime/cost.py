@@ -57,6 +57,12 @@ def admit(config: dict, month: dict) -> str | None:
     return None
 
 
+def over_token_cap(config: dict, month: dict) -> bool:
+    """The month's token safety cap is reached. Checked on its own wherever the turn cap is lifted or does not apply:
+    `admit` returns "turns" before it looks at tokens."""
+    return month["tokens"] >= tier(config)[1]["token_cap"]
+
+
 def renarrate_left(store, game_day: int) -> int:
     """Re-narrations still allowed on this game day (a per-campaign cap that keeps the premium model from being a loop)."""
     used = store.get_meta("renarrate_days", {})

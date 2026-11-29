@@ -107,8 +107,8 @@ def prepare(game, town: str | None = None) -> list[str]:
         return have["lines"]
     from . import cost as COST
     from .narration import usage_rows
-    if COST.admit(game.config, COST.ledger(game.store, game.now_fn())) == "tokens":
-        return []                                        # colour never spends past the month's safety cap
+    if COST.over_token_cap(game.config, COST.ledger(game.store, game.now_fn())):
+        return []                                        # colour never spends past the month's safety cap (whatever admit says first)
     resp = llm.call(game.provider, request(f, game.config.get("texture_model", "claude-haiku-5-5")))
     COST.record(game.store, game.now_fn(), "texture", False, usage_rows([resp], ["texture"]), turn=False)   # in the ledger, not a turn
     with game.store.tx() as db:

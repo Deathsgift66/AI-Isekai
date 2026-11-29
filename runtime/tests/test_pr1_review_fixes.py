@@ -402,3 +402,20 @@ def test_a_paid_review_under_an_account_is_not_stopped_by_the_legacy_campaign_tu
     assert r.text != RV.T["no_turns"]
     g.store.db.execute("DELETE FROM request WHERE request_id='prv-1'")
     assert RV.run(g, "I juggle", "prv-2", time.perf_counter()).text == RV.T["no_turns"]   # outside an account it holds
+
+
+def test_a_replay_in_a_later_month_does_not_report_the_original_months_cost_again(tmp_path):
+    """P2 (eighth round): cost_report selected every provider call of a request id; a December replay of a November
+    request counted November's calls in December too."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1rpl")
+    acct.attach(g)
+    acct.play(g, AI_TURN, request_id="rpl-1")
+    nov = acct.cost_report("2026-11")["gameplay_usd"]
+    assert nov > 0
+    acct.now_fn.set("2026-12-02T12:00:00Z")
+    acct.play(g, AI_TURN, request_id="rpl-1")                 # the same committed request, retried
+    assert acct.db.execute("SELECT class FROM ledger WHERE request_id='rpl-1' AND period='2026-12'").fetchone() == ("replayed",)
+    assert acct.cost_report("2026-12")["gameplay_usd"] == 0
+    assert acct.cost_report("2026-11")["gameplay_usd"] == nov

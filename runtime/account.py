@@ -639,8 +639,9 @@ class Account:
         # a live call's recorded provider cost (priced per cache TTL) wins; the list-price estimate is for simulated calls
         # and for a live call with no recorded cost (PR 1 review)
         usd = "coalesce(sum(CASE WHEN simulated=0 AND cost_usd > 0 THEN cost_usd ELSE coalesce(est_usd, cost_usd) END),0)"
-        play = self.db.execute(f"SELECT {usd} FROM provider_call WHERE request_id IN "
-                               "(SELECT request_id FROM ledger WHERE period=? AND class != 'genesis')", (period,)).fetchone()[0]
+        play = self.db.execute(f"SELECT {usd} FROM provider_call p WHERE EXISTS (SELECT 1 FROM ledger l WHERE "
+                               "l.request_id=p.request_id AND l.attempt=p.attempt AND l.period=? AND l.class != 'genesis')",
+                               (period,)).fetchone()[0]       # by attempt: a later month's replay of a request adds no cost
         gen = self.db.execute(f"SELECT {usd} FROM provider_call WHERE request_id IN "
                               "(SELECT genesis_id FROM genesis WHERE period=?)", (period,)).fetchone()[0]
         t = self.rules["cost_targets"]

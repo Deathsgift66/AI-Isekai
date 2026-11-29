@@ -27,6 +27,7 @@ import re
 import sqlite3
 import time
 import uuid
+import weakref
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -240,7 +241,7 @@ class Account:
             SEC.private_side_files(self.path)
         self.db.execute("PRAGMA busy_timeout=30000")
         self.db.executescript(DDL)
-        self._games: dict[int, str] = {}
+        self._games: weakref.WeakKeyDictionary = weakref.WeakKeyDictionary()   # game -> campaign id; never id(game), which Python reuses
         with self.tx() as db:
             have = self._meta("account")
             if have is None:
@@ -290,7 +291,7 @@ class Account:
         """Register a campaign with this account and record its model calls. Idempotent. The campaign is bound to this
         account (store.bind_account: the account id goes into its head MAC); a campaign bound to another account raises
         ValueError and is not attached."""
-        cid = self._games.get(id(game))
+        cid = self._games.get(game)
         if cid is None:
             game.store.bind_account(self.account_id)
         if not isinstance(game.provider, Recorder):
@@ -300,7 +301,7 @@ class Account:
             with self.tx() as db:
                 db.execute("INSERT OR IGNORE INTO campaign(campaign_id, path, attached_at, scanned_to) VALUES (?,?,?,?)",
                            (cid, game.store.path, time.time(), time.time()))
-            self._games[id(game)] = cid
+            self._games[game] = cid
         return cid
 
     # ---------- the safety lock follows the account (phase 49; 2026-11-22) ----------
@@ -314,17 +315,19 @@ class Account:
         db = getattr(store, "db", None)
         if db is None or not SAF._has(db):
             return
-        row = self.db.execute("SELECT locked, cooldown_until, seen, after FROM safety_hold WHERE campaign_id=?", (campaign_id,)).fetchone()
-        locked0, until0, seen0, after = row if row else (0, None, 0, 0)
-        seen = db.execute("SELECT coalesce(max(id), 0) FROM safety_incident").fetchone()[0]
-        s = SAF.state(store, after=after)
-        locked = int(bool(locked0) or bool(s["locked"]))
-        until = max([u for u in (until0, s["cooldown_until"]) if u is not None], default=None)
-        if row and (locked, until, max(seen, seen0)) == (locked0, until0, seen0):
-            return
-        if not row and not locked and until is None and not seen:
-            return
+        # The hold is read, merged and written under one write lock (BEGIN IMMEDIATE): a sync that read before another
+        # connection persisted a lock or a longer cooldown would otherwise write its stale view over it (PR 1 review).
         with self.tx() as d:
+            row = d.execute("SELECT locked, cooldown_until, seen, after FROM safety_hold WHERE campaign_id=?", (campaign_id,)).fetchone()
+            locked0, until0, seen0, after = row if row else (0, None, 0, 0)
+            seen = db.execute("SELECT coalesce(max(id), 0) FROM safety_incident").fetchone()[0]
+            s = SAF.state(store, after=after)
+            locked = int(bool(locked0) or bool(s["locked"]))
+            until = max([u for u in (until0, s["cooldown_until"]) if u is not None], default=None)
+            if row and (locked, until, max(seen, seen0)) == (locked0, until0, seen0):
+                return
+            if not row and not locked and until is None and not seen:
+                return
             d.execute("INSERT INTO safety_hold(campaign_id, locked, cooldown_until, seen, after, at) VALUES (?,?,?,?,?,?) "
                       "ON CONFLICT(campaign_id) DO UPDATE SET locked=excluded.locked, cooldown_until=excluded.cooldown_until, "
                       "seen=max(seen, excluded.seen), at=excluded.at", (campaign_id, locked, until, seen, after, SAF.now_fn()))

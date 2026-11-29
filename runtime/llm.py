@@ -84,7 +84,9 @@ def estimate_tokens(text: str) -> int:
     return max(1, (len(text) + 3) // 4)
 
 
-def price(model: str, usage: Usage, cache_ttl: str = "5m") -> float:
+def price(model: str, usage: Usage, cache_ttl: str = "5m", write_1h_tokens: int | None = None) -> float:
+    """Price one call. Cache writes are priced at `cache_ttl`'s rate, unless `write_1h_tokens` gives how many of them were
+    one-hour writes: then those are priced at the one-hour rate and the rest at the five-minute rate."""
     table = PRICING["per_million_tokens"].get(model)
     if table is None:
         raise KeyError(f"no price for model {model}")
@@ -92,9 +94,13 @@ def price(model: str, usage: Usage, cache_ttl: str = "5m") -> float:
     long_ = "long_prompt_threshold" in table and prompt > table["long_prompt_threshold"]
     inp = table["long_input"] if long_ else table["input"]
     out = table["long_output"] if long_ else table["output"]
-    write = table["cache_write_1h"] if cache_ttl == "1h" else table["cache_write_5m"]
+    if write_1h_tokens is None:
+        writes = usage.cache_write_tokens * (table["cache_write_1h"] if cache_ttl == "1h" else table["cache_write_5m"])
+    else:
+        w1h = min(max(write_1h_tokens, 0), usage.cache_write_tokens)
+        writes = w1h * table["cache_write_1h"] + (usage.cache_write_tokens - w1h) * table["cache_write_5m"]
     usd = (usage.input_tokens * inp + usage.cache_read_tokens * table["cache_read"]
-           + usage.cache_write_tokens * write + usage.output_tokens * out) / 1_000_000
+           + writes + usage.output_tokens * out) / 1_000_000
     return round(usd, 8)
 
 
@@ -216,8 +222,11 @@ class AnthropicProvider:
         usage = Usage(input_tokens=u.input_tokens, cache_read_tokens=u.cache_read_input_tokens or 0,
                       cache_write_tokens=u.cache_creation_input_tokens or 0, output_tokens=u.output_tokens)
         ttl = "1h" if any(b.cache == "1h" for b in req.system) else "5m"
+        # The API reports cache writes per TTL; price each at its own rate. Without that breakdown, fall back to the
+        # request's longest TTL (an upper bound).
+        w1h = getattr(getattr(u, "cache_creation", None), "ephemeral_1h_input_tokens", None)
         try:                                             # the call is paid either way: a missing price must not lose it
-            cost = price(req.model, usage, ttl)
+            cost = price(req.model, usage, ttl, write_1h_tokens=w1h)
         except Exception:                                # noqa: BLE001
             cost = 0.0
         return ModelResponse(text=text, stop_reason=msg.stop_reason or "end_turn", usage=usage, model=req.model,

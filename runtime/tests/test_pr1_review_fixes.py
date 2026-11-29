@@ -1,0 +1,111 @@
+"""Review findings on the initial public release (PR 1), each written to fail on the code before the fix:
+  P1 two account connections syncing one campaign: a stale sync overwrote a lock the other had just persisted;
+  P2 attach cached campaigns by id(game), which Python reuses once a game is discarded;
+  P2 cache writes were all priced at the one-hour rate whenever any block used it.
+Temp directories only; offline (scripted narrator, fake API client)."""
+from __future__ import annotations
+
+import threading
+from types import SimpleNamespace
+
+from runtime import account as ACC, llm, safety as SAFE, store as ST
+from runtime.tests.test_security_hardening_2026_11_22 import account, game
+
+
+def test_a_stale_safety_sync_never_lowers_a_lock_another_connection_persisted(tmp_path, monkeypatch):
+    g = game(tmp_path / "one.db", "pr1a")
+    a = account(tmp_path)
+    cid = a.attach(g)
+    b = account(tmp_path)                                      # a second connection to the same account ledger
+    path = str(tmp_path / "one.db")
+    SAFE.record(g.store, "sexual_violence", "input", "a line", account_id="acc-1")   # a non-locking incident: A has a log to read
+    real, in_state, release = SAFE.state, threading.Event(), threading.Event()
+
+    def paused(store, *args, **kw):                            # connection A pauses after reading the (unlocked) state
+        out = real(store, *args, **kw)
+        if threading.current_thread().name == "sync-a":
+            in_state.set()
+            release.wait(10)
+        return out
+
+    monkeypatch.setattr(SAFE, "state", paused)
+    errors = []
+
+    def sync(acct):
+        st = ST.Store(path)
+        try:
+            acct._safety_sync(st, cid)
+        except Exception as e:                                 # noqa: BLE001
+            errors.append(e)
+        finally:
+            st.db.close()
+
+    ta = threading.Thread(target=sync, args=(a,), name="sync-a")
+    ta.start()
+    assert in_state.wait(10)
+    SAFE.record(g.store, "minor_sexual", "input", "a line", account_id="acc-1")   # a locking incident
+    tb = threading.Thread(target=sync, args=(b,), name="sync-b")
+    tb.start()
+    tb.join(0.5)                                               # B persists the lock (or waits for A's write lock)
+    release.set()
+    ta.join(10)
+    tb.join(40)
+    assert not errors, errors
+    assert a.safety_hold()["locked"] and b.safety_hold()["locked"]
+
+
+def test_attach_never_hands_a_new_game_a_discarded_games_campaign(tmp_path, monkeypatch):
+    """Python reuses a discarded object's id(); simulated here by giving every game the same id inside account.py."""
+    monkeypatch.setattr(ACC, "id", lambda _obj: 4242, raising=False)
+    a = account(tmp_path)
+    g1 = game(tmp_path / "one.db", "pr1b")
+    cid1 = a.attach(g1)
+    g2 = game(tmp_path / "two.db", "pr1c")
+    cid2 = a.attach(g2)
+    own = g2.store.get_meta("campaign_id") or g2.store.campaign_id()
+    assert cid2 == own != cid1
+    assert g2.store.get_meta("account_id") == "acc-1"                     # bound to the account, not skipped
+    assert a.db.execute("SELECT count(*) FROM campaign WHERE campaign_id=?", (own,)).fetchone()[0] == 1
+
+
+class _FakeClient:
+    def __init__(self, usage):
+        self.usage = usage
+        self.messages = self
+
+    def with_options(self, **_):
+        return self
+
+    def create(self, **_):
+        return SimpleNamespace(content=[SimpleNamespace(type="text", text="ok")], stop_reason="end_turn", usage=self.usage)
+
+
+def _usage(read, w5m, w1h):
+    return SimpleNamespace(input_tokens=0, cache_read_input_tokens=read, cache_creation_input_tokens=w5m + w1h,
+                           output_tokens=0,
+                           cache_creation=SimpleNamespace(ephemeral_5m_input_tokens=w5m, ephemeral_1h_input_tokens=w1h))
+
+
+def _request(model):
+    return llm.ModelRequest("narration", model, [llm.Block("static", cache="1h"), llm.Block("campaign", cache="5m")],
+                            [{"role": "user", "content": "go"}], 64)
+
+
+def test_cache_writes_are_priced_by_the_ttl_actually_written():
+    m = "claude-sonnet-5-5"
+    t = llm.PRICING["per_million_tokens"][m]
+    # the one-hour static block was a cache hit; only the five-minute blocks were written
+    r = llm.AnthropicProvider(client=_FakeClient(_usage(1000, 2000, 0))).complete(_request(m))
+    assert r.cost_usd == round((1000 * t["cache_read"] + 2000 * t["cache_write_5m"]) / 1e6, 8)
+    # both written: each part at its own rate
+    r = llm.AnthropicProvider(client=_FakeClient(_usage(0, 2000, 500))).complete(_request(m))
+    assert r.cost_usd == round((2000 * t["cache_write_5m"] + 500 * t["cache_write_1h"]) / 1e6, 8)
+
+
+def test_without_a_per_ttl_breakdown_the_old_pricing_holds():
+    m = "claude-sonnet-5-5"
+    t = llm.PRICING["per_million_tokens"][m]
+    u = SimpleNamespace(input_tokens=0, cache_read_input_tokens=0, cache_creation_input_tokens=1000, output_tokens=0)
+    r = llm.AnthropicProvider(client=_FakeClient(u)).complete(_request(m))
+    assert r.cost_usd == round(1000 * t["cache_write_1h"] / 1e6, 8)
+    assert llm.price(m, llm.Usage(0, 0, 1000, 0), "1h") == r.cost_usd           # the price() signature is unchanged

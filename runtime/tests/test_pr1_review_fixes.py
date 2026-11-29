@@ -109,3 +109,40 @@ def test_without_a_per_ttl_breakdown_the_old_pricing_holds():
     r = llm.AnthropicProvider(client=_FakeClient(u)).complete(_request(m))
     assert r.cost_usd == round(1000 * t["cache_write_1h"] / 1e6, 8)
     assert llm.price(m, llm.Usage(0, 0, 1000, 0), "1h") == r.cost_usd           # the price() signature is unchanged
+
+
+# ---------- second review round ----------
+
+def test_account_commands_are_read_from_the_line_the_engine_will_run():
+    """P1: the account classified the raw text; the engine runs the normalised one (security.clean_input)."""
+    assert ACC.command_of("/ｄｏ I juggle") is None                   # full-width /do: gameplay, metered
+    assert ACC.command_of("/do​ I juggle") is None                       # an invisible character inside
+    assert ACC.command_of("/difficulty\trealism") == "difficulty"             # a tab is a space to the engine
+    assert ACC.command_of("/ｈｅｌｐ") == "help"
+
+
+def test_an_account_managed_game_is_not_stopped_by_the_legacy_campaign_turn_cap(tmp_path, monkeypatch):
+    """P2: the account's allowance decides admission; the per-campaign turn meter must not refuse on top of it."""
+    from runtime import cost as COST
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    real = COST.admit
+    monkeypatch.setattr(COST, "admit", lambda config, month: "turns" if real(config, month) is None else real(config, month))
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1cap")
+    acct.attach(g)
+    assert acct.play(g, AI_TURN).kind != "limit"
+    assert g.play(AI_TURN).kind == "limit"                    # played outside the account, the campaign's own cap still holds
+
+
+def test_the_cost_report_uses_the_recorded_cost_of_live_calls(tmp_path):
+    """P2: est_usd (a five-minute-TTL list-price estimate) hid the provider's actual cost for every live call."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1cost")
+    acct.attach(g)
+    acct.play(g, AI_TURN)
+    n = acct.db.execute("UPDATE provider_call SET simulated=0, cost_usd=0.004, est_usd=0.0025").rowcount
+    assert n > 0
+    assert acct.cost_report()["gameplay_usd"] == round(0.004 * n, 6)
+    acct.db.execute("UPDATE provider_call SET simulated=1")                   # simulated calls keep the estimate
+    assert acct.cost_report()["gameplay_usd"] == round(0.0025 * n, 6)

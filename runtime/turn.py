@@ -668,6 +668,8 @@ class Game:
             self.memory.catch_up()
         month = COST.ledger(self.store, self.now_fn())
         refused = COST.admit(self.config, month)
+        if refused == "turns" and getattr(self, "account_admitted", False):
+            refused = None                                  # Account.play already admitted it against the account's allowance
         if refused == "turns" and review is not None and review["free"]:
             refused = None                                  # a free reinterpretation uses no turn of the plan
         if refused == "turns" and review is None and not asked and RV.free_left(self.store) > 0 \

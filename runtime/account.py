@@ -96,8 +96,11 @@ def _epoch(iso: str) -> float:
 
 
 def command_of(text: str) -> str | None:
-    """The command a request names, or None for gameplay input. `/do <action>` is gameplay, as in the turn engine."""
-    t = (text or "").strip()
+    """The command a request names, or None for gameplay input. `/do <action>` is gameplay, as in the turn engine. Read from
+    the line the engine will run (security.clean_input: NFKC, invisible characters, tabs), never the raw text, so admission
+    and the engine always see the same command (PR 1 review)."""
+    from . import security as SEC
+    t = SEC.clean_input(text or "")[0]
     if not t.startswith("/") or re.match(r"/do\s+\S", t, re.I):
         return None
     return t[1:].partition(" ")[0].lower()
@@ -540,6 +543,7 @@ class Account:
         saved = (game._breaker.get("open_until", 0.0), game.interpreter)
         if block:            # the engine's own no-model path (as with an open breaker); only a reflex-lane turn may commit
             rec.blocked, game._breaker["open_until"], game.interpreter, game.require_local = True, float("inf"), None, True
+        game.account_admitted = True                        # the account's allowance decided admission (turn._play_line)
         try:
             r = game.play(text, rid)
         except Exception:
@@ -547,6 +551,7 @@ class Account:
             self._settle(game.store, cid, rid, attempt, live_kind=None, calls=calls)
             raise
         finally:
+            game.account_admitted = False
             calls = rec.log if calls is None else calls
             rec.log = None
             if block:
@@ -609,9 +614,12 @@ class Account:
         Genesis is reported apart. List-price estimates (simulated calls included) until paid calls exist."""
         period = period or self._now()[1]
         turns = self.db.execute("SELECT coalesce(sum(campaign_turn),0) FROM ledger WHERE period=?", (period,)).fetchone()[0]
-        play = self.db.execute("SELECT coalesce(sum(coalesce(est_usd, cost_usd)),0) FROM provider_call WHERE request_id IN "
+        # a live call's recorded provider cost (priced per cache TTL) wins; the list-price estimate is for simulated calls
+        # and for a live call with no recorded cost (PR 1 review)
+        usd = "coalesce(sum(CASE WHEN simulated=0 AND cost_usd > 0 THEN cost_usd ELSE coalesce(est_usd, cost_usd) END),0)"
+        play = self.db.execute(f"SELECT {usd} FROM provider_call WHERE request_id IN "
                                "(SELECT request_id FROM ledger WHERE period=? AND class != 'genesis')", (period,)).fetchone()[0]
-        gen = self.db.execute("SELECT coalesce(sum(coalesce(est_usd, cost_usd)),0) FROM provider_call WHERE request_id IN "
+        gen = self.db.execute(f"SELECT {usd} FROM provider_call WHERE request_id IN "
                               "(SELECT genesis_id FROM genesis WHERE period=?)", (period,)).fetchone()[0]
         t = self.rules["cost_targets"]
         per = play / turns if turns else None

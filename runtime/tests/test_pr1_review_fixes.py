@@ -233,3 +233,16 @@ def test_a_free_review_is_still_free_after_its_scene_meta_is_compacted(tmp_path,
     full = {"review": {"free": True, "superseded_turn": t - 1}}
     monkeypatch.setattr(g.store, "_full_meta", lambda turn, text: {**json.loads(text), **full})   # the archive's copy
     assert ACC.classify(g.store, "meta-1", None, None, ACC.AR)["class"] == "review_free"
+
+
+def test_renarrate_stops_at_the_token_cap_even_when_the_turn_cap_is_also_spent(monkeypatch):
+    """P2 (fifth round): renarrate checked COST.admit(...) == "tokens", but admit returns "turns" first when both caps
+    are spent, so /renarrate could still call the model past the token safety cap."""
+    from runtime import cost as COST
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1ren")
+    g.play(AI_TURN)
+    monkeypatch.setattr(COST, "admit", lambda config, month: "turns")
+    real_tier = COST.tier
+    monkeypatch.setattr(COST, "tier", lambda config: (real_tier(config)[0], {**real_tier(config)[1], "token_cap": 0}))
+    assert g.renarrate().kind == "limit"

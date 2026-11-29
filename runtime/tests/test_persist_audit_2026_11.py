@@ -50,6 +50,22 @@ def flip(path, seed):
     open(path, "wb").write(b)
 
 
+def damage_tables(path):
+    """Corrupt the middle of every table's root page (never page 1, the schema): whatever the layout, any read of any
+    table hits damage. Random flips landed on pages play reads only for some layouts, and the layout varies with the
+    process's hash seed, so the test passed or failed by chance."""
+    d = sqlite3.connect(path)
+    size = d.execute("PRAGMA page_size").fetchone()[0]
+    roots = [r for (r,) in d.execute("SELECT rootpage FROM sqlite_master WHERE type='table' AND rootpage > 1")]
+    d.close()
+    b = bytearray(open(path, "rb").read())
+    for r in roots:
+        mid = (r - 1) * size + size // 2
+        for i in range(mid, mid + 32):
+            b[i] ^= 0xFF
+    open(path, "wb").write(b)
+
+
 def truncate(path, seed):
     n = os.path.getsize(path)
     with open(path, "r+b") as f:
@@ -86,11 +102,9 @@ def test_an_index_damaged_while_the_game_is_open_heals_inside_the_failing_turn(t
     p = tmp_path / "live.db"
     g = new_game(p)
     g.memory.db.close()
-    # the flips must land on pages play reads, or no turn fails and nothing heals: which pages that is depends on the
-    # index layout (seed 3 stopped doing so when the provenance table was added, P2; seed 7 when P0-3 gave provenance
-    # its place and actor columns and the event indexes came, its flips then hitting the schema the test's own open
-    # reads). Seed 14 does in today's layout (a scan of seeds 1-24: 3, 14, 16, 18, 20 and 21 do)
-    flip(str(p) + ".index", 14)
+    # the damage must land on pages play reads, or no turn fails and nothing heals. Random flips (seeds 3, 7, then 14)
+    # did so only for some layouts, and the layout varies with the hash seed, so every table's root page is damaged.
+    damage_tables(str(p) + ".index")
     for s in ("-wal", "-shm"):
         if os.path.exists(str(p) + ".index" + s):
             os.remove(str(p) + ".index" + s)

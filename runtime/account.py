@@ -709,8 +709,8 @@ class Account:
                        (c["class"], c["campaign_turn"], c["billable"], c["renarrate"], assist, int(bool(c["committed"])), c["turn"],
                         tokens, usd, c["reason"], at, by, request_id, attempt))
             self._provider_rows(request_id, attempt, campaign_id, calls or [], at)
-            if not calls and claimed_ids:                       # settled without the live call list (reconcile after a crash):
-                self._recovered_provider_rows(store, request_id, attempt, campaign_id, claimed_ids, at)   # costs from the campaign
+            if claimed_ids:                                     # paid calls the live log does not hold (reconcile after a crash,
+                self._recovered_provider_rows(store, request_id, attempt, campaign_id, claimed_ids, at, calls or [])   # or a retry)
             if assist:
                 u = self.usage(period)
                 if u["assist_budget"] is not None and u["assist"] > u["assist_budget"]:
@@ -733,14 +733,24 @@ class Account:
                              r.request_id if r is not None else None, r.latency_ms if r is not None else None,
                              r.stop_reason if r is not None else f"error: {err}"))
 
-    def _recovered_provider_rows(self, store, request_id, attempt, campaign_id, usage_ids, at) -> None:
-        """Cost records rebuilt from the campaign's own usage rows, for a request settled without its live call list, so
-        cost_report and reconcile_provider see what was paid. No provider request id survives; a row with no recorded
-        cost is marked simulated and reported at its list-price estimate."""
+    def _recovered_provider_rows(self, store, request_id, attempt, campaign_id, usage_ids, at, live=()) -> None:
+        """Cost records rebuilt from the campaign's own usage rows the live call log does not hold (all of them when a
+        request is settled without its log, after a crash; the earlier attempt's paid calls when a retry's log holds only
+        its own), so cost_report and reconcile_provider see what was paid. A usage row matching a live call (same model
+        and token counts) is that call and is skipped, so nothing is counted twice. No provider request id survives; a
+        row with no recorded cost is marked simulated and reported at its list-price estimate."""
+        from collections import Counter
         day = dt.datetime.fromtimestamp(at, dt.UTC).strftime("%Y-%m-%d")
+        seen = Counter((r.model, r.usage.input_tokens, r.usage.cache_read_tokens, r.usage.cache_write_tokens,
+                        r.usage.output_tokens) for _, r, _ in live if r is not None)
         q = ("SELECT model, purpose, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, latency_ms, outcome "
              f"FROM usage WHERE id IN ({','.join('?' * len(usage_ids))}) ORDER BY id")
-        for n, (model, purpose, i, r, w, o, cost, lat, outcome) in enumerate(store.db.execute(q, list(usage_ids))):
+        n = len(live)                                    # after the live rows' own numbers
+        for model, purpose, i, r, w, o, cost, lat, outcome in store.db.execute(q, list(usage_ids)):
+            sig = (model, i or 0, r or 0, w or 0, o or 0)
+            if seen[sig]:
+                seen[sig] -= 1
+                continue
             try:
                 est = llm.price(model, llm.Usage(i or 0, r or 0, w or 0, o or 0))
             except KeyError:
@@ -748,6 +758,7 @@ class Account:
             self.db.execute("INSERT OR IGNORE INTO provider_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
                             (request_id, attempt, n, campaign_id, at, day, model, purpose, i, r, w, o, cost or 0.0, est,
                              int(not cost), 0, None, lat, outcome))
+            n += 1
 
     def _alert(self, text: str, request_id: str | None = None) -> None:
         alerts = self._meta("alerts", [])

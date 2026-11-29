@@ -362,3 +362,23 @@ def test_texture_packs_stop_at_the_token_cap_even_when_the_turn_cap_is_also_spen
                          now_fn=NOW)
     _caps_spent(monkeypatch)
     assert TEX.prepare(g) == [] and "texture" not in calls
+
+
+def test_claimed_usage_missing_from_a_partial_live_log_is_still_reported(tmp_path):
+    """P2 (sixth round): a retry with a non-empty live log skipped recovery, so a paid call persisted before a crash (a
+    harm check whose verdict the retry reused) was billed in the ledger but never reached provider_call."""
+    import time
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1part")
+    acct.attach(g)
+    with g.store.tx() as db:                                   # the earlier attempt's paid harm check, persisted
+        db.execute("INSERT INTO usage(turn, request_id, purpose, model, input_tokens, cache_read_tokens, cache_write_tokens,"
+                   " output_tokens, cost_usd, latency_ms, outcome) VALUES (NULL,'part-1','harm_check','claude-haiku-5-5',"
+                   "100,0,0,10,0.025,5,'ok')")
+    acct.play(g, AI_TURN, request_id="part-1")
+    costs = [r[0] for r in acct.db.execute("SELECT cost_usd FROM provider_call WHERE request_id='part-1'")]
+    assert 0.025 in costs
+    live = acct.db.execute("SELECT count(*) FROM provider_call WHERE request_id='part-1' AND provider_request_id IS NULL "
+                           "AND purpose='harm_check'").fetchone()[0]
+    assert live == 1                                            # recovered once, not doubled

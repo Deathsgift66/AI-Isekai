@@ -548,6 +548,15 @@ class Account:
                             " VALUES (?,?,?,?,?,?,?,?,'open',?)", (rid, attempt, cid, period, day, at, time.time(), inp, hold))
         rec: Recorder = game.provider
         rec.log, calls = [], None
+        # The borderline harm check may use its own provider (runtime/play.py hands it the live one): its calls are
+        # recorded in the same log, so their provider request ids reach provider_call. It is never blocked: a spent
+        # allowance must not switch off a safety check.
+        hc = getattr(game, "harm_checker", None)
+        if hc is not None and not isinstance(hc, Recorder):
+            game.harm_checker = hc = rec if hc is rec.inner else Recorder(hc)
+        hc_rec = hc if isinstance(hc, Recorder) and hc is not rec else None
+        if hc_rec is not None:
+            hc_rec.log = rec.log
         saved = (game._breaker.get("open_until", 0.0), game.interpreter)
         if block:            # the engine's own no-model path (as with an open breaker); only a reflex-lane turn may commit
             rec.blocked, game._breaker["open_until"], game.interpreter, game.require_local = True, float("inf"), None, True
@@ -562,6 +571,8 @@ class Account:
             game.account_admitted = False
             calls = rec.log if calls is None else calls
             rec.log = None
+            if hc_rec is not None:
+                hc_rec.log = None
             if block:
                 rec.blocked, game.require_local = False, False
                 game._breaker["open_until"], game.interpreter = saved

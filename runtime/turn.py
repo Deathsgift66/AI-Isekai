@@ -668,15 +668,13 @@ class Game:
             self.memory.catch_up()
         month = COST.ledger(self.store, self.now_fn())
         refused = COST.admit(self.config, month)
-        if refused == "turns" and getattr(self, "account_admitted", False):
-            # Account.play already admitted it against the account's allowance; only the legacy turn cap is lifted, and
-            # COST.admit returns "turns" before it looks at tokens, so the token cap is checked here on its own
+        # Three cases lift only the plan's turn cap: Account.play already admitted the turn against the account's
+        # allowance; a free reinterpretation uses no turn of the plan; the yes to a free review's question is that review
+        # (review.answer). COST.admit returns "turns" before it looks at tokens, so the token cap is then checked on its own.
+        if refused == "turns" and (getattr(self, "account_admitted", False) or (review is not None and review["free"]) or (
+                review is None and not asked and RV.free_left(self.store) > 0
+                and RV.answers_pending(self.store.get_meta("pending_confirm"), text))):
             refused = "tokens" if month["tokens"] >= COST.tier(self.config)[1]["token_cap"] else None
-        if refused == "turns" and review is not None and review["free"]:
-            refused = None                                  # a free reinterpretation uses no turn of the plan
-        if refused == "turns" and review is None and not asked and RV.free_left(self.store) > 0 \
-                and RV.answers_pending(self.store.get_meta("pending_confirm"), text):
-            refused = None                                  # the yes to a free review's question is that review (review.answer)
         if refused:                                         # before any model call: nothing is spent or billed
             return self._refuse(request_id, TurnResult("limit", "This month's turns are used up for your plan." if refused == "turns"
                                                      else "This month's play allowance is used up for your plan."))

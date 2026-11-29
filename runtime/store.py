@@ -1215,6 +1215,12 @@ class Store:
             head_seq = self.get_meta("head_seq", -1)
             if head_seq != base_seq:
                 raise Conflict(f"head is {head_seq}, turn was built on {base_seq}")
+            # A request commits at most once. A retry that took over a request still running elsewhere (a new connection's
+            # `opened_at` is later than its start) can rebuild on the head the original just committed: the head check
+            # alone would accept it and play the same action twice (PR 1 review). Caught here, inside the transaction.
+            for rid in {request_id, answers} - {None}:
+                if db.execute("SELECT 1 FROM request WHERE request_id=? AND state='committed'", (rid,)).fetchone():
+                    raise Conflict(f"request {rid} already committed")
             last = db.execute("SELECT max(turn) FROM scene").fetchone()[0]
             if last is not None and turn != last + 1:
                 raise Conflict(f"turn {turn} does not follow committed turn {last}")

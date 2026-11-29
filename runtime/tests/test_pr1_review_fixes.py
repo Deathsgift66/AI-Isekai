@@ -246,3 +246,80 @@ def test_renarrate_stops_at_the_token_cap_even_when_the_turn_cap_is_also_spent(m
     real_tier = COST.tier
     monkeypatch.setattr(COST, "tier", lambda config: (real_tier(config)[0], {**real_tier(config)[1], "token_cap": 0}))
     assert g.renarrate().kind == "limit"
+
+
+# ---------- fifth review round ----------
+
+def _caps_spent(monkeypatch):
+    from runtime import cost as COST
+    monkeypatch.setattr(COST, "admit", lambda config, month: "turns")
+    real_tier = COST.tier
+    monkeypatch.setattr(COST, "tier", lambda config: (real_tier(config)[0], {**real_tier(config)[1], "token_cap": 0}))
+
+
+def test_a_free_review_does_not_lift_the_token_cap(monkeypatch):
+    """P2: the free-review branch cleared the "turns" refusal without the token check."""
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1frv")
+    g.play(AI_TURN)
+    _caps_spent(monkeypatch)
+    g._review = {"free": True}
+    try:
+        assert g._play_line(AI_TURN, "frv-1").kind == "limit"
+    finally:
+        g._review = None
+
+
+def test_the_answer_to_a_free_reviews_question_does_not_lift_the_token_cap(monkeypatch):
+    """P2: the pending-review-answer branch cleared the "turns" refusal without the token check."""
+    from runtime import review as RV
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1ans")
+    g.play(AI_TURN)
+    _caps_spent(monkeypatch)
+    monkeypatch.setattr(RV, "free_left", lambda store: 1)
+    g.store.set_meta("pending_confirm", {"kind": "review", "inner": "amount", "text": "How much?", "arg": "x"})
+    assert g._play_line("yes", "ans-1").kind == "limit"
+
+
+def test_harm_check_calls_are_recorded_with_the_request(tmp_path):
+    """P2: only game.provider was wrapped; a harm checker on its own provider bypassed the account's recorder, so its
+    provider request id never reached provider_call and the provider reconciliation reported a mismatch."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+
+    class Live:
+        def complete(self, req):
+            return llm.ModelResponse(text="ok", stop_reason="end_turn", usage=llm.Usage(10, 0, 0, 2), model=req.model,
+                                     latency_ms=1, cost_usd=0.001, request_id="prov-harm-1")
+
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1harm")
+    acct.attach(g)
+    g.harm_checker = Live()
+    real_play = g.play
+
+    def play(text, rid=None, *a, **kw):
+        g.harm_checker.complete(llm.ModelRequest("harm_check", "claude-haiku-5-5", [], [{"role": "user", "content": "x"}], 8))
+        return real_play(text, rid, *a, **kw)
+
+    g.play = play
+    acct.play(g, AI_TURN, request_id="harm-1")
+    ids = [r[0] for r in acct.db.execute("SELECT provider_request_id FROM provider_call WHERE request_id='harm-1'")]
+    assert "prov-harm-1" in ids
+
+
+def test_a_request_id_commits_at_most_once_even_on_the_new_head(tmp_path, monkeypatch):
+    """P1: a retry that took over a request still running elsewhere rebuilt on the head the original had just committed;
+    commit_turn checked only the head, so the same request committed a second turn."""
+    import pytest
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1dup", tmp_path / "dup.db")
+    g.play(AI_TURN, "dup-1")
+    assert g.store.request_state("dup-1") == "committed"
+    monkeypatch.setattr(ST, "UNGUARDED_COMMIT_OK", True)
+    head = g.store.get_meta("head_seq")
+    last = g.store.db.execute("SELECT max(turn) FROM scene").fetchone()[0]
+    with pytest.raises(ST.Conflict):
+        g.store.commit_turn(request_id="dup-1", turn=last + 1, base_seq=head, events=[], scene_text="again", segments=[],
+                            scene_meta={}, usage=[], response={"kind": "turn", "text": "again"})
+    assert g.store.db.execute("SELECT count(*) FROM scene WHERE request_id='dup-1'").fetchone()[0] == 1

@@ -382,3 +382,23 @@ def test_claimed_usage_missing_from_a_partial_live_log_is_still_reported(tmp_pat
     live = acct.db.execute("SELECT count(*) FROM provider_call WHERE request_id='part-1' AND provider_request_id IS NULL "
                            "AND purpose='harm_check'").fetchone()[0]
     assert live == 1                                            # recovered once, not doubled
+
+
+def test_a_paid_review_under_an_account_is_not_stopped_by_the_legacy_campaign_turn_cap(monkeypatch):
+    """P2 (seventh round): review.run refused a paid /review on the per-campaign turn cap before _play_line's
+    account-admitted lift could run."""
+    import time
+    from runtime import cost as COST, review as RV
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1prv")
+    g.play(AI_TURN)
+    monkeypatch.setattr(COST, "admit", lambda config, month: "turns")
+    monkeypatch.setattr(RV, "free_left", lambda store: 0)
+    g.account_admitted = True
+    try:
+        r = RV.run(g, "I juggle", "prv-1", time.perf_counter())
+    finally:
+        g.account_admitted = False
+    assert r.text != RV.T["no_turns"]
+    g.store.db.execute("DELETE FROM request WHERE request_id='prv-1'")
+    assert RV.run(g, "I juggle", "prv-2", time.perf_counter()).text == RV.T["no_turns"]   # outside an account it holds

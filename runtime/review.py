@@ -298,7 +298,9 @@ def run(game, arg: str, request_id: str, t_play: float, on_echo=None, asked: dic
     free = free_left(game.store) > 0
     month = COST.ledger(game.store, game.now_fn())
     refused = COST.admit(game.config, month)
-    if refused == "turns" and not free:
+    if refused == "turns" and not free and not getattr(game, "account_admitted", False):
+        # an account-managed game was admitted against the account's allowance (Account.play); the token cap is still
+        # checked on its own in _play_line
         return game._refuse(request_id, TurnResult("limit", T["no_turns"]))
     ctx = enter(game, sc, first, last, line, arg, request_id, free)
     try:

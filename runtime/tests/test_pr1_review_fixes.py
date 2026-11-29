@@ -170,3 +170,66 @@ def test_an_account_managed_game_still_stops_at_the_campaign_token_cap(tmp_path,
     g = campaign("pr1tok")
     acct.attach(g)
     assert acct.play(g, AI_TURN).kind == "limit"
+
+
+# ---------- fourth review round ----------
+
+def _ai_calls(store, rid):
+    return sum(u["outcome"] in ACC.AR["ai_ok_outcomes"] for u in ACC._usage(store, rid))
+
+
+def test_a_review_that_only_answers_an_open_question_gets_no_free_credit_exemption(tmp_path, monkeypatch):
+    """P1: with an ordinary question open, /review plays a plain turn (review.command), so an exhausted account's free
+    review credit must not let it through to the model."""
+    from runtime import review as RV
+    from runtime.tests.test_account_ledger import account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1rev")
+    acct.attach(g)
+    monkeypatch.setattr(acct, "_exhausted", lambda period: True)
+    monkeypatch.setattr(RV, "free_left", lambda store: 1)
+    monkeypatch.setattr(RV, "pending_question", lambda game, rid: True)
+    acct.play(g, "/review I juggle", request_id="rev-1")
+    assert _ai_calls(g.store, "rev-1") == 0
+
+
+def test_a_late_settled_request_keeps_its_cost_records(tmp_path):
+    """P2: reconcile settled a committed request without the live call list and wrote no provider_call rows, so the cost
+    report never saw what was paid."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1late")
+    cid = acct.attach(g)
+    g.play(AI_TURN, "late-1")                                 # committed in the campaign; the account never saw it
+    assert _ai_calls(g.store, "late-1") > 0
+    assert acct.reconcile({cid: g.store}, stale_after_s=0)["late"] == 1
+    rows = acct.db.execute("SELECT count(*) FROM provider_call WHERE request_id='late-1'").fetchone()[0]
+    assert rows == _ai_calls(g.store, "late-1")
+    period = acct.db.execute("SELECT period FROM ledger WHERE request_id='late-1'").fetchone()[0]
+    assert acct.cost_report(period)["gameplay_usd"] > 0
+
+
+def test_a_late_settled_request_is_billed_to_the_month_it_started(tmp_path):
+    """P2: a request started on 30 November and found after the month turned was billed to December."""
+    import datetime as dt
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1month")
+    cid = acct.attach(g)
+    g.play(AI_TURN, "late-2")
+    start = dt.datetime(2026, 10, 31, 23, 30, tzinfo=dt.UTC).timestamp()
+    g.store.db.execute("UPDATE request SET started_at=? WHERE request_id='late-2'", (start,))
+    acct.reconcile({cid: g.store}, stale_after_s=0)
+    assert acct.db.execute("SELECT period, day FROM ledger WHERE request_id='late-2'").fetchone() == ("2026-10", "2026-10-31")
+
+
+def test_a_free_review_is_still_free_after_its_scene_meta_is_compacted(tmp_path, monkeypatch):
+    """P2: classify read scene meta straight from the row; after compaction the review marker lives only in the archive."""
+    import json
+    from runtime.tests.test_account_ledger import AI_TURN, campaign
+    g = campaign("pr1meta")
+    g.play(AI_TURN, "meta-1")
+    t = g.store.db.execute("SELECT turn FROM scene WHERE request_id='meta-1'").fetchone()[0]
+    full = {"review": {"free": True, "superseded_turn": t - 1}}
+    monkeypatch.setattr(g.store, "_full_meta", lambda turn, text: {**json.loads(text), **full})   # the archive's copy
+    assert ACC.classify(g.store, "meta-1", None, None, ACC.AR)["class"] == "review_free"

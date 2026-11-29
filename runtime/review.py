@@ -254,6 +254,15 @@ def command(game, text: str, request_id: str, t_play: float, on_echo=None):
     return run(game, arg, request_id, t_play, on_echo)
 
 
+def runs_reinterpretation(game, request_id: str) -> bool:
+    """Whether a /review sent now redoes the last turn (a reinterpretation the free credit can pay for), rather than answer
+    an ordinary open question with a plain turn: `command`'s routing, read without running it."""
+    pend = game.store.get_meta("pending_confirm")
+    if isinstance(pend, dict) and pend.get("kind") == "review":
+        return True
+    return not pending_question(game, request_id)
+
+
 def answers_pending(pending, reply: str) -> bool:
     """Whether `reply` answers the question a review asked (a yes, or the amount or journey it asked for), and so plays
     that review: the one test the turn and the account gate share. Any other line cancels the question instead."""

@@ -165,7 +165,8 @@ def classify(store, request_id: str, command: str | None = None, live_kind: str 
     resp = json.loads(response) if response else {}
     scene = store.db.execute("SELECT turn, meta FROM scene WHERE request_id=?", (request_id,)).fetchone()
     if scene is not None:                                # a played turn: committed with its meter row
-        t, meta = scene[0], json.loads(scene[1])
+        t = scene[0]
+        meta = store._full_meta(t, scene[1]) if hasattr(store, "_full_meta") else json.loads(scene[1])   # compacted rows keep it in the archive
         if (meta.get("review") or {}).get("free"):       # a free reinterpretation (/review, phase 65): a turn of the campaign, never billed
             ai = sum(u["outcome"] in ok for u in usage if u["turn"] == t)
             return out("review_free", f"turn {t} redoes turn {meta['review'].get('superseded_turn')} as a free reinterpretation",
@@ -281,6 +282,11 @@ class Account:
     def _now(self) -> tuple[float, str, str]:
         iso = self.now_fn()
         return _epoch(iso), ("trial" if self.tier_config().get("lifetime") else iso[:7]), iso[:10]
+
+    def _period_at(self, epoch: float) -> tuple[str, str]:
+        """(billing period, UTC day) of a moment: the lifetime period for a trial, else its month."""
+        iso = dt.datetime.fromtimestamp(epoch, dt.UTC).strftime("%Y-%m-%d")
+        return ("trial" if self.tier_config().get("lifetime") else iso[:7]), iso
 
     @staticmethod
     def _renewal(period: str) -> str:
@@ -525,8 +531,8 @@ class Account:
                     # monthly allowance does not stop it; review.run refuses only a PAID review with no turns left. The
                     # settled request classifies the same way (`review_free`, billable 0), read from the scene.
                     from . import review as RV
-                    if review and RV.free_left(game.store) > 0:
-                        pass
+                    if review and RV.free_left(game.store) > 0 and (cmd is None or RV.runs_reinterpretation(game, rid)):
+                        pass                                    # not a /review that only answers an ordinary open question
                     elif R["exhaustion_mode"] == "local_only" and not metered_cmd:
                         block = cmd is None or review           # gameplay with no model call; a canon write runs as usual
                     else:
@@ -631,15 +637,17 @@ class Account:
 
     # ---------- settlement ----------
 
-    def _claim(self, store, campaign_id, request_id, attempt) -> tuple[int, float, int]:
-        """Claim the campaign usage rows of this request not yet claimed by another ledger row: (tokens, usd, model calls)."""
+    def _claim(self, store, campaign_id, request_id, attempt) -> tuple[int, float, int, list[int]]:
+        """Claim the campaign usage rows of this request not yet claimed by another ledger row: (tokens, usd, model calls,
+        the claimed usage ids)."""
         ok = set(self.rules["ai_ok_outcomes"])
-        tokens, usd, calls = 0, 0.0, 0
+        tokens, usd, calls, ids = 0, 0.0, 0, []
         for u in _usage(store, request_id):
             cur = self.db.execute("INSERT OR IGNORE INTO usage_claim VALUES (?,?,?,?)", (campaign_id, u["id"], request_id, attempt))
             if cur.rowcount:
                 tokens, usd, calls = tokens + u["tokens"], usd + u["cost_usd"], calls + (u["outcome"] in ok)
-        return tokens, round(usd, 8), calls
+                ids.append(u["id"])
+        return tokens, round(usd, 8), calls, ids
 
     def _settle(self, store, campaign_id, request_id, attempt, live_kind=None, calls=None, c=None, by="live") -> str | None:
         """Settle one open ledger row from the campaign's committed rows. Idempotent; returns the class, or None if the
@@ -673,7 +681,7 @@ class Account:
                 # the one-commit-per-id index keeps the other's row, so this row is marked instead (late scan skips it).
                 c = dict(c, committed=False, reason=f"{FOREIGN_ID}campaign {other[0]} committed it first; {c['reason']}"[:300])
                 self._alert(f"request id committed in two campaigns ({other[0]} and {campaign_id}); billed in both", request_id)
-            tokens, usd, claimed_ai = self._claim(store, campaign_id, request_id, attempt)
+            tokens, usd, claimed_ai, claimed_ids = self._claim(store, campaign_id, request_id, attempt)
             ok = set(self.rules["ai_ok_outcomes"])
             seen = [r for _, r, err in (calls or []) if r is not None and r.stop_reason in ok]
             unrecorded = max(0, len(seen) - claimed_ai)         # model calls the campaign never recorded as usage
@@ -687,6 +695,8 @@ class Account:
                        (c["class"], c["campaign_turn"], c["billable"], c["renarrate"], assist, int(bool(c["committed"])), c["turn"],
                         tokens, usd, c["reason"], at, by, request_id, attempt))
             self._provider_rows(request_id, attempt, campaign_id, calls or [], at)
+            if not calls and claimed_ids:                       # settled without the live call list (reconcile after a crash):
+                self._recovered_provider_rows(store, request_id, attempt, campaign_id, claimed_ids, at)   # costs from the campaign
             if assist:
                 u = self.usage(period)
                 if u["assist_budget"] is not None and u["assist"] > u["assist_budget"]:
@@ -708,6 +718,22 @@ class Account:
                              int(bool(r is not None and r.simulated)), int(bool(r is not None and r.unpriced)),
                              r.request_id if r is not None else None, r.latency_ms if r is not None else None,
                              r.stop_reason if r is not None else f"error: {err}"))
+
+    def _recovered_provider_rows(self, store, request_id, attempt, campaign_id, usage_ids, at) -> None:
+        """Cost records rebuilt from the campaign's own usage rows, for a request settled without its live call list, so
+        cost_report and reconcile_provider see what was paid. No provider request id survives; a row with no recorded
+        cost is marked simulated and reported at its list-price estimate."""
+        day = dt.datetime.fromtimestamp(at, dt.UTC).strftime("%Y-%m-%d")
+        q = ("SELECT model, purpose, input_tokens, cache_read_tokens, cache_write_tokens, output_tokens, cost_usd, latency_ms, outcome "
+             f"FROM usage WHERE id IN ({','.join('?' * len(usage_ids))}) ORDER BY id")
+        for n, (model, purpose, i, r, w, o, cost, lat, outcome) in enumerate(store.db.execute(q, list(usage_ids))):
+            try:
+                est = llm.price(model, llm.Usage(i or 0, r or 0, w or 0, o or 0))
+            except KeyError:
+                est = None
+            self.db.execute("INSERT OR IGNORE INTO provider_call VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
+                            (request_id, attempt, n, campaign_id, at, day, model, purpose, i, r, w, o, cost or 0.0, est,
+                             int(not cost), 0, None, lat, outcome))
 
     def _alert(self, text: str, request_id: str | None = None) -> None:
         alerts = self._meta("alerts", [])
@@ -750,13 +776,14 @@ class Account:
             row = self.db.execute("SELECT scanned_to FROM campaign WHERE campaign_id=?", (cid,)).fetchone()
             if row is None:
                 continue
-            for (rid,) in store.db.execute("SELECT request_id FROM request WHERE state='committed' AND finished_at >= ? ORDER BY finished_at",
-                                           (row[0] - margin,)).fetchall():
+            for rid, started_at in store.db.execute("SELECT request_id, started_at FROM request WHERE state='committed' "
+                                                    "AND finished_at >= ? ORDER BY finished_at", (row[0] - margin,)).fetchall():
                 if self.db.execute("SELECT 1 FROM ledger WHERE request_id=? AND campaign_id IS ? AND (committed=1 OR state='open' "
                                    "OR (state='settled' AND class IS NOT 'rejected' AND reason LIKE ?))",
                                    (rid, cid, FOREIGN_ID + "%")).fetchone():
                     continue
-                at, period, day = self._now()
+                at, _, _ = self._now()
+                period, day = self._period_at(started_at)       # billed to the month the request started in, not today
                 with self.tx():
                     a = self._next_attempt(rid)
                     self.db.execute("INSERT INTO ledger(request_id, attempt, campaign_id, period, day, at, started_real, input, state)"

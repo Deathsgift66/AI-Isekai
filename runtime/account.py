@@ -482,6 +482,9 @@ class Account:
             from . import review as RV                          # plays that review: it is the review, credit and all
             review = RV.answers_pending(game.store.get_meta("pending_confirm"), text)
         metered = cmd is None or metered_cmd or review
+        # A retry of a request this campaign already committed is answered from its stored response by game.play (which
+        # still checks the payload fingerprint) and uses no allowance, so the allowance refusals below do not apply to it.
+        replay = game.store.request_state(rid) == "committed"
         block = False
         from . import safety as SAF
         self._safety_sync(game.store, cid)                     # a campaign locked before (or outside) the account locks it now
@@ -512,10 +515,10 @@ class Account:
                                            "them, and resubscribing restores play exactly where you left it.")
             if cmd == "renarrate":
                 cap = R["renarrate_per_day"]
-                if self._renarrate_used(day) >= cap:
+                if not replay and self._renarrate_used(day) >= cap:
                     self._record(rid, cid, inp, "rate_limited", f"renarrate daily allowance used ({cap} a day, account-wide)", at, period, day)
                     return TurnResult("limit", f"You can re-narrate at most {cap} scenes a day across your campaigns; it renews tomorrow.")
-                if not R["renarrate_when_exhausted"] and self._exhausted(period):
+                if not replay and not R["renarrate_when_exhausted"] and self._exhausted(period):
                     self._record(rid, cid, inp, "exhausted", "monthly AI allowance used; /renarrate is held with it", at, period, day)
                     return TurnResult("limit", self._exhausted_text(period))
                 hold = "renarrate"
@@ -526,7 +529,7 @@ class Account:
                 return TurnResult("confirm", f"/{cmd} needs the AI narrator and uses 1 turn of your monthly allowance ({left} left). "
                                              "Send it again to accept the charge.")
             if metered or cmd in R["canon_write_commands"]:
-                if self._exhausted(period):
+                if self._exhausted(period) and not replay:
                     # A free reinterpretation (a /review the campaign's own free credit pays for) is never billed, so a spent
                     # monthly allowance does not stop it; review.run refuses only a PAID review with no turns left. The
                     # settled request classifies the same way (`review_free`, billable 0), read from the scene.

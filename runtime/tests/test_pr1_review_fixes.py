@@ -419,3 +419,35 @@ def test_a_replay_in_a_later_month_does_not_report_the_original_months_cost_agai
     assert acct.db.execute("SELECT class FROM ledger WHERE request_id='rpl-1' AND period='2026-12'").fetchone() == ("replayed",)
     assert acct.cost_report("2026-12")["gameplay_usd"] == 0
     assert acct.cost_report("2026-11")["gameplay_usd"] == nov
+
+
+# ---------- ninth review round ----------
+
+def test_a_committed_renarrate_retried_at_the_daily_cap_gets_its_stored_answer(tmp_path, monkeypatch):
+    """P2: the account's /renarrate daily cap ran before game.play, so a retry of the request that used the last slot
+    (its answer lost) was refused instead of replayed, though a replay uses no allowance."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1rnc")
+    acct.attach(g)
+    acct.play(g, AI_TURN, request_id="t-1")
+    first = acct.play(g, "/renarrate", request_id="rn-1")
+    assert first.kind != "limit" and g.store.request_state("rn-1") == "committed"
+    monkeypatch.setattr(acct, "_renarrate_used", lambda day: acct.rules["renarrate_per_day"])
+    again = acct.play(g, "/renarrate", request_id="rn-1")
+    assert again.kind != "limit" and again.text == first.text
+    assert acct.play(g, "/renarrate", request_id="rn-2").kind == "limit"        # a new one is still capped
+
+
+def test_a_committed_turn_retried_after_exhaustion_gets_its_stored_answer(tmp_path, monkeypatch):
+    """P2: in read_only exhaustion mode a retry of a committed turn was refused before game.play could replay it."""
+    from runtime.tests.test_account_ledger import AI_TURN, account as ledger_account, campaign
+    acct = ledger_account(tmp_path)
+    g = campaign("pr1exr")
+    acct.attach(g)
+    first = acct.play(g, AI_TURN, request_id="ex-1")
+    monkeypatch.setitem(acct.rules, "exhaustion_mode", "read_only")
+    monkeypatch.setattr(acct, "_exhausted", lambda period: True)
+    again = acct.play(g, AI_TURN, request_id="ex-1")
+    assert again.kind == first.kind and again.text == first.text
+    assert acct.play(g, AI_TURN, request_id="ex-2").kind == "limit"             # a new one is still refused

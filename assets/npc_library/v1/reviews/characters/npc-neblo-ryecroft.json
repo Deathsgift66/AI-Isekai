@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-neblo-ryecroft",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:37:41+00:00",
+ "content_hash": "cc333ae52899f5022f7b5a975389d7a463e6fd7e0c5152b89821462ab0016c76",
+ "contracts": {
+  "s29-archivist": "4ee6fc8496a12f72492e1d1927e1a3d37c8083f1d2e8d6121550098477d7baf6",
+  "s41-character-who-treats-office-work-like-adventuring": "84433f3618d26c8bf575cc109df4d33491c424ba4aba09027553425776ed38a0"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Quest ranks use the canonical coin names. alternative_appearance lacks life_basis (-1 technical). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-archivist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Archivist of the Amberford Guildhall for nine years cataloguing press by press (facts 0-2); treats office work as adventuring with a ranked quest board and brass-tack tally, written into the same job.",
+   "source_standard_evidence": "Adult hare-kindred beastkin man apparent 35. Motif 'meticulous institutional archivist' (index 0).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-character-who-treats-office-work-like-adventuring": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Archivist of the Amberford Guildhall for nine years cataloguing press by press (facts 0-2); treats office work as adventuring with a ranked quest board and brass-tack tally, written into the same job.",
+   "source_standard_evidence": "Adult hare-kindred beastkin man apparent 35. Motif 'strategic records keeper' (index 4).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

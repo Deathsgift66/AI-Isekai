@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-bracken",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-5",
+ "timestamp": "2026-11-25T23:21:16+00:00",
+ "content_hash": "ba3e9091420a69f1b642eb81c7bc63654a42969c20d072ae4717091cf533ec36",
+ "contracts": {
+  "s43-guild-mascot": "18cb114a42bb2d93e8708625413cde2ca75d162bdaf910861884eba6a2b0d3be"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-5: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; new side and place names checked with namecheck against all 300 (clear); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: timeline now sums (taken at ten weeks, twelve years on the road, injured in his sixth season, six more winters, retired at twelve, now thirteen)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-guild-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired pack-line and camp dog of the Bellhanger Company, kept at the Kestwick guild hall hearth for eleven months (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 'retired adventurer animal'; actual institution and care by the hall cook; no magic or speech.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

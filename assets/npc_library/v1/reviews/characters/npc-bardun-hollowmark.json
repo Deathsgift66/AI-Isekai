@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-bardun-hollowmark",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:50:54+00:00",
+ "content_hash": "c50951e74496820289682ad683bf950e8c5f96475e9d74e06266ccecc4a2834c",
+ "contracts": {
+  "s01-adventurers-guild-master-mistress": "1428a5e9633b82f73f2c9a6f397c105f105eab48e6aec833d96de4fc1d43a17b"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (regrading audit by Sabryn Tulloch) is coherent across fears, goals, private self, facts, hooks and slot 06; timeline 17+26=43, +5 desk +6 master = 54 holds. Hook 2 (a misgraded quest may slip through) is a future development on fact 3. Council-majority link now generic."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [
+  "reviewed_former_adventurer"
+ ],
+ "role_evidence": {
+  "s01-adventurers-guild-master-mistress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elected guild master six years; reads every hard posting, fights the council motion; tracker and silver-rank leader of the Thornfield Company for twenty-six years (biography, facts[0]).",
+   "source_standard_evidence": "Adult wolf beastkin man, apparent 54; actual former adventurer with rank history (reviewed_former_adventurer); beastkin tracker turned leader motif.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

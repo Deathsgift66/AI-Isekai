@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s26-well-digger",
+   "source_digest": "c63dec14c7baf4d99419081f17e8d131a92985ad7d1afab1e318c19091bc761d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:22:27+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 34: 6 people 'Well Digger'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '25\u201370' is a plain range, now compiled as hard bracket apparent_age between [25, 70] for every holder; it is narrower than the floor, which is kept and does not replace it. Neither the row nor the category's proposed demographic targets set a gender, attractiveness or other numeric count for this role; none invented.",
+    "canonical_species_and_world_features": "Favoured species (human; dwarf; orc; halfling; beastkin; gnome) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 26 construction: actual appointment/contract, scope, materials, workforce, site, budget; owner vs designer vs contractor vs labourer; engine owns progress and disasters. Row specifics: Actual terrain, water evidence, community authorization, labor and equipment. No guaranteed water discovery or safe drinking water.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: No guaranteed water discovery or safe drinking water.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "86550ac25b0305187f867a8beef42a754a20a4a19b555a681af9ace43601ede7",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

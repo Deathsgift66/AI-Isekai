@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-nubril-liftwell",
+ "status": "complete",
+ "identity": {
+  "full_name": "Nubril Liftwell",
+  "preferred_name": "Nubril",
+  "titles": [
+   "Workshop-head of the Liftwell"
+  ],
+  "pronunciation": "NOO-bril LIFT-well",
+  "aliases": [
+   "called Upward (for riding the leaf)",
+   "called Bilgeboots (for falling into the basin at his own bridge's opening)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 120,
+  "life_stage": "middle_aged",
+  "species": "gnome",
+  "entity_class": "humanoid",
+  "age_class": "long_lived",
+  "orientation": "attracted to women",
+  "culture": "gnome foothill workshop family, bridge engineer in a canal town",
+  "origin": "born in a burrow-workshop in the Karn foothills; has lived in Fennerlock, a canal town, for twenty-four years",
+  "social_class": "middling; a workshop of his own and a yearly town contract",
+  "class_band": "middling",
+  "occupation": "bridge engineer: designed Fennerlock's counterweighted lifting bridge over the basin cut and keeps its mechanism under a yearly contract",
+  "roles": [
+   "s26-bridge-builder"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Fennerlock, a canal town: the lifting bridge over the cut into the inner basin, the winch house beside it, and the Liftwell workshop on Lock Row",
+   "availability": "at the bridge for every lift from first light to dusk; in the Liftwell workshop in the evenings",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 104,
+  "build": "small and wiry, with a round little belly he holds in when he remembers",
+  "body_build": "slight",
+  "proportions": "long fingers, a large head and large bright eyes for his size, as gnomes have",
+  "skin": "ruddy pink, weathered at the nose and cheeks by wind off the basin",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "pepper-and-salt grey",
+   "length": "collar length",
+   "texture": "springy and wild",
+   "style": "combed up into a high crest he oils every morning, which the wind undoes by noon"
+  },
+  "eyes": {
+   "color": "bright blue",
+   "shape": "large and round under heavy lids, quick"
+  },
+  "face": {
+   "structure": "round with a pointed chin",
+   "brows": "bushy grey, very mobile when he talks",
+   "nose": "long, sharp and turned up at the end",
+   "lips": "wide and thin, nearly always moving",
+   "jaw": "small, with a short pointed beard waxed to a tip"
+  },
+  "facial_hair": "a short grey pointed beard waxed to a tip, and waxed moustaches",
+  "grooming": "oils his crest and waxes his beard every morning in a hand mirror he carries in the apron",
+  "species_features": "gnome: lightly pointed ears, large bright eyes, long agile fingers",
+  "marks": [
+   "a burn scar across the back of the right wrist from a hot chain link",
+   "a gold ring in the left ear"
+  ],
+  "posture": "stands up on his toes when he talks, chest out, hands already drawing in the air",
+  "accessories": [
+   "green-glass goggles worn pushed up on his head",
+   "a hand mirror in his apron",
+   "a gold ring in the left ear"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small, wiry gnome man who looks about forty-eight, 104 cm, up on his toes with his chest out and his long-fingered hands already sketching in the air. Springy pepper-and-salt grey hair oiled up into a high crest, lightly pointed ears, a gold ring in the left. Large round bright blue eyes under bushy grey brows. A round face with a long sharp upturned nose, a wide thin mouth, waxed moustaches and a short grey beard waxed to a point. Ruddy pink skin, wind-burned at the nose. A burn scar across the back of his right wrist. Green-glass goggles pushed up on his head; a bottle-green waistcoat with mirror-bright brass buttons.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+  "work": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+  "travel": "The working clothes under a long oilcloth coat with a cape, and a broad hat tied under the chin over the goggles.",
+  "formal": "A long-tailed coat of bottle-green velvet with brass buttons, a lace-edged stock, mustard-yellow knee breeches, striped stockings, buckled shoes polished to a shine and the green-glass goggles on his head.",
+  "combat": null,
+  "seasonal": "a quilted green waistcoat and red mittens in winter, which he takes off to point",
+  "palette": "bottle green, mustard yellow, brass",
+  "materials": "wool, velvet, linen, leather, brass",
+  "quality": "good cloth, kept immaculate above the waist and oily below it",
+  "customs": "polishes his buttons before the first lift of the day",
+  "upkeep": "pays a laundress on Lock Row double to get the chain grease out of his stockings"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 2,
+   "sociability": 1
+  },
+  "values": [
+   "his bridge and his name on it, his pride and his reputation",
+   "understanding exactly why a thing works",
+   "being free to do the job his own way"
+  ],
+  "fears": [
+   "his bridge jamming half-raised in front of the whole basin",
+   "being remembered as the gnome whose bridge was spoiled by someone else's widening"
+  ],
+  "goals": {
+   "short": [
+    "stop the works master's widening before the seasoned oak arrives in Bloom",
+    "get the brass name plate back on the bridge"
+   ],
+   "long": [
+    "build a second lifting bridge, a double-leaf one, with his name cut in stone"
+   ]
+  },
+  "motivation": "His standing is his last invention, as every gnome's is, and his last invention is a bridge he has ridden for twenty-two years.",
+  "principles": [
+   "a counterweight is a promise and you do not change half of it",
+   "never let a lift go up that he has not checked",
+   "a good joke at the right moment is part of any explanation"
+  ],
+  "strengths": [
+   "reads a mechanism the way others read a page",
+   "can explain a counterweight to a bargeman in a minute with his hands",
+   "keeps the bridge running without a single jam in twenty-two years"
+  ],
+  "weaknesses": [
+   "vain about his bridge, his crest and his buttons",
+   "turns every argument into a performance",
+   "does not listen once he has decided he is right"
+  ],
+  "habits": [
+   "explains with his hands first and words second",
+   "rides up on the bridge leaf at every lift, holding the rail and waving to the barges",
+   "polishes a button with his thumb when he is losing an argument"
+  ],
+  "humor": "absurd: elaborate, ridiculous comparisons delivered with great dignity",
+  "temperament": "vain, bold, loud and good-humoured, sure of himself to a fault",
+  "social": "known to every bargeman on the cut and liked by most; the council finds him exhausting",
+  "authority": "treats the council as a client that does not understand its own bridge",
+  "strangers": "asks if they have seen the bridge go up, and offers to explain it",
+  "kin": "writes to his workshop-kin in the Karn foothills every season, mostly about the bridge",
+  "threatened": "draws himself up to his full 104 cm and makes a speech",
+  "embarrassed": "laughs louder than anyone else and changes the subject to chains",
+  "fortune": "spends it on brass fittings and good cloth",
+  "public_face": "Upward of Fennerlock: the gnome in the green goggles who rides his bridge into the sky a dozen times a day and will explain it to anyone, with his hands.",
+  "private_self": "He rides up because he is afraid the day he does not, it will jam, and nobody will hear the chain change its note before it does.",
+  "contradiction": "He tells the council a good machine needs nobody watching it, and he has not let his bridge go up without him on it once in twenty-two years.",
+  "engine": {
+   "values": [
+    "pride",
+    "knowledge",
+    "freedom"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "explains with his hands first"
+  },
+  "temperament_tags": [
+   "vain",
+   "bold"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "smug",
+    "text": "cheerfully pleased with himself and his bridge"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "a second, double-leaf lifting bridge with his name cut in stone"
+   },
+   "immediate_concern": "the works master's oak for the widening arrives in Bloom",
+   "long_term_concern": "that the bridge will be altered and fail, and be remembered as his failure",
+   "everyday_flaw": {
+    "tag": "boastful",
+    "text": "turns any conversation round to his bridge within three sentences"
+   },
+   "significant_flaw": {
+    "tag": "arrogant",
+    "text": "will not consider that a human works master might be partly right"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "being_forgotten"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "ambition",
+    "independence"
+   ],
+   "possession": "a pair of green-glass goggles with brass rims that he wears pushed up on his head and pulls down to ride the leaf, which do nothing for his sight",
+   "food": {
+    "favourite": "roast woodcock on toast at the Lock House inn, which he orders loudly so that he is seen to order it",
+    "disliked": "sago pudding, which he says has no structure"
+   },
+   "hobby": "making brass weathercocks for the roofs round the basin, each one sillier than the last, and giving them away",
+   "opinion": "A bridge that cannot lift is just a very long dock with ambitions.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "anyone calling the bridge 'the drawbridge'"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a council officer telling him how a counterweight works"
+    }
+   ],
+   "boundaries": "nobody touches the counterweight box or the chain drum without him there; nobody pulls his goggles down for a joke",
+   "life_outside": "his weathercocks, letters to the foothill workshop, woodcock at the Lock House on Market evening, and an evening walk round the whole basin"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "designing counterweighted lifting mechanisms",
+   "chain, drum and winch work",
+   "drawing to scale",
+   "explaining machines to anyone"
+  ],
+  "limits": [
+   "cannot lift a beam or swing a maul; the town's carpenters and smiths do the building",
+   "has no say over the bridge beyond his contract; the council owns it",
+   "knows little of stone or masonry"
+  ]
+ },
+ "history": {
+  "biography": "Nubril grew up among the clockwork chimneys of his family's workshop-burrow in the Karn foothills, and arrived in Fennerlock twenty-four years ago, at ninety-six, to answer the council's call for a crossing over the cut into the inner basin that would let masted barges through. He drew a single-leaf lifting bridge balanced by a box of iron scrap on a chain over a drum, and the town's carpenters and smiths built it to his drawings in two years. It has lifted a dozen times a day for twenty-two years without a jam, and Nubril has ridden up on the leaf, holding the rail, at every lift. He keeps the mechanism under a yearly contract of three gold and runs the Liftwell workshop on Lock Row. This year the council's works master, Hamblet Crossdyke, means to widen the leaf so that wagons can pass two abreast, and has ordered seasoned oak to arrive in Bloom. Nubril says a wider leaf on the same counterweight pit will jam half-raised, and his double-leaf design costs fourteen gold more than the council will pay. In Thaw the council appointed Selbrin Toddock bridge-ward, and Toddock has forbidden anyone to ride the leaf.",
+  "facts": [
+   {
+    "text": "Designed Fennerlock's single-leaf counterweighted lifting bridge over the basin cut; the town's carpenters and smiths built it to his drawings, and it has lifted a dozen times a day for twenty-two years without a jam.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has ridden up on the bridge leaf at every lift for twenty-two years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Keeps the bridge's mechanism under a yearly contract of three gold from the Fennerlock council.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Works master Hamblet Crossdyke means to widen the leaf for wagons and has ordered seasoned oak to arrive in Bloom; Nubril says a wider leaf on the same counterweight pit will jam half-raised, and his double-leaf design costs fourteen gold more than the council will pay.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Selbrin Toddock, appointed bridge-ward in Thaw, has forbidden anyone to ride the leaf; Nubril has taken it to the council.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Is called Bilgeboots because he fell into the basin from the leaf at the bridge's opening, twenty-two years ago.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "Upward: the vain gnome in the goggles whose bridge has never jammed",
+  "resources": "the Liftwell workshop, three gold a year from the bridge contract, private commissions for winches and hoists",
+  "problems": [
+   "Crossdyke's widening",
+   "Toddock's ban on riding the leaf",
+   "fourteen gold the council will not pay"
+  ]
+ },
+ "speech": {
+  "formality": "grand, with workshop slang",
+  "vocabulary": "counterweights, drums, chains, pivots; ridiculous comparisons",
+  "sentence_len": "medium",
+  "tempo": "fast, with flourishes",
+  "directness": "direct about machines, florid about everything else",
+  "politeness": "elaborately courteous, then rude",
+  "humor": "absurd",
+  "accent": "foothill gnomish lilt, rolled r's",
+  "gestures": [
+   "builds the mechanism in the air with both hands before he names a single part",
+   "pulls the goggles down over his eyes for emphasis",
+   "rises onto his toes at the important word"
+  ],
+  "jargon": [
+   "the leaf",
+   "the drum",
+   "the box",
+   "half-raised",
+   "the pit"
+  ],
+  "angry": "speaks very slowly and very grandly",
+  "frightened": "goes silent and listens to the chain",
+  "excited": "both hands, all at once, and the goggles come down",
+  "shifts": {
+   "authority": "lecturing",
+   "friends": "theatrical",
+   "family": "warm and boastful",
+   "strangers": "eager to explain"
+  },
+  "samples": [
+   "Imagine a goose. No. Imagine a goose on a seesaw, and the other end is a cathedral. Now widen the goose.",
+   "Master Crossdyke, the leaf is the leaf, the box is the box, and you propose to feed the leaf and starve the box. It will rise to here and sulk.",
+   "Ward Toddock, I have ridden that leaf more times than you have eaten breakfasts. You have watched it from the winch house for a season. Which of us has heard it think?"
+  ],
+  "style": "flowery"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and childless. His parents and two sisters work in the family's burrow-workshop in the Karn foothills, where he writes every season; he took the workshop name Liftwell when he set up his own shop in Fennerlock, as gnomes do.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Hamblet Crossdyke",
+    "relation": "Fennerlock's works master",
+    "note": "means to widen the leaf; ordered the oak"
+   },
+   {
+    "id": null,
+    "name": "Selbrin Toddock",
+    "relation": "bridge-ward since Thaw",
+    "note": "has forbidden anyone to ride the leaf"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "he is not looking and says the bridge is jealous; he teases everyone with the same theatrical gallantry and means none of it",
+   "when_attracted": "would explain the bridge to her personally, with extra hands",
+   "expectations": "someone who would ride up on the leaf with him",
+   "openness": "open",
+   "boundaries": "nobody who thinks the bridge is a joke",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "bows deeply and says the bridge will console him"
+  }
+ },
+ "schedule": {
+  "work": "at the bridge for every lift from first light to dusk; drawing in the Liftwell workshop in the evenings",
+  "leisure": "woodcock at the Lock House on Market evening; the weathercocks; a walk round the whole basin",
+  "rest": "the room behind the Liftwell workshop on Lock Row"
+ },
+ "hooks": [
+  "Works master Hamblet Crossdyke has ordered seasoned oak to arrive in Bloom to widen Fennerlock's lifting bridge for wagons, and Nubril says a wider leaf on the same counterweight pit will jam half-raised; his own double-leaf design costs fourteen gold more than the council will pay.",
+  "Bridge-ward Selbrin Toddock has forbidden anyone to ride the leaf, and Nubril, who has ridden up at every lift for twenty-two years, has taken it to the council."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gnome engineer in bright working clothes at a canal bridge; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-nubril-liftwell.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "a canal town's inner basin, a timber single-leaf lifting bridge with a chain drum and counterweight box, barges with masts waiting",
+    "pose": "standing up on his toes on the bridge deck, both hands sketching a curve in the air",
+    "expression": "delighted, mid-explanation",
+    "framing": "full figure",
+    "lighting": "bright morning over water",
+    "constraints": [
+     "green-glass goggles on his head",
+     "high grey crest",
+     "waxed pointed beard",
+     "mirror-bright brass buttons"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-nubril-liftwell.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "the lifting bridge leaf half-raised into the sky over the basin cut, a masted barge sliding beneath",
+    "pose": "standing on the rising leaf holding the rail with one hand, the other waving his hat to the barge",
+    "expression": "triumphant, goggles down",
+    "framing": "full figure, low angle",
+    "lighting": "high noon sun",
+    "constraints": [
+     "holding the rail",
+     "goggles pulled down over his eyes"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Riding up on the leaf at every lift for twenty-two years (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "a cluttered gnome workshop on a canal street, drawings pinned everywhere, brass fittings in trays",
+    "pose": "standing at a tall drawing desk on a step stool, inking a chain drum",
+    "expression": "concentrating, tongue at the corner of his mouth",
+    "framing": "waist up at the desk",
+    "lighting": "lamplight in the evening",
+    "constraints": [
+     "drawings of counterweights",
+     "hand mirror on the desk"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Evenings in the Liftwell workshop on Lock Row (schedule.work)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "a canal-side rooftop of red tiles over the basin, a chimney, barges below",
+    "pose": "sitting astride the roof ridge fixing a ridiculous brass weathercock shaped like a goose in a hat",
+    "expression": "absorbed and delighted",
+    "framing": "full figure, seated",
+    "lighting": "soft late afternoon",
+    "constraints": [
+     "brass weathercock",
+     "small tool bag"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Making brass weathercocks for the roofs round the basin (living.hobby)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "the winch house doorway beside the lifting bridge",
+    "pose": "standing very still with his hands at his sides, head turned toward the chain drum",
+    "expression": "unusually quiet, brows drawn together, listening hard",
+    "framing": "half figure",
+    "lighting": "grey overcast",
+    "constraints": [
+     "same waistcoat, apron, goggles and crest as the primary"
+    ],
+    "negative": [
+     "tears",
+     "broken bridge"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His private fear that the bridge will jam if he is not there (personality.private_self)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "a council chamber with a long table, a tall human works master with a rolled drawing, councillors in sober coats",
+    "pose": "standing on a chair at the end of the table to see over it, hands building a mechanism in the air",
+    "expression": "grand and indignant",
+    "framing": "waist up, several figures",
+    "lighting": "window light in a panelled room",
+    "constraints": [
+     "ordinary councillors, not portraits",
+     "rolled drawing on the table"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Arguing against Crossdyke's widening before the council (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long-tailed coat of bottle-green velvet with brass buttons, a lace-edged stock, mustard-yellow knee breeches, striped stockings, buckled shoes polished to a shine and the green-glass goggles on his head.",
+    "environment": "the Lock House inn on a Market evening, a table by the window over the basin",
+    "pose": "seated at a table with a plate of roast woodcock, raising a glass to the room",
+    "expression": "magnificently pleased with himself",
+    "framing": "waist up, seated",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "same face, crest, beard and goggles as the primary",
+     "bottle-green velvet coat"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His velvet coat for supper at the Lock House on Market evening (wardrobe.formal, living.food)."
+   },
+   {
+    "id": "npc-nubril-liftwell.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A bottle-green wool waistcoat with brass buttons polished to mirrors over a white linen shirt with the cuffs turned back, a leather tool apron with a dozen loops, mustard-yellow knee breeches, striped stockings and buckled shoes, and green-glass goggles pushed up on his head.",
+    "environment": "the basin cut at a bridge's opening, bunting, a crowd on both banks, the leaf just lifted, a splash in the water below it",
+    "pose": "surfacing in the basin with his goggles askew, one hand raised to the cheering crowd",
+    "expression": "spluttering and beaming",
+    "framing": "half figure in the water",
+    "lighting": "bright festive morning",
+    "constraints": [
+     "crowd as background",
+     "goggles askew",
+     "shallow safe water by the bank"
+    ],
+    "negative": [
+     "modern machinery",
+     "steam engines",
+     "wizard robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Falling into the basin at the bridge's opening, which gave him the name Bilgeboots (history.facts public)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00807"
+}

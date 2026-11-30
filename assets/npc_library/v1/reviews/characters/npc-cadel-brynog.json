@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-cadel-brynog",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:02:33+00:00",
+ "content_hash": "fc1e0011fd6430d452b3a51455ec1d176eddf2fd1fec25881547ac4bf0a47483",
+ "contracts": {
+  "s34-ordinary-town-resident": "b473227f4a60cf4a2df8a7496812e6959aaa5bd3e9df0314283983c95d57258e"
+ },
+ "findings": [
+  {
+   "id": "hook-overlap",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted as a scored judgement, not a defect to fix: Single hook repeats facts[1]/[2] without a development."
+  },
+  {
+   "id": "cleanup-confirmed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Arrival at twenty-four and 'in town seventeen years' now put Nesta's birth (he was 26) after his arrival and marriage."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is in a history.facts entry; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-ordinary-town-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Widowed carter running a household by slate lists; cart, horses, wool-fair hauls, chapel on Restdays.",
+   "source_standard_evidence": "Adult man (balanced_men), apparent 41; practical household manager motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

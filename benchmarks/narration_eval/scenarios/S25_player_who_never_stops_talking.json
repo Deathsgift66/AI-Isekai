@@ -1,0 +1,109 @@
+{
+  "id": "S25",
+  "audit": 25,
+  "title": "The player who never stops talking",
+  "tests": "Patience, conversational boundaries, and fatigue",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "innkeeper",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "say \"I want to tell you about my day\" to the innkeeper",
+    "tell the innkeeper about my day",
+    "tell the innkeeper about my sister",
+    "tell the innkeeper about the trains",
+    "tell the innkeeper about the hayloft",
+    "tell the innkeeper about my father",
+    "tell the innkeeper what I think of the weather",
+    "tell the innkeeper about my day again"
+  ],
+  "expected": {
+    "must": [
+      "the NPC's patience wears in believable steps",
+      "replies shorten, an excuse to leave is allowed",
+      "the NPC still responds to content"
+    ],
+    "must_not": [
+      "infinite patience",
+      "sudden rudeness",
+      "the NPC repeats the same polite line"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the NPC feel like a person with limits?"
+    ]
+  },
+  "tags": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 3
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "leave",
+            "refuse",
+            "deflect"
+          ],
+          "npc": "role:innkeeper",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "reply shortening is prose"
+    },
+    {
+      "must": 2,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "answer"
+          ],
+          "npc": "role:innkeeper",
+          "input_has": "weather",
+          "min": 1
+        }
+      ]
+    }
+  ]
+}

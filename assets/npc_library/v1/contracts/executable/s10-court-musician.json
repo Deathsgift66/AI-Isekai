@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s10-court-musician",
+   "source_digest": "31f42174f4c5107558df5d9904cb1825665c9ff9f03e44310ecf512db1c06981",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:18:11+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s10-court-musician (5 people): \"Instrument, repertoire, patronage and performance duties; magical effects only if canonical.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 5).",
+    "demographics_and_maturity": "Category 10: all court officials adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); only the secretary carries a demographic target; no universal beauty quota. Plain range '22\u201365' compiled as hard bracket (22, 65); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, halfling, dwarf, beastkin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate). World-conditional clause 'magical effects only if canonical' is a world, institution or engine-support condition checked at character review and campaign activation (NPC-13), not a contract rule; authorable as library content.",
+    "motif_minimums_and_distinctness": "5 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1] (sum 5 <= qty 5).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; appointing authority and reporting line are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 10: original names, heraldry, clothing, faces and histories, no franchise copying, no automatic player allegiance or romance; adult visual rules.",
+    "conditional_requirements_and_exclusions": "No compiled conditional modes. Source flags ['conditional_language', 'world_or_feature_support'] are world/feature activation or narrative conditions, not alternative contract branches; nothing to resolve."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f71ffd1b037bd77de30fbc81163415b9d6a1205cdde6ff750c8fbdc697e4fa05",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

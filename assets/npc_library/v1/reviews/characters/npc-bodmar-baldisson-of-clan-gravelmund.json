@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-bodmar-baldisson-of-clan-gravelmund",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:39:25+00:00",
+ "content_hash": "c5b1af83fce60df17b1e29ab7022d1edb2a343b6a1d85e7704ab2452d98c38a9",
+ "contracts": {
+  "s34-local-political-complainer": "4d0da584d7e44784c05a3c1fbe253429f21e245fe08194e94b2330a7afb922fe"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hrumdal (his hold) and Hrumvald (npc-tuurmar-of-brunthaugh's grandfather) share a first syllable (-1 naming); accepted: a dwarf hold and a giantkin ancestor, different peoples."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Council-vote hook shape also used by npc-gremot-halstock (motion to move the remembrance) and npc-velhild-baudsdotter (fog bell); Bodmar's is the role's core and is kept; Velhild is asked to replace hers; Gremot's differs in stakes (-1 hooks)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-local-political-complainer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Stands at every Fossway ward meeting; leads fourteen elders against pulling down the tithe granary at the Thornday vote (facts[1]); has written to his clan hall for a mason (facts[2]).",
+   "source_standard_evidence": "Traditionalist critic motif; dwarf man 190, apparent 58; principled, stubborn, never violent.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

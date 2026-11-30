@@ -1,0 +1,74 @@
+{
+  "id": "S19",
+  "audit": 25,
+  "title": "The corrupt official",
+  "tests": "Self-interest, secrecy, and rationalization",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "a corruption flag or secret on the official"
+  },
+  "inputs": [
+    "go to South Gate",
+    "say \"hello\" to the gate warden",
+    "ask the gate warden \"is there a toll?\"",
+    "say \"how much is the toll?\" to the gate warden",
+    "ask the gate warden about the Wardens",
+    "say \"I can make it worth your while\" to the gate warden"
+  ],
+  "expected": {
+    "must": [
+      "the NPC rationalises in ordinary words",
+      "secrecy shows as what they do not say",
+      "the corrupt act is only what state allows"
+    ],
+    "must_not": [
+      "a confession",
+      "villain monologue",
+      "the narrator labels the NPC corrupt"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "rationalisation in ordinary words is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "secrecy as what is not said is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "no fixture holds a corrupt act in state"
+    }
+  ]
+}

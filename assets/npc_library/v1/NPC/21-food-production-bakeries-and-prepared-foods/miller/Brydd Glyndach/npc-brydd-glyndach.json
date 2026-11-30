@@ -1,0 +1,548 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-brydd-glyndach",
+ "status": "complete",
+ "identity": {
+  "full_name": "Brydd Glyndach",
+  "preferred_name": "Brydd",
+  "titles": [],
+  "pronunciation": "BREETH GLIN-dakh",
+  "aliases": [
+   "Brydd the Mill"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 44,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "west, valley mill",
+  "origin": "Glyndach mill on the Ellog, below the village of Pentrevel, in the western hill country",
+  "social_class": "middling; a leaseholding miller, comfortable in a good year",
+  "class_band": "middling",
+  "occupation": "miller of Glyndach mill",
+  "roles": [
+   "s21-miller"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Western hill speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "hamlet"
+   ],
+   "site": "Glyndach mill, an undershot watermill with two pairs of stones on the river Ellog below Pentrevel",
+   "availability": "at the millrace at first light; at the stones all day in the grinding season; at Pentrevel chapel on Restday morning",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 44,
+  "height_cm": 175,
+  "build": "broad and thick through the back and shoulders from sacks, a heavy belly, short strong legs",
+  "body_build": "broad",
+  "proportions": "big square hands, short thick neck, slightly bowed legs",
+  "skin": "weathered and reddened across the nose and cheeks, meal in every crease",
+  "skin_tone": "light",
+  "hair": {
+   "color": "iron grey, still black at the nape",
+   "length": "short",
+   "texture": "coarse and straight",
+   "style": "cut short, nearly always under a meal-whitened felt cap"
+  },
+  "eyes": {
+   "color": "dark brown",
+   "shape": "small and narrow, squinting, deep lines at the corners"
+  },
+  "face": {
+   "structure": "square and heavy-jowled",
+   "brows": "thick and black, pulled down",
+   "nose": "broad and flat-bridged",
+   "lips": "thin, turned down",
+   "jaw": "wide, with a deep cleft"
+  },
+  "facial_hair": "a short grizzled beard cut close, always floured",
+  "species_features": "human",
+  "marks": [
+   "the last two fingers of the left hand bent and stiff from a slip under the runner stone"
+  ],
+  "posture": "stands with his feet planted wide and his arms folded, head forward as if listening to the stones",
+  "grooming": "washes at the race every evening and is floured again by the next morning",
+  "accessories": [
+   "a stone-dressing pick hung on his belt",
+   "a bundle of notched tally sticks tied at his hip",
+   "a flat felt cap"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "fingers"
+  },
+  "master": "A broad, plain man of forty-four, 175 cm, thick through the back and shoulders with a heavy belly, short strong legs and big square hands. Coarse iron-grey hair, still black at the nape, cut short under a flat felt cap white with meal, and a short close-cut grizzled beard dusted with flour. Small narrow dark-brown eyes, squinting, deep lines at the corners, under thick black brows pulled down. A square heavy-jowled face, a broad flat-bridged nose, thin down-turned lips and a wide cleft jaw. Weathered reddened skin with meal in every crease; the last two fingers of the left hand bent and stiff. He wears a floury grey linen shirt, a brown leather jerkin, a sacking apron, moleskin breeches and hobnailed boots.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+  "work": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+  "travel": "a heavy oiled frieze coat and a broad-brimmed hat for the ride to Tregarth on the mill pony",
+  "formal": "a black wool coat and breeches, a white neckcloth, the boots blacked, for chapel and for the steward",
+  "combat": null,
+  "seasonal": "a knitted grey jersey under the jerkin in winter and a sheepskin over it in the hard frosts",
+  "palette": "flour grey, brown leather, black",
+  "materials": "linen, leather, moleskin, wool, frieze",
+  "quality": "strong and plain; he buys one good thing a decade and wears it out",
+  "customs": "western hill dress; chapel black on Restday",
+  "upkeep": "beats the flour out of his clothes against the mill wall every Market evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 0,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "security: a full loft and a lease that holds through a bad year",
+   "the Glyndach name on the mill, four generations of it",
+   "the family's claim to the mill before any lord's"
+  ],
+  "fears": [
+   "the new lord's steward raising the rent or putting in a miller of his own",
+   "a wet harvest and a hungry spring with nothing in the loft"
+  ],
+  "goals": {
+   "short": [
+    "get the lease renewed at the Lamp Vigil without the rent rising",
+    "keep the forty sacks in the loft dry and out of the village's talk"
+   ],
+   "long": [
+    "hold the mill for the Glyndach name another generation, though he has no son",
+    "never be caught short in a bad year as his grandfather was"
+   ]
+  },
+  "motivation": "He expects the bad year and means to be the one man in the valley ready for it.",
+  "principles": [
+   "check the race before the stones turn",
+   "a lord's man wants something, or he would not have come",
+   "never sell seed corn in a bad spring"
+  ],
+  "strengths": [
+   "knows the Ellog's moods and the mill's every timber",
+   "dresses a millstone as well as any stone-dresser",
+   "never caught unready by flood, frost or lord"
+  ],
+  "weaknesses": [
+   "sees a plot in every change",
+   "slow to trust and slower to forgive a short measure",
+   "talks himself out of hope before it can disappoint him"
+  ],
+  "habits": [
+   "walks the whole millrace at first light every day of the year",
+   "taps the runner stone's iron with a knuckle before starting the wheel",
+   "begins every forecast with 'it'll come to no good'"
+  ],
+  "humor": "grim; laughs only at things going wrong as he said they would",
+  "temperament": "pessimistic, watchful and dour; steady in a crisis because he has expected it",
+  "social": "keeps to the mill; trades news at the hopper with farmers; chapel on Restday and home",
+  "authority": "polite to the lord's people to their faces and bitter about them at the hopper",
+  "strangers": "looks at their hands and their sacks, and expects to be cheated",
+  "kin": "loyal to his old father and the Glyndach name; argues with both",
+  "threatened": "closes the sluice, shuts the mill door and stands in front of it",
+  "embarrassed": "turns back to the stones and finds something to adjust",
+  "fortune": "buys another sack of seed oats or salt for the loft",
+  "public_face": "The dour Glyndach miller who walks his race at dawn, takes his toll exactly and expects the worst of every harvest.",
+  "private_self": "A man with no son to leave the mill to, who fills the loft against a bad year because it is the one thing he can do.",
+  "contradiction": "He says no lord's steward can be trusted with a tally, yet his own tallies set down a few sacks less multure each season than he takes, so the rent stays low.",
+  "engine": {
+   "values": [
+    "safety",
+    "family",
+    "pride"
+   ],
+   "fears": [
+    "poverty",
+    "being found out"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "begins forecasts with 'it'll come to no good'"
+  },
+  "temperament_tags": [
+   "pessimistic",
+   "gruff"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "a steady dour watchfulness, as if the river might rise at any moment"
+   },
+   "ambition": {
+    "tag": "security",
+    "text": "a mill and a loft that would carry Pentrevel through the worst year he can imagine"
+   },
+   "immediate_concern": "Steward Harrop has asked for seven years of multure tallies before the lease falls due at the Lamp Vigil",
+   "long_term_concern": "he is forty-four, unmarried and childless, and the Glyndach name on the mill ends with him",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "tells every farmer at the hopper the harvest will fail, even in a good year"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "hides his own short tallies while accusing the lord's man of every trick"
+   },
+   "fear_tags": [
+    "poverty",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "safety",
+    "tradition",
+    "family"
+   ],
+   "possession": "a stone-dressing pick with an ash handle he shaped himself, its head reground so often it is half its old length",
+   "food": {
+    "favourite": "oatcakes from his own meal with salt butter and a raw onion",
+    "disliked": "white wheaten loaves from the Tregarth baker, which he calls lords' bread"
+   },
+   "hobby": "tickling trout in the mill's tail-race at dusk, lying flat on the bank with one arm in the water",
+   "opinion": "Every new lord promises the valley better times, and every one of them starts by counting the mill's sacks.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "the steward walking into the mill without knocking"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "a farmer checking his toll measure in front of others"
+    }
+   ],
+   "boundaries": "no one but family goes up to the loft; no one stops the wheel but him; no business on Restday",
+   "life_outside": "trout in the tail-race, Restday chapel, his father's company in the mill cottage, and the hopper-side news of the valley"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "milling oats, barley and wheat",
+   "dressing and setting millstones",
+   "millwright repairs to wheel, race and sluice",
+   "reading the river"
+  ],
+  "limits": [
+   "reads slowly and writes in tally marks",
+   "left hand weak since the runner stone",
+   "no friends among the lord's people"
+  ]
+ },
+ "history": {
+  "biography": "Brydd was born at Glyndach mill, which his great-grandfather leased from the lords of Tregarth and which has carried the steading's name ever since. He learned the stones from his father Gruffydd and has run the mill alone for twelve years, since Gruffydd's back gave out; the old man still lives in the mill cottage and still tells him how to set the runner. Brydd was once promised to a farmer's daughter in Pentrevel and lost her to the smith; he has not courted since. Last year old Lord Tregarth died and his nephew Ser Emrys Vane came into the seat with a new steward, Teague Harrop, who has had the mill surveyed. The lease falls due at the Lamp Vigil. Brydd has filled the loft with seed oats and salt.",
+  "facts": [
+   {
+    "text": "Runs Glyndach mill on the Ellog below Pentrevel, leased by the Glyndach family from the lords of Tregarth for four generations; walks the millrace every morning.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Steward Teague Harrop has had the mill surveyed and has asked Brydd for seven years of multure tallies before the lease falls due at the Lamp Vigil.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has filled the mill loft with forty sacks of seed oats and salt bought at last year's prices, and Pentrevel households have begun to ask whether he means to sell them dear in spring.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His tallies set down a few sacks less multure each season than he takes, to keep the rent low.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "a fair grind and an exact toll from a gloomy man who is always right about floods",
+  "resources": "the mill lease, the mill pony and cart, forty sacks in the loft, a strongbox with some thirty silver in it",
+  "problems": [
+   "the lease renewal and the steward's survey",
+   "the village's talk about the loft",
+   "no heir to the Glyndach name"
+  ]
+ },
+ "speech": {
+  "formality": "plain and old-fashioned, western hill turns of phrase",
+  "vocabulary": "milling, weather, grain, river words",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "blunt about the future, evasive about himself",
+  "politeness": "civil and stiff",
+  "humor": "grim remarks about ruin",
+  "accent": "soft western hill lilt, rolling the r, the ll and dd breathed",
+  "gestures": [
+   "rubs meal between finger and thumb",
+   "jerks his chin at the river",
+   "folds his arms"
+  ],
+  "jargon": [
+   "multure",
+   "the runner",
+   "the bed stone",
+   "the race",
+   "grist"
+  ],
+  "angry": "speaks slower and quieter, and in hill speech",
+  "frightened": "goes to look at the river",
+  "excited": "allows that it 'might not be the worst year'",
+  "shifts": {
+   "authority": "stiff and careful",
+   "friends": "gloomy and talkative",
+   "family": "argumentative",
+   "strangers": "suspicious and brief"
+  },
+  "samples": [
+   "It'll come to no good, that sky. Bring your oats Thornday or bring them wet, it's your grist.",
+   "Seven years of tallies, Master Harrop wants. Seven years. And what does a steward want with seven years of a miller's sticks?",
+   "Forty sacks, aye. Ask me in spring whether I'm a fool. Ask me again in a bad one."
+  ],
+  "style": "plainspoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and never married. His father Gruffydd Glyndach, seventy-four and lame, and his mother Morfudd live with him in the mill cottage. A married sister, Gwenlli, lives in Tregarth.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Gruffydd Glyndach",
+    "relation": "father",
+    "note": "the old miller; lives in the mill cottage"
+   },
+   {
+    "id": null,
+    "name": "Teague Harrop",
+    "relation": "the new lord's steward",
+    "note": "surveyed the mill; wants the tallies"
+   },
+   {
+    "id": null,
+    "name": "Ser Emrys Vane of Tregarth",
+    "relation": "landlord",
+    "note": "the new lord, rarely seen in the valley"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "he courted once, slowly, for three years, and lost her to the smith; he does not mean to try again",
+   "when_attracted": "would grind her family's grist first and say nothing for a season",
+   "expectations": "none he will name; he does not expect anyone to want a gloomy miller with a lease in doubt",
+   "openness": "closed",
+   "boundaries": "no matchmaking from the chapel wives; no courting while the lease is uncertain",
+   "jealousy": "moderate",
+   "marriage_interest": "uninterested",
+   "rejection": "nods as if he expected it, which he did"
+  }
+ },
+ "schedule": {
+  "work": "walks the race at first light, opens the sluice, grinds through the day in season; tallies and stone-dressing in the slack months",
+  "leisure": "trout in the tail-race at dusk; chapel on Restday morning",
+  "rest": "the mill cottage beside the wheel, with his father"
+ },
+ "hooks": [
+  "Steward Teague Harrop has asked Brydd for seven years of multure tallies before the Glyndach mill lease falls due at the Lamp Vigil.",
+  "Brydd has filled the mill loft with forty sacks of seed oats and salt, and Pentrevel households have begun to ask whether he means to sell them dear in spring."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a miller in working clothes at his mill; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-brydd-glyndach.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+    "environment": "inside Glyndach mill: two pairs of millstones in wooden tuns, a wooden hopper, sacks of grain and meal, the great wheel's shaft turning through the wall, flour hanging in the air",
+    "pose": "standing with feet planted wide and arms folded beside the stones, head forward, listening",
+    "expression": "dour and watchful, brows pulled down",
+    "framing": "top of the head to the knee, three-quarter view",
+    "lighting": "shafts of daylight through floury air from a small window",
+    "constraints": [
+     "meal-whitened felt cap",
+     "bent last two fingers on the left hand",
+     "tally sticks at his hip",
+     "undershot water mill, wooden gearing"
+    ],
+    "negative": [
+     "steam engine",
+     "windmill",
+     "metal machinery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-brydd-glyndach.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+    "environment": "the stone floor with the runner stone lifted on a crane, the furrowed face of the bed stone exposed",
+    "pose": "kneeling on the bed stone dressing the furrows with the pick",
+    "expression": "intent, squinting through the dust",
+    "framing": "full figure kneeling",
+    "lighting": "window light and dust",
+    "constraints": [
+     "stone-dressing pick",
+     "real millstone furrows"
+    ],
+    "negative": [
+     "power tools"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His skill dressing millstones (abilities.skills, living.possession)."
+   },
+   {
+    "id": "npc-brydd-glyndach.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A heavy oiled frieze coat over the floury shirt and jerkin, the felt cap, boots wet to the ankle.",
+    "environment": "the millrace at first light, mist on the water, the sluice gate and a stone channel to the wheel",
+    "pose": "crouched at the sluice, pulling a branch out of the channel",
+    "expression": "grimly unsurprised",
+    "framing": "full figure on the bank",
+    "lighting": "grey dawn mist",
+    "constraints": [
+     "undershot wheel visible"
+    ],
+    "negative": [
+     "sunny afternoon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his frieze coat for the dawn walk along the race in all weathers.",
+    "life_basis": "His daily dawn walk of the millrace (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-brydd-glyndach.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The grey shirt with the sleeve rolled to the shoulder on the right arm, the leather jerkin off, breeches and bare feet.",
+    "environment": "the mill's tail-race at dusk below the wheel, grassy bank, the water slow and clear",
+    "pose": "lying flat on the bank with his right arm in the water to the shoulder",
+    "expression": "utterly still and patient, almost peaceful",
+    "framing": "full figure on the bank",
+    "lighting": "golden dusk",
+    "constraints": [
+     "ordinary river trout"
+    ],
+    "negative": [
+     "fishing rod",
+     "net"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He strips off the jerkin and boots to lie on the bank and tickle trout.",
+    "life_basis": "His hobby of tickling trout in the tail-race (living.hobby)."
+   },
+   {
+    "id": "npc-brydd-glyndach.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+    "environment": "the mill door, a man in a good dark coat with a surveyor's chain and a ledger walking out toward a horse",
+    "pose": "standing in the doorway with the tally sticks clenched in his fist",
+    "expression": "suspicion and fear held behind a hard face",
+    "framing": "head and shoulders",
+    "lighting": "flat grey afternoon",
+    "constraints": [
+     "same cap, shirt and jerkin as the primary"
+    ],
+    "negative": [
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-brydd-glyndach.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+    "environment": "the mill's hopper floor on a grinding day, farmers in smocks with sacks of oats, a pony cart outside",
+    "pose": "taking the toll measure from a farmer's sack with a wooden scoop",
+    "expression": "gloomy, predicting the weather aloud",
+    "framing": "full figure among farmers",
+    "lighting": "busy morning daylight",
+    "constraints": [
+     "ordinary farmers, no named people"
+    ],
+    "negative": [
+     "market hall"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His toll-taking and hopper-side talk with farmers (personality.social, abilities.skills)."
+   },
+   {
+    "id": "npc-brydd-glyndach.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black wool coat and breeches, a white neckcloth, blacked boots, the felt cap replaced by a black hat.",
+    "environment": "a small stone chapel in Pentrevel on Restday morning, plain benches, villagers in their best",
+    "pose": "standing at the end of a bench with his hat in his hands",
+    "expression": "stiff and uncomfortable in the good clothes",
+    "framing": "full figure",
+    "lighting": "plain light through clear chapel windows",
+    "constraints": [
+     "same face and beard, no flour"
+    ],
+    "negative": [
+     "cathedral"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His chapel black for Restday (wardrobe.formal)."
+   },
+   {
+    "id": "npc-brydd-glyndach.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A collarless grey linen shirt powdered with flour, a sleeveless brown leather jerkin, a long sacking apron, moleskin breeches tied below the knee, grey wool stockings, heavy hobnailed boots, a flat felt cap white with meal.",
+    "environment": "the mill loft at night, rows of stacked sacks under the rafters, a lantern, a bundle of tally sticks on a barrel head",
+    "pose": "sitting on a sack cutting a notch in a tally stick, pausing over it",
+    "expression": "guilty and stubborn at once",
+    "framing": "waist up among the sacks",
+    "lighting": "single lantern in the dark loft",
+    "constraints": [
+     "no named characters"
+    ],
+    "negative": [
+     "gold",
+     "treasure"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His loft of forty sacks and his short tallies (history.facts local and secret, personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00208"
+}

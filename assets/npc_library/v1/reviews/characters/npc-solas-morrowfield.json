@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-solas-morrowfield",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:40:56+00:00",
+ "content_hash": "abfd792a972d650ac28c3ac939f6edc9577545e2f6819627f29946ad2bf5c5a4",
+ "contracts": {
+  "s22-armor-shop-owner": "7e9d1a9d685958fa1b31c8e055fd7b5db3c901804faec6bf30407663a0243b06"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "mannerism-dorgo",
+   "severity": "warning",
+   "resolved": true,
+   "note": "His engine tic (sizes people aloud) is duplicated by Dorgo Wickton's habit of giving measurements aloud; Solas holds it as the defining tic, so the change is assigned to Dorgo."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-armor-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Twelve years buying unclaimed and dented Guild armour by the cart at four gold, mending, refitting and reselling it; cannot forge new plate (facts[0-1], abilities.limits).",
+   "source_standard_evidence": "src_men: a man. Differentiates sale, fitting and repair from manufacture; practical repair-and-resale merchant motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

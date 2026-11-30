@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "_note": "Meaningful outcomes (batch AG3; docs/proposals/meaningful_outcomes_v1.md). Two parts: `harness` is what the outcome harness (benchmarks/quality/outcomes.py) measures and the gate thresholds per category; `runtime` is what runtime/outcomes.py reads to turn an adjudicated attempt into typed effects compiled by the effect core (runtime/effects.py). The projector never reads this file, so it is not part of rules_version (project.REPLAY_RULES).",
+  "harness": {
+    "ambient_kinds": ["roll", "time_pass", "progress", "advance", "economy", "agenda", "schedule_fire", "language", "utterance", "attempt", "life", "succession", "faction", "rumor"],
+    "categories": {
+      "exploration": {"effect_kinds": ["claim", "learn", "discover", "move", "damage", "condition", "relate", "tell"]},
+      "crafting": {"effect_kinds": ["make", "create_entity", "consume", "damage", "condition"]},
+      "persuasion": {"effect_kinds": ["relate", "promise", "tell", "learn", "transfer", "fulfil"]},
+      "trade": {"effect_kinds": ["transfer", "relate", "promise", "fulfil", "tenancy", "create_entity", "consume"]},
+      "relationships": {"effect_kinds": ["relate", "promise", "fulfil", "transfer", "tell"]},
+      "combat": {"effect_kinds": ["damage", "condition", "relate", "sentence", "move", "claim"]},
+      "magic": {"effect_kinds": []}
+    },
+    "bond_reference_kinds": ["transfer", "tell", "promise", "fulfil"],
+    "bond_phrases": {"_note": "How the engine's own facts show a bond when the person acts (runtime/outcomes.py), by relationship stage; the harness counts a later fact naming the person with one of these as the bond shown again. Each is the predicate of its own clause ('...; the stallholder has grown fond by now') and never names the PC: an appositive or a clause on 'you' reads to the agency check as the PC acting.",
+                     "close friend": "is a close friend by now", "friend": "is a friend by now", "rival": "is still sore from before",
+                     "enemy": "is openly hostile", "wary": "is warier than before",
+                     "fond": "has grown fond by now", "cool": "is less impressed than before", "distrust": "does not trust an inch"},
+    "attempt_families": ["search", "climb", "sneak", "flee", "open", "craft", "persuade", "work", "perform"],
+    "gates": {
+      "_note": "A category passes when every listed gate holds on the pooled sessions (seeds x turns in run_outcomes.py). Rates gate on both the point estimate (min) and the Wilson 95% lower bound (lb_min), so a small sample cannot pass by luck. failure_marks: failed acts that leave a mark beyond time spent (a cost, an injury, suspicion, knowledge, a ruined piece). used_or_referenced: acts with an effect that later play uses (a cause link, its id in a later event, its goods used, the bonded person acting toward the PC) or that the world shows again (the engine's own facts in a later turn name it). reversal: effects that silently vanish (an item gone with no event that moved it, knowledge no longer held, an open item that disappeared).",
+      "default": {"effect_rate": {"min": 0.8, "lb_min": 0.7}, "failure_marks": {"min": 0.6, "lb_min": 0.45}, "used_or_referenced": {"min": 0.5, "lb_min": 0.4},
+                  "used": {"min": 0.25}, "distinct_types": 3, "reversal": {"max": 0.0}, "median_turns_to_first": {"max": 20}, "min_adjudicated": 60},
+      "trade": {"failure_marks": null, "_why": "a refused sale is an answer to an offer, not a failed attempt: it binds nothing (AG-1) and must state its reason"},
+      "combat": {"status": "pending", "blocks": "combat stage 1 (Wave 2)", "effect_rate": {"min": 0.95, "lb_min": 0.9}, "failure_marks": {"min": 0.9, "lb_min": 0.8},
+                 "used_or_referenced": {"min": 0.6, "lb_min": 0.5}, "used": {"min": 0.4}, "distinct_types": 4, "reversal": {"max": 0.0}, "median_turns_to_first": {"max": 10}, "min_adjudicated": 100},
+      "magic": {"status": "pending", "blocks": "magic F1 (after World Genesis frameworks)", "effect_rate": {"min": 0.9, "lb_min": 0.8}, "failure_marks": {"min": 0.8, "lb_min": 0.7},
+                "used_or_referenced": {"min": 0.5, "lb_min": 0.4}, "used": {"min": 0.3}, "distinct_types": 3, "reversal": {"max": 0.0}, "median_turns_to_first": {"max": 20}, "min_adjudicated": 80}
+    }
+  },
+  "runtime": {
+    "_note": "What runtime/outcomes.py turns an adjudicated attempt into, by referee family and band. Every effect is compiled by the effect core (runtime/effects.py) with its seven checks; a refused effect leaves the referee's own outcome standing. Words below are what the world can hold (features of kinds of place, kinds of made things, terms of a promise); none of it is a list of player sentences.",
+    "features": {
+      "_note": "One feature per use per place, found in order. {to}: the name of another place in the same settlement (a route). cache itypes come from referee.json discover itypes. Keys are place kinds (region.SITE_POOL); 'default' covers the rest; 'high' is what a climb finds.",
+      "inn": {"hide": "a curtained alcove under the stair where a person can sit unseen", "cache": {"text": "a loose hearthstone with a dry hollow behind it, where someone keeps spare tapers", "itype": "torch"}, "route": "a scullery door that lets out into a back lane toward {to}"},
+      "market": {"hide": "a gap behind the covered row where a person can stand unseen", "cache": {"text": "a bed of wild herbs run to seed behind the stalls", "itype": "herb"}, "route": "a cut between two stalls that comes out near {to}"},
+      "forge": {"hide": "the coal store, dark enough to hide in", "cache": {"text": "a heap of pitch-soaked kindling and old torch heads behind the forge", "itype": "torch"}, "route": "a yard gate behind the forge that opens toward {to}"},
+      "temple": {"hide": "a recess behind the altar cloth", "cache": {"text": "a box of spare tapers under the vestry bench", "itype": "torch"}, "route": "a side door into a lane that runs to {to}"},
+      "well": {"hide": "a dry ledge just inside the well head", "cache": {"text": "an old coil of rope hung inside the well shaft and forgotten", "itype": "rope"}, "route": "a path along the conduit that leads to {to}"},
+      "gate": {"hide": "the deep shadow of the gatehouse arch", "cache": {"text": "a bundle of torches the night watch leaves in a niche", "itype": "torch"}, "route": "a gap in the wall beside the gate that leads round to {to}"},
+      "docks": {"hide": "a space under the jetty boards, out of sight", "cache": {"text": "an old net store with good rope left in it", "itype": "rope"}, "route": "a plank walk along the water that comes out at {to}"},
+      "graveyard": {"hide": "a gap behind a leaning tomb", "cache": {"text": "a patch of wild herbs among the old graves", "itype": "herb"}, "route": "a stile in the back wall that leads to {to}"},
+      "alley": {"hide": "a doorway deep enough to vanish into", "cache": {"text": "a broken crate of arrows someone dumped and forgot", "itype": "arrow"}, "route": "a passage between the houses that comes out at {to}"},
+      "square": {"hide": "a sheltered doorway out of everyone's sight", "cache": {"text": "a patch of wild herbs growing between the paving at the edge", "itype": "herb"}, "route": "a narrow lane off the corner that cuts through to {to}"},
+      "default": {"hide": "a sheltered corner out of everyone's sight", "cache": {"text": "a patch of wild herbs where nobody walks", "itype": "herb"}, "route": "a back way that cuts through to {to}"},
+      "high": {"roofway": "a way across the rooftops from here to {to}", "perch": "a high perch where nobody thinks to look up"}
+    },
+    "find_order": {"search": ["cache", "hide", "route"], "climb": ["roofway", "perch"], "sneak": ["hide", "perch"]},
+    "gather_qty": {"success": 2, "partial": 1},
+    "crafts": {
+      "_note": "Keyed by the craft family's own verbs (referee.json families). made: the word for the finished thing; inputs: goods used up if carried (the first one held, one of it); helps: goods that, held, make the work go better; carried false: it stays where it was made; risk: what a failure can do to the maker; value_max: the most such a thing is worth (the plausibility budget may allow less); tool_kinds: kinds of things the maker made earlier that, carried and not botched, serve as a tool here (the work goes better and cites it).",
+      "carve": {"kind": "carving", "default": "a small carving", "made": "", "inputs": [], "helps": [], "value_max": 6, "risk": "cut", "tool_kinds": ["metalwork", "handiwork"]},
+      "mend": {"kind": "mending", "default": "a mended strap", "made": "mended", "inputs": ["rope"], "helps": ["rope"], "value_max": 4, "risk": null, "tool_kinds": ["sewing", "handiwork"]},
+      "repair": {"kind": "mending", "default": "a mended stool", "made": "repaired", "inputs": ["rope"], "helps": ["rope"], "value_max": 4, "risk": "cut", "tool_kinds": ["metalwork", "mending"]},
+      "fix": {"kind": "mending", "default": "a mended latch", "made": "mended", "inputs": [], "helps": ["rope"], "value_max": 4, "risk": null, "tool_kinds": ["metalwork", "mending"]},
+      "sew": {"kind": "sewing", "default": "a small pouch", "made": "", "inputs": [], "helps": [], "value_max": 5, "risk": null, "tool_kinds": ["mending", "carving"]},
+      "cook": {"kind": "food", "default": "a pot of simple stew", "made": "", "inputs": ["herb", "bread"], "helps": ["herb"], "value_max": 4, "risk": "burn", "tool_kinds": ["carving", "structure"]},
+      "brew": {"kind": "draught", "default": "a herbal draught", "made": "", "inputs": ["herb"], "helps": [], "value_max": 4, "risk": "burn", "tool_kinds": ["carving", "sewing"]},
+      "build": {"kind": "structure", "default": "a small shelter", "made": "", "inputs": ["rope"], "helps": ["rope"], "value_max": 8, "risk": "cut", "carried": false, "tool_kinds": ["metalwork", "mending"]},
+      "forge": {"kind": "metalwork", "default": "a handful of nails", "made": "", "inputs": [], "helps": [], "value_max": 8, "risk": "burn", "place_tags": ["craft"], "tool_kinds": []},
+      "bake": {"kind": "food", "default": "a loaf of bread", "made": "", "inputs": [], "helps": [], "value_max": 1, "risk": "burn", "place_tags": ["food", "craft"], "tool_kinds": ["carving", "structure"]},
+      "craft": {"kind": "handiwork", "default": "a small piece of handiwork", "made": "", "inputs": ["rope"], "helps": ["rope"], "value_max": 5, "risk": null, "tool_kinds": ["carving", "sewing", "mending"]}
+    },
+    "quality": {"success": "fine", "partial": "plain", "failure": "botched"},
+    "worn_words": ["torn", "broken", "wobbly", "cracked", "split", "worn", "loose", "bent", "ripped", "leaking", "frayed"],
+    "persuade_aims": {
+      "_note": "Keyed by the persuade family's own verbs (referee.json families): what the attempt is after.",
+      "haggle": "price", "bargain": "price", "negotiate": "price", "bribe": "favour", "flatter": "information", "charm": "information",
+      "plead": "favour", "persuade": "favour", "convince": "favour", "reason with": "favour"
+    },
+    "commitments": {
+      "discount": {"wording": "Will let {pc} have their next purchase {off} copper cheaper, within {days} days.", "success": {"off": 1, "days": 3}, "partial": {"off": 1, "days": 1}},
+      "favour": {"wording": "Owes {pc} a good turn, and means to do it within {days} days.", "success": {"days": 3}, "partial": {"days": 1}}
+    },
+    "gift_goods": [["bread", 1], ["herb", 1], ["torch", 1], ["rope", 1], ["ale", 1], ["arrow", 2]],
+    "wage": {"success": 2, "partial": 1, "min_purse": 4},
+    "regular": {"trust_at": 1, "off": 1},
+    "standing": {"_doc": "Conversation realism step 2 (MA-021): what a seller's own memory of the PC does to the terms of trade, read from the relationship axes the PC's deeds wrote (each relate event keeps its reasons). Broken trust or a grudge charges `surcharge` more and, past the refuse line, refuses service; goodwill (affection or trust) takes `fond_off` off a service (stock goods keep the regular's price, price_breaks: one break, never both). The deed that set it is cited on the payment. Greetings show the same memory. Hand-set; deferred to playtest.",
+                 "refuse_trust": -4, "refuse_resentment": 4, "surcharge_trust": -2, "surcharge_resentment": 2, "surcharge": 2,
+                 "fond_affection": 2, "fond_trust": 2, "fond_off": 1, "cold_greet_trust": -2, "cold_greet_resentment": 2, "wary_greet_fear": 1, "warm_greet": 1},
+    "custom_bonds": [["trust", 1]],
+    "initiative": {"favour_after_minutes": 60, "kindness_affection_at": 1, "kindness_deeds": 2, "kindness_chance": 0.5, "gossip_resentment_at": 2, "gossip_chance": 0.35,
+                   "kindness_summary": "{npc} presses something on the PC",
+                   "_gift_said": "How a hand-over to the PC is told (soak finding 2026-11-22: goods never arrive unseen). Presentation only.",
+                   "gift_said": {"bread": "a loaf of bread", "herb": "a bundle of herbs", "torch": "a torch", "rope": "a coil of rope", "ale": "a skin of ale", "arrow": "two arrows"},
+                   "gift_told": "{npc} presses {thing} into your hands.", "gossip": "{npc} has been telling people that {pc} is not to be trusted"}
+  }
+}

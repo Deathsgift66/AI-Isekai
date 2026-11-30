@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s09-disgraced-noble",
+   "source_digest": "726f3b8dea6cb52823f843148f71bbfa6c41f623396184999c938eeb6aacaa9e",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:13:51+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s09-disgraced-noble (4 people): \"Concrete cause, public reputation, actual legal status, resources and consequences. Distinguish loss of reputation from loss of title.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 4).",
+    "demographics_and_maturity": "Category 09: adults apparent >=18, adult visuals >=20 (NPC-19 floor met by every adult bracket); adult appearance targets are hard minimums (NPC-18) and never apply to minors; younger son/daughter stay minor-only under the existing convention. Plain range '25\u201370' compiled as hard bracket (25, 70); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, dwarf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; employer and household relationships need reciprocal records (gate 3), checked at household review rather than as a pair contract.",
+    "naming_visuals_and_safety": "Category 09: original first and family names, house identity and heraldry, finery matching actual wealth, no franchise names; minors PG, ordinary clothes, no adult-coded hooks.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "a91f1a40cb336a8d1c8c9d835e3d518ca1c0b735a67ea875a4cec3697209c3ec",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

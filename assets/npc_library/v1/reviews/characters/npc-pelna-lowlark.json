@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-pelna-lowlark",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:50:47+00:00",
+ "content_hash": "adc401d822a262edb48ad342dc7a536bf574ef4cb728d868b7dcf178b46442d3",
+ "contracts": {
+  "s27-stable-worker": "faea63070ad9ff8733f7215a4290ede32bdb2d97d080c360a7eb618e60fde5e4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "reviewer-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The never-asks shape overlaps Ottrel Skerrit's; the defect is raised on Ottrel's file. Minus one originality."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. Rule-3 reputation fix verified ('hare-kindred stable hand')."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-stable-worker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Stable hand at Merrigold's posting stable for four years on four copper a day (facts[0]).",
+   "source_standard_evidence": "Beastkin stable hand: handles the horses the men cannot, the carriage pair, the girth claim (facts[1],[2],[3]); female, apparent 22.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

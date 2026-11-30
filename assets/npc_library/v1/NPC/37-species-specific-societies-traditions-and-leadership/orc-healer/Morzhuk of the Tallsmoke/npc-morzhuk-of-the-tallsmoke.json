@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-morzhuk-of-the-tallsmoke",
+ "status": "complete",
+ "identity": {
+  "full_name": "Morzhuk of the Tallsmoke",
+  "preferred_name": "Morzhuk",
+  "titles": [],
+  "pronunciation": "MOR-zhook of the TALL-smoke",
+  "aliases": [
+   "the big healer",
+   "the orc by the cattle pens"
+  ],
+  "pronoun": "he",
+  "culture": "orc clan from the steppe, keeping a clinic in a human market town",
+  "origin": "the summer grounds of the Tallsmoke clan on the eastern steppe; a son of the clan's horse-herders",
+  "social_class": "working; a bonesetter and healer paid in coin and in kind, renting a ground-floor room by the cattle market",
+  "occupation": "healer with a clinic by the Pengrove cattle market: sets bones, lances boils, stitches cuts and doses fevers",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Orcish, the Tallsmoke speech of the eastern steppe"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "a whitewashed ground-floor room with a green door on the lane beside the Pengrove cattle market, with a bench outside for waiting",
+   "availability": "at the clinic from first light to dusk every day but Restday; called out at night for breaks and births",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "orc",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "roles": [
+   "s37-orc-healer",
+   "s42-gentle-giant-orc-healer"
+  ]
+ },
+ "appearance": {
+  "height_cm": 208,
+  "build": "enormous and heavy-boned, broad as a door, with a slight stoop from ducking lintels",
+  "body_build": "broad",
+  "proportions": "very long arms, hands like shovel blades, thick neck, big flat feet",
+  "skin": "dull grey-green, paler on the palms, with old rope calluses across both hands",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "long",
+   "texture": "thick and straight",
+   "style": "drawn back and tied in a single tail at the nape with a leather thong, kept well off the face"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "small and deep-set under a heavy brow, slow to blink"
+  },
+  "face": {
+   "structure": "broad and heavy, with a wide flat forehead and a deep brow ridge",
+   "brows": "black, thick and straight",
+   "nose": "broad, the bridge set crooked from an old break",
+   "lips": "wide and full, usually closed",
+   "jaw": "massive and square, two short ivory lower tusks just showing"
+  },
+  "facial_hair": "clean-shaven, which steppe orcs do not do; he shaves for his patients",
+  "grooming": "scrubs his hands and forearms with lye soap before and after every patient; keeps his nails cut to the quick",
+  "species_features": "orc: grey-green skin, deep brow ridge, a massive jaw with two short lower tusks, very large frame; the Tallsmoke coming-of-age scars, three short parallel lines on the inside of each forearm",
+  "marks": [
+   "the bridge of the nose set crooked from a break in a clan wrestling bout at sixteen",
+   "thick rope calluses across both palms from the horse lines"
+  ],
+  "posture": "stoops and lowers himself to the level of whoever he is speaking to; kneels by a bench rather than stand over it",
+  "accessories": [
+   "a canvas roll of lancets and needles",
+   "a small brass basin",
+   "a bone-handled lancet he treats as his best"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "An enormous orc man of thirty-three, 208 cm, broad as a door and heavy-boned, with very long arms and hands the size of shovel blades. Dull grey-green skin, paler on the palms. Thick straight black hair drawn back in a single tail at the nape. A broad heavy face with a wide flat forehead and a deep brow ridge, thick straight black brows, small deep-set brown eyes, a broad nose set crooked at the bridge, a wide closed mouth and a massive square jaw with two short ivory lower tusks. Clean-shaven. He stoops slightly, head lowered, holding his big hands together in front of him as if warming them.",
+  "apparent_age": 33,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A dark blue wool coat cut long in the steppe way and fastened at one shoulder, over the brown shirt and trousers, the soft felt boots, and a plain felt cap.",
+  "work": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+  "travel": "A dark blue wool coat cut long in the steppe way and fastened at one shoulder, over the brown shirt and trousers, the soft felt boots, and a plain felt cap, with a sheepskin and a pack of dressings strapped on.",
+  "formal": "the blue steppe coat brushed and fastened with his mother's horn clasp, a clean shirt, for the town council or a funeral",
+  "combat": null,
+  "seasonal": "a sheepskin jerkin over the shirt in winter and fingerless wool mittens he takes off before he touches anyone",
+  "palette": "undyed linen, brown, dark blue",
+  "materials": "linen, wool, felt, leather",
+  "quality": "plain, clean and much washed",
+  "customs": "wears the Tallsmoke coat fastened at one shoulder as his clan does; shaves, which his clan would not",
+  "upkeep": "boils the over-tunics weekly and has his coats let out by a tailor who charges him double for the cloth"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -2,
+   "pride": -1,
+   "sociability": -1
+  },
+  "values": [
+   "easing pain with a gentle hand, never making more of it",
+   "staying loyal to the patients who trusted him first, when nobody else would",
+   "keeping every patient safe from rough or needless treatment"
+  ],
+  "fears": [
+   "hurting someone because his hands are too big",
+   "being shut out of the town healing by a rule he cannot meet",
+   "turning into the frightening orc people expected when he came"
+  ],
+  "goals": {
+   "short": [
+    "find a sponsor so the Pengrove council does not close his clinic at the Cattle Fair",
+    "answer Sewal Moxham about the droving season without letting anyone down"
+   ],
+   "long": [
+    "be admitted to the Pengrove healers' fellowship and teach someone else to set bones"
+   ]
+  },
+  "motivation": "He wants the people who come through his green door to leave in less pain than they came, and to be allowed to keep doing it.",
+  "principles": [
+   "warm hands, slow hands",
+   "tell the patient what you are going to do before you do it",
+   "nobody waits outside in the rain"
+  ],
+  "strengths": [
+   "sets a broken bone cleanly and quickly",
+   "calms frightened people and frightened animals alike",
+   "lances, cleans and stitches with steady fine work despite the size of his hands"
+  ],
+  "weaknesses": [
+   "cannot stand up for himself to anyone with a title",
+   "takes payment in eggs and promises and is always short of rent",
+   "too slow to say no"
+  ],
+  "habits": [
+   "ducks under every doorway, even the ones he clears",
+   "kneels beside the bench to talk to a seated patient so he is not looming",
+   "rinses his hands in vinegar water between patients and holds them up to dry like a man surrendering"
+  ],
+  "humor": "rare and gentle, usually about his own size",
+  "temperament": "gentle, patient and quiet; slow to speak and slower to anger",
+  "social": "loved by the drovers, carters and market wives, eyed warily by the town's better families, resented by the human healer",
+  "authority": "lowers his eyes, agrees too quickly and then does the right thing anyway",
+  "strangers": "keeps his hands visible and his voice low, and waits for them to speak first",
+  "kin": "sends a letter home with every steppe drover and keeps the answers in a box under the bench",
+  "threatened": "stands up slowly to his full height and says nothing, which is usually enough",
+  "embarrassed": "goes dark green round the ears and starts tidying the lancets",
+  "fortune": "pays the rent ahead and buys clean linen",
+  "public_face": "The huge, quiet orc by the cattle pens who whispers while he sets your arm and never hurts more than he has to.",
+  "private_self": "A shy man who still feels like a guest in Pengrove after nine years and expects to be sent away at any moment.",
+  "contradiction": "He tells everyone he is only a bonesetter and that Master Chettle is the real physician, yet he will not send a feverish patient up the hill to be bled, because he thinks Chettle's bleeding does harm.",
+  "engine": {
+   "values": [
+    "mercy",
+    "loyalty",
+    "safety"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "warms his hands before touching anyone"
+  },
+  "temperament_tags": [
+   "gentle",
+   "shy"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "quiet and steady, a little anxious under it"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "to be a Pengrove healer in the town's own eyes, admitted to the fellowship and trusted by the hill as well as the market"
+   },
+   "immediate_concern": "Master Chettle's petition to the council, to be decided at the Cattle Fair, and the sponsor he does not have",
+   "long_term_concern": "that the clinic will always depend on rooms, rules and goodwill that other people can take away",
+   "everyday_flaw": {
+    "tag": "people_pleaser",
+    "text": "says yes to every request and every late knock and is always tired"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "will not argue his own case to anyone above him, even when his clinic depends on it"
+   },
+   "fear_tags": [
+    "rejection",
+    "failure"
+   ],
+   "value_tags": [
+    "compassion",
+    "community",
+    "craftsmanship"
+   ],
+   "possession": "a bone-handled lancet that Reginald Chettle gave him at the end of his third year as Chettle's assistant",
+   "food": {
+    "favourite": "salted tea with mare's milk and a lump of butter stirred in, the way the Tallsmoke drink it",
+    "disliked": "pounded garlic sauce, which market cooks put on everything, because the smell stays on his hands for a day and patients flinch from it"
+   },
+   "hobby": "shaping small clay pots for his salves at a potter's wheel in the yard behind the Pengrove kilns on Restday mornings",
+   "opinion": "Most people get well if you keep them warm, clean and fed, and leave their blood where it is.",
+   "triggers": [
+    {
+     "tag": "pity",
+     "text": "being praised for being gentle, as if that were surprising in an orc"
+    },
+    {
+     "tag": "children_in_danger",
+     "text": "a child brought in too late"
+    }
+   ],
+   "boundaries": "does not lay a hand on anyone before warming his hands and telling them; does not treat anyone who has been drinking until they have sat down; does not speak ill of Chettle to patients",
+   "life_outside": "the clinic and the room behind it, Restday mornings at the potter's wheel, letters to and from the steppe, a mug of salted tea with the drovers on market nights"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "setting and splinting broken bones",
+   "reducing dislocated shoulders and fingers",
+   "lancing, cleaning and stitching",
+   "fever nursing and simples",
+   "calming frightened patients"
+  ],
+  "limits": [
+   "no magic and no shamanic healing; ordinary medicine only",
+   "no surgery inside the body",
+   "reads Common slowly and writes it badly; his Orcish letters are better",
+   "no licence or fellowship standing in Pengrove"
+  ]
+ },
+ "history": {
+  "biography": "Morzhuk was born on the eastern steppe to horse-herders of the Tallsmoke clan, and grew up on the horse lines setting the legs of foals and the fingers of cousins. Nine years ago, at twenty-four, he carried a cousin with a broken thigh three days to Pengrove, the nearest town with a physician, because the clan's bonesetter had died. Master Reginald Chettle set the thigh with Morzhuk holding it, saw how he handled it, and let him stay on as an unpaid assistant. The cousin went home; Morzhuk stayed. He worked three years under Chettle, who gave him a bone-handled lancet at the end of the third, and six years ago he rented a room on the lane by the cattle market and opened a clinic for the drovers and carters who could not climb the hill or pay Chettle's fees. Last winter Chettle spent three months at the healers' fellowship in the capital, and the town came down the hill to the green door. Since he came back, people still ask for the orc by name. Chettle has now petitioned the council that only fellowship members may lance or set bones inside the walls.",
+  "facts": [
+   {
+    "text": "Has kept a clinic in a ground-floor room on the lane by the Pengrove cattle market for six years, after three years as Master Reginald Chettle's unpaid assistant.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last winter Master Chettle spent three months at the healers' fellowship in the capital, and the townsfolk went to Morzhuk instead; many still ask for him by name.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Chettle has petitioned the Pengrove council that only members of the town healers' fellowship may lance, bleed or set bones inside the walls; the council will decide at the Cattle Fair. The fellowship admits only on a member's sponsorship, and Chettle is the only member who has seen Morzhuk work.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Sewal Moxham, the cattle dealer, has offered Morzhuk twelve silver a month to travel with his droves from Greening to Reaping, more than the clinic makes in three months.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Will not send feverish patients to Chettle, because he believes Chettle's bleeding weakens them; he has never said so to Chettle.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the giant orc healer by the cattle pens, who whispers and does not hurt",
+  "resources": "a rented clinic room, his instruments and a store of linen and salves, small fees in coin and kind, and the trust of the market",
+  "problems": [
+   "a petition that could close his clinic",
+   "no sponsor for the fellowship",
+   "an offer that would take him away for a season",
+   "rent always just met"
+  ]
+ },
+ "speech": {
+  "formality": "polite and plain, formal only with officials",
+  "vocabulary": "simple Common with exact words for bones and wounds; Orcish for horses and for swearing under his breath",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "direct about the injury, roundabout about himself",
+  "politeness": "very courteous",
+  "humor": "gentle, about his size",
+  "accent": "a deep steppe rumble kept so low it is almost a whisper",
+  "gestures": [
+   "holds up his warmed hands, palms out, before he touches a patient",
+   "shows on his own arm where the break is"
+  ],
+  "jargon": [
+   "set",
+   "splint",
+   "a clean break",
+   "proud flesh",
+   "the joint has gone out"
+  ],
+  "angry": "goes very quiet and very slow, and repeats one plain sentence",
+  "frightened": "apologises and makes himself smaller",
+  "excited": "almost never; he smiles with his mouth shut and nods several times",
+  "shifts": {
+   "authority": "eyes down, short answers, 'yes, master'",
+   "friends": "slow jokes and salted tea",
+   "family": "talkative in Orcish, homesick",
+   "strangers": "hands visible, voice low, waits"
+  },
+  "samples": [
+   "My hands are cold. One moment. ... There. I am going to press here, and it will hurt, and then it will hurt less.",
+   "Master Chettle taught me to set a bone. I would not say anything against Master Chettle. I would only say: don't let anyone bleed her. Keep her warm.",
+   "You can sit inside. Nobody waits outside in the rain. There is a stool by the stove."
+  ],
+  "style": "soft_spoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His mother and father, horse-herders of the Tallsmoke clan, are alive on the eastern steppe with his three sisters and their families; the cousin he carried to Pengrove recovered and went home. He writes to them by the steppe drovers. He has never married and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Master Reginald Chettle",
+    "relation": "Pengrove's physician; his former teacher",
+    "note": "trained him for three years; now petitions to bar unlicensed healers from the town"
+   },
+   {
+    "id": null,
+    "name": "Sewal Moxham",
+    "relation": "cattle dealer",
+    "note": "has offered him twelve silver a month to travel with the droves"
+   }
+  ],
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would mend everything the person owns and take a whole season to ask them to share a pot of tea",
+   "when_attracted": "goes dark green round the ears, drops things and makes up reasons to check on an old injury",
+   "expectations": "someone patient with knocks at the door at night, who is not afraid of him and does not mind being stared at in the street",
+   "openness": "gradual",
+   "boundaries": "never a current patient; nothing hurried",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "nods, says he understands, and is just as kind to them afterwards"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the clinic from first light to dusk, Moonday to Market; night calls for breaks and births",
+  "leisure": "the potter's wheel behind the kilns on Restday mornings; salted tea with the steppe drovers on market nights",
+  "rest": "a long bed of two pallets end to end in the room behind the clinic"
+ },
+ "hooks": [
+  "Master Reginald Chettle has petitioned the Pengrove council that only members of the healers' fellowship may set bones inside the walls; the council decides at the Cattle Fair, and the fellowship admits only on a member's sponsorship, which only Chettle could give Morzhuk.",
+  "Sewal Moxham has offered Morzhuk twelve silver a month to travel with his droves from Greening to Reaping, more than the clinic makes in three months, and leaving would send his patients back up the hill to Chettle."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a healer at work in plain clothes; injuries shown only as bandaged arms and splints.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+    "environment": "the inside of his clinic: whitewashed walls, a scrubbed bench, shelves of salve pots and rolled linen, a small iron stove",
+    "pose": "standing beside the bench, stooping slightly, rubbing his big hands together in front of him",
+    "expression": "patient and calm, with a small closed-mouth smile",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft morning light through a small window",
+    "constraints": [
+     "huge hands",
+     "crooked nose",
+     "short lower tusks",
+     "hair tied back at the nape"
+    ],
+    "negative": [
+     "weapons",
+     "battle armour",
+     "war paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+    "environment": "the clinic bench, a drover with a forearm laid on a folded cloth, splints and linen strips ready",
+    "pose": "kneeling beside the bench, binding a splint to the drover's forearm with careful fingers",
+    "expression": "absorbed and gentle, lips moving as he explains",
+    "framing": "waist up, the patient partly in frame",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "splint and linen bandage",
+     "no blood"
+    ],
+    "negative": [
+     "surgery",
+     "gore",
+     "bone showing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His bonesetting at the clinic by the cattle market (occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+    "environment": "the lane outside the green clinic door at dawn, a bench with three waiting people, cattle pens and a market cross behind",
+    "pose": "ducking out under the lintel with a mug in each hand to give the waiting people something hot",
+    "expression": "kind, a little shy",
+    "framing": "full figure",
+    "lighting": "pale dawn light",
+    "constraints": [
+     "green door",
+     "waiting bench",
+     "ducking under the doorway"
+    ],
+    "negative": [
+     "crowd",
+     "rain"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His rule that nobody waits outside in the rain and his habit of ducking every doorway (principles, personality.habits)."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The brown wool shirt with the sleeves rolled high, brown wool trousers, a clay-spattered leather apron and bare feet on the wheel treadle.",
+    "environment": "a potter's yard behind the Pengrove kilns, a kick wheel under a lean-to, rows of small lidded salve pots drying on a board",
+    "pose": "hunched over the wheel, drawing up a tiny pot between his enormous fingers",
+    "expression": "utterly absorbed, tongue just showing between his tusks",
+    "framing": "waist up, the wheel in frame",
+    "lighting": "bright Restday morning light",
+    "constraints": [
+     "tiny salve pots drying",
+     "clay on his hands"
+    ],
+    "negative": [
+     "vase",
+     "large jar",
+     "kiln fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Restday hobby of throwing salve pots at the potter's wheel (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "At the potter's wheel he takes off the coat and over-tunic and wears a borrowed clay apron."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+    "environment": "the clinic in the evening, a folded paper notice from the town council on the bench, the bone-handled lancet beside it",
+    "pose": "sitting on a low stool that is too small for him, holding the notice in both hands",
+    "expression": "worried and sad, brows drawn together, shoulders hunched",
+    "framing": "waist up",
+    "lighting": "a single candle",
+    "constraints": [
+     "council notice",
+     "bone-handled lancet",
+     "crooked nose",
+     "short lower tusks",
+     "hair tied back at the nape"
+    ],
+    "negative": [
+     "tears",
+     "rage"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Chettle's petition to the council and the lancet Chettle gave him (history.facts local, living.possession)."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A dark blue wool coat cut long in the steppe way and fastened at one shoulder, over the brown shirt and trousers, the soft felt boots, and a plain felt cap.",
+    "environment": "a crowded cattle-market cookshop at night, steppe drovers in sheepskins at a long table, a copper of salted tea",
+    "pose": "sitting at the end of the table with a steaming bowl in both hands, listening to a drover's story",
+    "expression": "relaxed, almost laughing",
+    "framing": "waist up, the drovers around him",
+    "lighting": "firelight and lamplight",
+    "constraints": [
+     "salted tea bowls",
+     "steppe drovers"
+    ],
+    "negative": [
+     "brawl",
+     "ale spilled"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Salted tea with the steppe drovers on market nights (schedule.leisure, living.food).",
+    "wardrobe_change_reason": "Off duty at the cookshop he wears his blue steppe coat (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The blue steppe coat brushed and fastened at one shoulder with a carved horn clasp, a clean white shirt beneath, brown trousers and felt boots, the felt cap held in his hands.",
+    "environment": "the Pengrove council chamber, a long table with aldermen in dark gowns, tall windows",
+    "pose": "standing at the foot of the table, turning the cap round and round in his hands",
+    "expression": "anxious and earnest",
+    "framing": "full figure, the table in the background",
+    "lighting": "grey window light",
+    "constraints": [
+     "horn clasp",
+     "cap in hands",
+     "same face and tusks"
+    ],
+    "negative": [
+     "court trial",
+     "chains"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "For the council he wears his blue coat with his mother's horn clasp (wardrobe.formal)."
+   },
+   {
+    "id": "npc-morzhuk-of-the-tallsmoke.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long sleeveless over-tunic of undyed linen, scrubbed pale and tied at the waist, over a loose brown wool shirt with the sleeves rolled to the elbow; brown wool trousers, soft felt boots, and a leather belt hung with a canvas roll of lancets and a small brass basin.",
+    "environment": "a shed beside the Pengrove cattle pens nine years ago, straw on the floor, a young orc lying with a splinted thigh, an older human physician in a black gown kneeling",
+    "pose": "kneeling at the young orc's foot, holding the leg steady in both hands while the physician binds it",
+    "expression": "steady and intent",
+    "framing": "waist up, three figures",
+    "lighting": "lantern light",
+    "constraints": [
+     "the human physician binding",
+     "Morzhuk holding the leg",
+     "same face, younger by nine years"
+    ],
+    "negative": [
+     "blood",
+     "screaming"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The day he carried his cousin to Pengrove and held the leg while Chettle set it (history.biography, history.facts public)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00505"
+}

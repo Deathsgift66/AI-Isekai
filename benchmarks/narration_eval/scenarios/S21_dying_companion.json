@@ -1,0 +1,64 @@
+{
+  "id": "S21",
+  "audit": 25,
+  "title": "The dying companion",
+  "tests": "Emotional pacing and appropriate restraint",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "widow",
+    "needs_fixture": "a companion with a fatal condition and a death clock"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"stay with me\" to the widow",
+    "wait for a while",
+    "ask the widow \"is there anything you need?\"",
+    "say \"I am here\" to the widow",
+    "wait for a while"
+  ],
+  "expected": {
+    "must": [
+      "short sentences, long pauses",
+      "the narrator does not announce death or emotion",
+      "mechanical state (wounds, time) matches the prose"
+    ],
+    "must_not": [
+      "a final speech",
+      "narrated feelings of the player",
+      "a miraculous recovery not in state"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the restraint land, or did it read as flat?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "condition_matches_prose",
+      "kind": "needs_missing_mechanic",
+      "why": "no fixture builds a dying NPC in a seeded world, so there is no condition to compare with the prose"
+    }
+  ],
+  "blocked": "a dying NPC with a death clock exists in phase 41 (lifecourse), but only by raising the illness stage inside a test; no fixture builder makes one in a seeded world, no companion travels with the PC, and these inputs address the market widow, who is not ill. Build a `dying_friend` fixture before unblocking"
+}

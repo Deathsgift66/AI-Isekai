@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-treasa-fairhurst",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:57:21+00:00",
+ "content_hash": "9f267a2628061282a8c14844e8857ea564c364ec5573dbf553839b898faa53d9",
+ "contracts": {
+  "s13-defense-advocate": "d1b4c7d8655968230704f59176b188603e4652168e377309d1db53a1e525fb87"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 now matches facts[2] (pushing his master); the alderman and the city's belief are gone from the hook."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s13-defense-advocate": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Defence advocate of the Ambleford Inn twelve years, forty-one acquittals (facts[0]); defending Rennold Wadlow at the summer assize (facts[2]).",
+   "source_standard_evidence": "Motif index 1: ambitious advocate taking the case nobody will; client confidence she will not break (facts[5]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

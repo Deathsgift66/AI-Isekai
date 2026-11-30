@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-zimzebo-dewstill",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:42:28+00:00",
+ "content_hash": "11d343c0fc54e76ba2feea7b286647848154fbfe11db5363e4c4851265b71a32",
+ "contracts": {
+  "s18-perfumer": "d27040b60bae572c4d01268bcd531219a784ea78c478c56e312587a8df2de6e4",
+  "s44-business-partners-with-a-long-rivalry": "395cc06b875dbe27d47bb32f58505e2bc199d317df7352d035b1d10e3a81031b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-rishun",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-rishun-zumrad (0.188, same role): different device, rivalry and hooks. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-perfumer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Distils and blends scent in the still-room of the shop he has shared with Wenriel for twenty-two years; names each scent for a person; Orvilla his best seller (facts[0-3]).",
+   "source_standard_evidence": "Original signature scenes, ordinary flower, resin and herb oils, nothing hazardous; eccentric gnome perfumer motif.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-business-partners-with-a-long-rivalry": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal business_partner link with Wenriel Holtander; shared shop and the buy-out clause at the Thaw Day valuation (facts[0-1]).",
+   "source_standard_evidence": "Actual joint business, rivalry and resources; not romantic; artisan partners motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

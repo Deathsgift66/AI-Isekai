@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tarzim-juhaim",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:32:11+00:00",
+ "content_hash": "746debb0e38ac47182280bf824cd9df0d8fabab708cb8045d04b7644131ed5c2",
+ "contracts": {
+  "s46-royal-menagerie-keeper": "f8948b92e32a17b4f0d0a10ed465e3742341289a22d7b25b4f4b6acbc5406e6f"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: v04 clothing now the peacock-blue court coat with egret plume; v08 has the plain under-keeper's coat with a change reason; sash moved from blue to pomegranate red in every slot, master and palette."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-royal-menagerie-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "royal menagerie keeper: keeps the royal aviary of the palace of Zahrabat, two hundred birds from parrots and songbirds to the king's hunting falcons, with four under-keepers; Tarzim Juhaim has kept the royal aviary of Zahrabat for fourteen years: two hundred birds from parrots and songbirds to the king's hunting falcons, with four under-keepers.",
+   "source_standard_evidence": "Motif 1 'aviary keeper' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

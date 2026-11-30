@@ -1,0 +1,140 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s01-guild-receptionist",
+   "source_digest": "ebf1ffeea7689fe4ea1150b34eb2077908d966f6d4b7760020d90324c4b52fc4",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:08:39+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    }
+   ],
+   "quotas": [
+    {
+     "id": "adult_receptionist_presentation",
+     "minimum": 39,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "identity.age",
+       "op": "gte",
+       "value": 18
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        28
+       ]
+      },
+      {
+       "field": "identity.life_stage",
+       "op": "in",
+       "value": [
+        "young_adult",
+        "adult",
+        "middle_aged",
+        "elder"
+       ]
+      }
+     ],
+     "evidence": "reviewed_beautiful_presentation",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "attractive_open_single_receptionist",
+     "minimum": 36,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        28
+       ]
+      },
+      {
+       "field": "relationships.availability.status",
+       "op": "eq",
+       "value": "single"
+      },
+      {
+       "field": "relationships.availability.interest",
+       "op": "eq",
+       "value": "open"
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_romance_candidate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 19: Guild Receptionist, 48 people. Standard: \"At least 39 beautiful adult women aged 20\u201328 apparent; other nine varied adults. All listed archetypes represented without making looks or flirtation a substitute for competence. Tasteful fitted guild uniform, badge, desk ledger; varied hairstyles, faces, figures and voices.\". Draft carries adult_receptionist_presentation >=39 (female, apparent 20-28, evidence reviewed_beautiful_presentation) for 'At least 39 beautiful adult women aged 20-28 apparent' (ceiling of 80% of 48) and the owner 75% romance quota attractive_open_single_receptionist >=36 (single, open, presentation attractive, reviewed_romance_candidate, adult_only). Executable quotas after review: adult_receptionist_presentation>=39 [reviewed_beautiful_presentation]; attractive_open_single_receptionist>=36 [reviewed_romance_candidate].",
+    "demographics_and_maturity": "Section 01: all guild staff adults (actual age >= max(18, species adult_at)); apparent-age column '20\u201328 dominant' is qualified ('dominant'); the majority is already implied by the joint quota adult_receptionist_presentation>=39 of 48 inside [20, 28] (merge by implication), plus NPC-19 floor apparent_age >=20; not a hard bracket, correctly.",
+    "canonical_species_and_world_features": "Favored species 'human; high_elf; wood_elf; half_elf; beastkin; dark_elf; demonkin' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "10 motifs (Warm cheerful heroine-like attendant; composed elegant elf; shy but competent clerk; strict no-nonsense beauty; energetic cat or fox beastkin; teasing witty attendant; cool reserved dark elf; kind hardworking ordinary clerk; older career clerk; male professional) each minimum 1; sum 10 <= qty 48, leaving 38 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational); guild staff role boundaries stated by the row; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 01: original culturally differentiated names, no repeated first names within role, late-medieval uniforms, no scandalous workplace clothing; master NPC-10 image rules apply unchanged; row adds: 'Tasteful fitted guild uniform, badge, desk ledger'",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'All listed archetypes represented without making looks or flirtation a substitute for competence' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [
+    {
+     "id": "beauty-not-availability",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Section 01 says receptionist beauty does not imply romantic availability; the separate 36/48 availability quota is the owner's later explicit ruling (master standard), so both stand."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "7236f9010ca58115fab12fa844533de9b3f059ade347ca49c4bac033c29aacbe",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

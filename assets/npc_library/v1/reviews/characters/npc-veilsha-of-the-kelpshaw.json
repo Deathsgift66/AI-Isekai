@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-veilsha-of-the-kelpshaw",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:41:57+00:00",
+ "content_hash": "cd5cf72a0f4f590af2a7dcf12e0f9408e8466fb9f109b6651d92ae5688df0fe1",
+ "contracts": {
+  "s28-pearl-diver": "1f8532ebac66a0f66552323a8582e0ab0e4ffb4cb54ea912db35f1f999d1d3e6",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "pair-pending",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The s33 pair is not re-recorded: Hoalun's drift hobby is assigned a fix (near-copy of Renjo's tide-stones). Veilsha's file needs no change."
+  },
+  {
+   "id": "premise-deepest",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-deepest-of-the-pearlbed (0.207, same role, words diving/oyster): different shoal, conflict and hooks. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-pearl-diver": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sixty years diving the Drop, twenty fathoms beyond the outer mole; takes only mature shells under the shoal's rule; thirty years selling to Pirrin Quillary (facts[0-1], abilities.limits).",
+   "source_standard_evidence": "Actual habitat, permitted collection and limited supply (three or four good pearls a month); no automatic breath-holding: her time down has shortened by a third and she blacked out; merfolk pearl collector motif.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married ninety-eight years to Hoalun (reciprocal spouse links, both married/unavailable), shared ledge in hh-kelpshaw-grotto; forty years in his post and thirty with one jeweller agree in both files.",
+   "source_standard_evidence": "Two consenting adults with independent lives: his council work, her diving; dual-career partners motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

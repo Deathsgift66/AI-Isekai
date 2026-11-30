@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-ailith-brennard",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:46:19+00:00",
+ "content_hash": "cbfe01879375e2be726e500ceea282cc2aedd0c377f0d55b67dfcdf631fd0753",
+ "contracts": {
+  "s06-noble-etiquette-instructor": "dd922ede8a02908d59bd7cb95927a15e572cc6d04e42e91cbefc8dd19de5764e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Favourite smoked trout with horseradish duplicates npc-gwenlor-tirallach (horseradish is in six library profiles; -1 originality, accepted as an ordinary food)."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 pose now keeps the ruler under one arm; no contradiction."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s06-noble-etiquette-instructor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Mistress of Deportment at Carrowmede for eight years, teaching noble first-years etiquette, precedence and forms of address (facts[0]); the long gallery and the ruler.",
+   "source_standard_evidence": "Half-elf woman 45, apparent 36, raised between a baron's table and a dark elf contract house (facts[1]); diplomatic half-elf tutor motif. Divorced, open, attractive, cautious_guarded and not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

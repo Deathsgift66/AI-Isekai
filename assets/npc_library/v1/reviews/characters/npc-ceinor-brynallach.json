@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ceinor-brynallach",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:34:28+00:00",
+ "content_hash": "18c596c656b8d9b6b07d4d013e4b62de763ac65ef520d60c7236689b4974a7da",
+ "contracts": {
+  "s40-political-manipulator": "7374d376f642b79d3bb71850cce30a805dd76acdbd08ba3405e7338f18f9402d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-grisold",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-grisold-pilsworth (paid satirist): Ceinor is a sincere official who believes her proclamations, scapegoating a quarter on one witness; motive, office and hooks differ. Accepted."
+  },
+  {
+   "id": "name-morlais",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Morlais echoes a Welsh river and castle name; used as a side surname in one profile only. Accepted, small naming deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-political-manipulator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Crier-Master of Pentrellan who writes the noon proclamations and the council's broadsheet, and used it to make a scuffle into the Corn Riot blamed on beastkin porters (facts[0],[1]).",
+   "source_standard_evidence": "Propaganda-minded official: actual office and influence, no control of the council; her own notes contradict her, and she now drafts the case to close the beastkin market (facts[2],[3],[4],[5]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

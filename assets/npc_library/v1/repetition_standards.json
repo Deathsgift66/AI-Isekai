@@ -1,0 +1,77 @@
+{
+ "_doc": "Library-wide repetition warnings (production_quality.repetition_findings). Warnings only, never errors. A key is counted once per profile; foods and hobbies count under their head key and a near key (same dish or pastime in other words); a warning fires when more than max_profiles profiles share it. Plot-device phrases are regular expressions matched case-insensitively against every text field of a profile.",
+ "food": {
+  "max_profiles": 2,
+  "_ingredients_doc": "Distinctive ingredients that count wherever they appear in a liked or disliked food (regular expressions, case-insensitive), for a regional ingredient repeated across different dishes. Generic staples and seasonings are never listed.",
+  "ingredients": {
+   "lingonberries": "\\blingonberr(?:y|ies)\\b",
+   "cloudberries": "\\bcloudberr(?:y|ies)\\b"
+  }
+ },
+ "hobby": {
+  "max_profiles": 2
+ },
+ "concept": {
+  "max_profiles": 2,
+  "_doc": "Concepts from contracts/repetition_concepts.json: one hobby, food or possession in any wording (kites flown or built, skiffs rowed or raced) counts once per profile under 'concept:<id>'; a warning fires when more than max_profiles profiles share it."
+ },
+ "plot_devices": {
+  "max_profiles": 2,
+  "phrases": {
+   "lives with her sister": "\\blives with (?:her|his|their) (?:\\w+ )?sister\\b",
+   "never mentions it again": "\\bnever mentions? it again\\b",
+   "does not raise it again": "\\b(?:does not|doesn't|did not|didn't|never) raises? it again\\b",
+   "red to the ears": "\\b(?:red|pink|scarlet|crimson) to the (?:tips of (?:her|his|their) )?ears\\b",
+   "secretly kind": "\\bsecretly (?:kind|soft|gentle|tender)(?:-hearted)?\\b"
+  }
+ },
+ "grandfathered": {
+  "note": "approved before NPC-30 device checks; owner may order retro-fix (owner decision 2026-11-26). Grandfathered profiles still count toward the cap; any profile not listed is enforced.",
+  "items": {
+   "disliked food:fish river": [
+    "npc-bruzha-of-the-kettle-ford",
+    "npc-kethraz-of-the-obsidian-line",
+    "npc-vesrik-thalaneth",
+    "npc-zharessa-of-the-cinder-line"
+   ],
+   "disliked food:herring": [
+    "npc-halwin-isvaren",
+    "npc-lissa-brackley",
+    "npc-oswin-fennimore"
+   ],
+   "disliked food:oyster": [
+    "npc-gilda-shearwater",
+    "npc-linnet-scrope",
+    "npc-nasruma-sufan"
+   ],
+   "disliked food:turnip": [
+    "npc-mabbel-marrowdale",
+    "npc-nell-rushford",
+    "npc-nolsa-brightrow",
+    "npc-rasselin-quillhollow",
+    "npc-skeer-of-the-swiftrock-flight"
+   ],
+   "liked food:black pudding": [
+    "npc-cowslip-of-the-bloom-court",
+    "npc-hamon-bellweather",
+    "npc-osgar-wenlow",
+    "npc-torbek-gunvarsson-of-clan-ostrand"
+   ],
+   "liked food:flatbread rye": [
+    "npc-bror-ulmsson-of-clan-haddrek",
+    "npc-eskil-vegsen",
+    "npc-ragvei-hollesdotter"
+   ],
+   "liked food:mussel": [
+    "npc-gurzak-kell",
+    "npc-hedwen-pindar",
+    "npc-ulei-of-the-bladderwrack"
+   ],
+   "liked food:pear": [
+    "npc-ilthea-merriott",
+    "npc-lisanvel-of-house-varethiel",
+    "npc-wilbern-brannish"
+   ]
+  }
+ }
+}

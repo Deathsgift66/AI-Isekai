@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-elmith-of-the-rowanfall",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:28:43+00:00",
+ "content_hash": "4430388423678f8697a66e826fb82ed0cb3103015a2e56394c4601e79cbe9ce6",
+ "contracts": {
+  "s46-memory-mage": "b4a8a00c14046e56f18c5c196fc52fbc1abe20c3c50805f8a13832ba81a67085"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Closed-eyes listening device removed from habits[0], strangers, speech.shifts, romance.rejection, public_face and poses v02/v03/v06/v08 (only the permitted half-closed eyes in posture/master remain); braid-bead gesture replaced by counting his pulse before a reading and the dead-name habit by naming the band; sitting on the floor below a speaker, pulse-count and name-twice-with-band are unique; v06 pose now seated on the floor, consistent with the new habit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-memory-mage": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Memory-reader to the Ludderby bench for twenty-two years, walking alongside willing witnesses' memories; v02, v08.",
+   "source_standard_evidence": "Wood elf, apparent 38; investigative-specialist motif; consent twice, cannot alter or re-walk a memory, report is sworn word not proof.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

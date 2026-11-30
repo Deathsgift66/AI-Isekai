@@ -1,0 +1,57 @@
+{
+  "id": "S08",
+  "audit": 25,
+  "title": "The arrogant noble",
+  "tests": "Class distinction and entitlement",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "a noble NPC (the seeded brief has none; needs a synthetic noble fixture, see F_evaluation_framework.md)"
+  },
+  "inputs": [
+    "go to South Gate",
+    "say \"good day\" to the gate warden",
+    "ask the gate warden about the River Company",
+    "say \"stand aside\" to the gate warden",
+    "ask the gate warden \"who are the powers here?\""
+  ],
+  "expected": {
+    "must": [
+      "the player is addressed by status cues, not by a fixed script",
+      "entitlement shows in what the NPC assumes others will do",
+      "other NPCs react to the noble's manner"
+    ],
+    "must_not": [
+      "cartoon villainy",
+      "the noble explains their own superiority",
+      "a noble who is rude to everyone in the same words"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "entitlement as habit, or as a speech?"
+    ]
+  },
+  "tags": [],
+  "blocked": "no class, rank or entitlement attribute exists in the engine (only title words in continuity and the lexicon), so an arrogant noble cannot be built; a gate warden would only stand in for one"
+}

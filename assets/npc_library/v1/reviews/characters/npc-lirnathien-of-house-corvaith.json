@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-lirnathien-of-house-corvaith",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:27:16+00:00",
+ "content_hash": "ba95aadd7b0c74b58c1f3d92facb7d8b0482be314f612aaa75ba802c2ca862f6",
+ "contracts": {
+  "s18-glovemaker": "e0bd418ef412a6862193f879737f8835bbf29967b8bfe0bf09d9bb0da3668c16"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: slot 05 is now her reading the house's sealed letter in the cutting room, an event that has happened (facts[1] and biography now say the order came by sealed letter); Yewlen no longer appears before Thaw Day; slot 05 clothing still equals slot 01."
+  },
+  {
+   "id": "b8-6-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewed_romance_candidate: open, attractive, single adult (apparent 28) with shy_flustered romance fields that fit her reserve; credible."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s18-glovemaker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cuts and sews kid gloves fine enough to fold into a walnut shell for House Corvaith and a few court ladies (biography, facts[0]).",
+   "source_standard_evidence": "Motif 2 elven fine glove artisan: a century of house gloves, the ordered apprentice and Lady Saphrine's pair.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-wisp-pollenby",
+ "status": "complete",
+ "identity": {
+  "full_name": "Wisp Pollenby",
+  "preferred_name": "Wisp",
+  "titles": [],
+  "pronunciation": "WISP POLL-en-bee",
+  "aliases": [
+   "the Threeways keeper",
+   "Birdbook"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 33,
+  "life_stage": "young_adult",
+  "species": "halfling",
+  "culture": "halfling shallows, keeping a roadside shrine",
+  "origin": "the Pollenby burrow in Puddock Hollow, a halfling village of the Shallows",
+  "social_class": "poor; keeps the shrine on a flour allowance and a borrowed hut from the village moot",
+  "class_band": "poor",
+  "occupation": "keeper of the Threeways hearth-shrine",
+  "roles": [
+   "s14-shrine-keeper"
+  ],
+  "engine_role": "chapel keeper",
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "road",
+    "village"
+   ],
+   "site": "the Threeways hearth-shrine, where the Puddock road, the salt road and the mill road meet below Puddock Hollow",
+   "availability": "at the shrine from dawn to dusk most days; baking in the hut beside it on Moonday and Thornday mornings; at the village moot on the last Market day of the month",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 30,
+  "height_cm": 104,
+  "build": "small and light-boned for a halfling, quick and poised, with neat graceful movements like a bird on a branch",
+  "body_build": "slight",
+  "proportions": "narrow shoulders, small quick hands, tough bare feet with a little curly hair on top",
+  "skin": "fair skin browned by the road, a scatter of freckles on the forearms",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "pale straw-fair",
+   "length": "shoulder length",
+   "texture": "fine and tightly curled",
+   "style": "a cloud of curls pushed back under a faded blue kerchief, a few always escaping at the temples"
+  },
+  "eyes": {
+   "color": "light hazel flecked with gold",
+   "shape": "wide-set and slightly hooded, often half closed when she listens"
+  },
+  "face": {
+   "structure": "small and pointed, with a narrow chin",
+   "brows": "pale and feathery, set high",
+   "nose": "small and tip-tilted",
+   "lips": "thin and mobile, often pursed in a soundless whistle",
+   "jaw": "fine and narrow"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling: small sturdy-footed frame, tough bare feet with curly hair on top, quick hands",
+  "marks": [
+   "a burn scar across the inside of the left forearm from the hut's bread oven",
+   "freckles on the forearms"
+  ],
+  "posture": "upright and poised, head tilted to one side as if listening, weight light on the balls of her feet",
+  "grooming": "clean and floury; picks burrs out of her curls with her fingers",
+  "accessories": [
+   "a twig broom",
+   "a pencil stub on a cord",
+   "a stitched daybook in a canvas satchel",
+   "a wren feather tucked in the kerchief"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A slight, graceful halfling woman of thirty-three who looks about thirty, 104 cm, light-boned and poised with small quick hands and tough bare feet. A cloud of fine, tightly curled pale straw-fair hair pushed back under a faded blue kerchief with a wren feather in it, curls escaping at the temples. Wide-set, slightly hooded light hazel eyes flecked with gold under pale feathery brows; a small pointed face, a tip-tilted nose, thin mobile lips and a narrow chin. Fair skin browned by the road, freckles on the forearms, a burn scar inside the left forearm. She wears a sage-green linen dress, a floury oatmeal apron, a cord belt with a pencil stub, and carries a twig broom.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A brown wool skirt and a cream smock with a darned blue waistcoat, the faded blue kerchief, a satchel for her daybook, bare feet.",
+  "work": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+  "travel": "a hooded brown cloak too long for her, pinned up at one side, and her satchel; she will not wear shoes on the road",
+  "formal": "a primrose-yellow linen dress with a white collar and a straw hat with green ribbons, worn to the village moot and to weddings",
+  "combat": null,
+  "seasonal": "in winter a quilted green jerkin over the dress and knitted foot-wraps on the coldest mornings",
+  "palette": "sage green, oatmeal, faded blue, primrose",
+  "materials": "linen, wool, straw",
+  "quality": "plain and patched, washed often",
+  "customs": "Shallows halflings go barefoot by custom; the shrine keeper's apron is never taken off while bread is on the shelf",
+  "upkeep": "washes the apron every evening and dries it on the shrine's hawthorn"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": -1,
+   "sociability": 0
+  },
+  "values": [
+   "the shrine's spirit and the old hearth-keeping: a share set aside for whoever comes next",
+   "bread for anyone who needs it, kind or rude, halfling or drover",
+   "keeping the shrine her own way, birds and all"
+  ],
+  "fears": [
+   "the birds falling silent at the Threeways",
+   "being sent back to the burrow to bake for her mother"
+  ],
+  "goals": {
+   "short": [
+    "keep the moot from cutting the flour allowance",
+    "stop the road warden moving the shrine"
+   ],
+   "long": [
+    "fill a daybook for every year she keeps the shrine",
+    "prove, if only to herself, that the birds really answer"
+   ]
+  },
+  "motivation": "She wants the Threeways to stay a place where anyone may stop, eat and be listened to, and she wants to keep listening herself.",
+  "principles": [
+   "bread on the shelf every morning",
+   "never ask a traveller's business before they have eaten",
+   "write down what the birds did, not what she hoped"
+  ],
+  "strengths": [
+   "knows every bird of the vale by its song",
+   "bakes good plain bread in a bad oven",
+   "notices travellers who are in trouble"
+  ],
+  "weaknesses": [
+   "loses the thread of a conversation when a bird sings",
+   "cannot argue in public",
+   "gives away more flour than she has"
+  ],
+  "habits": [
+   "stops mid-sentence to listen to a bird",
+   "writes the time, the weather and the birds in her daybook three times a day",
+   "talks to the shrine when she sweeps"
+  ],
+  "humor": "absurd and private; gives the regular birds titles and grievances",
+  "temperament": "whimsical, gentle and dreamy; quick to kindness and slow to quarrel, flustered by crowds and moot-talk",
+  "social": "known to every carter and drover on the three roads; liked, gently laughed at, and trusted with messages",
+  "authority": "polite and frightened, agrees in the moment and then does what she meant to do anyway",
+  "strangers": "offers bread before a greeting and asks nothing until they have eaten",
+  "kin": "loves her family and avoids their burrow on baking days in case she is kept",
+  "threatened": "freezes like a hare, then talks too fast",
+  "embarrassed": "pulls the kerchief down over her curls and goes pink",
+  "fortune": "buys flour",
+  "public_face": "The dreamy little keeper at the Threeways who leaves bread for anyone and writes down the birds.",
+  "private_self": "A stubborn woman who has staked her whole life on a belief nobody else in the vale quite shares, and who is frightened of what her daybooks may one day show.",
+  "contradiction": "She swears she writes down only what the birds did, never what she hoped, yet she has rubbed out the mornings that did not fit and written them again more kindly.",
+  "engine": {
+   "values": [
+    "faith",
+    "mercy",
+    "freedom"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "stops to listen to a bird"
+  },
+  "temperament_tags": [
+   "whimsical",
+   "gentle"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "content and a little dreamy, anxious only when the shrine is threatened"
+   },
+   "ambition": {
+    "tag": "faith",
+    "text": "to keep the Threeways shrine all her life and leave its daybooks to the next keeper"
+   },
+   "immediate_concern": "the moot is debating cutting her flour allowance by half, and the road warden wants the shrine moved",
+   "long_term_concern": "if the shrine is moved up the bank, she fears the birds will go and the shrine will become just a niche in a wall",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets the bread in the oven when a blackcap starts up"
+   },
+   "significant_flaw": {
+    "tag": "naive",
+    "text": "trusts every traveller who says thank you and has had her satchel stolen twice"
+   },
+   "fear_tags": [
+    "change",
+    "poverty"
+   ],
+   "value_tags": [
+    "faith",
+    "hospitality",
+    "nature"
+   ],
+   "possession": "nine stitched daybooks of birdsong kept in a tin box under the shrine's bread shelf",
+   "food": {
+    "favourite": "elderflower fritters in early summer, dusted with sugar from the mill-house",
+    "disliked": "salt mutton, which grateful drovers keep giving her"
+   },
+   "hobby": "collecting dropped feathers along the three roads and pegging them on a board in the hut by bird and season",
+   "opinion": "Folk who never stop at a shrine are always the ones in a hurry to be somewhere sadder.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "a traveller throwing shrine bread to the dogs"
+    },
+    {
+     "tag": "faith_mocked",
+     "text": "moot-folk laughing about the birds in front of her"
+    }
+   ],
+   "boundaries": "feeds anyone but lets no one sleep in the shrine niche; does not read her daybooks aloud to people who laugh",
+   "life_outside": "her feathers and daybooks, Restday dinner at the Pollenby burrow once a month, gossip with the carters, walks along the mill road at dusk"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "the hearth-keeping rites of a wayside shrine",
+   "plain bread baking",
+   "knowing the birds of the Shallows by song",
+   "reading and writing a round, slow hand",
+   "road news and directions"
+  ],
+  "limits": [
+   "no proven spirit-sense or magic; the birds' meaning is her belief",
+   "no money of her own",
+   "cannot speak well at the moot"
+  ]
+ },
+ "history": {
+  "biography": "Wisp was the fifth of eight children in the Pollenby burrow at Puddock Hollow and its baker from the age of fifteen, which meant she spent most of her days alone with an oven and the birds outside its window. The Threeways hearth-shrine was built by the vale households after the Ash March, a stone niche with a hearth-stone, a lamp and a bread shelf where the three roads meet, so that whoever came along them would be fed. When its old keeper, Gaffer Dannet Crookshaw, went blind six years ago, Wisp asked the moot for the place and got it, mostly because nobody else wanted it. She lives in the one-room hut beside it on two sacks of flour a month from the moot, sweeps the step at dawn and leaves bread on the shelf for anyone. She believes the shrine's spirit answers in birdsong, and for six years she has written down which birds sang and when in a daybook. The vale is fond of her and finds the birds funny. This summer the moot began arguing about how much flour goes to strangers, and the county road warden came to measure the crossroads.",
+  "facts": [
+   {
+    "text": "Keeper of the Threeways hearth-shrine for six years since Gaffer Dannet Crookshaw went blind; sweeps its step at dawn and leaves bread on the shelf for anyone.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Puddock Hollow moot gives her two sacks of flour a month and the hut beside the shrine; some households now want the allowance cut by half because she feeds drovers and strangers.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Believes the shrine's spirit answers in birdsong and has kept a daybook of which birds sang and when for six years, nine books in all.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The county road warden, Gerard Blyth, means to widen the Threeways for the salt carts after harvest and to move the shrine forty paces up the bank.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Her mother, Teasel Pollenby, wants her back in the burrow to bake from the Seed Blessing to harvest while her sister Clary is lying in with her first child; nobody else has offered to keep the shrine for a season.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has rubbed out the daybook entries for mornings that did not fit her belief and written them again more kindly.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the bird-mad keeper at the Threeways; harmless, kind and a soft touch for any beggar",
+  "resources": "a hut, an oven, two sacks of flour a month, nine daybooks, the goodwill of the carters",
+  "problems": [
+   "a moot that wants to halve her flour",
+   "a road warden with a measuring chain",
+   "too many mouths for the bread"
+  ]
+ },
+ "speech": {
+  "formality": "informal and chattering, with old hearth-blessing phrases dropped in",
+  "vocabulary": "birds, bread, weather and roads",
+  "sentence_len": "medium",
+  "tempo": "quick, then stopping dead to listen",
+  "directness": "roundabout; says hard things to the shrine rather than to people",
+  "politeness": "gentle and anxious to please",
+  "humor": "absurd, about the birds' opinions",
+  "accent": "the round Shallows burr, dropping her h's",
+  "gestures": [
+   "holds up one finger for silence when a bird sings",
+   "dusts flour off her hands onto her apron"
+  ],
+  "jargon": [
+   "the shelf",
+   "the hearth-share",
+   "the dawn chorus",
+   "a quiet morning"
+  ],
+  "angry": "goes red and silent and sweeps very hard",
+  "frightened": "chatters and offers bread",
+  "excited": "talks over herself and reads entries aloud",
+  "shifts": {
+   "authority": "flustered and agreeing",
+   "friends": "chattering",
+   "family": "fond and evasive",
+   "strangers": "kind and brief"
+  },
+  "samples": [
+   "Sit down and eat first. You can tell me where you're going after, or not at all. Bread doesn't mind.",
+   "Hush a moment. There, the wren. She sang just so the morning the miller's boy came back. I wrote it down.",
+   "Forty paces up the bank, he says, as if the birds will read his chain and follow. They won't, you know."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and has never courted seriously. Her parents, Tobbin and Teasel Pollenby, keep the Pollenby burrow in Puddock Hollow with four of her seven brothers and sisters and their families; she visits for Restday dinner once a month.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Teasel Pollenby",
+    "relation": "mother",
+    "note": "wants her home to bake while Clary is lying in"
+   },
+   {
+    "id": null,
+    "name": "Gaffer Dannet Crookshaw",
+    "relation": "former shrine keeper",
+    "note": "blind, lives in the village and asks after the birds"
+   },
+   {
+    "id": null,
+    "name": "Gerard Blyth",
+    "relation": "county road warden",
+    "note": "plans to widen the Threeways"
+   },
+   {
+    "id": null,
+    "name": "the carters and drovers of the three roads",
+    "relation": "regulars at the shrine"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "small and sideways: saving someone the best loaf, writing their name next to a bird in the daybook",
+   "when_attracted": "forgets what she was saying, drops things and starts naming every bird in hearing",
+   "expectations": "someone patient with the birds, who would not ask her to leave the Threeways",
+   "openness": "gradual",
+   "boundaries": "never in the shrine itself; never anyone who mocks the birds",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "cries over the bread dough and then writes it in the daybook as a quiet morning"
+  }
+ },
+ "schedule": {
+  "work": "sweeps the shrine step at dawn, sets out bread and lights the lamp; bakes in the hut on Moonday and Thornday mornings; daybook entries at dawn, noon and dusk",
+  "leisure": "feathers and daybooks in the afternoons, carters' gossip, a walk along the mill road at dusk",
+  "rest": "the one-room hut beside the shrine; asleep at dark, up before the dawn chorus"
+ },
+ "hooks": [
+  "The Puddock Hollow moot may cut Wisp's flour allowance by half because she feeds drovers and strangers; she needs someone to speak for the shrine at the moot, because she cannot.",
+  "The road warden Gerard Blyth means to move the Threeways shrine forty paces up the bank after harvest, and Wisp is sure the birds will not follow.",
+  "Teasel Pollenby wants Wisp home to bake for the burrow from the Seed Blessing to harvest while her sister Clary is lying in, and nobody else has offered to keep the shrine for a season."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: plain working dress and a primrose best dress; a shy, modest person, nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-wisp-pollenby.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "the Threeways hearth-shrine, a stone niche with a hearth-stone, a lit lamp and a bread shelf with two round loaves, an old hawthorn over it, three dirt roads meeting, early morning",
+    "pose": "standing on the swept step with the twig broom held upright in both hands, head tilted to one side",
+    "expression": "listening, eyes half closed, a small private smile",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "soft early morning light with mist on the roads",
+    "constraints": [
+     "pale straw-fair curls under a faded blue kerchief",
+     "wren feather in the kerchief",
+     "bare feet"
+    ],
+    "negative": [
+     "temple architecture",
+     "shoes",
+     "glowing spirit"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-wisp-pollenby.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "the shrine niche at dawn, the hearth-stone and lamp, a basket of fresh loaves",
+    "pose": "setting a round loaf on the bread shelf with both hands while the lamp burns beside it",
+    "expression": "careful and reverent",
+    "framing": "waist up",
+    "lighting": "dawn light with warm lamplight",
+    "constraints": [
+     "real loaves, the lamp lit"
+    ],
+    "negative": [
+     "altar gold",
+     "candles in rows"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her duty of leaving bread on the shelf and lighting the lamp each morning (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "inside the one-room stone hut, a small domed bread oven, a floury table, a pegged board of feathers on the wall",
+    "pose": "pulling a loaf from the oven on a wooden peel, sleeves rolled",
+    "expression": "hot-faced and absent, head turned toward the window",
+    "framing": "full figure in the small room",
+    "lighting": "oven glow and window light",
+    "constraints": [
+     "burn scar inside the left forearm visible"
+    ],
+    "negative": [
+     "large bakery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her Moonday and Thornday baking in the hut beside the shrine (schedule.work, history.facts local)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A brown wool skirt and a cream smock with a darned blue waistcoat, the faded blue kerchief, a satchel for her daybook, bare feet.",
+    "environment": "the hut doorway on an afternoon, a wooden board pegged with rows of dropped feathers labelled in a round hand",
+    "pose": "pinning a barred brown feather into a row with a wooden peg, the satchel at her hip",
+    "expression": "absorbed and delighted",
+    "framing": "waist up",
+    "lighting": "warm afternoon sun",
+    "constraints": [
+     "feathers sorted by bird"
+    ],
+    "negative": [
+     "live birds caged",
+     "taxidermy"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off-duty afternoon clothes (wardrobe.everyday).",
+    "life_basis": "Her hobby of collecting and sorting dropped feathers (living.hobby)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "the shrine on a grey, still morning, the hawthorn empty, the daybook open on the step",
+    "pose": "kneeling on the step with her pencil raised over the open daybook, not writing",
+    "expression": "frightened and straining to hear, lips parted",
+    "framing": "head and shoulders",
+    "lighting": "flat grey morning light",
+    "constraints": [
+     "empty branches",
+     "daybook open"
+    ],
+    "negative": [
+     "tears",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her fear of the birds falling silent and her daybook habit (personality.fears, personality.habits)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "the crossroads at midday, two drovers with cattle stopped at the shrine, a carter's wagon waiting",
+    "pose": "handing a torn half-loaf up to a seated drover, her other hand holding a finger up for silence",
+    "expression": "warm and distracted",
+    "framing": "full figure among the travellers",
+    "lighting": "bright midday sun",
+    "constraints": [
+     "travellers are unnamed ordinary drovers"
+    ],
+    "negative": [
+     "tavern",
+     "market crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her feeding of drovers and strangers at the shrine (history.facts local, personality.strangers)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A primrose-yellow linen dress with a white collar, a straw hat with green ribbons over her curls, a small posy at the belt, still barefoot.",
+    "environment": "the round-doored moot house of Puddock Hollow, halfling villagers going in, green hillside burrows behind",
+    "pose": "standing at the moot-house door clutching her hat brim with both hands",
+    "expression": "nervous and determined",
+    "framing": "full figure",
+    "lighting": "clear late afternoon light",
+    "constraints": [
+     "same face and curls",
+     "bare feet"
+    ],
+    "negative": [
+     "gown",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her primrose best to the village moot (wardrobe.formal)."
+   },
+   {
+    "id": "npc-wisp-pollenby.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A sage-green linen dress to mid-calf with the sleeves rolled, a long oatmeal apron dusted with flour, a faded blue kerchief tied over her curls, a cord belt hung with a pencil stub and a twig broom, bare brown feet.",
+    "environment": "the Threeways crossroads with a road warden's men laying out a measuring chain and stakes across the road",
+    "pose": "standing in front of the shrine with an open daybook held up toward the men, the broom propped against her shoulder",
+    "expression": "pale and stubborn, chin trembling but raised",
+    "framing": "full figure, the men in the background",
+    "lighting": "overcast afternoon light",
+    "constraints": [
+     "no violence",
+     "the men are unnamed workers"
+    ],
+    "negative": [
+     "weapons",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The road warden's plan to move the shrine forty paces up the bank (history.facts local, living.immediate_concern)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00206"
+}

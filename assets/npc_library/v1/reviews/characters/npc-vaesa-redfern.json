@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-vaesa-redfern",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:09:50+00:00",
+ "content_hash": "df6406d549d8c323a505419650c3e3bdb419a2b84814a8b3f48ef8d1afc9a20a",
+ "contracts": {
+  "s13-fugitive-tracker": "b5857bbd4482bf14046fb2823254edabf8caf90f4b9b3bb9cb247f19f35abe30"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-fugitive-tracker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Warrant-bearer of the Wrenhallow assize ten years, paid by the head (facts[0]); the Rimmell warrant (facts[1]); licence renewal and rival hound-trackers (facts[2-3]).",
+   "source_standard_evidence": "Motif 'beastkin scent specialist where canonical': fox-kindred nose that fails in rain and smoke (limits); detains and delivers, no arrest of her own.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

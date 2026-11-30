@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-nabir-al-qarem",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:55:28+00:00",
+ "content_hash": "44f7f8035eef454d54421dd0c726319d86b53164dde066b5b015cccf49b924c1",
+ "contracts": {
+  "s22-jewelry-shop-owner": "8e569954c063469c44ccd5c148712efc780c5e8fdc87ae7424f28abcd993a38a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "overlap-sardines",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Favourite food (grilled sardines with lemon) shared with npc-zarifa-oudaan; accepted as a sun-coast dish for two sun-coast people with different lives."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-jewelry-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head of the House of al-Qarem jewellery house on Chalcedony Street twenty-seven years: pearls, grading, provenance (facts[0], skills).",
+   "source_standard_evidence": "Man apparent 52, attractiveness attractive, distinguished presentation (mixed_men); distinguished male jeweler-retailer motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

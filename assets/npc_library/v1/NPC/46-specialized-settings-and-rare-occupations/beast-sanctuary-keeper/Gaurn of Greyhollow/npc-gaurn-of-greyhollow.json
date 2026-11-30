@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gaurn-of-greyhollow",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gaurn of Greyhollow",
+  "preferred_name": "Gaurn",
+  "titles": [],
+  "pronunciation": "GAWRN of GRAY-hol-oh",
+  "aliases": [
+   "the Bear-Keeper (the valley farms' name for him)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "giantkin",
+  "culture": "giantkin upland stead, beast sanctuary in a hill valley",
+  "origin": "Greyhollow stead in the northern hills, where his parents and sisters still live under the stead elder",
+  "social_class": "poor; keeps a sanctuary on gifts, the rangers' fodder money and what he can grow",
+  "class_band": "poor",
+  "occupation": "keeper of the Greyhollow beast sanctuary for animals too big or dangerous for anyone else",
+  "roles": [
+   "s46-beast-sanctuary-keeper"
+  ],
+  "engine_role": "drover",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the hill speech of the giantkin steads"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "wilderness",
+    "hamlet"
+   ],
+   "site": "the Greyhollow valley below the stead: walled paddocks, a bear yard, the aurochs byre and his stone house",
+   "availability": "at the sanctuary every day of the year; at the valley farms for fodder on Market",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 234,
+  "build": "massive, slope-shouldered and barrel-chested, slow and heavy in every movement",
+  "body_build": "heavy",
+  "proportions": "long-armed even for a giantkin, with hands like shovels and a short thick neck",
+  "skin": "weathered grey, rough as hill stone, with the Greyhollow stead-mark tattooed on both forearms: a ring with a hollow centre",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "shaggy, to the collar",
+   "texture": "coarse and thick",
+   "style": "hacked short at the collar with shears and left to stand up, usually full of straw"
+  },
+  "eyes": {
+   "color": "pale brown",
+   "shape": "small, deep-set and drooping at the outer corners"
+  },
+  "face": {
+   "structure": "long and heavy, with a great ledge of brow",
+   "brows": "heavy, black and low",
+   "nose": "huge, broad and flattened",
+   "lips": "thick, turned down at the corners",
+   "jaw": "enormous, under a short shaggy black beard"
+  },
+  "facial_hair": "a short, shaggy black beard he trims with the same shears as his hair",
+  "species_features": "giantkin: massive frame, weathered grey skin, Greyhollow stead-tattoos on both forearms, heavy deliberate movement",
+  "marks": [
+   "four long pale claw scars across the right forearm through the stead-tattoo, from Hummock the bear's first winter at Greyhollow"
+  ],
+  "posture": "stoops under every lintel and stands with his weight on one hip and his arms folded, looking at the ground",
+  "grooming": "washes in the beck when he remembers; smells of bear and hay and does not mind",
+  "accessories": [
+   "a billhook at his belt",
+   "a coil of halter rope",
+   "a slate and chalk on a cord for the fodder tally"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A massive, slope-shouldered, barrel-chested giantkin man of thirty-eight, 234 cm, long-armed even for his people, with hands like shovels and a short thick neck. Coarse thick black hair hacked short at the collar, straw caught in it. Small, deep-set, drooping pale brown eyes under a great ledge of brow and heavy low black brows. A long heavy face, a huge broad flattened nose, thick lips turned down at the corners and an enormous jaw under a short shaggy black beard. Weathered grey skin rough as stone, a ring stead-tattoo on each forearm, four pale claw scars across the right. A greasy sheepskin jerkin, torn-sleeved grey shirt and rope belt.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long grey wool smock to the knee belted with rope, the sheepskin jerkin off, his leather breeches and boots, and a battered felt hat wide enough to shade a cart.",
+  "work": "A huge sleeveless jerkin of greasy undyed sheepskin, fleece inward, over a patched grey wool shirt with the sleeves torn off at the elbow, leather breeches stiff with mud, rawhide wrappings round his calves, enormous hobnailed boots, and a rope belt hung with a billhook and a coil of halter rope.",
+  "travel": "the grey smock under a hooded oilskin the size of a tent, for the walk down to the valley farms",
+  "formal": "a clean grey smock and his father's old belt of plaited leather with a bronze stead-buckle, worn once a year at the Midwinter Feast in the stead hall",
+  "combat": null,
+  "seasonal": "two sheepskins in winter; in summer the torn shirt alone",
+  "palette": "grey, undyed, mud",
+  "materials": "sheepskin, coarse wool, leather, rawhide",
+  "quality": "rough, mended with twine and none too clean",
+  "customs": "the stead-buckle comes out only for the Midwinter Feast",
+  "upkeep": "mends with twine and the billhook's point"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": 0,
+   "pride": -1,
+   "sociability": -2
+  },
+  "values": [
+   "safety: every beast fed and walled through the winter",
+   "mercy for animals nobody else will take",
+   "the stead and its standing stones"
+  ],
+  "fears": [
+   "the winter the fodder runs out",
+   "the bears going back to a show"
+  ],
+  "goals": {
+   "short": [
+    "get the sanctuary through this winter",
+    "answer the duke before the first snow",
+    "keep Mossback and Hummock out of Trusscott's hands"
+   ],
+   "long": [
+    "a sanctuary that does not depend on him alone"
+   ]
+  },
+  "motivation": "He takes the animals nobody else can keep because somebody has to, and because they are easier than people.",
+  "principles": [
+   "feed the beasts before yourself",
+   "never sell an animal back to the people it was saved from",
+   "say no slowly"
+  ],
+  "strengths": [
+   "strong enough to move a cave bear's yard gate alone",
+   "patient and calm with dangerous animals",
+   "knows exactly what each beast needs"
+  ],
+  "weaknesses": [
+   "expects the worst so firmly he will not plan for anything better",
+   "cannot ask for help and is bad at accepting it",
+   "lets the rangers bring him more than he can feed"
+  ],
+  "habits": [
+   "tallies the fodder stacks on his chalk slate every morning",
+   "scrapes his boots nine times on the same doorstone before he goes indoors",
+   "drones one low note whenever he enters the byre, so the blind bull knows where he is"
+  ],
+  "humor": "black and slow; jokes about which winter will finish him",
+  "temperament": "gloomy, slow and steady; sure every winter is the last and works as if it might not be",
+  "social": "speaks to the rangers, the valley farmers who sell him fodder, and the animals, in that order of preference reversed",
+  "authority": "distrusts dukes, bailiffs and showmen equally and is polite to all three",
+  "strangers": "tells them to stand away from the bear yard wall and then waits",
+  "kin": "his parents and two sisters live up at Greyhollow stead; he eats with them at the Midwinter Feast and they ask him every year to give up the beasts and take his place on the stead",
+  "threatened": "stands up, which is usually enough",
+  "embarrassed": "turns to the nearest animal",
+  "fortune": "buys hay",
+  "public_face": "The Bear-Keeper of Greyhollow: a huge, gloomy giantkin who lives with cave bears and a blind bull and expects to starve every winter.",
+  "private_self": "A shy man who has never felt so useful anywhere as in that valley, and who is afraid that hope would make the bad winter worse.",
+  "contradiction": "He tells everyone the sanctuary cannot last another winter, and he is the one who says yes every time the rangers bring another beast.",
+  "engine": {
+   "values": [
+    "safety",
+    "mercy",
+    "family"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "lists what each beast eats daily"
+  },
+  "temperament_tags": [
+   "gloomy",
+   "quiet"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "melancholy",
+    "text": "slow, gloomy and steady; easier in himself among the animals than anywhere else"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "a sanctuary that would outlast him and not need one giant to hold it up"
+   },
+   "immediate_concern": "the duke's offer, which wants an answer by the first snow",
+   "long_term_concern": "the bad winter he is sure is coming, when the fodder runs out in Deepwinter",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "answers good news with what will go wrong next"
+   },
+   "significant_flaw": {
+    "tag": "overcautious",
+    "text": "turns down every risk, including the ones that might save the place"
+   },
+   "fear_tags": [
+    "poverty",
+    "failure"
+   ],
+   "value_tags": [
+    "compassion",
+    "nature",
+    "safety"
+   ],
+   "possession": "the iron collar Hummock wore in the menagerie, cut off with a cold chisel the day the bears came, hung on a nail by the door",
+   "food": {
+    "favourite": "new potatoes boiled in their skins with salt and butter, a dozen at a sitting, from his own patch",
+    "disliked": "venison pies from the market, which he will not touch after so many nights keeping deer alive"
+   },
+   "hobby": "levering the toppled stones of the old Greyhollow ring upright again, one every few winters, with timbers and rope",
+   "opinion": "Every lord in the hills wants a bear on a chain at his gate and not one of them wants to pay for its dinner.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a beast kept chained for show"
+    },
+    {
+     "tag": "pity",
+     "text": "his family asking him to give up the beasts and come back up to the stead"
+    }
+   ],
+   "boundaries": "nobody inside the bear yard wall but him; no hunting dogs in the valley",
+   "life_outside": "the stone ring above the valley in the evenings, the potato patch, Market at the valley farms, the Midwinter Feast in the stead hall with his family"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "handling and feeding large and dangerous animals",
+   "walling, fencing and gate-hanging",
+   "hay and fodder reckoning",
+   "hill weather"
+  ],
+  "limits": [
+   "no healing beyond splints and salves the rangers teach him",
+   "no money to build a third yard",
+   "cannot read beyond the fodder tally and his name",
+   "the beasts are cared for, not owned, and none of them is sapient"
+  ]
+ },
+ "history": {
+  "biography": "Gaurn was born at Greyhollow, a small giantkin stead on a northern hillside, the only son of a stone-setter who expected him to set stone. At twenty-six he walked down into the valley below the stead with a lamed hill pony nobody wanted and did not come back up. A fox followed the pony; the rangers of the hill forest learned that the big man at Greyhollow would take anything, and brought him more. Six years ago he took Hornbeam, a blind aurochs bull from a lord's park whose keeper meant to kill him. Four winters ago Trusscott's Travelling Menagerie broke down on the valley road and its owner fled his creditors, leaving two cave bears in a cage in the ditch; Gaurn cut off their collars and walled a yard for them. Now he keeps the bears, the bull, a lame elk cow and whatever else the rangers carry in, on gifts, the rangers' fodder money and his own potato patch, and he is certain every winter will be the sanctuary's last. This autumn the Duke of Gorsedge has offered to pay for it, on one condition, and Trusscott has come back.",
+  "facts": [
+   {
+    "text": "Has kept the Greyhollow beast sanctuary in the valley below the stead for twelve years, on gifts, the forest rangers' fodder money and his own potato patch.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Keeps two cave bears, Mossback and Hummock, left in a cage on the valley road four winters ago when Trusscott's Travelling Menagerie failed, and Hornbeam, a blind aurochs bull, taken six years ago from a lord's park.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Duke Aumary of Gorsedge has offered twelve gold a year for the sanctuary if the duke's household may hunt deer in the Greyhollow valley every autumn, and wants an answer by the first snow.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Trusscott, the menagerie owner, has come back to the valley claiming the two cave bears are still his and wants them for a new show; Gaurn has no paper saying they were given up.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His fodder ran short in Deepwinter two winters ago, and he fed the bull his own oats for a month.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the Bear-Keeper: gloomy, gentle with beasts, slow with people, and never says no to the rangers",
+  "resources": "a stone herdsman's house in the valley, the walled paddocks and bear yard, a potato patch, the rangers' fodder money, nothing saved",
+  "problems": [
+   "the duke's hunting condition",
+   "Trusscott's claim to the bears",
+   "every winter's fodder"
+  ]
+ },
+ "speech": {
+  "formality": "plain hill speech",
+  "vocabulary": "fodder, weather and beast words; very few of anything else",
+  "sentence_len": "short",
+  "tempo": "very slow, with long gaps",
+  "directness": "plain and gloomy",
+  "politeness": "polite, wary",
+  "humor": "black",
+  "accent": "a deep slow hill drawl, broad vowels and rolled r's",
+  "gestures": [
+   "breathes out hard through his nose, like the bull",
+   "rubs the claw scars with his thumb",
+   "leans on the paddock wall until it creaks"
+  ],
+  "jargon": [
+   "the bear yard",
+   "a fodder winter",
+   "Deepwinter short",
+   "ranger's stock"
+  ],
+  "angry": "stands up to his full height and says nothing",
+  "frightened": "goes out and counts the fodder stacks again",
+  "excited": "tells you what the beast ate today twice",
+  "shifts": {
+   "authority": "slow, polite and immovable",
+   "friends": "a few more words, all gloomy",
+   "family": "quiet and stubborn",
+   "strangers": "stand away from the wall"
+  },
+  "samples": [
+   "Mossback: two buckets of roots, a sheaf of oats, a fish if the rangers bring one. Hummock: the same and a half more. Hornbeam: hay. All the hay. That's the day. Tomorrow's the same and there's less hay.",
+   "Twelve gold. And dogs in the valley every autumn, and the bears hearing the horns. My lord duke, I'll think on it till the snow. It'll snow early. It always does.",
+   "No, Master Trusscott. You left them in a ditch. Ditches don't keep papers. Stand away from the wall."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. His parents and two sisters live at Greyhollow stead above the valley, among four giantkin families under the stead elder; he eats with them at the Midwinter Feast, and they ask him every year to give up the beasts and take his place on the stead.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Duke Aumary of Gorsedge",
+    "relation": "lord of the hill forest",
+    "note": "offers twelve gold a year for autumn hunting in the valley"
+   },
+   {
+    "id": null,
+    "name": "Trusscott",
+    "relation": "owner of the failed Travelling Menagerie",
+    "note": "claims the two cave bears are still his"
+   },
+   {
+    "id": null,
+    "name": "Serlo",
+    "relation": "forest ranger",
+    "note": "brings him injured animals and the rangers' fodder money"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "none he could manage; he would bring a woman a lame animal to look after and hope she understood",
+   "when_attracted": "cannot speak to her at all and talks to the aurochs about her instead",
+   "expectations": "someone who would live up a hill with two cave bears, which he thinks is too much to ask",
+   "openness": "closed",
+   "boundaries": "the beasts come first; nobody in the bear yard",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "expected it, and goes back to the paddocks"
+  }
+ },
+ "schedule": {
+  "work": "feeding, mucking out, walling and tending at dawn and dusk every day of the year; fodder from the valley farms on Market",
+  "leisure": "the old stone ring above the valley in the evening; the potato patch",
+  "rest": "his stone house in the valley, with the door open to hear the bears"
+ },
+ "hooks": [
+  "Duke Aumary of Gorsedge has offered Gaurn twelve gold a year for the Greyhollow sanctuary if the duke's household may hunt deer in the valley every autumn, and wants an answer by the first snow.",
+  "Trusscott, whose Travelling Menagerie left two cave bears in a cage on the valley road four winters ago, has come back claiming Mossback and Hummock are still his for a new show, and Gaurn has no paper saying they were given up."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a giantkin keeper in working clothes with large animals; old scars only.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gaurn-of-greyhollow.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A huge sleeveless jerkin of greasy undyed sheepskin, fleece inward, over a patched grey wool shirt with the sleeves torn off at the elbow, leather breeches stiff with mud, rawhide wrappings round his calves, enormous hobnailed boots, and a rope belt hung with a billhook and a coil of halter rope.",
+    "environment": "a stone-walled bear yard in a hill valley, two large brown cave bears behind him, a stone byre and rough hills beyond",
+    "pose": "leaning on the bear yard wall with his arms folded, looking past the viewer at the sky",
+    "expression": "gloomy, patient, wary",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "grey overcast upland light",
+    "constraints": [
+     "shaggy black hair with straw in it",
+     "grey skin with ring stead-tattoos",
+     "four claw scars on the right forearm",
+     "short black beard"
+    ],
+    "negative": [
+     "weapon raised",
+     "chains on the bears",
+     "smiling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A huge sleeveless jerkin of greasy undyed sheepskin, fleece inward, over a patched grey wool shirt with the sleeves torn off at the elbow, leather breeches stiff with mud, rawhide wrappings round his calves, enormous hobnailed boots, and a rope belt hung with a billhook and a coil of halter rope.",
+    "environment": "the same yard at dawn, buckets of roots and a sheaf of oats, a cave bear rising on its hind legs at the wall",
+    "pose": "tipping a bucket of roots over the wall into the yard, chalk slate swinging on its cord",
+    "expression": "steady and absorbed",
+    "framing": "full figure, the bear beside",
+    "lighting": "cold blue dawn light",
+    "constraints": [
+     "bears unchained and well fed",
+     "fodder buckets"
+    ],
+    "negative": [
+     "bear attacking"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Feeding the cave bears and keeping the fodder tally (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long grey wool smock to the knee belted with rope, the sheepskin jerkin off, his leather breeches and boots, and a battered felt hat wide enough to shade a cart.",
+    "environment": "a dim stone byre with a huge black aurochs bull with clouded white eyes standing in deep straw",
+    "pose": "standing beside the bull with one hand on its neck, talking to it low",
+    "expression": "gentle, unguarded",
+    "framing": "full figure",
+    "lighting": "dusty light through a byre door",
+    "constraints": [
+     "the blind aurochs, clouded eyes"
+    ],
+    "negative": [
+     "bullfight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His long smock for the byre in the evening, the sheepskin hung up (wardrobe.everyday).",
+    "life_basis": "Hornbeam the blind aurochs bull (history.facts public)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long grey wool smock to the knee belted with rope, the sheepskin jerkin off, his leather breeches and boots, and a battered felt hat wide enough to shade a cart.",
+    "environment": "a ring of tall grey standing stones on a hill above the valley, one stone half raised on timbers and ropes",
+    "pose": "hauling on a rope over his shoulder to lever a toppled stone upright, boots dug into the turf",
+    "expression": "straining, set-jawed",
+    "framing": "full figure",
+    "lighting": "long gold evening light",
+    "constraints": [
+     "timbers and ropes, standing stones"
+    ],
+    "negative": [
+     "magic glow from the stones"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His long smock for an evening on the hill (wardrobe.everyday).",
+    "life_basis": "Raising the toppled stones of the Greyhollow ring (living.hobby)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A huge sleeveless jerkin of greasy undyed sheepskin, fleece inward, over a patched grey wool shirt with the sleeves torn off at the elbow, leather breeches stiff with mud, rawhide wrappings round his calves, enormous hobnailed boots, and a rope belt hung with a billhook and a coil of halter rope.",
+    "environment": "the bear yard gate, a thin man in a showman's faded red coat holding out a paper, a cart with an empty cage behind him",
+    "pose": "standing in front of the gate at full height with his arms at his sides",
+    "expression": "slow, immovable refusal",
+    "framing": "full figure, the showman small beside him",
+    "lighting": "flat grey light",
+    "constraints": [
+     "ordinary showman, not a portrait"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Trusscott's claim to the cave bears (history.facts local)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long grey wool smock to the knee belted with rope, the sheepskin jerkin off, his leather breeches and boots, and a battered felt hat wide enough to shade a cart.",
+    "environment": "a valley farmyard on Market, hay ricks, a stout farmer with a pitchfork, a handcart",
+    "pose": "loading hay onto a handcart that looks like a toy beside him, the farmer counting coins",
+    "expression": "gloomy, resigned",
+    "framing": "full figure, two figures",
+    "lighting": "bright cold morning light",
+    "constraints": [
+     "ordinary farmer, not a portrait"
+    ],
+    "negative": [
+     "cart pulled by bears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His smock and hat for the walk down to the farms on Market (wardrobe.everyday).",
+    "life_basis": "Buying fodder at the valley farms (schedule.work)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean grey wool smock belted with an old plaited leather belt with a bronze stead-buckle, hair and beard combed, his boots greased.",
+    "environment": "the timbered hall of Greyhollow stead at the Midwinter Feast, long tables, giantkin families in their good clothes",
+    "pose": "sitting hunched at the end of a bench too small for him, a small elderly giantkin woman speaking to him",
+    "expression": "awkward, fond, unpersuaded",
+    "framing": "waist up",
+    "lighting": "firelight and tallow candles",
+    "constraints": [
+     "same face, scars and tattoos"
+    ],
+    "negative": [
+     "sheepskin",
+     "animals"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His father's stead-buckle and a clean smock for the Midwinter Feast with his family (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gaurn-of-greyhollow.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A huge sleeveless jerkin of greasy undyed sheepskin, fleece inward, over a patched grey wool shirt with the sleeves torn off at the elbow, leather breeches stiff with mud, rawhide wrappings round his calves, enormous hobnailed boots, and a rope belt hung with a billhook and a coil of halter rope.",
+    "environment": "the stone house doorway at night in falling snow, the bear yard dim beyond, an iron collar hanging on a nail by the door",
+    "pose": "standing in the doorway looking at the first snow with the slate in his hand, chalk tallies on it",
+    "expression": "grim and resigned, with a stubborn edge",
+    "framing": "waist up",
+    "lighting": "dim snow light and a fire behind him",
+    "constraints": [
+     "the cut iron collar on the nail",
+     "first snow"
+    ],
+    "negative": [
+     "blizzard disaster"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The first snow, the duke's deadline and his fodder fears (history.facts local, living.long_term_concern)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00411"
+}

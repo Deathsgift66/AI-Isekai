@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s06-academy-headmaster-headmistress",
+   "source_digest": "b36a5f96533a5098f017e6e80a9940c1187694fe16f3cb3737e423772b9a8b57",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:25:50+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      45,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 13: Academy Headmaster / Headmistress, 6 people. Standard: \"Senior institutional leader with a credible specialty, faculty authority and independent agenda; no automatic omnipotence.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 06: adult staff need actual age >= max(18, adult_at) and apparent >=18; adult-only visuals need apparent >=20; apparent-age column '45\u201375 adult' is a plain range, compiled as hard bracket appearance.apparent_age between [45, 75] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'human; high_elf; dwarf; gnome; half_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "6 motifs (Wise elderly archmage; elegant accomplished headmistress; stern military-academy head; eccentric gnome scholar; pragmatic dwarf institution-builder; politically adept half-elf reformer) each minimum 1; sum 6 <= qty 6, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational academy role as primary; faculty teaching duties, student roles and non-academic staff kept distinct (gate 3); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 06: late-medieval age-appropriate uniforms, no modern school outfits; adult faculty/student boundaries; minors PG in every field and visual",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no automatic omnipotence' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "eb24ea9a1f6e2a41d3d2155717d67db3822da9c912af85850b8f6e7def60e95b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

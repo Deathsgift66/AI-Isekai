@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-wendom-orchardley",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:38:34+00:00",
+ "content_hash": "a3b5042e303862f62a27406e61288cb7658eac323a5c2d19f65db439ebe0978c",
+ "contracts": {
+  "s14-priest": "1d3bd0b03d5744fbc48ed1fe2a9606d57277cbfdb4647bced347d79ee0fb8346"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-priest": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Priest of the Lantern Rite at Hobthwaite for twenty-four years, four villages on a weekly circuit; v02, v07.",
+   "source_standard_evidence": "Half-orc, apparent 52; rural community priest motif; no healing magic, serves at the bishop's pleasure.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

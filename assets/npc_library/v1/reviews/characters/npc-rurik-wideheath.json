@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-rurik-wideheath",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:54:36+00:00",
+ "content_hash": "6baaf089b2c357b1bcaa4c5968f75b9626e4a6e602af5e7bc0c850666d46e2f2",
+ "contracts": {
+  "s16-armorer-armourer": "87ad9af8ba2f3fe02a682550135f551aef1600fae4ad52fcdb7fe6be7269d465"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "repetition-hurdy-gurdy",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hobby (battered hurdy-gurdy played badly) overlaps npc-grusha-wellock; accepted at two profiles as an ordinary music hobby in a different life (armoury bench, cider with a friend). The third instance (npc-merla-thorpe) is sent back for change. Originality scored 3."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-armorer-armourer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Armourer twelve years beside Gorse Gate north gate, fitting mail and plate to tails, ears and muzzles (facts[0], skills).",
+   "source_standard_evidence": "Adult wolf beastkin man apparent 38, body_build muscular (reviewed_sturdy_or_muscular); beastkin anatomy specialist motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95
+}

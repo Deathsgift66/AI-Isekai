@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-zekka-of-lampblack-stair",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:02:14+00:00",
+ "content_hash": "145554897dd7da347ddd2bbb372f6ee8a9078bea1955e358d25b7a78512c8379",
+ "contracts": {
+  "s37-goblin-scholar": "7d0de72d766c70f56df0595c73aff80d17b45a2d61978953796eccddbdf6c84f"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (Harl's conversion table, admissions bench) consistent across bio, facts, hooks, goals, relationships and slots 05/08; 8+8 years to 16, +8 = 24."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Minor phrasing 'a quarter-weight short in every score sacks' is awkward; -1 technical."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-goblin-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reckoner selling tide tables and grain conversions on the Saltreach exchange steps for eight years; taught by a retired purser; refused twice by the counting school.",
+   "source_standard_evidence": "Female mathematician (motif 2): education and sources (one purser, three books, harbour records) documented.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

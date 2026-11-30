@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-haelo-of-the-kelpwhorl",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:53:50+00:00",
+ "content_hash": "089d7deaf5ec22b469c349f9a348e996aa0980c4ccdf078075cd5267b09b8bdb",
+ "contracts": {
+  "s31-smuggler": "520bf973237aeac3935673688d6a1616b9b4ba9c3b0a55946ee29aaccc196da8"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: table-slap replaced by the tarred-twine bargain twist in habits, gestures and slot scene; twine device unique in the library. 'Slaps the nearest shoulder' when excited is a different, single gesture: accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-smuggler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Skipper of the lugger Wavecutter running brandy and lace for five years, thirty-eight cargoes (facts[0-1]).",
+   "source_standard_evidence": "Veteran sailor motif: thirty years on human ships, ending as bosun.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

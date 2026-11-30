@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-tomrik-ostrumsson-of-clan-vettrig",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:35:48+00:00",
+ "content_hash": "2fb1319a53f78a2b80c89239898ab0d9115dc1eef5fdb3423698d0eea63b6fb6",
+ "contracts": {
+  "s35-blacksmiths-apprentice": "18e5530ed0c297180c283f459417f15e4ad39512c43032acaf48199b6f0f189e"
+ },
+ "findings": [
+  {
+   "id": "two-samples",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Only two speech samples."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-blacksmiths-apprentice": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bench work behind a chalk line: sweeping, sorting rivets, filing cold practice plates, observation; barred from the forge floor after an unsupervised experiment.",
+   "source_standard_evidence": "Minor (apparent 13) family forge learner (motif 2); no forge operation or weapons work; PG; both parents and grandfather in household.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

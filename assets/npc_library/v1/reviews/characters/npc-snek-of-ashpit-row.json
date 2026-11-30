@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-snek-of-ashpit-row",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:07:42+00:00",
+ "content_hash": "6a593d263038deee1f5eb013fdf7eea9f666038f7a81671946df8a75f3a3a987",
+ "contracts": {
+  "s38-goblin-merchant": "490e787880af28810805ef7c530afd75af96e0dc144a71dadd5951d3edbaa6e3"
+ },
+ "findings": [
+  {
+   "id": "one-sided-link",
+   "severity": "warning",
+   "resolved": true,
+   "note": "His others entry for npc-kibbet-of-ashpit-row (she sells him buttons and hooks from mill bales) is not mirrored in Kibbet's others; fix is routed to Kibbet (household 9). Fixed: npc-kibbet-of-ashpit-row now lists Snek."
+  },
+  {
+   "id": "lock-hobby",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Lock-dismantling hobby is close to npc-thimble-of-the-bloom-court's clock/mechanism dismantling (originality 4); acceptable at two. Kept with reason: dismantling locks is part of his trade as a lock and scrap dealer; accepted repetition with npc-thimble-of-the-bloom-court."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Scrap dealer in brass, broken locks and sorted nails from a lean-to at the head of Ashpit Row; buying runs to house-clearers and smithies; no guild licence for the market proper.",
+   "source_standard_evidence": "Motif 0 'scrap dealer': actual stock, trade, rival (gnome tinker) and economic limits; sly but never caught lying; open, unconventional presentation, not forward; no automatic hostility.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "accepted_repetitions": [
+  {
+   "warning": "hobby:taking apart",
+   "reason": "Dismantling locks is part of his lock and scrap trade; Thimble's clockwork tinkering has different motives and history."
+  }
+ ]
+}

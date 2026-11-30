@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-grusenka-holmany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:28:25+00:00",
+ "content_hash": "ba0ab4e204748f008bc3266c9e8b0c6e44d16f7323b665e4f966f556a3c00486",
+ "contracts": {
+  "s34-retired-soldier": "d2a3860a8c0e74ffa907fbe659d2601d91fa633077cb6f9255e2d7185f092d4c"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Hlavnice and Zbirov renamed Tresvany and Hradmost throughout, both CLEAR and unique; no trace left."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-soldier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "retired quartermaster's clerk of Hradmost fortress, living on a small pension and doing as little as possible; Grusenka Holmany kept the stores ledgers in the quartermaster's office at Hradmost for twenty-four years without once drawing her sword in anger, and has lived on a small pension above the bakery on Tresvany square for six years.",
+   "source_standard_evidence": "Motif 6 'former logistical soldier' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

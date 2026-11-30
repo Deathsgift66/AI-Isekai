@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-pozzlin-combwhistle",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:57:48+00:00",
+ "content_hash": "07ecb444e52a27cef704de73eb298173e412358b48b1ebc3a8395953e5099faf",
+ "contracts": {
+  "s24-beekeeper": "49ff90d982403a4535b3c405e57bb5fb9917c1dc7d2fc1fd689caa0aa2880290"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Pellinger carries the saturated stem Pell and Tibbla joins a Tibb- cluster (Tibbet, Tibbek, Tibbot): no one-edit clash; accepted with a deduction."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age 96: workshop to 55, lease 41 years, glass hives 30 years: holds."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-beekeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps forty glass-sided hives on the Combwhistle lease above Nettlecog (facts[0]); swarm demonstration and the robbing complaint (facts[1-4]).",
+   "source_standard_evidence": "Gnome innovative apiary keeper motif: glass hives of his own design, swarm-day prediction.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

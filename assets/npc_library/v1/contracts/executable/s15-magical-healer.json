@@ -1,0 +1,101 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s15-magical-healer",
+   "source_digest": "a195f0f61f84ce956fafc0355bdf4f9797b98905bea74a6d2a4a5841a5324c8e",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:22:05+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate_women",
+     "minimum": 12,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_compassionate_women_apparent_22_35",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Magical Healer: 16 people, source line 19; specific standard binds the occupation as described; draft carries qty, 8 motifs and source digest.",
+    "demographics_and_maturity": "Section 15 context: all templates adults incl. apprentices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '22\u201365' is a plain range: compiled as hard bracket apparent_age between 22/65 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): src_compassionate_women >= 12 [gender in female/woman] token reviewed_compassionate; src_compassionate_women_apparent_22_35 >= 8 [gender in female/woman; apparent_age 22\u201335] token reviewed_compassionate.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; half_elf; dwarf; beastkin; wood_elf': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "8 motifs, each needs a distinct representative; draft minimum 2 per motif (sum 16 <= qty 16). Matches the source multiplicity statement.",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Magical Healer', unit people, no pair relationship types. Source: \"16 slots, two independent profiles per motif. Target at least 12/16 compassionate adult women, including eight apparent 22\u201335. Only canonical healing effects, costs and limits; no automatic resurrection or complete recov\" Needs credible training, scope, workplace/route, tools, supplies, costs and limits; effects, cures and death engine-owned.",
+    "naming_visuals_and_safety": "Section 15: modest functional medieval-fantasy medical attire, no sexualized clinical attire or mandatory romance; no actionable toxin, pathogen, hazardous remedy or procedure instructions; patient dignity and privacy.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9841de9ac60abdc58ae44f0f3146346f7ef35c115c1de7449d3f471278f7b6c8",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

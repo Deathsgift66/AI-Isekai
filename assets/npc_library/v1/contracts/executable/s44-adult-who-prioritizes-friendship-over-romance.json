@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s44-adult-who-prioritizes-friendship-over-romance",
+   "source_digest": "29b8f3e53111f6bd78a37d5bdc1f72d461916a225e042f5c73668183be80c19d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:29:20+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Adult Who Prioritizes Friendship Over Romance: 20 people. Source: 'Four per motif; no assumption about orientation or eventual romance'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '20\u201375' is a plain range, now a hard bracket appearance.apparent_age between 20/75 (NPC-18/19), with the gte 20 adult floor. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [4, 4, 4, 4, 4] (sum 20 of 20) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Relationship overlay on an occupational primary; actual NPC links, one-sided feelings not mirrored, no automatic romance or outcome; relationship standards inherited.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "71ffe1281c7bd4ea7c4d16a096da34537f81ae4a9f7ce971950adb2ed5a2dc7b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

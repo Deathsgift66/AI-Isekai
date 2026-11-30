@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-bertram-hollingbury",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b4-3",
+ "timestamp": "2026-11-26T00:57:24+00:00",
+ "content_hash": "264dd598e3f3c717129492b6fba3548e674b1f5f78ed3adcd29797fae0bb6ba4",
+ "contracts": {
+  "s30-failed-washed-up-performer": "2fed588a679827ca6c72188159ea213c58af4b46d2e70f7a68a39d9bd38c0473"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "naming-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sevenoaks is a real-world town name used for a theatre company; minor naming deduction, no rule breach."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-failed-washed-up-performer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Comic player with the Kingfisher Players for thirteen years after twelve years as the Sevenoaks Company's lead comic (facts[0-1]).",
+   "source_standard_evidence": "Elderly performer with actual past work and present livelihood; sober, not destitute; facing changing tastes motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

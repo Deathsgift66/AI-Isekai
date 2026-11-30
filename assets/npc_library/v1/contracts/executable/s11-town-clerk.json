@@ -1,0 +1,58 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s11-town-clerk",
+   "source_digest": "c2ed360e5328388a0c2de3ac8fae683672cb44cdc65a6727862f5106e95c7574",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:24:08+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s11-town-clerk (24 people): \"24 templates; three distinct characters per motif. Public records, permits, meeting minutes and correspondence according to delegated authority. Preferred at least 8/24 polished approachable adult women aged 22\u201335, not mandatory beauty or universal gender; competent professional appearance.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 24).",
+    "demographics_and_maturity": "Category 11: all adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); no universal beauty quota; clerk demographic is a stated preference only. Plain range '22\u201360' compiled as hard bracket (22, 60); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, half_elf, gnome, dwarf, halfling, high_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "8 motifs, each a distinct representative; motif_minimums [3, 3, 3, 3, 3, 3, 3, 3] (sum 24 <= qty 24). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; reporting lines and delegation are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 11: original names, appearances and histories, no franchise copying; practical professional attire, no universal beauty quota; adult visual rules.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [
+    {
+     "id": "clerk-preference-soft",
+     "severity": "warning",
+     "resolved": true,
+     "note": "'Preferred at least 8/24 ... women aged 22-35' is a soft objective under NPC-18 ('Preferred'); category 11 also calls it a 'proposed clerk demographic preference'. Correctly left unenforced; was never an approved hard rule, so nothing weakened."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "9d948252f85e1ed5203ff3cc49d5d06555b3fc5fd50e874b5314accb8956fa1e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-rentony-chisholt",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:43:26+00:00",
+ "content_hash": "07cffd0be303245909fe31f747ccdfcb11131ed1c85a1f5505839f3094e8f59f",
+ "contracts": {
+  "s39-demon-civilian": "d919dd56d6b38bbbc62dbca35faf009166e67e9f91abf35f2ffcb49c7d9b59a7"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ghost-maker device also seen from the seller's side in npc-rasselin-quillhollow; Rentony is the uncredited maker with different stakes (Company enrolment, horn supply). Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Unenrolled horn comb and button maker behind Rothery's tan-yard for twenty years (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 1 artisan: craft unsigned and sold under Yeandle's name; the signed-comb offer (facts[2], facts[4]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

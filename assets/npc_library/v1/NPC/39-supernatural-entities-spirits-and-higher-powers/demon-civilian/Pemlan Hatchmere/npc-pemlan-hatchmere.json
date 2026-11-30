@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pemlan-hatchmere",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pemlan Hatchmere",
+  "preferred_name": "Pemlan",
+  "titles": [],
+  "pronunciation": "PEM-lan HATCH-meer",
+  "aliases": [
+   "Pem",
+   "House Vasreth (the house name of his mother's people, used only among demonkin)"
+  ],
+  "pronoun": "he",
+  "culture": "demonkin family of a market town, saddler",
+  "origin": "born at Wodehithe, a river village two days downstream; has kept his own shop in Thrapley for eleven years",
+  "social_class": "working; a master saddler with a rented shop, one apprentice and more custom than coin",
+  "occupation": "saddler: makes and mends saddles, girths, bridles and harness",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Thrapley, a market town with a horse fair: his narrow saddler's shop on Bridle Row, the horse-fair field, and the tannery yard behind",
+   "availability": "in the shop on Bridle Row from first light to dusk, Moonday to Market; on the horse-fair field on fair days",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "demonkin",
+  "entity_class": "humanoid",
+  "class_band": "working",
+  "age_class": "mortal",
+  "orientation": "attracted to women",
+  "roles": [
+   "s39-demon-civilian"
+  ]
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 176,
+  "build": "lean and wiry, long in the arm, with a leatherworker's thick wrists",
+  "body_build": "lean",
+  "proportions": "long fingers stained brown at the tips, narrow hips, a slender tail as long as his leg",
+  "skin": "ash grey with a faint blue cast, darker on the knuckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "deep brown",
+   "length": "short",
+   "texture": "tight curls",
+   "style": "cropped close all over, curling round the base of his horns"
+  },
+  "eyes": {
+   "color": "yellow-green, one colour from rim to pupil",
+   "shape": "narrow and long, crinkled at the outer corners"
+  },
+  "face": {
+   "structure": "long and lean, with a narrow chin and hollow cheeks",
+   "brows": "dark and highly arched, one always a little higher than the other",
+   "nose": "long and thin, slightly hooked",
+   "lips": "wide, the corners turned up even at rest",
+   "jaw": "narrow and long"
+  },
+  "facial_hair": "a short, neatly trimmed deep brown beard along the jaw",
+  "grooming": "trims his beard with his round-knife on Restday and oils his horns when he remembers",
+  "species_features": "demonkin: two small slate-coloured horns curling tightly back over his ears like a ram's; ash-grey skin with a blue cast; eyes of one yellow-green colour; a slender grey tail with a tuft at the tip",
+  "marks": [
+   "a long pale scar across the right palm from a slipped round-knife in his apprentice years"
+  ],
+  "posture": "leans on whatever is nearest, weight on one hip, tail curled round his ankle",
+  "accessories": [
+   "a round-knife in a sheath on his apron string",
+   "a stitching awl stuck through the strap of his apron bib"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": null,
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A lean, wiry demonkin man of thirty-three, 176 cm, long-armed, leaning on one hip with a slender tufted grey tail curled round his ankle. Short, tightly curled deep brown hair cropped close round two small slate-coloured horns that curl back like a ram's. Narrow, long eyes of one yellow-green colour, crinkled at the corners, under highly arched dark brows, one higher than the other. A long lean face with hollow cheeks, a long thin slightly hooked nose, a wide mouth turned up at the corners and a short trimmed deep brown beard along a narrow jaw. Ash-grey skin with a faint blue cast. A heavy tan leather saddler's apron over an unbleached linen shirt and a sheepskin jerkin.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The unbleached linen shirt with a brown wool doublet left open over it, brown wool breeches, grey hose and the scuffed brown boots, a soft brown felt cap pushed back between his horns.",
+  "work": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+  "travel": "the brown doublet with an oiled canvas cloak and the felt cap, riding a borrowed cob when he must deliver a saddle",
+  "formal": "A doublet of mustard-yellow wool with brown leather points, a clean linen shirt with a small ruffled collar, brown breeches, grey hose and his good black boots, with a brown felt cap worn tilted between his horns.",
+  "combat": null,
+  "seasonal": "the sheepskin jerkin from Frostfall to Seedfall; shirtsleeves and apron only in high summer",
+  "palette": "tan, brown, unbleached linen, one mustard-yellow doublet",
+  "materials": "linen, leather, sheepskin, wool, felt",
+  "quality": "working clothes, sturdy and scuffed; one bright doublet for fair days",
+  "customs": "cuts slits in the back of his breeches for his tail and stitches them himself",
+  "upkeep": "dubbins his apron every Freyday and lets the doublet go to rags"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "the craft done right, every stitch, where nobody will ever look",
+   "his freedom to laugh at the people who sit on his work",
+   "paying his apprentice what she is worth, if he can find the coin"
+  ],
+  "fears": [
+   "his joke costing him the biggest order he has ever had",
+   "Thrapley deciding he is a horned nuisance after all"
+  ],
+  "goals": {
+   "short": [
+    "find out on Freyday whether Master Tregaskis is delighted or furious",
+    "answer Clarice Wolsty about a journeyman's wage"
+   ],
+   "long": [
+    "make the best saddles between Thrapley and the sea, grin and all"
+   ]
+  },
+  "motivation": "He wants to be a saddler good enough that the town forgives him anything, and he wants to keep the one private joke that makes the work his.",
+  "principles": [
+   "no saddle leaves the shop that would gall a horse",
+   "every saddle carries the grin",
+   "laugh first, and the complaint shrinks"
+  ],
+  "strengths": [
+   "a fine hand at tree-fitting and stitching",
+   "can talk a furious customer round to laughing in five minutes",
+   "honest about his work, whatever else he jokes about"
+  ],
+  "weaknesses": [
+   "cannot leave a joke unmade, even when it will cost him",
+   "careless with money and with dates",
+   "uses laughter to dodge any talk he does not want"
+  ],
+  "habits": [
+   "carves a small grinning face into a hidden place on every saddle tree before he covers it",
+   "hums a dance tune through his nose while he stitches",
+   "strops his round-knife every morning before he says a word to anyone"
+  ],
+  "humor": "quick and impudent; answers every complaint with a joke and every insult with a better one",
+  "temperament": "playful, sociable and slippery, fond of nearly everyone and serious about nothing but leather",
+  "social": "known all over Thrapley, liked by the horse-fair crowd and the alehouse, tolerated by the gentry who need his saddles",
+  "authority": "cheerfully cheeky to the fair stewards, careful with the Thrapley bailiff",
+  "strangers": "makes a joke about his own horns before they can",
+  "kin": "speaks of his parents and sister at Wodehithe fondly and visits twice a year",
+  "threatened": "makes a joke, and if that fails, makes another, quieter one and steps back",
+  "embarrassed": "laughs too loudly and flicks his tail",
+  "fortune": "spends it at once on a round at the alehouse and a new awl",
+  "public_face": "The joking horned saddler of Bridle Row: cheerful, cheeky, impossible to insult, and the best stitcher at the Thrapley horse fair.",
+  "private_self": "Under every joke he is quietly proud of the faces, his private signature under the backsides of people who would never shake his hand, and quietly afraid of the day one of them notices.",
+  "contradiction": "He laughs off every complaint at the counter, then takes each one home and remakes the work by lamplight until it is perfect.",
+  "engine": {
+   "values": [
+    "freedom",
+    "pride",
+    "profit"
+   ],
+   "fears": [
+    "losing standing",
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "makes a joke of every complaint"
+  },
+  "temperament_tags": [
+   "playful_teasing",
+   "mischievous"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "easy and amused, ready to laugh at anything"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to make the best saddles between Thrapley and the sea, grin and all"
+   },
+   "immediate_concern": "whether Master Ellerick Tregaskis means to praise or ruin him on Freyday, and the six-gold harness order that hangs on it",
+   "long_term_concern": "keeping a skilled apprentice he cannot yet afford to pay properly",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "loses orders under heaps of leather and forgets which day he promised them"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "will risk a living for a private joke and call it nothing"
+   },
+   "fear_tags": [
+    "poverty",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "freedom",
+    "pleasure"
+   ],
+   "possession": "a small carving gouge with a boxwood handle worn to the shape of his thumb, the only tool he uses for the faces",
+   "food": {
+    "favourite": "a fried egg on a slab of dripping toast at the alehouse by the horse fair, with a pot of small beer",
+    "disliked": "boiled calf's liver, which his mother fed him for strength every Thornday until he left home at fourteen"
+   },
+   "hobby": "charcoal caricatures of the Thrapley town council on the tannery's back wall, which the tanner whitewashes every Restday",
+   "opinion": "If a man's going to sit on my work for twenty years, he might as well have something smiling at him.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "a customer calling his stitching rough, which stops his jokes cold"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a rider bringing in a horse galled raw by a cheap saddle"
+    }
+   ],
+   "boundaries": "no one handles his gouge; no one asks to see the faces; no work on Restday",
+   "life_outside": "the alehouse by the horse fair, charcoal sketches on the tannery wall, visits downriver to Wodehithe, and fair days on the field"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "fitting and building saddle trees",
+   "fine double-needle stitching",
+   "carving small faces in hard wood",
+   "judging a horse's back by eye"
+  ],
+  "limits": [
+   "poor at sums and worse at keeping accounts",
+   "cannot ride well; he sits a horse like a sack",
+   "feels a prickle on consecrated ground that makes his hands unsteady"
+  ]
+ },
+ "history": {
+  "biography": "Pemlan Hatchmere grew up at Wodehithe, two days down the river, the second child of a demonkin carter's yard, and was apprenticed at fourteen to a Thrapley saddler who disliked him, kept him on the worst jobs, and told him that a saddler's name never goes on his work, only the buyer's. He learned anyway. Eleven years ago, when the old man retired, Pemlan rented the shop on Bridle Row and started carving a small grinning face into a hidden part of every saddle he made: under the flap, on the tree beneath the seat, inside the pommel. Nobody but his apprentice knows about the faces. His saddles are good, the horse-fair crowd likes him, and the gentry buy from him because his saddles do not gall their horses. This summer Master Ellerick Tregaskis, the richest horse-breeder in the district, found the face under the flap of the saddle Pemlan made him in spring and sent his groom to the shop with a message: Master Tregaskis wishes to see the saddler on Freyday. The groom did not say in what mood.",
+  "facts": [
+   {
+    "text": "Has kept his own saddler's shop on Bridle Row in Thrapley for eleven years and carves a small grinning face into a hidden part of every saddle he makes, under the flap, on the tree or inside the pommel.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Nobody but his apprentice, Clarice Wolsty, knows about the faces; she is the only other person who knows, and he has told no one else in eleven years.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Master Ellerick Tregaskis, the richest horse-breeder in the Thrapley district, found the face under the flap of the saddle Pemlan made him in spring and has sent his groom to say he wishes to see the saddler on Freyday, without saying whether he is delighted or furious.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Master Tregaskis has also had Pemlan's price for a coach harness for four horses at six gold, the largest order Pemlan has ever quoted, and has not yet given his answer.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Clarice Wolsty, his seventeen-year-old apprentice and daughter of the tanner Reinfrid Wolsty who supplies his leather, stitches finer than he does and has asked for a journeyman's wage at the end of her second year, in Reaping; Pemlan cannot pay it without the harness order.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the horned saddler on Bridle Row: cheeky, cheerful, and his saddles never gall a horse",
+  "resources": "a rented shop and its tools, a good name at the horse fair, a few silver, and leather on credit from Reinfrid Wolsty",
+  "problems": [
+   "Master Tregaskis's summons",
+   "the harness order",
+   "Clarice Wolsty's wage"
+  ]
+ },
+ "speech": {
+  "formality": "casual and quick",
+  "vocabulary": "horse-fair slang and saddlery terms, with a lot of mock-grand words for comic effect",
+  "sentence_len": "medium",
+  "tempo": "rapid",
+  "directness": "indirect: comes at anything serious sideways through a joke",
+  "politeness": "cheerfully cheeky",
+  "humor": "teasing",
+  "accent": "a downriver burr from Wodehithe, rolled r's and dropped endings",
+  "gestures": [
+   "flicks the tuft of his tail just before the end of a joke",
+   "spreads both hands wide, palms out, at any bad news",
+   "thumbs the boxwood handle of his gouge through his apron pocket"
+  ],
+  "jargon": [
+   "the tree",
+   "galled",
+   "double-stitched",
+   "a good seat"
+  ],
+  "angry": "stops joking altogether, which frightens people more than shouting",
+  "frightened": "jokes faster and faster",
+  "excited": "drums his fingers on the bench and starts three sentences at once",
+  "shifts": {
+   "authority": "polite with a grin he cannot hide",
+   "friends": "loud, teasing, generous",
+   "family": "a younger brother's cheek",
+   "strangers": "jokes about his own horns first"
+  },
+  "samples": [
+   "It creaks? Madam, it's a saddle. If it sang I'd charge you double. Leave it with me; I'll have it quiet by Midweek.",
+   "Clarice, if you stitch any straighter the horses will start asking for you by name. I know. I know. Reaping. Let me see what Freyday brings.",
+   "Delighted or furious, the groom wouldn't say. I'm wearing the yellow doublet either way. If he hangs me, I'll go bright."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and childless. His parents keep a carter's yard at Wodehithe, two days downriver, and his elder sister lives near them, married, with three children; he visits at the Seed Blessing and the Midwinter Feast.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ellerick Tregaskis",
+    "relation": "the richest horse-breeder in the Thrapley district",
+    "note": "found the face under his saddle flap and wishes to see Pemlan on Freyday"
+   },
+   {
+    "id": null,
+    "name": "Clarice Wolsty",
+    "relation": "his apprentice, seventeen",
+    "note": "stitches finer than he does; wants a journeyman's wage"
+   },
+   {
+    "id": null,
+    "name": "Reinfrid Wolsty",
+    "relation": "tanner, Clarice's father",
+    "note": "supplies his leather on credit and whitewashes the tannery wall every Restday"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "jokes, nicknames and small cheerful insults, and a saddle-soap tin of something sweet left on her doorstep",
+   "when_attracted": "teases her more than anyone else and turns up at the alehouse when she does",
+   "expectations": "someone who laughs back and does not mind the smell of leather",
+   "openness": "gradual",
+   "boundaries": "no one who calls his horns a curse, even in fun",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "makes a joke of it at his own expense, then goes quiet at his bench for a day"
+  }
+ },
+ "schedule": {
+  "work": "the Bridle Row shop from first light to dusk, Moonday to Market; the horse-fair field on fair days",
+  "leisure": "the alehouse by the horse fair most evenings; charcoal on the tannery wall on Restday",
+  "rest": "the room over the shop, with a window onto Bridle Row"
+ },
+ "hooks": [
+  "Master Ellerick Tregaskis found the grinning face under the flap of his saddle and wishes to see Pemlan on Freyday, and his six-gold order for a coach harness for four horses hangs on whether he is delighted or furious.",
+  "Clarice Wolsty, Pemlan's seventeen-year-old apprentice and the only other person who knows about the faces, has asked for a journeyman's wage at the end of her second year in Reaping, and Pemlan cannot pay it without the harness order."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a demonkin saddler in a leather apron at work in a town shop; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pemlan-hatchmere.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+    "environment": "a narrow saddler's shop, saddles on wall pegs, bridles hanging from the beams, a stitching horse by the window",
+    "pose": "leaning against the counter on one hip, arms folded, tail curled round his ankle",
+    "expression": "amused, one brow up, about to make a joke",
+    "framing": "half figure, three-quarter view",
+    "lighting": "morning light from a small leaded window",
+    "constraints": [
+     "small ram-curled horns",
+     "slender tufted grey tail",
+     "one-colour yellow-green eyes",
+     "round-knife on the apron string"
+    ],
+    "negative": [
+     "flames",
+     "glowing eyes",
+     "wings",
+     "pitchfork"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+    "environment": "the same shop, a bare wooden saddle tree clamped on the bench, wood shavings, a small gouge",
+    "pose": "bent close over the saddle tree, carving a tiny grinning face beneath the seat with the gouge",
+    "expression": "wickedly absorbed, tongue at the corner of his mouth",
+    "framing": "waist up at the bench",
+    "lighting": "lamplight after dark",
+    "constraints": [
+     "bare wooden saddle tree",
+     "boxwood-handled gouge",
+     "tiny carved grin visible"
+    ],
+    "negative": [
+     "demonic symbols",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Carving a grinning face into every saddle tree (history.facts local, personality.habits)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The unbleached linen shirt with a brown wool doublet left open over it, brown wool breeches, grey hose and the scuffed brown boots, a soft brown felt cap pushed back between his horns.",
+    "environment": "a crowded horse-fair field, horses on halters, a pie stall and a ring of buyers",
+    "pose": "walking through the crowd with a coiled bridle over one shoulder",
+    "expression": "cheerful, mid-laugh at something off to the side",
+    "framing": "half figure",
+    "lighting": "bright noon sun",
+    "constraints": [
+     "coiled bridle over the shoulder",
+     "horses and fair-goers in the background, ordinary people"
+    ],
+    "negative": [
+     "fighting",
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Fair days on the horse-fair field (schedule.work).",
+    "wardrobe_change_reason": "Out of his work apron on the fair field (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The unbleached linen shirt with a brown wool doublet left open over it, brown wool breeches, grey hose and the scuffed brown boots, a soft brown felt cap pushed back between his horns.",
+    "environment": "the whitewashed back wall of a tannery yard, hides on frames, a large charcoal cartoon of portly councillors on the wall",
+    "pose": "standing at the wall adding a nose to one of the councillors with a stick of charcoal",
+    "expression": "delighted with himself",
+    "framing": "full figure",
+    "lighting": "Restday morning sun",
+    "constraints": [
+     "charcoal drawing of portly councillors",
+     "hides on frames behind"
+    ],
+    "negative": [
+     "crude drawings",
+     "paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Charcoal caricatures of the town council on the tannery's back wall (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "Restday, no work apron (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+    "environment": "the saddler's shop after closing, a folded note on the counter beside a finished saddle",
+    "pose": "standing at the counter with both palms flat on it, looking down at the note",
+    "expression": "uneasy, the grin gone, brows drawn together",
+    "framing": "waist up",
+    "lighting": "single candle at dusk",
+    "constraints": [
+     "folded note on the counter",
+     "finished saddle",
+     "round-knife on the apron string"
+    ],
+    "negative": [
+     "tears",
+     "anger"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Master Tregaskis's summons to Freyday (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+    "environment": "the saddler's shop, a seventeen-year-old young woman apprentice in a leather apron at the stitching horse, showing him a neat seam",
+    "pose": "standing beside her, bent to look at the seam, hand on the back of his neck",
+    "expression": "rueful admiration",
+    "framing": "waist up, two figures",
+    "lighting": "daylight from the window",
+    "constraints": [
+     "apprentice in plain working dress and apron",
+     "stitching horse",
+     "neat double seam"
+    ],
+    "negative": [
+     "romance",
+     "embrace"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His apprentice Clarice Wolsty, who stitches finer than he does and wants a journeyman's wage (history.facts local)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A doublet of mustard-yellow wool with brown leather points, a clean linen shirt with a small ruffled collar, brown breeches, grey hose and his good black boots, with a brown felt cap worn tilted between his horns.",
+    "environment": "the Thrapley horse-fair field on fair day, a rail hung with his saddles, a groom walking a fine bay past, the crowd behind",
+    "pose": "standing at the rail beside his saddles with his cap pushed back, one hand on a saddle's seat",
+    "expression": "bright, cheeky grin",
+    "framing": "full figure",
+    "lighting": "clear afternoon light",
+    "constraints": [
+     "same face, horns, beard and tail as the primary",
+     "mustard-yellow doublet"
+    ],
+    "negative": [
+     "crown",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His bright fair-day doublet, worn on fair days on the horse-fair field (wardrobe.formal, personality.public_face).",
+    "life_basis": "Fair days on the Thrapley horse-fair field, where the horse-fair crowd likes him and buys his saddles (living.life_outside, history.biography)."
+   },
+   {
+    "id": "npc-pemlan-hatchmere.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A rolled-sleeved shirt of coarse unbleached linen, a long saddler's apron of heavy tan leather with a round-knife sheathed on the apron string, a sleeveless jerkin of brown sheepskin, brown wool breeches, grey hose and low brown boots scuffed white at the toes.",
+    "environment": "the saddler's shop, a fine finished saddle tipped on its side on the bench, its flap lifted to show a small carved grinning face beneath",
+    "pose": "holding the flap up with one finger and looking at the viewer over it",
+    "expression": "conspiratorial grin",
+    "framing": "waist up",
+    "lighting": "warm afternoon light",
+    "constraints": [
+     "carved grin under the lifted saddle flap",
+     "fine finished saddle"
+    ],
+    "negative": [
+     "horror",
+     "demonic face"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The grinning face hidden in every saddle he has made for eleven years (history.facts local)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00712"
+}

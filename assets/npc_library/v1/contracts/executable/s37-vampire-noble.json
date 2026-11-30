@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s37-vampire-noble",
+   "source_digest": "4c539ac50c97eea2f6653c55343bec7d38d7bb460ed89399abd0081f1987808d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:17:04+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "vampire"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "men",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 185: 6 people, 'Three women and three men; actual noble status, legal circumstances, age and coven placement.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 37 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 25\u201370 from the plain age column '25\u201370 adults' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: [\"women>=3 [gender in ('female', 'woman')]\", \"men>=3 [gender in ('male', 'man')]\"]; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'vampire'; compiled species in ('vampire',). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "6 distinct motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6). Reserves beyond one per motif vary freely.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Naming per section 37 vampire society: public identity separate from private lineage; coven of 3\u20139, one per city, Quiet Law. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "67d52859ddadf0a2771f8d8ba828849c9758898dc5b40ea611e8e4fa590055bf",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

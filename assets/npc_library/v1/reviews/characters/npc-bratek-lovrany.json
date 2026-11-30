@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-bratek-lovrany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:10:15+00:00",
+ "content_hash": "cd38c9aa81aea14a56c920b340f1890123c6f89989d1ba4b670b5cd9555ce8c6",
+ "contracts": {
+  "s35-curious-student": "0e34f39259754a9e66db99a3a78402b1fa48f8215cd86768e2cd7a8a82526517"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Lamp-oil observation backed by facts 1-2 as the assignment requires; second slate concealment stated in fact 5. Slot 08 places him on a stool by the door rather than the step his hobby names; minor and consistent with the shop."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-curious-student": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ward-school pupil who writes the shop step's comings and goings on a slate, copies his grandfather's charter hand, and has logged twenty-seven jugs of lamp oil bought by Strezan Malvar.",
+   "source_standard_evidence": "Minor, age 9, child, PG throughout; observational learner; curiosity without omniscience (sees only what passes the step, guesses wildly).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

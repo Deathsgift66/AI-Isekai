@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-plinket-rummagate",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:55:04+00:00",
+ "content_hash": "9d2954ecf7cc33afaeba136900a3a8ff9f8126ac5ba2a2acc385d4f5c888345a",
+ "contracts": {
+  "s22-secondhand-shop-owner": "4af095686179668960fb4f91359b3b1487dacd07ecbdd4955a86da397b1eb5ef",
+  "s44-business-partners-with-a-long-rivalry": "395cc06b875dbe27d47bb32f58505e2bc199d317df7352d035b1d10e3a81031b"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: tap-and-listen gone (alias Tap-Tap now Thumb-Scales in aliases and reputation; habit, engine tic, skill, gesture and slot 01 rewritten to thumb-balancing, unique in the library). 'Sudden stops to listen' in speech.tempo and slot 04 belong to his ear-trumpet pier hobby, not residue. Pair figures unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-secondhand-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Secondhand dealer and mender west of the brass strip for thirty years, buying unredeemed pledges and house-clearance lots (facts[0-2], skills).",
+   "source_standard_evidence": "Adult apparent 52 in range; gnome salvage retailer motif (Rummagate salvage workshop, six generations).",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s44-business-partners-with-a-long-rivalry": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal partner of Shyvra under the joint lease and the Halvenstone Agreement; refuses her buyouts; plans to win the single lease and let her half back (facts[1-6]).",
+   "source_standard_evidence": "Reciprocal business_partner link; actual joint business and long rivalry; merchant partners motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

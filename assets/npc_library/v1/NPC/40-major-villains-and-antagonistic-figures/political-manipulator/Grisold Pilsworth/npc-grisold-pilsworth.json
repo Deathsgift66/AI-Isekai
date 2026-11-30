@@ -1,0 +1,578 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-grisold-pilsworth",
+ "status": "complete",
+ "identity": {
+  "full_name": "Grisold Pilsworth",
+  "preferred_name": "Grisold",
+  "titles": [],
+  "pronunciation": "GRIZ-old PILZ-worth",
+  "aliases": [
+   "the Council's Pen",
+   "Honest Townsman (his signature on the sheets)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 47,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "river kingdoms, city council broadsheet writer",
+  "origin": "Tarnbridge, a walled river city of the river kingdoms, born over a bookbinder's shop in the Old Bridge ward",
+  "social_class": "prosperous; a paid writer living well on council money and printers' fees, with a tall house of his own",
+  "class_band": "prosperous",
+  "occupation": "writer of the broadsheets the Tarnbridge city council pays for",
+  "roles": [
+   "s40-political-manipulator"
+  ],
+  "engine_role": "scribe",
+  "faction": "alderman Lucetta Merriwether's party on the Tarnbridge council, which pays him",
+  "languages": [
+   "Common",
+   "court Common (written)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "Avelina Twitchell's print shop under the council house arcade, the gallery of the council chamber, and his own tall house in Old Bridge ward, Tarnbridge",
+   "availability": "the council gallery on sitting days, the print shop in the afternoons when a sheet is going to press, the taverns of Old Bridge ward in the evenings, listening",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 47,
+  "height_cm": 175,
+  "build": "soft and round-shouldered, thickening at the middle, with small neat hands",
+  "body_build": "plump",
+  "proportions": "a large head, narrow shoulders, short fingers",
+  "skin": "pale, slightly florid at the cheeks, smooth for his age",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "light brown, thinning at the crown",
+   "length": "short",
+   "texture": "fine and straight",
+   "style": "combed carefully forward and to one side over the thin place"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "narrow and heavy-lidded, creased at the corners from smiling"
+  },
+  "face": {
+   "structure": "round and soft, with a small double chin",
+   "brows": "light, arched in mild surprise",
+   "nose": "long and pointed, dipping at the tip, which goes pink in the cold",
+   "lips": "thin and quick, ready to smile",
+   "jaw": "soft, close-shaven"
+  },
+  "facial_hair": "clean-shaven",
+  "species_features": "none beyond the human; river kingdom colouring",
+  "marks": [
+   "a permanent ink stain along the side of the right middle finger",
+   "a long nose that dips at the tip"
+  ],
+  "posture": "leans in when he listens, head a little tilted, hands folded over his middle",
+  "grooming": "barbered every Freyday; scented with orris; nails clean except for the ink",
+  "accessories": [
+   "a silver-cased pencil on a chain",
+   "a small notebook bound in green leather",
+   "jet buttons"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "blue",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "A soft, round-shouldered human man of forty-seven, 175 cm, thickening at the middle, with small neat hands folded over his stomach and an ink stain along the right middle finger. Fine light brown hair, thinning at the crown, combed carefully forward and to one side. Narrow heavy-lidded pale blue eyes creased from smiling, light brows arched in mild surprise, a long pointed nose that dips at the tip, thin quick lips ready to smile, and a round, soft, close-shaven face with a small double chin. Pale, slightly florid skin. He wears a well-cut plum wool doublet with jet buttons, a narrow ruff and a silver-cased pencil on a chain.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+  "work": "The plum doublet unbuttoned at the throat, shirt sleeves pushed up and protected by black linen over-sleeves, an ink-stained leather apron tied over it in the print shop, the silver-cased pencil behind his ear.",
+  "travel": "a long black riding cloak and boots; he rarely leaves the city",
+  "formal": "a black velvet doublet with a wider ruff and a council favour of green ribbon, for the council's dinners",
+  "combat": null,
+  "seasonal": "a fur-lined plum gown over the doublet in winter",
+  "palette": "plum, black, white and green",
+  "materials": "good wool, linen, a little velvet",
+  "quality": "well-tailored and a shade more expensive than a writer should afford",
+  "customs": "wears the council's green ribbon only at dinners, never in the taverns where he listens",
+  "upkeep": "pays a tailor in Old Bridge ward and a laundress twice a week"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": -2,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 2,
+   "sociability": 1
+  },
+  "values": [
+   "his reputation as the cleverest pen in Tarnbridge",
+   "the council's money and the tall house it bought",
+   "staying safe on the side that pays, whoever that turns out to be"
+  ],
+  "fears": [
+   "a sheet that makes him the joke",
+   "being forgotten the day the council finds a cheaper pen"
+  ],
+  "goals": {
+   "short": [
+    "finish Beatrix Cobbold before the guild seat election at the Reaping Fair and collect the second half of his fee",
+    "find out who writes the Gutter Lamp sheets and stop them"
+   ],
+   "long": [
+    "a seat on the council himself, which he tells nobody",
+    "a book of his collected sheets, printed in good calf, that will outlast the people in them"
+   ]
+  },
+  "motivation": "He wants to be the one who decides what Tarnbridge laughs at, because a city that laughs at someone does not ask who taught it to.",
+  "principles": [
+   "never print a lie that can be checked; print what people already half believe",
+   "never write about anyone who can afford a better writer",
+   "always be kind to printers"
+  ],
+  "strengths": [
+   "a quick, memorable phrase that sticks to a name for years",
+   "listens well and remembers everything",
+   "charming in person to almost anyone"
+  ],
+  "weaknesses": [
+   "cannot leave an insult unanswered",
+   "vain about his cleverness",
+   "tells himself stories about his own decency"
+  ],
+  "habits": [
+   "begins with 'Quite so' before he disagrees",
+   "writes down overheard phrases in a green notebook under the table",
+   "reads his list of finished rivals when he cannot sleep"
+  ],
+  "humor": "quick, sly and cutting; he loves a pun at someone else's expense",
+  "temperament": "affable, sly and calculating; warm on the surface and cold in the ledger",
+  "social": "welcome in every Old Bridge ward tavern, where nobody quite trusts him; dines with aldermen; avoided by anyone he has written about",
+  "authority": "deferential to whoever pays him, quietly contemptuous of them in his notebook",
+  "strangers": "friendly, flattering and curious; buys them a cup to hear what they think",
+  "kin": "sees his widowed mother at the bindery every Restday and is never written about by her",
+  "threatened": "becomes warmer, more agreeable and plans a sheet",
+  "embarrassed": "laughs first and loudest, then remembers the name",
+  "fortune": "buys a rare auricula and a new doublet",
+  "public_face": "Honest Townsman, the witty voice of the Tarnbridge broadsheets, a genial man of the taverns who only says what everyone is thinking.",
+  "private_self": "A paid pen who has turned three honest councillors into public jokes in two years, keeps a list of everyone he has finished, and has begun to want a seat on the council for himself.",
+  "contradiction": "He tells himself he only shapes what people already believe, yet he keeps a written list of the people he has ruined and reads it at night, which no one who believed that would need to do.",
+  "engine": {
+   "values": [
+    "pride",
+    "profit",
+    "safety"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "hopeful",
+   "tic": "opens with 'Quite so'"
+  },
+  "temperament_tags": [
+   "deceptive",
+   "sly"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "smug",
+    "text": "pleased with himself and quietly watchful, except at night"
+   },
+   "ambition": {
+    "tag": "power",
+    "text": "to sit on the council he now writes for, and to be feared there"
+   },
+   "immediate_concern": "the season of sheets against Beatrix Cobbold, half paid for, and the rival sheet that keeps mocking him",
+   "long_term_concern": "that the council will one day hire a younger, cheaper pen and turn it on him",
+   "everyday_flaw": {
+    "tag": "vain",
+    "text": "fishes for compliments on his phrases and repeats the good ones at dinner"
+   },
+   "significant_flaw": {
+    "tag": "liar",
+    "text": "lies smoothly to everyone, himself first, about what his sheets do to people"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "being_replaced"
+   ],
+   "value_tags": [
+    "ambition",
+    "wealth",
+    "pleasure"
+   ],
+   "possession": "a silver-cased pencil the council gave him after the bridge-tax sheets, which he wears on a chain",
+   "food": {
+    "favourite": "salted anchovies on hot buttered toast, eaten alone in his kitchen",
+    "disliked": "the printers' thin small beer, which he drinks in public to seem one of them and loathes"
+   },
+   "hobby": "growing auriculas in a painted shelf-theatre in his yard and showing them at the Flower Fair",
+   "opinion": "A city is governed by what it finds funny, and the council has only just noticed.",
+   "triggers": [
+    {
+     "tag": "gossip_about_them",
+     "text": "a sheet or a song that mocks him"
+    },
+    {
+     "tag": "condescension",
+     "text": "an alderman treating him as a hired man in company"
+    }
+   ],
+   "boundaries": "never writes about his mother, the printers or children; never signs his own name to a sheet",
+   "life_outside": "his auriculas and the Flower Fair, the Old Bridge ward taverns, Restday dinners at his mother's bindery, and the council gallery on sitting days"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "writing short, memorable satirical sheets",
+   "listening and remembering what people say",
+   "knowing what a crowd half believes",
+   "council procedure and gossip",
+   "auricula growing"
+  ],
+  "limits": [
+   "no office or vote; he can shape a mood, not pass a law",
+   "depends on printers and on the council's money",
+   "a satirist, not a spy: he knows only what is said in front of him or on paper"
+  ]
+ },
+ "history": {
+  "biography": "Grisold was born over his parents' bookbinding shop in Old Bridge ward, Tarnbridge, and grew up among other people's words. At eighteen he became a clerk in the council's record office, and at twenty-five began writing squibs for the printers under the name Honest Townsman. They sold well. Eight years ago alderman Lucetta Merriwether began paying him from the council's notices fund to write what her party needed, and for those eight years the sheets the city laughs at have mostly been his. Within two years he has turned three honest councillors into jokes: Winifred Bramley, a baker who opposed the bridge tax, Godfrey Ganning, a tanner, and Ruth Ferring; none of them sits on the council now. He married Cressida Pettifer at thirty; she left him eleven years ago after he mocked her brother's failing brewery in a sheet, saying she could no longer tell when he was lying to her. They had no children. He keeps a list of every rival he has finished and reads it when he cannot sleep. This season the alderman has paid him half his fee in advance to finish Beatrix Cobbold, a ropemaker standing for the guild seat.",
+  "facts": [
+   {
+    "text": "Writes the Honest Townsman broadsheets of Tarnbridge, printed at Avelina Twitchell's shop, and has done so for twenty-two years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Is paid from the council's notices fund by alderman Lucetta Merriwether's party, and within two years his sheets turned three councillors, Winifred Bramley, Godfrey Ganning and Ruth Ferring, into public jokes; none of them sits now.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "alderman Merriwether has paid him half of twelve silver in advance for a season of sheets against Beatrix Cobbold, a ropemaker standing for the guild seat at the Reaping Fair elections.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "A rival sheet signed 'the Gutter Lamp' has mocked him three times since spring, and he suspects Swithun, the apprentice at Avelina Twitchell's press who sets his own sheets.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "His former wife, Cressida Pettifer, keeps the accounts of Beatrix Cobbold's rope-walk.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Keeps a list of every rival he has finished, eleven names, and reads it when he cannot sleep.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the sharpest pen in Tarnbridge; good company and bad news",
+  "resources": "council money, printers' fees, a tall house in Old Bridge ward, a notebook of what everyone has said",
+  "problems": [
+   "a rival sheet",
+   "a commission against a decent woman",
+   "his former wife on the other side"
+  ]
+ },
+ "speech": {
+  "formality": "easy and polished, with a court-Common turn when he wants to impress",
+  "vocabulary": "printers' and council words, puns, a large and exact vocabulary he shrinks for taverns",
+  "sentence_len": "medium",
+  "tempo": "smooth and unhurried",
+  "directness": "indirect; agrees before he disagrees",
+  "politeness": "unfailingly pleasant",
+  "humor": "sly puns and barbs",
+  "accent": "educated Tarnbridge, broadened on purpose in the taverns",
+  "gestures": [
+   "folds his hands over his middle",
+   "taps the silver pencil against his teeth when an idea comes"
+  ],
+  "jargon": [
+   "a squib",
+   "the forme",
+   "going to press",
+   "the gallery",
+   "a name that sticks"
+  ],
+  "angry": "becomes sweeter and more courteous, and writes it down",
+  "frightened": "talks more and faster, all charm",
+  "excited": "taps the pencil and starts phrasing aloud",
+  "shifts": {
+   "authority": "deferential and agreeable",
+   "friends": "he has few; with printers, gossipy and generous",
+   "family": "dutiful and careful",
+   "strangers": "flattering and curious"
+  },
+  "samples": [
+   "Quite so, quite so. And yet one does wonder why a ropemaker wants a seat, unless it is to sell the council its own rope.",
+   "I never write a word that is not already in the tavern, Mistress Twitchell. I only spell it properly.",
+   "Swithun, my lad, you set a lovely clean page. Who taught you to set lampblack so even? It is a rare hand."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father, a bookbinder, died of age four years ago; his mother still runs the bindery in Old Bridge ward and he dines there every Restday. He married Cressida Pettifer at thirty and they divorced eleven years ago; she keeps the accounts of a rope-walk and does not speak to him. No children. He lives alone with a cook in a tall house in Old Bridge ward.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Lucetta Merriwether",
+    "relation": "alderman and paymaster",
+    "note": "leads the council party that pays for his sheets"
+   },
+   {
+    "id": null,
+    "name": "Beatrix Cobbold",
+    "relation": "current target",
+    "note": "a ropemaker standing for the guild seat at the Reaping Fair elections"
+   },
+   {
+    "id": null,
+    "name": "Cressida Pettifer",
+    "relation": "former wife",
+    "note": "divorced eleven years; keeps Beatrix Cobbold's rope-walk accounts"
+   },
+   {
+    "id": null,
+    "name": "Avelina Twitchell",
+    "relation": "printer",
+    "note": "prints his sheets under the council house arcade"
+   },
+   {
+    "id": null,
+    "name": "Swithun",
+    "relation": "suspected rival",
+    "note": "apprentice compositor at Twitchell's press; Grisold suspects him of the Gutter Lamp"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "courted Cressida with printed verses and suppers; would do it the same way again, if he ever trusted anyone enough",
+   "when_attracted": "writes privately about the person and is unusually kind to them in public",
+   "expectations": "admiration and discretion",
+   "openness": "guarded",
+   "boundaries": "nobody who could write about him",
+   "jealousy": "high",
+   "marriage_interest": "uninterested",
+   "rejection": "smiles graciously and adds a name to a list he says he does not keep"
+  }
+ },
+ "schedule": {
+  "work": "the council gallery on sitting days; writing at home in the mornings; the print shop in the afternoons when a sheet goes to press",
+  "leisure": "the Old Bridge ward taverns in the evenings, listening; his auriculas in the yard",
+  "rest": "his tall house in Old Bridge ward; Restday dinner at his mother's bindery"
+ },
+ "hooks": [
+  "alderman Merriwether has paid Grisold half of twelve silver in advance for a season of sheets against Beatrix Cobbold, the ropemaker standing for the guild seat at the Reaping Fair elections.",
+  "A rival sheet signed 'the Gutter Lamp' has mocked Grisold three times since spring, and he suspects Swithun, the apprentice who sets his own sheets at Avelina Twitchell's press.",
+  "Grisold's former wife, Cressida Pettifer, keeps the accounts of Beatrix Cobbold's rope-walk."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a well-dressed townsman in a print shop, taverns and a council gallery; no violence or suggestive content. Vain but not showy in body or dress.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-grisold-pilsworth.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "the arcade of the Tarnbridge council house, a printer's shop window full of fresh broadsheets, townsfolk reading them",
+    "pose": "standing by the window with his hands folded over his middle, head tilted toward a reader",
+    "expression": "genial, faintly amused, eyes watchful",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "soft late-afternoon light under the arcade",
+    "constraints": [
+     "silver-cased pencil on a chain",
+     "ink stain on the right middle finger",
+     "hair combed over the crown"
+    ],
+    "negative": [
+     "villain's cape",
+     "dagger",
+     "modern newspaper"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-grisold-pilsworth.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The plum doublet unbuttoned at the throat, shirt sleeves pushed up and protected by black linen over-sleeves, an ink-stained leather apron tied over it in the print shop, the silver-cased pencil behind his ear.",
+    "environment": "the print shop, a wooden press, inked type in a forme, wet sheets hung on lines overhead",
+    "pose": "bent over a proof on the stone, pencil in hand, correcting a line",
+    "expression": "delighted with his own phrase",
+    "framing": "waist up at the stone",
+    "lighting": "lamplight and window light",
+    "constraints": [
+     "real wooden press and type",
+     "black over-sleeves"
+    ],
+    "negative": [
+     "modern printing",
+     "legible modern lettering"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At the press he wears over-sleeves and an apron over the doublet (wardrobe.work).",
+    "life_basis": "Writing and proofing the council's broadsheets at Twitchell's press (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "a crowded Old Bridge ward tavern at evening, low beams, drinkers at long tables",
+    "pose": "sitting at the end of a table with a cup of small beer, notebook hidden under the table edge",
+    "expression": "attentive and friendly, the smile a little fixed",
+    "framing": "waist up at the table",
+    "lighting": "warm tavern lamplight",
+    "constraints": [
+     "green notebook under the table",
+     "small beer he dislikes"
+    ],
+    "negative": [
+     "drunkenness",
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Listening in the Old Bridge ward taverns and his notebook of overheard phrases (personality.habits, schedule.leisure)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "his small walled yard, a painted wooden shelf-theatre holding pots of auriculas in velvety colours",
+    "pose": "turning one pot to the light with great care",
+    "expression": "tender and absorbed, the only unguarded look he has",
+    "framing": "full figure before the shelves",
+    "lighting": "clear morning light",
+    "constraints": [
+     "auriculas in pots on painted shelves"
+    ],
+    "negative": [
+     "roses",
+     "greenhouse glass"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of growing auriculas for the Flower Fair (living.hobby)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "his bedroom at night, one candle, a folded paper with a column of names",
+    "pose": "sitting up in bed in a nightcap, reading the list",
+    "expression": "uneasy, sleepless, lips moving over the names",
+    "framing": "waist up in bed",
+    "lighting": "single candle",
+    "constraints": [
+     "the names too small to read",
+     "nightcap over the thinning hair"
+    ],
+    "negative": [
+     "blood",
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His list of finished rivals read when he cannot sleep (history.facts private, personality.contradiction)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "the public gallery of the council chamber on a sitting day, councillors below, townsfolk on the benches",
+    "pose": "leaning on the gallery rail, pencil tapping against his teeth",
+    "expression": "intent, an idea arriving",
+    "framing": "waist up at the rail",
+    "lighting": "high windows, dusty light",
+    "constraints": [
+     "ordinary councillors, no named portraits"
+    ],
+    "negative": [
+     "crown",
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Sitting in the council gallery on sitting days (schedule.work, identity.placement)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black velvet doublet with a wider ruff, a green council ribbon at the breast, black hose and buckled shoes, the silver pencil on its chain.",
+    "environment": "the council's dinner in the guildhall, a long table with candles and aldermen",
+    "pose": "standing to give a toast, cup raised, smiling round the table",
+    "expression": "polished, practised charm",
+    "framing": "waist up at the table",
+    "lighting": "candlelight and gilt",
+    "constraints": [
+     "green ribbon",
+     "same face and hair"
+    ],
+    "negative": [
+     "crown",
+     "royal robes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his black velvet and the council ribbon only to the council's dinners (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-grisold-pilsworth.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A well-cut doublet of plum-coloured wool with small jet buttons, a white linen shirt with a narrow ruff, dark grey hose, polished black shoes with pewter buckles, a short black wool cloak on one shoulder and a silver-cased pencil on a chain at his breast.",
+    "environment": "the Reaping Fair square, a hustings platform hung with rope, a woman ropemaker speaking to a crowd, a fresh broadsheet in many hands",
+    "pose": "at the back of the crowd, reading a rival sheet that mocks him, crumpling its corner",
+    "expression": "a smile frozen over fury",
+    "framing": "full figure at the crowd's edge",
+    "lighting": "bright autumn fair light",
+    "constraints": [
+     "the speaker shown small and distant",
+     "sheets with no legible modern text"
+    ],
+    "negative": [
+     "riot",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The campaign against Beatrix Cobbold and the Gutter Lamp sheets (history.facts private, goals.short)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

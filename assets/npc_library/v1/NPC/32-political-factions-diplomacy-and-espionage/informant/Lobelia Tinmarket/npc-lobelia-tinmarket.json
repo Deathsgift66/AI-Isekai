@@ -1,0 +1,575 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-lobelia-tinmarket",
+ "status": "complete",
+ "identity": {
+  "full_name": "Lobelia Tinmarket",
+  "preferred_name": "Lobelia",
+  "titles": [
+   "Mistress (retired clerk of the rolls)"
+  ],
+  "pronunciation": "loh-BEE-lee-ah TIN-mar-ket",
+  "aliases": [
+   "Mistress Tinmarket",
+   "Old Rolls (the clerks of the assessment office)",
+   "Show-Book (the window-box show)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 128,
+  "life_stage": "middle_aged",
+  "species": "gnome",
+  "culture": "gnome workshop family, retired clerk of a river city's tax office",
+  "origin": "born in the Tinmarket tin workshop on the gnome lane of Lorrimouth, a river city",
+  "social_class": "working; a retired clerk of the city assessment office living on a clerk's pension",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "occupation": "retired clerk of the assessment rolls; sells what she remembers to people she likes",
+  "roles": [
+   "s32-informant"
+  ],
+  "engine_role": "scribe",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "two rooms over a chandler's on Pinwheel Lane in Lorrimouth, with window boxes on the sill",
+   "availability": "at home most mornings; at the Blue Teapot tea-room by the guildhall on Midweek afternoons; at the Gnome Lane market on Market mornings",
+   "requires": []
+  },
+  "orientation": "attracted to men"
+ },
+ "appearance": {
+  "apparent_age": 60,
+  "attractiveness": "plain",
+  "height_cm": 98,
+  "build": "small, slight and a little stooped at the shoulders from sixty years at a sloped desk",
+  "body_build": "slight",
+  "proportions": "long thin fingers stained at the right forefinger, narrow shoulders, a short neck she pokes forward to read",
+  "skin": "pale and soft, fine-lined around the eyes and mouth, faintly pink at the nose",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "iron grey with a few streaks of its old copper",
+   "length": "long when let down",
+   "texture": "fine and flyaway",
+   "style": "wound into a tight knot on top of her head and stuck through with two wooden pins, wisps escaping at the temples"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "large and bright, a little watery, blinking fast when she is flustered"
+  },
+  "face": {
+   "structure": "small and heart-shaped, with soft round cheeks",
+   "brows": "thin, grey and high, nearly always raised",
+   "nose": "long and pointed, pink at the tip",
+   "lips": "thin, pressed together when she is deciding whether to speak",
+   "jaw": "small and narrow, a little receding chin"
+  },
+  "facial_hair": "none",
+  "grooming": "neat and careful; her collar starched and her slippers brushed",
+  "species_features": "gnome: long fingers, lightly pointed ears, large bright eyes; hair once copper, never singed because she never went near the workshop forge",
+  "marks": [
+   "an ink stain on the right forefinger that sixty years of clerking set into the skin"
+  ],
+  "posture": "perches forward on the edge of a chair with her hands folded on her knees, ready to get up and leave",
+  "accessories": [
+   "half-moon spectacles on a black ribbon",
+   "a brass-tipped wooden roll-pointer tucked into her shawl",
+   "a small pewter collar brooch"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A small, slight gnome woman who looks about sixty, 98 cm, a little stooped at the shoulders, with long thin fingers and an ink stain set into the right forefinger. A small heart-shaped face with soft round cheeks, a long pointed nose pink at the tip, a thin mouth pressed together and a small receding chin. Large, bright, slightly watery grey eyes under thin grey brows raised high. Fine flyaway iron-grey hair with streaks of old copper, wound into a tight top-knot with two wooden pins, wisps at the temples; lightly pointed ears. She wears a plum-brown wool gown with a white linen collar and pewter brooch, a grey shawl crossed and tied, and half-moon spectacles on a ribbon."
+ },
+ "wardrobe": {
+  "everyday": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+  "work": "the same gown and shawl, with a pair of black linen oversleeves she still wears for any writing",
+  "travel": "a hooded grey cloak with a deep pocket for her spectacles, and pattens over her slippers in the wet",
+  "formal": "her office gown of dark blue wool with the assessment office's narrow silver piping at the cuffs, which she was allowed to keep, and a lace collar for the Flower Fair",
+  "combat": null,
+  "seasonal": "two shawls crossed one over the other in winter and fingerless mittens she knitted herself",
+  "palette": "plum-brown, grey, dark blue and white",
+  "materials": "wool, linen, a little lace",
+  "quality": "old, plain and well kept; she has owned most of it for forty years",
+  "customs": "a clerk of the rolls wore oversleeves and a white collar; she has never seen a reason to stop",
+  "upkeep": "darns everything herself on Restday evenings and starches the collar every Market"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -2,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "being safe and quiet in her own two rooms",
+   "an orderly roll, rightly kept, in which every sum has a reason",
+   "a little coin put by, now that the pension does not stretch"
+  ],
+  "fears": [
+   "standing up to speak in front of a room of people",
+   "that the one thing she did wrong in sixty years will be found out after all"
+  ],
+  "goals": {
+   "short": [
+    "find out who Humphrey Mosswell really works for",
+    "decide whether to speak at the council's inquiry into the old wharf assessments"
+   ],
+   "long": [
+    "enter her own boxes in the Gnome Lane window-box show once before she dies",
+    "never have to move out of the rooms on Pinwheel Lane"
+   ]
+  },
+  "motivation": "Sixty years of other people's money passed under her pen, and now that her pension is small she has found that the only thing she owns worth selling is what she remembers.",
+  "principles": [
+   "sell only to people she likes, and only what she is sure of",
+   "say which part is memory and which part is guessing",
+   "never sell the same answer to both sides"
+  ],
+  "strengths": [
+   "remembers which household paid what assessment in which year, back sixty years",
+   "knows the rolls' old clerical hand and every assessor's habits",
+   "is so polite and flustered that nobody takes her for dangerous"
+  ],
+  "weaknesses": [
+   "cannot place a day or a month, only a year, and guesses wrong when pressed",
+   "goes to pieces when contradicted aloud",
+   "likes people too quickly when they are kind to her"
+  ],
+  "habits": [
+   "answers any question about the past with the year first and then a fluster about the month",
+   "smooths her collar flat with both hands before she decides to say anything",
+   "waters the window boxes at the same hour every morning and talks to the pinks"
+  ],
+  "humor": "gentle and self-mocking; laughs at her own memory for days",
+  "temperament": "flustered, polite and timid in company, precise and steady alone with a page",
+  "social": "the other retired clerks at the Blue Teapot on Midweek; the chandler's wife downstairs; the window-box women of Gnome Lane, who are her rivals and friends",
+  "authority": "curtseys, stammers and agrees, then does exactly what she meant to do",
+  "strangers": "flutters and offers tea, and tells them nothing until she has decided whether she likes them",
+  "kin": "visits the Tinmarket workshop at the Midwinter Feast and leaves early because of the noise",
+  "threatened": "goes white, says she cannot possibly remember, and remembers everything afterwards",
+  "embarrassed": "smooths her collar flat over and over",
+  "fortune": "counts her pension to the copper; the silver from her answers goes in a tin behind the pinks",
+  "public_face": "Old Mistress Tinmarket from the rolls office, a nervous, kind little gnome with window boxes, who cannot remember what day it is.",
+  "private_self": "A clerk who remembers exactly what Lorrimouth's great houses paid for sixty years, sells it to people she trusts, and has kept one entry of her own in her head for forty-one years.",
+  "contradiction": "She sells other people's old assessments for a silver an answer and insists the truth of the rolls should be known, yet she has never told anyone about the nine assessments she lowered in her own hand.",
+  "engine": {
+   "values": [
+    "safety",
+    "order",
+    "profit"
+   ],
+   "fears": [
+    "being found out",
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "remembers the year, not the day"
+  },
+  "temperament_tags": [
+   "flustered",
+   "shy"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "nervous and busy, calmest with a page or a watering can"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "to enter her own boxes in the Gnome Lane window-box show once"
+   },
+   "immediate_concern": "Humphrey Mosswell's questions about the year of the fire, and Councillor Breakspear's inquiry",
+   "long_term_concern": "that the pension will not keep the rooms on Pinwheel Lane much longer",
+   "everyday_flaw": {
+    "tag": "indecisive",
+    "text": "cannot answer yes or no on the day and asks for a week"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has kept the one wrong entry of her life to herself for forty-one years while selling everyone else's"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "safety",
+    "order",
+    "honesty"
+   ],
+   "possession": "the brass-tipped wooden roll-pointer she used for sixty years, engraved with her name by the office at her retirement",
+   "food": {
+    "favourite": "a slice of plum-and-walnut loaf with a mug of hot sweet milk, at bedtime",
+    "disliked": "anchovy paste, which she says tastes like the bottom of the harbour"
+   },
+   "hobby": "growing blue lobelias and alpine pinks in three window boxes and keeping the entry book of the Gnome Lane window-box show at the Flower Fair, which by the show's rule bars her own boxes from entering",
+   "opinion": "A rich man's assessment always goes down in a wet year. Always. Nobody ever asks why.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "being hurried for an answer"
+    },
+    {
+     "tag": "being_interrupted",
+     "text": "being contradicted out loud in front of others"
+    }
+   ],
+   "boundaries": "never sells to anyone she dislikes, never writes anything down for a buyer, never talks business on Gnome Lane",
+   "life_outside": "her window boxes, the Blue Teapot on Midweek with the retired clerks, the Gnome Lane market, the window-box show at the Flower Fair"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "memory of the Lorrimouth assessment rolls back sixty years",
+   "reading the rolls' old clerical hand and the assessors' marks",
+   "reckoning assessments and tolls by heart",
+   "growing alpine flowers in a window box"
+  ],
+  "limits": [
+   "remembers years well and days and months badly; a date she gives can be a season out",
+   "knows only what was written in the rolls, not what was paid under the table or agreed outside the office",
+   "has known nothing new from the office since she retired eight years ago",
+   "cannot read the city's present rolls, which are kept locked"
+  ]
+ },
+ "history": {
+  "biography": "Lobelia was born in the Tinmarket tin workshop on the gnome lane of Lorrimouth and worked there, unhappily, for thirty years, because she disliked noise and solder. At sixty she took a copying clerk's post in the city assessment office, the first Tinmarket in four generations to earn a living away from the workshop, and for sixty years wrote out the rolls of who owned what, was assessed at what and paid when. In the spring of the wet-harvest year, forty-one years ago, she entered lowered assessments for nine wharf houses in her own hand on the written order of Assessor Ealdred Vawdrey; that autumn a fire in the rolls room burned the rolls of the Upper Wharf ward and the order with them, and nobody was blamed. She retired at a hundred and twenty with a pension, the office's thanks and an engraved pointer. The pension shrank, and when a Guild party councillor asked her over tea whether she remembered what a certain wharf house had paid in a certain year, and paid her a silver for the answer, she found she had something to sell.",
+  "facts": [
+   {
+    "text": "Lobelia kept the Lorrimouth assessment rolls as a clerk for sixty years and retired eight years ago with a pension of two silver a month.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Forty-one years ago, in the year of the wet harvest, a fire in the rolls room burned the rolls of the Upper Wharf ward; nobody was blamed.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lobelia sells what she remembers of the old assessments, for a silver an answer, only to people she likes; her chief buyer is Councillor Hereswith Breakspear of the Guild party, and she has refused the Quay party.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Humphrey Mosswell, who says he is writing a history of Lorrimouth's wharves, has asked Lobelia three times about the year the Upper Wharf rolls burned; she suspects he was sent by the heirs of the wharf houses whose assessments burned.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "In the spring before the fire Lobelia entered lowered assessments for nine wharf houses in her own hand, on the written order of Assessor Ealdred Vawdrey, now dead; the order burned with the rolls, and she has never told anyone.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Councillor Breakspear has asked Lobelia to speak at the council's inquiry into the old wharf assessments at the sitting before the Reaping Fair; Lobelia has not said whether she will.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Lobelia has kept the entry book of the Gnome Lane window-box show at the Flower Fair for eleven years, and by the show's rule the book-keeper may not enter.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a kind, flustered old clerk with a memory like a ledger, if you can get her to sit still",
+  "resources": "a pension of two silver a month, two rented rooms, a tin of silver behind the pinks, sixty years of the rolls in her head",
+  "problems": [
+   "Humphrey Mosswell's questions",
+   "the inquiry",
+   "the nine assessments she lowered"
+  ]
+ },
+ "speech": {
+  "formality": "polite and old-fashioned, full of apologies she does not mean",
+  "vocabulary": "clerks' words: rolls, assessed, abated, carried, the ward books; flower names",
+  "sentence_len": "medium",
+  "tempo": "fast and fluttering, slowing to exact when she reaches a figure",
+  "directness": "roundabout until the number, then exact",
+  "politeness": "very polite",
+  "humor": "self-mocking",
+  "accent": "Lorrimouth gnome lane, clipped and quick",
+  "gestures": [
+   "smooths her collar flat with two fingers",
+   "lays the brass pointer on the table aimed at whoever asked, when she reaches a figure"
+  ],
+  "jargon": [
+   "the rolls",
+   "abated",
+   "carried forward",
+   "the Upper Wharf ward",
+   "the wet-harvest year"
+  ],
+  "angry": "goes pink and very quiet and leaves",
+  "frightened": "says she cannot remember and stammers",
+  "excited": "talks about her pinks",
+  "shifts": {
+   "authority": "curtseying and agreeable",
+   "friends": "chatty and fond, with tea",
+   "family": "polite and impatient to leave",
+   "strangers": "flustered and offering tea"
+  },
+  "samples": [
+   "Oh, it was the year of the wet harvest. The day? I could not tell you the day if you paid me. Spring. Or was it autumn. The year, though, I would swear to.",
+   "The Ravensworth house paid nine silver on the river frontage that year, and eleven the year after. That is the roll. Why it went up I do not know, and I will not pretend to.",
+   "You are very kind, Master Mosswell, and you have asked me that three times now. Would you like more tea?"
+  ],
+  "style": "hesitant"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Born to the Tinmarket tin workshop of Lorrimouth's gnome lane; her parents are dead, and a younger brother and his grandchildren run the workshop. She never married. She sees them at the Midwinter Feast.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Hereswith Breakspear",
+    "relation": "buyer",
+    "note": "Guild party councillor; pays her a silver an answer"
+   },
+   {
+    "id": null,
+    "name": "Humphrey Mosswell",
+    "relation": "questioner",
+    "note": "says he is writing a history of the wharves"
+   },
+   {
+    "id": null,
+    "name": "Ealdred Vawdrey",
+    "relation": "former superior",
+    "note": "the assessor of her middle years, now dead"
+   }
+  ],
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "none now; she is not looking and has not been for decades",
+   "when_attracted": "turns pink, talks about flowers and goes home early",
+   "expectations": "none; she is content alone and says so",
+   "openness": "closed",
+   "boundaries": "nobody in her rooms after dark; no one from the office",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "relieved, and kind about it"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "answers buyers' questions over tea at home or at the Blue Teapot by appointment, never more than one a week",
+  "leisure": "the window boxes every morning; the Blue Teapot with the retired clerks on Midweek afternoons; the Gnome Lane market on Market mornings",
+  "rest": "her two rooms on Pinwheel Lane; bed early with a candle and a seed catalogue"
+ },
+ "hooks": [
+  "Humphrey Mosswell, who says he is writing a history of Lorrimouth's wharves, has asked Lobelia three times about the year the Upper Wharf rolls burned, and she suspects he was sent by the heirs of the wharf houses whose assessments burned.",
+  "In the spring before the fire Lobelia entered lowered assessments for nine wharf houses in her own hand on Assessor Ealdred Vawdrey's written order, which burned with the rolls, and she has never told anyone.",
+  "Councillor Breakspear has asked Lobelia to speak at the council's inquiry into the old wharf assessments at the sitting before the Reaping Fair, and Lobelia has not said whether she will."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an elderly clerk in plain old-fashioned clothes at home, in a tea-room and at a flower show.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-lobelia-tinmarket.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "a small whitewashed sitting room with a window full of blue flowers in boxes behind her",
+    "pose": "perched on the edge of a wooden chair, hands folded, spectacles half raised",
+    "expression": "polite, a little anxious, about to offer tea",
+    "framing": "three-quarter figure, seated",
+    "lighting": "morning light from the window",
+    "constraints": [
+     "gnome proportions, 98 cm",
+     "iron-grey top-knot with copper streaks and two wooden pins",
+     "grey eyes",
+     "ink-stained right forefinger"
+    ],
+    "negative": [
+     "goggles",
+     "tools",
+     "singed hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "a corner table of a tea-room with lace curtains, a well-dressed human woman leaning to listen across the teapot",
+    "pose": "laying a brass-tipped pointer on the table so that it points at the listener as she gives a figure, spectacles on her nose",
+    "expression": "suddenly exact and steady",
+    "framing": "half figure with the listener",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "the listener a middle-aged human woman in a councillor's dark gown",
+     "no papers on the table"
+    ],
+    "negative": [
+     "money bags",
+     "ledgers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Selling answers to Councillor Breakspear over tea (history.facts private, schedule.work)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "a narrow city lane of tall timber houses, her window boxes on the sill outside a second-floor window",
+    "pose": "leaning out of the window with a small copper watering can, talking to the pinks",
+    "expression": "calm and fond, murmuring to the flowers",
+    "framing": "waist up through the window",
+    "lighting": "early morning",
+    "constraints": [
+     "window boxes of blue lobelias and pink alpine pinks"
+    ],
+    "negative": [
+     "falling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Watering the window boxes every morning (personality.habits, schedule.leisure)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "a lane market hung with bunting for the Flower Fair, rows of window boxes on trestles with judges' cards",
+    "pose": "standing at the end of the trestles with the open entry book on her arm and a pencil raised, glancing at a box of blue lobelias",
+    "expression": "businesslike, with a little longing",
+    "framing": "full figure",
+    "lighting": "bright summer daylight",
+    "constraints": [
+     "other gnome exhibitors in the background",
+     "open entry book"
+    ],
+    "negative": [
+     "trophy cup"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Keeping the entry book of the Gnome Lane window-box show at the Flower Fair, which bars her own boxes (living.hobby, history.facts local)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "her sitting room in the evening, curtains drawn, a single candle",
+    "pose": "sitting very still with the brass pointer in her lap and her spectacles in her hand",
+    "expression": "frightened and far away, remembering",
+    "framing": "half figure, seated",
+    "lighting": "single candle",
+    "constraints": [
+     "same gown, shawl, brooch and spectacles ribbon as the primary",
+     "pointer held in the lap"
+    ],
+    "negative": [
+     "fire",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The nine lowered assessments and Humphrey Mosswell's questions (history.facts private)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A high-necked gown of plum-brown wool with a white linen collar fastened by a small pewter brooch, a grey knitted shawl crossed over the chest and tied behind, black felt slippers, a pair of half-moon spectacles on a ribbon round her neck, and a brass-tipped wooden pointer tucked into the shawl.",
+    "environment": "a tea-room table crowded with old clerks in black oversleeves and white collars, cups and a seed cake",
+    "pose": "laughing with her hand over her mouth while an old gnome clerk tells a story",
+    "expression": "merry and pink-cheeked, laughing",
+    "framing": "half figure among others",
+    "lighting": "warm afternoon light",
+    "constraints": [
+     "the clerks elderly gnomes and humans"
+    ],
+    "negative": [
+     "ale",
+     "gambling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Midweek afternoons with the retired clerks at the Blue Teapot (schedule.leisure, personality.social)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Her office gown of dark blue wool with narrow silver piping at the cuffs, a white linen collar, black linen oversleeves, half-moon spectacles on a ribbon.",
+    "environment": "the long rolls room of the city assessment office eight years ago, sloped desks and shelves of rolled parchment, clerks in black oversleeves gathered round",
+    "pose": "receiving an engraved brass-tipped wooden pointer in both hands from a grey-haired assessor, bobbing a curtsey",
+    "expression": "flustered and pink, close to tears",
+    "framing": "half figure, the assessor at frame edge",
+    "lighting": "grey daylight from tall windows",
+    "constraints": [
+     "she looks the same age, a little less grey",
+     "the assessor and clerks indistinct",
+     "the pointer brass-tipped"
+    ],
+    "negative": [
+     "fire",
+     "flames"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her old office gown, worn for the last time at her retirement (wardrobe.formal).",
+    "life_basis": "Her retirement eight years ago, when the office gave her the engraved roll-pointer (history.facts public, living.possession)."
+   },
+   {
+    "id": "npc-lobelia-tinmarket.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "Her office gown of dark blue wool with narrow silver piping at the cuffs, a white linen collar, black linen oversleeves, half-moon spectacles on a ribbon.",
+    "environment": "the long rolls room of the city assessment office forty-one years ago in spring, a sloped desk with an open roll, a short written order with an assessor's seal lying beside it",
+    "pose": "writing a figure into the open roll with a quill, her other hand pressed flat on the written order",
+    "expression": "frightened and obedient, lips pressed together",
+    "framing": "waist up at the desk",
+    "lighting": "grey spring daylight from tall windows",
+    "constraints": [
+     "she looks the same age, hair more copper than grey",
+     "the order and the roll illegible",
+     "oversleeves on"
+    ],
+    "negative": [
+     "threats",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Entering lowered assessments for nine wharf houses on Assessor Vawdrey's written order in the spring before the fire (history.facts private), the defining established moment of her life.",
+    "wardrobe_change_reason": "Her office gown and oversleeves from her clerking years (wardrobe.formal, wardrobe.work)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00613"
+}

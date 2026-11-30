@@ -1,0 +1,55 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s08-empress",
+   "source_digest": "3cb02bdc7c3640b5ec4af15021c4580a522df33e0358af96476ede4ff20d0b46",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:09:13+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      35,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s08-empress (4 people): \"Explicit sovereign versus consort status; appropriate imperial setting and credible influence.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row), fixed gender); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 4).",
+    "demographics_and_maturity": "Category 08: canonical adulthood; explicit minor roles PG-only; mixed-age roles declare exact age and life stage; adult beauty/handsomeness targets are hard minimums (NPC-18 'Target') and never apply to older monarchs or minors. Plain range '35\u201375' compiled as hard bracket (35, 75); meets the NPC-19 adult floor of 20. Fixed gender ('female', 'woman') from the gendered title (NPC-18 fixed gender).",
+    "canonical_species_and_world_features": "Favored species human, high_elf, dwarf, half_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; family/marriage/succession links are household evidence checked at character and household review (RELATIONSHIP_STANDARDS reciprocity), not a pair contract.",
+    "naming_visuals_and_safety": "Category 08: original names, houses, heraldry and clothing, no franchise copying; minors PG with no adult-coded visuals or hooks; adult visual rules otherwise.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5976ee68a47ad990fe5430ebe6b1ed0a880285761237867764fc70874af4ea33",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

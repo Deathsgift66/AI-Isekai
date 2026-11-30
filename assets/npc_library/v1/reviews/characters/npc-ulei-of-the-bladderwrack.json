@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-ulei-of-the-bladderwrack",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:58:28+00:00",
+ "content_hash": "d32c44cd1ec58736b36bfd2b5cf707071eb27fac7517d18ab3a951bc58683caf",
+ "contracts": {
+  "s19-rope-maker": "0cca37559527939055d4a01a8d8d7eb0d9c889e1500fa21d5b012ebe0183eb4c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "cross-profile-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The weight test is brief-mandated; Ghazrin's similar stitch-test habit is noted in her fix list."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-rope-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lays rope on the Sealmouth ropewalk and tests every coil by hanging her own weight from it (facts[0]).",
+   "source_standard_evidence": "Merfolk coastal rope specialist; parted barge line and sea-gate hawser give stakes.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

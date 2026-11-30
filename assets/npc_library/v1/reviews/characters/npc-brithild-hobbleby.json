@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-brithild-hobbleby",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:33:04+00:00",
+ "content_hash": "2d2aaf0ed4423c27e42e5b32aa115485962797a0ecd11a04d9f04cac270d0623",
+ "contracts": {
+  "s40-bandit-king-queen": "6e79e27c0657ddfac530395f24eca133673b0ab34f43171ce1a36a6bbeddc0d4"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise pairs with Odelle Rookley (0.15, same role) and Gilbet Marrow (0.16) adjudicated: tolls are the role; core device here is the token warranty and the tinker's restitution claim, distinct from Odelle's pardon bargain. Cuthbrand Treharne (lieutenant who saved her) remains from the planning brief as a relationship detail without a hook; harmless. 'the crown's price on her head' (problems) beside a town outlawry is compatible but loose (-1 continuity). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-bandit-king-queen": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Outlaw chief chaining the Wolfgap road, toll tokens, hanged two of her own (facts 0-2); formidable bandit queen.",
+   "source_standard_evidence": "Adult demonkin woman apparent 44 (counts toward balanced_women/women); river-style public name, house name only in aliases. Motif 'formidable bandit queen' (index 1).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-plimbee-wheelcombe",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:51:46+00:00",
+ "content_hash": "4dd176f7916a7d5df655c5b31e548ed2b52d7fc3bd6cb0077e56c5de556591a8",
+ "contracts": {
+  "s16-clockmaker": "e508983175dc69cd4356180f7fb6cc9181e80e098854431491474a79fe1f1bdb"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 gauge hut in the rain, mustard jacket rain-dark (not a change), baize apron, both spectacles and egg clock; gauge hut in placement and goals; fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s16-clockmaker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head of the Wheelcombe clock workshop for sixty years and keeper of the tower clock (facts[0]).",
+   "source_standard_evidence": "Gnome eccentric clock artisan: the nameday cockerel and the council's fine, the flood clock (facts[1],[2],[3],[4]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

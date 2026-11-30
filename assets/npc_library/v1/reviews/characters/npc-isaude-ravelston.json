@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-isaude-ravelston",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b5-5",
+ "timestamp": "2026-11-26T04:59:05+00:00",
+ "content_hash": "dfce56d08f934a1732538c9de0156125f7cb80a1806023d1d8a95a1989964938",
+ "contracts": {
+  "s29-genealogist": "c48af6e5a68fa6000feae862362afb98f39595afb5e486d5b20db4b07541922e"
+ },
+ "findings": [
+  {
+   "id": "b5-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-5 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, 'the only', concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains the constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; batch-brief Lessons 1-4 and saturated devices checked against all 500; new side/place names run through namecheck; premise screen (--include-open) re-run; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-genealogist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Searcher for the courts twenty-eight years (facts[0]); Velcastle entry in a later hand (facts[1]-[2]); flood registers (facts[3]).",
+   "source_standard_evidence": "Motif 4 'dwarf or half-elf inheritance-record specialist': half-elf; nephew rivals replaced by the tanners' guild wardens in biography, facts[0] and v08.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

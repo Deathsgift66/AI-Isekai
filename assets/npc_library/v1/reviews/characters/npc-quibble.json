@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-quibble",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T18:56:40+00:00",
+ "content_hash": "9f3823902ed56bc502e649f39ae2ff91071e98bdbcf3faa6ea1afaead26021a5",
+ "contracts": {
+  "s43-intelligent-raven": "b32e18bed2c906d8efcbc311c0c340d7f244524040b8dabe9efa180c7022f140"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'half the brass buttons' now in fact 3; Dunsey renamed Hethersby."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-intelligent-raven": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Unowned market-town raven of Hethersby who opens latches, unties knots and steals buttons to be chased; visits three households.",
+   "source_standard_evidence": "Motif 3 'puzzle-solving raven'; clever ordinary raven, mimicry only, no magic; kind:raven, PG, library-only.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

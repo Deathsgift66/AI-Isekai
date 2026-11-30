@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-pewter",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:36:06+00:00",
+ "content_hash": "fff15c9f0bb0b480a65e1cf9924c691dc5e8bd9bad739507cfd22c1dc99fad26",
+ "contracts": {
+  "s43-inn-mascot": "7eaaea5942ba1cffd745f697ec2590fcbe2d2c582ca13af59df30b25c1276680"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 3 re-review): canonical weekdays only; every hook detail stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 saturated lists checked against the fix edits; new names cleared with namecheck.py and a two-edit sound-alike scan; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "fix3",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Female restored as assigned; age 11 allowed (s43 contract has no age bracket, ledger holds no age); no ear notch; Puckstow, Gildenholme, Juliot Tudgay CLEAR. Fix rounds 1-3 defects verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-inn-mascot": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Inn cat of the Coracle for eleven years: oven stones by day, the ferry stair until the last bell (facts[0]).",
+   "source_standard_evidence": "Actual inn, caregiver (the cook) and ordinary cat behaviour; PG animal; inn cat motif; not a near-copy of npc-smudge.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

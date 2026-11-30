@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ruzhek-of-the-split-teeth",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:51:16+00:00",
+ "content_hash": "fefb850f79ae26ccecb83d9ffbe374efeea9370d5dc44cb62f1af987b7d8b1c2",
+ "contracts": {
+  "s38-orc-warlord": "fea1f4df8ba774fb4a0c4cf982faf32288cc5db9e01f648f74b18a8379ba58a0"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 torc now worn at the throat."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-warlord": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Warleader of the Split Teeth host, two thousand spears of five clans, for four years (facts[0]).",
+   "source_standard_evidence": "Reluctant commander raised by the mother-council because he did not want the war; treaty, rival captain and stores give stakes without scripted player reactions.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

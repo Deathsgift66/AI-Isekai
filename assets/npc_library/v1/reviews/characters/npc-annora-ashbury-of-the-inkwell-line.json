@@ -1,0 +1,75 @@
+{
+ "character_id": "npc-annora-ashbury-of-the-inkwell-line",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:42:24+00:00",
+ "content_hash": "28ba39974e1915c19383e2517029e72aef85113fcc75027a9559627f2b3d793a",
+ "contracts": {
+  "s29-public-librarian": "17b02a7261efb55c92180db3ca5d9b5db78dcd4afe824b25e1f22f355f511e38",
+  "s42-vampire-librarian": "1a0b50884045ba4ab82de94a2e25cb4e61ff730dfada0778ef8bf2892ff96c56"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs Nelda Larkin (0.166): different devices."
+  },
+  {
+   "id": "minor-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open attractive adult, cautious_guarded, not forward toward the player; credible romance candidate."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s29-public-librarian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Stainbank night reading room and rare room for ninety years; register, rules, conservation; v02, v03.",
+   "source_standard_evidence": "Vampire woman, apparent 31, very attractive (src_women, src_attractive_women_apparent_22_35 met); beautiful reserved adult female librarian motif.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s42-vampire-librarian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Vampire nature written into the same life: turned with the Line's leave, three names, donor under the Quiet Law, never by day; v05, v08.",
+   "source_standard_evidence": "Quiet nocturnal curator motif; Quiet Law, sunrise and coven limits stated in abilities.limits; age_class undying with age_basis.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,72 @@
+{
+ "character_id": "npc-asthild-velhildsdotter",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:43:04+00:00",
+ "content_hash": "72b816dc2226467e10e852e3ebba2a882a273aaafdb8e71960710ac482a88e38",
+ "contracts": {
+  "s34-retired-adventurer": "122a6bae7108b3152b87379a0437cae4fd1cfbc40d4bdefdc1558ded8065803f",
+  "s42-retired-adventurer-who-is-a-devoted-parent": "8cb6a94658039b1bed37f17a466f24b75eb3ce9f98904f313632aada65e7040b"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Married adults in this household carry romance.openness 'open' and marriage_interest 'open_to_it' beside not-seeking text (-1 technical); harmless, consistent across the household."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 is more situation than stakes (-1 hooks); hooks 2-3 strong and woven with Saudis, Hjarnulf and Velhild."
+  },
+  {
+   "id": "b7-4-house",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4: family_note now states she wants her mother's shut weavers'-row house sold to the dyer and the money in the children's chest, matching Velhild facts[1] and the household tensions; consistent with her fortune line and resources (children's chest of about two gold). Rest unchanged; prior scores kept."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eleven years as the Fellwatch company's scout and archer out of the Kolbeck guild hall, struck off the roll when found pregnant (facts[0],[3]); bow headed up in a cask (facts[1]); guild hall's survey offer (facts[5]).",
+   "source_standard_evidence": "src_women: woman apparent 41 (bracket 30-80); former ranger motif: fell scout and archer with a real career, rank and company named, no legendary powers.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s42-retired-adventurer-who-is-a-devoted-parent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Mother of Saudis 15 and Haukar 8, reciprocal parent links in hh-hjarnulf-cooperage; her rule that no child signs a guild roll before twenty (facts[2]); fierce, controlling devotion.",
+   "source_standard_evidence": "Former scout parent motif; woman apparent 41 inside 25-75; the parenting conflict is grounded in her own career.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

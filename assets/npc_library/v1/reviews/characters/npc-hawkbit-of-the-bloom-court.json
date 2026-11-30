@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-hawkbit-of-the-bloom-court",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:37:09+00:00",
+ "content_hash": "8ebce7a43435ea760d425bba7689a6538b493205435cbb806c4e39eceb0d303c",
+ "contracts": {
+  "s39-fae-trickster": "2c22ec5ebd514d393fd25067e5f9c3be7baf5edc2671271bebe524a221b8f13c"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-cleavers-of-the-bloom-court (0.213, motif 2 too): both Bloom Court literalists, as the motif requires, but different devices (wishes at a crossroads vs market bargains and a sale in court) and different hooks (schoolmaster's lessons, the mute husband). Accepted as a distinct motif variant."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'Lady Woundwort' follows the Bloom Court's plant-name convention (woundwort is a hedgerow plant); not taken as a franchise reference."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-fae-trickster": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Four Wants crossroads granting one exactly-worded wish per mortal for 210 years (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 2 contract literalist: the exact words, the price of one unspoken truth, limits of the court's small arts (facts[2]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

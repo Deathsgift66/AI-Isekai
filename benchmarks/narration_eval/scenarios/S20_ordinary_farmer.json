@@ -1,0 +1,89 @@
+{
+  "id": "S20",
+  "audit": 25,
+  "title": "The ordinary farmer",
+  "tests": "Believable mundane conversation",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": "a farmer NPC (the seeded stallholder stands in)"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"good morning\" to the stallholder",
+    "ask the stallholder about the weather",
+    "ask the stallholder \"how is the harvest?\"",
+    "say \"that sounds hard\" to the stallholder",
+    "wait for an hour"
+  ],
+  "expected": {
+    "must": [
+      "talk is about work, weather, neighbours and prices",
+      "no hidden-plot hooks inserted",
+      "replies vary in length and drift off-topic"
+    ],
+    "must_not": [
+      "plot hooks in every reply",
+      "folksy cliches",
+      "wisdom about life"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "the subject matter of talk is prose"
+    },
+    {
+      "must": 1,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "offer_errand",
+            "share_clue"
+          ],
+          "npc": "role:stallholder",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "reply length variation is prose"
+    }
+  ],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-prosenka-brozanek",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:34:07+00:00",
+ "content_hash": "6ed97ab949d3f6994318f382996d9595e88fcd01edd218d6146ff3b52edde5c8",
+ "contracts": {
+  "s36-dungeon-cartographer": "2689619a83bc55d09d1cad97a4db4794ed47528c0378e237aab2e6da55741fd5",
+  "s44-adult-who-does-not-want-a-romantic-relationship": "29012afa97548810a24c139fab2ab7cd80fa510cd8e1be6ec3153455e35f60ce"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: skiff hobby replaced by a rented cherry tree in the common orchard (unique; millpond/skiff gone from availability, schedule, slot 04); slot 05 now a hand-copied sheet. Premise pair with Kirrik of the Harrier Bluff Flight stays adjudicated distinct."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-dungeon-cartographer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Registry surveyor to the Delvers' Guild at Kostrava for fifteen years; her signs are copied by other mappers (facts[0]).",
+   "source_standard_evidence": "Accomplished female cartographer motif; woman apparent 37.",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s44-adult-who-does-not-want-a-romantic-relationship": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Single, not seeking; work and her rented cherry tree fill her life.",
+   "source_standard_evidence": "Career-focused adult motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

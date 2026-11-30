@@ -1,0 +1,641 @@
+[
+ {
+  "id": "EVT-000017",
+  "seq": 17,
+  "turn": 5,
+  "t_start": 528,
+  "t_end": 528,
+  "kind": "author",
+  "location_id": "LOC-000002",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "author",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "LOC-000002",
+   "section": "description",
+   "text": "Soot on every beam; the quench barrel smells of iron."
+  }
+ },
+ {
+  "id": "EVT-000028",
+  "seq": 28,
+  "turn": 9,
+  "t_start": 548,
+  "t_end": 548,
+  "kind": "break_promise",
+  "location_id": "LOC-000001",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "secret",
+  "summary": "break_promise",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "item_id": "OI-000002",
+   "note": "complication lapsed"
+  }
+ },
+ {
+  "id": "EVT-000023",
+  "seq": 23,
+  "turn": 7,
+  "t_start": 543,
+  "t_end": 543,
+  "kind": "cancel_schedule",
+  "location_id": "LOC-000001",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "secret",
+  "summary": "cancel_schedule",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "id": "SCH-000001",
+   "reason": "Tobin is asleep"
+  }
+ },
+ {
+  "id": "EVT-000014",
+  "seq": 14,
+  "turn": 4,
+  "t_start": 508,
+  "t_end": 508,
+  "kind": "complication",
+  "location_id": "LOC-000002",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "secret",
+  "summary": "complication",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "id": "OI-000002",
+   "schedule_id": "SCH-000001",
+   "due_t": 628,
+   "trigger": "Ren returns to the inn",
+   "sketch": "Tobin has heard about the fall and tells the whole room",
+   "source_roll_code": "§001gy"
+  }
+ },
+ {
+  "id": "EVT-000015",
+  "seq": 15,
+  "turn": 5,
+  "t_start": 508,
+  "t_end": 518,
+  "kind": "consume",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "NPC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "NPC-000001",
+    "path": "inventory.bread",
+    "op": "inc",
+    "before": 2,
+    "after": 1
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "consume",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "NPC-000001",
+   "itype": "bread",
+   "qty": 1
+  }
+ },
+ {
+  "id": "EVT-000025",
+  "seq": 25,
+  "turn": 8,
+  "t_start": 543,
+  "t_end": 543,
+  "kind": "correction",
+  "location_id": "LOC-000001",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "private",
+  "summary": "correction",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "target_code": "§000rf",
+   "field": "value",
+   "from": 6,
+   "to": 7,
+   "reason": "Tobin was established with 7 hp in the brief"
+  }
+ },
+ {
+  "id": "EVT-000000",
+  "seq": 0,
+  "turn": 0,
+  "t_start": 480,
+  "t_end": 480,
+  "kind": "create_entity",
+  "location_id": "LOC-000001",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "the inn exists",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": {
+    "id": "LOC-000001",
+    "type": "loc",
+    "name": "The Lantern Inn",
+    "status": "active"
+   }
+  }
+ },
+ {
+  "id": "EVT-000013",
+  "seq": 13,
+  "turn": 4,
+  "t_start": 507,
+  "t_end": 508,
+  "kind": "damage",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "PC-000001",
+    "path": "hp",
+    "op": "inc",
+    "before": 10,
+    "after": 7
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "damage",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "PC-000001",
+   "amount": 3,
+   "source": "slipped on the forge steps"
+  }
+ },
+ {
+  "id": "EVT-000024",
+  "seq": 24,
+  "turn": 8,
+  "t_start": 543,
+  "t_end": 543,
+  "kind": "develop",
+  "location_id": "LOC-000001",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "private",
+  "summary": "develop",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "PC-000001",
+   "section": "ability_climbing",
+   "text": "Learned to trust the third rung, not the second."
+  }
+ },
+ {
+  "id": "EVT-000027",
+  "seq": 27,
+  "turn": 9,
+  "t_start": 548,
+  "t_end": 548,
+  "kind": "fulfil",
+  "location_id": "LOC-000001",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "fulfil",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "item_id": "OI-000001",
+   "note": "seal returned"
+  }
+ },
+ {
+  "id": "EVT-000016",
+  "seq": 16,
+  "turn": 5,
+  "t_start": 518,
+  "t_end": 528,
+  "kind": "heal",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "NPC-000001",
+    "role": "actor"
+   },
+   {
+    "id": "PC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "PC-000001",
+    "path": "hp",
+    "op": "inc",
+    "before": 7,
+    "after": 9
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "heal",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "PC-000001",
+   "amount": 2,
+   "source": "Mara's salve"
+  }
+ },
+ {
+  "id": "EVT-000006",
+  "seq": 6,
+  "turn": 2,
+  "t_start": 480,
+  "t_end": 485,
+  "kind": "learn",
+  "location_id": "LOC-000001",
+  "participants": [
+   {
+    "id": "NPC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "Mara saw the seal taken",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "NPC-000001",
+   "claim_id": "CLM-000001",
+   "route": "witnessed"
+  }
+ },
+ {
+  "id": "EVT-000007",
+  "seq": 7,
+  "turn": 2,
+  "t_start": 485,
+  "t_end": 500,
+  "kind": "move",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "PC-000001",
+    "path": "loc",
+    "op": "set",
+    "before": "LOC-000001",
+    "after": "LOC-000002"
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "Ren walks to the forge",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "PC-000001",
+   "from": "LOC-000001",
+   "to": "LOC-000002",
+   "mode": "walk"
+  }
+ },
+ {
+  "id": "EVT-000011",
+  "seq": 11,
+  "turn": 3,
+  "t_start": 506,
+  "t_end": 507,
+  "kind": "promise",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   },
+   {
+    "id": "NPC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "promise",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "id": "OI-000001",
+   "holder": "PC-000001",
+   "counterparty": "NPC-000001",
+   "wording": "I will bring the seal back before the bells.",
+   "due_t": 1920
+  }
+ },
+ {
+  "id": "EVT-000009",
+  "seq": 9,
+  "turn": 3,
+  "t_start": 505,
+  "t_end": 505,
+  "kind": "relate",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "NPC-000001",
+    "role": "actor"
+   },
+   {
+    "id": "PC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "relate",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "a": "NPC-000001",
+   "b": "PC-000001",
+   "axis": "trust",
+   "delta": 1,
+   "reason_code": "§0018f"
+  }
+ },
+ {
+  "id": "EVT-000012",
+  "seq": 12,
+  "turn": 4,
+  "t_start": 507,
+  "t_end": 507,
+  "kind": "roll",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "private",
+  "summary": "roll",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "check": "athletics",
+   "difficulty": "standard",
+   "mods": [
+    {
+     "src_code": "§0008g",
+     "value": 1
+    }
+   ],
+   "dice": [
+    7,
+    4
+   ],
+   "band": "partial",
+   "seed": "a3f09c11d2e4b5f6"
+  }
+ },
+ {
+  "id": "EVT-000021",
+  "seq": 21,
+  "turn": 7,
+  "t_start": 528,
+  "t_end": 528,
+  "kind": "schedule",
+  "location_id": "LOC-000002",
+  "participants": [],
+  "changes": [],
+  "salience": 1,
+  "visibility": "private",
+  "summary": "schedule",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "id": "SCH-000002",
+   "due_t": 1920,
+   "effects": [
+    {
+     "open_item": "OI-000001",
+     "check": "due"
+    }
+   ],
+   "interruptible": false,
+   "visibility": "private"
+  }
+ },
+ {
+  "id": "EVT-000026",
+  "seq": 26,
+  "turn": 8,
+  "t_start": 543,
+  "t_end": 548,
+  "kind": "status_change",
+  "location_id": "LOC-000001",
+  "participants": [
+   {
+    "id": "NPC-000002",
+    "role": "actor"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "NPC-000002",
+    "path": "status",
+    "op": "set",
+    "before": "alive",
+    "after": "departed"
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "status_change",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "entity": "NPC-000002",
+   "from": "alive",
+   "to": "departed"
+  }
+ },
+ {
+  "id": "EVT-000008",
+  "seq": 8,
+  "turn": 2,
+  "t_start": 500,
+  "t_end": 505,
+  "kind": "tell",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "NPC-000001",
+    "role": "actor"
+   },
+   {
+    "id": "PC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "Mara tells Ren about the seal",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "speaker": "NPC-000001",
+   "listener": "PC-000001",
+   "claim_id": "CLM-000001",
+   "stance_asserted": "true",
+   "verbatim": "I saw the seal go out under a priest's cloak."
+  }
+ },
+ {
+  "id": "EVT-000020",
+  "seq": 20,
+  "turn": 6,
+  "t_start": 528,
+  "t_end": 528,
+  "kind": "thread_update",
+  "location_id": "LOC-000002",
+  "participants": [],
+  "changes": [
+   {
+    "entity": "THR-000001",
+    "path": "stage",
+    "op": "set",
+    "before": "open",
+    "after": "lead"
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "thread_update",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "thread": "THR-000001",
+   "stage": "lead",
+   "note": "a priest's cloak"
+  }
+ },
+ {
+  "id": "EVT-000029",
+  "seq": 29,
+  "turn": 9,
+  "t_start": 548,
+  "t_end": 1028,
+  "kind": "time_pass",
+  "location_id": "LOC-000001",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   }
+  ],
+  "changes": [],
+  "salience": 1,
+  "visibility": "private",
+  "summary": "time_pass",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "reason": "sleep"
+  }
+ },
+ {
+  "id": "EVT-000010",
+  "seq": 10,
+  "turn": 3,
+  "t_start": 505,
+  "t_end": 506,
+  "kind": "transfer",
+  "location_id": "LOC-000002",
+  "participants": [
+   {
+    "id": "PC-000001",
+    "role": "actor"
+   },
+   {
+    "id": "NPC-000001",
+    "role": "target"
+   }
+  ],
+  "changes": [
+   {
+    "entity": "PC-000001",
+    "path": "inventory.copper",
+    "op": "inc",
+    "before": 20,
+    "after": 12
+   },
+   {
+    "entity": "NPC-000001",
+    "path": "inventory.copper",
+    "op": "inc",
+    "before": null,
+    "after": 8
+   }
+  ],
+  "salience": 1,
+  "visibility": "local",
+  "summary": "Ren pays eight copper",
+  "rules_version": "0123456789ab",
+  "recorded_at": "2026-11-01T12:00:00Z",
+  "payload": {
+   "itype": "copper",
+   "qty": 8,
+   "from": "PC-000001",
+   "to": "NPC-000001"
+  }
+ }
+]

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-dorgun-bralsson-of-clan-brekkur",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:33:31+00:00",
+ "content_hash": "9957bb4ebd8773fc10c834b209f652e701957f4b5e1dd2b96d4aa1d25cbb4bb4",
+ "contracts": {
+  "s15-bone-setter": "f7bbe70b4433d70bebaa0c2bfc14503a514163b6e4b36c42908911016cdb54f0"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (Ninth Deep fall, four returned apprentices, Hrolfa named) consistent: 40+30+120=190; crooked-wrist removed everywhere (marks, master, limits, facts); 'has not said whether' is an undecided choice, backed by fact."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature shows an established habit (hanging an outgrown brace) rather than the Ninth Deep night; accepted (rule 5 priority 3, the defining night would be a grim signature); -1 technical."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-bone-setter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bone-setter of the Gaddrum hold infirmary for a hundred and twenty years; forges his own braces (facts[0]).",
+   "source_standard_evidence": "Actual craft, patients, tools and a council funding vote; dwarf lifespan consistent; motif 1.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

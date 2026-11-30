@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-clove-underhay",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:52:27+00:00",
+ "content_hash": "ece4559f165bbdebda9a62ded4fafc0c7e49295240098c5fb69ce4759055d200",
+ "contracts": {
+  "s04-cleric": "227012c9c2dfd3d1e99fe71f43f7b463ad9dfef7bfaa2215f5102a021f471a65"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-cleric": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ordained Lantern Rite cleric travelling with Kestermouth guild parties for four years; stitching, burial rites, a small light ward.",
+   "source_standard_evidence": "Motif 4 'cheerful halfling': cheerful temperament, food and seed-saving; no miracles (limits).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

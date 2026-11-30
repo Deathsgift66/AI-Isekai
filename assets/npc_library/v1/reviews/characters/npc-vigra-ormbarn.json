@@ -1,0 +1,55 @@
+{
+ "character_id": "npc-vigra-ormbarn",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:59:48+00:00",
+ "content_hash": "636036b5fa82f1c19eb32df00941db47235f362e80d8fdfea0db4bcdae1b9d30",
+ "contracts": {
+  "s34-community-caretaker": "ae36d090a60c13d6529902ec1ff71cb87e21021884beb434c8c1227d6f55a446",
+  "s33-orphanage-director": "5c9322357702d002fe5519889f3ff0db2feab2fc7fa0a6d8709cc267d876a50d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_compassionate"
+ ],
+ "role_evidence": {
+  "s34-community-caretaker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The harbour council's paid caretaker of the old seamen's hall at Skarvhamn for twenty-two years (facts[0]).",
+   "source_standard_evidence": "Community hall caretaker: hall kept for council sittings and as the orphan house; sale, lease and vote stakes (facts[2],[3]).",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s33-orphanage-director": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the town's orphan house of nineteen children in the hall for fourteen years, with cook, nurse and night porter (facts[0],[1]).",
+   "source_standard_evidence": "Community-supported institutional director: council grant plus shipowner donations; reeve is legal guardian; compassion in value tags.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95
+}

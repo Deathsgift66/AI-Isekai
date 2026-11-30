@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-demon-lord-who-wants-to-retire",
+   "source_digest": "e86b72ba0916b5d1ae3682d77126b75dc2c25881bdbb3c3cc668399666253a13",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:14:53+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:demon",
+      "kind:demon_lord"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Demon Lord Who Wants to Retire: 8 people. Source: 'Actual retirement decision remains engine-owned'. Re-review of the recompiled contract: changes species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'mature adult equivalent' has no numeric bracket; maturity per supported definition, reviewer-checked. Other mandatory: identity.species in kind:demon/kind:demon_lord. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species column 'enabled demon realm entity' compiled as mandatory identity.species in kind:demon/kind:demon_lord; each kind/pack carries its own gate in packs.json and the role keeps requires ['demon_realm']; unsupported definitions block generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 8) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

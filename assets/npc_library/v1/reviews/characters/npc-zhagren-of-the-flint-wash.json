@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-zhagren-of-the-flint-wash",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:51:55+00:00",
+ "content_hash": "5bd4a42d7014c49f0c8e5dd526fa8c4e50eb49b35122fb31a8c2673ef4158878",
+ "contracts": {
+  "s01-adventurers-guild-master-mistress": "1428a5e9633b82f73f2c9a6f397c105f105eab48e6aec833d96de4fc1d43a17b"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in riding coat and chain of office."
+  }
+ ],
+ "evidence": [
+  "reviewed_former_adventurer"
+ ],
+ "role_evidence": {
+  "s01-adventurers-guild-master-mistress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elected master of the Harnmouth hall four years ago; runs it on camp rules; surety motion at the Thaw Day sitting.",
+   "source_standard_evidence": "Motif 5 'honorable orc commander': five years caravan guard, eight years guild adventurer to silver rank, fifteen years captain of the Red Stair Company (fact 0) - actual former adventurer with rank history. Redford and the tusk bounty in his boundaries are canon (rules/species.json).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

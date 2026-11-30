@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tamazir-juhar-al-haddadi",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:57:40+00:00",
+ "content_hash": "d17c35b5ff3321ea880caabbdabd6b6568c319977c8b26e288ec9cba0660180f",
+ "contracts": {
+  "s40-former-ally-turned-enemy": "98891e3cbd1db568776a9ea4d34b79db2779b286ff0e105fe55ef7f7d469cdba"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Former wife now runs her own rosewater still on her returned dowry; no sibling device remains. Slot 08 rests on the biography's founding cargo, scored under continuity."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-former-ally-turned-enemy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Co-founder bought out of the spice house of al-Murrani and al-Haddadi by one vote (facts[0]); twelve hundred gold of its notes to call at season's end (facts[1]).",
+   "source_standard_evidence": "Motif index 6: business partner turned enemy whose war hurts his own son (facts[3]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

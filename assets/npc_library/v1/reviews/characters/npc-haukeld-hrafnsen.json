@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-haukeld-hrafnsen",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:11:39+00:00",
+ "content_hash": "775640e42c9887e06ef49053e1731b03168c6672e5a7fe0a9c7bce565f89e6e0",
+ "contracts": {
+  "s10-royal-executioner": "ad01d60cf4bc515f39610b0f5f4063f08b8c63b069cf5b204ef573c8f55c7e1d"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Lingonberry breakfast shared with Stenvar Gerlaksen (batch 5) and Solgerd Ivarsdotter (batch 2): different dishes of a northern staple, personalities and histories differ; accepted as a natural overlap. Slot 07 'To Sell board' may invite lettering; the board can be drawn without legible text (note for image review)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s10-royal-executioner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fourteen years executioner of the Aldermere crown court, nine sentences, all by warrant; reads every record first and has found a confession signed in a full hand by a man who signs with a mark.",
+   "source_standard_evidence": "Adult man, apparent 52 (30-65); reluctant veteran officer; lawful office and jurisdiction defined; no execution imagery or methods anywhere in text or variants.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 3
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

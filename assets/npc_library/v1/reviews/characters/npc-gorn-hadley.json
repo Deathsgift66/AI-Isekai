@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-gorn-hadley",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:54:43+00:00",
+ "content_hash": "9fa754beb98729f643dd49be93e2aae9c3f49895aa2be05df283fedf7431bf78",
+ "contracts": {
+  "s16-horseshoe-smith-farrier": "1288d6567f24e0f5ffbe58dad84c55eec4ce17936d1e875268144c43c99d159c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "pattern-absent-orc-father",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Orc father who left before he could walk also appears in Grozar and Ugrak; accepted as background only (not a hook), originality scored 3."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-horseshoe-smith-farrier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Crossroads farrier at Fallow Cross for twenty-two years: shoeing, corrective shoeing, hoof care (facts[0], skills).",
+   "source_standard_evidence": "Middle-aged half-orc man apparent 50, body_build sturdy (reviewed_sturdy_or_muscular); rural farrier motif.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 95
+}

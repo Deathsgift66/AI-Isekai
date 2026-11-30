@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s11-village-chief",
+   "source_digest": "3cea608ff7735f230168a907dedf8f4bd499bbd87a84f7719797575b1024e90f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:24:55+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      35,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s11-village-chief (8 people): \"Actual local leadership custom, resources and disputes; authority may be inherited, selected or appointed. Not every village has a mayor; no automatic tribal stereotype.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 8).",
+    "demographics_and_maturity": "Category 11: all adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); no universal beauty quota; clerk demographic is a stated preference only. Plain range '35\u201375' compiled as hard bracket (35, 75); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, beastkin, dwarf, halfling, wood_elf, orc, lizardfolk, drakekin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "8 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 8). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; reporting lines and delegation are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 11: original names, appearances and histories, no franchise copying; practical professional attire, no universal beauty quota; adult visual rules. Role-specific exclusion: 'no automatic tribal stereotype.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9d948252f85e1ed5203ff3cc49d5d06555b3fc5fd50e874b5314accb8956fa1e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

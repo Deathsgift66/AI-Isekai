@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-ambrose-penwarden",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T21:13:16+00:00",
+ "content_hash": "c897d828050fd732cad8c494939b8944c8b9f4ee2e6780b36b74e7f0767d1e40",
+ "contracts": {
+  "s28-lighthouse-keeper": "33c6b5e484dd48f374d23ab823586271d22ec35543002464b7be3e1f930e6363"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Starborn background now the canonical hidden-by-family variant (Maudlin Penwarden hid him); ship ledgers, 'There now', step-counting, mussels and nephew successor removed."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-lighthouse-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Gannet Head light for the Tollmouth harbour board for forty years: nine oil lamps, trimmed every four hours, four silver a month with cottage, oil and coal.",
+   "source_standard_evidence": "Elderly lighthouse keeper (motif 0): actual beacon, appointment, fuel, schedule and maintenance; the light warns, no automatic rescue.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

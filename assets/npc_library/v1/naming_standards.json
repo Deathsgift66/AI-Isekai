@@ -1,0 +1,393 @@
+{
+ "version": 2,
+ "status": "binding_npc_07",
+ "purpose": "Machine-readable naming rules for production_names.py and the author guide NAMING_CONVENTIONS.md. Inventories are building blocks: invent names within them, never copy examples.",
+ "notation": "onsets/nuclei/codas are space-separated; '_' means the slot may be empty. given_letters is the typical letter count of a given name. family_space estimates distinct family names: {'syl': [a,b]} built from the same sounds, {'lexicon': n} compounds from about n fitting words, {'derived': 'given'} patronymic.",
+ "global": {
+  "characters": "Letters (A-Z, a-z, Latin letters with diacritics), single spaces and single hyphens. No apostrophes, digits or other punctuation in full_name or preferred_name.",
+  "secret_markers": ["true name", "true-name", "truename", "secret name", "pack-name", "pack name", "call-note", "call note"],
+  "honorifics": ["Lord", "Lady", "Sir", "Ser", "Dame", "Brother", "Sister", "Master", "Mistress", "Elder", "Captain", "Mother", "Father"],
+  "connectors": ["of House", "of Clan", "of the", "of"],
+  "limits": {"max_given_uses": 3, "max_discouraged_given_uses": 1, "max_discouraged_family_households": 1, "near_distance_short": 1, "near_distance_long": 2, "short_core_letters": 6, "prefix_letters": 4, "initial_share": 0.34, "initial_min_group": 6, "quality_share": 0.1},
+  "discouraged_given": ["Mara", "Elowen", "Liora", "Thalia", "Kael", "Lyra", "Seraphina", "Aria", "Lucien", "Rowan", "Elara", "Elias", "Thorne", "Aldric", "Vex", "Kira", "Voss", "Kaelen", "Sera", "Corin", "Elin", "Elaris", "Kaelith", "Lirael", "Isolde", "Selene", "Nyx", "Zephyr", "Aurelia", "Cassian", "Silas", "Orin", "Mira", "Elysia", "Evelyn", "Wren", "Ember", "Raven", "Willow", "Sable", "Ash", "Finn", "Gideon", "Theron", "Lysander", "Talia", "Tamsin", "Rhys", "Ezra", "Caelum", "Caspian", "Dorian", "Alaric", "Elric", "Varian", "Eldrin", "Faelan", "Aerin", "Nova", "Luna", "Astra", "Zara", "Kai", "Jax", "Ryn", "Garrick", "Bram", "Celeste", "Ophelia", "Rhiannon", "Aveline", "Evangeline", "Lorelei", "Calla", "Nyra", "Sylas", "Vesper", "Soren", "Eira", "Freya", "Astrid", "Riven", "Kaela", "Elena", "Anya", "Iris", "Juniper", "Briar", "Cedric", "Marcus", "Valen", "Alistair"],
+  "discouraged_family": ["Voss", "Thorne", "Blackwood", "Ashford", "Vale", "Nightshade", "Ravenwood", "Hawthorne", "Stormwind", "Shadowmere", "Blackthorn", "Ironwood", "Silverleaf", "Moonwhisper", "Starfall", "Winterbourne", "Holloway", "Sterling", "Grey", "Darkwater", "Duskbane", "Brightwater", "Ashdown", "Whitlock", "Ironheart", "Stormborn", "Nightingale", "Wolfe", "Black", "Frost", "Steele"],
+  "retired_examples": ["Aelira", "Aelis", "Aelise", "Aeloran", "Aelren", "Akari", "Akito", "Alden", "Alder", "Anwen", "Ari", "Astren", "Auriel", "Avel", "Aven", "Ayame", "Besh", "Bim", "Borin", "Bragan", "Brakka", "Bram", "Brenna", "Brenvar", "Bria", "Briar", "Brilla", "Caereth", "Catrin", "Corin", "Dagna", "Dagrim", "Daigo", "Daren", "Darin", "Dewmere", "Draev", "Drazan", "Durok", "Edric", "Elaris", "Elian", "Elias", "Elin", "Elira", "Elowen", "Fenni", "Fennik", "Fenrel", "Fizwick", "Frostwake", "Garra", "Garran", "Garsha", "Grin", "Haldra", "Haldur", "Halren", "Haruto", "Hazel", "Hilda", "Hoarfrost", "Hob", "Hroda", "Hrodan", "Ilse", "Ilvar", "Ilyenne", "Kaede", "Kaevra", "Kaito", "Kargun", "Kazren", "Kazreth", "Kellan", "Kesh", "Kethis", "Ketta", "Kezara", "Kira", "Korr", "Kree", "Lark", "Leona", "Lessa", "Letharel", "Lethen", "Lethia", "Liora", "Lirien", "Lucan", "Maera", "Mara", "Mavie", "Mavrak", "Mella", "Meraka", "Merrit", "Miri", "Nadia", "Naevia", "Naia", "Natsumi", "Nell", "Neral", "Neri", "Neris", "Nerisse", "Nesh", "Nessa", "Nib", "Noll", "Nytha", "Odrik", "Orel", "Oren", "Perren", "Perrin", "Pim", "Pippa", "Ragna", "Razhena", "Rek", "Ren", "Renan", "Renji", "Ressa", "Rhogar", "Rian", "Riel", "Rin", "Rina", "Rowan", "Ruel", "Ruk", "Rukk", "Runa", "Ruvan", "Sabine", "Sael", "Sarelith", "Sedge", "Sefa", "Sefan", "Sela", "Selene", "Sera", "Serelith", "Sigrun", "Silas", "Sira", "Snik", "Snowbell", "Solvei", "Soryn", "Ssar", "Stenrik", "Sylra", "Talin", "Tansy", "Taren", "Tarn", "Tavin", "Teren", "Tesk", "Tessa", "Tessha", "Thalia", "Tharvek", "Theren", "Theryn", "Thistle", "Tivva", "Tobin", "Tobrik", "Tomas", "Torvald", "Torven", "Urzak", "Urzha", "Vael", "Vaelion", "Varek", "Varen", "Varethia", "Varketh", "Varr", "Vek", "Vessa", "Vessira", "Veyran", "Vissa", "Vorga", "Wendel", "Zareth", "Zikka", "Zirela", "Zireth", "Zoraya"],
+  "hard_ban_given": ["Aragorn", "Arwen", "Bilbo", "Cersei", "Daenerys", "Drizzt", "Dumbledore", "Elminster", "Elrond", "Frieren", "Frodo", "Galadriel", "Gandalf", "Geralt", "Gimli", "Gollum", "Khaleesi", "Kirito", "Legolas", "Megumin", "Momonga", "Mordenkainen", "Naofumi", "Raistlin", "Raphtalia", "Rimuru", "Samwise", "Saruman", "Sauron", "Smaug", "Strahd", "Tasslehoff", "Thranduil", "Tyrion", "Vecna", "Vesemir", "Voldemort", "Yennefer"],
+  "hard_ban_full": ["Elara Voss", "Elias Thorne", "Kael Thorne", "Lyra Silvervein", "Ainz Ooal Gown", "Subaru Natsuki", "Kazuma Satou", "Ciri of Cintra", "Jon Snow", "Arya Stark", "Elric of Melnibone", "Conan of Cimmeria"]
+ },
+ "species": {
+  "human": {
+   "canonical_naming": "Short given names with a family, trade or place name (Ren Vale, Mara Cooper).",
+   "phonetics": "Regional: river kingdoms clipped and plain; north heavy codas; south open vowels; west soft liquids and digraphs; east march clustered onsets, -a/-ek endings.",
+   "structure": "Given + family. The family name's form depends on region: trade, place or father-name in the river kingdoms; patronymic in the north; parent's given in the south; steading in the west; founder or place in the east march.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Ser/Dame (knighted), Lord/Lady (landed), Master/Mistress (guild), Reeve, Alderman, Mother/Father (clergy)",
+   "bynames": "Bynames from trade, home or a trait ('Wat by the Ford', 'Long Hedda') go in aliases; never replace the family name.",
+   "class": {"commoner": "Given + trade, place or parent name; second given names rare.", "gentry": "Given + house + 'of {seat}'; may carry a second given name from a patron or ancestor; titles only for actual rank."},
+   "notes": "Pick the region from identity.culture; do not mix regions in one name without a history reason (migration, mixed parents).",
+   "default_culture": "river",
+   "cultures": {
+    "river": {"match": ["river", "free cit", "middle land", "midland", "kingdom", "heartland"], "onsets": "_ b d f g h k l m n p r s t w th sh br dr gr tr st cl", "nuclei": "a e i o u ea ow", "codas": "_ n r l s t d m k ck th rn ld nd st ll ff", "given_syllables": [1, 2], "given_letters": [3, 8], "feminine_leaning": "often -a, -et, -ild, -en", "masculine_leaning": "often consonant-final: -ard, -ot, -an, -ric", "neutral": "clipped forms (Wat, Hed, Ottle)", "family_formation": "Trade word (Pewterer, Shearman), place with -ford -ley -wick -ham -stead -bury, or a father's given + -s (Hobbes); gentry add 'of {seat}'. Children take the father's or mother's family name; spouses may keep their own.", "family_space": {"lexicon": 400}, "forbid": "aa ii uu q x z kh", "max_consonant_run": 3, "examples": ["Ottilde Shearman", "Gerrot Hobbes of Wenley"]},
+    "north": {"match": ["north", "fjord", "skerr", "ice", "hold"], "onsets": "_ b d f g h k l m n r s t v th sk kn hj sv", "nuclei": "a e i o u y ei au", "codas": "_ r n l k g s ld rd rn nn lf rk ng st f", "given_syllables": [1, 2], "given_letters": [3, 8], "feminine_leaning": "often -a, -dis, -frid, -hild", "masculine_leaning": "often -ar, -ulf, -mund, -vald", "neutral": "short stems without suffix (Ask, Hrafn)", "family_formation": "Patronymic from either parent's given: + -sen (son), -dotter (daughter), -barn (neutral, 'child of'); landed families add 'of {hold}'. No inherited surname.", "family_space": {"derived": "given"}, "forbid": "q c x z w", "max_consonant_run": 3, "examples": ["Yrsa Kolbeinsdotter", "Haskel Ormsen"], "family_rule": "patronymic", "patronymic_suffixes": ["sen", "ssen", "dotter", "sdotter", "barn", "sbarn"]},
+    "south": {"match": ["south", "coast", "sun", "desert", "caravan", "trade port"], "onsets": "_ b d f h j k l m n q r s t z sh kh", "nuclei": "a i u aa ii uu ai e o", "codas": "_ n r m d l s f b k", "given_syllables": [2, 3], "given_letters": [4, 9], "feminine_leaning": "often -a, -ia, -une", "masculine_leaning": "often -im, -ad, -un", "neutral": "many names neutral; gender shows in the honorific", "family_formation": "Given + a parent's given unchanged as second name; merchant and gentry houses add a nisba in al- from city or trade (al-Qesrani).", "family_space": {"derived": "given"}, "forbid": "ck th w v x", "max_consonant_run": 3, "examples": ["Ruqena Basir al-Qesrani", "Hadiru Samhet"], "family_rule": "patronymic", "patronymic_suffixes": [""]},
+    "west": {"match": ["west", "hill", "moor", "highland", "glen", "vale"], "onsets": "_ b c d f g h l m n p r t w gw br cr dr gl tr ll", "nuclei": "a e i o u y ae ai ei wy", "codas": "_ n r l d th dd ch s rn nn", "given_syllables": [1, 3], "given_letters": [3, 9], "feminine_leaning": "often -edd, -i, -wyn", "masculine_leaning": "often -an, -og, -ach", "neutral": "diminutives in -i are used by all", "family_formation": "Steading name in -ach, -og, -an, -ell, shared by everyone raised on the steading; landholders add 'of {valley}'.", "family_space": {"lexicon": 400}, "forbid": "q x z k sh", "max_consonant_run": 3, "examples": ["Tegwyn Morrach", "Bryddan Corrog"]},
+    "east": {"match": ["east", "march", "border", "frontier"], "onsets": "_ b d g k l m n p r s t v z br dr gr kr pr st sv vl zd ch", "nuclei": "a e i o u ya", "codas": "_ k n r s v sk l m sh ch", "given_syllables": [2, 3], "given_letters": [4, 9], "feminine_leaning": "often -a, -ka, -ena, -ica", "masculine_leaning": "often -ek, -an, -ir, -o", "neutral": "diminutives in -ko, -ush for anyone", "family_formation": "Founder's name or place + -ar, -ek, -any (Kolarek, Dobrany), shared by the family; spouses keep their own.", "family_space": {"lexicon": 400}, "forbid": "th w q x ck", "max_consonant_run": 3, "examples": ["Vesnika Dobrany", "Radomek Sviar"]}
+   },
+   "full_name_examples": ["Ottilde Shearman", "Gerrot Hobbes of Wenley", "Yrsa Kolbeinsdotter", "Haskel Ormsen"]
+  },
+  "high_elf": {
+   "canonical_naming": "Flowing given names with a house name (Aelis of House Verenthil).",
+   "phonetics": "Liquids l/r/n, soft s/th/v/f, open vowel pairs (ae, ia, ie); no hard k/z/x; 2-4 syllables, stress early.",
+   "structure": "Given + house. Formal: 'Given of House X'; everyday: 'Given X'. The unhoused (retainers, scholars) use 'of {spire city}'.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Speaker, Archivist, Envoy, Warden of the Charter; house rank stays in titles, never in the name.",
+   "bynames": "Courtesy names given at the first century (a second given name) may be used as preferred_name; record it in aliases.",
+   "class": {"commoner": "Given + 'of {spire city}' or the house they serve.", "gentry": "Given + house name; heads may append the house's founding charter year as a title, not a name."},
+   "notes": "Children take the house of the parent of higher house rank; adoption into a house is common and changes the name.",
+   "default_culture": "aelindor",
+   "cultures": {
+    "aelindor": {"match": ["high", "aelindor", "spire", "court"], "onsets": "_ l r n s v m th f c y", "nuclei": "a e i ae ai ia ie ea o", "codas": "_ n l r s th", "given_syllables": [2, 4], "given_letters": [4, 11], "feminine_leaning": "often -a, -ienne, -eth", "masculine_leaning": "often -ion, -ar, -iel", "neutral": "many names neutral; courtesy names often neutral", "family_formation": "House names 3-4 syllables from the same sounds (Lirethal, Orsavenne); inherited by house members and adoptees.", "family_space": {"syl": [3, 4]}, "forbid": "k z x gh ck tt dd ee oo", "max_consonant_run": 3, "examples": ["Isvennara of House Lirethal", "Thamiel Orsavenne"]}
+   },
+   "full_name_examples": ["Isvennara of House Lirethal", "Thamiel Orsavenne"]
+  },
+  "wood_elf": {
+   "canonical_naming": "A given name and a band or tree name (Tarn of the Ashbough).",
+   "phonetics": "Short woodland cadence: h/w/th/f, soft stops, few clusters; 1-3 syllables.",
+   "structure": "Given + band. Formal: 'Given of the {Band}'; the band name is a translated woodland compound or a native band word.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Elder, Warden, Arrow-keeper; band offices are titles.",
+   "bynames": "A name of a dead kinsman is not reused in the band until the braid-token is buried (a generation).",
+   "class": {"commoner": "All band members are equal in naming.", "gentry": "None; elders and wardens differ only by title."},
+   "notes": "Children take the band they are born into; marrying into another band changes the band name.",
+   "default_culture": "ysmere",
+   "cultures": {
+    "ysmere": {"match": ["wood", "ysmere", "forest", "band"], "onsets": "_ b d f h l m n r s t w th y", "nuclei": "a e i o u ae ea", "codas": "_ n l r s th f", "given_syllables": [1, 3], "given_letters": [3, 8], "feminine_leaning": "often -a, -wy, -ra", "masculine_leaning": "often -en, -ith, -or", "neutral": "most names are unmarked", "family_formation": "Band names: woodland compounds of place + feature (Sallowmere, Fernhallow) or native band words; shared by the band.", "family_space": {"lexicon": 300}, "forbid": "z x k q ck", "max_consonant_run": 3, "examples": ["Hethra of the Sallowmere", "Orwen Fernhallow"]}
+   },
+   "full_name_examples": ["Hethra of the Sallowmere", "Orwen Fernhallow"]
+  },
+  "dark_elf": {
+   "canonical_naming": "A given name, a house name, and for the ranked a contract-title (Zireth Vael, Second Signatory).",
+   "phonetics": "Sibilants and firm stops (s, z, v, sh, zh, k, th) with clean vowels; 2-3 syllables; no apostrophes.",
+   "structure": "Given + house, e.g. 'Seshriv Anzhereth'; contract-titles (Second Signatory) belong in titles only.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Contract-titles: First to Ninth Signatory, Witness, Ledger-keeper, House-head.",
+   "bynames": "Bynames are contractual: a clerk who breaks a clause may carry 'the Unsigned' as alias until it is settled.",
+   "class": {"commoner": "Given + the house they are contracted to.", "gentry": "Given + house; house-heads add the contract-title."},
+   "notes": "The birth contract names the child's house (usually one parent's). Contracted clerks and adoptees take the house name on signing.",
+   "default_culture": "under",
+   "cultures": {
+    "under": {"match": ["dark", "under", "descent", "below"], "onsets": "_ v z s r k th n m d sh zh l", "nuclei": "a e i y ae ei o", "codas": "_ r n s th k l v sh", "given_syllables": [2, 3], "given_letters": [4, 9], "feminine_leaning": "often -a, -ess, -ira", "masculine_leaning": "often -ek, -iv, -ath", "neutral": "most names unmarked", "family_formation": "House names 3 syllables, -eth, -ath, -ir, -oz endings (Anzhereth, Molkath).", "family_space": {"syl": [2, 3]}, "forbid": "zz xx '", "max_consonant_run": 3, "examples": ["Seshriv Anzhereth", "Vaerzi Molkath"]}
+   },
+   "full_name_examples": ["Seshriv Anzhereth", "Vaerzi Molkath"]
+  },
+  "dwarf": {
+   "canonical_naming": "A given name, a parent's name and a clan (Brenna Thordottir of Clan Ironvein).",
+   "phonetics": "Firm consonants, closed syllables, clear vowels; 1-2 syllables for given names.",
+   "structure": "Given + patronymic or matronymic + 'of Clan X'. Short form 'Given Patronymic' in daily use.",
+   "order": "given_first",
+   "family_rule": "patronymic",
+   "titles": "Thane, Guildmaster, Ledger-keeper, Hold-warden.",
+   "bynames": "Grudge-names (aliases) are written in the Ledger and dropped when the grudge is settled.",
+   "class": {"commoner": "Given + patronymic + clan.", "gentry": "Thane's line adds the hold: 'of Clan X, of {Hold}'."},
+   "notes": "The middle name is a parent's given + -son, -dottir or -bern (neutral); siblings may use different parents. Clan is shared by kin; marriage does not change it.",
+   "default_culture": "karn",
+   "cultures": {
+    "karn": {"match": ["karn", "hold", "mountain", "dwar"], "onsets": "_ b d f g h k m n r s t v th br dr gr kr st sk", "nuclei": "a e i o u au", "codas": "_ r n l k m d g rn rd ld lk nd rg rm st gg dd", "given_syllables": [1, 2], "given_letters": [3, 7], "feminine_leaning": "often -a, -i, -dis", "masculine_leaning": "often consonant-final", "neutral": "many names unmarked", "family_formation": "Clan names: native (Varrund, Kelgarth) or translated craft compounds; inherited by all clan kin.", "family_space": {"derived": "given"}, "forbid": "w y q c x z", "max_consonant_run": 3, "examples": ["Hegga Brodsdottir of Clan Varrund", "Ulmar Heggason of Clan Varrund"], "patronymic_suffixes": ["son", "sson", "dottir", "sdottir", "bern", "sbern"]}
+   },
+   "full_name_examples": ["Hegga Brodsdottir of Clan Varrund", "Ulmar Heggason of Clan Varrund"]
+  },
+  "halfling": {
+   "canonical_naming": "A given name and a household or vale name (Pim Underbank).",
+   "phonetics": "Warm, compact, plain consonants; 1-2 syllables; homely word-names allowed.",
+   "structure": "Given + household or vale name, e.g. 'Wenna Coldbarrow'.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Moot-speaker, Hearth-warden; otherwise none.",
+   "bynames": "Bynames from food, trade or burrow are common and affectionate; keep them in aliases.",
+   "class": {"commoner": "Given + household name.", "gentry": "None; old households add 'of {vale}'."},
+   "notes": "Everyone raised in a burrow takes its household name, including fosterlings; a spouse who moves in takes it too.",
+   "lexical_given": "word-names (plants, weather, tools) are allowed as given names",
+   "default_culture": "shallows",
+   "cultures": {
+    "shallows": {"match": ["halfling", "shallows", "vale", "burrow"], "onsets": "_ b d f g h l m n p r t w ch", "nuclei": "a e i o u ee oo", "codas": "_ b d g k l m n p t ll ck nn", "given_syllables": [1, 2], "given_letters": [3, 7], "feminine_leaning": "often -a, -y, -et", "masculine_leaning": "often -o, -in, -ock", "neutral": "word-names (plants, weather, tools) for anyone", "family_formation": "Household names: two-part farm or river compounds (Coldbarrow, Ottersley); shared by the burrow.", "family_space": {"lexicon": 500}, "forbid": "z x q kh", "max_consonant_run": 3, "examples": ["Wenna Coldbarrow", "Pell Ottersley"], "lexical_space": 300}
+   },
+   "full_name_examples": ["Wenna Coldbarrow", "Pell Ottersley"]
+  },
+  "orc": {
+   "canonical_naming": "A given name and a clan, with a deed-name earned later (Urzha of the Red Wagons, called Oxbreaker).",
+   "phonetics": "Strong stops and z/zh/gh, open back vowels; 1-3 syllables.",
+   "structure": "Given + 'of the {Clan}' (translated). Deed-names are earned later and go in aliases ('called Oxbreaker').",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Clan-chief, Mother of the Council, Drover-captain.",
+   "bynames": "A deed-name needs a deed in the history; insulting names given by outsiders are never used as full names.",
+   "class": {"commoner": "Given + clan.", "gentry": "None; chiefs and council mothers differ by title."},
+   "notes": "Children belong to the mother's clan unless adopted; adopted members take the clan name.",
+   "default_culture": "gharzad",
+   "cultures": {
+    "gharzad": {"match": ["orc", "gharzad", "steppe", "clan"], "onsets": "_ b d g k m n r t v z gr dr kr br th zh gh", "nuclei": "a o u e i", "codas": "_ k g r z sh rk rg rz n m th", "given_syllables": [1, 3], "given_letters": [3, 8], "feminine_leaning": "often -a, -ha, -ka", "masculine_leaning": "often consonant-final", "neutral": "many names unmarked", "family_formation": "Clan names say what the clan owns, did or where it winters (the Salt Wells, the Long Horns).", "family_space": {"lexicon": 400}, "forbid": "q x c y", "max_consonant_run": 3, "examples": ["Dushka of the Salt Wells", "Gorzun of the Long Horns"]}
+   },
+   "full_name_examples": ["Dushka of the Salt Wells", "Gorzun of the Long Horns"]
+  },
+  "beastkin": {
+   "canonical_naming": "A given name and a kindred (Sefa Greytail of the Wolf-kindred); collar-names given by old masters are an insult.",
+   "phonetics": "Per kindred (below); readable, no animal puns.",
+   "structure": "Given + family name, + 'of the {Kindred}-kindred' in formal use.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Hall-moot speaker, Kindred-elder.",
+   "bynames": "Collar-names given by former masters are an insult: never a full_name; if a character still answers to one, record it in aliases with history.",
+   "class": {"commoner": "Given + family name chosen at the Collarbreak (a place of freedom, a deed, an ancestor).", "gentry": "None; elders by title."},
+   "notes": "Family names were chosen at or after the Collarbreak and are shared by everyone who shared the collar-years; kindred is by birth.",
+   "default_culture": "wolf",
+   "cultures": {
+    "wolf": {"match": ["wolf"], "onsets": "_ b d g h k m n r t v gr br dr", "nuclei": "a e i o u", "codas": "_ n r l k d rn rd nd", "given_syllables": [2, 2], "given_letters": [4, 8], "feminine_leaning": "often -a, -wen", "masculine_leaning": "often -un, -ar", "neutral": "unmarked forms common", "family_formation": "Family names: places of freedom or pack-deeds (Hollowfield).", "family_space": {"lexicon": 400}, "forbid": "q x z", "max_consonant_run": 3, "examples": ["Garrun Hollowfield of the Wolf-kindred"]},
+    "cat": {"match": ["cat"], "onsets": "_ m s t n l p sh f", "nuclei": "a e i o", "codas": "_ n s t l", "given_syllables": [1, 2], "given_letters": [3, 6], "feminine_leaning": "often -i, -e", "masculine_leaning": "often -an", "neutral": "short clipped names for all", "family_formation": "Family names: courts and roofs (Tallcourt).", "family_space": {"lexicon": 400}, "forbid": "q x z gh", "max_consonant_run": 3, "examples": ["Missen Tallcourt of the Cat-kindred"]},
+    "fox": {"match": ["fox"], "onsets": "_ f v r l s t k", "nuclei": "a e i o ae", "codas": "_ s r l n th", "given_syllables": [2, 3], "given_letters": [4, 8], "feminine_leaning": "often -is, -a", "masculine_leaning": "often -ec, -ar", "neutral": "unmarked forms common", "family_formation": "Family names: crafts and roads (Ambersett).", "family_space": {"lexicon": 400}, "forbid": "q x z", "max_consonant_run": 3, "examples": ["Velis Ambersett of the Fox-kindred"]},
+    "hare": {"match": ["hare"], "onsets": "_ p b l t m n h", "nuclei": "a e i o u", "codas": "_ n l p b", "given_syllables": [1, 2], "given_letters": [3, 6], "feminine_leaning": "often -e, -a", "masculine_leaning": "often -o", "neutral": "doubled-consonant pet forms for all", "family_formation": "Family names: fields and refuges (Fallowmead).", "family_space": {"lexicon": 400}, "forbid": "q x z gh", "max_consonant_run": 3, "examples": ["Pobbe Fallowmead of the Hare-kindred"]}
+   },
+   "full_name_examples": ["Garrun Hollowfield of the Wolf-kindred", "Missen Tallcourt of the Cat-kindred", "Velis Ambersett of the Fox-kindred", "Pobbe Fallowmead of the Hare-kindred"]
+  },
+  "drakekin": {
+   "canonical_naming": "A given name, a lineage and often a legion number (Kazreth of the Ember Line, Ninth).",
+   "phonetics": "Resonant k/r/z/th/zh, long vowels; 2-3 syllables, weight on the last.",
+   "structure": "Given + 'of the {X} Line'. Legion number only in titles ('Ninth').",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Keeper of Oaths, Legion number (titles), Oath-witness.",
+   "bynames": "Oathbreakers are unpersoned: they lose the Line, and may be known only by a given name.",
+   "class": {"commoner": "Given + Line.", "gentry": "Given + Line; Keeper's family adds the Line's fire-book seat as title."},
+   "notes": "A child is entered in one parent's Line by oath of record; sworn adoptees take the Line.",
+   "default_culture": "ember",
+   "cultures": {
+    "ember": {"match": ["drake", "south", "ruin", "line"], "onsets": "_ k r z th v d g s sh zh kh dr kr tr", "nuclei": "a e i o ae au", "codas": "_ r n s th k z sk rn", "given_syllables": [2, 3], "given_letters": [5, 10], "feminine_leaning": "often -a, -ava, -eth", "masculine_leaning": "often -ok, -an, -ex", "neutral": "unmarked forms common", "family_formation": "Lines are named for a legion founder's emblem: a material, element or beast (the Glass Line, the Salt Line).", "family_space": {"lexicon": 150}, "forbid": "q c w y", "max_consonant_run": 3, "examples": ["Ozharva of the Glass Line", "Thessarok of the Salt Line"]}
+   },
+   "full_name_examples": ["Ozharva of the Glass Line", "Thessarok of the Salt Line"]
+  },
+  "demonkin": {
+   "canonical_naming": "An ordinary local name for outsiders and a house-name used among their own (Mara Cooper to the town; Mara of House Ashlark at home).",
+   "phonetics": "Public name in the local (usually human) style; house names: v/s/th/z, two syllables.",
+   "structure": "Public: local given + local family name. Among their own: 'Given of House X' (aliases only).",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "House-elder (private).",
+   "bynames": "Slurs and 'devil-' bynames are never names; record harassment in history, not aliases.",
+   "class": {"commoner": "Local name only.", "gentry": "Old houses keep a house name privately."},
+   "notes": "Public family name follows the local culture's rule. The house name is shared by the house, never shown on public records; put it in aliases only if the character uses it.",
+   "private_names": "house name: aliases only, never full_name",
+   "borrows": ["human"],
+   "default_culture": "house",
+   "cultures": {
+    "house": {"match": ["demon", "house"], "onsets": "_ v m s n r th h z l", "nuclei": "a e i o ae", "codas": "_ th l s r n", "given_syllables": [2, 2], "given_letters": [4, 8], "feminine_leaning": "unmarked", "masculine_leaning": "unmarked", "neutral": "house names are not gendered", "family_formation": "House names: two syllables (Veylis, Hozrel).", "family_space": {"syl": [2, 2]}, "forbid": "q x ck", "max_consonant_run": 3, "examples": ["Hanne Ostler"], "use": "house_name"}
+   },
+   "full_name_examples": ["Hanne Ostler"]
+  },
+  "gnome": {
+   "canonical_naming": "A given name, a workshop name and a string of nicknames (Fizwick Tumblelock, called Sparks).",
+   "phonetics": "Lively, readable 2-3 syllables with bouncy stops; restrained compounds.",
+   "structure": "Given + workshop name. Earned nicknames (a string of them) go in aliases.",
+   "order": "given_first",
+   "family_rule": "workshop",
+   "titles": "Workshop-head, Guild-reckoner, Clockwarden.",
+   "bynames": "Nicknames come from inventions and accidents; several at once is normal.",
+   "class": {"commoner": "Given + workshop.", "gentry": "None; standing is the last invention."},
+   "notes": "The workshop name is taken by everyone who works there, apprentices included; kin who leave take their new workshop's name.",
+   "default_culture": "foothill",
+   "cultures": {
+    "foothill": {"match": ["gnome", "foothill", "tinker"], "onsets": "_ b d f g k l m n p t w z br pl fl tr", "nuclei": "a e i o u ee", "codas": "_ b k l m n p t ck nk mp ll tt zz", "given_syllables": [2, 3], "given_letters": [4, 9], "feminine_leaning": "often -a, -i, -elle", "masculine_leaning": "often -ick, -o, -el", "neutral": "unmarked forms common", "family_formation": "Workshop names: craft compounds (Latchmore, Fennagate), not jokes.", "family_space": {"lexicon": 400}, "forbid": "q x", "max_consonant_run": 3, "examples": ["Tozzi Latchmore", "Wimbel Fennagate"]}
+   },
+   "full_name_examples": ["Tozzi Latchmore", "Wimbel Fennagate"]
+  },
+  "goblin": {
+   "canonical_naming": "One short name and the warren's (Snik of Underbridge).",
+   "phonetics": "Crisp, compact, 1-2 syllables; consonant-heavy but readable.",
+   "structure": "One short name + 'of {Warren}'. Integrated goblins may carry a local name in aliases.",
+   "order": "given_first",
+   "family_rule": "residence",
+   "titles": "Boss, Pot-keeper.",
+   "bynames": "Bynames from scrap and work are common; informer-names are the worst insult and never a full_name.",
+   "class": {"commoner": "Name + warren.", "gentry": "None."},
+   "notes": "Warren names belong to the place (the drain, the steps) and to whoever lives there, kin or not.",
+   "default_culture": "warren",
+   "cultures": {
+    "warren": {"match": ["goblin", "warren", "midden"], "onsets": "_ b g k n p s t z sn sk gr kr", "nuclei": "a i o u e", "codas": "_ k t p g z b n sk tch", "given_syllables": [1, 2], "given_letters": [2, 6], "feminine_leaning": "unmarked", "masculine_leaning": "unmarked", "neutral": "names are not gendered", "family_formation": "Warren names: the site (Lamplighter Steps, Saltcellar).", "family_space": {"lexicon": 300}, "forbid": "q x '", "max_consonant_run": 3, "examples": ["Grik of Lamplighter Steps", "Zub of Saltcellar"]}
+   },
+   "full_name_examples": ["Grik of Lamplighter Steps", "Zub of Saltcellar"]
+  },
+  "half_elf": {
+   "canonical_naming": "A human given name with an elven house name, or the reverse.",
+   "phonetics": "Human regional sounds, or high/wood elven sounds; not a third invented language.",
+   "structure": "Human given + elven house, or elven given + human family; upbringing decides.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Witness, Notary, Envoy (witness-houses).",
+   "bynames": "Bynames from both peoples are common; keep them in aliases.",
+   "class": {"commoner": "Per the raising parent's culture.", "gentry": "Elven house only with actual house membership."},
+   "notes": "Takes the family name of either parent; siblings may differ if raised apart.",
+   "borrows": ["human", "high_elf", "wood_elf"],
+   "full_name_examples": ["Tobbe Saelvarin", "Ithrien Coldwell"]
+  },
+  "half_orc": {
+   "canonical_naming": "A human given name and a nickname, or an orc name shortened so neighbours can say it.",
+   "phonetics": "Human regional sounds, or orc names shortened for neighbours.",
+   "structure": "Human given + family or nickname; or shortened orc name + clan if adopted.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Ganger, Sergeant, Foreman (as earned).",
+   "bynames": "A nickname must be one they answer to; slurs are never names.",
+   "class": {"commoner": "Per upbringing.", "gentry": "Rare; by marriage or service only."},
+   "notes": "Takes the human parent's family name, or the clan name once adopted.",
+   "borrows": ["human", "orc"],
+   "full_name_examples": ["Brun Wattley", "Ozka of the Salt Wells"]
+  },
+  "giantkin": {
+   "canonical_naming": "A given name, a stead, and a feat (Hroda of Stonewater, Bridge-lifter).",
+   "phonetics": "Broad vowels (oa, uu), heavy stops, hr- onsets; 1-2 syllables, slow to say.",
+   "structure": "Given + 'of {Stead}'. A feat-name goes in titles ('Bridge-lifter') and must match an actual feat.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Elder, feat-names (titles).",
+   "bynames": "Lying about a feat is unforgivable: never invent a feat-name without the feat in history.",
+   "class": {"commoner": "Given + stead.", "gentry": "None; elders by title."},
+   "notes": "Everyone raised on a stead takes its name; ruined steads are still named by survivors.",
+   "default_culture": "steads",
+   "cultures": {
+    "steads": {"match": ["giant", "stead", "north hill"], "onsets": "_ b d g h k m r s t v hr th gr", "nuclei": "a o u e i oa uu", "codas": "_ d g k l m n r rn ld lm", "given_syllables": [1, 2], "given_letters": [3, 7], "feminine_leaning": "often -a, -hild", "masculine_leaning": "often -ald, -mar", "neutral": "unmarked forms common", "family_formation": "Stead names: landform compounds (Quernholt, Highcairn).", "family_space": {"lexicon": 250}, "forbid": "z x q c", "max_consonant_run": 3, "examples": ["Gudmar of Quernholt", "Boald of Highcairn"]}
+   },
+   "full_name_examples": ["Gudmar of Quernholt", "Boald of Highcairn"]
+  },
+  "lizardfolk": {
+   "canonical_naming": "A clutch-name and a deed-name, often translated (Third-of-the-Reeds, Dyke-Biter).",
+   "phonetics": "Native names hiss and click (s, sh, k, t, th) with long vowels; usually given in translation.",
+   "structure": "Clutch-name (translated hyphen phrase, e.g. 'Fourth-of-the-Cold-Pool') as full_name; deed-name in aliases; native form in pronunciation or aliases.",
+   "order": "given_first",
+   "family_rule": "individual",
+   "titles": "Speaker, Memory-keeper.",
+   "bynames": "Deed-names are earned and change; old ones stay in aliases.",
+   "class": {"commoner": "All the same.", "gentry": "None."},
+   "notes": "Hatchlings are raised in common; clutch-mates share the place part of the clutch-name, kin are not marked by name.",
+   "lexical_given": "translated hyphen clutch-names (X-of-the-Y)",
+   "default_culture": "sedge",
+   "cultures": {
+    "sedge": {"match": ["lizard", "sedge", "marsh"], "onsets": "_ s sh k t th h r z", "nuclei": "a i e o u aa ii", "codas": "_ s sh k t th r", "given_syllables": [1, 2], "given_letters": [2, 6], "feminine_leaning": "unmarked", "masculine_leaning": "unmarked", "neutral": "names are not gendered", "family_formation": "Translated clutch-names: an order or relation word + of-the + the hatching place (Last-of-the-Silt-Bank).", "family_space": {"lexicon": 400}, "forbid": "'", "max_consonant_run": 2, "examples": ["Last-of-the-Silt-Bank", "Ssiko"], "lexical_space": 10000}
+   },
+   "full_name_examples": ["Last-of-the-Silt-Bank", "Ssiko"]
+  },
+  "wingfolk": {
+   "canonical_naming": "A given name and a flight, with a call-note only kin use (Kree of the Stormcrest flight).",
+   "phonetics": "Short clear calls: k, t, r, ee, ai; 1-2 syllables.",
+   "structure": "Given + 'of the {Flight} flight'. The call-note is used only by kin and is never written in public fields.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Wind-reader, Ledge-warden.",
+   "bynames": "Plumage bynames (aliases) are common.",
+   "class": {"commoner": "Given + flight.", "gentry": "None; wind-readers by title."},
+   "notes": "Children belong to the flight they hatch in; a mate who joins takes the flight name.",
+   "private_names": "call-note: never in public fields",
+   "default_culture": "eyrie",
+   "cultures": {
+    "eyrie": {"match": ["wing", "eyrie", "cliff"], "onsets": "_ k kr t tr r s sk h w ch tch p pr", "nuclei": "ee a i o ai u e", "codas": "_ k r t sk sh ch rk ck", "given_syllables": [1, 2], "given_letters": [3, 6], "feminine_leaning": "unmarked", "masculine_leaning": "unmarked", "neutral": "names are not gendered", "family_formation": "Flight names: ledge, wind or cliff compounds (the Gannet Ledge, the Cold Shelf).", "family_space": {"lexicon": 250}, "forbid": "q x z", "max_consonant_run": 3, "examples": ["Wikra of the Gannet Ledge flight", "Tirrik of the Cold Shelf flight"]}
+   },
+   "full_name_examples": ["Wikra of the Gannet Ledge flight", "Tirrik of the Cold Shelf flight"]
+  },
+  "merfolk": {
+   "canonical_naming": "A song-name too long for land use, shortened (Sael of the Low Tide).",
+   "phonetics": "Open vowels and liquids (l, m, n, s, w, v, y); land-names 1-2 syllables cut from a long song-name.",
+   "structure": "Land name + 'of the {Tide/Shoal}'. The full song-name may be recorded in aliases.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Tide-mother, Song-keeper.",
+   "bynames": "Debt-songs can give a temporary byname; keep it in aliases.",
+   "class": {"commoner": "Land name + shoal.", "gentry": "Tide-mother's kin may add the shoal's song-title."},
+   "notes": "The shoal name is shared by those raised in the shoal.",
+   "default_culture": "shoal",
+   "cultures": {
+    "shoal": {"match": ["mer", "shoal", "sea", "tide"], "onsets": "_ l m n s w v y h th r d b f sh", "nuclei": "a e i o u ae oa ei ia io ua", "codas": "_ l n s r m sh", "given_syllables": [1, 2], "given_letters": [2, 6], "feminine_leaning": "unmarked", "masculine_leaning": "unmarked", "neutral": "names are not gendered", "family_formation": "Shoal names: currents, reefs or shelves (the Kelp Narrows, the Grey Shelf).", "family_space": {"lexicon": 250}, "forbid": "k g q x z ck", "max_consonant_run": 3, "examples": ["Ylo of the Kelp Narrows", "Maesa of the Grey Shelf"]}
+   },
+   "full_name_examples": ["Ylo of the Kelp Narrows", "Maesa of the Grey Shelf"]
+  },
+  "vampire": {
+   "canonical_naming": "The name they had in life, and a line (Ilse Varn, of the Ashen Line).",
+   "phonetics": "The life-name from the culture they were born into.",
+   "structure": "Life-name + 'of the {X} Line' (the maker's line).",
+   "order": "given_first",
+   "family_rule": "maker_line",
+   "titles": "Maker, Elder of the Line.",
+   "bynames": "Hunters' names for them are not names.",
+   "class": {"commoner": "Life-name.", "gentry": "Life-name with any life title they still hold."},
+   "notes": "The Line comes from the maker and is shared by covenmates, not blood kin; mortal kin keep the mortal family name.",
+   "borrows": ["human", "half_elf", "dwarf", "halfling", "high_elf", "wood_elf", "dark_elf", "beastkin", "demonkin"],
+   "full_name_examples": ["Gerlinde Haskett of the Vellum Line"]
+  },
+  "werewolf": {
+   "canonical_naming": "An ordinary name, and a pack-name kept secret.",
+   "phonetics": "An ordinary name from their birth culture.",
+   "structure": "Ordinary given + family name. The pack-name is secret and never written in public fields.",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Pack-elder (private).",
+   "bynames": "Locals' bynames ('the Tanner's lad') go in aliases.",
+   "class": {"commoner": "Ordinary name.", "gentry": "Ordinary name."},
+   "notes": "Birth family name as the birth culture rules it.",
+   "private_names": "pack-name: never in public fields",
+   "borrows": ["human", "beastkin", "half_elf", "half_orc"],
+   "full_name_examples": ["Annick Draper"]
+  },
+  "starborn": {
+   "canonical_naming": "An ordinary birth-name and a temple-name given at collection (Tomas, called Brother Auriel).",
+   "phonetics": "Birth name in the local style; temple-names favour v/l/s/n and open vowels, but avoid Aur-, Sol-, Lux-, Cel- clichés.",
+   "structure": "Birth given + birth family as full_name; the temple-name goes in titles ('Sister Vaelin').",
+   "order": "given_first",
+   "family_rule": "inherited",
+   "titles": "Brother/Sister + temple-name, Chosen of {order}.",
+   "bynames": "Praise-names from crowds go in aliases.",
+   "class": {"commoner": "Birth name.", "gentry": "Birth name with family title if any."},
+   "notes": "Birth family name as the birth culture rules it; the temple-name is not inherited.",
+   "borrows": ["human"],
+   "full_name_examples": ["Tidda Marlock"]
+  },
+  "fae": {
+   "canonical_naming": "A use-name for mortals (Thistle, Lord Hoarfrost) and a true name never spoken.",
+   "phonetics": "Use-names are words of the court's season (Bloom: growth, scent; Frost: cold, stillness) or a title-name.",
+   "structure": "Use-name (optionally with Lord/Lady) + 'of the {Bloom|Frost} Court'. The true name is never written anywhere in a profile.",
+   "order": "given_first",
+   "family_rule": "individual",
+   "titles": "Lord/Lady (as part of a use-name), Courtier, Knight of the Court.",
+   "bynames": "Every use-name is chosen by the fae; mortals' names for them go in aliases.",
+   "class": {"commoner": "Use-name only.", "gentry": "Lord/Lady + use-name."},
+   "notes": "Use-names are individual; kin do not share them.",
+   "private_names": "true name: never in any profile field",
+   "lexical_given": "word use-names",
+   "title_in_name": true,
+   "full_name_examples": ["Lady Sloe of the Frost Court", "Hawkweed of the Bloom Court"],
+   "use_name_space": 1500
+  },
+  "oni": {
+   "canonical_naming": "Clan name first, then a given name (Kurogane Ren).",
+   "phonetics": "Open CV syllables, only n as a coda; k, g, s, z, t, d, h, m, r, ts, ch, sh onsets.",
+   "structure": "Clan name first, then given: 'Tsurumaki Hoku'. preferred_name is the given name (last).",
+   "order": "clan_first",
+   "family_rule": "clan_first",
+   "titles": "Clan-head, Shrine-keeper, Champion.",
+   "bynames": "Ring-names (wrestlers) and debt-names go in aliases.",
+   "class": {"commoner": "Clan + given.", "gentry": "Clan-head's line adds the stronghold as title."},
+   "notes": "Children carry the clan name of the parent whose clan claims them; spouses join one clan.",
+   "default_culture": "storm",
+   "cultures": {
+    "storm": {"match": ["oni", "storm", "isle", "east isle"], "onsets": "_ k g s z t d n h b m y r w ch sh ts j", "nuclei": "a i u e o", "codas": "_ n", "given_syllables": [1, 3], "given_letters": [2, 8], "feminine_leaning": "often -e, -ko, -mi", "masculine_leaning": "often -o, -ma, -ji", "neutral": "unmarked forms common", "family_formation": "Clan names: 2-4 syllables, often compounds of place and material (Tsurumaki, Akebashi).", "family_space": {"syl": [2, 4]}, "forbid": "l v f x q th", "max_consonant_run": 2, "examples": ["Tsurumaki Hoku", "Motozane Kiyu"]}
+   },
+   "full_name_examples": ["Tsurumaki Hoku", "Motozane Kiyu"]
+  }
+ },
+ "beastkin_kindreds": {
+  "wolf": "Sturdy two-syllable names; family names from places of freedom or pack deeds.",
+  "cat": "Light, clipped one- or two-syllable names; no feline puns.",
+  "fox": "Brisk or flowing two- or three-syllable names; no trickster puns.",
+  "hare": "Short, clear names with soft stops; no timid or speed stereotypes."
+ },
+ "noncore_policy": "Use enabled world-pack naming rules; block if absent. Animals may have single call-names, sentient items earned names or maker designations; never force a human surname. Keep identities and aliases across forms."
+}

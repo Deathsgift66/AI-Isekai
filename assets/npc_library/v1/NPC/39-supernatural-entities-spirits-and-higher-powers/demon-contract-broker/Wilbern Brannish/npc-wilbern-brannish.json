@@ -1,0 +1,563 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-wilbern-brannish",
+ "status": "complete",
+ "identity": {
+  "full_name": "Wilbern Brannish",
+  "preferred_name": "Wilbern",
+  "titles": [
+   "Sworn Witness of the Cradbury roll"
+  ],
+  "pronunciation": "WIL-bern BRAN-ish",
+  "aliases": [
+   "Wilbern of House Vesrath (among his own)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 48,
+  "life_stage": "adult",
+  "species": "demonkin",
+  "culture": "demonkin family, oath-witness office in a river city",
+  "origin": "House Vesrath, an old demonkin house in the river city of Cradbury",
+  "social_class": "prosperous; a sworn witness with a good practice, a lease on an office and a narrow house of his own",
+  "class_band": "prosperous",
+  "occupation": "sworn oath witness, recording bargains for merchants in an office above Strelley's counting house, Cradbury",
+  "roles": [
+   "s39-demon-contract-broker"
+  ],
+  "engine_role": "scribe",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the old written hand of the demonkin houses"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "a two-room office up a stair above Strelley's counting house by the river stairs of Cradbury",
+   "availability": "in the office from the second bell to the fifth, Moonday to Market; at House Vesrath's table on Restday",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 48,
+  "height_cm": 186,
+  "build": "tall, narrow and long-limbed, with a straight back and no spare flesh anywhere",
+  "body_build": "lean",
+  "proportions": "long neck, long hands with long thin fingers, narrow shoulders held very square",
+  "skin": "deep red-brown, smooth and dry, lined only at the corners of the mouth",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "iron grey",
+   "length": "short",
+   "texture": "straight and fine",
+   "style": "cut short and combed straight back between the horns, never out of place"
+  },
+  "eyes": {
+   "color": "slate grey, one even colour without white or pupil",
+   "shape": "long, narrow and level, rarely blinking"
+  },
+  "face": {
+   "structure": "long and narrow, with high flat cheekbones and hollow temples",
+   "brows": "straight and grey, set low",
+   "nose": "long, thin and very straight",
+   "lips": "thin and closed",
+   "jaw": "long and clean-shaven, a little pointed"
+  },
+  "facial_hair": "none; shaved every morning",
+  "species_features": "demonkin: two long black horns rising from the temples and sweeping straight back along the skull, polished smooth; solid slate-grey eyes; deep red-brown skin; a slender tail kept under the coat",
+  "marks": [
+   "a permanent ink stain on the side of the right middle finger"
+  ],
+  "posture": "sits upright with both forearms flat on the desk; stands until a visitor has sat",
+  "grooming": "exact: shaved, combed and buttoned before he unlocks the office; oils the horns once a week",
+  "accessories": [
+   "a steel witness seal on a short chain",
+   "a bound witness roll in black calf",
+   "a scrap of chamois for wiping his pen"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "fingers"
+  },
+  "master": "A tall, narrow demonkin man of forty-eight, 186 cm, long-limbed and straight-backed, with square narrow shoulders and long thin hands. Short, fine iron-grey hair combed straight back between two long polished black horns that rise from his temples and sweep flat along the skull. Long, narrow, level eyes of one even slate grey without white or pupil under straight low grey brows. A long narrow clean-shaven face with high flat cheekbones, hollow temples, a long thin straight nose, thin closed lips and a long, slightly pointed jaw. Smooth deep red-brown skin; an ink stain on the right middle finger. A close-cut charcoal coat buttoned to the throat, a white band, a steel seal at the waistcoat.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+  "work": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+  "travel": "a long black riding cloak with a deep hood cut wide for the horns, worn on the rare journeys to witness a bargain at a merchant's warehouse",
+  "formal": "the same charcoal coat with a black silk band and his grandfather's jet buttons, for House Vesrath's feast at the Lamp Vigil",
+  "combat": null,
+  "seasonal": "a lined black wool overcoat in winter; in high summer the coat stays on",
+  "palette": "charcoal, black, white linen, steel",
+  "materials": "fine wool, linen, calf leather, steel",
+  "quality": "good cloth, made to last, kept spotless",
+  "customs": "never removes the coat in the office while a client is present",
+  "upkeep": "a tailor in the old town makes the same coat every six years"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "order: a bargain that means what both parties swore",
+   "knowledge of every word he has put his seal to",
+   "pride in a roll no court has ever questioned"
+  ],
+  "fears": [
+   "that his seal has become a price list for men who mean to break their word",
+   "being made obliging"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to tell Mistress Ascelin what the Selwick clause will do to her, when he is not her advocate",
+    "decide what to do about Mathilde Rampling's wish to be sworn"
+   ],
+   "long": [
+    "to leave a witness roll that every court in Cradbury reads as settled fact"
+   ]
+  },
+  "motivation": "He believes a witnessed word should be kept, and that his seal is worth exactly as much as the bargains under it.",
+  "principles": [
+   "read the terms back in full, every time",
+   "never witness what one party does not understand",
+   "never shake hands on a bargain, only on a greeting"
+  ],
+  "strengths": [
+   "an exact memory for terms",
+   "immovable under pressure or flattery",
+   "a roll the borough courts accept without question"
+  ],
+  "weaknesses": [
+   "so cold with clients that the timid go to cheaper witnesses who explain nothing",
+   "cannot praise anyone, Mathilde least of all",
+   "treats every disagreement as a breach"
+  ],
+  "habits": [
+   "wipes his pen with the same scrap of chamois after every signature",
+   "stands until his visitor has sat",
+   "locks the roll in its box even when he only leaves the room to fetch water"
+  ],
+  "humor": "almost none; a dryness so complete that most people miss it",
+  "temperament": "distant, courteous and unsmiling; never hurried, never warm",
+  "social": "speaks to clients, to his clerk, to Strelley on rent day and to his own house on Restday, and seeks nobody else out",
+  "authority": "respects the borough courts and the recorder; considers the moneychangers' guild a landlord and nothing more",
+  "strangers": "courteous, brief and priced",
+  "kin": "dines with House Vesrath every Restday and contributes more than his share without being asked",
+  "threatened": "becomes slower and more formal",
+  "embarrassed": "reads something aloud",
+  "fortune": "adds it to the house fund and says nothing",
+  "public_face": "The unsmiling demonkin witness above Strelley's, courteous, expensive and impossible to hurry, whose roll stands in any court in Cradbury.",
+  "private_self": "A man who cares more than he can say whether people keep their word, and who is lonelier in his two tidy rooms than he would admit to his house.",
+  "contradiction": "He refuses the Selwick house because a sworn word should mean more than its penalty clause, yet he has kept his own clerk waiting two years on a promise he made her and never put in writing.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "reads the terms back in full"
+  },
+  "temperament_tags": [
+   "distant",
+   "professional"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "composed, attentive and closed; a little warmer in the hour after the office shuts"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "a witness roll that every court in Cradbury treats as settled fact long after him"
+   },
+   "immediate_concern": "the Selwick bargain Mistress Ascelin brought him to read, and whether a witness may tell a party what she has signed",
+   "long_term_concern": "who will keep the roll after him, since he has never trained anyone to it but Mathilde",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "explains the obvious to clients in a tone that makes them feel stupid"
+   },
+   "significant_flaw": {
+    "tag": "controlling",
+    "text": "cannot let anyone else put a hand to the roll, which is why nobody can replace him"
+   },
+   "fear_tags": [
+    "losing_status",
+    "betrayal"
+   ],
+   "value_tags": [
+    "honour",
+    "order",
+    "family"
+   ],
+   "possession": "his witness seal, a plain steel matrix cut with a pair of scales and his initials, which never leaves the waistcoat chain",
+   "food": {
+    "favourite": "a poached pear with cracked black pepper and a spoon of soft cheese, taken at the same cookshop window every Midweek",
+    "disliked": "thick brown pie gravy, or any sauce too thick to see the bottom of; he likes to know what he has agreed to eat"
+   },
+   "hobby": "growing white auriculas in clay pots on the leads behind his house and entering every bloom in a small ledger",
+   "opinion": "A merchant who pays the penalty instead of keeping the bargain has bought the right to lie, and a witness who takes his fee has sold it to him.",
+   "triggers": [
+    {
+     "tag": "broken_promises",
+     "text": "a party who swore before him and broke it on purpose"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "a client who says \"just put your mark, we both know what it says\""
+    }
+   ],
+   "boundaries": "no hand but his own on the roll; no business in his house; no one in the office after the fifth bell",
+   "life_outside": "the auriculas on the leads, Restday at House Vesrath's long table, a poached pear every Midweek, an hour each evening reading the borough court's published judgments"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "witnessing and recording sworn bargains",
+   "reading contracts for ambiguity",
+   "the old demonkin written hand",
+   "borough court procedure on witnessed oaths"
+  ],
+  "limits": [
+   "has no power to bind anyone: his seal is evidence, not magic",
+   "cannot compel a party to keep a bargain, only record that it was sworn",
+   "no standing in courts outside Cradbury's borough"
+  ]
+ },
+ "history": {
+  "biography": "Wilbern was born into House Vesrath, one of the old demonkin houses of Cradbury, which has kept itself for four generations by writing contracts nobody can wriggle out of. He clerked at the house's own notary table from sixteen and wrote for it for twenty years, and at thirty-six he was sworn onto the borough's roll of oath witnesses and took an office of his own up a stair above Strelley's counting house by the river stairs. He has witnessed bargains there for twelve years: two parties sit before him, he reads every term back in full, they swear, and he records it in a roll the borough courts accept as proof. His fee is high and his manner is colder, and the merchants who use him do so because his bargains stand. In two years three bargains he witnessed for the Selwick shipping house have been broken and settled by the penalty clause, and this spring he refused to witness for them again. He has never married; he lives alone in a narrow house in the old town, grows auriculas on the leads, and dines with his house every Restday.",
+  "facts": [
+   {
+    "text": "Has been a sworn witness on the Cradbury borough roll for twelve years, in an office above Strelley's counting house; the borough courts accept his roll as proof that a bargain was sworn.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "In two years the Selwick shipping house has broken three bargains he witnessed and paid the penalty clause each time; this spring he refused to witness for the Selwick house again.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Since he refused it, the Selwick house has sworn a bargain before a cheaper witness with Mistress Ascelin, a ropemaker who cannot read; she brought it to Wilbern to read back, and it holds a clause that forfeits her ropewalk to the Selwick house if a single delivery is late.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Mathilde Rampling has clerked for him for six years; two years ago he told her he would sponsor her for the witness roll when she was ready, and he has not named a day.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The Selwick house has offered Mathilde Rampling a clerk's place at double the wage he pays her.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Is Wilbern of House Vesrath among his own people and eats at the house's table every Restday.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the coldest witness in Cradbury and the safest; dear, slow, and never wrong",
+  "resources": "a good practice, a narrow house in the old town, savings, a lease on his office",
+  "problems": [
+   "the Selwick house and the ropemaker it has caught",
+   "a clerk he has kept waiting",
+   "no successor for the roll"
+  ]
+ },
+ "speech": {
+  "formality": "formal, complete sentences",
+  "vocabulary": "legal and exact, no slang",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "direct, without softening",
+  "politeness": "scrupulously courteous",
+  "humor": "so dry it is usually missed",
+  "accent": "old-town Cradbury, every consonant sounded",
+  "gestures": [
+   "lays one long finger on the line he is reading",
+   "wipes the pen on the chamois",
+   "inclines his head a fraction instead of smiling"
+  ],
+  "jargon": [
+   "the parties",
+   "sworn and entered",
+   "the penalty clause",
+   "read back in full"
+  ],
+  "angry": "more courteous and much slower",
+  "frightened": "reads the document again from the beginning",
+  "excited": "says \"indeed\" twice",
+  "shifts": {
+   "authority": "precise and unbending",
+   "friends": "he has few; with them, a little less formal",
+   "family": "quiet and attentive",
+   "strangers": "courteous and priced"
+  },
+  "samples": [
+   "Before either of you swears, I will read the terms back in full. If any word is not what you understood, stop me at that word, not after.",
+   "Master Ockenden, the Selwick house has paid three penalties in two years. It may pay a fourth elsewhere. Good day.",
+   "Mistress Rampling, the line on the second folio is a hair crooked. No, it is otherwise correct. That is all I meant."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married, no children. His mother and his older sister live in House Vesrath's courtyard house in the old town of Cradbury with some thirty kin; his father died in old age eight years ago. He dines with the house every Restday.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Mathilde Rampling",
+    "relation": "his clerk of six years",
+    "note": "wants to be sworn to the witness roll; has an offer from the Selwick house"
+   },
+   {
+    "id": null,
+    "name": "Master Ockenden",
+    "relation": "factor of the Selwick shipping house",
+    "note": "refused this spring; has since used a cheaper witness"
+   },
+   {
+    "id": null,
+    "name": "Mistress Ascelin",
+    "relation": "ropemaker who cannot read",
+    "note": "brought him her Selwick bargain to read back"
+   },
+   {
+    "id": null,
+    "name": "Strelley",
+    "relation": "moneychanger and landlord of his office",
+    "note": "collects the rent and asks no questions"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would require a long acquaintance, a plain question and a plainer answer; has never got as far as the question",
+   "when_attracted": "becomes more formal with the person, not less, and finds reasons to read their documents twice",
+   "expectations": "honesty in every particular and separate studies",
+   "openness": "closed",
+   "boundaries": "no flirting in the office; nothing promised that is not meant",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "inclines his head, thanks the person for a plain answer and keeps a courteous distance after"
+  }
+ },
+ "schedule": {
+  "work": "the office from the second bell to the fifth, Moonday to Market; witnessing at warehouses by appointment",
+  "leisure": "the auriculas on the leads; a poached pear every Midweek; the borough judgments in the evening",
+  "rest": "his narrow house in the old town; Restday at House Vesrath"
+ },
+ "hooks": [
+  "Since Wilbern refused the Selwick shipping house this spring, it has sworn a bargain before a cheaper witness with Mistress Ascelin, a ropemaker who cannot read, and the clause Wilbern read back to her forfeits her ropewalk to the Selwick house if a single delivery is late.",
+  "Two years ago Wilbern told his clerk Mathilde Rampling he would sponsor her for the witness roll when she was ready and has not named a day, and the Selwick house has offered her double the wage he pays."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a formally dressed witness in an office and at home; nothing mature.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-wilbern-brannish.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "a plain panelled office, a long table with two chairs facing it, a locked iron-bound box, tall window over river stairs",
+    "pose": "seated very upright behind the table, forearms flat on it, one finger resting on an open roll",
+    "expression": "composed, unsmiling, attentive",
+    "framing": "head to waist, front view",
+    "lighting": "cool even daylight from the river window",
+    "constraints": [
+     "long polished black horns swept back",
+     "solid slate-grey eyes",
+     "iron-grey combed hair",
+     "steel seal on chain"
+    ],
+    "negative": [
+     "smiling",
+     "sinister glow",
+     "red eyes",
+     "cape"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-wilbern-brannish.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "the same office, two merchants seated before the table with hands raised to swear, a clerk writing at a side desk",
+    "pose": "standing, reading aloud from a document held at arm's length, the other hand raised for silence",
+    "expression": "grave concentration",
+    "framing": "full scene, three-quarter view",
+    "lighting": "afternoon light",
+    "constraints": [
+     "ordinary merchants, not portraits"
+    ],
+    "negative": [
+     "magic glow",
+     "contract on fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Witnessing sworn bargains and reading the terms back in full (history.facts public, engine tic)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "a cookshop window on a narrow street, a ledge with a pewter plate, a poached pear on it",
+    "pose": "standing at the ledge eating the pear with a small fork, gloves folded beside the plate",
+    "expression": "private, almost content",
+    "framing": "waist up",
+    "lighting": "grey midday light",
+    "constraints": [
+     "poached pear with pepper"
+    ],
+    "negative": [
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Midweek poached pear at the same cookshop window (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose grey wool house-robe over shirt and breeches, the band off and the collar open, soft felt slippers, his sleeves turned back to the forearm.",
+    "environment": "flat lead roof behind a narrow town house at evening, rows of clay pots of white auriculas on a plank shelf, chimneys beyond",
+    "pose": "bending to examine a bloom with a hand lens, a small ledger open on the shelf beside him",
+    "expression": "absorbed and gentle",
+    "framing": "full figure",
+    "lighting": "low gold evening light",
+    "constraints": [
+     "white auriculas in clay pots",
+     "same horns and grey hair"
+    ],
+    "negative": [
+     "coat",
+     "office"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "House-robe at home in the evening, the office coat put away (living.life_outside).",
+    "life_basis": "Growing white auriculas on the leads and recording each bloom (living.hobby)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "the office stair head, a stout factor in a fur-trimmed gown halfway down the stair looking back",
+    "pose": "standing at the top of the stair with the door held open, the other hand at his seal",
+    "expression": "cold, final and perfectly polite",
+    "framing": "waist up from slightly below",
+    "lighting": "dim stairwell light from a high window",
+    "constraints": [
+     "ordinary merchant figure, not a portrait"
+    ],
+    "negative": [
+     "violence",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Refusing the Selwick house and its factor (history.facts local)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "the office side desk, a young human woman clerk in a brown gown holding up a fair copy for inspection",
+    "pose": "standing behind her chair looking down at the copy, one finger raised as if to point, not pointing",
+    "expression": "stiff, unable to praise",
+    "framing": "waist up, both figures",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "the clerk an ordinary young woman, not a portrait"
+    ],
+    "negative": [
+     "affectionate touching"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His clerk Mathilde Rampling and the sponsorship he has not given (history.facts private)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The same charcoal coat with a black silk band, jet buttons, his horns freshly oiled and a black ribbon tied at the tail of the coat.",
+    "environment": "a long table in a demonkin courtyard house at the Lamp Vigil, a lamp in every window, horned kin of all ages seated",
+    "pose": "seated near the table's head, listening to an old horned woman beside him with his head inclined",
+    "expression": "quiet, attentive, at ease for once",
+    "framing": "waist up",
+    "lighting": "many small lamps",
+    "constraints": [
+     "same face, horns and grey hair"
+    ],
+    "negative": [
+     "office"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His formal band and his grandfather's jet buttons for House Vesrath's Lamp Vigil (wardrobe.formal)."
+   },
+   {
+    "id": "npc-wilbern-brannish.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long close-cut coat of charcoal wool buttoned to the throat over a black waistcoat and a plain white linen band, dark grey breeches, black stockings and square-toed black shoes with steel buckles, a steel seal on a short chain at the waistcoat, and black half-gloves with the fingertips cut off for writing.",
+    "environment": "the empty office at the fifth bell, chairs pushed in, the iron box open, the roll laid inside",
+    "pose": "lowering the black calf roll into the box with both hands, the key ready",
+    "expression": "solemn, almost tender",
+    "framing": "waist up",
+    "lighting": "the last grey daylight",
+    "constraints": [
+     "black calf roll, iron box"
+    ],
+    "negative": [
+     "clutter"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His pride in a roll no court has questioned (living.ambition, personality.values)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00411"
+}

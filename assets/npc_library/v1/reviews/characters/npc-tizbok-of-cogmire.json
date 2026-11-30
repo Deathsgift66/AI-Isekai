@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-tizbok-of-cogmire",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:38:10+00:00",
+ "content_hash": "3e170fe43e2e1f366e4e9da668e291f9f37aaef06cd796a10a3d9f1009efc4df",
+ "contracts": {
+  "s37-goblin-engineer": "cd40f15c0fa254d8e669babc6a4aabe47fdbcc758c156a4defd4f2b87e32659a",
+  "s41-catastrophically-clumsy-genius": "9b5f8a092e443aaed68410a349c288330469f18ce1370620bf87a79ef4469c20"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise pair with Nib of Sluicegate (0.13) shares role only. Mending children's toys in life_outside is incidental, not a carving-toys device (-1 routines). Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-goblin-engineer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Designs pumps, hoists, sluice gear and an overshot wheel with supported water technology; no explosives (facts 0-3, abilities).",
+   "source_standard_evidence": "Adult goblin man apparent 27. Motif 'practical device builder' (index 7).",
+   "motif_indices": [
+    7
+   ]
+  },
+  "s41-catastrophically-clumsy-genius": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Real strengths (best drawings in Wheelham) and real limits (three floods, banned from testing); clumsiness has consequences, not forced slapstick.",
+   "source_standard_evidence": "Motif 'absent-minded engineer' (index 7).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

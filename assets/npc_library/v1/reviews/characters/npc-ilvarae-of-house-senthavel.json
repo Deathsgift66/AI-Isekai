@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-ilvarae-of-house-senthavel",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:49:48+00:00",
+ "content_hash": "bad7580cc8ef3330d8c92ec76342fac094f072f0d31df2731c5a4159f05464d5",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 back from the hall in the dove-grey coat with pewter badge, crown-plait, ear cuff; struck lines match her contradiction; fixed."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Contracts-window clerk: checks seals and counterparties, corrects elven place names, keeps a roll of parties; competence in skills, schedule and v02 (seal under a lens).",
+   "source_standard_evidence": "Adult high elf woman, actual 141, apparent 25 (inside 20-28); exceptional, composed elegant presentation in a high-collared dove-grey coat; formal traditional courtship, nothing at the desk.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

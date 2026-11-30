@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-radovan-halvany",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:58:45+00:00",
+ "content_hash": "dde55f4770c77fe50619b97498d9922582939c2d64a94ba5cc1e0b86c8b3107d",
+ "contracts": {
+  "s22-weapon-shop-owner": "003c8fe8609e5879f20bdcb74b34f2b8f6158b1d7cfe2764e8b4936de85d185e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "fix-round",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Renamed from Dobrek (a batch-1 side name) to Radovan Halvany, id npc-radovan-halvany; reservation renamed; content otherwise unchanged; no other library profile uses Radovan."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-weapon-shop-owner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps Halvany's weapon shop on Spur Lane seventeen years and appraises blades for the town (facts[0], skills).",
+   "source_standard_evidence": "Middle-aged man apparent 58 (src_men); discerning veteran appraiser-merchant motif: twenty-three years in the march levy, sergeant-armourer.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

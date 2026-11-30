@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-vesrik-thalaneth",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:01:37+00:00",
+ "content_hash": "ef0a686c5ada72e7438a0a0d2e7d7826612977dbfc37f83de0e6906bfbd0e5e2",
+ "contracts": {
+  "s20-bartender": "1778b7823bfa5e9520d531db9f206bcbe97f10ac1afc208f1d13005b9c8aa9f1"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "grammar",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fact 2 reads 'through a Arnsbridge counting-house'; should be 'an'."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-bartender": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the bar at the Three Tolls by night: ale and cider stock, exact tabs on the slate, cellar, no repeated gossip.",
+   "source_standard_evidence": "Reserved dark elf bartender (motif 6), man; gossip not omniscient.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-trilla-sprocketmore",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:02:13+00:00",
+ "content_hash": "63bbd896eefc6a7d3c07d18a2cd72568964b99f3c32d43439e3c4a770727769d",
+ "contracts": {
+  "s37-gnome-inventor": "00d768793ded301bb6148792ec7c81ee25768538e80473ca268c54ebf77a6be3"
+ },
+ "findings": [
+  {
+   "id": "two-samples",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Only two speech samples."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-gnome-inventor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Chain-and-bucket pump (oak, wrought chain, leather valves), treadle pump and three-row seed drill; quarter-size model works, valves wear in a season, drill jams in clay; needs thirty silver, has eleven.",
+   "source_standard_evidence": "Practical female inventor (motif 1); designs, materials and limits stated.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

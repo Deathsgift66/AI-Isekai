@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-kezizhan-of-the-smokestair-line",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:32:53+00:00",
+ "content_hash": "4019246a277206cdf89795a3738fa1ae8c175ad1faef019cb7f35a4591a63f7c",
+ "contracts": {
+  "s40-crime-syndicate-mastermind": "b7da9b285233173ae8cb786efa3aedeb9740c31072b9cfbb41df9af84903bed9"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "food-kidneys",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Grilled goat kidneys also appear in npc-kasim-tellaru; with Kezizhan this is two profiles, within the limit once Judisun's matching dish is replaced (raised in Judisun's fixes)."
+  },
+  {
+   "id": "side-name-gaddry",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Gaddry is one letter from Haddry (npc-dobbel-brightlens); both are unrelated side surnames in different cities, not library characters. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-crime-syndicate-mastermind": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Smokestair Watch, a protection racket run through six quay-captains on the Quarrow docks behind a lawful night-watch company (facts[0],[1],[3]).",
+   "source_standard_evidence": "Paranoid chief: nine rented rooms chosen by token, captains sworn never to meet, a request to meet he reads as loyalty or plot; the organization and its pressures (customs men, harbour reeve) are documented, no omniscience (facts[4],[5],[6],[7]).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

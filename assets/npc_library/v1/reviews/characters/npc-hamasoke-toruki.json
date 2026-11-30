@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-hamasoke-toruki",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:24:01+00:00",
+ "content_hash": "5389f3bb5f7b0acc1913b27254b405a8ff77fed1276b08042e79891c75b3aaee",
+ "contracts": {
+  "s35-town-child": "361001c87f6d9c4a35d496dd08a3a0dc23326269461f4a23a77b333724e3ed95"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: sample 3 replaced ('swimming is just falling in slowly'), the inclusion cluster is gone (values, principles, boundary, opinion and trigger now turn on fair play: getting caught counts); Bodek Heddick premise adjudicated acceptable (reviewer-npc30-8), no shared device left. Kanemu/Toruki premise flag is the same household's swimming promise, deliberate."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-town-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seven-year-old oni boy who runs the tanners' children's games in the lane behind the Hamasoke dye yard (facts[0]); temple school mornings; guardian Rione (household hh-hamasoke-dye-yard).",
+   "source_standard_evidence": "Motif 6 'energetic games enthusiast': actual neighbourhood (tanners' lane, Tanners' Bridge), guardian and rota with his father; PG minor, no romance or adult variants.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-fita-pondridge",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:26:34+00:00",
+ "content_hash": "0edf71971c64d293d3d0bad391686e03530d088201676e66f558189191a2db49",
+ "contracts": {
+  "s28-fisherman-fisherwoman": "dbbadb78507b62774a7f11e8e4d0916912fc70ab65c63ecb040c819ff541435c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: slot 07 manor-court scene relabelled hypothetical (the court sits at the Reaping Fair)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-fisherman-fisherwoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fifteen years hand-lining perch from the Hallowtarn shore rocks and jetty, selling to the inn's back door (facts[0], schedule.work).",
+   "source_standard_evidence": "Actual gear, catch and limits (no boat or nets, some days nothing); licence-fee dispute with the new lake owner. Beastkin regional fisher motif; src_women quota by gender.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

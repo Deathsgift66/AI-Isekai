@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tukbo-of-ditchend",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:29:51+00:00",
+ "content_hash": "c987d6f684bc8bf87fe7110f3f94a848ea7f1166ce0845653be39f8c67ddd61d",
+ "contracts": {
+  "s38-goblin-shaman": "3c9d989d8fcbc0f06a9cc7bb7ac00433b7509a0191cd5b708bdff16301ea9af8"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 defect fixed: slot 08 now shows the grey hooded mantle over the mustard coat and the knotted tale-cords, with a wardrobe_change_reason citing wardrobe.work and wardrobe.customs; pose touches the tale-cord knot as the customs say."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-shaman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ditchend's tale-keeper, reciting the old tales at every naming and burial (facts).",
+   "source_standard_evidence": "Motif 4 ceremonial specialist: the naming and burial tales, the tale-cords and grey mantle; the only reader in the warren.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

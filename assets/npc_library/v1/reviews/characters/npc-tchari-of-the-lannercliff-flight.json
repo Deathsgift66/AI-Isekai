@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tchari-of-the-lannercliff-flight",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:35:34+00:00",
+ "content_hash": "6577dd6413671d67c3342b46131c7be159e5529a1efba6805b4476b7ecc07e51",
+ "contracts": {
+  "s45-tournament-referee": "1fce0dd19e6bc7bd323adb1de9039d5565944125f44307be11109b154b567ac3"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: Kreesh's request dated to the days after Long Light in facts[3] and hooks[1]; contradiction now 'since Long Light'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-tournament-referee": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Archery judge at fairs and lords' tournaments in three counties for eleven years, brass gauge (facts[0]); the Long Light disqualification and Frostfall assize.",
+   "source_standard_evidence": "Archery judge motif; wingfolk woman apparent 34.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 3
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

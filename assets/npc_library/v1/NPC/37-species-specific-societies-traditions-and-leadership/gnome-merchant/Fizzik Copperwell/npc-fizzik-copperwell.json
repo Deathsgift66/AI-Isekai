@@ -1,0 +1,555 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-fizzik-copperwell",
+ "status": "complete",
+ "identity": {
+  "full_name": "Fizzik Copperwell",
+  "preferred_name": "Fizzik",
+  "titles": [],
+  "pronunciation": "FIZ-zik KOP-per-well",
+  "aliases": [
+   "Fizzik Fold-and-Go",
+   "Quicktongue"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 85,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome foothill workshops, trading tools in a market town",
+  "origin": "the Copperwell tool workshop at Brindlefold in the Karn foothills",
+  "social_class": "middling; travelling seller for her family's tool workshop",
+  "class_band": "middling",
+  "occupation": "tool merchant (files, gauges, vices and workshop tools)",
+  "roles": [
+   "s37-gnome-merchant"
+  ],
+  "engine_role": "stallholder",
+  "faction": "the Copperwell workshop; licensed pedlar at Harrowdene market",
+  "languages": [
+   "Gnomish",
+   "Common",
+   "a trader's Dwarvish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "her folding stall on the corner of Harrowdene market by the farriers' lane",
+   "availability": "at her stall on Moonday, Midweek and Market from the dawn bell to dusk; in her lodging over the cooper's on the other days, mending stock",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid",
+  "age_class": "long_lived"
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 104,
+  "build": "small, wiry and quick, always in motion, with strong forearms from hauling the handcart",
+  "body_build": "slight",
+  "proportions": "long fingers, long narrow feet, a large head for her frame in the gnome way",
+  "skin": "pale and pink-cheeked, freckled across the nose, with oil-stained fingertips",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "ginger-red, singed pale at the ends",
+   "length": "shoulder-length",
+   "texture": "wild and frizzy",
+   "style": "pushed up off her face with the spectacles, a stub of pencil stuck through it"
+  },
+  "eyes": {
+   "color": "bright blue",
+   "shape": "large and round, with laughter lines at the corners"
+  },
+  "face": {
+   "structure": "round and lively, high cheeks",
+   "brows": "ginger, thin and constantly moving",
+   "nose": "short, upturned and freckled",
+   "lips": "wide, quick to grin",
+   "jaw": "small and round"
+  },
+  "facial_hair": "none",
+  "species_features": "gnome: large bright eyes, long clever fingers, lightly pointed ears, wild singed hair",
+  "marks": [
+   "freckles across the nose and cheeks",
+   "a burn mark across the back of the right hand from a soldering iron"
+  ],
+  "posture": "bounces on her toes, leaning forward over the stall, hands moving",
+  "grooming": "practical; she cuts the singed ends off her hair with tin snips when she remembers",
+  "accessories": [
+   "brass-framed spectacles pushed up into her hair",
+   "a folding brass rule with eleven hinges",
+   "a pencil stub"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small, wiry, quick gnome woman, 104 cm, with strong forearms, long clever oil-stained fingers and long narrow feet, her head large for her frame. Pale pink-cheeked skin freckled across a short upturned nose, a burn mark on the back of the right hand. Wild frizzy shoulder-length ginger-red hair singed pale at the ends, pushed up with brass-framed spectacles and a pencil stub. Large round bright blue eyes with laughter lines, thin ginger brows, a round lively face with high cheeks, a wide grin, lightly pointed ears. She wears a short mustard-yellow coat with bulging patch pockets over a striped linen shirt, corduroy breeches, red stockings and buckled boots.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+  "work": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+  "travel": "the same coat under an oilskin cape, pulling the folded stall as a handcart",
+  "formal": "A clean green wool coat with brass buttons she cast herself, a fresh striped shirt, and her hair combed and tied back for once, for the Copperwell gatherings.",
+  "combat": "none; a heavy file and a fast tongue",
+  "seasonal": "fingerless gloves and a striped knitted scarf in winter",
+  "palette": "mustard yellow, red, brown, brass",
+  "materials": "wool, linen, corduroy, leather",
+  "quality": "sturdy and cheerful, much patched",
+  "customs": "Copperwell gnomes wear a brass button of their own casting on any good coat",
+  "upkeep": "re-sews pockets weekly, since files go through them"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "a good trade, quick and fair enough",
+   "her freedom on the road away from the workshop bench",
+   "the Copperwell name and her cousins at home"
+  ],
+  "fears": [
+   "losing her pedlar's licence and being sent back to the bench",
+   "boredom"
+  ],
+  "goals": {
+   "short": [
+    "answer Osric Grisham's complaint before the Harrowdene market court at the end of Bloom",
+    "get Tewdor Teague's spoke-shaves and gauges from the workshop by the Reaping Fair"
+   ],
+   "long": [
+    "a proper tool shop in Harrowdene with the Copperwell name on it",
+    "keep travelling as long as her legs and the cart hold out"
+   ]
+  },
+  "motivation": "She loves the market, the talk and the trade, and she wants to stay out on the road selling rather than back at the workshop filing teeth.",
+  "principles": [
+   "every tool demonstrated in the buyer's hand",
+   "no tool sold that she would not use herself",
+   "the stall is up first on the corner and down last"
+  ],
+  "strengths": [
+   "knows every tool in her stock and how it is used",
+   "sets up and folds her stall faster than anyone in the market",
+   "can talk any craftsman into trying a new gauge"
+  ],
+  "weaknesses": [
+   "talks faster than her customers can follow",
+   "bends licence rules when they get in the way of a good trade",
+   "promises delivery dates the workshop cannot meet"
+  ],
+  "habits": [
+   "makes a bet with herself out loud on whether each customer will haggle",
+   "demonstrates everything in the customer's own hand",
+   "folds and unfolds the eleven-hinged rule when she thinks"
+  ],
+  "humor": "quick, absurd and full of nonsense bets",
+  "temperament": "energetic, cheerful and talkative; bounces between three conversations at once",
+  "social": "every craftsman in Harrowdene knows her; friends with the farriers, the cooper she lodges over and the other pedlars",
+  "authority": "polite to the market court and slippery about the details",
+  "strangers": "a grin, a tool pressed into their hand and a bet",
+  "kin": "fond of her Copperwell cousins and glad to be far enough away to visit only twice a year",
+  "threatened": "folds the stall in under a minute and is gone",
+  "embarrassed": "laughs and starts selling something else",
+  "fortune": "rents a shop and keeps the folding stall anyway",
+  "public_face": "The quick gnome tool-seller on the corner of Harrowdene market whose stall folds into a handcart in under a minute and who talks faster than anyone in town.",
+  "private_self": "A trader who has been quietly topping up her stock with another workshop's files because Copperwell cannot make enough, and who would rather not think about her licence.",
+  "contradiction": "She sells everything on the promise of Copperwell make and Copperwell quality, and some of the files on her stall come from another workshop entirely.",
+  "engine": {
+   "values": [
+    "profit",
+    "freedom",
+    "family"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "makes bets out loud"
+  },
+  "temperament_tags": [
+   "energetic",
+   "playful_teasing"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "bright and busy all day; restless on days she is not selling"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a Copperwell tool shop in Harrowdene that she runs her own way"
+   },
+   "immediate_concern": "the ironmonger Osric Grisham has complained to the market court that some of her files are not Copperwell make, which her licence requires",
+   "long_term_concern": "whether the workshop can make enough to keep her on the road",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "finishes customers' sentences for them and talks over their questions"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "bends the terms of her licence for a good trade and assumes she can talk her way out"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "losing_status"
+   ],
+   "value_tags": [
+    "independence",
+    "craftsmanship",
+    "community"
+   ],
+   "possession": "a folding brass rule with eleven hinges that she designed herself and nobody else can fold back properly",
+   "food": {
+    "favourite": "pickled eggs from the cooper's wife's crock, two at a time, eaten standing at the stall",
+    "disliked": "cold porridge, which the workshop served every morning of her apprenticeship"
+   },
+   "hobby": "juggling three files at once for the farriers' children while she talks",
+   "opinion": "A craftsman who will not try a new gauge is still measuring with his thumb, and his work shows it.",
+   "triggers": [
+    {
+     "tag": "being_interrupted",
+     "text": "anyone talking over her, which she does to everyone"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "the ironmongers trying to keep pedlars off the market"
+    }
+   ],
+   "boundaries": "will not sell a tool she would not use; will not go back to the workshop bench for good",
+   "life_outside": "the farriers' brazier, her lodging over the cooper's, the market pedlars' evening card game, and two visits a year to Brindlefold"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "selling and demonstrating files, rasps, gauges, vices, calipers and hand tools",
+   "mending and sharpening tools",
+   "rigging her own folding stall-cart",
+   "reading a craftsman's needs from their hands"
+  ],
+  "limits": [
+   "cannot make most of her stock herself; she is no bench smith",
+   "poor at paperwork and licence terms",
+   "cannot sit still"
+  ]
+ },
+ "history": {
+  "biography": "Fizzik was apprenticed at twenty at the Copperwell tool workshop at Brindlefold in the Karn foothills, where her family and everyone who works there carry the workshop's name. She hated the bench and loved the market days, and at forty-five she built a stall that folds into a handcart in under a minute and took to the road as the workshop's seller. For forty years she has walked the market towns of the foothills, and for the last twelve she has kept a corner of Harrowdene market by the farriers' lane, selling Copperwell files, gauges, vices and calipers under a pedlar's licence for goods of her own workshop's make. Copperwell cannot make files fast enough, and for two years she has topped up her stock with files from the Tumbelow workshop. The Harrowdene ironmonger Osric Grisham has noticed, and has complained to the market court, which sits at the end of Bloom. Meanwhile the wheelwright Tewdor Teague has paid four silver down for a set of spoke-shaves and gauges made to his own drawing, which the workshop has not yet sent, and he wants them by the Reaping Fair.",
+  "facts": [
+   {
+    "text": "Sells Copperwell tools from a folding stall on the corner of Harrowdene market by the farriers' lane, under a pedlar's licence for goods of her own workshop's make, and has done so for twelve years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The ironmonger Osric Grisham has complained to the Harrowdene market court that some of her files are not Copperwell make; the court sits at the end of Bloom.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "For two years she has topped up her stock with files bought from the Tumbelow workshop, which her licence does not allow.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The wheelwright Tewdor Teague has paid four silver down for spoke-shaves and gauges made to his own drawing; the Copperwell workshop has not yet sent them, and he wants them by the Reaping Fair.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "quick, cheerful, good tools and too much talk",
+  "resources": "the folding stall-cart and its stock, the licence, a lodging over the cooper's, the workshop's credit",
+  "problems": [
+   "a court complaint",
+   "Tumbelow files on the stall",
+   "an order the workshop is late with"
+  ]
+ },
+ "speech": {
+  "formality": "familiar and fast with everyone",
+  "vocabulary": "tool names, measurements, bets, gnomish exclamations",
+  "sentence_len": "short",
+  "tempo": "very fast",
+  "directness": "direct, and then off on a tangent",
+  "politeness": "cheerful",
+  "humor": "absurd and quick",
+  "accent": "foothill Gnomish, clipped and bouncing",
+  "gestures": [
+   "presses a tool into the listener's hand",
+   "flicks the brass rule open and shut"
+  ],
+  "jargon": [
+   "bastard file",
+   "second cut",
+   "calipers",
+   "true",
+   "Copperwell make"
+  ],
+  "angry": "goes suddenly and alarmingly quiet for three heartbeats",
+  "frightened": "starts folding the stall",
+  "excited": "talks even faster and forgets to breathe",
+  "shifts": {
+   "authority": "polite, quick and slippery",
+   "friends": "bets, jokes, gossip",
+   "family": "teasing and fond in Gnomish",
+   "strangers": "a tool in the hand and a grin"
+  },
+  "samples": [
+   "Feel that. No, hold it properly. Second cut, Copperwell make, it'll true a hinge pin in four strokes. Bet you a copper you haggle. Go on.",
+   "Ha! Two and a half for a vice? I'd lose a copper on that and I'm not a charity, I'm a gnome. Three. Three and I'll throw in a burr file.",
+   "Rain? Down she comes. One minute. Count it."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and without children. Her parents and a crowd of cousins work the Copperwell workshop at Brindlefold; her cousin Wimmet is workshop-head. She visits twice a year with her takings and her complaints.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Wimmet Copperwell",
+    "relation": "cousin and workshop-head",
+    "note": "runs the Copperwell workshop at Brindlefold"
+   },
+   {
+    "id": null,
+    "name": "Osric Grisham",
+    "relation": "rival",
+    "note": "Harrowdene ironmonger who has complained to the market court"
+   },
+   {
+    "id": null,
+    "name": "Tewdor Teague",
+    "relation": "customer",
+    "note": "wheelwright waiting for spoke-shaves and gauges"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "would bet him a copper he would not ask her to the Reaping Fair dance, and then lose on purpose",
+   "when_attracted": "gives him the best tools at cost and talks even faster around him",
+   "expectations": "someone who can keep up and does not want her off the road",
+   "openness": "open",
+   "boundaries": "will not settle down behind a counter for anyone; no one who pats her on the head",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, pays herself the bet, and is just as cheerful at the next market"
+  }
+ },
+ "schedule": {
+  "work": "the stall on Moonday, Midweek and Market from the dawn bell to dusk; mending and sharpening stock in her lodging on the other days",
+  "leisure": "the farriers' brazier at midday; the pedlars' card game in the evenings",
+  "rest": "her lodging over the cooper's yard, full of crates"
+ },
+ "hooks": [
+  "Osric Grisham has complained to the Harrowdene market court that some of her files are not Copperwell make, and the court sits at the end of Bloom.",
+  "Tewdor Teague has paid four silver down for spoke-shaves and gauges the Copperwell workshop has not yet sent, and he wants them by the Reaping Fair."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a cheerful trader in working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-fizzik-copperwell.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "the corner of Harrowdene market by the farriers' lane, her folding stall open, files, gauges and vices laid out on green baize",
+    "pose": "leaning over the stall on her toes with a file in each hand",
+    "expression": "bright, mid-word, eyes sparkling",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "morning market light",
+    "constraints": [
+     "wild ginger-red singed hair with brass spectacles in it",
+     "freckles",
+     "mustard coat with bulging pockets",
+     "lightly pointed ears"
+    ],
+    "negative": [
+     "child proportions",
+     "goggles",
+     "magic gadgets"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-fizzik-copperwell.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "the stall, a burly craftsman holding a set of calipers",
+    "pose": "guiding the craftsman's hands round the calipers, talking fast",
+    "expression": "eager persuasion, grinning",
+    "framing": "waist up, two figures",
+    "lighting": "daylight",
+    "constraints": [
+     "the craftsman unnamed",
+     "real hand tools"
+    ],
+    "negative": [
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Demonstrating every tool in the buyer's hand (personality.principles, personality.habits)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "a cramped lodging over a cooper's yard, crates of tools, a bench vice, a candle",
+    "pose": "sharpening a rasp at a bench vice by candlelight",
+    "expression": "contented concentration",
+    "framing": "waist up",
+    "lighting": "candlelight",
+    "constraints": [
+     "crates of stock"
+    ],
+    "negative": [
+     "luxury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Mending stock in her lodging (schedule.work, schedule.rest)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "the farriers' lane at midday, the farriers' brazier glowing, a few children watching",
+    "pose": "juggling three files over the brazier while talking",
+    "expression": "laughing, mid-boast",
+    "framing": "full figure, others at the edges",
+    "lighting": "midday sun and brazier glow",
+    "constraints": [
+     "children fully dressed and unnamed",
+     "three files in the air"
+    ],
+    "negative": [
+     "knives",
+     "danger to children"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Juggling files for the farriers' children (living.hobby)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "the stall, a stack of files with a foreign maker's stamp, a court notice pinned to the post",
+    "pose": "staring at the notice with the brass rule folded tight in her fist",
+    "expression": "rare stillness, worried",
+    "framing": "head and shoulders",
+    "lighting": "grey morning light",
+    "constraints": [
+     "court notice illegible"
+    ],
+    "negative": [
+     "tears",
+     "arrest"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Osric Grisham's complaint and the Tumbelow files (history.facts local and private)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "a lantern-lit back room, pedlars around a barrel playing cards",
+    "pose": "slapping down a winning card with a whoop",
+    "expression": "gleeful, eyes bright",
+    "framing": "waist up, several figures",
+    "lighting": "lantern light",
+    "constraints": [
+     "pedlars unnamed",
+     "copper coins"
+    ],
+    "negative": [
+     "gambling for gold piles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The pedlars' evening card game (schedule.leisure, living.life_outside)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean green wool coat with brass buttons she cast herself, a fresh striped shirt, brown breeches and red stockings, her hair combed and tied back.",
+    "environment": "the Copperwell workshop at Brindlefold, gnomes at benches, a long table set for a gathering",
+    "pose": "standing on a stool to toast the workshop with a mug",
+    "expression": "beaming, loud, a little homesick",
+    "framing": "full figure, several figures",
+    "lighting": "warm workshop lamplight",
+    "constraints": [
+     "cast brass buttons",
+     "gnomes unnamed"
+    ],
+    "negative": [
+     "throne",
+     "royal court"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her good green coat with cast brass buttons for the Copperwell gatherings (wardrobe.formal, wardrobe.customs).",
+    "life_basis": "Her twice-yearly visits home to the workshop (relationships.family_note, wardrobe.customs)."
+   },
+   {
+    "id": "npc-fizzik-copperwell.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A short mustard-yellow wool coat with a dozen patch pockets, every one bulging, over a striped linen shirt, brown corduroy breeches, red stockings, buckled ankle boots, a leather apron rolled at the waist and a pair of brass-framed spectacles pushed up into her hair.",
+    "environment": "the market at the first drops of rain, stallholders scrambling",
+    "pose": "folding the stall into a handcart in one sweep, already pulling away",
+    "expression": "triumphant grin, counting under her breath",
+    "framing": "full figure, motion",
+    "lighting": "dark sky and rain beginning",
+    "constraints": [
+     "the stall folding into a handcart"
+    ],
+    "negative": [
+     "magic",
+     "flying"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her stall that folds into a handcart in under a minute (history.biography, history.facts public)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s46-arctic-settlement-leader",
+   "source_digest": "e4acc0066381a042c7e19833ff01951eeb7cab572eb1d85e7b733d191ed0e936",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:32:51+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Arctic Settlement Leader: 12 people. Source: 'Two per motif; actual climate, shelter, fuel and supply constraints; no automatic cold immunity'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '30\u201375' is a plain range, now a hard bracket appearance.apparent_age between 30/75 (NPC-18/19), with the gte 20 adult floor. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species mapping 'human; dwarf; beastkin; giantkin; half_elf' is favoured guidance, not a hard rule; actual canonical species/kindred required. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [2, 2, 2, 2, 2, 2] (sum 12 of 12) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0e89042414bd690900fcd60dc694a2db68b21ff18eb6be121c44e8c314276faa",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

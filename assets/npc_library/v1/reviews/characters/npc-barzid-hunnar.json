@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-barzid-hunnar",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:51:12+00:00",
+ "content_hash": "242192bb1b914dda228b18466b676bc088905201657567c8cdf7b8e323f3bf01",
+ "contracts": {
+  "s17-magical-item-appraiser": "10574f9e67c915d3049d7d2cc95c72ded996fd53f027996e6909e2cbeb9cd0e1"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up at the table'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-magical-item-appraiser": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has appraised finds for the Faringdon house of Tollmere for thirty years (facts[0]).",
+   "source_standard_evidence": "Skeptical merchant appraiser who records seen and claimed separately; the barrow ring he cannot place tests his rule.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

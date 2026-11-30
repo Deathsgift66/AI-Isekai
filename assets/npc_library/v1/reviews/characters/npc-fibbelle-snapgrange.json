@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-fibbelle-snapgrange",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:27:27+00:00",
+ "content_hash": "373bb3d8e399c02a9da68a536f71b788009b933928df73da32644128453a991c",
+ "contracts": {
+  "s29-cryptographer": "63519a559ab9920c26456d1ac4ea9d744156215fed3a6768481648f6cfbbe1e2",
+  "s44-mentor-and-former-student": "d9616fc78b9a229fed54bc76fc5c8fe3837e213d582c45f6c7a5824a5fa02a72"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: v07 Lamp Vigil lecture labelled hypothetical with an honest life_basis; v03 clothing now carries the cloak and pattens; Tolhame renamed Hokabari in both pair files, no trace left."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  },
+  {
+   "id": "premise",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag 0.18 with npc-bresana-mlynar: same role only (cryptographer); different devices (unpublished Turnstile and patent, forged codex); no rewrite."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-cryptographer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "cryptographer: breaks and authenticates ciphers in old documents for the university and the merchant houses, and teaches the craft; Fibbelle Snapgrange has broken ciphers for the University of Withercourt, for two merchant houses and once, forty years ago, for the crown, in a captured courier's letters.",
+   "source_standard_evidence": "Motif 0 'analytical gnome cryptographer' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s44-mentor-and-former-student": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "cryptographer: breaks and authenticates ciphers in old documents for the university and the merchant houses, and teaches the craft; Fibbelle Snapgrange has broken ciphers for the University of Withercourt, for two merchant houses and once, forty years ago, for the crown, in a captured courier's letters.",
+   "source_standard_evidence": "Motif 3 'pair motif' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

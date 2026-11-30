@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-osmund-tanfield-of-the-quire-line",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:13:50+00:00",
+ "content_hash": "d6e49d2f4b15ec878268cfd55011f5f42b5b41a6916e0d1209b5a008d4f1fc23",
+ "contracts": {
+  "s29-ancient-library-keeper": "374f6f9cfa2a853028d51ba7464e722961eb916b38fddb7e3aeaae6a8e1f17cc",
+  "s42-vampire-librarian": "1a0b50884045ba4ab82de94a2e25cb4e61ff730dfada0778ef8bf2892ff96c56"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: maker Wulfstan Ravenscar, Line house at Selbury, donor Gerold Tullidge; none clash in the 300."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-ancient-library-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the library of ruined Greyhythe Abbey, three thousand manuscripts, which he lends by night to readers with a reason and clean hands. (facts[0])",
+   "source_standard_evidence": "Motif 'enigmatic ancient library custodian'; Five distinct libraries or custodial traditions. Actual site, collection, preservation resources, access and history; not automatically immortal, magical or omniscient.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s42-vampire-librarian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the library of ruined Greyhythe Abbey, three thousand manuscripts, which he lends by night to readers with a reason and clean hands. (facts[0])",
+   "source_standard_evidence": "Motif 'meticulous rare-book keeper'; Two per motif; Quiet Law, sunrise and coven limits. Existing prerequisites: none.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

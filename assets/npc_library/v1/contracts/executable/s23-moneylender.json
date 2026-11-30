@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s23-moneylender",
+   "source_digest": "7fa5851c539d275faecb0e39bb382f1b441b3d92bfba59909a112d9156ebcc5e",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:09:15+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 18: 6 people 'Moneylender'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '25\u201375' is a plain range, now compiled as hard bracket apparent_age between [25, 75] for every holder; it is narrower than the floor, which is kept and does not replace it. Neither the row nor the category's proposed demographic targets set a gender, attractiveness or other numeric count for this role; none invented.",
+    "canonical_species_and_world_features": "Favoured species (human; dwarf; halfling; half_elf; dark_elf; gnome) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 23 finance: actual institution/appointment, capital, contracts, jurisdiction and knowledge bounds; personal vs managed funds; engine owns debts, taxes and outcomes. Row specifics: Actual capital, contractual terms, risks and legal context; include honest and opportunistic personalities without automatic predation. No universal loan approval.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: No universal loan approval.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "39f95d8a299e5e740a1166f6ab188c7619c911fc6b3a28477ba5cdce28f2c12f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

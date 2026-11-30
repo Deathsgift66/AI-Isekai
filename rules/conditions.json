@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "severity": [
+    {
+      "name": "bruise",
+      "min_amount": 1,
+      "days": 1,
+      "scar": false
+    },
+    {
+      "name": "wound",
+      "min_amount": 2,
+      "days": 4,
+      "scar": false
+    },
+    {
+      "name": "grave wound",
+      "min_amount": 3,
+      "days": 10,
+      "scar": true
+    }
+  ],
+  "grave_if_hp_ratio_below": 0.35,
+  "sites": [
+    "left arm",
+    "right arm",
+    "left leg",
+    "right leg",
+    "ribs",
+    "head"
+  ],
+  "site_effects": {
+    "arm": {
+      "skills": [
+        "fight",
+        "craft",
+        "sleight",
+        "labor"
+      ],
+      "mod": -1
+    },
+    "leg": {
+      "skills": [
+        "athletics",
+        "stealth"
+      ],
+      "mod": -1
+    },
+    "ribs": {
+      "skills": [
+        "fight",
+        "athletics",
+        "labor",
+        "endure"
+      ],
+      "mod": -1
+    },
+    "head": {
+      "skills": [
+        "notice",
+        "lore",
+        "persuade"
+      ],
+      "mod": -1
+    }
+  },
+  "bruise_has_effect": false,
+  "grave_extra_mod": -1,
+  "scars": {
+    "arm": "a stiff, scarred arm",
+    "leg": "a limp",
+    "ribs": "a long scar across the ribs",
+    "head": "a scar across the brow"
+  },
+  "scar_effects": {
+    "leg": {
+      "skills": [
+        "athletics"
+      ],
+      "mod": -1
+    }
+  },
+  "treated_factor": 0.5,
+  "treat_minutes": 30,
+  "healer_roles": [
+    "healer",
+    "herbalist",
+    "midwife",
+    "chapel keeper",
+    "priest"
+  ],
+  "endure_rank_days_factor": 0.1,
+  "rest_factor": 0.8
+}

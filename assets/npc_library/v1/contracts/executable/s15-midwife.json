@@ -1,0 +1,84 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s15-midwife",
+   "source_digest": "bef830d303c160567e9296a87a5d0c9c049f1154d3e94c1397a4c213e1bddb03",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:22:35+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate+experienced_in_role_women",
+     "minimum": 14,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate+reviewed_experienced_in_role",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Midwife: 16 people, source line 21; specific standard binds the occupation as described; draft carries qty, 8 motifs and source digest.",
+    "demographics_and_maturity": "Section 15 context: all templates adults incl. apprentices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '25\u201370' is a plain range: compiled as hard bracket apparent_age between 25/70 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): src_compassionate+experienced_in_role_women >= 14 [gender in female/woman] token reviewed_compassionate+reviewed_experienced_in_role.",
+    "canonical_species_and_world_features": "Species guidance 'human; halfling; wood_elf; high_elf; half_elf; beastkin': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "8 motifs, each needs a distinct representative; draft minimum 2 per motif (sum 16 <= qty 16). Matches the source multiplicity statement.",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Midwife', unit people, no pair relationship types. Source: \"16 slots, two per motif. Target 14/16 experienced compassionate adult women, varied ages. Respect patient agency, privacy and culturally appropriate maternal care; no guarantee of safe outcomes or invented procedures.\" Needs credible training, scope, workplace/route, tools, supplies, costs and limits; effects, cures and death engine-owned.",
+    "naming_visuals_and_safety": "Section 15: modest functional medieval-fantasy medical attire, no sexualized clinical attire or mandatory romance; no actionable toxin, pathogen, hazardous remedy or procedure instructions; patient dignity and privacy.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "note: 'experienced' and 'varied ages' have no predicate or token; check at character review."
+    },
+    {
+     "severity": "note",
+     "text": "note: 'experienced' now enforced as joint token reviewed_compassionate+reviewed_experienced_in_role on the same 14 women; 'varied ages' has no predicate, check at character review."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "9841de9ac60abdc58ae44f0f3146346f7ef35c115c1de7449d3f471278f7b6c8",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tovild-hakesdotter",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:04:27+00:00",
+ "content_hash": "508163eb3ff78a536b252e78af990b39a6e2134fa2d9661338656917a1089053",
+ "contracts": {
+  "s30-street-performer": "9a728cfb7c9457ce38360586dae537ba615b2d09bc8a64c9c6c71706c891ac20"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "food-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Disliked-food reason ('sugared ... food for people who ...') is shared in-file with npc-iddwal-morgannach; the fix is assigned to Iddwal, so this profile is unchanged."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. Fix verified: alias 'the lyre player on Hoddington Bridge' agrees with reputation; v05 lyre under the jerkin, clothing equals v01."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-street-performer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bowed-lyre player on Hoddington Bridge for four years; a good day ten copper (facts[0-1]).",
+   "source_standard_evidence": "Woman street performer with actual venue (wardens allow players by custom), income, repertoire and limited success (src_women); struggling but talented performer motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

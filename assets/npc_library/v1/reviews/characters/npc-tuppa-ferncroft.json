@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-tuppa-ferncroft",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:38:10+00:00",
+ "content_hash": "a372afde8f1b310317d770656034fb4168a9d37e38869acdb537df3c5984c189",
+ "contracts": {
+  "s09-noble-house-steward": "ecfed831bee7047728dabd7a045df74b45f375a78eca7466c6d0df79fddac2dc",
+  "s44-person-who-distrusts-flattery": "14eea123e1dd3383cfa72c182185db5834a4f837e42ea89551da2acf83a1379b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s09-noble-house-steward": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Steward of the Fairbairn household for twenty-two years: larders, linen, keys, fourteen servants, tallies; v02, v08.",
+   "source_standard_evidence": "Halfling woman, apparent 44; practical halfling provisioning steward motif; spends within the baron's allowance, keys at his pleasure.",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s44-person-who-distrusts-flattery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Distrust of flattery written into the same life: called a treasure and underpaid for six years, now answers every compliment with 'And what is it you want?' and doubts the new baroness; v05.",
+   "source_standard_evidence": "Experienced-official motif (twenty-two years in office); actual reasons and independent judgment, and the contradiction shows the cost.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

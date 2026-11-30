@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-ulvik-brennsen",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:53:25+00:00",
+ "content_hash": "a17f2e179e70105546d2707edc03757aa3ca6de0cce7b1fda4dab92f82950522",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Notebook device fully gone (grep: no notebook/list/forbidden-file residue in any field, speech, goals, limits, others[], visuals or Kaeli/Aldith); 'black mark' goal now the season's-notice goal backed by a fact; v05 in the desk coat with pen at the Tallyman's, letter and four references grounded in facts; fixed."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Claims clerk at the Tessering guild hall counter for four years; processes claims faster than anyone on the desk. (facts[0])",
+   "source_standard_evidence": "Motif 'male professional.'; At least 39 beautiful adult women aged 20–28 apparent; other nine varied adults. All listed archetypes represented without making looks or flirtation a substitute for competence. Tasteful fitted guild uniform, badge, desk ledger; varied hairstyles, faces, figures and voices. Single, open, attractive adult with a defined courtship style and boundaries (reviewed_romance_candidate).",
+   "motif_indices": [
+    9
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

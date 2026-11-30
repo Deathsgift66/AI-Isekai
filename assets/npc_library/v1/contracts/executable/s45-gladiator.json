@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s45-gladiator",
+   "source_digest": "45ee497532d38f24b0cf6b6cef85c2099d3c67599bdfb8eac97f808ae770d7ea",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:31:52+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      60
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Gladiator: 36 people. Source: 'Four per motif; actual lawful or unlawful arena conditions, equipment and individual motives; no automatic forced combat'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened. Strengthened here: gendered_motif_women >= 4 from gendered motif(s) 'female arena fighter' at their motif minimums (gendered titles preserve role meaning).",
+    "demographics_and_maturity": "Apparent-age column '20\u201360' is a plain range, now a hard bracket appearance.apparent_age between 20/60 (NPC-18/19), with the gte 20 adult floor. Quotas: gendered_motif_women >= 4 [identity.gender in female/woman].",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "9 motifs, minimums [4, 4, 4, 4, 4, 4, 4, 4, 4] (sum 36 of 36) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 4 from gendered motif(s) 'female arena fighter' at their motif minimums (gendered titles preserve role meaning)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ebff58eedae6913840b61b0da5db9aa2c5e03c14519a0624b689373243ab5f76",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

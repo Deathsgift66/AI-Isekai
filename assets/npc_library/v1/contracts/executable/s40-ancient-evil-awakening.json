@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s40-ancient-evil-awakening",
+   "source_digest": "ad879b6b5cbec53fcb201560c152d8ed5ab6db67d3aafcd486d7236d392a2c39",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g8",
+   "reviewed_at": "2026-11-25T15:05:38+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 70: 16 people, 'Two variants per motif; actual origin, gate and awakening rules; no automatic world event. Existing prerequisites: none.' Draft preserves id, qty, unit and requires.",
+    "demographics_and_maturity": "Section 40 makes every template an adult (actual >= max(18, species adult_at)); draft has adult age policy and apparent_age >= 20. 'mature-equivalent' is a human-equivalent target, not a hard bound. Gender rule: none fixed; quotas: none.",
+    "canonical_species_and_world_features": "Guidance 'supported species or entity definition' is a preference list or an enabled-definition placeholder with no canonical id, so no species predicate is encoded (correctly). Ungated role; ungated titles do not authorize unsupported powers.",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 of 16). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; no copied fictional villain identity; hidden facts stay in private/secret scope. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "fd6cf49fdce5dd4f8758efdda2f050bdbb33cc0dd4de790efe22d91c6406510e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

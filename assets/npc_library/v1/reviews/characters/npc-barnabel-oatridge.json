@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-barnabel-oatridge",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T05:00:31+00:00",
+ "content_hash": "4018501ccbfb4d7ecfe4d543b136c91c83cf1db1f53f18463bab37110f1e1f11",
+ "contracts": {
+  "s11-public-grain-store-manager": "ea91b92a5ebc646538247ca73a1b589ea321e4bbebc61728eb0e562a1d58d204"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-review after the round-2 framing edit: slot 05 now head to knee for the crouch; nothing else changed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-public-grain-store-manager": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Fallowden granary and nine-hundred-sack famine reserve twenty-one years (facts[0]); blight-winter release (facts[1]); damp sacks and rats (facts[3-4]).",
+   "source_standard_evidence": "Motif 'halfling harvest-storage manager'; reserve sale needs his seal (facts[2]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

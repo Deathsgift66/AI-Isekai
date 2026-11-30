@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tsuruhama-yorime",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:37:17+00:00",
+ "content_hash": "1c4709e1fa66eed8db6d73c66f7ae7c6b7145c8f6d4aa34784081ef85de33045",
+ "contracts": {
+  "s40-former-villain-living-peacefully": "72beb74e9e5b18c43a4de98892375b41253aa945c3cdc1f4543e1c09c0eb20d3"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 20 / 24 / 38 / 63 checked. Her whalebone net needle is shared by Kurobata Sozue's possession; the rewrite is assigned to Kurobata. Not seeking, divorced, plainly stated."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-former-villain-living-peacefully": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eighteen years storm-caller of Ishinagi Okuma's pirate fleet, twenty-five years a net-mender at Crowcombe (facts[0-1]).",
+   "source_standard_evidence": "Former mage living quietly motif; oni clan-first name; adult apparent 63.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

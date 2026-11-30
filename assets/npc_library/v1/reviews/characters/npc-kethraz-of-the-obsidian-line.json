@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-kethraz-of-the-obsidian-line",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T01:00:59+00:00",
+ "content_hash": "4cfecae9a33494d670e2ea01c5383ccfd0ea816b555d0c73bf88738829b1c0af",
+ "contracts": {
+  "s34-retired-adventurer": "122a6bae7108b3152b87379a0437cae4fd1cfbc40d4bdefdc1558ded8065803f",
+  "s33-grandfather": "6193e0ef7f9c73f48815136d013e89591b82d61726402103a4616d0b17e635df"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Founded and led the Fourfold Company thirty years to silver rank; retired after it broke up (facts[0],[1]).",
+   "source_standard_evidence": "Former party leader: banner, oath-plate, Vothrek's sold claim, the clerk's find (facts[1],[2],[3]).",
+   "motif_indices": [
+    5
+   ]
+  },
+  "s33-grandfather": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lives with his daughter Zirreth's family and drills grandchildren Ozrik and Sathra (facts[4],[5]).",
+   "source_standard_evidence": "Former adventurer grandfather: the glass-blower apprenticeship and Zirreth's ultimatum by the Seed Blessing.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

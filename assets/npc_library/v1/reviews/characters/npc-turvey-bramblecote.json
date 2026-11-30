@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-turvey-bramblecote",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:01:18+00:00",
+ "content_hash": "5f108428b859f600be6f96302b199bfe5116b9351f0caded16fa3d992efc391c",
+ "contracts": {
+  "s20-innkeepers-spouse-business-partner": "17363065c6f1303dbbebfefb6fbb5f48bea0669ac88104e857fd8aba351ff96d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-spouse-business-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cellarman and brewer of the Bramblecote thirty years, joint keeper of the family inn (facts[0], family links).",
+   "source_standard_evidence": "Halfling man apparent 53, married into the household and took its name; halfling family business partner motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

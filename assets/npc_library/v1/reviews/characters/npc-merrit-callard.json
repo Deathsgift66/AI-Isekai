@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-merrit-callard",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T20:58:10+00:00",
+ "content_hash": "86c342cb85e9d4a8541255f97ab08b37e76a5a719bef62186ff10c1daa9d079d",
+ "contracts": {
+  "s31-fence-stolen-goods-dealer": "f99f01015c47b3c035d0f09de5bff9129e9806976a3121f4e70d3178ed56db7c"
+ },
+ "findings": [
+  {
+   "id": "half-elf-parent",
+   "severity": "warning",
+   "resolved": true,
+   "note": "High elf mother who went home when Merrit was twelve echoes batch-1 Marisel Tunstead and Ithrel Dunning; canonical half-elf background and tied here to the Glasswharf embassy; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-fence-stolen-goods-dealer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Linen draper of Bleachers' Row, Tessbridge, who has bought stolen silver from two carriers for fourteen years and melts it in the old dye store; sells bars out of town as family plate.",
+   "source_standard_evidence": "Discreet female dealer (motif 1): provenance, wrongdoing, knowledge limits and consequences documented; no trafficking guidance.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

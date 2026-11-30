@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-vlasna-korvany",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:01:56+00:00",
+ "content_hash": "6217041e94535392941f9298692a33c1c4bd53fef73b9735b5a16a6e6bce2b81",
+ "contracts": {
+  "s01-senior-guild-receptionist": "bd22922fb6382cb9865ddef134d55da5fc5fa7613c7b2a3f0a741d9d71f46099"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (registrar waiver on the word of the captain she barred) is distinct from npc-siferra-of-the-sedgewater (who hides juniors' errors and is offered deputy master); concealment 'has not said why' stated in fact 4. Hook 1 remains thin. Slot 08 depicts the established barring yet is marked hypothetical."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-senior-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Senior desk: rejects incomplete reports by clause, trains and defends the juniors (barred a gold-rank captain), carries hard cases herself; links to Gwennol and Tansy.",
+   "source_standard_evidence": "Adult woman, apparent 33 (inside the senior 28-36 band); very attractive severe presentation; composed ice-queen professional motif; reserved slow romance, nothing at the hall.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

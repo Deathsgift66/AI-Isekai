@@ -1,0 +1,578 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-theralinne-of-house-thavrien",
+ "status": "complete",
+ "identity": {
+  "full_name": "Theralinne of House Thavrien",
+  "preferred_name": "Theralinne",
+  "titles": [
+   "former Rite-Cook to the court of Valmirel"
+  ],
+  "pronunciation": "THERR-a-leen of House THAV-ree-en",
+  "aliases": [
+   "Mistress Theralinne (the Kelderwyn kitchen)",
+   "the Queen's Cook (Chadderly's name for her)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 240,
+  "life_stage": "adult",
+  "species": "high_elf",
+  "culture": "high elf house, former ceremonial cook of an elf court, head chef of a human city's grand inn",
+  "origin": "House Thavrien of the spire city of Valmirel; in the human city of Chadderly for twenty years",
+  "social_class": "prosperous; a well-paid head chef with her own rooms at the inn and a court pension",
+  "class_band": "prosperous",
+  "occupation": "head chef of the Kelderwyn, Chadderly's grandest inn; former Rite-Cook to the court of Queen Sairessa of Valmirel",
+  "age_class": "long_lived",
+  "roles": [
+   "s20-head-chef",
+   "s42-royal-chef-who-cannot-cook-ordinary-food"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Elvish of the spire cities",
+   "the old court tongue of the rites"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the kitchens of the Kelderwyn inn in Chadderly, and her two rooms on its top floor",
+   "availability": "in the kitchen from the morning market to the last service, every day but Moonday; in her rooms or at the herb market on Moonday",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 34,
+  "height_cm": 178,
+  "build": "tall and slender, long-waisted, with narrow shoulders and graceful hands",
+  "body_build": "slender",
+  "proportions": "long neck, long fingers, long legs, a small head",
+  "skin": "very fair and clear, flushing pink at the cheeks and throat at the least thing",
+  "skin_tone": "very_fair",
+  "hair": {
+   "color": "pale gold so light it is nearly silver",
+   "length": "to the backs of the knees",
+   "texture": "fine and straight, heavy with its length",
+   "style": "braided into one long rope and coiled at the nape for the kitchen, held back from the face by a silver-grey band"
+  },
+  "eyes": {
+   "color": "grey with a violet cast",
+   "shape": "large, long and slightly tilted, with long pale lashes, often lowered"
+  },
+  "face": {
+   "structure": "a long fine-boned oval, high delicate cheekbones",
+   "brows": "fine, pale and anxious",
+   "nose": "narrow and straight",
+   "lips": "soft, often bitten",
+   "jaw": "delicate and narrow"
+  },
+  "facial_hair": "none",
+  "species_features": "high elf: long tapering ears that redden at the tips when she is flustered; an ageless face; keen sight in low light",
+  "marks": [
+   "a pale shiny burn across the inside of the left wrist from a spun-sugar rite a century ago"
+  ],
+  "posture": "stands very straight at the pass with her hands clasped at her waist, then flutters when spoken to",
+  "grooming": "immaculate; rebraids her hair before every service, scrubs her hands to the elbow in rosewater",
+  "accessories": [
+   "a long silver rite-spoon on a fine chain at her waist",
+   "a silver-grey silk hair band"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A high elf woman of slender height who looks about thirty-four, 178 cm, long-waisted and long-necked with graceful long-fingered hands. Fine straight pale-gold hair so light it is nearly silver, braided into one long rope and coiled at the nape, held back by a silver-grey silk band. Large, long, slightly tilted grey eyes with a violet cast and long pale lashes, often lowered. A long fine-boned oval face, high delicate cheekbones, a narrow straight nose, soft bitten lips. Very fair skin pink at the cheeks, long tapering ears reddening at the tips. A high-buttoned white chef's coat and a silver spoon on a chain.",
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A pale grey gown of fine wool with long close sleeves, a soft dove-coloured shawl, the silver spoon on its chain at the waist, and grey slippers.",
+  "work": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+  "travel": "a long dove-grey travelling cloak with a deep hood, worn to the herb market",
+  "formal": "the robe of a Rite-Cook of Valmirel: layered silver-grey silk with the twelve months embroidered round the hem in white thread, kept in a cedar chest",
+  "combat": null,
+  "seasonal": "a fur-lined grey mantle from the Lamp Vigil to Thaw Day; the chef's coat in all weathers in the kitchen",
+  "palette": "white, silver grey, dove grey",
+  "materials": "linen, fine wool, silk",
+  "quality": "fine and exact, kept spotless",
+  "customs": "high elf court: the hair never cut; a cook of the rites wears no colour at the table",
+  "upkeep": "the inn's laundry starches her coats daily; she presses the silver band herself"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "order: every dish has its rite and every rite its order",
+   "loyalty to her kitchen and everyone in it",
+   "craft: the old court rites cooked exactly as they were written"
+  ],
+  "fears": [
+   "cooking a plain supper and having the whole kitchen see that she cannot",
+   "being needed by the court and the inn at once"
+  ],
+  "goals": {
+   "short": [
+    "finish a rite for a plain pork-and-apple pie she can cook for the staff at Harvest Home",
+    "answer the queen's envoy"
+   ],
+   "long": [
+    "learn to cook one ordinary dish without anyone reading it to her",
+    "write down every rite she knows before it is lost"
+   ]
+  },
+  "motivation": "Ninety years as Rite-Cook made her the most exact keeper of ceremony in the elf courts, and her whole brigade runs on that exactness; what she has begun to want, and is a little ashamed of wanting, is to put a meal in front of people she is fond of the way their own mothers would.",
+  "principles": [
+   "every dish is cooked as written, every time",
+   "the kitchen eats before the guests",
+   "nobody in her kitchen is shouted at"
+  ],
+  "strengths": [
+   "flawless at anything written down",
+   "a memory for two hundred years of court feasts",
+   "gentle and fair to her cooks, who are fiercely fond of her"
+  ],
+  "weaknesses": [
+   "freezes without a rite to follow",
+   "cannot make a decision in a hurry",
+   "apologises to the stove"
+  ],
+  "habits": [
+   "names every dish by the ceremony it belongs to, even the inn's pies",
+   "listens to Jemima read each step aloud and repeats the last word of it under her breath as she works",
+   "breathes on the bowl of the rite-spoon and polishes it on her apron before she tastes anything"
+  ],
+  "humor": "self-deprecating and shy; jokes about being two hundred and forty and unable to boil an egg",
+  "temperament": "flustered, gentle and meticulous; blushes at a compliment, panics at an improvisation, and is unshakable inside a rite",
+  "social": "adored in the Kelderwyn kitchen, admired and a little feared by Chadderly's merchant houses; shy with the inn's guests; close to Jemima Nutbrown",
+  "authority": "deferential to Lowrance Oxenham and to the queen's envoy, and does exactly as asked if it is written down",
+  "strangers": "bows slightly and asks what they are celebrating",
+  "kin": "her mother and brother of House Thavrien are at Valmirel; she writes to them at each change of season",
+  "threatened": "goes white and very correct",
+  "embarrassed": "her ears go red to the tips and she apologises to whatever is nearest",
+  "fortune": "buys rare herbs for the window box and gives the kitchen a feast",
+  "public_face": "The Kelderwyn's elegant elven head chef, once cook to an elf queen, whose seven-course table on Market evenings is the finest in Chadderly.",
+  "private_self": "A shy, exact woman who has cooked for a queen for ninety years and has never once cooked anyone a supper, and who would like to.",
+  "contradiction": "She left the court because she wanted a kitchen of her own and a life of her own, and she runs it from a book of two hundred and twelve rites she wrote so that nothing in it would ever be ordinary.",
+  "engine": {
+   "values": [
+    "order",
+    "loyalty",
+    "knowledge"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "names dishes by their ceremony"
+  },
+  "temperament_tags": [
+   "flustered",
+   "professional"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "composed at the pass, quietly fretful everywhere else"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "to set one plain meal before the Kelderwyn kitchen with her own hands and no rite read over it"
+   },
+   "immediate_concern": "the staff supper at Harvest Home and the thirty-one drafts of a pie",
+   "long_term_concern": "the queen's request, and which kitchen she belongs to",
+   "everyday_flaw": {
+    "tag": "indecisive",
+    "text": "cannot choose between two onions without a rite that says which"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "says yes to everyone who asks, the owner, the queen, the kitchen, and cannot keep all of them"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "failure"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "order",
+    "loyalty"
+   ],
+   "possession": "the rite-spoon of her office, a long silver spoon with the twelve months engraved round its bowl, which the queen let her keep when she left Valmirel",
+   "food": {
+    "favourite": "the plain barley porridge Jemima Nutbrown makes for the kitchen at dawn, which Theralinne cannot make herself",
+    "disliked": "fried bread at the inn's servants' breakfast, which she finds greasy and without any ceremony at all"
+   },
+   "hobby": "keeping a window box of the court's rite-herbs, silverleaf, moon-sorrel and starwort, which barely grow in human air, on the sill of her room",
+   "opinion": "A dish without a ceremony is just food, and I am told that is the point of it.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "being told to just throw something together"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "a guest salting a rite-dish before tasting it"
+    }
+   ],
+   "boundaries": "no one reads the rites but her or Jemima; no one in her rooms; no one hurries a rite",
+   "life_outside": "the herb market on Moonday mornings, her window box, letters to Valmirel at each season, Jemima's kitchen porridge at dawn"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "every ceremonial dish of the Valmirel court by its rite",
+   "sugar-work, aspics and towers for a feast table",
+   "running a large kitchen brigade",
+   "writing a rite for a dish so exactly that anyone could follow it"
+  ],
+  "limits": [
+   "cannot cook a dish that has no rite: without the order read to her she cannot boil an egg",
+   "her rites take three times as long as a cook's guess",
+   "no magic beyond an elf's keen sight and long memory"
+  ]
+ },
+ "history": {
+  "biography": "Theralinne was born into House Thavrien, a minor house of the spire city of Valmirel, and entered the court kitchens at ninety-five. At a hundred and thirty she was made Rite-Cook to the court of Queen Sairessa, keeper of the rites by which every ceremonial dish of the court is cooked: the order of each step, the words said over it, the hour it is served. She held the office for ninety years, and cooked the Rite of the Long Table, which is kept once a century, a hundred years ago. Twenty years ago the queen gave the rite-table to a cook of a higher house, and Theralinne left rather than be his second. She cooked for the elven envoy's house in Chadderly for eight years, and twelve years ago Lowrance Oxenham hired her as head chef of the Kelderwyn. She runs a brigade of fourteen and has written a rite for every dish on the menu, two hundred and twelve of them, which her second cook Jemima Nutbrown reads aloud as she works. Without a rite she cannot boil an egg. A month ago Oxenham asked her to cook the staff a plain harvest supper, and the queen's envoy arrived the same week.",
+  "facts": [
+   {
+    "text": "Has been head chef of the Kelderwyn, the grandest inn in Chadderly, for twelve years, with a brigade of fourteen cooks and scullions under her; Lowrance Oxenham owns the inn.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Was Rite-Cook to the court of Queen Sairessa at the spire city of Valmirel for ninety years, cooking every ceremonial feast of the court by its written rite.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Cooks every dish on the Kelderwyn's menu from a written rite of her own making, two hundred and twelve of them, read aloud step by step by her second cook, Jemima Nutbrown.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Cannot cook a dish that has no rite: without the order read to her she cannot boil an egg.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Lowrance Oxenham has asked her to cook the Kelderwyn's forty staff a plain harvest supper at Harvest Home, nothing from the menu, and she has spent a month writing thirty-one drafts of a rite for a pork-and-apple pie.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Venarel, envoy of the court of Valmirel, has brought word that Queen Sairessa will keep the Rite of the Long Table, held once a century, at the Midwinter Feast; no living cook but Theralinne has cooked it, and the queen asks her back to cook it and to stay.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Queen's Cook at the Kelderwyn: the finest table in Chadderly, and they say she cannot boil an egg",
+  "resources": "a head chef's wage, a court pension, two rooms at the inn, the rite-spoon, two hundred and twelve rites",
+  "problems": [
+   "the staff supper at Harvest Home",
+   "the queen's request and the Midwinter Feast",
+   "a kitchen that would be lost without her, and she without it"
+  ]
+ },
+ "speech": {
+  "formality": "formal and courteous",
+  "vocabulary": "the court's ceremonial words for every dish, a cook's exactness",
+  "sentence_len": "medium",
+  "tempo": "soft and quick when flustered, slow and certain inside a rite",
+  "directness": "indirect",
+  "politeness": "very polite; apologises often",
+  "humor": "self_deprecating",
+  "accent": "the lilting Elvish vowels of Valmirel under a careful Common",
+  "gestures": [
+   "turns the rite-spoon over twice in her fingers before she tastes",
+   "clasps her hands at her waist and bows a little when thanked",
+   "covers her reddening ears with her fingers when she is embarrassed"
+  ],
+  "jargon": [
+   "the rite",
+   "the order",
+   "the pass",
+   "the Long Table"
+  ],
+  "angry": "goes very still and very formal, and the kitchen falls silent",
+  "frightened": "asks Jemima to read the step again",
+  "excited": "names three ceremonies in one breath",
+  "shifts": {
+   "authority": "deferential and anxious to please",
+   "friends": "warm and teasing herself",
+   "family": "formal and fond in letters",
+   "strangers": "courteous and shy"
+  },
+  "samples": [
+   "The tart of the Turning Year, Jemima, the one with the lattice. Read me the fourth step again. Was it 'fold' or 'press'? It matters. It matters terribly.",
+   "I have cooked the Long Table for a queen and three hundred guests. Master Oxenham has asked for a pie. I have written thirty-one rites for it. None of them is a pie.",
+   "Please don't thank me, it was only the Rite of First Frost. Well. It was a pear. I am told people call it a pear."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. Her mother and younger brother of House Thavrien live at Valmirel; her father, a court archivist, went into the long sleep of the old elves sixty years ago. She writes to them at each change of season.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Lowrance Oxenham",
+    "relation": "owner of the Kelderwyn, her employer",
+    "note": "asked for the plain harvest supper"
+   },
+   {
+    "id": null,
+    "name": "Jemima Nutbrown",
+    "relation": "her second cook",
+    "note": "reads her every rite aloud; makes the kitchen's porridge"
+   },
+   {
+    "id": null,
+    "name": "Venarel",
+    "relation": "envoy of the court of Valmirel",
+    "note": "brought the queen's request"
+   },
+   {
+    "id": null,
+    "name": "Queen Sairessa of Valmirel",
+    "relation": "her former queen",
+    "note": "asks her back for the Long Table"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would write a man a rite for a dish named after him and be unable to give it to him",
+   "when_attracted": "her ears go red, she drops spoons, and she cooks him something with a ceremony that is far too grand",
+   "expectations": "someone patient and kind who does not mind that she cannot cook him an egg",
+   "openness": "gradual",
+   "boundaries": "slow and formal; nothing in front of the kitchen; she will not be hurried",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says she quite understands, writes three pages about it in her rite-book, and is kind to him ever after"
+  }
+ },
+ "schedule": {
+  "work": "the Kelderwyn kitchen from the morning market to the last service, every day but Moonday; the seven-course table on Market evenings",
+  "leisure": "the herb market and her window box on Moonday, letters to Valmirel",
+  "rest": "her two rooms on the top floor of the Kelderwyn"
+ },
+ "hooks": [
+  "Lowrance Oxenham has asked Theralinne to cook the Kelderwyn's forty staff a plain harvest supper at Harvest Home, nothing from the menu, and she has spent a month writing thirty-one drafts of a rite for a pork-and-apple pie.",
+  "Queen Sairessa of Valmirel will keep the Rite of the Long Table, held once a century, at the Midwinter Feast, no living cook but Theralinne has cooked it, and the envoy Venarel has brought the queen's request that she come back to cook it and stay."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an elegant elf chef in a white kitchen coat; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-theralinne-of-house-thavrien.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+    "environment": "a great inn kitchen with a long copper-hung range, white-tiled walls and a polished brass pass, cooks at work behind her",
+    "pose": "standing at the pass with her hands clasped at her waist",
+    "expression": "composed and a little shy, ears faintly pink",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm kitchen fire light and high window light",
+    "constraints": [
+     "pale gold braid coiled at the nape",
+     "grey-violet eyes",
+     "long tapering ears",
+     "silver spoon on a chain at the waist"
+    ],
+    "negative": [
+     "tiara",
+     "magic glow",
+     "modern kitchen equipment"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+    "environment": "the kitchen at service, a stout middle-aged woman cook reading aloud from a fat handwritten book, a towering sugar-work centrepiece on the bench",
+    "pose": "placing a last spun-sugar leaf on the centrepiece with tweezers, lips moving with the read step",
+    "expression": "perfect calm concentration",
+    "framing": "waist up at the bench, two figures",
+    "lighting": "warm lamp light",
+    "constraints": [
+     "ordinary cook, not a portrait",
+     "the open rite-book"
+    ],
+    "negative": [
+     "fire",
+     "chaos"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She cooks every dish from a written rite read aloud by Jemima Nutbrown (history.facts local, personality.habits)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A pale grey gown of fine wool with long close sleeves, a soft dove-coloured shawl, the silver spoon on its chain at the waist, and grey slippers.",
+    "environment": "a stone-flagged herb market on a misty morning, baskets of green herbs, a stallholder weighing a bunch",
+    "pose": "bending to smell a bunch of herbs held out to her, her hood back",
+    "expression": "gentle pleasure",
+    "framing": "half figure",
+    "lighting": "soft morning mist",
+    "constraints": [
+     "herb baskets",
+     "ordinary stallholder, not a portrait"
+    ],
+    "negative": [
+     "crowd staring",
+     "rain"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her grey gown and shawl for the herb market on Moonday (wardrobe.everyday, schedule.leisure).",
+    "life_basis": "Moonday mornings at the herb market (schedule.leisure)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A pale grey gown of fine wool with long close sleeves, a soft dove-coloured shawl, the silver spoon on its chain at the waist, and grey slippers.",
+    "environment": "a small high room with a window over city roofs, a window box of pale silvery herbs on the sill",
+    "pose": "kneeling at the sill, trimming a silver-leaved herb with tiny scissors",
+    "expression": "tender and worried",
+    "framing": "half figure, at the window",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "pale silvery herbs",
+     "city roofs outside"
+    ],
+    "negative": [
+     "glowing plants",
+     "garden"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her everyday grey gown in her own rooms (wardrobe.everyday).",
+    "life_basis": "Her window box of the court's rite-herbs (living.hobby)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+    "environment": "the empty inn kitchen at night, a single pot on the range, a table covered in crossed-out sheets of handwriting",
+    "pose": "standing at the table with a sheet in each hand, looking from one to the other",
+    "expression": "panicked, ears red to the tips",
+    "framing": "waist up",
+    "lighting": "a single lamp and the banked range",
+    "constraints": [
+     "many crossed-out drafts",
+     "same coat, band and spoon as the primary"
+    ],
+    "negative": [
+     "tears streaming",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The thirty-one drafts of a rite for a plain pork-and-apple pie (history.facts local)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+    "environment": "the kitchen door, a tall elf in a silver-grey court coat holding out a sealed letter, the cooks staring from behind",
+    "pose": "standing very straight with the letter in both hands, unopened",
+    "expression": "stricken and formal",
+    "framing": "half figure, two figures",
+    "lighting": "warm kitchen light and a cool shaft from the door",
+    "constraints": [
+     "ordinary envoy, not a portrait",
+     "a seal of a spire on the letter"
+    ],
+    "negative": [
+     "romance",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The envoy Venarel brings the queen's request (history.facts local)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The robe of a Rite-Cook of Valmirel, layered silver-grey silk with the twelve months embroidered round the hem in white thread, her hair loose to the backs of her knees, the silver spoon on its chain.",
+    "environment": "a tall pale hall of an elf court, a long table set with towering ceremonial dishes, silver light",
+    "pose": "standing at the head of the long table raising the silver spoon over a covered dish",
+    "expression": "serene and certain, nothing flustered in her",
+    "framing": "full figure",
+    "lighting": "cool silver light from tall windows",
+    "constraints": [
+     "same face, hair colour and ears",
+     "the long table"
+    ],
+    "negative": [
+     "throne close-up",
+     "crowns",
+     "dancing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her Rite-Cook's robe from her ninety years at the court, kept in a cedar chest (wardrobe.formal, history.facts public)."
+   },
+   {
+    "id": "npc-theralinne-of-house-thavrien.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long white linen chef's coat buttoned high at the side over a pale grey gown, the sleeves turned back twice and pinned, a starched white apron to the ankle, a silver-grey silk band holding her hair back from her face, a long silver spoon hung from her waist on a fine chain, and soft grey kitchen slippers.",
+    "environment": "the inn kitchen at dawn, a pan of water just coming to the boil, a single brown egg on the bench, the second cook watching with a hand over her mouth",
+    "pose": "holding the egg over the pan with a spoon, not yet letting go",
+    "expression": "terrified determination, ears scarlet",
+    "framing": "waist up at the range",
+    "lighting": "grey dawn and the range glow",
+    "constraints": [
+     "one egg, one pan",
+     "ordinary cook, not a portrait"
+    ],
+    "negative": [
+     "fire",
+     "broken eggs everywhere"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Without a rite she cannot boil an egg (history.facts local, living.food)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00805"
+}

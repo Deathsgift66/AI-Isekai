@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-gelly-hollyhatch",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:40:18+00:00",
+ "content_hash": "82568b57b6042335c39bb7655eff29fabd9eae8b0cb7a1bd22de228159d06c51",
+ "contracts": {
+  "s35-village-child": "44200683aec0a8da9ab92b2a936cd018ea5b8b322383a1e914da26f0f8679140"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Geese and a named gander also appear for npc-tegwal-braddallog (batch 4, premise 0.23); different devices (penning petition vs a gander wanted for a feast) (-1 originality)."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Willow switch in accessories but not in wardrobe.everyday (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-village-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Captain of the Throsselby green's games; the red-hood goose chase (facts[0]); Mother Duffle's moot complaint (facts[1]); the hidden torn pages (facts[2]).",
+   "source_standard_evidence": "Energetic games enthusiast motif; halfling minor 9, apparent 6, PG, both parents as guardians.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

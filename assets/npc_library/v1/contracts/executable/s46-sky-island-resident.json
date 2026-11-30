@@ -1,0 +1,54 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s46-sky-island-resident",
+   "source_digest": "cc0db623eb93c3c580453b5b27c4b2f1e8328d54f0663bd4090ab0df2356f747",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:34:37+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Sky Island Resident: 24 people. Source: 'Four per motif; actual sky habitat, food and travel; no automatic flight for nonflying species'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '20\u201375' is a plain range, now a hard bracket appearance.apparent_age between 20/75 (NPC-18/19), with the gte 20 adult floor. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species mapping 'wingfolk; human; high_elf; gnome; starborn' is favoured guidance, not a hard rule; actual canonical species/kindred required. Requires sky_lands carried as role requires (placement.requires must include them); gated library content, not deployable until the mechanic exists (NPC-12/13).",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [4, 4, 4, 4, 4, 4] (sum 24 of 24) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0e89042414bd690900fcd60dc694a2db68b21ff18eb6be121c44e8c314276faa",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

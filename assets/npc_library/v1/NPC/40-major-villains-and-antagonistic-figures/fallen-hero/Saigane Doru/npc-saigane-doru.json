@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-saigane-doru",
+ "status": "complete",
+ "identity": {
+  "full_name": "Saigane Doru",
+  "preferred_name": "Doru",
+  "titles": [],
+  "pronunciation": "sai-GAH-neh DOH-roo",
+  "aliases": [
+   "the Gate of Ostrag (an old praise-name he hates)",
+   "the drunk oni"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 41,
+  "life_stage": "adult",
+  "species": "oni",
+  "culture": "oni storm isles, long a mercenary on the mainland",
+  "origin": "Saigane hold on the isle of Kotsuma in the Storm Isles; twenty years on the mainland",
+  "social_class": "poor; a former champion living on day-work and debt-collecting fees",
+  "class_band": "poor",
+  "occupation": "hired muscle, debt collector and occasional strike-breaker",
+  "roles": [
+   "s40-fallen-hero"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "isle speech of the Storm Isles"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "city"
+   ],
+   "site": "the river wharves of Pellbridge and a back room over the Cracked Bell",
+   "availability": "on the wharves or at a moneylender's door by day when there is work; at the Cracked Bell from dusk",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 41,
+  "height_cm": 206,
+  "build": "enormous and heavy, thick-necked, a soldier's muscle going soft at the belly",
+  "body_build": "broad",
+  "proportions": "massive shoulders and arms, short thick legs, hands like spades",
+  "skin": "dull slate-blue, rough, paler and scarred across the chest and forearms",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black streaked with grey",
+   "length": "a mane to the shoulders",
+   "texture": "coarse and wiry",
+   "style": "tied back roughly at the nape with a strip of cloth, strands falling loose around the horns"
+  },
+  "eyes": {
+   "color": "yellow-amber",
+   "shape": "narrow, heavy-lidded and bloodshot"
+  },
+  "face": {
+   "structure": "broad and heavy-boned, a jutting brow",
+   "brows": "thick, black and wild",
+   "nose": "wide, flattened, broken",
+   "lips": "wide, the lower lip pushed out by two short tusks",
+   "jaw": "massive and square"
+  },
+  "facial_hair": "a ragged beard along the jaw, black shot with grey, kept short with a knife",
+  "species_features": "two short curved horns rising from the brow, the left one broken off halfway; two lower tusks; slate-blue skin; a coarse mane",
+  "marks": [
+   "a long puckered scar across the chest from a raider's axe",
+   "the left horn snapped off halfway at the pass"
+  ],
+  "posture": "slouched and heavy, leaning on the staff, straightening only when someone says the name of the pass",
+  "grooming": "unkempt; beard trimmed with a knife when he remembers; smells of rice spirit",
+  "accessories": [
+   "an iron-shod oak staff",
+   "a gourd of rice spirit on a cord",
+   "a tarnished bronze medal of the Margrave of Velle, worn on a string inside his coat"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A huge oni man of forty-one, 206 cm, with massive shoulders and arms, a thick neck and a soldier's muscle softening at the belly. A coarse black mane streaked with grey, tied back roughly with a strip of cloth; two short curved horns rise from the brow, the left snapped off halfway. Narrow, heavy-lidded, bloodshot yellow-amber eyes under a jutting brow and wild black brows; a broad heavy face with a broken flattened nose, two short lower tusks and a massive square jaw in a ragged beard, black shot with grey. Dull slate-blue skin, a long puckered scar across the chest. He wears a faded quilted indigo coat open over the bare scarred chest, rope-belted, shin-wrapped trousers and straw sandals, leaning on an iron-shod oak staff.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A loose unbleached cotton robe tied with a frayed sash, the same shin-wrapped trousers, wooden clogs, and a gourd of rice spirit on a cord.",
+  "work": "A battered knee-length coat of quilted indigo cotton, faded nearly grey, belted with a rope sash over loose dark trousers bound at the shins with cloth wraps, straw sandals over cloth socks, and a heavy iron-shod oak staff; the coat open over a bare scarred chest.",
+  "travel": "the indigo coat, a straw rain-cape and a bundle on the staff",
+  "formal": "his isle surcoat of black lacquered leather with the Saigane clan crest, a storm-wave in red, pawned and redeemed three times; he wears it on the anniversary of the pass",
+  "combat": "the work coat with a battered lacquered breastplate strapped over it",
+  "seasonal": "a padded cotton over-jacket in winter; the coat open whatever the weather",
+  "palette": "faded indigo, unbleached cotton, black and red for the clan",
+  "materials": "quilted cotton, rope, leather",
+  "quality": "worn out and patched",
+  "customs": "bows to the ancestor shelf in his room every morning, drunk or sober",
+  "upkeep": "none, except the clan surcoat, which he oils before every anniversary"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -2,
+   "curiosity": -1,
+   "temper": 2,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "the pride he had and was robbed of",
+   "loyalty to the dead who held the pass with him",
+   "freedom from lords, oaths and anyone's banner"
+  ],
+  "fears": [
+   "dying in a gutter with the pass forgotten",
+   "being shown pity by someone who remembers him"
+  ],
+  "goals": {
+   "short": [
+    "collect the Tannery Row debts for the moneylender Gessop and drink the fee",
+    "keep the Cracked Bell's owner from throwing him out"
+   ],
+   "long": [
+    "he says he has none; privately, to earn enough to raise a stone for the dead of the pass on Kotsuma"
+   ]
+  },
+  "motivation": "He did the greatest thing a soldier can do and was thrown away for it, and he has decided that nothing is worth doing well again; he is not quite able to believe it.",
+  "principles": [
+   "work is work; nobody pays for clean hands",
+   "never fight a child or a starving man",
+   "never let anyone call him a hero"
+  ],
+  "strengths": [
+   "still enormously strong and a deadly fighter when sober",
+   "unafraid of anyone",
+   "reads a fight before it starts"
+  ],
+  "weaknesses": [
+   "drinks every day and most nights",
+   "sneers at anyone who still believes in anything",
+   "takes work he despises and despises himself for it"
+  ],
+  "habits": [
+   "laughs through his nose before he answers anything",
+   "rubs the broken stump of his left horn when he is thinking",
+   "bows to the ancestor shelf every morning"
+  ],
+  "humor": "dark and sneering, mostly at the expense of young heroes and old lords",
+  "temperament": "cynical, bitter and short-tempered; a heavy, mocking presence with flashes of the man he used to be",
+  "social": "drinks alone, works alone, is avoided by most of the wharf; the Cracked Bell's owner tolerates him for old times",
+  "authority": "openly contemptuous of lords and their officers; spits after a margrave's banner",
+  "strangers": "sizes up whether they can pay him or whether they are the kind who will call him a hero",
+  "kin": "his former wife and clan are on the isles; he has not written in nine years",
+  "threatened": "laughs, stands up to his full height, and is suddenly very sober",
+  "embarrassed": "drinks",
+  "fortune": "drinks it, except for a few coins he puts in a jar on the ancestor shelf",
+  "public_face": "A huge, drunk, sneering oni who collects debts and breaks heads for whoever pays, and who the old men say once held a mountain pass.",
+  "private_self": "A man who still dreams about the sixty who held the Ostrag pass with him and the eleven who died there, and who is saving, coin by coin, for their stone.",
+  "contradiction": "He sneers at heroes and swears nothing is worth doing well, yet he keeps the margrave's medal on a string inside his coat and puts a coin a day toward a memorial for the men he still believes died for something.",
+  "engine": {
+   "values": [
+    "pride",
+    "loyalty",
+    "freedom"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "laughs through his nose first"
+  },
+  "temperament_tags": [
+   "cynical",
+   "gruff",
+   "reckless"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "sour and heavy, worse in the morning"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "a stone on Kotsuma carved with the names of the eleven who died at the pass"
+   },
+   "immediate_concern": "the moneylender Gessop wants the Tannery Row debts collected by the end of the week, and one of the debtors is a widow with children",
+   "long_term_concern": "his hands shake in the mornings now, and he knows what that means for a man who lives by them",
+   "everyday_flaw": {
+    "tag": "drinks_too_much",
+    "text": "starts on the rice spirit before noon"
+   },
+   "significant_flaw": {
+    "tag": "self_pity",
+    "text": "has made his betrayal the excuse for everything he does, and will not let it go"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "growing_old"
+   ],
+   "value_tags": [
+    "honour",
+    "loyalty",
+    "courage"
+   ],
+   "possession": "the tarnished bronze medal the Margrave of Velle gave him at the pass, worn on a string under his coat",
+   "food": {
+    "favourite": "salt-grilled mackerel with rice and pickled radish, which tastes almost like home",
+    "disliked": "the sugared almonds lords scatter at victory feasts"
+   },
+   "hobby": "plays a cracked bamboo flute on the wharf at night, badly, the isle songs of his boyhood",
+   "opinion": "Lords pay heroes in medals and songs because both are cheaper than land.",
+   "triggers": [
+    {
+     "tag": "noble_arrogance",
+     "text": "a lord's man speaking of the pass as the margrave's victory"
+    },
+    {
+     "tag": "praise",
+     "text": "anyone calling him a hero"
+    }
+   ],
+   "boundaries": "never takes work against children or the starving, never sells the medal, never lets anyone touch his ancestor shelf",
+   "life_outside": "the Cracked Bell, his bamboo flute on the wharf at night, the ancestor shelf, and long hungover mornings watching the river boats"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "heavy fighting with staff and bare hands",
+   "holding a line and commanding small units, once",
+   "intimidation",
+   "oni strength"
+  ],
+  "limits": [
+   "drunk most of the time and slower for it",
+   "no rank, pay or men any more",
+   "a margrave's officers would arrest him on any pretext"
+  ]
+ },
+ "history": {
+  "biography": "Doru was born into the Saigane clan on Kotsuma in the Storm Isles and came to the mainland at twenty-one with a sell-sword band, as many young oni do, to earn silver for the clan's rebuilt shrines. Fourteen years ago he was a sergeant of hired oni in the Margrave of Velle's service when a steppe raiding army came through the Ostrag pass. He held the narrow gap with sixty men for nine days until the margrave's levies arrived. Eleven of his men died there, among them his shield-brother Nadoshi Gemu, who took the axe that was meant for Doru. The margrave gave him a bronze medal, a feast and a song. Within two years, with peace made and the borderland nobles uneasy about an oni hero in Velle, the songs credited the margrave's son, Doru's band was paid off and Doru was quietly told to leave the march. His wife Motoshiba Ine went home to her clan. He has drifted down the river since, from guard work to debt collecting, drinking more each year. He still bows to the ancestors every morning and keeps a coin jar for a stone with the eleven names.",
+  "facts": [
+   {
+    "text": "An oni hired fighter on the Pellbridge wharves who collects debts and does guard work for whoever pays.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The moneylender Mardo Gessop has hired him to collect the Tannery Row debts by the end of the week; one debtor is a widow with children.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Old soldiers in Pellbridge say he is the oni who held the Ostrag pass for nine days against a steppe army fourteen years ago.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "He blames himself for the death of his shield-brother Nadoshi Gemu, who took an axe meant for him at the pass.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "a drunk and a bully for hire to most of Pellbridge; a forgotten hero to a handful of old soldiers",
+  "resources": "an iron-shod staff, a rented back room, a coin jar, a reputation that still frightens people",
+  "problems": [
+   "drink",
+   "a moneylender's ugly errand",
+   "shaking hands in the morning"
+  ]
+ },
+ "speech": {
+  "formality": "coarse and rude; formal isle speech only to the ancestors",
+  "vocabulary": "soldiers' and wharf words, isle oaths",
+  "sentence_len": "short",
+  "tempo": "slow and slurred when drunk, clipped and fast when sober",
+  "directness": "brutally direct",
+  "politeness": "none",
+  "humor": "dark, mocking",
+  "accent": "a heavy isle accent, rolled r and clipped vowels",
+  "gestures": [
+   "rubs the stump of his left horn",
+   "jabs the staff butt into the ground"
+  ],
+  "jargon": [
+   "the line",
+   "hold",
+   "paid off",
+   "the gap"
+  ],
+  "angry": "roars, then goes quiet and dangerous",
+  "frightened": "sobers up instantly and says nothing",
+  "excited": "nothing excites him except, rarely, a good fight",
+  "shifts": {
+   "authority": "spits and sneers",
+   "friends": "rough and grudging",
+   "family": "nothing; he does not write",
+   "strangers": "mocking"
+  },
+  "samples": [
+   "Heh. A hero. You've a fine sword, boy. Did your father buy it before or after he bought your rank?",
+   "Gessop wants his money. I want my fee. You want to keep your teeth. That's three of us who can be happy by tonight.",
+   "Nine days. Don't ask me about it. Buy me another and don't ask me about it."
+  ],
+  "style": "sardonic"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced: his wife Motoshiba Ine returned to her own clan on the Storm Isles twelve years ago, as isle custom allows, and they have no children. His parents are dead; his elder brother heads the Saigane hold on Kotsuma and has not heard from him in nine years.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Motoshiba Ine",
+    "relation": "former wife",
+    "note": "returned to her clan on the Storm Isles"
+   },
+   {
+    "id": null,
+    "name": "Nadoshi Gemu",
+    "relation": "shield-brother, dead",
+    "note": "died at the Ostrag pass taking an axe meant for Doru"
+   },
+   {
+    "id": null,
+    "name": "Mardo Gessop",
+    "relation": "employer",
+    "note": "a Pellbridge moneylender who hires him to collect"
+   },
+   {
+    "id": null,
+    "name": "Wenlock Tarry",
+    "relation": "landlord",
+    "note": "owner of the Cracked Bell; served at the pass in the levies"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "the isle way, through gifts given through someone else and a formal visit; he does not believe he will ever court again",
+   "when_attracted": "becomes ruder, then stops drinking for a day or two without saying why",
+   "expectations": "nothing; he thinks he has nothing to offer",
+   "openness": "closed",
+   "boundaries": "nothing while he is drinking, which is always",
+   "jealousy": "high",
+   "marriage_interest": "opposed",
+   "rejection": "laughs through his nose and drinks"
+  }
+ },
+ "schedule": {
+  "work": "the wharves or a moneylender's errands from mid-morning when there is work",
+  "leisure": "the Cracked Bell from dusk; his flute on the wharf at night",
+  "rest": "a back room over the Cracked Bell; up late and sick"
+ },
+ "hooks": [
+  "The moneylender Gessop has sent Saigane Doru to collect the Tannery Row debts by the end of the week, and one debtor is a widow with children.",
+  "Old soldiers in Pellbridge say the drunk oni on the wharves is the one who held the Ostrag pass for nine days."
+ ],
+ "rating": "PG-13",
+ "rating_note": "PG-13: an old chest scar, a broken horn and a grim, bloodshot look; his open coat shows a scarred chest. Nothing about him is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-saigane-doru.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A battered knee-length coat of quilted indigo cotton, faded nearly grey, belted with a rope sash over loose dark trousers bound at the shins with cloth wraps, straw sandals over cloth socks, and a heavy iron-shod oak staff; the coat open over a bare scarred chest.",
+    "environment": "the Pellbridge river wharf, moored barges, stacked crates and rope, grey river behind",
+    "pose": "leaning heavily on the iron-shod staff, coat open",
+    "expression": "sour and mocking, one corner of the mouth lifted over a tusk",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "overcast grey river light",
+    "constraints": [
+     "left horn snapped halfway",
+     "slate-blue skin",
+     "chest scar",
+     "grey-streaked mane"
+    ],
+    "negative": [
+     "armour plate",
+     "glowing eyes",
+     "flames"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-saigane-doru.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A battered knee-length coat of quilted indigo cotton, faded nearly grey, belted with a rope sash over loose dark trousers bound at the shins with cloth wraps, straw sandals over cloth socks, and a heavy iron-shod oak staff; the coat open over a bare scarred chest.",
+    "environment": "a narrow street in Tannery Row, a shabby doorway, a thin woman with two small children peering behind her",
+    "pose": "standing at the doorway, staff grounded, not stepping in",
+    "expression": "hard, then hesitating",
+    "framing": "full figure, the woman partly in frame",
+    "lighting": "flat grey street light",
+    "constraints": [
+     "no violence",
+     "children are ordinary and unharmed"
+    ],
+    "negative": [
+     "blood"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His debt-collecting work for the moneylender and the widow on Tannery Row (identity.occupation, living.immediate_concern)."
+   },
+   {
+    "id": "npc-saigane-doru.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose unbleached cotton robe tied with a frayed sash, the same shin-wrapped trousers, wooden clogs, and a gourd of rice spirit on a cord.",
+    "environment": "his back room over the Cracked Bell in the morning, a low ancestor shelf with a coin jar and a cup of rice",
+    "pose": "bowing deeply to the ancestor shelf, one hand on the floor",
+    "expression": "solemn and hungover",
+    "framing": "full figure",
+    "lighting": "thin morning light through a shutter",
+    "constraints": [
+     "ancestor shelf",
+     "coin jar"
+    ],
+    "negative": [
+     "temple grandeur"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in the morning in his house robe (wardrobe.everyday).",
+    "life_basis": "His daily bow to the ancestor shelf and the coin jar for the memorial (personality.habits, living.ambition)."
+   },
+   {
+    "id": "npc-saigane-doru.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose unbleached cotton robe tied with a frayed sash, the same shin-wrapped trousers, wooden clogs, and a gourd of rice spirit on a cord.",
+    "environment": "the end of the wharf at night, river lanterns on barges, the water black",
+    "pose": "sitting on a bollard playing a cracked bamboo flute",
+    "expression": "eyes closed, the sneer gone",
+    "framing": "full figure",
+    "lighting": "lantern glow and moonlight",
+    "constraints": [
+     "cracked bamboo flute"
+    ],
+    "negative": [
+     "audience"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off work at night in his house robe and clogs (wardrobe.everyday).",
+    "life_basis": "His habit of playing isle songs on the flute at night (living.hobby)."
+   },
+   {
+    "id": "npc-saigane-doru.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A battered knee-length coat of quilted indigo cotton, faded nearly grey, belted with a rope sash over loose dark trousers bound at the shins with cloth wraps, straw sandals over cloth socks, and a heavy iron-shod oak staff; the coat open over a bare scarred chest.",
+    "environment": "the Cracked Bell at closing, empty tables, a single lamp",
+    "pose": "sitting alone with his quilted coat open, the iron-shod staff in the crook of his arm, holding the bronze medal on its string in his big fingers",
+    "expression": "drunk, grieving, jaw clenched",
+    "framing": "half figure at the table",
+    "lighting": "single lamp",
+    "constraints": [
+     "tarnished bronze medal on a string",
+     "left horn snapped halfway",
+     "grey-streaked mane",
+     "chest scar"
+    ],
+    "negative": [
+     "crying loudly"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His guilt for his shield-brother and the margrave's medal (history.facts private, living.possession)."
+   },
+   {
+    "id": "npc-saigane-doru.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A loose unbleached cotton robe tied with a frayed sash, the same shin-wrapped trousers, wooden clogs, and a gourd of rice spirit on a cord.",
+    "environment": "the Cracked Bell taproom in the evening, river men drinking, a young knight-errant with a shiny sword at the bar",
+    "pose": "slouched at a corner table with a cup, jerking his chin at the young knight",
+    "expression": "contemptuous, laughing through his nose",
+    "framing": "waist up, room behind",
+    "lighting": "smoky tavern light",
+    "constraints": [
+     "ordinary tavern crowd"
+    ],
+    "negative": [
+     "brawl",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Evening drinking in his house robe (wardrobe.everyday).",
+    "life_basis": "His evenings at the Cracked Bell and his sneering at young heroes (schedule.leisure, personality.humor)."
+   },
+   {
+    "id": "npc-saigane-doru.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black lacquered leather isle surcoat with a red storm-wave clan crest on the breast, worn over a clean white cotton robe and dark trousers; his mane combed and tied properly, beard trimmed, sandals.",
+    "environment": "a stony hillside at dawn above the river, a small cairn of stones with a cup of rice spirit set on top",
+    "pose": "kneeling before the cairn, both hands on his thighs, head bowed",
+    "expression": "grave, sober and grieving",
+    "framing": "full figure",
+    "lighting": "cold pink dawn",
+    "constraints": [
+     "same face, broken horn and tusks"
+    ],
+    "negative": [
+     "army",
+     "banners"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the anniversary of the pass he wears his clan surcoat, oiled and redeemed from pawn (wardrobe.formal)."
+   },
+   {
+    "id": "npc-saigane-doru.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The faded indigo coat with a battered lacquered breastplate strapped over it, rope sash, shin wraps and sandals.",
+    "environment": "a narrow rocky road at dusk, a merchant's wagon behind him, three hard-faced outlaws in front",
+    "pose": "standing alone in the road with the staff held level across his body, suddenly upright and still",
+    "expression": "cold, sober, the old soldier back",
+    "framing": "full figure",
+    "lighting": "low red dusk",
+    "constraints": [
+     "no blood",
+     "a standoff, not a fight"
+    ],
+    "negative": [
+     "gore"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Hired as caravan guard he straps on his old breastplate (wardrobe.combat).",
+    "life_basis": "His past holding the Ostrag pass and his flashes of the man he used to be (history.biography, private_self)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

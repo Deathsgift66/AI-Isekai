@@ -1,0 +1,2472 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "npc_library/v1/character",
+ "title": "NPC template (prefab), not a campaign entity",
+ "$defs": {
+  "s": {
+   "type": "string",
+   "minLength": 2
+  },
+  "sl": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/s"
+   }
+  },
+  "sl1": {
+   "type": "array",
+   "items": {
+    "$ref": "#/$defs/s"
+   },
+   "minItems": 1
+  },
+  "tag": {
+   "type": "string",
+   "pattern": "^[a-z][a-z0-9_]*$"
+  },
+  "tagged": {
+   "$comment": "Descriptive (NPC-06): library authoring and review only; the runtime does not read it. Tags come from vocabulary.json.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "tag",
+    "text"
+   ],
+   "properties": {
+    "tag": {
+     "$ref": "#/$defs/tag"
+    },
+    "text": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "living_person": {
+   "$comment": "NPC-05 living-person checklist items not already covered elsewhere. Reused: public_face/private_self (public/private personality), fears (fear text), habits, contradiction, schedule (daily routine), relationships (social connections), speech (speech pattern). Descriptive (NPC-06): library authoring and review only; the runtime does not read it. Tags come from vocabulary.json.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "baseline_mood",
+    "ambition",
+    "immediate_concern",
+    "long_term_concern",
+    "everyday_flaw",
+    "significant_flaw",
+    "fear_tags",
+    "possession",
+    "food",
+    "hobby",
+    "opinion",
+    "triggers",
+    "boundaries",
+    "life_outside"
+   ],
+   "properties": {
+    "baseline_mood": {
+     "$ref": "#/$defs/tagged",
+     "$comment": "tag: vocabulary moods"
+    },
+    "ambition": {
+     "$ref": "#/$defs/tagged",
+     "$comment": "tag: vocabulary motivations"
+    },
+    "immediate_concern": {
+     "$ref": "#/$defs/s"
+    },
+    "long_term_concern": {
+     "$ref": "#/$defs/s"
+    },
+    "everyday_flaw": {
+     "$ref": "#/$defs/tagged",
+     "$comment": "tag: vocabulary flaws"
+    },
+    "significant_flaw": {
+     "$ref": "#/$defs/tagged",
+     "$comment": "tag: vocabulary flaws"
+    },
+    "fear_tags": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 3,
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/tag"
+     },
+     "$comment": "vocabulary fears; personality.fears holds the text"
+    },
+    "value_tags": {
+     "type": "array",
+     "maxItems": 3,
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/tag"
+     },
+     "$comment": "optional; vocabulary values"
+    },
+    "possession": {
+     "$ref": "#/$defs/s"
+    },
+    "food": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "favourite",
+      "disliked"
+     ],
+     "properties": {
+      "favourite": {
+       "$ref": "#/$defs/s"
+      },
+      "disliked": {
+       "$ref": "#/$defs/s"
+      }
+     }
+    },
+    "hobby": {
+     "$ref": "#/$defs/s"
+    },
+    "opinion": {
+     "$ref": "#/$defs/s",
+     "$comment": "a personal opinion about the world, not about the player"
+    },
+    "triggers": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 4,
+     "items": {
+      "$ref": "#/$defs/tagged"
+     },
+     "$comment": "tag: vocabulary triggers"
+    },
+    "boundaries": {
+     "$ref": "#/$defs/s",
+     "$comment": "personal boundaries in ordinary dealings"
+    },
+    "life_outside": {
+     "$ref": "#/$defs/s",
+     "$comment": "what fills their life apart from any visitor or quest"
+    }
+   }
+  },
+  "romance_profile": {
+   "$comment": "NPC-04: adults only, independent of the player and of availability. Required for uncommitted adults (single, divorced, widowed). Descriptive (NPC-06): library authoring and review only; the runtime does not read it. Tags come from vocabulary.json.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "style",
+    "courtship",
+    "when_attracted",
+    "expectations",
+    "openness",
+    "boundaries",
+    "jealousy",
+    "marriage_interest",
+    "rejection"
+   ],
+   "properties": {
+    "style": {
+     "enum": [
+      "shy_flustered",
+      "reserved_slow",
+      "playful_teasing",
+      "confident_direct",
+      "oblivious",
+      "cautious_guarded",
+      "openly_flirtatious",
+      "traditional_courtship"
+     ]
+    },
+    "courtship": {
+     "$ref": "#/$defs/s"
+    },
+    "when_attracted": {
+     "$ref": "#/$defs/s"
+    },
+    "expectations": {
+     "$ref": "#/$defs/s"
+    },
+    "openness": {
+     "enum": [
+      "closed",
+      "guarded",
+      "gradual",
+      "open",
+      "effusive"
+     ]
+    },
+    "boundaries": {
+     "$ref": "#/$defs/s"
+    },
+    "jealousy": {
+     "enum": [
+      "none",
+      "low",
+      "moderate",
+      "high"
+     ]
+    },
+    "marriage_interest": {
+     "enum": [
+      "opposed",
+      "uninterested",
+      "undecided",
+      "open_to_it",
+      "eager"
+     ]
+    },
+    "rejection": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "nature": {
+   "$comment": "NPC-05 adapted for animals, familiars and creatures (NPC-12): a compact block in place of the living-person checklist.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "behaviour",
+    "temperament",
+    "routine",
+    "bond",
+    "diet"
+   ],
+   "properties": {
+    "behaviour": {
+     "type": "string",
+     "minLength": 30
+    },
+    "temperament": {
+     "$ref": "#/$defs/s"
+    },
+    "routine": {
+     "type": "string",
+     "minLength": 30
+    },
+    "bond": {
+     "type": "string",
+     "minLength": 20
+    },
+    "diet": {
+     "$ref": "#/$defs/s"
+    },
+    "territory": {
+     "$ref": "#/$defs/s"
+    },
+    "intelligence": {
+     "enum": [
+      "animal",
+      "clever",
+      "sapient"
+     ]
+    },
+    "communication": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "supernatural": {
+   "$comment": "Spirits and divine beings (NPC-12): what the being is, how it appears and what binds and limits it; world rules and the engine own every power and outcome.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "nature",
+    "manifestation",
+    "anchor",
+    "limits"
+   ],
+   "properties": {
+    "nature": {
+     "type": "string",
+     "minLength": 30
+    },
+    "manifestation": {
+     "type": "string",
+     "minLength": 30
+    },
+    "anchor": {
+     "$ref": "#/$defs/s",
+     "$comment": "domain, element, place, object or oath it is bound to"
+    },
+    "limits": {
+     "$ref": "#/$defs/sl1"
+    },
+    "domain": {
+     "$ref": "#/$defs/s"
+    },
+    "worship": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "construct": {
+   "$comment": "Constructs and sentient objects (NPC-12): nonbiological body.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "material",
+    "power_source",
+    "origin",
+    "upkeep"
+   ],
+   "properties": {
+    "material": {
+     "$ref": "#/$defs/s"
+    },
+    "power_source": {
+     "$ref": "#/$defs/s"
+    },
+    "origin": {
+     "type": "string",
+     "minLength": 30
+    },
+    "upkeep": {
+     "$ref": "#/$defs/s"
+    },
+    "senses": {
+     "$ref": "#/$defs/s"
+    },
+    "mobility": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "alt_form": {
+   "$comment": "A shapeshifter's alternative form with its own look; appearance holds the primary form.",
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "name",
+    "physical_form",
+    "description",
+    "look",
+    "change"
+   ],
+   "properties": {
+    "name": {
+     "$ref": "#/$defs/s"
+    },
+    "physical_form": {
+     "enum": [
+      "humanoid",
+      "part_humanoid",
+      "beast",
+      "monstrous",
+      "object",
+      "elemental",
+      "incorporeal",
+      "amorphous"
+     ]
+    },
+    "description": {
+     "type": "string",
+     "minLength": 60
+    },
+    "look": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "hair",
+      "eyes",
+      "build",
+      "mark"
+     ],
+     "properties": {
+      "hair": {
+       "anyOf": [
+        {
+         "enum": [
+          "dark",
+          "brown",
+          "red",
+          "fair",
+          "grey"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "eyes": {
+       "anyOf": [
+        {
+         "enum": [
+          "green",
+          "blue",
+          "brown",
+          "grey",
+          "hazel",
+          "amber",
+          "black"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "build": {
+       "anyOf": [
+        {
+         "enum": [
+          "heavy",
+          "lean"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "mark": {
+       "anyOf": [
+        {
+         "enum": [
+          "scar",
+          "tooth",
+          "freckles",
+          "nose",
+          "birthmark",
+          "ear",
+          "fingers"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    },
+    "height_cm": {
+     "type": "integer",
+     "minimum": 5,
+     "maximum": 5000
+    },
+    "change": {
+     "type": "string",
+     "minLength": 20,
+     "$comment": "how, when and at what cost the change happens"
+    }
+   }
+  }
+ },
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "schema",
+  "revision",
+  "id",
+  "status",
+  "identity",
+  "appearance",
+  "personality",
+  "abilities",
+  "history",
+  "relationships",
+  "schedule",
+  "hooks",
+  "rating",
+  "rating_note",
+  "visuals",
+  "source",
+  "unit"
+ ],
+ "properties": {
+  "schema": {
+   "const": 1
+  },
+  "revision": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "id": {
+   "type": "string",
+   "pattern": "^npc-[a-z0-9]+(-[a-z0-9]+)*$"
+  },
+  "status": {
+   "enum": [
+    "complete",
+    "draft"
+   ]
+  },
+  "identity": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "full_name",
+    "preferred_name",
+    "titles",
+    "pronunciation",
+    "aliases",
+    "gender",
+    "pronoun",
+    "age",
+    "life_stage",
+    "species",
+    "origin",
+    "occupation",
+    "roles",
+    "engine_role",
+    "faction",
+    "languages",
+    "tier",
+    "placement"
+   ],
+   "properties": {
+    "full_name": {
+     "$ref": "#/$defs/s"
+    },
+    "preferred_name": {
+     "$ref": "#/$defs/s"
+    },
+    "titles": {
+     "$ref": "#/$defs/sl"
+    },
+    "pronunciation": {
+     "type": "string"
+    },
+    "aliases": {
+     "$ref": "#/$defs/sl"
+    },
+    "gender": {
+     "$ref": "#/$defs/s"
+    },
+    "pronoun": {
+     "enum": [
+      "she",
+      "he",
+      "they",
+      "it"
+     ]
+    },
+    "age": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "life_stage": {
+     "enum": [
+      "child",
+      "adolescent",
+      "young_adult",
+      "adult",
+      "middle_aged",
+      "elder"
+     ]
+    },
+    "species": {
+     "$ref": "#/$defs/s"
+    },
+    "culture": {
+     "$ref": "#/$defs/s"
+    },
+    "origin": {
+     "$ref": "#/$defs/s"
+    },
+    "social_class": {
+     "$ref": "#/$defs/s"
+    },
+    "occupation": {
+     "$ref": "#/$defs/s"
+    },
+    "roles": {
+     "$ref": "#/$defs/sl1"
+    },
+    "engine_role": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/s"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "faction": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/s"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "languages": {
+     "$ref": "#/$defs/sl"
+    },
+    "tier": {
+     "enum": [
+      "major",
+      "named",
+      "extra"
+     ]
+    },
+    "placement": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "settlements",
+      "site",
+      "availability",
+      "requires"
+     ],
+     "properties": {
+      "settlements": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "enum": [
+         "hamlet",
+         "village",
+         "town",
+         "city",
+         "capital",
+         "port",
+         "frontier",
+         "wilderness",
+         "court",
+         "academy",
+         "road",
+         "sea",
+         "otherworld"
+        ]
+       }
+      },
+      "site": {
+       "$ref": "#/$defs/s"
+      },
+      "availability": {
+       "$ref": "#/$defs/s"
+      },
+      "requires": {
+       "$ref": "#/$defs/sl"
+      }
+     }
+    },
+    "kindred": {
+     "$ref": "#/$defs/s"
+    },
+    "orientation": {
+     "$ref": "#/$defs/s"
+    },
+    "class_band": {
+     "$comment": "NPC-08 social class classification; identity.social_class keeps the prose. Required for applicable profiles by production_quality.py.",
+     "enum": [
+      "outcast",
+      "destitute",
+      "poor",
+      "working",
+      "middling",
+      "prosperous",
+      "gentry",
+      "noble",
+      "royal"
+     ]
+    },
+    "entity_class": {
+     "$comment": "NPC-12 entity class; absent means humanoid. Decides which parts of the profile are required (allOf below, AUTHORING.md 'Entity classes').",
+     "enum": [
+      "humanoid",
+      "nonhuman_intelligent",
+      "animal",
+      "familiar",
+      "intelligent_monster",
+      "creature",
+      "spirit",
+      "divine",
+      "construct",
+      "shapeshifter"
+     ]
+    },
+    "age_class": {
+     "$comment": "Explicit age classification (AUTHORING.md ageless rule); absent means mortal. ageless/undying need identity.age_basis; the validator checks them against the species, pack or kind.",
+     "enum": [
+      "mortal",
+      "long_lived",
+      "ageless",
+      "undying"
+     ]
+    },
+    "age_basis": {
+     "$comment": "Why this being has no natural lifespan, from its class and kind; never a trope shortcut.",
+     "type": "string",
+     "minLength": 30
+    }
+   }
+  },
+  "appearance": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "apparent_age",
+    "height_cm",
+    "build",
+    "proportions",
+    "skin",
+    "species_features",
+    "marks",
+    "posture",
+    "accessories",
+    "look",
+    "master",
+    "body_build"
+   ],
+   "properties": {
+    "apparent_age": {
+     "type": "integer",
+     "minimum": 0
+    },
+    "height_cm": {
+     "type": "integer",
+     "minimum": 10,
+     "maximum": 2000
+    },
+    "build": {
+     "$ref": "#/$defs/s"
+    },
+    "proportions": {
+     "$ref": "#/$defs/s"
+    },
+    "skin": {
+     "$ref": "#/$defs/s"
+    },
+    "hair": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "color",
+      "length",
+      "texture",
+      "style"
+     ],
+     "properties": {
+      "color": {
+       "$ref": "#/$defs/s"
+      },
+      "length": {
+       "$ref": "#/$defs/s"
+      },
+      "texture": {
+       "$ref": "#/$defs/s"
+      },
+      "style": {
+       "$ref": "#/$defs/s"
+      }
+     }
+    },
+    "eyes": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "color",
+      "shape"
+     ],
+     "properties": {
+      "color": {
+       "$ref": "#/$defs/s"
+      },
+      "shape": {
+       "$ref": "#/$defs/s"
+      }
+     }
+    },
+    "face": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "structure",
+      "brows",
+      "nose",
+      "lips",
+      "jaw"
+     ],
+     "properties": {
+      "structure": {
+       "$ref": "#/$defs/s"
+      },
+      "brows": {
+       "$ref": "#/$defs/s"
+      },
+      "nose": {
+       "$ref": "#/$defs/s"
+      },
+      "lips": {
+       "$ref": "#/$defs/s"
+      },
+      "jaw": {
+       "$ref": "#/$defs/s"
+      }
+     }
+    },
+    "facial_hair": {
+     "$ref": "#/$defs/s"
+    },
+    "species_features": {
+     "$ref": "#/$defs/s"
+    },
+    "marks": {
+     "$ref": "#/$defs/sl1",
+     "$comment": "NPC-08 distinguishing features (required, at least one)."
+    },
+    "posture": {
+     "$ref": "#/$defs/s"
+    },
+    "grooming": {
+     "$ref": "#/$defs/s"
+    },
+    "accessories": {
+     "$ref": "#/$defs/sl"
+    },
+    "look": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "hair",
+      "eyes",
+      "build",
+      "mark"
+     ],
+     "properties": {
+      "hair": {
+       "anyOf": [
+        {
+         "enum": [
+          "dark",
+          "brown",
+          "red",
+          "fair",
+          "grey"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "eyes": {
+       "anyOf": [
+        {
+         "enum": [
+          "green",
+          "blue",
+          "brown",
+          "grey",
+          "hazel",
+          "amber",
+          "black"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "build": {
+       "anyOf": [
+        {
+         "enum": [
+          "heavy",
+          "lean"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      },
+      "mark": {
+       "anyOf": [
+        {
+         "enum": [
+          "scar",
+          "tooth",
+          "freckles",
+          "nose",
+          "birthmark",
+          "ear",
+          "fingers"
+         ]
+        },
+        {
+         "type": "null"
+        }
+       ]
+      }
+     }
+    },
+    "master": {
+     "type": "string",
+     "minLength": 250
+    },
+    "attractiveness": {
+     "$comment": "NPC-08: reviewer-verifiable authoring classification for adults only (never minors); required for adults (production_quality.py).",
+     "enum": [
+      "conventionally_unattractive",
+      "plain",
+      "average",
+      "attractive",
+      "very_attractive",
+      "exceptional"
+     ]
+    },
+    "body_build": {
+     "$comment": "NPC-08 classification; appearance.build keeps the prose.",
+     "enum": [
+      "slight",
+      "slender",
+      "lean",
+      "average",
+      "athletic",
+      "muscular",
+      "sturdy",
+      "stocky",
+      "broad",
+      "plump",
+      "heavy",
+      "gaunt"
+     ]
+    },
+    "skin_tone": {
+     "$comment": "NPC-08, optional; appearance.skin keeps the prose.",
+     "enum": [
+      "very_fair",
+      "fair",
+      "light",
+      "olive",
+      "tan",
+      "brown",
+      "dark_brown",
+      "deep",
+      "ruddy",
+      "species_specific"
+     ]
+    },
+    "impairments": {
+     "$comment": "NPC-08, optional: disabilities or impairments, if any.",
+     "$ref": "#/$defs/sl"
+    },
+    "physical_form": {
+     "$comment": "NPC-12 body plan; absent means humanoid. Required for spirits, constructs, animals, familiars and creatures.",
+     "enum": [
+      "humanoid",
+      "part_humanoid",
+      "beast",
+      "monstrous",
+      "object",
+      "elemental",
+      "incorporeal",
+      "amorphous"
+     ]
+    }
+   }
+  },
+  "wardrobe": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "everyday",
+    "work",
+    "travel",
+    "formal",
+    "combat",
+    "seasonal",
+    "palette",
+    "materials",
+    "quality",
+    "customs",
+    "upkeep"
+   ],
+   "properties": {
+    "everyday": {
+     "$ref": "#/$defs/s"
+    },
+    "work": {
+     "$ref": "#/$defs/s"
+    },
+    "travel": {
+     "$ref": "#/$defs/s"
+    },
+    "formal": {
+     "$ref": "#/$defs/s"
+    },
+    "combat": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/s"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "seasonal": {
+     "$ref": "#/$defs/s"
+    },
+    "palette": {
+     "$ref": "#/$defs/s"
+    },
+    "materials": {
+     "$ref": "#/$defs/s"
+    },
+    "quality": {
+     "$ref": "#/$defs/s"
+    },
+    "customs": {
+     "$ref": "#/$defs/s"
+    },
+    "upkeep": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "personality": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "traits",
+    "values",
+    "fears",
+    "habits",
+    "temperament"
+   ],
+   "properties": {
+    "traits": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "warmth",
+      "assertiveness",
+      "honesty",
+      "caution",
+      "curiosity",
+      "temper",
+      "pride",
+      "sociability"
+     ],
+     "properties": {
+      "warmth": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "assertiveness": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "honesty": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "caution": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "curiosity": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "temper": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "pride": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      },
+      "sociability": {
+       "type": "integer",
+       "minimum": -2,
+       "maximum": 2
+      }
+     }
+    },
+    "values": {
+     "$ref": "#/$defs/sl1"
+    },
+    "fears": {
+     "$ref": "#/$defs/sl1"
+    },
+    "goals": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "short",
+      "long"
+     ],
+     "properties": {
+      "short": {
+       "$ref": "#/$defs/sl1"
+      },
+      "long": {
+       "$ref": "#/$defs/sl1"
+      }
+     }
+    },
+    "motivation": {
+     "$ref": "#/$defs/s"
+    },
+    "principles": {
+     "$ref": "#/$defs/sl1"
+    },
+    "strengths": {
+     "$ref": "#/$defs/sl1"
+    },
+    "weaknesses": {
+     "$ref": "#/$defs/sl1"
+    },
+    "habits": {
+     "$ref": "#/$defs/sl1"
+    },
+    "humor": {
+     "$ref": "#/$defs/s"
+    },
+    "temperament": {
+     "$ref": "#/$defs/s"
+    },
+    "social": {
+     "$ref": "#/$defs/s"
+    },
+    "authority": {
+     "$ref": "#/$defs/s"
+    },
+    "strangers": {
+     "$ref": "#/$defs/s"
+    },
+    "kin": {
+     "$ref": "#/$defs/s"
+    },
+    "threatened": {
+     "$ref": "#/$defs/s"
+    },
+    "embarrassed": {
+     "$ref": "#/$defs/s"
+    },
+    "fortune": {
+     "$ref": "#/$defs/s"
+    },
+    "public_face": {
+     "$ref": "#/$defs/s"
+    },
+    "private_self": {
+     "$ref": "#/$defs/s"
+    },
+    "contradiction": {
+     "$ref": "#/$defs/s"
+    },
+    "engine": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "values",
+      "fears",
+      "shows_emotion",
+      "slant",
+      "tic"
+     ],
+     "properties": {
+      "values": {
+       "type": "array",
+       "minItems": 3,
+       "maxItems": 3,
+       "uniqueItems": true,
+       "items": {
+        "enum": [
+         "loyalty",
+         "order",
+         "mercy",
+         "profit",
+         "pride",
+         "faith",
+         "freedom",
+         "family",
+         "knowledge",
+         "safety"
+        ]
+       }
+      },
+      "fears": {
+       "type": "array",
+       "minItems": 1,
+       "maxItems": 2,
+       "uniqueItems": true,
+       "items": {
+        "enum": [
+         "being found out",
+         "poverty",
+         "losing standing",
+         "dying unremembered"
+        ]
+       }
+      },
+      "shows_emotion": {
+       "enum": [
+        "never in public",
+        "only to family",
+        "to anyone, loudly"
+       ]
+      },
+      "slant": {
+       "enum": [
+        "neutral",
+        "suspicious",
+        "hopeful",
+        "bitter"
+       ]
+      },
+      "tic": {
+       "type": "string",
+       "minLength": 4
+      }
+     }
+    },
+    "temperament_tags": {
+     "$comment": "NPC-03 cohort distribution; first is primary. vocabulary temperament.tags. Descriptive (NPC-06): library authoring and review only; the runtime does not read it. Tags come from vocabulary.json.",
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 3,
+     "uniqueItems": true,
+     "items": {
+      "$ref": "#/$defs/tag"
+     }
+    },
+    "humor_style": {
+     "$ref": "#/$defs/tag",
+     "$comment": "vocabulary humour; role share limits in contracts/personality_distributions.json"
+    },
+    "living": {
+     "$ref": "#/$defs/living_person"
+    },
+    "similarity_exception": {
+     "$comment": "NPC-03/14: justified exception for an engine-trait L1 distance below rules/personality.json min_distance to a same-role character.",
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "reason"
+      ],
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/s"
+       },
+       "reason": {
+        "type": "string",
+        "minLength": 20
+       }
+      }
+     }
+    }
+   }
+  },
+  "abilities": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "skills",
+    "limits"
+   ],
+   "properties": {
+    "skills": {
+     "$ref": "#/$defs/sl1"
+    },
+    "limits": {
+     "$ref": "#/$defs/sl1"
+    }
+   }
+  },
+  "history": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "biography",
+    "facts",
+    "reputation",
+    "resources",
+    "problems"
+   ],
+   "properties": {
+    "biography": {
+     "type": "string",
+     "minLength": 200
+    },
+    "facts": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "text",
+       "sensitivity"
+      ],
+      "properties": {
+       "text": {
+        "$ref": "#/$defs/s"
+       },
+       "sensitivity": {
+        "enum": [
+         "public",
+         "local",
+         "private",
+         "secret"
+        ]
+       }
+      }
+     }
+    },
+    "reputation": {
+     "$ref": "#/$defs/s"
+    },
+    "resources": {
+     "$ref": "#/$defs/s"
+    },
+    "problems": {
+     "$ref": "#/$defs/sl1"
+    }
+   }
+  },
+  "speech": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "formality",
+    "vocabulary",
+    "sentence_len",
+    "tempo",
+    "directness",
+    "politeness",
+    "humor",
+    "accent",
+    "gestures",
+    "jargon",
+    "angry",
+    "frightened",
+    "excited",
+    "shifts",
+    "samples",
+    "style"
+   ],
+   "properties": {
+    "formality": {
+     "$ref": "#/$defs/s"
+    },
+    "vocabulary": {
+     "$ref": "#/$defs/s"
+    },
+    "sentence_len": {
+     "enum": [
+      "short",
+      "medium",
+      "long"
+     ]
+    },
+    "tempo": {
+     "$ref": "#/$defs/s"
+    },
+    "directness": {
+     "$ref": "#/$defs/s"
+    },
+    "politeness": {
+     "$ref": "#/$defs/s"
+    },
+    "humor": {
+     "$ref": "#/$defs/s"
+    },
+    "accent": {
+     "$ref": "#/$defs/s"
+    },
+    "gestures": {
+     "$ref": "#/$defs/sl1"
+    },
+    "jargon": {
+     "$ref": "#/$defs/sl"
+    },
+    "angry": {
+     "$ref": "#/$defs/s"
+    },
+    "frightened": {
+     "$ref": "#/$defs/s"
+    },
+    "excited": {
+     "$ref": "#/$defs/s"
+    },
+    "shifts": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "authority",
+      "friends",
+      "family",
+      "strangers"
+     ],
+     "properties": {
+      "authority": {
+       "$ref": "#/$defs/s"
+      },
+      "friends": {
+       "$ref": "#/$defs/s"
+      },
+      "family": {
+       "$ref": "#/$defs/s"
+      },
+      "strangers": {
+       "$ref": "#/$defs/s"
+      }
+     }
+    },
+    "samples": {
+     "type": "array",
+     "minItems": 1,
+     "maxItems": 6,
+     "items": {
+      "type": "string",
+      "minLength": 8
+     }
+    },
+    "style": {
+     "$ref": "#/$defs/tag",
+     "$comment": "vocabulary speech_styles. Descriptive (NPC-06): library authoring and review only; the runtime does not read it. Tags come from vocabulary.json."
+    }
+   }
+  },
+  "relationships": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "household",
+    "family_note",
+    "family",
+    "others"
+   ],
+   "properties": {
+    "household": {
+     "anyOf": [
+      {
+       "$ref": "#/$defs/s"
+      },
+      {
+       "type": "null"
+      }
+     ]
+    },
+    "family_note": {
+     "$ref": "#/$defs/s"
+    },
+    "family": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "relation"
+      ],
+      "properties": {
+       "id": {
+        "$ref": "#/$defs/s"
+       },
+       "relation": {
+        "enum": [
+         "parent",
+         "child",
+         "spouse",
+         "partner",
+         "sibling",
+         "grandparent",
+         "grandchild",
+         "guardian",
+         "ward",
+         "aunt_uncle",
+         "niece_nephew",
+         "cousin",
+         "in_law",
+         "former_spouse"
+        ]
+       },
+       "note": {
+        "$ref": "#/$defs/s"
+       },
+       "cultural_context": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "history",
+         "community",
+         "consequences",
+         "lifespan_plan"
+        ],
+        "properties": {
+         "history": {
+          "type": "string",
+          "minLength": 20
+         },
+         "community": {
+          "type": "string",
+          "minLength": 20
+         },
+         "consequences": {
+          "type": "string",
+          "minLength": 20
+         },
+         "lifespan_plan": {
+          "type": "string",
+          "minLength": 20
+         },
+         "consequence_codes": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+           "enum": [
+            "ostracism",
+            "estrangement",
+            "disinheritance",
+            "loss_of_status",
+            "institutional_exclusion",
+            "exile"
+           ]
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "others": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "name",
+       "relation"
+      ],
+      "properties": {
+       "id": {
+        "anyOf": [
+         {
+          "$ref": "#/$defs/s"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "name": {
+        "$ref": "#/$defs/s"
+       },
+       "relation": {
+        "$ref": "#/$defs/s"
+       },
+       "note": {
+        "$ref": "#/$defs/s"
+       },
+       "cultural_context": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+         "history",
+         "community",
+         "consequences",
+         "lifespan_plan"
+        ],
+        "properties": {
+         "history": {
+          "type": "string",
+          "minLength": 20
+         },
+         "community": {
+          "type": "string",
+          "minLength": 20
+         },
+         "consequences": {
+          "type": "string",
+          "minLength": 20
+         },
+         "lifespan_plan": {
+          "type": "string",
+          "minLength": 20
+         },
+         "consequence_codes": {
+          "type": "array",
+          "uniqueItems": true,
+          "minItems": 1,
+          "items": {
+           "enum": [
+            "ostracism",
+            "estrangement",
+            "disinheritance",
+            "loss_of_status",
+            "institutional_exclusion",
+            "exile"
+           ]
+          }
+         }
+        }
+       }
+      }
+     }
+    },
+    "availability": {
+     "type": "object",
+     "additionalProperties": false,
+     "required": [
+      "status",
+      "interest",
+      "presentation"
+     ],
+     "properties": {
+      "status": {
+       "enum": [
+        "single",
+        "courting",
+        "partnered",
+        "engaged",
+        "married",
+        "separated",
+        "divorced",
+        "widowed"
+       ]
+      },
+      "interest": {
+       "enum": [
+        "open",
+        "not_seeking",
+        "unavailable"
+       ]
+      },
+      "presentation": {
+       "enum": [
+        "attractive",
+        "ordinary",
+        "unconventional"
+       ]
+      }
+     }
+    },
+    "romance": {
+     "$ref": "#/$defs/romance_profile"
+    }
+   }
+  },
+  "schedule": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "work",
+    "leisure",
+    "rest"
+   ],
+   "properties": {
+    "work": {
+     "$ref": "#/$defs/s"
+    },
+    "leisure": {
+     "$ref": "#/$defs/s"
+    },
+    "rest": {
+     "$ref": "#/$defs/s"
+    }
+   }
+  },
+  "hooks": {
+   "$ref": "#/$defs/sl1"
+  },
+  "rating": {
+   "enum": [
+    "PG",
+    "PG-13"
+   ]
+  },
+  "rating_note": {
+   "$ref": "#/$defs/s"
+  },
+  "visuals": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "style",
+    "variants"
+   ],
+   "properties": {
+    "style": {
+     "$ref": "#/$defs/s"
+    },
+    "variants": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+       "id",
+       "slot",
+       "canon",
+       "clothing",
+       "environment",
+       "pose",
+       "expression",
+       "framing",
+       "lighting",
+       "constraints",
+       "negative",
+       "rating",
+       "status",
+       "asset"
+      ],
+      "properties": {
+       "id": {
+        "type": "string",
+        "pattern": "^npc-[a-z0-9-]+\\.v[0-9]{2}$"
+       },
+       "slot": {
+        "enum": [
+         "master_portrait",
+         "occupation",
+         "daily_life",
+         "personal_hobby",
+         "emotional",
+         "social_environmental",
+         "alternative_appearance",
+         "signature_scene"
+        ]
+       },
+       "canon": {
+        "enum": [
+         "established",
+         "hypothetical"
+        ]
+       },
+       "clothing": {
+        "type": "string",
+        "minLength": 40
+       },
+       "environment": {
+        "type": "string",
+        "minLength": 25
+       },
+       "pose": {
+        "type": "string",
+        "minLength": 15
+       },
+       "expression": {
+        "type": "string",
+        "minLength": 15
+       },
+       "framing": {
+        "type": "string",
+        "minLength": 8
+       },
+       "lighting": {
+        "type": "string",
+        "minLength": 8
+       },
+       "constraints": {
+        "$ref": "#/$defs/sl1"
+       },
+       "negative": {
+        "$ref": "#/$defs/sl"
+       },
+       "rating": {
+        "enum": [
+         "PG",
+         "PG-13"
+        ]
+       },
+       "status": {
+        "enum": [
+         "not_generated",
+         "generated",
+         "approved",
+         "rejected"
+        ]
+       },
+       "asset": {
+        "anyOf": [
+         {
+          "$ref": "#/$defs/s"
+         },
+         {
+          "type": "null"
+         }
+        ]
+       },
+       "wardrobe_change_reason": {
+        "type": "string",
+        "minLength": 15
+       },
+       "life_basis": {
+        "type": "string",
+        "minLength": 15
+       }
+      },
+      "allOf": [
+       {
+        "if": {
+         "properties": {
+          "slot": {
+           "enum": [
+            "occupation",
+            "daily_life",
+            "personal_hobby",
+            "social_environmental",
+            "signature_scene"
+           ]
+          }
+         },
+         "required": [
+          "slot"
+         ]
+        },
+        "then": {
+         "required": [
+          "life_basis"
+         ]
+        }
+       }
+      ]
+     },
+     "maxItems": 8
+    }
+   }
+  },
+  "source": {
+   "$ref": "#/$defs/s"
+  },
+  "unit": {
+   "$ref": "#/$defs/s"
+  },
+  "nature": {
+   "$ref": "#/$defs/nature"
+  },
+  "supernatural": {
+   "$ref": "#/$defs/supernatural"
+  },
+  "construct": {
+   "$ref": "#/$defs/construct"
+  },
+  "forms": {
+   "type": "array",
+   "minItems": 1,
+   "items": {
+    "$ref": "#/$defs/alt_form"
+   }
+  }
+ },
+ "allOf": [
+  {
+   "if": {
+    "properties": {
+     "status": {
+      "const": "complete"
+     }
+    },
+    "required": [
+     "status"
+    ]
+   },
+   "then": {
+    "properties": {
+     "visuals": {
+      "properties": {
+       "variants": {
+        "minItems": 8,
+        "maxItems": 8,
+        "prefixItems": [
+         {
+          "properties": {
+           "slot": {
+            "const": "master_portrait"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "occupation"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "daily_life"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "personal_hobby"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "emotional"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "social_environmental"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "alternative_appearance"
+           }
+          }
+         },
+         {
+          "properties": {
+           "slot": {
+            "const": "signature_scene"
+           }
+          }
+         }
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-04/NPC-11: minors carry no romance profile or attractiveness classification (life stage).",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "life_stage"
+      ],
+      "properties": {
+       "life_stage": {
+        "enum": [
+         "child",
+         "adolescent"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "relationships": {
+      "not": {
+       "required": [
+        "romance"
+       ]
+      }
+     },
+     "appearance": {
+      "not": {
+       "required": [
+        "attractiveness"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-04/NPC-11: minors carry no romance profile or attractiveness classification (apparent age).",
+   "if": {
+    "required": [
+     "appearance"
+    ],
+    "properties": {
+     "appearance": {
+      "required": [
+       "apparent_age"
+      ],
+      "properties": {
+       "apparent_age": {
+        "maximum": 17
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "relationships": {
+      "not": {
+       "required": [
+        "romance"
+       ]
+      }
+     },
+     "appearance": {
+      "not": {
+       "required": [
+        "attractiveness"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-04: romance-eligible (uncommitted) adults define a romance profile.",
+   "if": {
+    "required": [
+     "relationships"
+    ],
+    "properties": {
+     "relationships": {
+      "required": [
+       "availability"
+      ],
+      "properties": {
+       "availability": {
+        "required": [
+         "status"
+        ],
+        "properties": {
+         "status": {
+          "enum": [
+           "single",
+           "divorced",
+           "widowed"
+          ]
+         }
+        }
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "relationships": {
+      "required": [
+       "romance"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: people (absent class, humanoid, nonhuman intelligent, intelligent monster, shapeshifter, divine) carry the full profile.",
+   "if": {
+    "anyOf": [
+     {
+      "properties": {
+       "identity": {
+        "not": {
+         "required": [
+          "entity_class"
+         ]
+        }
+       }
+      }
+     },
+     {
+      "required": [
+       "identity"
+      ],
+      "properties": {
+       "identity": {
+        "required": [
+         "entity_class"
+        ],
+        "properties": {
+         "entity_class": {
+          "enum": [
+           "humanoid",
+           "nonhuman_intelligent",
+           "intelligent_monster",
+           "shapeshifter",
+           "divine"
+          ]
+         }
+        }
+       }
+      }
+     }
+    ]
+   },
+   "then": {
+    "required": [
+     "speech"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "culture",
+       "social_class"
+      ],
+      "properties": {
+       "pronoun": {
+        "enum": [
+         "she",
+         "he",
+         "they"
+        ]
+       },
+       "languages": {
+        "minItems": 1
+       }
+      }
+     },
+     "personality": {
+      "required": [
+       "goals",
+       "motivation",
+       "principles",
+       "strengths",
+       "weaknesses",
+       "humor",
+       "social",
+       "authority",
+       "strangers",
+       "kin",
+       "threatened",
+       "embarrassed",
+       "fortune",
+       "public_face",
+       "private_self",
+       "contradiction",
+       "temperament_tags",
+       "humor_style",
+       "living"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: a humanoid body (no physical_form, or humanoid/part_humanoid, never a construct) needs hair, eyes, face and wardrobe.",
+   "if": {
+    "allOf": [
+     {
+      "not": {
+       "required": [
+        "identity"
+       ],
+       "properties": {
+        "identity": {
+         "required": [
+          "entity_class"
+         ],
+         "properties": {
+          "entity_class": {
+           "enum": [
+            "construct"
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     {
+      "anyOf": [
+       {
+        "properties": {
+         "appearance": {
+          "not": {
+           "required": [
+            "physical_form"
+           ]
+          }
+         }
+        }
+       },
+       {
+        "properties": {
+         "appearance": {
+          "properties": {
+           "physical_form": {
+            "enum": [
+             "humanoid",
+             "part_humanoid"
+            ]
+           }
+          }
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "then": {
+    "required": [
+     "wardrobe"
+    ],
+    "properties": {
+     "appearance": {
+      "required": [
+       "hair",
+       "eyes",
+       "face",
+       "facial_hair",
+       "grooming"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: spirits, constructs, animals, familiars and creatures state their body plan.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "entity_class"
+      ],
+      "properties": {
+       "entity_class": {
+        "enum": [
+         "spirit",
+         "construct",
+         "animal",
+         "familiar",
+         "creature"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "appearance": {
+      "required": [
+       "physical_form"
+      ]
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: animals, familiars and creatures take the compact nature block; no romance, attractiveness or orientation.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "entity_class"
+      ],
+      "properties": {
+       "entity_class": {
+        "enum": [
+         "animal",
+         "familiar",
+         "creature"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "nature"
+    ],
+    "properties": {
+     "relationships": {
+      "not": {
+       "anyOf": [
+        {
+         "required": [
+          "romance"
+         ]
+        },
+        {
+         "required": [
+          "availability"
+         ]
+        }
+       ]
+      }
+     },
+     "appearance": {
+      "not": {
+       "required": [
+        "attractiveness"
+       ]
+      }
+     },
+     "identity": {
+      "not": {
+       "required": [
+        "orientation"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: constructs are nonbiological (material, power source); no romance, attractiveness or orientation.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "entity_class"
+      ],
+      "properties": {
+       "entity_class": {
+        "enum": [
+         "construct"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "construct"
+    ],
+    "properties": {
+     "relationships": {
+      "not": {
+       "anyOf": [
+        {
+         "required": [
+          "romance"
+         ]
+        },
+        {
+         "required": [
+          "availability"
+         ]
+        }
+       ]
+      }
+     },
+     "appearance": {
+      "not": {
+       "required": [
+        "attractiveness"
+       ]
+      }
+     },
+     "identity": {
+      "not": {
+       "required": [
+        "orientation"
+       ]
+      }
+     }
+    }
+   }
+  },
+  {
+   "$comment": "NPC-12: spirits and divine beings record their supernatural characteristics.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "entity_class"
+      ],
+      "properties": {
+       "entity_class": {
+        "enum": [
+         "spirit",
+         "divine"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "supernatural"
+    ]
+   }
+  },
+  {
+   "$comment": "NPC-12: shapeshifters record each alternative form with its own look.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "entity_class"
+      ],
+      "properties": {
+       "entity_class": {
+        "enum": [
+         "shapeshifter"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "required": [
+     "forms"
+    ]
+   }
+  },
+  {
+   "$comment": "Ageless rule: ageless and undying beings state the basis.",
+   "if": {
+    "required": [
+     "identity"
+    ],
+    "properties": {
+     "identity": {
+      "required": [
+       "age_class"
+      ],
+      "properties": {
+       "age_class": {
+        "enum": [
+         "ageless",
+         "undying"
+        ]
+       }
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "identity": {
+      "required": [
+       "age_basis"
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

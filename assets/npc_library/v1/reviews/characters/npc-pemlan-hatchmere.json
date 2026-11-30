@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-pemlan-hatchmere",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:30:47+00:00",
+ "content_hash": "6c8505be55917f87ac8a29dbc1cf87667dac75a9c04cbdcbc01ca0ab911df66a",
+ "contracts": {
+  "s39-demon-civilian": "d919dd56d6b38bbbc62dbca35faf009166e67e9f91abf35f2ffcb49c7d9b59a7"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Liver line now ends when he left home at fourteen; v07 now an established fair day on the Thrapley horse-fair field with an honest change reason and life_basis."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "saddler: makes and mends saddles, girths, bridles and harness; Has kept his own saddler's shop on Bridle Row in Thrapley for eleven years and carves a small grinning face into a hidden part of every saddle he makes, under the flap, on the tree or inside the pommel.",
+   "source_standard_evidence": "Motif 1 'artisan' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-svoreka-drevany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:51:45+00:00",
+ "content_hash": "730276d1f755b7201fcb95c12cf14e8b0fa44da2e679a8381afd59d95dcd8ce0",
+ "contracts": {
+  "s32-peasant-protest-leader": "192a7610f8ea853816f39200edff7ddb7b7e988cc8815ba9e75ea5d16a895e78"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 2 re-review): canonical weekdays only; every hook detail stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 saturated lists checked against the fix edits; new names cleared with namecheck.py and a two-edit sound-alike scan; validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Biography now 'she put him out'; divorce cause (seed grain lost at dice) unique; Oresno/Sudomil CLEAR. Fix rounds 1-2 defects (fix1 and reviewer-b4-4_scored_fixes.json) verified fixed in substance; no new defect introduced."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-peasant-protest-leader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Smallholder of Oresno organising the eleven march villages' refusal of the bridge levy; fined twice (facts[0]).",
+   "source_standard_evidence": "Actual grievance (levy of grain or silver), petition, court deadline and a split within the movement; peasant protest leader motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

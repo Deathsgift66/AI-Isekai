@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zdirma-hrovany",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:53:39+00:00",
+ "content_hash": "162cad30e863effa0fbd8a2891bafeddcbec78afb40b021a851deed6131be74f",
+ "contracts": {
+  "s07-village-schoolteacher": "8ee23e0f640729cfd2109917579afa1d1a87a5ea46ef391db2d4de968b3d32e9"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 assembly refusal in red jacket, ticking apron and kerchief; shawl reason gone; spectacles are in wardrobe accessories; fixed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s07-village-schoolteacher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Schoolmistress of the one-room Lesnice school for thirty years (facts[0]); stokes the stove, mixed ages, the farm children who come only in winter (facts[1]).",
+   "source_standard_evidence": "Human woman 52, east march; patient older schoolmistress motif; counts toward src_women (female). The second-teacher request and the reeve's opposition are backed (facts[2], facts[3]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

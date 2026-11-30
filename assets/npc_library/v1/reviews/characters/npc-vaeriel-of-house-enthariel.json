@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-vaeriel-of-house-enthariel",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:25:20+00:00",
+ "content_hash": "39d3e06098f0456e773389ec4ad41a7bd32e7c2127b8549b2fd3fc40838959f0",
+ "contracts": {
+  "s40-ruthless-merchant-magnate": "e8559a67027b881ae0967761315dc0902079f9c0d0a412b280300ecadfda0905"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Olfactory cloth mannerism removed from habits[0], gestures[0] and the slot 02 pose; replacements (water only at a bargaining table, watching what others drink; laying her gloves left on right before naming a price) are unique and fit a cold high-elf magnate; slot 02 now holds the swatch to the light, backed by habits[1] (ship lists) and schedule.work. Dye vocabulary kept."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-ruthless-merchant-magnate": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sixty years at the head of House Enthariel's Aurenmark house; three rivals ruined in ten years; most of the capital's dyestuff trade (facts[0-1]).",
+   "source_standard_evidence": "Elegant ruthless businesswoman motif; adult high elf apparent 45; not seeking.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

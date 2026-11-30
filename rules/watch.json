@@ -1,0 +1,96 @@
+{
+  "version": 1,
+  "watch_roles": [
+    "night watchman",
+    "gate warden",
+    "watchman",
+    "watch captain"
+  ],
+  "crime_deeds": {
+    "damage": 2,
+    "theft": 2,
+    "killing": 3
+  },
+  "evidence_weights": {
+    "witnessed": 1.0,
+    "told_by": 0.8,
+    "inferred": 0.5,
+    "rumor": 0.25
+  },
+  "warrant_at": 1.0,
+  "demand_lapse_days": 3,
+  "escalation_fine_growth": 1.0,
+  "escalate_to_banish_at": 2,
+  "max_escalations": 4,
+  "report_base": 0.55,
+  "report_trait": {
+    "honesty": 0.08,
+    "caution": -0.05
+  },
+  "report_delay_minutes": 10,
+  "unknown_case": {
+    "about": "Causal S2: a reported crime whose doer nobody can name opens a case with no suspect, one per deed and town. It escalates on a fixed clock from its opening (so the player's way of splitting time never changes it): a patrol (watch members on duty notice street offences at patrol_detect), then a bounty announced as public talk, which takes effect bounty_after_signal_days later (holders of an account of who did it come forward: report chance + bounty_report_bonus). lapse_days after it opened, a search that has named nobody lapses: the patrol and the bounty end. A suspect is named only through evidence; the case then converts to an ordinary case. Not a replay file.",
+    "patrol_after_days": 1,
+    "bounty_signal_after_days": 3,
+    "bounty_after_signal_days": 2,
+    "patrol_detect": 0.15,
+    "bounty_report_bonus": 0.4,
+    "lapse_days": 30,
+    "statements": {"signal": "The watch of {town} will pay for the name of whoever {deed_words} there", "deed_words": {"damage": "struck someone", "theft": "has been thieving", "killing": "killed someone"}}
+  },
+  "investigate_daily": 0.3,
+  "fines": {
+    "damage": 10,
+    "theft": 8
+  },
+  "record_multiplier": 1.0,
+  "warning_if_record_below": 1,
+  "banish_at_record": 3,
+  "banish_days": 30,
+  "cell_minutes": 480,
+  "npc_jail_days": 5,
+  "argue_base": 0.55,
+  "argue_per_evidence": -0.2,
+  "argue_per_persuade_rank": 0.1,
+  "bribe_honesty_at_most": -1,
+  "frame_detect_daily": 0.2,
+  "pay_words": "\\b(?:i(?:'ll| will)? pay|here(?:'s| is) (?:the|your) (?:fine|money|coin))\\b",
+  "argue_words": "\\b(?:innocent|didn'?t do it|wasn'?t me|not guilty|no proof|you have the wrong|i never)\\b",
+  "bribe_words": "\\b(?:for your trouble|look the other way|forget (?:this|it|about it)|between us|bribe|something extra)\\b",
+  "refuse_words": "\\b(?:i won'?t pay|i refuse|no(?:,)? i won'?t|make me|i'?m not paying)\\b",
+  "report_words": "\\b(?:report|i saw|i want to report|i witnessed|i caught)\\b",
+  "statements": {
+    "false_report": "{actor} gave the watch a false report against {target}",
+    "fled": "{actor} fled from the watch at {place}",
+    "bribed": "{actor} bribed a watchman at {place}",
+    "arrested": "the watch arrested {target} for {crime}",
+    "report": "{actor} told the watch that {target} committed {deed}",
+    "exposed": "the watch found that {actor}'s report against {target} was false",
+    "testimony": "{actor} told the watch they saw it: {statement}"
+  },
+  "report_deeds": {
+    "theft": "\\b(?:st[oe]al|stole|stolen|thief|rob|robbed|took|pinch|pinched|lift(?:ed)?)\\b",
+    "damage": "\\b(?:broke|smash|smashed|damag|vandal|wreck|wrecked|burn(?:ed|t)?)\\w*"
+  },
+  "npc_law": {
+    "about": "D6: laws bind townsfolk too. Exemptions are by law id (offices: the watch's own; licences: trades with a reason to be out; faction rules: members of the faction whose law it is). Defiance is a daily chance per person and law from traits, needs and circumstances; detection, rulings and penalties follow. Not a replay file.",
+    "exempt": {
+      "curfew": {"offices": ["night watchman", "gate warden", "watchman", "watch captain"], "licences": ["midwife", "innkeeper"], "members": false},
+      "banned_goods": {"offices": [], "licences": [], "members": true}
+    },
+    "curfew_minute": 1320,
+    "trade_minute": 840,
+    "defy_base": {"curfew": 0.03, "banned_goods": 0.06},
+    "defy_trait": {"caution": -0.015, "honesty": -0.015, "assertiveness": 0.01, "temper": 0.01},
+    "defy_role": {"curfew": {"fence": 0.3, "fiddler": 0.1, "beggar": 0.1, "drover": 0.05}, "banned_goods": {}},
+    "defy_courting": {"curfew": 0.04, "banned_goods": 0.0},
+    "defy_poor": {"copper_below": 10, "curfew": 0.0, "banned_goods": 0.15},
+    "defy_per_record": -0.02,
+    "defy_max": 0.5,
+    "detect": {"watch_here": 0.6, "watch_patrol": 0.12, "witness_here": 0.2, "witness_trait": {"curiosity": 0.04}, "trade_talk": 0.05},
+    "fines": {"curfew": 3, "banned_goods": 6},
+    "warning_if_record_below": 1,
+    "jail_at_record": 3,
+    "jail_days": 2
+  }
+}

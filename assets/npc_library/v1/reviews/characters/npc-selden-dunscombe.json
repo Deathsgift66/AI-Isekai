@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-selden-dunscombe",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:57:57+00:00",
+ "content_hash": "1661e59cab8afd6466652228aa767db99a3094bda8a6773c0dd9d9dfd65eefea",
+ "contracts": {
+  "s18-tailor": "15430afc5d2764f11ed1e5417c03b9527e0b93aebfb7782b815d6e28e89baed7"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "cross-profile-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Engine tic 'apologises before speaking' is also Wennith Hatch's; the duplicate is assigned to Wennith's file for correction, Selden keeps it."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s18-tailor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps a narrow tailor's shop on Cloth Hall Square, Wendlecombe, and has made the guild robes for fifteen years (facts[0]).",
+   "source_standard_evidence": "Practical male town tailor losing custom to a fast fashionable rival; sample-robe contest and the wardens' moot give stakes.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-bruan-steinholt",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:16:07+00:00",
+ "content_hash": "15b03ac89b6b3b1b3c16403f098307a299f23ee6e1a6f65b83e9c78f80dd2601",
+ "contracts": {
+  "s15-physician-doctor": "9a876eb816ca44c830aa437c00d91a02f27e3ae266a9d1715fa4742a1ef6b741"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timeline 17+13+15=45 checks."
+  },
+  {
+   "id": "fix-r2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Pask and Corwin Ashe renamed Aubrey Tolliver and Teodric Merrow throughout, including the biography; names unique in NPC/. Resolved."
+  },
+  {
+   "id": "collarbreak-name",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Collarbreak-era surname shared with other beastkin profiles is canon-driven (rules/species.json); accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-physician-doctor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Physician in Stannick for fifteen years after thirteen years as surgeon's orderly and assistant at Fort Corve; fevers, case records, fractures.",
+   "source_standard_evidence": "Motif 7 'beastkin community doctor': wolf-kindred physician serving human and kindred at the same fee; divorced/not seeking matches the reservation.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

@@ -1,0 +1,151 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-maid",
+   "source_digest": "349437084255c075bf5ccf261a8a9b3126350353c4c8277c58cb456c052928ae",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:35:49+00:00",
+   "conditional_mode": "mixed_service",
+   "conditional_evidence": "Source: 'two adult male domestic-service variants if canonical role allows'. The canonical role (role_catalog.json s33-maid, name Maid) carries no gender restriction, and the source row's own motif list includes 'adult male domestic servant variant', so the role allows men: mixed_service applies (18 women incl. 16 attractive apparent 20-28 and two experienced women, plus two adult men).",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "attractive_young_adult_women",
+     "minimum": 16,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        28
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "experienced_women",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_experienced_in_role",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "service_women",
+     "minimum": 18,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "service_men",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-maid: 20 people, requires none; standard: \"20 slots: 18 women and two men in compatible domestic-service motifs; 16 attractive adult women apparent 20\u201328. Cover eight young adult motifs twice, plus two experienced women and two adult male domestic-service variant...\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Section 33 adult templates actual >= max(18, species adult_at) with NPC-19 floor apparent >= 20; explicit minor cohorts PG, actual < 18. Mandatory: apparent_age gte 20; apparent_age between (20, 65). Quotas: attractive_young_adult_women >= 16 [gender in ('female', 'woman'), apparent_age between (20, 28)] +reviewed_attractive_presentation adult_only; experienced_women >= 2 [gender in ('female', 'woman')] +reviewed_experienced_in_role adult_only; service_women >= 18 [gender in ('female', 'woman')]; service_men >= 2 [gender in ('male', 'man')]. Column '20\u201365 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 20-65. Combined demographics (gender + age band + evidence) are single joint quotas, as the source states them. Earlier approved quotas are re-issued (renamed src_* where sourced from the row) with the same predicates and minimums; nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; high_elf; beastkin; halfling; dwarf; wood_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "12 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2, 1, 1, 1, 1] (sum 20 <= qty 20); every slot is a motif slot, so each motif gets exactly its own representative(s). Multiplicity matches the source's per-motif variant count.",
+    "occupation_or_overlay_and_relationships": "Household/family role (section 33 inherits RELATIONSHIP_STANDARDS.md): actual reciprocal family, guardian or employment links are verified at character/household review; no executable relationship field on people units.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude. Beauty quota(s) map to evidence tokens checked by the character reviewer, adult_only.",
+    "conditional_requirements_and_exclusions": "Conditional role re-approved as mixed_service: service_women >= 18, service_men >= 2 on top of attractive_young_adult_women >= 16 (female, 20-28, reviewed_attractive_presentation) and experienced_women >= 2 (female, reviewed_experienced_in_role). Source exclusions (no automatic romance, submissiveness, sexual service or combat powers) are character-review checks."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Conditional mode mixed_service selected with evidence; the female_service branch would apply only if the canonical maid role were female-only."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row); conditional mode must be re-approved; experience token; row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

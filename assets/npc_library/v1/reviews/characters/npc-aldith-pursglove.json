@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-aldith-pursglove",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:31:42+00:00",
+ "content_hash": "bc99dbe02ed92be0e41702a32ce8cd3decd443c50f6fa7b94141e1e1ab4a4dc4",
+ "contracts": {
+  "s01-adventurers-guild-master-mistress": "1428a5e9633b82f73f2c9a6f397c105f105eab48e6aec833d96de4fc1d43a17b"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline 18/30/50, Gallowscar six years ago, marriage 38-46 (ten years) agree; Ulvik link consistent with his rewritten premise. Third hook (spring circuit) has low stakes; signature scene hypothetical although the established Gallowscar overcast would rank first."
+  }
+ ],
+ "evidence": [
+  "reviewed_former_adventurer"
+ ],
+ "role_evidence": {
+  "s01-adventurers-guild-master-mistress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Guild master of the Tessering hall for six years: ledgers, ranks, council seat, clerks' assignments (the spring circuit).",
+   "source_standard_evidence": "Apparent 52 (40-65); twenty years a guild archmage with the Quiet Lamp party, copper to gold rank, in biography and fact 0, supporting reviewed_former_adventurer; elegant former archmage motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-brynlas-penmorrog",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:23:23+00:00",
+ "content_hash": "2134022a0853dc00190d553c96af51178df5bbf10c5f2d361f1cb4df1aeb3ce1",
+ "contracts": {
+  "s36-ancient-ruins-caretaker": "6d28b8d9242060cb69c075b51930b6c56535655c13842a5d77f902514ee060a1"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: possession is now the turf spade made by the Brithdir smith the year he took the charge (63-40=23 years, agrees), no replaced-handle joke anywhere in the library; billhook kept only as his tool. No heirloom device."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-ancient-ruins-caretaker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seventh hereditary keeper of the ruined hill fort Caer Dhinas, paid twelve silver a year by the steward to clear ditches, keep the gatehouse and turn away diggers (facts[0]).",
+   "source_standard_evidence": "Motif 6 'hereditary caretaker': actual site, appointment and maintenance duties; the sealed slab is turfed over, no control over ancient mechanisms.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

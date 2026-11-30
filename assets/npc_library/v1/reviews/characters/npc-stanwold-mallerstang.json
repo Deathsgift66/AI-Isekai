@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-stanwold-mallerstang",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:37:47+00:00",
+ "content_hash": "212066eec0dbb89f7fa1f40e4f8c3bcc7c424197d2c2b4a45e2eee3cc127dd86",
+ "contracts": {
+  "s09-noble-grandparent": "df24cb8ce308efb21b6dbc76d41fa7f752e448bc4c1dd2421d2d6a10aae7ff1b"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Food (treacle sponge) and nine men's morris hobby are unique in the library; grandchildren in family_note only as the notes require."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s09-noble-grandparent": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired head of the Mallerstang family in the dower wing, grandfather of three, keeper of the Brockholt promise; v02, v08.",
+   "source_standard_evidence": "Human, apparent 77; retired noble grandfather motif; no legal power over the estate, allowance from his son.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

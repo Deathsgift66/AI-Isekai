@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-gerna-deerfold",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:11:23+00:00",
+ "content_hash": "aa13c965ac0a9d721655543349b8c283de3dac1052d88054703086ee00efb2d9",
+ "contracts": {
+  "s10-royal-huntsmaster": "ad15d69a7726657140205c36bf23e921d89869c8e645bca7ff4bcdc79580f758"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fair-ring wrestling hobby is shared with one other profile (stavko-mirany); within the one-other limit and characterised differently. 'Kennel lads' in an alias names other people, not her."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s10-royal-huntsmaster": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nine years crown huntsmaster of Ashenhurst Chase: forty miles of forest, the kennels, four keepers and the royal hunts; refuses a farrowing-season boar hunt.",
+   "source_standard_evidence": "Adult wolf-beastkin woman, apparent 46 (30-65); beastkin tracker; forest law and lawful quarry seasons, no magical senses (limits state it).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

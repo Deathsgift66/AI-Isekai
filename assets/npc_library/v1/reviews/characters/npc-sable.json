@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-sable",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T20:58:51+00:00",
+ "content_hash": "ba383700c7616ef21d115bf41c8f5529bb77357e2581ef0ce9a925afea903f67",
+ "contracts": {
+  "s43-intelligent-raven": "b32e18bed2c906d8efcbc311c0c340d7f244524040b8dabe9efa180c7022f140"
+ },
+ "findings": [
+  {
+   "id": "side-name-ashlow",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Surname Ashlow also used for Merrit Callard's former husband; two profiles, within the side-name limit, different towns; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-intelligent-raven": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Messenger raven on the eleven-mile Tilbrook to Cragmoor post, Moonday, Midweek and Freyday, for six years; trained two years by keeper Margery Ashlow.",
+   "source_standard_evidence": "Messenger raven (motif 1): animal cognition only (mimics a word, does not converse); PG, no romance or availability; library kind, not deployable.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-osgar-wenlow",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:07:31+00:00",
+ "content_hash": "67132ca5bc10b4a1b310e8f7e2ea0ba192dcdbf46e73a88fce7a12bb00fe5747",
+ "contracts": {
+  "s38-mixed-monster-settlement-resident": "e4038a3ad772c14bc3db5caa5a6de2002548c8ad2b2193403b990a17c9972eb6"
+ },
+ "findings": [
+  {
+   "id": "chained-werewolf-trope",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The chained-in-the-cellar werewolf is a familiar figure; the apathy, the rusting anchor ring and the fox-and-geese game carry it (originality 4). Kept with reason: the chain-cellar is the world's werewolf custom in Underhaw, carried by his own details."
+  },
+  {
+   "id": "surname-ashby",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Former wife Hildreth Ashby shares the surname Ashby with Magistrate Corwen Ashby in npc-ithrel-dunning; fix is routed to Ithrel. Fixed: former wife renamed Hildreth Coombe."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-mixed-monster-settlement-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired Underhaw wall-guard on half-pension in a walled hill town of goblins, orcs, lizardfolk, werewolves and outcast humans; still first at the wall when the bell rings; chained in the moot-hall cellar each full moon with the town's other werewolves.",
+   "source_standard_evidence": "Motif 7 'retired defender': fifteen years' service, retirement, apathy with a credible exception; ordinary mixed-town livelihood (stake-mending, rota disputes), no automatic hostility. Werewolf change limited and documented (chains, once-a-day shape, no speech in wolf-shape).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-treek-of-the-skua-cliff-flight",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b3-3",
+ "timestamp": "2026-11-25T22:51:37+00:00",
+ "content_hash": "4a7ad4edc7b99def3fe1fdd3264ee639379b3f0bf31a6e162a45c8ce01e54828",
+ "contracts": {
+  "s04-cartographer-adventurer": "182050fcf0bab786924ca4c86e9e81d8f9c049ad791d0dbdc542f84a45ad7ba4",
+  "s05-adventurer-searching-for-a-former-party": "054f3c3da3434062b2501125fb1a0d5d791006c1812c3b245d2683c4fd673d02"
+ },
+ "findings": [
+  {
+   "id": "wingfolk-overlap",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sea-cliff eyrie, flight wind-reader and courier-roost also appear for Teekra (author H); these are wingfolk culture, and the people, trades and troubles differ; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Checklist confirmed: canonical weekdays only; festivals from rules/place.json; copper/silver/gold only; no metric units in prose; every hook backed by an explicit history fact with its specifics; no fabricated past; ages and durations add up."
+  },
+  {
+   "id": "side-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side and place names checked against all 300 profiles (equal or one edit away): no clash beyond intended shared places of the same cast."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-cartographer-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Surveys routes from ridges and towers and by gliding valleys; dates every line; sells surveys to the guild library, now at half fee.",
+   "source_standard_evidence": "Apparent 29 (20-60); wingfolk aerial surveyor motif.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s05-adventurer-searching-for-a-former-party": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Searches the Quarrel Cut for the Pikestaff party's missing swordswoman Gunnora Coldstream, with a buckle and a ferryman's sighting as leads.",
+   "source_standard_evidence": "Missing teammate search motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

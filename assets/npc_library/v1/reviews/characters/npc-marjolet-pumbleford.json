@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-marjolet-pumbleford",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:15:32+00:00",
+ "content_hash": "e8d9646cb6272808113d50ed2079c3919d7a2caff057443dbdb5f4a3675e0050",
+ "contracts": {
+  "s46-royal-menagerie-keeper": "f8948b92e32a17b4f0d0a10ed465e3742341289a22d7b25b4f4b6acbc5406e6f",
+  "s42-beast-tamer-who-is-afraid-of-small-animals": "bd2c20875db77c47409b2b082eba69a2518c1368e8e1a36c7250372fe636b3d3"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-royal-menagerie-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Queen's Great Beasts eight years: bears, cave lions, war elephant (facts[0-1]).",
+   "source_standard_evidence": "Motif 'rare beast keeper'; no animal-speaking (abilities.limits).",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s42-beast-tamer-who-is-afraid-of-small-animals": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Terrified of mice since six; cannot touch the queen's ferrets (facts[4]).",
+   "source_standard_evidence": "Motif 'large-beast specialist' woven into the keeper's own life.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

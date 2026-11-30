@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-burr",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:32:23+00:00",
+ "content_hash": "11110867933299b6451e1b25e377eb783ed8728c825dbe5a90aec97e654f6968",
+ "contracts": {
+  "s43-dire-wolf-companion": "80c0adb46f86bbdad47f96fb98449a157fa35788f1918cbc7032c4e6833630e4"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit (kind:wolf; person-only fields correctly omitted). Hooks backed (Reaping Fair deadline, a dozen gloves). Signature scene hypothetical where the established glove habit ranks higher."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-dire-wolf-companion": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Patrol wolf in training at a ranger station, chosen as the kept pup of the station's litter; follows his ranger on dawn and dusk rides; glove thief.",
+   "source_standard_evidence": "Playful wolf (motif 4): actual care, behaviour and bond; animal intelligence, no speech or magic; PG, no romance or availability; library kind.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-lupen-fallowholt",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:32:01+00:00",
+ "content_hash": "fd17d80df78b2cb9f559886050cce1476b96763357fc26bcf73e238d73089e66",
+ "contracts": {
+  "s31-gang-enforcer": "2c19ef1b2ee56186c0181bd3291272b6d3b43c64ef318ad2057af11f839b6023"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-premise-dagun",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: no gambling loan, no lie to his mother, no mother's scarf. Debt now comes from liability for a lost cargo after his failed company ran; collecting is a lock toll racket with the gate-jamming device, unique in the library. The boss-orders-harm-to-a-refuser shape is shared with other enforcers (Dagun, Brurek, Gromak) as ordinary role structure; accepted."
+  },
+  {
+   "id": "fix1-slot08",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: slot 08 is the established night he ran from the wool barge (facts[1]), honestly labelled."
+  },
+  {
+   "id": "collarbreak",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Collarbreak family-name origin used only as background, not as a device."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gang-enforcer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Collects Haggerdy's quiet-passage money at the Ninelock lock three nights a week and makes the lower gate stick on non-payers; ordered to pen Mistress Ottlesby's barge (facts[2-4]).",
+   "source_standard_evidence": "Reluctant indebted adult: held liable for forty silver of stolen wool after he ran; now good at the work and ashamed of liking it; reluctant indebted adult motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

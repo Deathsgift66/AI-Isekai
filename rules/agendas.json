@@ -1,0 +1,131 @@
+{
+  "version": 1,
+  "choose_daily": 0.12,
+  "max_catchup_days": 400,
+  "abandon_after_days": 60,
+  "kinds": {
+    "save_for": {
+      "needs": "seller",
+      "weight": {
+        "caution": 1.0,
+        "pride": 0.5
+      },
+      "base": 1.0,
+      "cost": [
+        30,
+        60
+      ]
+    },
+    "court": {
+      "needs": "unpartnered",
+      "weight": {
+        "warmth": 1.0,
+        "sociability": 0.5
+      },
+      "base": 0.6,
+      "daily": 0.35,
+      "min_age": 18,
+      "max_age_gap": 15,
+      "reciprocate_base": 0.5,
+      "reciprocate_per_warmth": 0.15
+    },
+    "feud": {
+      "needs": "grudge",
+      "weight": {
+        "pride": 1.0,
+        "temper": 1.0
+      },
+      "base": 0.4,
+      "daily": 0.25
+    },
+    "mend": {
+      "needs": "grudge",
+      "weight": {
+        "warmth": 1.0,
+        "temper": -0.5
+      },
+      "base": 0.6,
+      "daily": 0.25
+    },
+    "open_stall": {
+      "needs": "no_trade",
+      "weight": {
+        "assertiveness": 1.0,
+        "caution": -0.5
+      },
+      "base": 0.3,
+      "cost": 20,
+      "role": "stallholder",
+      "max_stalls": 3,
+      "keep_roles": [
+        "crier",
+        "midwife",
+        "sexton",
+        "chapel keeper",
+        "steward",
+        "guild clerk",
+        "ferryman",
+        "water carrier",
+        "healer",
+        "herbalist",
+        "innkeeper",
+        "fence"
+      ]
+    }
+  },
+  "improvements": {
+    "innkeeper": [
+      "a second hearth",
+      "new beds upstairs",
+      "a bigger cellar"
+    ],
+    "stallholder": [
+      "a covered stall",
+      "a handcart",
+      "a second table"
+    ],
+    "smith": [
+      "a new anvil",
+      "a larger bellows",
+      "a second forge"
+    ],
+    "default": [
+      "a sturdier cart",
+      "new shelves"
+    ]
+  },
+  "improvement_stock_bonus": 2,
+  "_trade_balance": "The traders' outside trade is not simulated, so it is an explicit balance: coin comes in only as sales (price x units) and goes out as restock (restock_cost per unit), upkeep (trader_upkeep a day) and the surplus above trader_wealth_cap (surplus_spend_rate of it a day). The surplus above the cap settles at most at inflow x (1 - rate) / rate, so each trader holds at most max(start, cap + that) and the town's total copper stays under that capacity and plateaus instead of growing (tested over 2 years, seeds w3 and w6).",
+  "trader_wealth_cap": 80,
+  "surplus_spend_rate": 0.5,
+  "trader_upkeep": 1,
+  "news": {
+    "salience": {
+      "save_for": 2,
+      "court": 2,
+      "wed": 2,
+      "law_warned": 0.5,
+      "law_fined": 1,
+      "law_jailed": 2,
+      "feud": 1,
+      "mend": 1,
+      "open_stall": 2,
+      "quarrel": 1
+    },
+    "novelty_days": 30,
+    "stale_novelty": 0.3,
+    "news_at": 1.5
+  },
+  "statements": {
+    "save_for": "{actor} has saved up and bought {thing}",
+    "court": "{actor} and {target} are to be wed",
+    "wed": "{actor} and {target} were wed",
+    "law_warned": "{actor} got a warning from the watch for {law}",
+    "law_fined": "{actor} was fined by the watch for {law}",
+    "law_jailed": "{actor} was taken to the cells for {law}",
+    "quarrel": "{actor} and {target} had words, loudly, in front of everyone",
+    "feud": "{actor} and {target} no longer speak to each other",
+    "mend": "{actor} and {target} have made up their quarrel",
+    "open_stall": "{actor} has opened a stall at {place}"
+  }
+}

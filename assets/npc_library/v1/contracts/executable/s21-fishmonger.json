@@ -1,0 +1,100 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s21-fishmonger",
+   "source_digest": "3b403a4a2cd6c786e51f18949b6ccafe2cb52da5a1c70bc3353e6b08b150ef34",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:27:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 21 (food production, bakeries): 41 roles; adults except mixed-age baker's daughter/son; ordinary vs magical/monster cuisine distinct; inventory, prices and effects engine-owned. Row: Fishmonger.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201370 is a plain range, now compiled as hard mandatory apparent_age between 22\u201370 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women>=3; men>=1.",
+    "canonical_species_and_world_features": "Favored species human, merfolk, beastkin, dwarf, halfling are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (weathered harbor fishmonger; outspoken female fish seller; merfolk coastal trader where supported; beastkin fishing-community merchant; halfling market seller; river-town fishmonger); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 35). Row standard: 'Target mixed genders with at least three women; actual catch provenance, freshness, stock and prices. Cross-reference maritime occupations.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: no graphic occupational imagery or hazardous real-world food/beverage/chemical instructions, no sentient-species meat; friendliness is not romantic availability; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201370 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "853ee99ebc745c10a56fcc162036c110bc3c7ff731e3f9c7e7bf6da8603f9fc3",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

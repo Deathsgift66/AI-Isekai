@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-ulgrin-tossason-of-clan-stannrock",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:38:41+00:00",
+ "content_hash": "07903db2567c919a9ed374c08ba92de04d6e70fe8c4bc56efffdff764fe9b13f",
+ "contracts": {
+  "s26-cemetery-groundskeeper": "be5dabca0ff9d79e48d139afa92d906637c209203b689310f19cb1141829c80c",
+  "s41-terrifying-looking-character-who-is-very-kind": "84295855e574f6d3a3e8c1b43f0490ec74c9490ceafe8371bccbbeb22c8d09b1"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-groana",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-groana-of-heathrigg (same role and overlay): the shared frightening-but-kind keeper is the overlay itself; Ulgrin's silver-shaft petition and founder's stone differ from Groana's anonymous flowers. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-cemetery-groundskeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Cairnfield of Kelderhame for seventy-two years, appointed by the council, re-cutting and mending its stone memorials (facts[0],[3]).",
+   "source_standard_evidence": "Dwarf stone memorial caretaker: actual cemetery, appointment and customs, respectful non-graphic work, no necromancy; the Coldsley petition and the founder's cracked stone are documented (facts[2],[3]).",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s41-terrifying-looking-character-who-is-very-kind": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "A rock-burst took his left eye and half his face; children cry at the sight of him while he sits with every mourner on the gate bench (facts[1], biography).",
+   "source_standard_evidence": "Quiet guardian with no appearance-based morality: twice stood all night at the gate against body-sellers, and now must speak before the council with the face he hides (facts[2],[4]).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

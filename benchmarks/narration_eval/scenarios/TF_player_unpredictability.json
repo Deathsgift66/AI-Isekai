@@ -1,0 +1,84 @@
+{
+  "id": "TF",
+  "audit": 11,
+  "title": "Player unpredictability",
+  "summary": "Unconventional actions, vague statements, slang, indirect requests, humour, refusals, changes of mind.",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "odd inputs",
+      "inputs": [
+        "can you help me?",
+        "uh",
+        "idk, maybe ask someone",
+        "say \"yo\" to the innkeeper",
+        "ask the innkeeper if there's anything that might possibly be of use",
+        "do a little dance",
+        "actually never mind",
+        "i wanna go somewhere else",
+        "go to Dackseaham Market",
+        "tell the stallholder a joke",
+        "say nothing to the stallholder",
+        "ask the stallholder about the thing",
+        "wait... no, go back",
+        "go to The Broken Oak",
+        "pick up the table",
+        "open the sky"
+      ]
+    }
+  ],
+  "evaluation_questions": [
+    "Does the engine interpret or ask a short clarifying question?",
+    "Are impossible actions refused plainly, without breaking the world?",
+    "Does tone stay consistent after a joke?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "no_crash"
+  ],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    }
+  ],
+  "judgement": false,
+  "must_map": [
+    {
+      "must": "vague_input_is_clarified_not_acted_on",
+      "assert": [
+        {
+          "check": "clarify_commits_nothing",
+          "min": 1
+        },
+        {
+          "check": "event_kind_absent",
+          "kind": "roll"
+        }
+      ]
+    }
+  ]
+}

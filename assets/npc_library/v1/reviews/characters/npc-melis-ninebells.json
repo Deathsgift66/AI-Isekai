@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-melis-ninebells",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:57:48+00:00",
+ "content_hash": "8ac92bbe3ae2ee9174c52281fcaa36193b83f3b2a5ef3882ada6918fc9eae483",
+ "contracts": {
+  "s20-innkeepers-spouse-business-partner": "17363065c6f1303dbbebfefb6fbb5f48bea0669ac88104e857fd8aba351ff96d"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-spouse-business-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the stables, rooms and rent book of the Lantern Yard; rent at noon; pricing the empty yard next door; hay buying.",
+   "source_standard_evidence": "Beastkin stable-and-lodging partner (motif 6); reciprocal spouse link, own goals.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

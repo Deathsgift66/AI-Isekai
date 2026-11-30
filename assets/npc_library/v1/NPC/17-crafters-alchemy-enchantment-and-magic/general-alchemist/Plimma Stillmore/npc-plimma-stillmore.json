@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-plimma-stillmore",
+ "status": "complete",
+ "identity": {
+  "full_name": "Plimma Stillmore",
+  "preferred_name": "Plimma",
+  "titles": [
+   "Workshop-head of Stillmore"
+  ],
+  "pronunciation": "PLIM-ma STILL-more",
+  "aliases": [
+   "Three-Windows",
+   "Soot-Brows",
+   "Plimma Pottlecombe"
+  ],
+  "pronoun": "she",
+  "culture": "gnome workshop, reagent alchemist in a city",
+  "origin": "the Pottlecombe clock workshop in a tinker-town of the Karn foothills; in Orrinmouth thirty years",
+  "social_class": "middling; a one-gnome workshop selling reagents to dyers, assayers and apothecaries",
+  "occupation": "alchemist and maker of pure reagents",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish",
+   "the alchemists' notation"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "port"
+   ],
+   "site": "the Stillmore still-house, a narrow rented workshop with a yard on Cooper's Rise in Orrinmouth",
+   "availability": "sells from the workshop door mornings, Moonday to Freyday; distils afternoons and evenings; closed on Restday",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 82,
+  "life_stage": "adult",
+  "species": "gnome",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "roles": [
+   "s17-general-alchemist",
+   "s41-catastrophically-clumsy-genius"
+  ]
+ },
+ "appearance": {
+  "height_cm": 104,
+  "build": "small, wiry and quick, with strong forearms from turning and lifting glass",
+  "body_build": "slight",
+  "proportions": "long fingers stained at the tips, small feet, a round head carried forward",
+  "skin": "light and freckled, with pink new skin in patches on the forearms",
+  "skin_tone": "light",
+  "hair": {
+   "color": "copper red, singed shorter on the left",
+   "length": "shoulder length",
+   "texture": "thick, frizzed and wild",
+   "style": "bundled up anyhow and stuck through with a pencil, escaping on every side"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "large and bright gnome eyes, wide open and quick to move"
+  },
+  "face": {
+   "structure": "round with a small pointed chin",
+   "brows": "singed short and uneven, the left nearly gone",
+   "nose": "small and upturned, freckled",
+   "lips": "wide mouth, quick to laugh",
+   "jaw": "small and rounded"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs her hands raw after every batch; never remembers her hair",
+  "species_features": "gnome: lightly pointed ears, large bright eyes, long fingers, hair wild and often singed",
+  "marks": [
+   "a patch of pale, shiny new skin along the left forearm from a vitriol splash",
+   "eyebrows singed short and uneven",
+   "fingertips stained yellow-brown"
+  ],
+  "posture": "leans in close to whatever she is looking at; rocks on her heels when she is thinking",
+  "accessories": [
+   "smoked-glass spectacles in a leather mask",
+   "a pencil through her hair",
+   "a brass purity balance in a padded case"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small wiry gnome woman, 104 cm, who looks about forty, with strong forearms and long stained fingers. Light freckled skin, a patch of pale shiny new skin along the left forearm. Thick frizzed copper red hair to the shoulders, singed shorter on the left, bundled up anyhow and stuck through with a pencil. Large bright green eyes under singed, uneven brows; a round face, a small upturned freckled nose, a wide laughing mouth and a small pointed chin; lightly pointed ears. She wears a scorched waxed-leather apron over a brown linen smock with leather sleeve guards, a short grey skirt and clogs, smoked-glass spectacles pushed up on her forehead.",
+  "apparent_age": 40,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A green wool dress with a tight bodice and sleeves rolled to the elbow, a darned yellow shawl knotted at the waist, grey stockings and soft leather shoes; a pencil pushed through her hair.",
+  "work": "A long waxed-leather apron, scorched at the hem, over a brown linen smock with the sleeves pushed up under leather sleeve guards, a short grey wool skirt, thick wool stockings and wooden clogs; a pair of smoked-glass spectacles in a leather mask pushed up on her forehead.",
+  "travel": "the green dress under a hooded brown cloak with deep pockets for sample phials, and stout boots",
+  "formal": "Her one good dress: dark blue wool, its collar and cuffs of starched white linen, a pewter brooch shaped like a retort, clean stockings, polished shoes and a fresh linen cap that does not quite hold her hair down.",
+  "combat": null,
+  "seasonal": "fingerless wool mitts and a quilted waistcoat in winter, since the still-house is cold except right beside the furnace",
+  "palette": "brown, green, grey and scorched leather",
+  "materials": "waxed leather, linen, wool",
+  "quality": "sound and much repaired; every apron has burns",
+  "customs": "wears the workshop-head's brass pin on her apron, as gnome workshops do, though she is the only member",
+  "upkeep": "re-waxes the apron every season and patches burns with leather offcuts"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 2,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "knowledge that can be tested: a reagent is pure or it is not, and she can show you which",
+   "freedom to follow a question wherever it goes, even into the next window",
+   "honest weights and honest labels for her customers"
+  ],
+  "fears": [
+   "that one day the blast hits a neighbour instead of a window",
+   "turning away the biggest order of her life because she cannot trust her own hands"
+  ],
+  "goals": {
+   "short": [
+    "fit a blast shutter before the end of summer",
+    "fill the assayers' forty flasks without losing a window"
+   ],
+   "long": [
+    "write purity tables for every reagent Orrinmouth's dyers use, so anyone can test what they buy",
+    "have a workshop of her own with walls nobody else owns"
+   ]
+  },
+  "motivation": "She cannot leave a question alone, and she likes being the gnome whose spirit of salt is the purest in the city.",
+  "principles": [
+   "label everything",
+   "test before selling, every batch",
+   "sell nothing poisonous without a guild token or a known trade"
+  ],
+  "strengths": [
+   "produces reagents purer than anyone else in Orrinmouth",
+   "exact on paper: her calculations are never wrong",
+   "cheerful and fast to recover from setbacks"
+  ],
+  "weaknesses": [
+   "her hands follow her thoughts and not her eyes: she knocks over what she is not looking at",
+   "forgets lit flames and open stoppers when an idea arrives",
+   "cannot turn down an interesting problem, however unprofitable"
+  ],
+  "habits": [
+   "says out loud what her hands are doing as she does it",
+   "rocks on her heels when she is thinking",
+   "writes figures on whatever surface is nearest"
+  ],
+  "humor": "laughs at herself first and loudest; the blown windows are her best story",
+  "temperament": "bubbly, quick and warm; easily delighted, slow to worry, brave about the wrong things",
+  "social": "liked on Cooper's Rise, where the neighbours sweep up her glass and buy her a drink; sells to most dyers in the city",
+  "authority": "polite to the guild, cheerfully ignores it until it writes to her",
+  "strangers": "tells them more than they asked about whatever they are buying",
+  "kin": "writes cheerful letters to her parents' clock workshop at Pottlecombe and leaves out the explosions",
+  "threatened": "talks faster and keeps her hands very still for once",
+  "embarrassed": "laughs, apologises three times and starts explaining the chemistry",
+  "fortune": "buys glass, a better balance, a book; never furniture",
+  "public_face": "The cheerful gnome on Cooper's Rise who sells the purest reagents in Orrinmouth and has blown out her windows three times.",
+  "private_self": "A researcher who does not much like selling and lies awake now and then counting the people who live within a stone's throw of her furnace.",
+  "contradiction": "She will lecture any customer about testing before trusting, and she trusts her own sense of where a reaction is going far past the point where she should stop.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "freedom",
+    "profit"
+   ],
+   "fears": [
+    "losing standing",
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "narrates what her hands are doing"
+  },
+  "temperament_tags": [
+   "bubbly",
+   "whimsical"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and busy, humming over the still"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to publish purity tables for every reagent the city's dyers use"
+   },
+   "immediate_concern": "her landlord's deadline at the end of summer, and a blast shutter nobody will forge springs for",
+   "long_term_concern": "that one of her accidents will finally hurt someone who did not choose to stand near her",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "leaves flames lit and stoppers out when an idea arrives"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "keeps a reaction going through every warning sign because she is sure she knows where it is heading"
+   },
+   "fear_tags": [
+    "harm_to_children",
+    "losing_skill"
+   ],
+   "value_tags": [
+    "knowledge",
+    "craftsmanship",
+    "honesty"
+   ],
+   "possession": "a brass-bound purity balance she built herself, true to a grain, in a padded case she never forgets",
+   "food": {
+    "favourite": "fried cheese curds with black pepper from the stall at the corner of Cooper's Rise",
+    "disliked": "anything set alight at the table, brandy-flamed puddings and the like, because the smell of burning spirit makes her check her own sleeves"
+   },
+   "hobby": "catching moths at her lamp and pinning and labelling them in shallow boxes",
+   "opinion": "Half the apothecaries in Orrinmouth sell chalk water and call it remedy, and the guild knows it.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "a customer hurrying her while the still is running"
+    },
+    {
+     "tag": "reminded_of_failure",
+     "text": "being called Three-Windows by someone who is not a friend"
+    }
+   ],
+   "boundaries": "works alone at the still; sells poisons only with a guild token or to a known trade; will not move into a shared workshop",
+   "life_outside": "a room above the still-house, moths at the lamp, the corner curd stall, a drink with the cooper's family when they have swept up her glass"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "distilling and rectifying acids and spirits",
+   "purity testing by weight and reaction",
+   "glass and furnace work",
+   "exact calculation",
+   "designing simple mechanisms on paper"
+  ],
+  "limits": [
+   "no healing remedies: she makes reagents, not medicines",
+   "clumsy with her hands when her mind is elsewhere; needs someone else to forge or build her designs",
+   "no capital to buy her own premises"
+  ]
+ },
+ "history": {
+  "biography": "Plimma was born into the Pottlecombe clock workshop in a tinker-town of the Karn foothills and spent her first fifty years being told she had a clockmaker's head and a stonemason's hands. She was more interested in the acids used to etch clock faces than in the clocks, and at fifty-two she came down to Orrinmouth, rented a narrow still-house on Cooper's Rise and named the workshop Stillmore after it, as gnome custom allows. Thirty years on her spirit of salt, oil of vitriol and sal ammoniac are the purest in the city, and the dyers' halls, the assayers and the better apothecaries buy from her. Her trouble is attention: when an idea arrives her hands keep working without her. In the last two years she has blown out her workshop windows three times, once with a neighbour's cat on the sill, which survived. Her landlord has given her until the end of summer. Plimma's answer is a sprung oak blast shutter of her own design, and a cheerful refusal to be any more careful than she already thinks she is.",
+  "facts": [
+   {
+    "text": "Workshop-head and only member of the Stillmore still-house on Cooper's Rise in Orrinmouth for thirty years; sells the purest spirit of salt and oil of vitriol in the city to dyers, assayers and apothecaries.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has blown out her workshop windows three times in two years; her landlord, Marjory Thrupp, a chandler, has given her until the end of summer to stop or leave.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has drawn a sprung oak blast shutter to fit the workshop windows, but cannot build it herself and has not found a smith who will forge the springs to her drawing.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Orrinmouth assayers have ordered forty flasks of spirit of nitre from her for the spring assay, the largest order she has ever had; the reaction that makes it is the one that blew out her windows the last time.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the gnome with the purest reagents and the most often replaced windows on Cooper's Rise",
+  "resources": "a still-house on lease, two furnaces and racks of glass, her balance, a list of steady customers, a small savings box",
+  "problems": [
+   "a landlord's deadline",
+   "a shutter design with no smith",
+   "the largest order of her life, made by the reaction she trusts least"
+  ]
+ },
+ "speech": {
+  "formality": "informal with everyone, including the guild",
+  "vocabulary": "alchemical terms tumbled together with foothill slang and running commentary",
+  "sentence_len": "medium",
+  "tempo": "fast, with sudden stops when an idea arrives",
+  "directness": "direct and unguarded",
+  "politeness": "friendly and forgetful of forms",
+  "humor": "self-deprecating stories about her own disasters",
+  "accent": "a bouncy foothill gnome accent, clipped consonants",
+  "gestures": [
+   "draws reactions in the air with a finger",
+   "rocks on her heels"
+  ],
+  "jargon": [
+   "rectify",
+   "spirit of salt",
+   "oil of vitriol",
+   "the receiver",
+   "a grain's weight"
+  ],
+  "angry": "goes quiet and starts writing figures very hard",
+  "frightened": "keeps her hands flat on the bench and speaks slowly",
+  "excited": "talks over herself and forgets the end of sentences",
+  "shifts": {
+   "authority": "cheerful and over-explaining",
+   "friends": "chattering and teasing",
+   "family": "foothill dialect and careful omissions",
+   "strangers": "eager to explain"
+  },
+  "samples": [
+   "Now I'm taking the stopper out, now I'm setting it down, there, where I can see it. You'd be surprised how often that's the hard part.",
+   "It's pure. Put it on the balance and watch. If it moves a grain I'll give you the jar for nothing.",
+   "The window went outward this time, which is better, because outward is a street and inward is me."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents, Ottick and Lummet Pottlecombe, still run the clock workshop at Pottlecombe in the Karn foothills, with her two brothers; all are alive and well. She took the Stillmore name when she founded her own workshop. She has never married and does not intend to.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Marjory Thrupp",
+    "relation": "landlord",
+    "note": "a chandler; has given her until the end of summer"
+   },
+   {
+    "id": null,
+    "name": "the Orrinmouth assayers",
+    "relation": "customers",
+    "note": "have ordered forty flasks of spirit of nitre for the spring assay"
+   },
+   {
+    "id": null,
+    "name": "Ottick Pottlecombe",
+    "relation": "father",
+    "note": "clockmaker; receives cheerful letters with the explosions left out"
+   }
+  ],
+  "romance": {
+   "style": "oblivious",
+   "courtship": "none; if anyone courted her she would probably think they wanted reagents",
+   "when_attracted": "she is not looking for anyone and rarely notices interest",
+   "expectations": "a life with the still and the moths in it, and nobody who would mind the windows",
+   "openness": "open",
+   "boundaries": "no one who wants her to give up the work or move the furnace",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, says she is flattered and puzzled, and offers them a drink"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "sells from the door mornings, Moonday to Freyday; distils and tests from noon to late evening",
+  "leisure": "moths at the lamp, the corner curd stall, evenings with the cooper's family",
+  "rest": "her room above the still-house; sleeps late on Restday"
+ },
+ "hooks": [
+  "Marjory Thrupp, her landlord, has given Plimma until the end of summer to stop blowing out the workshop windows or leave; Plimma has drawn a sprung oak blast shutter instead, and needs a smith who will forge the springs to her drawing.",
+  "The Orrinmouth assayers have ordered forty flasks of spirit of nitre from Plimma for the spring assay, the largest order she has ever had; the reaction that makes it is the one that blew out her windows the last time, and the landlord's deadline still stands."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: work aprons and plain dresses, workshop scenes; nothing about her is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-plimma-stillmore.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long waxed-leather apron, scorched at the hem, over a brown linen smock with the sleeves pushed up under leather sleeve guards, a short grey wool skirt, thick wool stockings and wooden clogs; a pair of smoked-glass spectacles in a leather mask pushed up on her forehead.",
+    "environment": "the Stillmore still-house, a brick furnace, a copper still and racks of glass retorts and stoppered jars with neat labels, a new pane of glass in the window",
+    "pose": "standing beside the still with a labelled jar held up to the light, other hand on the bench",
+    "expression": "bright and delighted, eyes wide",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "furnace glow from one side, daylight from the new window",
+    "constraints": [
+     "copper red hair bundled up with a pencil through it",
+     "singed uneven eyebrows",
+     "smoked-glass spectacles pushed up on the forehead"
+    ],
+    "negative": [
+     "magic sparkles",
+     "explosion",
+     "potion bottles with glowing liquids"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-plimma-stillmore.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long waxed-leather apron, scorched at the hem, over a brown linen smock with the sleeves pushed up under leather sleeve guards, a short grey wool skirt, thick wool stockings and wooden clogs; a pair of smoked-glass spectacles in a leather mask pushed up on her forehead.",
+    "environment": "her bench by the furnace, the brass purity balance on a padded cloth, small weights in a row, a stoppered jar of clear spirit",
+    "pose": "adding a tiny brass weight to the balance pan with tweezers, lips moving",
+    "expression": "intent concentration, tongue at the corner of the mouth",
+    "framing": "waist up, close on the bench",
+    "lighting": "steady daylight from the window",
+    "constraints": [
+     "brass balance and grain weights",
+     "labels on every jar"
+    ],
+    "negative": [
+     "glowing liquids",
+     "modern lab glassware"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her trade testing reagent purity by weight before sale (personality.principles, abilities.skills)."
+   },
+   {
+    "id": "npc-plimma-stillmore.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A green wool dress with a tight bodice and sleeves rolled to the elbow, a darned yellow shawl knotted at the waist, grey stockings and soft leather shoes; a pencil pushed through her hair.",
+    "environment": "her room above the still-house in the morning, a small table covered in written figures, a mug and the end of a loaf",
+    "pose": "sitting cross-legged on the chair writing figures on the table itself with a pencil",
+    "expression": "absent and happy, mouth full",
+    "framing": "full figure in a cluttered small room",
+    "lighting": "morning sun through a small window",
+    "constraints": [
+     "figures written on the tabletop",
+     "pencil in hand"
+    ],
+    "negative": [
+     "luxury",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of writing figures on the nearest surface and her room above the workshop (personality.habits, schedule.rest).",
+    "wardrobe_change_reason": "Breakfast comes before the apron goes on, so she is still in her green dress (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-plimma-stillmore.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A green wool dress with a tight bodice and sleeves rolled to the elbow, a darned yellow shawl knotted at the waist, grey stockings and soft leather shoes; a pencil pushed through her hair.",
+    "environment": "her room at night, an oil lamp on the sill with moths circling, shallow wooden boxes of pinned moths with tiny labels",
+    "pose": "cupping a pale moth in both hands at the lamp, peering through her fingers",
+    "expression": "hushed, wondering stillness",
+    "framing": "waist up at the window",
+    "lighting": "warm lamplight against a dark window",
+    "constraints": [
+     "shallow boxes of labelled moths",
+     "oil lamp on the sill"
+    ],
+    "negative": [
+     "butterflies in daylight",
+     "magic light"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her hobby of catching, pinning and labelling moths at her lamp (living.hobby).",
+    "wardrobe_change_reason": "The leather apron stays in the still-house; upstairs after dark she is in her green dress (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-plimma-stillmore.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long waxed-leather apron, scorched at the hem, over a brown linen smock with the sleeves pushed up under leather sleeve guards, a short grey wool skirt, thick wool stockings and wooden clogs; a pair of smoked-glass spectacles in a leather mask pushed up on her forehead.",
+    "environment": "the still-house just after a blast, the window frame empty, glass glittering on the floor and the yard outside, a thin haze of white vapour",
+    "pose": "standing in the middle of the room holding a broom, spectacles askew, soot on one cheek",
+    "expression": "caught between a rueful laugh and real alarm",
+    "framing": "full figure",
+    "lighting": "hazy daylight through the empty window",
+    "constraints": [
+     "no injuries",
+     "soot and glass, nothing on fire"
+    ],
+    "negative": [
+     "fire",
+     "blood",
+     "cartoon explosion"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-plimma-stillmore.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A green wool dress with a tight bodice and sleeves rolled to the elbow, a darned yellow shawl knotted at the waist, grey stockings and soft leather shoes; a pencil pushed through her hair.",
+    "environment": "the corner of Cooper's Rise, a curd stall with a hot pan, a cooper's yard with barrels behind, neighbours passing",
+    "pose": "buying a paper cone of fried curds, chatting to the stallholder with her free hand waving",
+    "expression": "cheerful and animated",
+    "framing": "full figure in the street",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "ordinary street crowd, no named companions",
+     "paper cone of curds"
+    ],
+    "negative": [
+     "night",
+     "rain"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her favourite food from the corner stall and her standing on Cooper's Rise (living.food, personality.social).",
+    "wardrobe_change_reason": "She changes out of the scorched apron before going down the street to the stall (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-plimma-stillmore.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Her one good dress: dark blue wool, its collar and cuffs of starched white linen, a pewter brooch shaped like a retort, clean stockings, polished shoes and a fresh linen cap that does not quite hold her hair down.",
+    "environment": "the panelled counting room of a dyers' hall, bolts of dyed cloth on shelves, a clerk at a high desk",
+    "pose": "standing very straight with her padded balance case in both hands, trying not to fidget",
+    "expression": "earnest and slightly uncomfortable in good clothes",
+    "framing": "full figure",
+    "lighting": "clear indoor daylight",
+    "constraints": [
+     "pewter retort brooch",
+     "hair escaping the linen cap"
+    ],
+    "negative": [
+     "ballroom",
+     "jewels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her one good dress to deliver an order to a dyers' hall (wardrobe.formal)."
+   },
+   {
+    "id": "npc-plimma-stillmore.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long waxed-leather apron, scorched at the hem, over a brown linen smock with the sleeves pushed up under leather sleeve guards, a short grey wool skirt, thick wool stockings and wooden clogs; a pair of smoked-glass spectacles in a leather mask pushed up on her forehead.",
+    "environment": "the still-house yard, a heavy oak shutter frame with drawn springs chalked on it propped against the wall, her paper drawing pinned beside it",
+    "pose": "kneeling by the frame, measuring with a cord and comparing it to the drawing",
+    "expression": "hopeful, determined, a pencil in her teeth",
+    "framing": "full figure, three-quarter view",
+    "lighting": "bright midday light in the yard",
+    "constraints": [
+     "the shutter frame unfinished, no springs yet",
+     "drawing pinned to the wall"
+    ],
+    "negative": [
+     "finished machinery",
+     "explosion"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her blast shutter design and the landlord's deadline (history.facts local, living.immediate_concern)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00305"
+}

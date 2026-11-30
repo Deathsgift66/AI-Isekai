@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-overpowered-character-who-doesnt-know-it",
+   "source_digest": "d09bfe3605593a49b092c67d07637f64ac629e5160b1d3f662cf433570dd6e2d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:17:31+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Overpowered Character Who Doesn't Know It: 24 people. Source: 'Three per motif; actual exceptional ability and believable ignorance'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened. Strengthened here: gendered_motif_women >= 3 from gendered motif(s) 'modest swordswoman' at their motif minimums (gendered titles preserve role meaning).",
+    "demographics_and_maturity": "Apparent-age column '20\u201365' is a plain range, now a hard bracket appearance.apparent_age between 20/65 (NPC-18/19), with the gte 20 adult floor. Quotas: gendered_motif_women >= 3 [identity.gender in female/woman].",
+    "canonical_species_and_world_features": "Species mapping 'general adult species' is favoured guidance, not a hard rule; actual canonical species/kindred required. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [3, 3, 3, 3, 3, 3, 3, 3] (sum 24 of 24) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 3 from gendered motif(s) 'modest swordswoman' at their motif minimums (gendered titles preserve role meaning)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

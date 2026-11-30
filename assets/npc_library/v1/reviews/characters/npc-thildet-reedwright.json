@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-thildet-reedwright",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:39:59+00:00",
+ "content_hash": "19f83a97dec40f474c59eac23b69d66234a14ee976ebfc90dbb9c22b9a6e61c7",
+ "contracts": {
+  "s40-villain-seeking-redemption": "5be0ccf6439c9488d7a559c070ddb03cefa26f5583595df7e99035d5498f923d"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Biography says her mother's death 'left her alone' though a younger brother exists (-1 continuity; reads as living alone, not a contradiction). Signature: confession at the reeve's door, defining established moment. Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-villain-seeking-redemption": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Carried the lamp at the Eddercombe granary fire on Spalding's orders, confessed and works unpaid (facts 1-2); former cult follower seeking redemption.",
+   "source_standard_evidence": "Adult human woman apparent 38. Motif 'former cult follower' (index 5).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

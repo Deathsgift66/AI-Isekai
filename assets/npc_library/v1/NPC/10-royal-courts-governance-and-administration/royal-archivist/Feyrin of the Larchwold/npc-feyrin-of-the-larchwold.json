@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-feyrin-of-the-larchwold",
+ "status": "complete",
+ "identity": {
+  "full_name": "Feyrin of the Larchwold",
+  "preferred_name": "Feyrin",
+  "titles": [
+   "Keeper of the Crown Archive"
+  ],
+  "pronunciation": "FAY-rin of the LARCH-wold",
+  "aliases": [
+   "the Keeper",
+   "Master Feyrin"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 260,
+  "age_class": "long_lived",
+  "life_stage": "adult",
+  "species": "wood_elf",
+  "culture": "wood elf band, long settled in a human capital as royal archivist",
+  "origin": "born in the Larchwold band's canopy town in the forest north of Halvering; came to the capital at a hundred and fifty as a treaty clerk and never went back",
+  "social_class": "middling; a salaried crown officer with rooms in the archive tower",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "occupation": "royal archivist: keeper of the crown archive of Halvering",
+  "roles": [
+   "s10-royal-archivist"
+  ],
+  "engine_role": "scribe",
+  "faction": "the crown archive of Halvering",
+  "languages": [
+   "Common",
+   "Wood elven (the Larchwold speech)",
+   "the old chancery hand and formulas of Halvering"
+  ],
+  "tier": "named",
+  "orientation": "attracted to men",
+  "placement": {
+   "settlements": [
+    "capital",
+    "court"
+   ],
+   "site": "the old archive tower beside the palace of Halvering: twelve floors of presses and rolls, a reading room on the ground floor, his rooms at the top",
+   "availability": "in the archive from before dawn to dusk every day but Restday; in the palace orchard at first light in autumn; in his rooms at the top of the tower at night",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 47,
+  "height_cm": 178,
+  "build": "tall, lean and narrow, light on his feet, with long thin arms",
+  "body_build": "lean",
+  "proportions": "long-legged and long-fingered, a narrow chest, a long neck",
+  "skin": "green-bronze, darker at the knuckles, fine lines at the eyes and across the brow",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "dark brown",
+   "length": "long, to the middle of the back",
+   "texture": "fine and straight",
+   "style": "one long braid down his back with three small dark larch-wood beads braided into it near the nape, the band's tokens of the dead"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "long, narrow and deep-set, often half closed as if reading something far off"
+  },
+  "face": {
+   "structure": "narrow and flat-cheeked, the bones close under the skin",
+   "brows": "thin, dark and slanting",
+   "nose": "long, straight and narrow",
+   "lips": "thin, quiet mouth",
+   "jaw": "narrow, smooth jaw and pointed chin"
+  },
+  "facial_hair": "none",
+  "grooming": "washes his hands in cold water before he touches any roll and dries them on a linen cloth at his belt",
+  "species_features": "wood elf: long pointed ears, green-bronze skin, the braid with larch-wood tokens of the dead",
+  "marks": [
+   "a pale band of skin round the left forefinger where he wore a ring for a century and took it off"
+  ],
+  "posture": "stands very still with his hands tucked into the robe's armholes; walks soundlessly between the presses",
+  "accessories": [
+   "a ring of iron archive keys on his belt",
+   "a wax tablet and stylus",
+   "round reading lenses on a cord",
+   "three larch-wood beads in his braid"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "green",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A tall, lean wood elf man who looks about forty-seven, 178 cm, long-legged and long-fingered with a narrow chest. Green-bronze skin lined at the eyes and brow; a pale band round the left forefinger where a ring once sat. Long dark brown hair in one braid down his back, three small dark larch-wood beads braided in at the nape. Narrow deep-set green eyes, often half closed, under thin slanting brows; a narrow face, flat-cheeked and pointed at the chin, with a straight nose, a thin quiet mouth and long pointed ears. He wears a sleeveless moss-green wool robe over a high-necked linen tunic, grey felt slippers, a plaited bast belt with iron keys and a wax tablet, and round reading lenses on a cord.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+  "work": "the same robe with linen over-sleeves and thin cotton gloves for handling the oldest rolls",
+  "travel": "a long grey hooded cloak of felted wool and soft boots, for the walk to the palace",
+  "formal": "the crown archivist's gown of dark blue wool with the crown archive's silver key badge on the breast, worn when he brings a roll before the council",
+  "combat": null,
+  "seasonal": "a sheepskin-lined over-robe in winter, when he keeps no fire in the archive",
+  "palette": "moss green, grey, undyed linen, dark blue for council",
+  "materials": "wool, linen, felt, plaited bast",
+  "quality": "plain, sound and decades old",
+  "customs": "wood elven cut, the bast belt and braid tokens of the Larchwold, the crown badge for council",
+  "upkeep": "brushes his robe for dust every evening and has it made new once a reign"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "knowledge kept whole: the archive as it was given to him, every roll at its mark",
+   "the order of the archive, which outlasts chancellors and kings",
+   "his word to the crown office, not to whoever holds it this year"
+  ],
+  "fears": [
+   "the archive damaged or broken up after he is gone",
+   "being made to choose openly between the crown he serves and the records he keeps"
+  ],
+  "goals": {
+   "short": [
+    "keep the Wrenholm deeds safe without refusing the chancellor in so many words",
+    "stop the move of the oldest rolls to the new chancery cellars"
+   ],
+   "long": [
+    "finish the full catalogue of the archive, which he has been revising for ninety years",
+    "train a keeper who will not let a chancellor lose anything"
+   ]
+  },
+  "motivation": "He has watched four reigns try to edit the past and believes his only real duty is to leave it where it was put.",
+  "principles": [
+   "every roll at its mark",
+   "a record is not the property of whoever it embarrasses",
+   "say only what is true, and no more of it than you must"
+  ],
+  "strengths": [
+   "knows the shelf mark and contents of nearly every roll in a twelve-floor archive",
+   "patient enough to outwait a chancellor",
+   "exact about provenance: who wrote a thing, when, and who has touched it since"
+  ],
+  "weaknesses": [
+   "avoids an open refusal and answers with careful half-truths instead",
+   "has trained no successor in ninety years, because no one was careful enough",
+   "takes almost no part in the life of the court or the city"
+  ],
+  "habits": [
+   "gives the shelf mark of anything mentioned in his hearing, a roll, a law or a city",
+   "washes his hands in cold water before touching any roll",
+   "walks every floor of the archive once at dusk, touching the end of each press"
+  ],
+  "humor": "very dry and very slow; a remark you understand an hour later",
+  "temperament": "quiet, patient and solitary; mild, exact and immovable",
+  "social": "known to the court clerks as the Keeper; respected, consulted and never invited",
+  "authority": "unfailingly courteous to every chancellor and quietly outlasts them",
+  "strangers": "asks what they are looking for, then which year, then gives them a shelf mark",
+  "kin": "the Larchwold band sends a runner each spring with news; he writes back briefly and has not been home in a hundred and ten years",
+  "threatened": "becomes still and courteous and says less",
+  "embarrassed": "cleans his reading lenses",
+  "fortune": "spends on lamp-free light: good windows, oiled linen for the presses, cotton gloves; sends the rest north to the band",
+  "public_face": "The old elven Keeper of the crown archive, who has a shelf mark for everything and has never once been seen in a hurry.",
+  "private_self": "A forest elf who left his band to witness one treaty, found that paper lasts longer than people, and has spent ninety years choosing rolls over the living without ever quite admitting it.",
+  "contradiction": "He holds that a record belongs at its mark and must never be lost, yet to save the Wrenholm deeds from the chancellor he has put them where no catalogue will find them, which is as good as losing them if he dies.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "order",
+    "loyalty"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "gives the shelf mark of anything mentioned"
+  },
+  "temperament_tags": [
+   "quiet",
+   "professional_reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "calm and remote, faintly uneasy since the chancellor's request"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to leave the crown archive whole, catalogued and in careful hands"
+   },
+   "immediate_concern": "the Wrenholm deeds and the chancellor who asked him to lose them",
+   "long_term_concern": "the move of the archive to the new chancery and the damp in its cellars",
+   "everyday_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "answers a hard question with a precise true sentence that avoids it"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps the archive's knowledge in his own head and has trained no one"
+   },
+   "fear_tags": [
+    "being_replaced",
+    "change"
+   ],
+   "value_tags": [
+    "knowledge",
+    "order",
+    "duty"
+   ],
+   "possession": "the round reading lenses on a cord, ground for him by a gnome lens-maker seventy years ago and re-set three times",
+   "food": {
+    "favourite": "crab-apples, sour and hard, eaten from the palace orchard in autumn",
+    "disliked": "bread hot from the oven, whose steam he says he can smell on a roll a week later"
+   },
+   "hobby": "gathering a leaf from every tree in the palace gardens each year, drying it flat between boards and cataloguing it with a shelf mark in a herbarium of his own",
+   "opinion": "A chancellor lasts six years. A deed lasts six hundred, if no one is clever about it.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "an officer asking for a record to be lost or changed"
+    },
+    {
+     "tag": "mess",
+     "text": "a roll put back at the wrong mark"
+    }
+   ],
+   "boundaries": "no food, drink or flame above the reading room; nobody goes up the tower stairs without him",
+   "life_outside": "the palace orchard at first light, the herbarium, the spring runner from the band, his evening walk through every floor"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "archive keeping: provenance, classification and preservation of rolls, charters and deeds",
+   "reading every chancery hand Halvering has used in two hundred years",
+   "the Larchwold forest treaty and the crown's land grants",
+   "cataloguing"
+  ],
+  "limits": [
+   "knows what is in the archive, not what the court does not write down",
+   "no authority over what the chancellor orders, only over where a roll sits",
+   "long years in a tower: he is slow with people, horses and anything outside"
+  ]
+ },
+ "history": {
+  "biography": "Feyrin was born in the canopy town of the Larchwold band in the forest north of Halvering. At a hundred and fifty he came to the capital as the band's clerk to witness the renewal of its forest treaty with the crown, and when the treaty was sealed he stayed, first as a copyist in the crown archive and then, at a hundred and seventy, as its keeper. He has kept the archive for ninety years through four reigns, and has outlasted every chancellor who wanted part of it burned, by finding a reason to wait until they were gone. In his first winter as keeper he took off the band ring he had worn for a century, because he understood he was not going home, and hung it on a nail above the north window of his rooms, where it still hangs. This spring the new chancellor, Aubrine Mansard, asked him in private to lose the deeds of Wrenholm, an eyot in the river below the palace that the ferrymen's guild holds by an old deed of gift and that the Mansard family claims by a later grant. He did not refuse.",
+  "facts": [
+   {
+    "text": "Feyrin has kept the crown archive of Halvering for ninety years, through four reigns, and has outlasted every chancellor who wanted part of it burned.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "This spring the chancellor, Aubrine Mansard, asked Feyrin in private to lose the deeds of Wrenholm, the river eyot the ferrymen's guild holds by an old deed of gift and the Mansard family claims by a later grant.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Feyrin has shelved the Wrenholm deeds among the bridge-toll accounts of the same year under a shelf mark that looks correct, and has written to the chancellor's clerk that the deeds are not at their mark, which is true; he has told no one where they are.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "The ferrymen's guild has asked to see the Wrenholm deeds before the crown's court hears the dispute this autumn.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In Feyrin's ninety years the only fire in the archive was a lamp knocked over in the reading room, which he put out with his sleeve.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In his first winter as keeper, ninety years ago, Feyrin took off the Larchwold band ring he had worn for a century and hung it on a nail above the north window of his rooms, facing the forest; it still hangs there.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The crown means to move the archive to the new chancery across the river beginning next spring; Feyrin has measured the damp in the chancery cellars and reckons a ninth of the oldest rolls would not survive three years there, and he has been told the move goes ahead.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the Keeper: older than the palace's newest wing, slow, courteous and impossible to hurry; the only man who knows where everything is",
+  "resources": "the keys of the crown archive, a crown salary, rooms at the top of the tower, ninety years of the court's paper in his head",
+  "problems": [
+   "the Wrenholm deeds",
+   "the chancellor",
+   "the ferrymen's guild",
+   "the move to the chancery cellars",
+   "no successor"
+  ]
+ },
+ "speech": {
+  "formality": "formal, quiet and exact",
+  "vocabulary": "shelf marks, presses, rolls, provenance; the old chancery formulas",
+  "sentence_len": "short",
+  "tempo": "slow, with long pauses",
+  "directness": "precisely true and often evasive",
+  "politeness": "unfailingly courteous",
+  "humor": "very dry, slow",
+  "accent": "Larchwold elven, soft consonants, every vowel long",
+  "gestures": [
+   "gives a shelf mark and points up the stairs to its floor",
+   "cleans his reading lenses while he thinks"
+  ],
+  "jargon": [
+   "at its mark",
+   "the press",
+   "the roll",
+   "provenance",
+   "a fair hand"
+  ],
+  "angry": "very slow and very polite",
+  "frightened": "gives more shelf marks",
+  "excited": "fetches the roll himself, quickly",
+  "shifts": {
+   "authority": "courteous and noncommittal",
+   "friends": "drily talkative",
+   "family": "brief and formal",
+   "strangers": "helpful in shelf marks, not in anything else"
+  },
+  "samples": [
+   "The bridge charter? Seventh floor, east press, fourth shelf, roll nine. Wash your hands first. The basin is by the stair.",
+   "Chancellor, the deeds are not at their mark. I have written so to your clerk. If you would like me to look again, I shall look again.",
+   "Ninety years. Four kings. Eleven chancellors. They all wished to burn something, and I waited every one of them out. Damp cannot be waited out."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married or partnered. His parents and two sisters live in the Larchwold band's canopy town in the forest north of Halvering; the band sends a runner each spring and he writes back. Three of his kin have died in his years in the capital, and their tokens are in his braid. None is in the library.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Aubrine Mansard",
+    "relation": "chancellor of Halvering",
+    "note": "asked him to lose the Wrenholm deeds"
+   },
+   {
+    "id": null,
+    "name": "the ferrymen's guild",
+    "relation": "holders of Wrenholm",
+    "note": "have asked to see the deeds"
+   },
+   {
+    "id": null,
+    "name": "the Larchwold band",
+    "relation": "his people",
+    "note": "a runner each spring"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "the Larchwold way, if he ever did: a gift of a braided cord left where the other will find it, and years of saying nothing more",
+   "when_attracted": "not looking; he says he gave his attention to the archive ninety years ago and has not had it back",
+   "expectations": "none",
+   "openness": "closed",
+   "boundaries": "single and not seeking; does not discuss his private life",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "courteously relieved"
+  }
+ },
+ "schedule": {
+  "work": "the archive from before dawn to dusk every day but Restday; the reading room for visitors after noon; the council when a roll is called for",
+  "leisure": "the palace orchard at first light; the herbarium; the evening walk through every floor",
+  "rest": "his two rooms at the top of the archive tower; Restday among the orchard trees with a book"
+ },
+ "hooks": [
+  "The chancellor, Aubrine Mansard, asked Feyrin in private to lose the deeds of Wrenholm, the river eyot the ferrymen's guild holds by an old deed of gift and the Mansard family claims; Feyrin has shelved them among the bridge-toll accounts under a mark that looks correct, written that they are not at their mark, and told no one where they are, while the ferrymen's guild has asked to see them before the crown's court hears the dispute this autumn.",
+  "The crown means to move the archive to the new chancery across the river beginning next spring; Feyrin reckons a ninth of the oldest rolls would not survive three years in its damp cellars, and he has been told the move goes ahead."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an elderly-looking elven archivist at work and in the palace gardens.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-feyrin-of-the-larchwold.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "the inside of a tall stone archive tower: tiers of wooden presses packed with rolls and bound charters, a spiral stair, dust in a shaft of window light",
+    "pose": "standing still between two presses with his hands tucked into the robe's armholes",
+    "expression": "calm, remote, faintly enquiring",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "a single shaft of daylight from a high window",
+    "constraints": [
+     "long pointed ears",
+     "green-bronze skin",
+     "long dark brown braid with three larch-wood beads",
+     "green eyes",
+     "reading lenses on a cord"
+    ],
+    "negative": [
+     "candles",
+     "magic glow",
+     "bow and arrows"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The moss-green robe with linen over-sleeves and thin white cotton gloves.",
+    "environment": "an archive reading table by a window, a very old roll partly unrolled and weighted with smooth stones",
+    "pose": "bending close over the roll with the reading lenses on, one gloved finger hovering above a line",
+    "expression": "absorbed and exact",
+    "framing": "waist up",
+    "lighting": "bright window light",
+    "constraints": [
+     "writing illegible",
+     "no flame near the roll"
+    ],
+    "negative": [
+     "ink spills",
+     "food or drink"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Over-sleeves and cotton gloves for handling the oldest rolls (wardrobe.work).",
+    "life_basis": "Archive keeping and provenance work (abilities.skills, schedule.work)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "a palace orchard at first light in autumn, old gnarled crab-apple trees, fallen fruit in the grass",
+    "pose": "standing under a crab-apple tree biting into a small hard apple",
+    "expression": "quietly content, eyes half closed",
+    "framing": "full figure",
+    "lighting": "low cold gold dawn light",
+    "constraints": [
+     "small sour crab-apples"
+    ],
+    "negative": [
+     "crowd",
+     "courtiers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Crab-apples in the palace orchard at first light (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "his small room at the top of the tower, a heavy book press, sheets of pressed leaves laid out on a table with small paper labels",
+    "pose": "laying a pressed leaf on a sheet and writing a tiny shelf mark beside it",
+    "expression": "absorbed and pleased",
+    "framing": "waist up",
+    "lighting": "late afternoon window light",
+    "constraints": [
+     "pressed leaves of several trees",
+     "labels illegible"
+    ],
+    "negative": [
+     "flowers in vases"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His herbarium of the palace gardens' trees (living.hobby)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "a dim floor of the archive at dusk, a press of bound bridge-toll accounts, one ledger standing a fraction proud of the others",
+    "pose": "standing with two fingers resting on the spine of the ledger that stands proud, not pushing it in",
+    "expression": "troubled and still, lips pressed together",
+    "framing": "waist up",
+    "lighting": "fading dusk light",
+    "constraints": [
+     "ledger spines unlabelled"
+    ],
+    "negative": [
+     "tears",
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Wrenholm deeds hidden among the bridge-toll accounts (history.facts secret)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "the archive reading room in the afternoon, two ferrymen in river coats and a clerk at the counter, a big catalogue open",
+    "pose": "behind the counter answering the ferrymen with one long finger on the catalogue",
+    "expression": "courteous and carefully neutral",
+    "framing": "waist up, visitors across the counter",
+    "lighting": "window light",
+    "constraints": [
+     "visitors ordinary river folk"
+    ],
+    "negative": [
+     "argument with weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The ferrymen's guild asking to see the Wrenholm deeds (history.facts local)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The crown archivist's dark blue wool gown with the silver key badge of the crown archive on the breast, over the linen tunic.",
+    "environment": "a council chamber, a long table of councillors in dark robes, a roll laid open before them",
+    "pose": "standing at the end of the table having laid down the roll, hands folded into his sleeves",
+    "expression": "impassive and patient",
+    "framing": "full figure",
+    "lighting": "daylight from tall windows",
+    "constraints": [
+     "councillors indistinct"
+    ],
+    "negative": [
+     "crown on his head"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The archivist's gown and badge for bringing a roll before the council (wardrobe.formal).",
+    "life_basis": "Bringing rolls before the council (schedule.work)."
+   },
+   {
+    "id": "npc-feyrin-of-the-larchwold.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long sleeveless robe of moss-green wool over a high-necked undyed linen tunic with narrow sleeves, soft grey felt slippers for the archive floors, a broad belt of plaited bast hung with a ring of iron keys and a wax tablet, and a pair of round reading lenses on a cord round his neck.",
+    "environment": "his bare room at the top of the archive tower on a winter night, a narrow north window with frost on the panes and the dark line of forest far off, an iron nail driven into the wall above the window",
+    "pose": "reaching up to hang a plain wooden band ring on the nail, the other hand resting on the cold sill",
+    "expression": "quiet and settled, a decision made, no tears",
+    "framing": "half figure from the side, the window and the nail in frame",
+    "lighting": "cold moonlight through the window, no lamp",
+    "constraints": [
+     "plain wooden ring",
+     "iron nail above the window",
+     "forest a dark line in the distance",
+     "same apparent age as the master portrait"
+    ],
+    "negative": [
+     "tears",
+     "jewellery box",
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Taking off the Larchwold band ring in his first winter as keeper and hanging it above the north window (history.biography, history.facts private), the moment he chose the archive over going home; established."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00506"
+}

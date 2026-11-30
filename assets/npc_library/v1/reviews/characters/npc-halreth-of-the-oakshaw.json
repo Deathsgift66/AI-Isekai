@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-halreth-of-the-oakshaw",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:10:44+00:00",
+ "content_hash": "da457fd1f15d6cec3be5f17e4072525af0f5c9af5257484a98a8cba775e91e2d",
+ "contracts": {
+  "s25-gamekeeper": "51ba59de2c020a6c9e594532b2f1cba6a0c0df620ae5e736d43f63ee732a3208"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-3-premise-uurda",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated the Uurda/Halreth flag (both first hooks: a powerful client presses a harmful plan against the expert's judgement): not a substantial duplicate. The shared element is the ordinary occupational conflict of any keeper or guide; the mechanisms (spring deer count vs cornice week), relationships (heir with delegated authority vs paying client with a rival guide engaged), second hooks (concealed poacher knot vs promised ridge beam), flaws and motivations all differ. No rewrite required."
+  },
+  {
+   "id": "b5-3-sidename",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side given name Sunniva is also Stenvar Gerlaksen's mother (batch 5, family note only): two profiles, within the limit; noted for author B."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s25-gamekeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Tirlow Chase sixty years under the Oakshaw compact; spring count, pheasant coverts, winter feeding (facts[0-2]).",
+   "source_standard_evidence": "Motif 'wood elf wildlife steward'; right to question, not judge; poachers go to the baron's court (abilities.limits).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

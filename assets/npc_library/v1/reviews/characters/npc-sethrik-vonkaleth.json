@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-sethrik-vonkaleth",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:12:31+00:00",
+ "content_hash": "9e5632cb625a8b43a85cd97bb05f93752f1853eb21c0eadcda25a0c56d41f966",
+ "contracts": {
+  "s06-ancient-magic-professor": "62c9e4e53a8f631f7ce281811a5a358f4073585f39eb0c4121cfdd0b9ab514fe"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "others[1] calls the Ilvenketh text 'the Ninth Descent grammar' while fact 3 calls it 'the old-tense grammar'; 'Descent' is an established world convention (Fourth Descent, Nine Descents) so this reads as the grammar's name, not a contradiction; scored down one point for continuity."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-ancient-magic-professor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Thirty-two years lecturing on the under-road spell grammars at Thornwick; reads the Founders' Ward as a keep-out/keep-in binding hinging on a worn tense-marker; refuses to read a surveyor's door to order.",
+   "source_standard_evidence": "Adult dark elf man, apparent 50 (30-65); dark elf under-road historian; provenance and stated certainty (six parts in ten); no secret ultimate spell (limits say so).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

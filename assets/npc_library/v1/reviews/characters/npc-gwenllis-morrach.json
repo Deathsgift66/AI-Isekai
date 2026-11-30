@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-gwenllis-morrach",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T21:13:06+00:00",
+ "content_hash": "7b9d760c2d392a4040a2c8709ecfff9ee98bfb073c9dbfd5de98f1624687f43b",
+ "contracts": {
+  "s28-fisherman-fisherwoman": "dbbadb78507b62774a7f11e8e4d0916912fc70ab65c63ecb040c819ff541435c"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Dealer renamed Iestyn Pentreath; no longer echoes batch-1 Gwennol Brannach."
+  },
+  {
+   "id": "west-steading",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'<name> steading' is the west culture's farm form; three west women use it with different lives; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-fisherman-fisherwoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Inshore fisher working the Skerran Ledges alone from the Gull's Foot for five years; sells off the Porthelyg shingle before the market bell.",
+   "source_standard_evidence": "Hardworking female fisher (motif 1): grounds, gear, seasonal catch, market and the shingle right documented; no guaranteed catch.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

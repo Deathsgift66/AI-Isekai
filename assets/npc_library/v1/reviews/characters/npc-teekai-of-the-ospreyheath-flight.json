@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-teekai-of-the-ospreyheath-flight",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:46:29+00:00",
+ "content_hash": "70140741fbb10e68602fb8d44136fdcc18960525e1558bf508b2904897b8154e",
+ "contracts": {
+  "s17-spellbook-binder": "06502ea564432a2ebd892bfacb22ecd2979ce8aa955e64c4a6fbed72870520d5",
+  "s41-catastrophically-clumsy-genius": "9b5f8a092e443aaed68410a349c288330469f18ce1370620bf87a79ef4469c20"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-pollo-stitchley (0.163) is only a shared occupational accomplishment (a rebinding after a disaster). Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ages: glided inland at 16, eight years apprentice, three as conservator, 27."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-spellbook-binder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Conservator of bindings at the Lamp College for three years after eight as apprentice; rebound the Quellmoor Grimoire (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 3 female enchanted-book conservator: re-sewing wards into bindings, the Mossendew Codex clasps (facts[2]).",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s41-catastrophically-clumsy-genius": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The overlay lives inside the same bindery: brilliant at the frame, she drops and loses everything else and names each spill (personality.habits, facts[4]).",
+   "source_standard_evidence": "Motif 3 forgetful artisan: the lost Codex clasp she has told no one of (facts[3]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-nasruma-sufan",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:17:19+00:00",
+ "content_hash": "6372f94c8f363ceb35a4d40a02288b3eefa200cb737ead3d48ba25b88c90a9fc",
+ "contracts": {
+  "s34-retired-soldier": "d2a3860a8c0e74ffa907fbe659d2601d91fa633077cb6f9255e2d7185f092d4c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 1 re-review): canonical weekdays only; every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons and saturated lists checked against the fix edits; new side/place names cleared with namecheck.py (no sound-alike); validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "kin line now marching games she will not call drill (agrees with the under-fifteen boundary); dislike now raw oysters from her wedding day; hobby now the levy fife for harbour children, unique in the library. Fix round 1 defects (batch4/review/fix1_*.json) verified fixed in substance; no new defect introduced."
+  },
+  {
+   "id": "accepted-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Oysters are disliked in a few harbour profiles; her reason (ill on her wedding day) is her own: accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-soldier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired levy sergeant who drills Qasreya's volunteer watch unpaid (facts[0]).",
+   "source_standard_evidence": "Actual service record, pension, discharge age and present civic role; motif 2.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-rodana-coldfallow",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:56:31+00:00",
+ "content_hash": "2c5731b743cdd1e303d6bf8a9ab7aadd254fccf0ef2b386fa24ecace92a2ec58",
+ "contracts": {
+  "s13-bounty-hunter": "f9949cf9ab0ceaa2e37e1ee9973efa3cf5703eea4965f62b0249bd21ddaf2911",
+  "s44-former-party-members-with-unresolved-conflict": "20ed9c7bfab52404e0ac1177509ddf0621344eed1a9b0bdecbec32ddcd8b9d66"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ingot arithmetic now agrees with Hjalti Gestsen: tenth of eight ingots, two each, Rodana's two sent back (facts[1]). 20+12=32, six years since, licensed a year later = five years: checked. Slot 08 is a habit scene where accomplishments exist (-1 technical). Forearm bite scar shared with Godith Tolhurst (different cause and arm): ordinary. Pair u00605 not re-recorded: Hjalti has no current approval."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-bounty-hunter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Licensed bounty taker of the Frontier Bench at Cauldmere for five years, thirty-one quarries (facts[0], facts[2], facts[4]).",
+   "source_standard_evidence": "Beastkin tracker motif: wolf-kindred scent tracking; adult apparent 38.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-former-party-members-with-unresolved-conflict": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Scout of the Vestgard company for twelve years with Hjalti; says he traded the chest for his post; sent her share back (facts[1], facts[3], facts[5]).",
+   "source_standard_evidence": "Reciprocal former_party_member link; disputed reward history motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

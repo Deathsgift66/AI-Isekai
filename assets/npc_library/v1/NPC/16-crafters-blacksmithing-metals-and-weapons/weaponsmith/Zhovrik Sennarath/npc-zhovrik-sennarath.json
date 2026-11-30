@@ -1,0 +1,554 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zhovrik-sennarath",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zhovrik Sennarath",
+  "preferred_name": "Zhovrik",
+  "titles": [],
+  "pronunciation": "ZHOV-rik sen-NAR-ath",
+  "aliases": [],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 150,
+  "life_stage": "adult",
+  "species": "dark_elf",
+  "culture": "dark elf under-city weapon house, working a surface forge",
+  "origin": "the forge-halls of House Sennarath in the under-city of Ithrazhe",
+  "social_class": "prosperous; an independent master bladesmith, still under a house secrecy clause",
+  "class_band": "prosperous",
+  "occupation": "weaponsmith (narrow blades to commission)",
+  "roles": [
+   "s16-weaponsmith"
+  ],
+  "engine_role": "smith",
+  "faction": "none openly; bound by the secrecy clause of his House Sennarath buy-out deed",
+  "languages": [
+   "Undercommon",
+   "Elvish",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "a shuttered forge in Lantern Close, below the cloth hall, Brenvane",
+   "availability": "at the forge from dusk until the small hours; sees buyers only by appointment, at the evening bell, Moonday to Freyday",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid",
+  "age_class": "long_lived"
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "height_cm": 178,
+  "build": "lean-waisted but heavily muscled through the shoulders, back and forearms from a century at the anvil",
+  "body_build": "muscular",
+  "proportions": "long-limbed, long narrow hands with flat hard calluses at the base of each finger",
+  "skin": "smooth blue-black, matte, with faint grey burn marks along the backs of both hands",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "slate-grey",
+   "length": "long",
+   "texture": "fine and straight",
+   "style": "drawn back tight and bound in a single tail wrapped in a strip of black leather"
+  },
+  "eyes": {
+   "color": "pale grey",
+   "shape": "long and narrow, heavy-lidded, always half-closed in daylight"
+  },
+  "face": {
+   "structure": "long and narrow, hollow under sharp cheekbones",
+   "brows": "thin, straight and slate-grey",
+   "nose": "long and straight with a narrow bridge",
+   "lips": "thin and level",
+   "jaw": "narrow and sharply angled"
+  },
+  "facial_hair": "none",
+  "species_features": "dark elf: long pointed ears, blue-black skin, slate-grey hair, pale eyes that narrow against the sun",
+  "marks": [
+   "a thin white scar along the right jaw from a snapped blade",
+   "grey burn marks on the backs of both hands"
+  ],
+  "posture": "very upright and very still, hands clasped behind his back",
+  "grooming": "exact: hair bound the same way every day, nails pared short, not a fleck of scale on him outside the forge",
+  "accessories": [
+   "a narrow black steel ring on the left thumb",
+   "a wide-brimmed black felt hat for daylight"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A tall dark elf man, 178 cm, lean-waisted but heavily muscled through the shoulders, back and forearms, with long narrow callused hands. Smooth matte blue-black skin, faint grey burn marks on the backs of both hands. Fine straight slate-grey hair drawn back tight into a single tail wrapped in black leather. Long narrow pale grey eyes under heavy lids, thin straight slate-grey brows, a long narrow face hollow under sharp cheekbones, a long straight nose, thin level lips, a narrow angled jaw with a thin white scar along the right side. Long pointed ears. He wears a sleeveless black leather jerkin over a charcoal silk shirt bound at the forearms, black trousers, soft boots and a grey-black hide apron.",
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A long charcoal wool coat buttoned to the throat over a black silk shirt, black trousers and soft boots, a wide-brimmed black felt hat in daylight.",
+  "work": "A close-fitting sleeveless black leather jerkin laced at the side over a charcoal silk shirt with the sleeves bound tight at the forearm, black wool trousers tucked into soft boots, and a long apron of grey-black hide.",
+  "travel": "the charcoal coat, a hooded black cloak and the felt hat; he travels at night when he can",
+  "formal": "A high-collared black silk coat cut to the knee, closed with steel hooks, with a narrow band of House Sennarath's slate-blue at the cuffs that he has never unpicked.",
+  "combat": "a narrow blade of his own making, worn only when he travels",
+  "seasonal": "the same coat all year; a black wool scarf in deep winter",
+  "palette": "black, charcoal, slate-grey, one band of slate-blue",
+  "materials": "silk, fine wool, black leather",
+  "quality": "costly, plain and exactly tailored",
+  "customs": "under-city craftsmen wear the house colour on the cuff for as long as a contract binds them",
+  "upkeep": "brushes his coat every night and has it relined every few years by the same tailor"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "his own rule: no blade made for a purpose he has not heard and accepted",
+   "keeping his word to the letter, even a word he regrets",
+   "his independence from any house"
+  ],
+  "fears": [
+   "another blade of his in a killer's hand",
+   "the house finding a breach of the clause"
+  ],
+  "goals": {
+   "short": [
+    "decide what to tell Ottiline Varr about the blade pattern she has asked for",
+    "finish a pair of fencing-hall practice blades by the end of Greening"
+   ],
+   "long": [
+    "outlast the secrecy clause and then decide whether to speak",
+    "be known in Brenvane as a bladesmith and not as a house deserter"
+   ]
+  },
+  "motivation": "He wants every blade he makes to go where he chose to send it, and nowhere else.",
+  "principles": [
+   "no commission without the buyer's own account of its use",
+   "never make the same pattern twice for two buyers",
+   "the clause is kept to the letter"
+  ],
+  "strengths": [
+   "pattern-welded narrow blades of great precision",
+   "tempering by colour in near darkness",
+   "reading a buyer's lies in a bargain"
+  ],
+  "weaknesses": [
+   "cold to the point of insult",
+   "unbending: will not bend a rule even when it costs him",
+   "trusts no one with anything that matters"
+  ],
+  "habits": [
+   "asks one question and waits in silence for the answer",
+   "draws a blade's profile in the air with one finger while thinking",
+   "keeps the shutters three-quarters closed by day"
+  ],
+  "humor": "almost never; when he does it is so dry that most buyers miss it",
+  "temperament": "cold, exact and patient; speaks seldom and means all of it",
+  "social": "no friends in Brenvane; the master of the Cendry fencing hall and his tailor are the closest he has",
+  "authority": "keeps every city ordinance exactly and gives officials nothing beyond what the ordinance requires",
+  "strangers": "one question about what they want the blade for, then silence",
+  "kin": "has had no word from House Sennarath since he bought out his contract; whether his mother's line still speaks his name he does not know",
+  "threatened": "goes very still and keeps his hands where the threat can see them, until it is too late to matter",
+  "embarrassed": "becomes more formal",
+  "fortune": "buys out the clause if the house would ever sell it",
+  "public_face": "The cold dark elf bladesmith of Lantern Close who makes the finest narrow blades in Brenvane and will not sell one to anyone who cannot say what it is for.",
+  "private_self": "A man who learned too late what one set of his blades was ordered for, spent most of a century's savings buying himself out of the house, and checks every new commission for that pattern.",
+  "contradiction": "He refuses any buyer who will not explain their purpose, yet he never asked the purpose of the one set that drove him from his house, and keeps the reason locked away from everyone.",
+  "engine": {
+   "values": [
+    "order",
+    "mercy",
+    "freedom"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "asks one question, then waits"
+  },
+  "temperament_tags": [
+   "cold",
+   "serious"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "calm, watchful and closed, more at ease in the dark hours"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to outlast the clause and stand free of House Sennarath entirely"
+   },
+   "immediate_concern": "Ottiline Varr has offered thirty gold for a blade in the exact pattern of the house set, and he has not answered her in twelve days",
+   "long_term_concern": "what House Sennarath will do if it ever decides his silence is not enough",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "treats buyers' first answers about their blades as lies until they prove otherwise"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps every important thing to himself, and so has no one to share the weight of it"
+   },
+   "fear_tags": [
+    "betrayal",
+    "losing_control"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "honour",
+    "independence"
+   ],
+   "possession": "a set of five small tempering files with bone handles, made in his first year as a journeyman of the house",
+   "food": {
+    "favourite": "salted blind cave-fish grilled over charcoal, which an under-city trader brings up once a season",
+    "disliked": "fresh fruit of any kind, which he says tastes of the sun"
+   },
+   "hobby": "growing pale cave mushrooms in the cellar under the forge, in trays he keeps damp and dark",
+   "opinion": "A blade bought without a reason is a blade bought for the wrong one.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a buyer whose stated purpose does not match the blade they ask for"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "anyone asking why he bought himself out of House Sennarath"
+    }
+   ],
+   "boundaries": "no commission without a stated purpose; no talk of his house; no visitors in daylight",
+   "life_outside": "his cellar mushrooms, the Cendry fencing hall where he watches the bouts, and long walks along the city walls after midnight"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "pattern-welded narrow blades: rapiers, stilettos, smallswords",
+   "tempering by colour in low light",
+   "hilt and guard fitting",
+   "judging a swordsman's reach and grip"
+  ],
+  "limits": [
+   "will not make heavy blades, axes or armour",
+   "poor at haggling; he names a price and leaves it",
+   "no friends to ask for help"
+  ]
+ },
+ "history": {
+  "biography": "Zhovrik was contracted at birth to House Sennarath, the weapon house of Ithrazhe beneath the mountains, and worked in its forge-halls from the age of twelve, rising to master of the narrow-blade bench. Nine years ago he learned what a set of blades he had forged under house contract had been used for, and asked to leave. The house would not release a master of the bench, so he bought out his contract with most of what he had saved in a century; the buy-out deed keeps him under the house's secrecy clause, so he keeps its name and may not speak of the set. He came up to the surface city of Brenvane, rented a shuttered forge in Lantern Close, and now makes narrow blades to commission only, for duellists, fencing masters and the occasional noble heir. Every buyer must tell him how they mean to use the blade, and he has turned away more than he has served. This spring a woman named Ottiline Varr offered him thirty gold for a narrow blade, and the pattern she drew for him is that of the house set; he has not answered her in twelve days.",
+  "facts": [
+   {
+    "text": "Makes narrow blades to commission only in Lantern Close, Brenvane, and turns away any buyer who cannot explain how they mean to use one.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Bought out his contract with House Sennarath nine years ago for most of his savings; the buy-out deed still holds him to the house secrecy clause, and he keeps his reasons for the buy-out to himself.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ottiline Varr has offered him thirty gold for a narrow blade in a pattern she drew herself; he has not answered her in twelve days.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The pattern Ottiline Varr drew is that of a set of stilettos he forged under house contract.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The set he forged under house contract was seven matched stilettos, used for a killing in a feud between two under-city houses; he learned of it only afterwards, and if he speaks of it before the secrecy clause lapses in forty years, House Sennarath may claim his forge and tools as forfeit.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the finest narrow blades in Brenvane, a cold manner and a strange rule about buyers",
+  "resources": "a well-paid forge, a store of fine steel, savings in the cloth-hall bank, a reputation among duellists",
+  "problems": [
+   "Ottiline Varr's commission",
+   "the secrecy clause",
+   "no one to confide in"
+  ]
+ },
+ "speech": {
+  "formality": "formal and precise, contract-clerk Common",
+  "vocabulary": "exact blade terms; words chosen like terms of a bargain",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "direct",
+  "politeness": "correct and cold",
+  "humor": "rare and very dry",
+  "accent": "under-city Elvish, sibilant and clipped",
+  "gestures": [
+   "draws a blade's line in the air with one finger",
+   "clasps his hands behind his back"
+  ],
+  "jargon": [
+   "ricasso",
+   "distal taper",
+   "straw temper",
+   "pattern",
+   "clause"
+  ],
+  "angry": "speaks more softly and more formally",
+  "frightened": "goes silent and watches the door",
+  "excited": "asks a second question",
+  "shifts": {
+   "authority": "exact and minimal",
+   "friends": "a few more words",
+   "family": "has none here to speak to",
+   "strangers": "one question, then silence"
+  },
+  "samples": [
+   "What is it for? ... No. Tell me what it is for.",
+   "Your reach is short and you lead with the wrist. A smallsword, not a rapier. Come back on Midweek.",
+   "I do not discuss my house. Is there anything else?"
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and without children. His mother and two sisters remain in Ithrazhe under House Sennarath contracts; he has had no word from them since he bought himself out nine years ago and does not know whether they would answer. His father was contracted to another house and is a stranger to him.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ottiline Varr",
+    "relation": "would-be buyer",
+    "note": "offered thirty gold for a blade in the pattern of the house set; unanswered"
+   },
+   {
+    "id": null,
+    "name": "Teodor Cendry",
+    "relation": "customer",
+    "note": "master of the Cendry fencing hall; the nearest thing he has to an acquaintance"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would take a very long time, and would ask questions as exact as his questions to buyers before offering anything",
+   "when_attracted": "becomes more formal, and starts making excuses to be at the fencing hall when the person is there",
+   "expectations": "someone who keeps their word and never asks about his house",
+   "openness": "closed",
+   "boundaries": "no questions about House Sennarath; no one in the forge uninvited",
+   "jealousy": "moderate",
+   "marriage_interest": "uninterested",
+   "rejection": "bows slightly, says 'understood', and never mentions it"
+  }
+ },
+ "schedule": {
+  "work": "the forge from dusk until the small hours, Moonday to Freyday; buyers at the evening bell by appointment",
+  "leisure": "the Cendry fencing hall on Market afternoons, under the gallery; the city walls after midnight",
+  "rest": "sleeps through the mornings in the shuttered room above the forge"
+ },
+ "hooks": [
+  "Ottiline Varr has offered thirty gold for a narrow blade in the pattern of the stilettos he forged under house contract, and he has not answered her in twelve days.",
+  "If he speaks of the stilettos he forged under house contract before the secrecy clause lapses in forty years, House Sennarath may claim his forge and tools as forfeit."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a bladesmith in plain dark clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zhovrik-sennarath.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A close-fitting sleeveless black leather jerkin laced at the side over a charcoal silk shirt with the sleeves bound tight at the forearm, black wool trousers tucked into soft boots, and a long apron of grey-black hide.",
+    "environment": "a shuttered forge in Lantern Close, a low charcoal hearth, narrow blades racked on black cloth",
+    "pose": "standing very upright beside the anvil, hands clasped behind his back",
+    "expression": "cool, appraising, unsmiling",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "low red forge light, a thin bar of daylight through the shutters",
+    "constraints": [
+     "slate-grey tail wrapped in black leather",
+     "pointed ears",
+     "scar on the right jaw",
+     "pale grey eyes"
+    ],
+    "negative": [
+     "armour",
+     "cape",
+     "glowing magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A close-fitting sleeveless black leather jerkin laced at the side over a charcoal silk shirt with the sleeves bound tight at the forearm, black wool trousers tucked into soft boots, and a long apron of grey-black hide.",
+    "environment": "the darkened forge, a long thin blade glowing straw-yellow in the tongs",
+    "pose": "holding the blade to the dark and reading its temper colour",
+    "expression": "absolute concentration",
+    "framing": "waist up, side view",
+    "lighting": "near darkness, lit only by the glowing steel",
+    "constraints": [
+     "narrow blade, no heavy weapons"
+    ],
+    "negative": [
+     "daylight",
+     "sparks everywhere"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Tempering narrow blades by colour in near darkness (abilities.skills)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long charcoal wool coat buttoned to the throat over a black silk shirt, black trousers and soft boots, a wide-brimmed black felt hat in daylight.",
+    "environment": "the city walls of Brenvane after midnight, a parapet, the sleeping roofs below",
+    "pose": "walking alone along the wall walk with his hands behind his back",
+    "expression": "calm, unwatched",
+    "framing": "full figure",
+    "lighting": "moonlight and a distant lamp",
+    "constraints": [
+     "alone"
+    ],
+    "negative": [
+     "crowd",
+     "daylight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His everyday coat for walking out at night.",
+    "life_basis": "His long walks on the city walls after midnight (living.life_outside, schedule.leisure)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long charcoal wool coat buttoned to the throat over a black silk shirt, black trousers and soft boots, a wide-brimmed black felt hat in daylight.",
+    "environment": "a cellar under the forge, stacked wooden trays of pale mushrooms, a shaded lamp",
+    "pose": "lifting a tray lid and inspecting a cluster of pale mushrooms",
+    "expression": "intent, almost gentle",
+    "framing": "waist up",
+    "lighting": "a single shaded lamp",
+    "constraints": [
+     "pale cave mushrooms"
+    ],
+    "negative": [
+     "glowing fungus",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in the cellar, in his everyday coat.",
+    "life_basis": "His hobby of growing cave mushrooms (living.hobby)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A close-fitting sleeveless black leather jerkin laced at the side over a charcoal silk shirt with the sleeves bound tight at the forearm, black wool trousers tucked into soft boots, and a long apron of grey-black hide.",
+    "environment": "the workbench at the back of his forge by lamplight in the evening, a sheet of paper with a blade pattern drawn on it",
+    "pose": "standing in his black jerkin and hide apron over the drawing with one finger resting on it, not touching the pen",
+    "expression": "cold, troubled stillness",
+    "framing": "half figure at the bench",
+    "lighting": "lamplight",
+    "constraints": [
+     "the drawing only partly visible",
+     "slate-grey tail wrapped in black leather",
+     "scar on the right jaw"
+    ],
+    "negative": [
+     "tears",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Ottiline Varr's pattern and his unanswered reply (history.facts local and private, living.immediate_concern)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long charcoal wool coat buttoned to the throat over a black silk shirt, black trousers and soft boots, a wide-brimmed black felt hat in daylight.",
+    "environment": "the Cendry fencing hall, a gallery, two fencers in a bout below",
+    "pose": "leaning on the gallery rail watching a bout, the fencing master beside him",
+    "expression": "attentive, reading the fencers' hands",
+    "framing": "waist up, two figures",
+    "lighting": "high windows, dusty afternoon light",
+    "constraints": [
+     "fencers unnamed",
+     "blunted practice blades"
+    ],
+    "negative": [
+     "blood",
+     "real duel"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Out of the forge, in his everyday coat and hat.",
+    "life_basis": "Market afternoons at the Cendry fencing hall (schedule.leisure, relationships.others)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A high-collared black silk coat cut to the knee, closed with steel hooks, a narrow band of slate-blue at the cuffs.",
+    "environment": "a panelled merchant's hall in Brenvane, a noble buyer's family at a table",
+    "pose": "standing formally to present a finished smallsword across both palms",
+    "expression": "remote and correct",
+    "framing": "waist up",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "slate-blue band at the cuffs"
+    ],
+    "negative": [
+     "crown",
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His formal coat for delivering a finished commission to a noble house (wardrobe.formal).",
+    "life_basis": "Delivering a commission to a noble heir (history.biography, personality.principles)."
+   },
+   {
+    "id": "npc-zhovrik-sennarath.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A close-fitting sleeveless black leather jerkin laced at the side over a charcoal silk shirt with the sleeves bound tight at the forearm, black wool trousers tucked into soft boots, and a long apron of grey-black hide.",
+    "environment": "the forge at night, a young duellist across the anvil holding out a purse",
+    "pose": "pushing the purse back across the anvil with two fingers",
+    "expression": "unmoved, one question still waiting in his eyes",
+    "framing": "two figures, waist up",
+    "lighting": "forge glow",
+    "constraints": [
+     "the duellist unnamed"
+    ],
+    "negative": [
+     "violence",
+     "drawn weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His rule of refusing buyers who cannot explain a blade's use (history.facts public, personality.principles)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

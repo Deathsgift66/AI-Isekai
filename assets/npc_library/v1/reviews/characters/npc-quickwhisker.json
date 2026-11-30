@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-quickwhisker",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:42:54+00:00",
+ "content_hash": "28d56e7ae348a6ccf10f5622016c45c76c1a31c237e4a610eeb9fa53d9c1170b",
+ "contracts": {
+  "s43-magical-rabbit-companion": "a054ff6cef4360b750fa7ba79d9cfd77ba60733a6b7c4ab3c8d0a6d9b89c62f9"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flags vs npc-tuft (0.145) and npc-thistledown (0.130): different keepers, routines and hooks. Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Alternative slot's Midwinter ribbon is a small recurring custom stated only in the variant; harmless (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-magical-rabbit-companion": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The dame school's buck rabbit who races the town dogs each morning and steals market ribbon (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 2 energetic rabbit; the 'magic' is only the pupils' belief, consistent with the library's other rabbits (abilities.limits).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

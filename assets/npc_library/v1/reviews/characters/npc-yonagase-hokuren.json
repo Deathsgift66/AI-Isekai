@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-yonagase-hokuren",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:51:41+00:00",
+ "content_hash": "ee68130aad2d7fed4d5b3fcda690d56bfb48cbb3241fd53d4c2b5113b0e87874",
+ "contracts": {
+  "s34-recent-immigrant": "68320f80c3ab03fc79e6b76734085076bc0082a15c5ded30069e0ecd2d699bac"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fact now records sixteen Freyday visits in four months, matching the schedule."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in tied-back indigo jacket and apron."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-recent-immigrant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Oni lacquer-worker four months in the city, varnishing carriage panels, turned away by the painters' guild, learning Common from dock children.",
+   "source_standard_evidence": "Adult oni man, apparent 28; foreign artisan motif; open but ordinary presentation, no evidence token needed.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

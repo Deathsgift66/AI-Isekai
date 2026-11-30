@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-kazrevan-of-the-brass-line",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:33:16+00:00",
+ "content_hash": "5753153d470947389061d81ba0f73b047a48902d11f933f54ff4aacdbca026fd",
+ "contracts": {
+  "s37-dragonkin-merchant": "0a0ef0e1f01c31afde1f5f4479516a1f356dbf7aed58a076ec360e47ba536890"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline checked (oath 23 + 15 driving + 25 yard = 63; marriage 30-48, released fifteen years ago; seal forty years). Signature scene is hypothetical although the established court case would rank first under NPC-30 rule 5."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-dragonkin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Caravan outfitter: pack animals, harness, written and witnessed contracts sealed with the Line's mark; limits: no flight, no transformation.",
+   "source_standard_evidence": "Adult drakekin man, apparent 46; contract-conscious merchant motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

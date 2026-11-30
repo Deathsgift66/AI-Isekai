@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-ozka-of-the-barley-steppe",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T18:56:34+00:00",
+ "content_hash": "5633aa73c93b93e60018d555b830759cbd91e9199ae76e5b8b96b5e929ec1b8e",
+ "contracts": {
+  "s38-orc-farmer": "82556faf615d2ff67dfbed4ae90a816583f295134c4e3a7b94d11c64e677c39c"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Market day canonical; dam/axe specifics now in fact 2; tenancy re-let explains six years left; Penwick/Coldbeck collisions renamed (Haddon, Oxlow)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Widowed barley smallholder at Oxlow with two oxen; in open dispute with the miller over his dam; re-let tenancy in her own name.",
+   "source_standard_evidence": "Motif 2 'female smallholder'; actual tenancy, land and water dispute; no automatic hostility.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

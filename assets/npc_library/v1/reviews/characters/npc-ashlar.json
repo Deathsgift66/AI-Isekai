@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-ashlar",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:57:17+00:00",
+ "content_hash": "c05edb377d12bfa9b5265e2b478131f7edccaecd232cbb18083ee12df1e0eeec",
+ "contracts": {
+  "s43-long-lived-companion-mourning-former-owners": "ecb95b64017c0d4ddb517b2a88afb4117ebc596c4166e1f44ac805172a1622ec"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-long-lived-companion-mourning-former-owners": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Grey warhorse of Dame Rosamund Prothero for fourteen years; since her death four years ago stands at the paddock gate each dusk (facts[0], facts[1]).",
+   "source_standard_evidence": "Former knight's companion mourning his owner; animal profile (no speech, PG, no romance), reciprocal link with Pozzi Brasslow.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

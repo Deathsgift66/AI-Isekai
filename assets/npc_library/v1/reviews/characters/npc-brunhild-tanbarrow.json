@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-brunhild-tanbarrow",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:53:24+00:00",
+ "content_hash": "1f503473fedd8b86383469a3e5075a018d8025e600c1ae18ca499d673f6ef342",
+ "contracts": {
+  "s06-academy-groundskeeper": "426c32fb1a739bc52cc76f008e027d6257fda2613bc0d8f9d7f75d95227527b8",
+  "s41-enormous-character-with-a-gentle-personality": "899882c89cf64507821fc5b4c916a18b13a6bfc22419a443bd3a04122a6e4b27"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: doorway-ducking and crouch-to-talk removed from posture, habits, gestures and visuals; new seedling-heeling habit and beetle-cupping gesture unique in the library (seedling hobbies of Ithwen/Wilmer are different devices). Earlier rulings (211 cm enormous overlay) stand."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-academy-groundskeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the Lyceum's gardens, hedges, lawns and forty physic beds alone for fourteen years (facts[0]).",
+   "source_standard_evidence": "Quiet groundskeeper motif; Arrowsmith's leave and the carters' offer backed by facts[1]-[2].",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-enormous-character-with-a-gentle-personality": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Enormous half-orc, 211 cm, built like a dray horse; lifted the cedar off the glasshouse (facts[3]); gentle with every small creature in the same gardening life.",
+   "source_standard_evidence": "Gentle giant gardener motif. Author question ruled: 211 cm exceeds the half-orc 170-200 guide range, accepted because the enormous overlay requires an exceptional size; it is not a mandatory contract field.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

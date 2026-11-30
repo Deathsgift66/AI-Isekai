@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-durgan-fossit",
+ "status": "complete",
+ "identity": {
+  "full_name": "Durgan Fossit",
+  "preferred_name": "Durgan",
+  "titles": [],
+  "pronunciation": "DUR-gan FOSS-it",
+  "aliases": [
+   "Old Slow (the younger drivers)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 51,
+  "life_stage": "middle_aged",
+  "species": "half_orc",
+  "culture": "orc father and human mother, mountain freight road",
+  "origin": "Culverstone, the carters' town at the foot of the Skelwyth Pass",
+  "social_class": "working; a hired freight driver with no wagon of his own",
+  "class_band": "working",
+  "occupation": "freight wagon driver on the Skelwyth Pass for Oxenbury's freight yard",
+  "roles": [
+   "s27-caravan-driver"
+  ],
+  "engine_role": "drover",
+  "faction": "Oxenbury's freight yard, Culverstone",
+  "languages": [
+   "Common",
+   "some of his father's orc speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "road"
+   ],
+   "site": "Oxenbury's freight yard in Culverstone and the Skelwyth Pass road up to the Saddle House inn at the summit",
+   "availability": "on the pass two days up and two days down, then a day off in the yard; in the bunkhouse yard after the first snow until Thaw Day",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 51,
+  "height_cm": 186,
+  "build": "big and heavy through the chest and shoulders, thick-waisted, slightly stooped from the wagon seat",
+  "body_build": "broad",
+  "proportions": "long heavy arms, big rough hands, a short thick neck",
+  "skin": "greyish-olive half-orc skin, deeply lined and wind-burnt darker on the face and hands",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black going iron-grey",
+   "length": "to the collar",
+   "texture": "coarse and straight",
+   "style": "pushed back under the hat, cut with a knife when it gets in his eyes"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "small and hooded, set deep under a heavy brow"
+  },
+  "face": {
+   "structure": "long and heavy-boned, with a broad flat nose and a strong jaw",
+   "brows": "heavy, black and grey",
+   "nose": "broad and flat",
+   "lips": "wide, the lower one pushed out a little by two short tusks",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "a week's grey stubble, shaved at the yard pump every Restday",
+  "species_features": "half-orc heavy jaw and two short lower tusks",
+  "marks": [
+   "a rope-burn scar, white and shiny, across the back of the right hand from the wagon he lost nineteen years ago",
+   "rope calluses thick across both palms"
+  ],
+  "posture": "sits or stands very still and slightly hunched, as if holding reins even when he is not",
+  "grooming": "rough; washes at the yard pump and shaves once a week",
+  "accessories": [
+   "a leather whip coiled over one shoulder",
+   "an iron drag-shoe carried in one hand off the wagon"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A big, heavy half-orc man of fifty-one, 186 cm, thick through the chest and slightly stooped, standing very still. Coarse black hair going iron-grey, pushed back to the collar. Small hooded amber eyes deep under a heavy brow; a long, heavy-boned face with a broad flat nose, a square jaw with a week's grey stubble, and two short lower tusks pushing out his lip. Greyish-olive skin deeply lined and wind-burnt darker on the face and big rope-callused hands, a white rope-burn scar across the back of the right one. He wears a cracked greased leather coat over a grey wool smock, a knitted scarf, patched breeches, iron-shod boots, a wide felt hat and a whip coiled on one shoulder.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+  "work": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+  "travel": "the leather coat with an oilcloth cape over it and a sheepskin across his knees on the wagon seat",
+  "formal": "A clean undyed linen shirt, a brown wool waistcoat with bone buttons, grey breeches, brushed boots, and his hair combed back and tied with a leather thong.",
+  "combat": "none; a short iron bar under the seat for wolves, which he has used twice in twenty-eight years",
+  "seasonal": "in winter a fleece-lined hood under the hat and felt over-boots; in summer the coat comes off and the smock sleeves are rolled",
+  "palette": "brown, grey, undyed wool and linen",
+  "materials": "greased leather, wool, felt, oilcloth",
+  "quality": "worn, patched and serviceable; the coat is fifteen years old",
+  "customs": "ties a scrap of red wool to the brake lever at the top of the pass each trip, as Culverstone drivers do",
+  "upkeep": "greases his coat and boots with the same tallow as the axles"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": -1,
+   "temper": -2,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "safety on the road before any schedule",
+   "loyalty to the yard that has kept him twenty-eight years",
+   "doing the same thing the same way until it stops working"
+  ],
+  "fears": [
+   "being put off the pass he knows for a company wage and a road he does not",
+   "early snow on the upper switchbacks"
+  ],
+  "goals": {
+   "short": [
+    "keep his place driving the pass when the Pass Road Company takes over the road charter at Thaw Day",
+    "settle before the Midwinter Feast whether the double pay for Delphine Oxenbury's late run is worth breaking the rule he has kept for nineteen years"
+   ],
+   "long": [
+    "drive the pass until his hands give out and then keep the yard's mules",
+    "never lose another wagon"
+   ]
+  },
+  "motivation": "He wants to keep doing the one thing he does well, on the road he knows, for people who leave him alone to do it.",
+  "principles": [
+   "no wagon over the top after the first snow",
+   "a mule is worth more than a deadline",
+   "say it once"
+  ],
+  "strengths": [
+   "knows every one of the thirty-one switchbacks by the sound the wheels make",
+   "steady with mules and frightened passengers",
+   "never yet late for no reason"
+  ],
+  "weaknesses": [
+   "unbudging, even when a younger driver is right",
+   "says so little that people take silence for agreement",
+   "no head for anything but the road"
+  ],
+  "habits": [
+   "reckons time and distance in wheel-turns rather than hours or miles",
+   "walks the team's legs with his hands at every stop",
+   "puts his ear near the hub on the steep grade to listen"
+  ],
+  "humor": "almost none; a slow grunt of a laugh at the younger drivers' troubles",
+  "temperament": "stoic, unhurried and hard to move; does not raise his voice or quicken his pace for anyone",
+  "social": "known and nodded to by everyone on the pass, eats at the Saddle House table every trip, drinks one pot with the yard drivers on Freyday and talks to nobody much",
+  "authority": "polite to Delphine Oxenbury, unmoved by toll officers and company foremen",
+  "strangers": "silent until spoken to, then brief and civil",
+  "kin": "visits his mother in Culverstone on his day off and fixes whatever has broken",
+  "threatened": "stands up slowly and keeps standing",
+  "embarrassed": "looks at the mules",
+  "fortune": "gives his mother half and keeps the rest in a box under his bunk",
+  "public_face": "The slowest driver on the Skelwyth Pass and the one who has never lost a load in twenty-eight years except once, in early snow, nineteen years ago.",
+  "private_self": "A half-orc of fifty-one who has never wanted anything but the pass, the mules and a quiet bunk, and who is more frightened of the new company than of any snow.",
+  "contradiction": "He tells every young driver that no schedule is worth a wagon and has not crossed the top after the first snow in nineteen years, yet he has not refused Delphine Oxenbury's double pay for the late run: it would cover a season of the company's wage cut, and he keeps putting off the word.",
+  "engine": {
+   "values": [
+    "safety",
+    "loyalty",
+    "order"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "reckons time in wheel-turns"
+  },
+  "temperament_tags": [
+   "stoic",
+   "serious"
+  ],
+  "humor_style": "none",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "slow and settled, with a weight of worry since the company came"
+   },
+   "ambition": {
+    "tag": "security",
+    "text": "to keep driving the pass for wages until his hands give out"
+   },
+   "immediate_concern": "the Pass Road Company taking the road charter at Thaw Day and running its own wagons",
+   "long_term_concern": "being a driver of fifty-two with no wagon of his own on a road owned by a company that wants younger men",
+   "everyday_flaw": {
+    "tag": "stubborn",
+    "text": "will not change how he drives a grade or harnesses a team, even when shown a better way"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "goes silent rather than say what he wants, and lets others decide for him"
+   },
+   "fear_tags": [
+    "change",
+    "storms"
+   ],
+   "value_tags": [
+    "safety",
+    "loyalty",
+    "discipline"
+   ],
+   "possession": "the iron drag-shoe he has chained under the back wheel on the long descent for twenty years, which he carries off the wagon each night",
+   "food": {
+    "favourite": "oatmeal fried in bacon fat in the pan at the switchback camp, eaten from the pan",
+    "disliked": "sweet cider, which every farm on the pass offers him and which gives him a headache by the next switchback"
+   },
+   "hobby": "growing wild mountain strawberries he dug up from the pass verges in a trough behind the yard bunkhouse",
+   "opinion": "A company that has never driven the pass should not be allowed to own it.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "anyone telling him to go faster on the grade"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a driver whipping a tired mule"
+    }
+   ],
+   "boundaries": "never crosses the top after the first snow; will not drive a team he has not handled; does not talk about his marriage",
+   "life_outside": "his strawberry trough, his mother's house in Culverstone, one pot with the drivers on Freyday, and the Saddle House supper table"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "driving a six-mule freight wagon on steep mountain grades",
+   "braking, drag-shoes and chaining wheels on ice",
+   "mule handling, harness and minor wagon repair",
+   "weather on the pass"
+  ],
+  "limits": [
+   "owns no wagon and no mules; drives what Oxenbury's yard gives him",
+   "no say in the yard's contracts or prices",
+   "reads slowly and writes his name and figures only",
+   "an orc father is no help with town clerks or company foremen"
+  ]
+ },
+ "history": {
+  "biography": "Durgan was born in Culverstone to a carter's daughter and Ruzgar, an orc mule-breaker who came down from the hills, stayed to run the town's mule pens and breaks mules there still. The boy worked the pens beside him, and at twenty-three took a wagon up the Skelwyth Pass for old Oxenbury's yard. He has driven it ever since, twenty-eight years, two days up to the Saddle House inn at the summit and two days down, with six mules and a load of salt, lamp oil, cloth or ironwork, and he knows the thirty-one switchbacks by the sound of the wheels. Nineteen years ago he went over the top after an early snow because the yard was short of time, lost a wagon and four mules on the upper switchbacks and nearly himself, and has never crossed after the first snow since. He married Ruthie, a Culverstone baker, at twenty-nine. Over nine years of stopping at the Saddle House she came to love Joskin Gisburne, the innkeeper's son; she told Durgan herself, and he agreed to the divorce thirteen years ago. She keeps the Saddle House kitchen with Joskin now and they have two children. Durgan eats at their table every trip. Delphine Oxenbury runs the yard since her father died. This year the county sold the pass road charter to the Pass Road Company, which takes over at Thaw Day.",
+  "facts": [
+   {
+    "text": "Has driven freight wagons over the Skelwyth Pass for Oxenbury's yard in Culverstone for twenty-eight years; known as the slowest and safest driver on the pass.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lost a wagon and four mules on the upper switchbacks nineteen years ago, crossing after an early snow; has refused to cross the top after the first snow ever since.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Pass Road Company takes over the road charter at Thaw Day and will run its own wagons; its foreman has said experienced drivers may be taken on at the company's rate, which is a third less than Oxenbury's.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Delphine Oxenbury has offered double pay for one late run of lamp oil and salt to the high farms and the Saddle House before the Midwinter Feast, after the first snow; Rudyard Quennock, a young driver, says he will take it if Durgan will not. The double pay is about what the Pass Road Company's wage cut will cost him in a season, and he has not yet given her an answer.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Divorced thirteen years ago from Ruthie, who married Joskin Gisburne of the Saddle House at the summit; Durgan still eats at their table every trip.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "slow, safe and silent; the driver merchants ask for when the load matters",
+  "resources": "driver's wages, a bunk in the yard, half his savings in a box under it",
+  "problems": [
+   "a new company that owns the road",
+   "a late run he has not yet refused",
+   "a young driver who will"
+  ]
+ },
+ "speech": {
+  "formality": "plain and short",
+  "vocabulary": "drivers' words, mule names and switchback names",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "direct",
+  "politeness": "civil",
+  "humor": "almost none",
+  "accent": "the Culverstone drawl with orc gutturals on hard words",
+  "gestures": [
+   "holds up fingers to count wheel-turns",
+   "rubs a mule's neck while he talks"
+  ],
+  "jargon": [
+   "wheel-turns",
+   "the drag",
+   "the long bend",
+   "chain up",
+   "the top"
+  ],
+  "angry": "stops talking altogether",
+  "frightened": "slows down further and talks to the mules",
+  "excited": "says 'well' twice",
+  "shifts": {
+   "authority": "civil and immovable",
+   "friends": "a few more words",
+   "family": "gentle and slow",
+   "strangers": "silent unless asked"
+  },
+  "samples": [
+   "Saddle House is four thousand wheel-turns from here. You can hurry it, but the mules can't, and they're the ones pulling.",
+   "Snow's on the top. I haven't said yes, Mistress Oxenbury, and I won't say it tonight. Don't send Rudyard over on my silence.",
+   "Thank you, Ruthie. Same as always. No, the stew's fine. It's always fine."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His mother, a carter's daughter of the Fossit family, lives in Culverstone and he visits on his day off. His father Ruzgar, an orc mule-breaker who came down from the hills, still runs the Culverstone mule pens past seventy and thinks his son drives too slowly; they talk mule and nothing else. He was married to Ruthie for nine years and divorced thirteen years ago; she has remarried Joskin Gisburne of the Saddle House and has two children. Durgan has no children and lives in the yard bunkhouse.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Delphine Oxenbury",
+    "relation": "employer",
+    "note": "owner of Oxenbury's freight yard since her father died; respects him and needs the late run"
+   },
+   {
+    "id": null,
+    "name": "Ruthie Gisburne",
+    "relation": "former wife",
+    "note": "keeps the Saddle House kitchen at the summit with her husband"
+   },
+   {
+    "id": null,
+    "name": "Joskin Gisburne",
+    "relation": "acquaintance",
+    "note": "innkeeper of the Saddle House; Ruthie's husband; civil"
+   },
+   {
+    "id": null,
+    "name": "Rudyard Quennock",
+    "relation": "fellow driver",
+    "note": "twenty-four, quick and keen; says he will take the late run"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would take years of shared suppers before he said anything",
+   "when_attracted": "brings strawberries from his trough and says nothing about them",
+   "expectations": "someone who does not mind a man who is away four days in five",
+   "openness": "closed",
+   "boundaries": "nobody on the pass road who knew Ruthie; nothing hurried",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "nods and goes back to the mules"
+  }
+ },
+ "schedule": {
+  "work": "two days up the pass to the Saddle House and two days down, then a day off; loading in the yard at dawn on leaving days",
+  "leisure": "his strawberry trough; his mother's house; one pot with the drivers on Freyday",
+  "rest": "the yard bunkhouse in Culverstone; the Saddle House stable loft at the summit"
+ },
+ "hooks": [
+  "The Pass Road Company takes over the Skelwyth Pass road charter at Thaw Day and will run its own wagons; its foreman has said experienced drivers like Durgan may be taken on at the company's rate, a third less than Oxenbury's.",
+  "Delphine Oxenbury has offered double pay for one late run to the high farms and the Saddle House before the Midwinter Feast, after the first snow, and Rudyard Quennock will take it if Durgan will not; Durgan, who has not crossed the top after first snow in nineteen years, has not yet given his answer, though the double pay would cover a season of the company's wage cut."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a working half-orc driver in road clothes; no violence or mature content.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-durgan-fossit.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "the Culverstone freight yard at dawn, a loaded six-mule wagon behind him and the Skelwyth Pass rising in the distance",
+    "pose": "standing very still beside the lead mule with one big hand on its neck",
+    "expression": "patient and unreadable",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "cold grey dawn",
+    "constraints": [
+     "white rope-burn scar on the back of the right hand",
+     "whip coiled on the shoulder",
+     "wide felt hat"
+    ],
+    "negative": [
+     "weapons drawn",
+     "armour",
+     "smiling broadly"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-durgan-fossit.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "a steep switchback of the Skelwyth Pass, a stone parapet on the outside edge, the wagon tilted on the grade",
+    "pose": "crouched by the back wheel, chaining the iron drag-shoe under it, ear turned to the hub",
+    "expression": "intent and listening",
+    "framing": "full figure with the wagon wheel",
+    "lighting": "hard mountain light, long shadows",
+    "constraints": [
+     "six mules in harness",
+     "iron drag-shoe"
+    ],
+    "negative": [
+     "wagon falling",
+     "crash"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His twenty-eight years driving the pass and the drag-shoe he uses on the descent (history.facts public, living.possession)."
+   },
+   {
+    "id": "npc-durgan-fossit.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "the switchback camp at dusk, a fire in a ring of stones, the mules hobbled beyond",
+    "pose": "eating fried oatmeal straight from the pan with a wooden spoon",
+    "expression": "content, unhurried",
+    "framing": "waist up by the fire",
+    "lighting": "firelight and dusk",
+    "constraints": [
+     "iron pan",
+     "mules in the background"
+    ],
+    "negative": [
+     "other drivers drinking",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His favourite food at the switchback camp (living.food)."
+   },
+   {
+    "id": "npc-durgan-fossit.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "His grey smock with the sleeves rolled, heavy breeches and boots, no coat or hat, hands bare.",
+    "environment": "behind the yard bunkhouse in summer, a long wooden trough of low strawberry plants against a stone wall",
+    "pose": "kneeling by the trough, parting the leaves to find a ripe berry",
+    "expression": "absorbed and gentle",
+    "framing": "waist up at the trough",
+    "lighting": "warm afternoon sun",
+    "constraints": [
+     "small wild strawberries",
+     "stone wall"
+    ],
+    "negative": [
+     "large garden",
+     "flowers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the summer yard he works in his shirt sleeves (wardrobe.seasonal).",
+    "life_basis": "His hobby of growing wild mountain strawberries behind the bunkhouse (living.hobby)."
+   },
+   {
+    "id": "npc-durgan-fossit.v05",
+    "slot": "emotional",
+    "canon": "hypothetical",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "the upper switchbacks under fresh snow, the road white and the wagon halted below the last bend",
+    "pose": "standing beside the halted team, looking up the white road",
+    "expression": "heavy, guarded dread",
+    "framing": "full figure, small against the slope",
+    "lighting": "flat white snow light",
+    "constraints": [
+     "snow on the hat brim",
+     "mules steaming"
+    ],
+    "negative": [
+     "avalanche",
+     "dead animals"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The early snow nineteen years ago and his rule never to cross after it (history.facts public, personality.fears)."
+   },
+   {
+    "id": "npc-durgan-fossit.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "the kitchen table of the Saddle House inn at the summit, a woman's arm setting down a bowl of stew, children's coats on pegs",
+    "pose": "sitting at the end of the table, hat in hand, nodding thanks",
+    "expression": "polite and closed, careful not to show anything",
+    "framing": "waist up at the table",
+    "lighting": "lamplight and firelight",
+    "constraints": [
+     "Ruthie seen only as an arm and apron",
+     "bowl of stew"
+    ],
+    "negative": [
+     "romance",
+     "argument"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He eats at his former wife's table every trip (history.facts local, personality.contradiction)."
+   },
+   {
+    "id": "npc-durgan-fossit.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean undyed linen shirt, a brown wool waistcoat with bone buttons, grey breeches, brushed boots, and his hair combed back and tied with a leather thong.",
+    "environment": "his mother's small house in Culverstone, a low door and a bench outside, a basket of mending",
+    "pose": "sitting on the bench beside the door fixing a broken stool leg",
+    "expression": "quiet and easy, at home here",
+    "framing": "full figure on the bench",
+    "lighting": "soft evening light",
+    "constraints": [
+     "hair combed and tied back",
+     "bone-buttoned waistcoat"
+    ],
+    "negative": [
+     "town crowds",
+     "tavern"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He changes into his clean shirt and waistcoat to visit his mother on his day off (wardrobe.formal, personality.kin)."
+   },
+   {
+    "id": "npc-durgan-fossit.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long coat of greased brown leather, cracked at the elbows, over a grey wool smock and a knitted scarf; heavy breeches with leather knee patches, iron-shod boots, thick leather mittens tucked in his belt and a wide-brimmed felt hat pulled low.",
+    "environment": "the yard office of Oxenbury's freight yard, a ledger and a purse on the desk, the first snow outside the window",
+    "pose": "standing in the doorway shaking his head slowly, hat in his hands",
+    "expression": "immovable, almost sorry",
+    "framing": "full figure in the doorway",
+    "lighting": "grey winter light from the window",
+    "constraints": [
+     "purse on the desk",
+     "snow through the window"
+    ],
+    "negative": [
+     "shouting",
+     "fist fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Delphine Oxenbury's offer of double pay for the late run and his refusal (history.facts local, personality.principles)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00409"
+}

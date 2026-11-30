@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-merriel-lockhart",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:07:14+00:00",
+ "content_hash": "ca12b4d317023f9e186bbfdc05c90a3fca5b3024793e0ae1936dbe554f985129",
+ "contracts": {
+  "s40-morally-ambiguous-rival": "21fc4dad749936cdb783de651d179e4d3363d3926c6e1501a34e36c739a455fe"
+ },
+ "findings": [
+  {
+   "id": "near-discouraged",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side names 'Ysolde' (near the discouraged Isolde) and 'Orrin' (near the discouraged Orin), plus the real-world title 'Mother Superior' (naming 8). Fixed: Dunlan Varrow and Lamp-Mother Ceswyth replace Orrin, Ysolde and Mother Superior."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s40-morally-ambiguous-rival": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Starborn contract battle mage registered with the Selbridge Adventurers' Guild, silver rank; left the Lamp House temple at twenty-two and undercuts every company for contracts.",
+   "source_standard_evidence": "Motif 3 'competitive mage': cuts corners on permits and claims, never betrays a client, helps rivals only at their cost; starborn light and casting limits documented. reviewed_romance_candidate: open, attractive presentation, attractiveness attractive, adult 27, credible and not forward toward the player.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

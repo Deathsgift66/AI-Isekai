@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-cryddan-gwaunell",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:01:13+00:00",
+ "content_hash": "67b64623f6644e60cedf90786d776a6dea60bb445934aa5e82b511654b818c18",
+ "contracts": {
+  "s15-dentist-tooth-puller": "8fcd857f830f13faf61d05e8a8b580d1788672e7d1fc465c1a65eec0311fbb16"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline: left home at 14, took over at 21, married 25, parted 36, age 47: holds."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. v05 framing now half figure seated on the cart with the bell in his lap; apron and coat visible; coherent."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-dentist-tooth-puller": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Travelling tooth-drawer of the west hill markets for 26 years from a chair on his cart (facts[0]); Lindgarth's condition and the Penmarrach ban (facts[1-3]).",
+   "source_standard_evidence": "Rural tooth-care practitioner motif: saves teeth he can, clean hands, unlicensed.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

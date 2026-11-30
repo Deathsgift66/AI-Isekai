@@ -1,0 +1,111 @@
+{
+  "version": 1,
+  "source": "Anthropic first-party API list prices, model table cached 2026-10-06; re-verify before billing decisions",
+  "currency": "USD",
+  "renarrate_per_day": 10,
+  "per_million_tokens": {
+    "claude-haiku-5-5": {
+      "input": 0.1,
+      "cache_read": 0.01,
+      "cache_write_5m": 0.125,
+      "cache_write_1h": 0.2,
+      "output": 0.5,
+      "long_prompt_threshold": 100000,
+      "long_input": 0.5,
+      "long_output": 2.5
+    },
+    "claude-sonnet-5-5": {
+      "input": 2.0,
+      "cache_read": 0.2,
+      "cache_write_5m": 2.5,
+      "cache_write_1h": 4.0,
+      "output": 10.0
+    },
+    "claude-opus-5-5": {
+      "input": 4.0,
+      "cache_read": 0.2,
+      "cache_write_5m": 5.0,
+      "cache_write_1h": 8.0,
+      "output": 20.0
+    },
+    "scripted": {
+      "input": 0.0,
+      "cache_read": 0.0,
+      "cache_write_5m": 0.0,
+      "cache_write_1h": 0.0,
+      "output": 0.0
+    }
+  },
+  "min_cacheable_prefix_tokens": {
+    "claude-haiku-5-5": 512,
+    "claude-sonnet-5-5": 512,
+    "claude-opus-5-5": 512
+  },
+  "tiers": {
+    "adventurer": {
+      "usd": 14.99,
+      "turns": 1050,
+      "premium_turns": 60,
+      "token_cap": 8000000
+    },
+    "hero": {
+      "usd": 19.99,
+      "turns": 1600,
+      "premium_turns": 120,
+      "token_cap": 8000000
+    },
+    "legend": {
+      "usd": 24.99,
+      "turns": 2250,
+      "premium_turns": 250,
+      "token_cap": 8000000
+    },
+    "extreme": {
+      "usd": 49.99,
+      "turns": 5500,
+      "premium_turns": 700,
+      "token_cap": 16000000
+    }
+  },
+  "default_tier": "adventurer",
+  "over_allowance": "block",
+  "payment_fee": {
+    "pct": 0.029,
+    "fixed_usd": 0.3,
+    "note": "typical card processing; replace with the processor's actual rate"
+  },
+  "infra_usd_per_turn": 0.0003,
+  "lane_mix": {
+    "reflex": 0.3,
+    "express": 0.62,
+    "deliberate": 0.08
+  },
+  "turn_profiles": {
+    "express": [
+      {
+        "model": "claude-haiku-5-5",
+        "input": 520,
+        "cache_read": 1120,
+        "cache_write": 0,
+        "output": 170
+      }
+    ],
+    "deliberate": [
+      {
+        "model": "claude-haiku-5-5",
+        "input": 900,
+        "cache_read": 0,
+        "cache_write": 0,
+        "output": 350
+      },
+      {
+        "model": "claude-sonnet-5-5",
+        "input": 560,
+        "cache_read": 1120,
+        "cache_write": 0,
+        "output": 190
+      }
+    ],
+    "repair_overhead": 0.08
+  }
+}

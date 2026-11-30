@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-erivane-wellesby",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:12:14+00:00",
+ "content_hash": "cddabd7869394c9fcfc17c6ae022b9d189807a47649e7def4fdc4d39a1ef705a",
+ "contracts": {
+  "s07-etiquette-teacher": "edb7a02e7431094ef0c2437f9b75db40b153cd29b48d1ec21869f7f95d5d1632"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Half-elf parents live apart amicably within the city; not the saturated 'elf parent went home' device. Quince paste is shared with one other profile (taliesse-merrimoor); within the limit. Open and attractive: reviewed as a credible, shy, never-forward romance candidate (never with a pupil or pupil's parent)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s07-etiquette-teacher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sixteen years teaching bows, titles and table customs of six peoples on Lantern Row; coaching a baroness's son through an embassy dinner; writing The Bows of Six Peoples.",
+   "source_standard_evidence": "Adult half-elf man, apparent 37 (28-65); half-elf cross-cultural etiquette teacher; cultural specificity per people, not aristocratic superiority.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

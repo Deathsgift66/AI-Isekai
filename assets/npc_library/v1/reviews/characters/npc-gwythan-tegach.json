@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-gwythan-tegach",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:57:55+00:00",
+ "content_hash": "23d9e1a4898064dbbced4de50d0a88723c7363f79f2ba4f95f02ddb376d53cdf",
+ "contracts": {
+  "s14-priest": "1d3bd0b03d5744fbc48ed1fe2a9606d57277cbfdb4647bced347d79ee0fb8346"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-priest": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lantern Rite priest of Maes Hollach chapel for twenty-eight years serving four hill hamlets; lambing blessings, burials, sickbeds.",
+   "source_standard_evidence": "Motif 3 'rural community priest'; clergy marriage not assumed (never married, not seeking).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

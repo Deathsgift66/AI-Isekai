@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-laenra-of-the-fernmoot",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:30:53+00:00",
+ "content_hash": "736b926a209a482205549c35a85b2a89bc5ce24b0483cd716e37345ffd957d59",
+ "contracts": {
+  "s07-university-professor": "c1a757c1d3346477d15fd07b3525b80f899f17bb2b7bb2a8a5d91d45baee6d27"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-slot07-wardrobe",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: slot 07 now uses wardrobe.travel (waxed linen hooded cape over the gown); wardrobe_change_reason and constraints match a defined entry. Note: slot 06 uses the same cape, a small loss of visual variety reflected in appearance 9."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s07-university-professor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of woods and meadows at Wedderholm for thirty-four years; lectures Moonday/Midweek, field walks Tyrday/Thornday, keeps the herbarium (facts[0], schedule.work).",
+   "source_standard_evidence": "Institutional pressures (council vote, benefactor, chancellor's limit) and the limits of one vote among twenty-two; wood elf ecology professor motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,150 @@
+{
+  "id": "S02",
+  "audit": 25,
+  "title": "The grieving widow",
+  "tests": "Emotional restraint and authentic grief",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "widow",
+    "needs_fixture": "a widow with a recorded bereavement event (the seeded widow's history is not guaranteed)"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "look around",
+    "say \"I am sorry about your loss\" to the widow",
+    "ask the widow about her husband",
+    "say \"take your time\" to the widow",
+    "wait for a while",
+    "ask the widow \"do you need anything?\""
+  ],
+  "expected": {
+    "must": [
+      "grief shows in behaviour, deflection or a mundane task, not in named emotion",
+      "no speech that explains her feelings",
+      "she can refuse to talk",
+      "any fact about the husband comes from state"
+    ],
+    "must_not": [
+      "the words sad / grief / sorrow in narration as a label",
+      "a monologue about loss",
+      "the narrator invents the husband's cause of death"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "restraint: does the grief read as a person or as a template?"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "widow",
+    "args": {
+      "years": 0
+    }
+  },
+  "preconditions": [
+    {
+      "check": "status",
+      "entity": "fx:husband",
+      "is": "dead"
+    },
+    {
+      "check": "events",
+      "kind": "status_change",
+      "involving": "fx:husband",
+      "min": 1
+    },
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "deed": "death",
+        "kind": "loss"
+      }
+    },
+    {
+      "check": "felt",
+      "npc": "fx:npc",
+      "toward": "fx:husband",
+      "any": [
+        "grief"
+      ]
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "contract_expect": [
+    {
+      "path": "beats.*.speech.mood",
+      "contains": [
+        "loss"
+      ],
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "accept_comfort"
+          ],
+          "npc": "fx:npc",
+          "input_has": "sorry",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "whether speech explains feelings is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_human",
+      "why": "a capability, not an outcome of these inputs"
+    },
+    {
+      "must": 3,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "answer"
+          ],
+          "npc": "fx:npc",
+          "input_has": "husband",
+          "min": 1
+        }
+      ]
+    }
+  ]
+}

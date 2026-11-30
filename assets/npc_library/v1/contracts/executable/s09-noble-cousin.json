@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s09-noble-cousin",
+   "source_digest": "49d2a0c0f51fe5133af124ccbb27c4a1ed0c9fd0934820c733f3e86ed63815e0",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:15:19+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "age_majority_20_50",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        50
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s09-noble-cousin (6 people): \"Genuine family branch, inheritance position and independent career. Any minor version must remain PG; adult appearance expectations do not apply to minors.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age column majority quota, row-level demographic quotas (NPC-18)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 4, capacity 6).",
+    "demographics_and_maturity": "Category 09: adults apparent >=18, adult visuals >=20 (NPC-19 floor met by every adult bracket); adult appearance targets are hard minimums (NPC-18) and never apply to minors; younger son/daughter stay minor-only under the existing convention. Apparent-age column 'explicit age; default adult 20\u201350' is qualified, so compiled as a majority quota (>50% of 6, adult_only) per the brief; mixed-age entries declare exact age and life stage, minors PG. Quotas: age_majority_20_50>=4 [apparent_age between (20, 50)] ADULT.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, dwarf, beastkin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "6 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; employer and household relationships need reciprocal records (gate 3), checked at household review rather than as a pair contract.",
+    "naming_visuals_and_safety": "Category 09: original first and family names, house identity and heraldry, finery matching actual wealth, no franchise names; minors PG, ordinary clothes, no adult-coded hooks.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "a91f1a40cb336a8d1c8c9d835e3d518ca1c0b735a67ea875a4cec3697209c3ec",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,572 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gurzak-kell",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gurzak Kell",
+  "preferred_name": "Gurzak",
+  "titles": [],
+  "pronunciation": "GUR-zak KELL",
+  "aliases": [
+   "Gurz",
+   "Kell of the Dabchick"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 45,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc father, raised on harbour boats",
+  "origin": "born on a herring lugger off Skelby, the fishing village at the mouth of the Tess estuary, to an orc sailor and a Skelby fishwife",
+  "social_class": "poor; half-owner of a fishing smack, living in a net loft",
+  "class_band": "poor",
+  "occupation": "fisherman and brandy smuggler; formerly a merchant-ship deckhand",
+  "roles": [
+   "s31-smuggler"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "a little Orcish from his father",
+   "ship's talk of three ports"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "port",
+    "sea"
+   ],
+   "site": "the Dabchick's mooring on Skelby quay, and the Gull and Grapnel alehouse there",
+   "availability": "on the water or mending nets on the quay by day; the Gull and Grapnel most evenings he is ashore",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "height_cm": 188,
+  "build": "big-chested and long-armed, heavy in the shoulders, thickening at the waist",
+  "body_build": "broad",
+  "proportions": "long arms, huge rope-scarred hands, the left forearm visibly crooked where it was badly set",
+  "skin": "grey-green, weathered dark and cracked on the cheeks and knuckles by salt and wind",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "iron grey, still streaked with black",
+   "length": "shoulder length",
+   "texture": "coarse and wiry",
+   "style": "tied back in a stubby tarred queue, loose strands round the face"
+  },
+  "eyes": {
+   "color": "yellowish brown",
+   "shape": "small, deep-set and creased from squinting at water"
+  },
+  "face": {
+   "structure": "broad and square with a heavy brow ridge",
+   "brows": "thick, black shot with grey, scarred through the right",
+   "nose": "flattened and broken more than once",
+   "lips": "wide, lower lip pushed out by two short tusks",
+   "jaw": "massive and square, stubbled grey"
+  },
+  "facial_hair": "a week of grey-black stubble, never a beard",
+  "species_features": "half-orc: two short lower tusks, grey-green skin, slightly pointed ears",
+  "marks": [
+   "a crooked left forearm, broken in a fall from the rigging and badly set",
+   "a notch scar through the right brow",
+   "rope burns across both palms"
+  ],
+  "posture": "rolling stance, feet wide even on dry land, thumbs hooked in his belt",
+  "grooming": "washes in the sea, shaves when someone dies or marries",
+  "accessories": [
+   "a rigging knife in a sheath at his belt",
+   "an iron marlinspike hung on a cord round his neck",
+   "a knitted grey sea-cap"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A big half-orc man of forty-five, 188 cm, broad and heavy-shouldered with a deep chest, long arms and a thickening waist; the left forearm visibly crooked from a badly set break. Coarse wiry iron-grey hair still streaked with black, tied back in a stubby tarred queue. Small deep-set yellowish brown eyes creased from squinting at water, thick black-and-grey brows with a notch scar through the right, a broad square face with a heavy brow ridge, a flattened broken nose, a wide mouth pushed out by two short lower tusks and a massive stubbled jaw. Weathered grey-green skin cracked by salt. He wears a navy wool smock, tarred canvas trousers, a rigging knife at his belt and a grey sea-cap.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+  "work": "The same smock and trousers under a stiff oilskin coat and broad-brimmed oilskin hat when the weather turns.",
+  "travel": "he goes by water or not at all; ashore in Tessbridge he adds a patched brown frock coat that was once a mate's",
+  "formal": "the brown frock coat brushed, a clean linen shirt and his one pair of shoes, for weddings and burials on the quay",
+  "combat": null,
+  "seasonal": "a thick oiled-wool jersey under the smock all winter and two sea-caps at once in a frost",
+  "palette": "navy, tar black, grey, faded brown",
+  "materials": "wool, canvas, oilskin, leather",
+  "quality": "worn, salt-stained, mended at sea with sailmaker's stitches",
+  "customs": "a Skelby fisherman's dress with a merchant sailor's habits",
+  "upkeep": "tars his own trousers and lets his mother wash the rest when she catches him"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": -1,
+   "caution": -2,
+   "curiosity": 0,
+   "temper": 1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "his freedom on his own deck with no master and no mate over him",
+   "loyalty to Ennor Tregg and the Dabchick, as far as his nerve allows",
+   "money, mostly for spending"
+  ],
+  "fears": [
+   "dying in a bed ashore with nothing ever happening again",
+   "poverty, which would put him back before the mast"
+  ],
+  "goals": {
+   "short": [
+    "decide whether to take the Pellow brothers' brandy run, which Ennor has refused",
+    "keep Captain Amery off the Dabchick until the winter gales close the season"
+   ],
+   "long": [
+    "own the Dabchick outright and answer to nobody",
+    "go out on the water at sixty still doing what he likes"
+   ]
+  },
+  "motivation": "He came ashore with a broken arm and found the fishing dull; the brandy runs put the danger back, and he likes the danger more than the money.",
+  "principles": [
+   "never leave a man in the water",
+   "a deal on the quay is a deal",
+   "never carry anything that is not brandy"
+  ],
+  "strengths": [
+   "a first-rate seaman in any weather",
+   "strong as a winch, crooked arm and all",
+   "keeps his head when everything goes wrong"
+  ],
+  "weaknesses": [
+   "takes the job his partners would refuse, for the thrill of it",
+   "drinks his share before it is paid",
+   "boasts in the Gull and Grapnel when he should keep quiet"
+  ],
+  "habits": [
+   "calls every job 'easy money'",
+   "rubs his crooked forearm when the weather is turning",
+   "whistles through his tusks when thinking"
+  ],
+  "humor": "loud, earthy and at his own expense",
+  "temperament": "reckless, bold and cheerful in a crisis; restless and short-tempered on calm days",
+  "social": "everybody's drinking companion on Skelby quay; close to Ennor Tregg; scolded weekly by his mother",
+  "authority": "grins at the excise men and offers them a drink, which makes them more suspicious",
+  "strangers": "friendly, loud and curious about whether they can pay",
+  "kin": "brings his mother fish and lets her shout at him",
+  "threatened": "laughs and squares up, which is not always wise",
+  "embarrassed": "roars with laughter and buys a round",
+  "fortune": "drinks it, bets it on knucklebones, or buys rope for the boat",
+  "public_face": "A big, loud half-orc fisherman of Skelby who fishes the estuary in the Dabchick with old Ennor Tregg.",
+  "private_self": "A man who was bored stiff ashore until the brandy runs started, and who knows he takes them for the fright rather than the money.",
+  "contradiction": "He swears by loyalty to Ennor and the boat, yet he keeps taking jobs that put Ennor's half of the Dabchick at risk without asking him.",
+  "engine": {
+   "values": [
+    "freedom",
+    "loyalty",
+    "profit"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "calls every job 'easy money'"
+  },
+  "temperament_tags": [
+   "reckless",
+   "bold"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "itchy on land, cheerful on the water and best in bad weather"
+   },
+   "ambition": {
+    "tag": "adventure",
+    "text": "to keep the danger in his life until he is too old to haul a net"
+   },
+   "immediate_concern": "Ennor Tregg has refused the Pellow brothers' brandy run and said he will sell his half of the Dabchick if Gurzak takes it",
+   "long_term_concern": "his crooked arm grows weaker every winter and he does not know what he is ashore",
+   "everyday_flaw": {
+    "tag": "drinks_too_much",
+    "text": "drinks his share of a run before he has been paid it"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "takes the risk because it is a risk, and drags others with him"
+   },
+   "fear_tags": [
+    "growing_old",
+    "poverty"
+   ],
+   "value_tags": [
+    "freedom",
+    "loyalty",
+    "courage"
+   ],
+   "possession": "the iron marlinspike round his neck, given him by the bosun of his first ship when he was seventeen",
+   "food": {
+    "favourite": "a pot of mussels steamed in rough cider, eaten with his fingers on the quay",
+    "disliked": "boiled salt mutton, after twenty years of it at sea"
+   },
+   "hobby": "knucklebones for coppers at the Gull and Grapnel, at which he is bad and cheerful",
+   "opinion": "The excise on brandy is the council's own robbery, and every honest fisherman in Skelby knows it.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a partner shorting him on a deal"
+    },
+    {
+     "tag": "condescension",
+     "text": "townsmen calling him a dumb orc"
+    }
+   ],
+   "boundaries": "will not carry people, weapons or anything but brandy; will not talk about his father",
+   "life_outside": "the Dabchick, the nets, the Gull and Grapnel, his mother's door on Restday and the weather"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "seamanship in small boats and square-riggers",
+   "net-mending and fishing",
+   "rope work and knots",
+   "handling a boat in bad weather"
+  ],
+  "limits": [
+   "reads slowly",
+   "weak left arm in the cold",
+   "no head for accounts",
+   "known to every excise man on the estuary"
+  ]
+ },
+ "history": {
+  "biography": "Gurzak was born on a herring lugger off Skelby to Lowdy Kell, a Skelby fishwife, and an orc sailor named Ghorvak who shipped out when the boy was four and has been seen in Skelby twice since. He grew up on boats and on the quay, and at seventeen signed on a merchant brig as a deckhand. For twenty years he sailed the coasting trade and the long runs south, until at thirty-seven he fell from the main yard in a gale and broke his left arm, which a ship's carpenter set crooked. He came ashore at thirty-eight and bought half of the fishing smack Dabchick with old Ennor Tregg. Fishing bored him. Six years ago a Tessbridge publican asked him to bring in a few casks of brandy with no excise paid, and he found he liked it: the dark water, the cutter's lantern, the luck. The Dabchick has a false bottom now. Ennor puts up with it, mostly.",
+  "facts": [
+   {
+    "text": "Half-owner of the fishing smack Dabchick with Ennor Tregg, fishing out of Skelby quay for seven years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Sailed twenty years as a merchant deckhand until a fall from the main yard broke his left arm, which was set crooked.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has run untaxed brandy up the estuary to Tessbridge in the Dabchick for six years; the boat has a false bottom.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Ennor Tregg refused the Pellow brothers' brandy run and has said he will sell his half of the Dabchick if Gurzak takes it.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Captain Rolf Amery of the excise cutter Merlin has boarded the Dabchick twice since Harvest and found nothing, and has sworn on the quay that he will have the boat broken up if he finds what he is looking for.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "on Skelby quay, a fine seaman and a fool; at the excise house, a man they have not yet caught",
+  "resources": "half a smack, his nets, a few silver after a run and nothing a week later",
+  "problems": [
+   "Captain Amery",
+   "Ennor's ultimatum",
+   "a weak arm",
+   "a thirst"
+  ]
+ },
+ "speech": {
+  "formality": "familiar; 'lad' and 'missus' for everyone",
+  "vocabulary": "ship's talk and quay slang",
+  "sentence_len": "short",
+  "tempo": "loud, with long laughing pauses",
+  "directness": "blunt",
+  "politeness": "rough but good-natured",
+  "humor": "earthy",
+  "accent": "Skelby broad, with a rumble from the tusks",
+  "gestures": [
+   "slaps the table",
+   "rubs his crooked forearm"
+  ],
+  "jargon": [
+   "in the offing",
+   "a dirty night",
+   "easy money",
+   "the cutter"
+  ],
+  "angry": "goes red-grey and loud, then quiet, which is worse",
+  "frightened": "laughs harder",
+  "excited": "drums on the table and talks over everyone",
+  "shifts": {
+   "authority": "jolly and unhelpful",
+   "friends": "loud and generous",
+   "family": "sheepish",
+   "strangers": "noisy, friendly, measuring"
+  },
+  "samples": [
+   "Ennor, it's easy money. Three nights' work, dark of the moon, and the Pellows pay before we sail. When did I ever bring the Dabchick back with a scratch on her?",
+   "Captain Amery! Come aboard, come aboard, mind the fish. You'll want to lift the boards again, I expect. Go on, lift them, I'll hold your lantern.",
+   "Twenty years I hauled other men's sheets. Now I haul my own nets and it's duller than ditchwater, missus, so pour me another and don't ask what I do on the dark nights."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Lowdy Kell, a Skelby fishwife of sixty-eight who is alive and scolds him weekly, and of the orc sailor Ghorvak, who left when Gurzak was four and has been back to Skelby twice since. Never married; no children he knows of.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Lowdy Kell",
+    "relation": "mother",
+    "note": "fishwife on Skelby quay; suspects the brandy and says so"
+   },
+   {
+    "id": null,
+    "name": "Ennor Tregg",
+    "relation": "partner in the Dabchick",
+    "note": "a cautious old fisherman of sixty who refused the Pellow job"
+   },
+   {
+    "id": null,
+    "name": "the Pellow brothers",
+    "relation": "Tessbridge buyers offering a brandy run",
+    "note": "publicans who pay well and ask a lot"
+   },
+   {
+    "id": null,
+    "name": "Captain Rolf Amery",
+    "relation": "excise officer",
+    "note": "master of the cutter Merlin; has boarded the Dabchick twice"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "asks a woman to come out on the boat on a fine day and says plainly if he likes her",
+   "when_attracted": "brings her the best of the catch and stays sober for a whole evening",
+   "expectations": "someone who does not want him ashore every night",
+   "openness": "open",
+   "boundaries": "will not promise to give up the water",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, says she is wise, and means it"
+  }
+ },
+ "schedule": {
+  "work": "fishing the estuary on the tides with Ennor; on a few dark nights a season, the brandy",
+  "leisure": "knucklebones and drink at the Gull and Grapnel; mending nets on the quay",
+  "rest": "a net loft over the Tregg boathouse on Skelby quay"
+ },
+ "hooks": [
+  "The Pellow brothers want a brandy run that Ennor Tregg refused, and Ennor will sell his half of the Dabchick if Gurzak takes it.",
+  "Captain Rolf Amery has boarded the Dabchick twice since Harvest and sworn to have her broken up if he finds what he is looking for."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a weathered fisherman on boats and quays; no violence or anything suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gurzak-kell.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+    "environment": "Skelby quay at the mouth of the Tess, fishing smacks moored two deep, nets hung to dry, gulls and grey water",
+    "pose": "standing on the quay beside the Dabchick's bow, thumbs in his belt, feet wide",
+    "expression": "a broad tusky grin, eyes squinting at the weather",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright windy morning",
+    "constraints": [
+     "crooked left forearm",
+     "marlinspike on a cord",
+     "tarred iron-grey queue",
+     "two lower tusks"
+    ],
+    "negative": [
+     "beard",
+     "pirate costume",
+     "cutlass"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gurzak-kell.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The navy smock and tarred trousers under a stiff oilskin coat and broad-brimmed oilskin hat, sea-boots on.",
+    "environment": "the deck of the small fishing smack Dabchick in a chop, the estuary shore low behind",
+    "pose": "hauling a net over the gunwale hand over hand, the crooked arm braced",
+    "expression": "straining and cheerful",
+    "framing": "full figure on deck",
+    "lighting": "grey sea light with spray",
+    "constraints": [
+     "net full of herring",
+     "an old fisherman at the tiller, unnamed"
+    ],
+    "negative": [
+     "casks",
+     "storm wreck"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Oilskins for working the nets in rough weather (wardrobe.work).",
+    "life_basis": "Fishing the estuary with Ennor Tregg (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-gurzak-kell.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+    "environment": "Skelby quay in the afternoon, a pot steaming on a brazier by the net sheds",
+    "pose": "sitting on an upturned crate eating mussels from the pot with his fingers, a jug of cider at his boot",
+    "expression": "contented, chewing",
+    "framing": "full figure",
+    "lighting": "low afternoon sun",
+    "constraints": [
+     "pot of mussels",
+     "cider jug"
+    ],
+    "negative": [
+     "tavern interior"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His favourite steamed mussels in cider on the quay (living.food)."
+   },
+   {
+    "id": "npc-gurzak-kell.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+    "environment": "the low beamed common room of the Gull and Grapnel, a barrel table with knucklebones scattered on it",
+    "pose": "throwing knucklebones with a big hand, leaning over the barrel",
+    "expression": "roaring with laughter at a bad throw",
+    "framing": "half figure",
+    "lighting": "smoky lamplight",
+    "constraints": [
+     "knucklebones",
+     "a few copper coins"
+    ],
+    "negative": [
+     "cards",
+     "knife fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Knucklebones for coppers at the Gull and Grapnel (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-gurzak-kell.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+    "environment": "the Dabchick's deck at her mooring at dusk, an excise officer in a blue coat climbing back over the rail",
+    "pose": "standing with arms folded over the lifted deck boards, watching the officer go",
+    "expression": "grinning outwardly, jaw tight, a flash of real nerves in the eyes",
+    "framing": "full figure",
+    "lighting": "dusk and a single lantern",
+    "constraints": [
+     "unnamed excise officer from behind",
+     "deck boards lifted"
+    ],
+    "negative": [
+     "casks visible",
+     "arrest"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Captain Amery's searches of the Dabchick (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-gurzak-kell.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A salt-stiffened navy wool smock with the sleeves rolled to the elbow, canvas trousers tarred at the knees and tied at the ankle, a broad leather belt with a sheathed rigging knife, a knitted grey sea-cap pushed back on his head, and bare feet or old cracked sea-boots.",
+    "environment": "Skelby quay at evening, his mother at her fish-gutting table under a lean-to, other fishwives working",
+    "pose": "standing with a basket of fish, bent down to be scolded by a small sharp old woman with a gutting knife",
+    "expression": "sheepish, half grinning",
+    "framing": "full figure",
+    "lighting": "evening light",
+    "constraints": [
+     "unnamed fishwives",
+     "small old woman"
+    ],
+    "negative": [
+     "tavern"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Bringing fish to his mother and letting her shout at him (personality.kin, relationships.family_note)."
+   },
+   {
+    "id": "npc-gurzak-kell.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A patched brown frock coat brushed clean over a clean linen shirt, dark trousers and his one pair of shoes.",
+    "environment": "a Skelby burial on the cliff above the quay, wind, fishermen with their caps off",
+    "pose": "standing bareheaded with his cap crushed in both hands",
+    "expression": "unusually solemn",
+    "framing": "full figure",
+    "lighting": "overcast windy light",
+    "constraints": [
+     "cap in hands",
+     "brown frock coat"
+    ],
+    "negative": [
+     "rain",
+     "smiling"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His good coat for burials on the quay (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gurzak-kell.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The navy smock and tarred trousers under the stiff oilskin coat, sea-cap pulled low.",
+    "environment": "the Dabchick under sail on dark water at night, a distant cutter's lantern on the horizon",
+    "pose": "at the tiller, one hand on it, looking back at the far lantern",
+    "expression": "wild delight, teeth and tusks bared in a grin",
+    "framing": "full figure in the stern",
+    "lighting": "deep night, moonless, a faint lantern glow",
+    "constraints": [
+     "distant lantern",
+     "no casks visible"
+    ],
+    "negative": [
+     "daylight",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Night work in oilskins (wardrobe.work).",
+    "life_basis": "The brandy runs he takes for the thrill (history.facts private, personality.private_self)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00211"
+}

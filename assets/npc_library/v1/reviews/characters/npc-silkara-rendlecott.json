@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-silkara-rendlecott",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:37:47+00:00",
+ "content_hash": "71bb6899a1ccc760ca1cc711611ae2fe6dd1b4333c181313254bfa95d11618ab",
+ "contracts": {
+  "s35-youth-caring-for-younger-siblings": "ed5a50bc0cae57a53eed9de275b2d52bd853935c15eaa8dbdb4a02a00bfb9592"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "household-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The household file's Haddimer-retires tension is a fix assigned to Fenkar; nothing in Silkara's file depends on it."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-youth-caring-for-younger-siblings": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Walks Kesten to and from the dame school and cooks on her father's days while Fenkar keeps the house and the children's care (facts[0]); trains in secret for the under-sixteen footrace (facts[1-2]).",
+   "source_standard_evidence": "PG minor, father as guardian retaining responsibility; ordinary sibling support; sibling balancing own hobbies motif (the footrace).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

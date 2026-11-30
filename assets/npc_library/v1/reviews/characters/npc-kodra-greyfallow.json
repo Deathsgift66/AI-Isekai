@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kodra-greyfallow",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:31:46+00:00",
+ "content_hash": "78c3abaa82ffb3756f70cf2a233b984b704c1bb627fe40f50aea14e9e6806cb3",
+ "contracts": {
+  "s37-beastkin-merchant": "333557ac31a2f67a1c84c32eb84bcb543aeb843c3352eb958f92fe2baca16db4"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: father killed at a timber-cut when she was seven; consistent with birth after the Collarbreak."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-beastkin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Caravan outfitting yard by Ruskmoor east gate for nineteen years (facts[0]).",
+   "source_standard_evidence": "Wolf caravan supplier motif (kindred_wolf); wolf-kindred woman apparent 42.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

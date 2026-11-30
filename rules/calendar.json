@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "minutes_per_hour": 60,
+  "hours_per_day": 24,
+  "epoch_year": 412,
+  "weekdays": ["Moonday", "Tyrday", "Midweek", "Thornday", "Freyday", "Market", "Restday"],
+  "months": [
+    {"name": "Thaw", "days": 30, "season": "spring"},
+    {"name": "Seedfall", "days": 30, "season": "spring"},
+    {"name": "Greening", "days": 30, "season": "spring"},
+    {"name": "Bloom", "days": 30, "season": "summer"},
+    {"name": "Highsun", "days": 30, "season": "summer"},
+    {"name": "Embertide", "days": 30, "season": "summer"},
+    {"name": "Harvest", "days": 30, "season": "autumn"},
+    {"name": "Reaping", "days": 30, "season": "autumn"},
+    {"name": "Frostfall", "days": 30, "season": "autumn"},
+    {"name": "Deepwinter", "days": 30, "season": "winter"},
+    {"name": "Hollowmoon", "days": 30, "season": "winter"},
+    {"name": "Thinlight", "days": 30, "season": "winter"}
+  ],
+  "day_parts": [[0, "deep night"], [300, "dawn"], [420, "morning"], [720, "midday"], [840, "afternoon"], [1020, "evening"], [1260, "night"]],
+  "weather_turned": {"_note": "How a changed weather state reads after 'The weather has turned' (presentation only; states not listed read as they are).",
+    "drizzle": "drizzly", "rain": "rainy", "fog": "foggy", "thunderstorm": "stormy", "wind": "windy", "snow": "snowy", "sleet": "to sleet",
+    "blizzard": "to a blizzard"},
+  "weather": {
+    "spell_days": 3,
+    "seasons": {
+      "spring": {"temp_c": 11, "states": [["clear", 3], ["overcast", 3], ["drizzle", 3], ["rain", 2], ["fog", 1]]},
+      "summer": {"temp_c": 22, "states": [["clear", 5], ["hazy", 2], ["overcast", 1], ["thunderstorm", 1]]},
+      "autumn": {"temp_c": 10, "states": [["overcast", 3], ["rain", 3], ["wind", 2], ["fog", 2], ["clear", 2]]},
+      "winter": {"temp_c": -2, "states": [["overcast", 3], ["snow", 3], ["sleet", 1], ["clear", 2], ["blizzard", 1]]}
+    }
+  },
+  "moon": {"_doc": "A deterministic moon (phase 47): its age on a day is (day + offset) mod cycle_days; the full moon holds full_nights nights from age full_from and rises at rise_minute. The same sky in every campaign, so a player can count to it.",
+           "cycle_days": 28, "offset": 3, "full_from": 13, "full_nights": 3, "rise_minute": 1140,
+           "phases": [[0, "new"], [4, "waxing crescent"], [7, "first quarter"], [10, "waxing gibbous"], [13, "full"], [16, "waning gibbous"],
+                      [21, "last quarter"], [24, "waning crescent"]]}
+}

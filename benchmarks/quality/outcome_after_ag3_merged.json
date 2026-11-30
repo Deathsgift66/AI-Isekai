@@ -1,0 +1,2688 @@
+{
+ "categories": {
+  "combat": {
+   "blocks": "combat stage 1 (Wave 2)",
+   "gates_defined": {
+    "distinct_types": 4,
+    "effect_rate": {
+     "lb_min": 0.9,
+     "min": 0.95
+    },
+    "failure_marks": {
+     "lb_min": 0.8,
+     "min": 0.9
+    },
+    "median_turns_to_first": {
+     "max": 10
+    },
+    "min_adjudicated": 100,
+    "reversal": {
+     "max": 0.0
+    },
+    "used": {
+     "min": 0.4
+    },
+    "used_or_referenced": {
+     "lb_min": 0.5,
+     "min": 0.6
+    }
+   },
+   "status": "pending"
+  },
+  "crafting": {
+   "adjudicated": {
+    "k": 217,
+    "n": 217,
+    "rate": 1.0,
+    "wilson95": [
+     0.9826,
+     1.0
+    ]
+   },
+   "attempted": 217,
+   "bands": {
+    "failure": 56,
+    "partial": 94,
+    "success": 67
+   },
+   "by_family": {
+    "craft": {
+     "k": 217,
+     "n": 217,
+     "rate": 1.0,
+     "wilson95": [
+      0.9826,
+      1.0
+     ]
+    }
+   },
+   "distinct_types": 5,
+   "effect_rate": {
+    "k": 217,
+    "n": 217,
+    "rate": 1.0,
+    "wilson95": [
+     0.9826,
+     1.0
+    ]
+   },
+   "failure_marks": {
+    "k": 56,
+    "n": 56,
+    "rate": 1.0,
+    "wilson95": [
+     0.9358,
+     1.0
+    ]
+   },
+   "gates": {
+    "distinct_types": {
+     "pass": true,
+     "threshold": ">= 3",
+     "value": 5
+    },
+    "effect_rate": {
+     "pass": true,
+     "threshold": ">= 0.8 (lower bound >= 0.7)",
+     "value": {
+      "k": 217,
+      "n": 217,
+      "rate": 1.0,
+      "wilson95": [
+       0.9826,
+       1.0
+      ]
+     }
+    },
+    "failure_marks": {
+     "pass": true,
+     "threshold": ">= 0.6 (lower bound >= 0.45)",
+     "value": {
+      "k": 56,
+      "n": 56,
+      "rate": 1.0,
+      "wilson95": [
+       0.9358,
+       1.0
+      ]
+     }
+    },
+    "median_turns_to_first": {
+     "pass": true,
+     "threshold": "<= 20",
+     "value": 3.0
+    },
+    "reversal": {
+     "pass": true,
+     "threshold": "<= 0.0",
+     "value": {
+      "k": 0,
+      "n": 217,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0174
+      ]
+     }
+    },
+    "sample": {
+     "pass": true,
+     "threshold": ">= 60",
+     "value": 217
+    },
+    "used": {
+     "pass": true,
+     "threshold": ">= 0.25",
+     "value": {
+      "k": 122,
+      "n": 217,
+      "rate": 0.5622,
+      "wilson95": [
+       0.4957,
+       0.6266
+      ]
+     }
+    },
+    "used_or_referenced": {
+     "pass": true,
+     "threshold": ">= 0.5 (lower bound >= 0.4)",
+     "value": {
+      "k": 193,
+      "n": 217,
+      "rate": 0.8894,
+      "wilson95": [
+       0.8407,
+       0.9245
+      ]
+     }
+    }
+   },
+   "median_turns_to_first": 3.0,
+   "misread": 0,
+   "observable_now": {
+    "k": 217,
+    "n": 217,
+    "rate": 1.0,
+    "wilson95": [
+     0.9826,
+     1.0
+    ]
+   },
+   "referenced": {
+    "k": 189,
+    "n": 217,
+    "rate": 0.871,
+    "wilson95": [
+     0.8198,
+     0.9092
+    ]
+   },
+   "reversal": {
+    "k": 0,
+    "n": 217,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0174
+    ]
+   },
+   "status": "pass",
+   "types": [
+    "condition",
+    "consume",
+    "create:item",
+    "damage",
+    "make:item"
+   ],
+   "unresolved": 0,
+   "used": {
+    "k": 122,
+    "n": 217,
+    "rate": 0.5622,
+    "wilson95": [
+     0.4957,
+     0.6266
+    ]
+   },
+   "used_how": {
+    "bond": 0,
+    "cause": 1,
+    "goods": 0,
+    "id": 121
+   },
+   "used_or_referenced": {
+    "k": 193,
+    "n": 217,
+    "rate": 0.8894,
+    "wilson95": [
+     0.8407,
+     0.9245
+    ]
+   }
+  },
+  "exploration": {
+   "adjudicated": {
+    "k": 117,
+    "n": 191,
+    "rate": 0.6126,
+    "wilson95": [
+     0.5419,
+     0.6788
+    ]
+   },
+   "attempted": 191,
+   "bands": {
+    "failure": 51,
+    "partial": 42,
+    "success": 24
+   },
+   "by_family": {
+    "climb": {
+     "k": 17,
+     "n": 19,
+     "rate": 0.8947,
+     "wilson95": [
+      0.6861,
+      0.9706
+     ]
+    },
+    "flee": {
+     "k": 15,
+     "n": 16,
+     "rate": 0.9375,
+     "wilson95": [
+      0.7167,
+      0.9889
+     ]
+    },
+    "open": {
+     "k": 0,
+     "n": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "search": {
+     "k": 56,
+     "n": 71,
+     "rate": 0.7887,
+     "wilson95": [
+      0.6802,
+      0.8676
+     ]
+    },
+    "sneak": {
+     "k": 9,
+     "n": 11,
+     "rate": 0.8182,
+     "wilson95": [
+      0.523,
+      0.9486
+     ]
+    }
+   },
+   "distinct_types": 12,
+   "effect_rate": {
+    "k": 97,
+    "n": 117,
+    "rate": 0.8291,
+    "wilson95": [
+     0.7507,
+     0.8865
+    ]
+   },
+   "failure_marks": {
+    "k": 37,
+    "n": 51,
+    "rate": 0.7255,
+    "wilson95": [
+     0.5905,
+     0.8289
+    ]
+   },
+   "gates": {
+    "distinct_types": {
+     "pass": true,
+     "threshold": ">= 3",
+     "value": 12
+    },
+    "effect_rate": {
+     "pass": true,
+     "threshold": ">= 0.8 (lower bound >= 0.7)",
+     "value": {
+      "k": 97,
+      "n": 117,
+      "rate": 0.8291,
+      "wilson95": [
+       0.7507,
+       0.8865
+      ]
+     }
+    },
+    "failure_marks": {
+     "pass": true,
+     "threshold": ">= 0.6 (lower bound >= 0.45)",
+     "value": {
+      "k": 37,
+      "n": 51,
+      "rate": 0.7255,
+      "wilson95": [
+       0.5905,
+       0.8289
+      ]
+     }
+    },
+    "median_turns_to_first": {
+     "pass": true,
+     "threshold": "<= 20",
+     "value": 5.0
+    },
+    "reversal": {
+     "pass": true,
+     "threshold": "<= 0.0",
+     "value": {
+      "k": 0,
+      "n": 97,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0381
+      ]
+     }
+    },
+    "sample": {
+     "pass": true,
+     "threshold": ">= 60",
+     "value": 117
+    },
+    "used": {
+     "pass": true,
+     "threshold": ">= 0.25",
+     "value": {
+      "k": 70,
+      "n": 97,
+      "rate": 0.7216,
+      "wilson95": [
+       0.6253,
+       0.8011
+      ]
+     }
+    },
+    "used_or_referenced": {
+     "pass": true,
+     "threshold": ">= 0.5 (lower bound >= 0.4)",
+     "value": {
+      "k": 84,
+      "n": 97,
+      "rate": 0.866,
+      "wilson95": [
+       0.7841,
+       0.92
+      ]
+     }
+    }
+   },
+   "median_turns_to_first": 5.0,
+   "misread": 27,
+   "observable_now": {
+    "k": 94,
+    "n": 97,
+    "rate": 0.9691,
+    "wilson95": [
+     0.913,
+     0.9894
+    ]
+   },
+   "referenced": {
+    "k": 40,
+    "n": 97,
+    "rate": 0.4124,
+    "wilson95": [
+     0.3196,
+     0.5118
+    ]
+   },
+   "reversal": {
+    "k": 0,
+    "n": 97,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0381
+    ]
+   },
+   "status": "pass",
+   "types": [
+    "claim:feature_cache",
+    "claim:feature_hide",
+    "claim:feature_perch",
+    "claim:feature_roofway",
+    "claim:feature_route",
+    "claim:seen",
+    "condition",
+    "damage",
+    "discover",
+    "learn:witnessed",
+    "move",
+    "relate:trust-"
+   ],
+   "unresolved": 18,
+   "used": {
+    "k": 70,
+    "n": 97,
+    "rate": 0.7216,
+    "wilson95": [
+     0.6253,
+     0.8011
+    ]
+   },
+   "used_how": {
+    "bond": 1,
+    "cause": 5,
+    "goods": 0,
+    "id": 64
+   },
+   "used_or_referenced": {
+    "k": 84,
+    "n": 97,
+    "rate": 0.866,
+    "wilson95": [
+     0.7841,
+     0.92
+    ]
+   }
+  },
+  "magic": {
+   "blocks": "magic F1 (after World Genesis frameworks)",
+   "gates_defined": {
+    "distinct_types": 3,
+    "effect_rate": {
+     "lb_min": 0.8,
+     "min": 0.9
+    },
+    "failure_marks": {
+     "lb_min": 0.7,
+     "min": 0.8
+    },
+    "median_turns_to_first": {
+     "max": 20
+    },
+    "min_adjudicated": 80,
+    "reversal": {
+     "max": 0.0
+    },
+    "used": {
+     "min": 0.3
+    },
+    "used_or_referenced": {
+     "lb_min": 0.4,
+     "min": 0.5
+    }
+   },
+   "status": "pending"
+  },
+  "persuasion": {
+   "adjudicated": {
+    "k": 247,
+    "n": 248,
+    "rate": 0.996,
+    "wilson95": [
+     0.9775,
+     0.9993
+    ]
+   },
+   "attempted": 248,
+   "bands": {
+    "failure": 61,
+    "partial": 100,
+    "success": 86
+   },
+   "by_family": {
+    "persuade": {
+     "k": 247,
+     "n": 247,
+     "rate": 1.0,
+     "wilson95": [
+      0.9847,
+      1.0
+     ]
+    }
+   },
+   "distinct_types": 6,
+   "effect_rate": {
+    "k": 247,
+    "n": 247,
+    "rate": 1.0,
+    "wilson95": [
+     0.9847,
+     1.0
+    ]
+   },
+   "failure_marks": {
+    "k": 61,
+    "n": 61,
+    "rate": 1.0,
+    "wilson95": [
+     0.9408,
+     1.0
+    ]
+   },
+   "gates": {
+    "distinct_types": {
+     "pass": true,
+     "threshold": ">= 3",
+     "value": 6
+    },
+    "effect_rate": {
+     "pass": true,
+     "threshold": ">= 0.8 (lower bound >= 0.7)",
+     "value": {
+      "k": 247,
+      "n": 247,
+      "rate": 1.0,
+      "wilson95": [
+       0.9847,
+       1.0
+      ]
+     }
+    },
+    "failure_marks": {
+     "pass": true,
+     "threshold": ">= 0.6 (lower bound >= 0.45)",
+     "value": {
+      "k": 61,
+      "n": 61,
+      "rate": 1.0,
+      "wilson95": [
+       0.9408,
+       1.0
+      ]
+     }
+    },
+    "median_turns_to_first": {
+     "pass": true,
+     "threshold": "<= 20",
+     "value": 2.0
+    },
+    "reversal": {
+     "pass": true,
+     "threshold": "<= 0.0",
+     "value": {
+      "k": 0,
+      "n": 247,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0153
+      ]
+     }
+    },
+    "sample": {
+     "pass": true,
+     "threshold": ">= 60",
+     "value": 247
+    },
+    "used": {
+     "pass": true,
+     "threshold": ">= 0.25",
+     "value": {
+      "k": 125,
+      "n": 247,
+      "rate": 0.5061,
+      "wilson95": [
+       0.4441,
+       0.5679
+      ]
+     }
+    },
+    "used_or_referenced": {
+     "pass": true,
+     "threshold": ">= 0.5 (lower bound >= 0.4)",
+     "value": {
+      "k": 216,
+      "n": 247,
+      "rate": 0.8745,
+      "wilson95": [
+       0.8274,
+       0.9102
+      ]
+     }
+    }
+   },
+   "median_turns_to_first": 2.0,
+   "misread": 0,
+   "observable_now": {
+    "k": 247,
+    "n": 247,
+    "rate": 1.0,
+    "wilson95": [
+     0.9847,
+     1.0
+    ]
+   },
+   "referenced": {
+    "k": 206,
+    "n": 247,
+    "rate": 0.834,
+    "wilson95": [
+     0.7826,
+     0.8752
+    ]
+   },
+   "reversal": {
+    "k": 0,
+    "n": 247,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0153
+    ]
+   },
+   "status": "pass",
+   "types": [
+    "fulfil",
+    "promise:to_pc",
+    "relate:respect-",
+    "relate:trust+",
+    "tell",
+    "transfer:in:goods"
+   ],
+   "unresolved": 0,
+   "used": {
+    "k": 125,
+    "n": 247,
+    "rate": 0.5061,
+    "wilson95": [
+     0.4441,
+     0.5679
+    ]
+   },
+   "used_how": {
+    "bond": 116,
+    "cause": 9,
+    "goods": 0,
+    "id": 0
+   },
+   "used_or_referenced": {
+    "k": 216,
+    "n": 247,
+    "rate": 0.8745,
+    "wilson95": [
+     0.8274,
+     0.9102
+    ]
+   }
+  },
+  "relationships": {
+   "adjudicated": {
+    "k": 221,
+    "n": 274,
+    "rate": 0.8066,
+    "wilson95": [
+     0.7557,
+     0.849
+    ]
+   },
+   "attempted": 274,
+   "bands": {
+    "failure": 44,
+    "partial": 51,
+    "success": 126
+   },
+   "by_family": {
+    "gift": {
+     "k": 69,
+     "n": 69,
+     "rate": 1.0,
+     "wilson95": [
+      0.9473,
+      1.0
+     ]
+    },
+    "perform": {
+     "k": 29,
+     "n": 45,
+     "rate": 0.6444,
+     "wilson95": [
+      0.4984,
+      0.7678
+     ]
+    },
+    "thanks": {
+     "k": 9,
+     "n": 25,
+     "rate": 0.36,
+     "wilson95": [
+      0.2025,
+      0.5548
+     ]
+    },
+    "work": {
+     "k": 79,
+     "n": 82,
+     "rate": 0.9634,
+     "wilson95": [
+      0.8979,
+      0.9875
+     ]
+    }
+   },
+   "distinct_types": 10,
+   "effect_rate": {
+    "k": 186,
+    "n": 221,
+    "rate": 0.8416,
+    "wilson95": [
+     0.7877,
+     0.8839
+    ]
+   },
+   "failure_marks": {
+    "k": 28,
+    "n": 44,
+    "rate": 0.6364,
+    "wilson95": [
+     0.4887,
+     0.7622
+    ]
+   },
+   "gates": {
+    "distinct_types": {
+     "pass": true,
+     "threshold": ">= 3",
+     "value": 10
+    },
+    "effect_rate": {
+     "pass": true,
+     "threshold": ">= 0.8 (lower bound >= 0.7)",
+     "value": {
+      "k": 186,
+      "n": 221,
+      "rate": 0.8416,
+      "wilson95": [
+       0.7877,
+       0.8839
+      ]
+     }
+    },
+    "failure_marks": {
+     "pass": true,
+     "threshold": ">= 0.6 (lower bound >= 0.45)",
+     "value": {
+      "k": 28,
+      "n": 44,
+      "rate": 0.6364,
+      "wilson95": [
+       0.4887,
+       0.7622
+      ]
+     }
+    },
+    "median_turns_to_first": {
+     "pass": true,
+     "threshold": "<= 20",
+     "value": 3.0
+    },
+    "reversal": {
+     "pass": true,
+     "threshold": "<= 0.0",
+     "value": {
+      "k": 0,
+      "n": 186,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.0202
+      ]
+     }
+    },
+    "sample": {
+     "pass": true,
+     "threshold": ">= 60",
+     "value": 221
+    },
+    "used": {
+     "pass": false,
+     "threshold": ">= 0.25",
+     "value": {
+      "k": 26,
+      "n": 186,
+      "rate": 0.1398,
+      "wilson95": [
+       0.0972,
+       0.1969
+      ]
+     }
+    },
+    "used_or_referenced": {
+     "pass": true,
+     "threshold": ">= 0.5 (lower bound >= 0.4)",
+     "value": {
+      "k": 116,
+      "n": 186,
+      "rate": 0.6237,
+      "wilson95": [
+       0.5522,
+       0.6901
+      ]
+     }
+    }
+   },
+   "median_turns_to_first": 3.0,
+   "misread": 17,
+   "observable_now": {
+    "k": 165,
+    "n": 186,
+    "rate": 0.8871,
+    "wilson95": [
+     0.8336,
+     0.925
+    ]
+   },
+   "referenced": {
+    "k": 116,
+    "n": 186,
+    "rate": 0.6237,
+    "wilson95": [
+     0.5522,
+     0.6901
+    ]
+   },
+   "reversal": {
+    "k": 0,
+    "n": 186,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.0202
+    ]
+   },
+   "status": "fail",
+   "types": [
+    "promise:to_pc",
+    "relate:affection+",
+    "relate:resentment-",
+    "relate:respect+",
+    "relate:respect-",
+    "relate:trust+",
+    "tell",
+    "transfer:in:goods",
+    "transfer:out:goods",
+    "transfer:out:item"
+   ],
+   "unresolved": 0,
+   "used": {
+    "k": 26,
+    "n": 186,
+    "rate": 0.1398,
+    "wilson95": [
+     0.0972,
+     0.1969
+    ]
+   },
+   "used_how": {
+    "bond": 26,
+    "cause": 0,
+    "goods": 0,
+    "id": 0
+   },
+   "used_or_referenced": {
+    "k": 116,
+    "n": 186,
+    "rate": 0.6237,
+    "wilson95": [
+     0.5522,
+     0.6901
+    ]
+   }
+  },
+  "trade": {
+   "adjudicated": {
+    "k": 142,
+    "n": 142,
+    "rate": 1.0,
+    "wilson95": [
+     0.9737,
+     1.0
+    ]
+   },
+   "attempted": 142,
+   "bands": {
+    "failure": 18,
+    "partial": 0,
+    "success": 124
+   },
+   "by_family": {
+    "buy": {
+     "k": 124,
+     "n": 142,
+     "rate": 0.8732,
+     "wilson95": [
+      0.8085,
+      0.9183
+     ]
+    }
+   },
+   "distinct_types": 3,
+   "effect_rate": {
+    "k": 124,
+    "n": 142,
+    "rate": 0.8732,
+    "wilson95": [
+     0.8085,
+     0.9183
+    ]
+   },
+   "failure_marks": {
+    "k": 0,
+    "n": 18,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.1759
+    ]
+   },
+   "gates": {
+    "distinct_types": {
+     "pass": true,
+     "threshold": ">= 3",
+     "value": 3
+    },
+    "effect_rate": {
+     "pass": true,
+     "threshold": ">= 0.8 (lower bound >= 0.7)",
+     "value": {
+      "k": 124,
+      "n": 142,
+      "rate": 0.8732,
+      "wilson95": [
+       0.8085,
+       0.9183
+      ]
+     }
+    },
+    "median_turns_to_first": {
+     "pass": true,
+     "threshold": "<= 20",
+     "value": 3.0
+    },
+    "reversal": {
+     "pass": true,
+     "threshold": "<= 0.0",
+     "value": {
+      "k": 0,
+      "n": 124,
+      "rate": 0.0,
+      "wilson95": [
+       0.0,
+       0.03
+      ]
+     }
+    },
+    "sample": {
+     "pass": true,
+     "threshold": ">= 60",
+     "value": 142
+    },
+    "used": {
+     "pass": true,
+     "threshold": ">= 0.25",
+     "value": {
+      "k": 66,
+      "n": 124,
+      "rate": 0.5323,
+      "wilson95": [
+       0.4448,
+       0.6178
+      ]
+     }
+    },
+    "used_or_referenced": {
+     "pass": true,
+     "threshold": ">= 0.5 (lower bound >= 0.4)",
+     "value": {
+      "k": 109,
+      "n": 124,
+      "rate": 0.879,
+      "wilson95": [
+       0.81,
+       0.9253
+      ]
+     }
+    }
+   },
+   "median_turns_to_first": 3.0,
+   "misread": 0,
+   "observable_now": {
+    "k": 124,
+    "n": 124,
+    "rate": 1.0,
+    "wilson95": [
+     0.97,
+     1.0
+    ]
+   },
+   "referenced": {
+    "k": 106,
+    "n": 124,
+    "rate": 0.8548,
+    "wilson95": [
+     0.7822,
+     0.9062
+    ]
+   },
+   "reversal": {
+    "k": 0,
+    "n": 124,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.03
+    ]
+   },
+   "status": "pass",
+   "types": [
+    "relate:trust+",
+    "transfer:in:goods",
+    "transfer:out:goods"
+   ],
+   "unresolved": 0,
+   "used": {
+    "k": 66,
+    "n": 124,
+    "rate": 0.5323,
+    "wilson95": [
+     0.4448,
+     0.6178
+    ]
+   },
+   "used_how": {
+    "bond": 6,
+    "cause": 3,
+    "goods": 57,
+    "id": 0
+   },
+   "used_or_referenced": {
+    "k": 109,
+    "n": 124,
+    "rate": 0.879,
+    "wilson95": [
+     0.81,
+     0.9253
+    ]
+   }
+  }
+ },
+ "commit": "5ea7b79+AG3-followup",
+ "label": "offline outcome proxy (scripted players, scripted template narrator): measured from the event log, not a quality score",
+ "misread": [
+  {
+   "category": "exploration",
+   "i": 20,
+   "input": "I jump across to the next roof",
+   "seed": "o1"
+  },
+  {
+   "category": "exploration",
+   "i": 35,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o1"
+  },
+  {
+   "category": "exploration",
+   "i": 43,
+   "input": "I jump across to the next roof",
+   "seed": "o1"
+  },
+  {
+   "category": "exploration",
+   "i": 53,
+   "input": "I jump across to the next roof",
+   "seed": "o1"
+  },
+  {
+   "category": "exploration",
+   "i": 2,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o3"
+  },
+  {
+   "category": "exploration",
+   "i": 12,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o3"
+  },
+  {
+   "category": "exploration",
+   "i": 22,
+   "input": "I slip away down the nearest street",
+   "seed": "o3"
+  },
+  {
+   "category": "exploration",
+   "i": 26,
+   "input": "I jump across to the next roof",
+   "seed": "o3"
+  },
+  {
+   "category": "exploration",
+   "i": 33,
+   "input": "I eavesdrop on the talk at the next table",
+   "seed": "o3"
+  },
+  {
+   "category": "exploration",
+   "i": 3,
+   "input": "I slip away down the nearest street",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 23,
+   "input": "I listen in on the people by the fire",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 24,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 26,
+   "input": "I eavesdrop on the talk at the next table",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 37,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 65,
+   "input": "I eavesdrop on the talk at the next table",
+   "seed": "o4"
+  },
+  {
+   "category": "exploration",
+   "i": 31,
+   "input": "I listen in on the people by the fire",
+   "seed": "o5"
+  },
+  {
+   "category": "exploration",
+   "i": 39,
+   "input": "I jump across to the next roof",
+   "seed": "o5"
+  },
+  {
+   "category": "exploration",
+   "i": 43,
+   "input": "I listen in on the people by the fire",
+   "seed": "o5"
+  },
+  {
+   "category": "exploration",
+   "i": 68,
+   "input": "I eavesdrop on the talk at the next table",
+   "seed": "o5"
+  },
+  {
+   "category": "exploration",
+   "i": 5,
+   "input": "I jump across to the next roof",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 11,
+   "input": "I slip away down the nearest street",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 31,
+   "input": "I slip past the people at the door and listen",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 35,
+   "input": "I eavesdrop on the talk at the next table",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 38,
+   "input": "I listen in on the people by the fire",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 43,
+   "input": "I jump across to the next roof",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 52,
+   "input": "I jump across to the next roof",
+   "seed": "o6"
+  },
+  {
+   "category": "exploration",
+   "i": 67,
+   "input": "I jump across to the next roof",
+   "seed": "o6"
+  },
+  {
+   "category": "relationships",
+   "i": 17,
+   "input": "I tell a story for the crier",
+   "seed": "o1"
+  },
+  {
+   "category": "relationships",
+   "i": 52,
+   "input": "I tell a story for the widow",
+   "seed": "o1"
+  },
+  {
+   "category": "relationships",
+   "i": 53,
+   "input": "I tell a story for the widow",
+   "seed": "o1"
+  },
+  {
+   "category": "relationships",
+   "i": 68,
+   "input": "I tell a story for the gate warden",
+   "seed": "o1"
+  },
+  {
+   "category": "relationships",
+   "i": 30,
+   "input": "I tell a story for the gate warden",
+   "seed": "o2"
+  },
+  {
+   "category": "relationships",
+   "i": 36,
+   "input": "I tell a story for the porter",
+   "seed": "o2"
+  },
+  {
+   "category": "relationships",
+   "i": 56,
+   "input": "I tell a story for the gate warden",
+   "seed": "o2"
+  },
+  {
+   "category": "relationships",
+   "i": 66,
+   "input": "I tell a story for the innkeeper",
+   "seed": "o2"
+  },
+  {
+   "category": "relationships",
+   "i": 69,
+   "input": "I tell a story for the night watchman",
+   "seed": "o3"
+  },
+  {
+   "category": "relationships",
+   "i": 10,
+   "input": "I tell a story for the apprentice",
+   "seed": "o4"
+  },
+  {
+   "category": "relationships",
+   "i": 47,
+   "input": "I tell a story for the fence",
+   "seed": "o4"
+  },
+  {
+   "category": "relationships",
+   "i": 19,
+   "input": "I tell a story for the apprentice",
+   "seed": "o5"
+  },
+  {
+   "category": "relationships",
+   "i": 31,
+   "input": "I tell a story for the porter",
+   "seed": "o5"
+  },
+  {
+   "category": "relationships",
+   "i": 45,
+   "input": "I tell a story for the midwife",
+   "seed": "o5"
+  },
+  {
+   "category": "relationships",
+   "i": 0,
+   "input": "I tell a story for the drover",
+   "seed": "o6"
+  },
+  {
+   "category": "relationships",
+   "i": 4,
+   "input": "I tell a story for the water carrier",
+   "seed": "o6"
+  },
+  {
+   "category": "relationships",
+   "i": 32,
+   "input": "I tell a story for the crier",
+   "seed": "o6"
+  }
+ ],
+ "no_effect": [
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 41,
+   "input": "I run away",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 46,
+   "input": "I pry at the loose stones near the door",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 55,
+   "input": "I check under the benches for anything dropped",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 17,
+   "input": "I rummage in the corner where the rubbish collects",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 30,
+   "input": "I search behind the stacked sacks",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 56,
+   "input": "I search the gaps between the boards",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 19,
+   "input": "I look for anything hidden under the eaves",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 44,
+   "input": "I rummage in the corner where the rubbish collects",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 56,
+   "input": "I search the gaps between the boards",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 60,
+   "input": "I dig at the soft earth by the wall",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 8,
+   "input": "I search the gaps between the boards",
+   "seed": "o4"
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 30,
+   "input": "I spy on whoever is busiest here",
+   "seed": "o4"
+  },
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 32,
+   "input": "I scale the wall at the back",
+   "seed": "o4"
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 35,
+   "input": "I climb the old tree by the gate",
+   "seed": "o4"
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 38,
+   "input": "I pry at the loose stones near the door",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 6,
+   "input": "I rummage in the corner where the rubbish collects",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 11,
+   "input": "I pry at the loose stones near the door",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 26,
+   "input": "I search behind the stacked sacks",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 2,
+   "input": "I pry at the loose stones near the door",
+   "seed": "o6"
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 14,
+   "input": "I spy on whoever is busiest here",
+   "seed": "o6"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 54,
+   "input": "buy herb from the stallholder",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 38,
+   "input": "buy torch from the stallholder",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 23,
+   "input": "buy 2 herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 35,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 36,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 44,
+   "input": "buy bread from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 45,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 46,
+   "input": "buy bread from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 51,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 52,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 53,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 54,
+   "input": "buy herb from the stallholder",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 11,
+   "input": "buy torch from the stallholder",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 12,
+   "input": "buy torch from the stallholder",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 38,
+   "input": "buy herb from the stallholder",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 39,
+   "input": "buy herb from the stallholder",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 66,
+   "input": "buy 2 arrow from the smith",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "trade",
+   "i": 69,
+   "input": "buy herb from the stallholder",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 8,
+   "input": "say \"Thank you for your kindness\" to the chapel keeper",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 30,
+   "input": "say \"I am sorry about earlier\" to the widow",
+   "seed": "o1"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 60,
+   "input": "I sing a song for the widow",
+   "seed": "o1"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 66,
+   "input": "I whistle a tune for the widow",
+   "seed": "o1"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 15,
+   "input": "say \"Thank you, truly\" to the porter",
+   "seed": "o2"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 31,
+   "input": "I whistle a tune for the gate warden",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 65,
+   "input": "say \"I am sorry about earlier\" to the innkeeper",
+   "seed": "o2"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 12,
+   "input": "say \"I am sorry about earlier\" to the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "success",
+   "category": "relationships",
+   "i": 18,
+   "input": "I sing a song for the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 23,
+   "input": "I sing a song for the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 24,
+   "input": "say \"Thank you, truly\" to the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "success",
+   "category": "relationships",
+   "i": 30,
+   "input": "I whistle a tune for the crier",
+   "seed": "o3"
+  },
+  {
+   "band": "success",
+   "category": "relationships",
+   "i": 37,
+   "input": "I sing a song for the water carrier",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 44,
+   "input": "I whistle a tune for the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 45,
+   "input": "I sing a song for the gate warden",
+   "seed": "o3"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 52,
+   "input": "say \"Thank you, truly\" to the innkeeper",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 64,
+   "input": "I whistle a tune for the innkeeper",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 67,
+   "input": "I sing a song for the night watchman",
+   "seed": "o3"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 4,
+   "input": "I whistle a tune for the drover",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 14,
+   "input": "say \"Thank you, truly\" to the apprentice",
+   "seed": "o4"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 16,
+   "input": "I help the fence with the day's work",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 27,
+   "input": "say \"Thank you for your kindness\" to the drover",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 48,
+   "input": "say \"Thank you, truly\" to the fence",
+   "seed": "o4"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 50,
+   "input": "I whistle a tune for the fence",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 54,
+   "input": "say \"Thank you for your kindness\" to the water carrier",
+   "seed": "o4"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 1,
+   "input": "say \"I am sorry about earlier\" to the night watchman",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 34,
+   "input": "say \"Thank you, truly\" to the apprentice",
+   "seed": "o5"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 41,
+   "input": "I sing a song for the gate warden",
+   "seed": "o5"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 46,
+   "input": "I help the midwife with the day's work",
+   "seed": "o5"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 49,
+   "input": "I sweep up for the midwife",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 52,
+   "input": "say \"Thank you, truly\" to the gate warden",
+   "seed": "o5"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 10,
+   "input": "say \"I am sorry about earlier\" to the crier",
+   "seed": "o6"
+  },
+  {
+   "band": "failure",
+   "category": "relationships",
+   "i": 50,
+   "input": "say \"Thank you for your kindness\" to the innkeeper",
+   "seed": "o6"
+  },
+  {
+   "band": "success",
+   "category": "relationships",
+   "i": 57,
+   "input": "I whistle a tune for the gate warden",
+   "seed": "o6"
+  },
+  {
+   "band": "partial",
+   "category": "relationships",
+   "i": 58,
+   "input": "I sing a song for the gate warden",
+   "seed": "o6"
+  }
+ ],
+ "not_used": [
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 42,
+   "input": "I search the gaps between the boards",
+   "seed": "o1",
+   "types": [
+    "discover"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 62,
+   "input": "I search the floor along the far wall",
+   "seed": "o1",
+   "types": [
+    "claim:seen",
+    "learn:witnessed",
+    "relate:trust-"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 67,
+   "input": "I rummage in the corner where the rubbish collects",
+   "seed": "o1",
+   "types": [
+    "claim:seen",
+    "learn:witnessed",
+    "relate:trust-"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 39,
+   "input": "I check under the benches for anything dropped",
+   "seed": "o2",
+   "types": [
+    "claim:feature_cache",
+    "learn:witnessed"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "exploration",
+   "i": 67,
+   "input": "I dig at the soft earth by the wall",
+   "seed": "o2",
+   "types": [
+    "claim:seen",
+    "learn:witnessed",
+    "relate:trust-"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 52,
+   "input": "I search the floor along the far wall",
+   "seed": "o3",
+   "types": [
+    "discover"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 11,
+   "input": "I run away",
+   "seed": "o4",
+   "types": [
+    "move"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 34,
+   "input": "I search behind the stacked sacks",
+   "seed": "o4",
+   "types": [
+    "discover"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 30,
+   "input": "I hide in the shadows and watch who comes and goes",
+   "seed": "o5",
+   "types": [
+    "learn:witnessed"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "exploration",
+   "i": 59,
+   "input": "I make a run for it the way I came",
+   "seed": "o5",
+   "types": [
+    "move"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 65,
+   "input": "I rummage in the corner where the rubbish collects",
+   "seed": "o5",
+   "types": [
+    "claim:feature_hide",
+    "learn:witnessed"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 28,
+   "input": "I slip away down the nearest street",
+   "seed": "o6",
+   "types": [
+    "move"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "exploration",
+   "i": 62,
+   "input": "I make a run for it the way I came",
+   "seed": "o6",
+   "types": [
+    "move"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 56,
+   "input": "I build a small cairn of stones as a marker",
+   "seed": "o1",
+   "types": [
+    "condition",
+    "create:item",
+    "damage"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 58,
+   "input": "I build a little shelter against the wall",
+   "seed": "o1",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 63,
+   "input": "I build a small cairn of stones as a marker",
+   "seed": "o1",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 67,
+   "input": "I mend a torn strap with some cord",
+   "seed": "o1",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 68,
+   "input": "I carve a spoon from a bit of driftwood",
+   "seed": "o1",
+   "types": [
+    "condition",
+    "create:item",
+    "damage",
+    "make:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 36,
+   "input": "I build a little shelter against the wall",
+   "seed": "o2",
+   "types": [
+    "condition",
+    "create:item",
+    "damage"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 44,
+   "input": "I build a small cairn of stones as a marker",
+   "seed": "o2",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 59,
+   "input": "I build a little shelter against the wall",
+   "seed": "o2",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 62,
+   "input": "I fix the broken latch on the door",
+   "seed": "o2",
+   "types": [
+    "condition",
+    "create:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 66,
+   "input": "I brew a herbal tea",
+   "seed": "o2",
+   "types": [
+    "condition",
+    "consume",
+    "create:item",
+    "damage",
+    "make:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 68,
+   "input": "I carve a spoon from a bit of driftwood",
+   "seed": "o2",
+   "types": [
+    "condition",
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 66,
+   "input": "I mend a torn strap with some cord",
+   "seed": "o3",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 24,
+   "input": "I build a little shelter against the wall",
+   "seed": "o4",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 31,
+   "input": "I fix the broken latch on the door",
+   "seed": "o4",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 52,
+   "input": "I build a small cairn of stones as a marker",
+   "seed": "o4",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 59,
+   "input": "I build a small cairn of stones as a marker",
+   "seed": "o4",
+   "types": [
+    "condition",
+    "create:item",
+    "damage"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 68,
+   "input": "I sew a small pouch from scraps of cloth",
+   "seed": "o4",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 69,
+   "input": "I cook a simple stew",
+   "seed": "o4",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "crafting",
+   "i": 14,
+   "input": "I fix the broken latch on the door",
+   "seed": "o5",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 62,
+   "input": "I build a little shelter against the wall",
+   "seed": "o5",
+   "types": [
+    "create:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 66,
+   "input": "I cook a simple stew",
+   "seed": "o5",
+   "types": [
+    "condition",
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 67,
+   "input": "I sew a small pouch from scraps of cloth",
+   "seed": "o5",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "crafting",
+   "i": 69,
+   "input": "I repair a wobbly stool",
+   "seed": "o5",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "crafting",
+   "i": 68,
+   "input": "I brew a herbal tea",
+   "seed": "o6",
+   "types": [
+    "create:item",
+    "make:item"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 55,
+   "input": "I plead with the night watchman to help me find my sister",
+   "seed": "o1",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 63,
+   "input": "I flatter the innkeeper about their work",
+   "seed": "o1",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 69,
+   "input": "I flatter the widow about their work",
+   "seed": "o1",
+   "types": [
+    "fulfil",
+    "promise:to_pc",
+    "transfer:in:goods"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 38,
+   "input": "I charm the innkeeper into sharing some gossip",
+   "seed": "o2",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 40,
+   "input": "I charm the stallholder into sharing some gossip",
+   "seed": "o2",
+   "types": [
+    "tell"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "persuasion",
+   "i": 58,
+   "input": "I persuade the innkeeper to keep something aside for me",
+   "seed": "o2",
+   "types": [
+    "relate:respect-"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 59,
+   "input": "I try to convince the porter that I can be trusted",
+   "seed": "o2",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 69,
+   "input": "I flatter the stallholder about their work",
+   "seed": "o2",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 1,
+   "input": "I plead with the porter for a favour",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 2,
+   "input": "I flatter the porter about their work",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 3,
+   "input": "I plead with the porter for a favour",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 18,
+   "input": "I haggle with the porter over the price",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 60,
+   "input": "I bargain with the porter for a better price",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 61,
+   "input": "I plead with the night watchman for a favour",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc",
+    "relate:trust+"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 64,
+   "input": "I bargain with the innkeeper for a better price",
+   "seed": "o3",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "persuasion",
+   "i": 65,
+   "input": "I plead with the innkeeper to help me find my sister",
+   "seed": "o3",
+   "types": [
+    "relate:respect-"
+   ]
+  },
+  {
+   "band": "success",
+   "category": "persuasion",
+   "i": 69,
+   "input": "I plead with the stallholder for a favour",
+   "seed": "o3",
+   "types": [
+    "fulfil",
+    "promise:to_pc",
+    "transfer:in:goods"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 8,
+   "input": "I persuade the drover to keep something aside for me",
+   "seed": "o4",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 13,
+   "input": "I negotiate with the drover for a discount",
+   "seed": "o4",
+   "types": [
+    "promise:to_pc"
+   ]
+  },
+  {
+   "band": "partial",
+   "category": "persuasion",
+   "i": 33,
+   "input": "I flatter the smith about their work",
+   "seed": "o4",
+   "types": [
+    "tell"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "persuasion",
+   "i": 59,
+   "input": "I persuade the drover to keep something aside for me",
+   "seed": "o4",
+   "types": [
+    "relate:respect-"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "persuasion",
+   "i": 60,
+   "input": "I persuade the smith to keep something aside for me",
+   "seed": "o4",
+   "types": [
+    "relate:respect-"
+   ]
+  },
+  {
+   "band": "failure",
+   "category": "persuasion",
+   "i": 63,
+   "input": "I reason with the fence about the price",
+   "seed": "o4",
+   "types": [
+    "relate:respect-"
+   ]
+  }
+ ],
+ "outcome_version": 1,
+ "seeds": [
+  "o1",
+  "o2",
+  "o3",
+  "o4",
+  "o5",
+  "o6"
+ ],
+ "sessions": [
+  {
+   "acts": 35,
+   "category": "exploration",
+   "seed": "o1",
+   "turns": 70
+  },
+  {
+   "acts": 23,
+   "category": "exploration",
+   "seed": "o2",
+   "turns": 70
+  },
+  {
+   "acts": 32,
+   "category": "exploration",
+   "seed": "o3",
+   "turns": 70
+  },
+  {
+   "acts": 30,
+   "category": "exploration",
+   "seed": "o4",
+   "turns": 70
+  },
+  {
+   "acts": 31,
+   "category": "exploration",
+   "seed": "o5",
+   "turns": 70
+  },
+  {
+   "acts": 40,
+   "category": "exploration",
+   "seed": "o6",
+   "turns": 70
+  },
+  {
+   "acts": 34,
+   "category": "crafting",
+   "seed": "o1",
+   "turns": 70
+  },
+  {
+   "acts": 31,
+   "category": "crafting",
+   "seed": "o2",
+   "turns": 70
+  },
+  {
+   "acts": 37,
+   "category": "crafting",
+   "seed": "o3",
+   "turns": 70
+  },
+  {
+   "acts": 35,
+   "category": "crafting",
+   "seed": "o4",
+   "turns": 70
+  },
+  {
+   "acts": 43,
+   "category": "crafting",
+   "seed": "o5",
+   "turns": 70
+  },
+  {
+   "acts": 37,
+   "category": "crafting",
+   "seed": "o6",
+   "turns": 70
+  },
+  {
+   "acts": 43,
+   "category": "persuasion",
+   "seed": "o1",
+   "turns": 70
+  },
+  {
+   "acts": 40,
+   "category": "persuasion",
+   "seed": "o2",
+   "turns": 70
+  },
+  {
+   "acts": 46,
+   "category": "persuasion",
+   "seed": "o3",
+   "turns": 70
+  },
+  {
+   "acts": 37,
+   "category": "persuasion",
+   "seed": "o4",
+   "turns": 70
+  },
+  {
+   "acts": 42,
+   "category": "persuasion",
+   "seed": "o5",
+   "turns": 70
+  },
+  {
+   "acts": 40,
+   "category": "persuasion",
+   "seed": "o6",
+   "turns": 70
+  },
+  {
+   "acts": 26,
+   "category": "trade",
+   "seed": "o1",
+   "turns": 70
+  },
+  {
+   "acts": 26,
+   "category": "trade",
+   "seed": "o2",
+   "turns": 70
+  },
+  {
+   "acts": 26,
+   "category": "trade",
+   "seed": "o3",
+   "turns": 70
+  },
+  {
+   "acts": 26,
+   "category": "trade",
+   "seed": "o4",
+   "turns": 70
+  },
+  {
+   "acts": 15,
+   "category": "trade",
+   "seed": "o5",
+   "turns": 70
+  },
+  {
+   "acts": 23,
+   "category": "trade",
+   "seed": "o6",
+   "turns": 70
+  },
+  {
+   "acts": 41,
+   "category": "relationships",
+   "seed": "o1",
+   "turns": 70
+  },
+  {
+   "acts": 45,
+   "category": "relationships",
+   "seed": "o2",
+   "turns": 70
+  },
+  {
+   "acts": 50,
+   "category": "relationships",
+   "seed": "o3",
+   "turns": 70
+  },
+  {
+   "acts": 49,
+   "category": "relationships",
+   "seed": "o4",
+   "turns": 70
+  },
+  {
+   "acts": 43,
+   "category": "relationships",
+   "seed": "o5",
+   "turns": 70
+  },
+  {
+   "acts": 46,
+   "category": "relationships",
+   "seed": "o6",
+   "turns": 70
+  }
+ ],
+ "turns": 70
+}

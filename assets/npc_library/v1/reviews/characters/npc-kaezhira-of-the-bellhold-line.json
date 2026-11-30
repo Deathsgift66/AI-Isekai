@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-kaezhira-of-the-bellhold-line",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:01:41+00:00",
+ "content_hash": "df303c00086e1b21bf1ec0830432301e8d924f9da36ef795642e518a5d11bc26",
+ "contracts": {
+  "s10-royal-herald": "ef79993a743812dbe2380a453a135a20e9f660ceb629d2c1689412143436124f"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Coldwater Shoal renamed Silverkelp Shoal everywhere; Silverkelp clashes with no name in the 300."
+  },
+  {
+   "id": "b3-4-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted repetition: Line oath before the Line's Oathfire shared with other drakekin Lines (culture, -1 originality)."
+  },
+  {
+   "id": "npc30-round3-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-3 NPC-30 re-review (reviewer-npc30-7): whole profile re-scored; all prior findings fixed in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason; expanded v05 prompt read for contradictions (environment, pose, constraints and framing fit the primary's clothing, hair and accessories); no juvenile current terms; hooks backed by facts; validate 0 errors, 0 warnings. v05 full figure with the merfolk tutor seated low at the frame edge; staff in one hand, other at her chest; Thornday/Market harbour lessons agree; 11-4=7 names to learn holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s10-royal-herald": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Kaezhira of the Bellhold Line swore before the Bellhold Oathfire to serve the crown of Kestermere as royal herald for twelve years, and has served seven without mispronouncing a name. (facts[0])",
+   "source_standard_evidence": "Motif 'drakekin ceremonial announcer'; Public announcements, heraldic recognition and official proclamations; verify actual source and authorization.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

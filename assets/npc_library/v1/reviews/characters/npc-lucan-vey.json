@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-lucan-vey",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T20:57:39+00:00",
+ "content_hash": "ff128609807cbc7153b97f66eafa7f919e1cc6494f94b72a05f307bc66d42664",
+ "contracts": {
+  "s31-reformed-criminal": "6661949a57c9a70542f79f0414ca210d79d544f5667b898dcc426a0558f4f5fb"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist confirmed: canonical weekdays only; every hook and its specifics stated in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-reformed-criminal": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Locksmith in a rented Tarrow Yard shed for two years after a year in Tessbridge gaol and sixteen years picking locks for the Ninepins.",
+   "source_standard_evidence": "Former thief turned artisan (motif 0): past conduct, sentence, present work and accountability; neither automatic forgiveness nor relapse; reciprocal link with Velka Strozar.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

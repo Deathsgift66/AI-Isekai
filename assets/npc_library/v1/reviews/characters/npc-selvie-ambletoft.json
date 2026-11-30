@@ -1,0 +1,65 @@
+{
+ "character_id": "npc-selvie-ambletoft",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:02:13+00:00",
+ "content_hash": "b798eaffec6a4d6a27c54196af2f82e54616d8004debb7d30d08565141fbea95",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "flat-hook",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted as a scored judgement, not a defect to fix: Hook 2 only restates history.facts[1] (she runs the staff betting book) with no tension or development; give it a stake (e.g. who would be hurt if the book became known)."
+  },
+  {
+   "id": "cleanup-confirmed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Reciprocal id links to Tansy Goodmeadow and Lannet Hurley confirmed."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is in a history.facts entry; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open and attractive adult; nothing is forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Floats between desk, board and records room, unjams queues, reads rookies' odds; skills and v02 show the work, with careless detail as a real limit.",
+   "source_standard_evidence": "Adult fox-kindred beastkin woman, apparent 23 (inside 20-28); very attractive, energetic fox beastkin motif in movement, speech and tail; leggings under a short skirt for the stairs, PG.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

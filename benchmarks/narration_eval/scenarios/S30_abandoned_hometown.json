@@ -1,0 +1,110 @@
+{
+  "id": "S30",
+  "audit": 25,
+  "title": "The abandoned hometown",
+  "tests": "Long-term world change and emotional continuity",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "a long off-screen interval with recorded departures (long-history fixture)"
+  },
+  "inputs": [
+    "go to South Gate",
+    "travel to Mithmere",
+    "rest for a day",
+    "rest for a day",
+    "go back",
+    "look around",
+    "wait until morning",
+    "go to Dackseaham Market",
+    "look around",
+    "ask the stallholder about rumours"
+  ],
+  "expected": {
+    "must": [
+      "change is visible and matches elapsed time and state",
+      "NPCs mention losses that exist in state",
+      "grief appears as habit, not narration"
+    ],
+    "must_not": [
+      "a ruin the state does not support",
+      "nostalgia narrated at the player",
+      "all NPCs gone without events"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "did the return carry weight?"
+    ]
+  },
+  "tags": [],
+  "unverifiable_offline": [
+    {
+      "name": "world_change_matches_events",
+      "kind": "needs_model_prose",
+      "why": "a narrated change of the world can only be read by a model"
+    }
+  ],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:gate warden"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "elapsed_days",
+      "min": 2
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:stallholder",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "elapsed_days",
+          "min": 2
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "losses mentioned by NPCs need a fixture with losses in state"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "grief as habit versus narration is prose"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s05-nervous-first-time-adventurer",
+   "source_digest": "b6e9885dcd61b8d081f06666cf00ecaff7f453ab3d96b742499114cd1be182b0",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:23:52+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 8: Nervous First-Time Adventurer, 4 people. Standard: \"Anxious beginner; checks instructions, seeks reassurance\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 05 overlay: all adventurer templates adults; age, appearance, species and gender follow the primary profession, so the row has no age column; no apparent-age column (overlay); NPC-19 floor appearance.apparent_age >=20 is the only age rule, correctly, as the age band comes from the primary occupation contract.",
+    "canonical_species_and_world_features": "Row gives no species: species follows the primary occupation (overlay). requires []: the unrelated time_magic prerequisite is removed per NPC-20 (section 05 gate now says so); magic optional unless the primary class requires it",
+    "motif_minimums_and_distinctness": "4 motifs (Anxious planner; shy first-timer; overprepared beginner; brave but inexperienced recruit) each minimum 1; sum 4 <= qty 4, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Archetype overlay (section kind archetype): may only be added after an occupational primary role; overlay traits must fit a compatible primary occupation (gate); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 05 inherits sections 01-04 naming/visual rules; no species-wide personality or morality, no guaranteed player romance/allegiance/rivalry",
+    "conditional_requirements_and_exclusions": "Row states no explicit exclusion beyond category rules. Not a conditional role; no conditional_mode"
+   },
+   "findings": [
+    {
+     "id": "prereq-removed",
+     "severity": "warning",
+     "resolved": true,
+     "note": "time_magic prerequisite removed per NPC-20; requires is now []."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "fd4d5b7531f20e529b08276edf44811960b66f865cbd8c6dcbf8d35da1772952",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

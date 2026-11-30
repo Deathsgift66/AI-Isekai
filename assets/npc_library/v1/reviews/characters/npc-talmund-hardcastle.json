@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-talmund-hardcastle",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:38:52+00:00",
+ "content_hash": "6a793ab8519620fc9d1ff2cc0839b2c7ad0be16fca67e3865b8df6b4024ad869",
+ "contracts": {
+  "s03-swordsman-swordswoman": "bbb3c6abb9b3801df5f17d14802c0966a6fb3404abe55a3f52934a97fec81e3d",
+  "s05-veteran-adventurer-mentoring-rookies": "2e3ef57a24e29d54bad449df68a5d6cd5409d4273f34e5ad1be24b1fc15c6198"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 23 + 13 + 7 = 43 checked. 'Children' in private_self is his view of the rookies, not a term for him."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-swordsman-swordswoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank guild swordsman, thirteen years a sword for hire before mentoring (facts[0], biography).",
+   "source_standard_evidence": "Adult man (mixed_men); veteran human mercenary motif.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s05-veteran-adventurer-mentoring-rookies": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seven years taking new parties on first contracts; five rookies buried; inquest on Thornday (facts[0-1], facts[3]).",
+   "source_standard_evidence": "Patient logistics coach motif: boots, water and rations before the blade.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

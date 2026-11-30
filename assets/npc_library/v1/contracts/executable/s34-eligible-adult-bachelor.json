@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s34-eligible-adult-bachelor",
+   "source_digest": "dc26cf68694327f33be471669f215ad50765ffa739ca414ce53e11160f3288da",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:36:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "male",
+      "man"
+     ]
+    },
+    {
+     "field": "relationships.availability.status",
+     "op": "in",
+     "value": [
+      "single",
+      "divorced",
+      "widowed"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      40
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive_apparent_20_32_men",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        32
+       ]
+      },
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s34-eligible-adult-bachelor: 12 people, requires none; standard: \"Two distinct profiles per motif; at least eight attractive adult men apparent 20\u201332; no automatic attraction.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 34 all adults (actual >= max(18, species adult_at)); NPC-19 floor apparent >= 20 kept. Mandatory: apparent_age gte 20; gender in ('male', 'man'); status in ('single', 'divorced', 'widowed'); apparent_age between (20, 40). Quotas: src_attractive_apparent_20_32_men >= 8 [apparent_age between (20, 32), gender in ('male', 'man')] +reviewed_attractive_presentation adult_only. Column '20\u201340 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 20-40. Combined demographics (gender + age band + evidence) are single joint quotas, as the source states them. Earlier approved quotas are re-issued (renamed src_* where sourced from the row) with the same predicates and minimums; nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; beastkin; dwarf; high_elf; halfling; orc) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [2, 2, 2, 2, 2, 2] (sum 12 <= qty 12); every slot is a motif slot, so each motif gets exactly its own representative(s). Multiplicity matches the source's per-motif variant count.",
+    "occupation_or_overlay_and_relationships": "Ordinary civilian/social role; may overlay an existing compatible identity without duplication; actual residence, livelihood and evidence-limited social claims reviewed per character; people unit, no pair relationship types.",
+    "naming_visuals_and_safety": "Original names per species conventions; adult visuals per AUTHORING.md; no invented player ties, friendship or romance. Beauty quota(s) map to evidence tokens checked by the character reviewer, adult_only.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no automatic attraction) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row); fixed gender; marital status; row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "985a84cd57c617b490d96f91fe93b1a3fcae9bbc9578f7aa14e53b851d659713",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

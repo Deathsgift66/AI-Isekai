@@ -1,0 +1,557 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dimity-sedgewick",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dimity Sedgewick",
+  "preferred_name": "Dimity",
+  "titles": [],
+  "pronunciation": "DIM-ih-tee SEJ-wick",
+  "aliases": [
+   "Mistress Sedgewick",
+   "the Binder in the Gap (to students)"
+  ],
+  "pronoun": "she",
+  "culture": "halfling family, bookbinder in a university town",
+  "origin": "the Sedgewick burrow in the Shallows; in Ambleby for nineteen years",
+  "social_class": "working; rents a shop barely wider than its door and the room over it",
+  "occupation": "bookbinder: rebinds ledgers, prayer books and battered spellbooks",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "reads a little of the scholars' old tongue"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "academy"
+   ],
+   "site": "a shop barely wider than its door in the Gap, the alley between two colleges, Ambleby",
+   "availability": "at the bench between the morning and evening bells, Moonday to Market day; opens the door to customers only after midday",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "gender": "female",
+  "age": 44,
+  "life_stage": "adult",
+  "species": "halfling",
+  "class_band": "working",
+  "roles": [
+   "s19-bookbinder"
+  ],
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 101,
+  "build": "small, soft and round-shouldered, sturdy hands",
+  "body_build": "plump",
+  "proportions": "short and round, small quick hands, tough bare feet",
+  "skin": "light and rosy at the cheeks, pale from indoor work",
+  "skin_tone": "light",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "shoulder length",
+   "texture": "thick and tightly curled",
+   "style": "tied up under a linen kerchief, curls escaping at the temples"
+  },
+  "eyes": {
+   "color": "blue",
+   "shape": "round and short-sighted, enlarged behind round spectacles"
+  },
+  "face": {
+   "structure": "round with soft full cheeks",
+   "brows": "thick and anxious, lifting at the inner ends",
+   "nose": "small and snub",
+   "lips": "small and soft, often bitten",
+   "jaw": "round, with a small double chin"
+  },
+  "facial_hair": "none",
+  "species_features": "halfling: small stature, curly hair, broad bare soles hard as boot leather",
+  "marks": [
+   "a hard needle callus on the left forefinger",
+   "a smudge of glue somewhere, always"
+  ],
+  "posture": "hunched over the bench, peering, or tucked half behind the door when a customer comes in",
+  "grooming": "clean hands for the paper, everything else in a hurry",
+  "accessories": [
+   "round wire spectacles on a ribbon",
+   "a bone folder in her apron pocket",
+   "a glue pot she carries like a lantern"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "blue",
+   "build": null,
+   "mark": null
+  },
+  "master": "A small, soft, round-shouldered halfling woman who looks in her late thirties, 101 cm, with small quick sturdy hands and hard bare feet. Thick, tightly curled chestnut-brown hair at shoulder length, tied up under a cream linen kerchief with curls escaping at the temples. Round short-sighted blue eyes enlarged behind round wire spectacles, thick anxious brows lifting at the inner ends. A round face with soft full cheeks, rosy over light skin pale from indoor work, a small snub nose, small bitten lips and a small double chin. A needle callus on the left forefinger. She wears a rust-brown kirtle, sleeves pushed up, and a glue-smeared canvas apron full of tools.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+  "work": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+  "travel": "an old hooded cloak of brown frieze that drags at her heels, and a satchel for delivering books",
+  "formal": "a moss-green wool gown with a white collar she embroidered herself, for the Midwinter Feast at her burrow",
+  "combat": null,
+  "seasonal": "a knitted shawl and cut-off gloves at the cold bench in winter; bare feet in every season",
+  "palette": "rust brown, cream, moss green",
+  "materials": "wool, linen, canvas",
+  "quality": "plain, mended, permanently glued in places",
+  "customs": "halfling bare feet; a sprig of the burrow's rosemary pinned inside her kerchief",
+  "upkeep": "scrubs the glue off her apron every Restday and fails"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -2,
+   "honesty": -1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": -1,
+   "sociability": -1
+  },
+  "values": [
+   "knowing what is in a book, every page of it",
+   "proper work done in proper order: sewn, glued, pressed, never rushed",
+   "her burrow and its household, though she left them"
+  ],
+  "fears": [
+   "being found out reading what she should not",
+   "customers, in general, when they talk to her"
+  ],
+  "goals": {
+   "short": [
+    "decide what to do about the Gooseberry Letters",
+    "answer Master Ledsham about the wheat paste"
+   ],
+   "long": [
+    "a shop wide enough for two presses",
+    "bind one book entirely of her own choosing, beautifully"
+   ]
+  },
+  "motivation": "She wants to be left alone with books and to make them last a hundred years.",
+  "principles": [
+   "hide glue, never wheat paste, on a spine that will be opened",
+   "sew every gathering, however long it takes",
+   "a book goes back better than it came"
+  ],
+  "strengths": [
+   "careful, durable binding and repair",
+   "reads quickly in Common and slowly in the scholars' tongue",
+   "remembers everything she reads"
+  ],
+  "weaknesses": [
+   "reads books that are none of her business",
+   "cannot speak to customers without stammering",
+   "opinionated to rudeness about glue"
+  ],
+  "habits": [
+   "ends what she says with \"or so it says\" when she is quoting a book she should not have read",
+   "smells every book that comes in",
+   "hides behind the shop door when the bell rings"
+  ],
+  "humor": "shy and bookish, mostly under her breath",
+  "temperament": "timid, curious, secretly opinionated and easily flustered",
+  "social": "a few students who bring her their broken books and talk to her because she does not talk back; the halfling barge families at the wharf",
+  "authority": "terrified of the proctors and the masters, and quietly contemptuous of their glue",
+  "strangers": "hides, then peers, then answers in a whisper",
+  "kin": "writes long letters home to the burrow; goes back every Midwinter Feast",
+  "threatened": "freezes and drops whatever she is holding",
+  "embarrassed": "turns crimson and pushes her spectacles up her nose",
+  "fortune": "would buy a second press and a whole hide of good calf",
+  "public_face": "The shy halfling binder in the Gap who mends students' books for a few copper and will lecture you about glue if you get her started.",
+  "private_self": "She has read every private commonplace book, account and diary that has come to her bench in nineteen years, and she knows more about Ambleby than anyone in it.",
+  "contradiction": "She tells every student that a binder's business is the spine and what lies inside is the owner's affair, yet she reads every page of every book on her bench.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "order",
+    "family"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "neutral",
+   "tic": "adds \"or so it says\""
+  },
+  "temperament_tags": [
+   "timid",
+   "shy_flustered"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "nervous with people, perfectly content with a book open"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "one fine binding of her own choosing, done exactly right"
+   },
+   "immediate_concern": "what she found in Euphemia Arkwright's commonplace book, and the proctor's ten silver",
+   "long_term_concern": "the Collegiate Library's work going to a stationer who uses wheat paste",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells scholars exactly what is wrong with their glue"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "reads other people's private books and keeps what she learns"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "crowds"
+   ],
+   "value_tags": [
+    "knowledge",
+    "craftsmanship",
+    "family"
+   ],
+   "possession": "a bone folder worn thin as a leaf, the first tool she bought in Ambleby",
+   "food": {
+    "favourite": "caraway seed cake with a pot of strong black tea at the bench",
+    "disliked": "mushrooms, which she says smell of damp paper"
+   },
+   "hobby": "tiny hand-bound books of wildflowers from the college meadows, dried flat between waste sheets",
+   "opinion": "Half the libraries of Ambleby will fall apart in fifty years, and wheat paste is to blame.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "a book brought in that someone has mended with wheat paste and string"
+    },
+    {
+     "tag": "gossip_about_them",
+     "text": "anyone wondering aloud whether binders read what they bind"
+    }
+   ],
+   "boundaries": "nobody comes behind the bench; nobody watches her sew; she will not use wheat paste",
+   "life_outside": "her pressed-flower books, the meadows by the river on Restday, tea with the halfling barge wives at the wharf"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "sewing, rounding, backing and covering books",
+   "rebinding ledgers, prayer books and battered spellbooks",
+   "leather and cloth covers, paper repair",
+   "reading Common and a little of the scholars' old tongue"
+  ],
+  "limits": [
+   "binds spellbooks as books; casts nothing and cannot use what is in them",
+   "one small press; slow on large orders",
+   "cannot speak up for herself"
+  ]
+ },
+ "history": {
+  "biography": "Dimity grew up in the Sedgewick burrow in the Shallows, where the only books were an almanac and a recipe book held together with string. At twenty-five she walked to Ambleby to see a library and stayed, apprenticed to old Thorley the binder in the Gap. When he died she took over his shop, which is barely wider than its door, and has kept it twelve years. She rebinds ledgers for the colleges, prayer books for the chapels and spellbooks for students who have dropped them in the river, and she reads every one of them while the glue dries. She knows which master owes his tailor, which chaplain writes poems, and which student's spellbook is copied from someone else's. This spring she rebound the commonplace book of Euphemia Arkwright, the provost's wife, and found in it the drafts of the Gooseberry Letters, the anonymous serial mocking the college masters that every student in Ambleby copies out by hand. The proctor has offered ten silver for the author's name.",
+  "facts": [
+   {
+    "text": "Rebinds ledgers, prayer books and battered spellbooks from a shop barely wider than its door in the Gap, between two colleges of Ambleby.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Proctor Sevrin Ashdown has offered ten silver for the name of the author of the Gooseberry Letters, the anonymous serial mocking the masters.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "This spring she found the drafts of the Gooseberry Letters in the commonplace book of Euphemia Arkwright, the provost's wife, while rebinding it, and has kept it to herself.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Master Ledsham, the under-librarian of the Collegiate Library, has offered her forty ledgers to rebind before the autumn term, on condition that she uses wheat paste instead of hide glue; otherwise the work goes to a stationer.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a good, slow, cheap binder who never says a word",
+  "resources": "old Thorley's press and tools, a few hides, a store of thread and glue, a little savings",
+  "problems": [
+   "what she knows",
+   "the wheat paste condition",
+   "her nerves"
+  ]
+ },
+ "speech": {
+  "formality": "polite and halting with customers, chatty with books",
+  "vocabulary": "binding terms, quotations, words read but never heard aloud",
+  "sentence_len": "short",
+  "tempo": "hesitant",
+  "directness": "indirect, except about glue",
+  "politeness": "timid",
+  "humor": "self-deprecating",
+  "accent": "Shallows burr, softened by nineteen years among scholars",
+  "gestures": [
+   "pushes her spectacles up her nose",
+   "hugs a book to her chest"
+  ],
+  "jargon": [
+   "gathering",
+   "the spine",
+   "backing",
+   "kettle stitch",
+   "hide glue"
+  ],
+  "angry": "mutters about wheat paste",
+  "frightened": "stammers and drops things",
+  "excited": "talks very fast about a binding and forgets to be shy",
+  "shifts": {
+   "authority": "frozen and polite",
+   "friends": "chattering and bookish",
+   "family": "warm and homesick",
+   "strangers": "whispering"
+  },
+  "samples": [
+   "It's the s-spine. Someone used wheat paste. Wheat paste! On a book that opens! It'll be a week. Sorry.",
+   "Midweek. No. Thornday. Thornday, after midday. Leave it on the step. I'll... yes. Thank you.",
+   "The master of Sallow Court owes his tailor nine silver, or so it says. In a... a novel. It's a novel. Sorry."
+  ],
+  "style": "hesitant"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Single and never married. Her parents, three brothers and a great many cousins live in the Sedgewick burrow in the Shallows, which she visits every Midwinter Feast; they are proud of her and baffled by her.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Euphemia Arkwright",
+    "relation": "customer",
+    "note": "the provost's wife; her commonplace book"
+   },
+   {
+    "id": null,
+    "name": "Sevrin Ashdown",
+    "relation": "college proctor",
+    "note": "offering ten silver for the author's name"
+   },
+   {
+    "id": null,
+    "name": "Master Ledsham",
+    "relation": "under-librarian",
+    "note": "wants wheat paste on forty ledgers"
+   }
+  ],
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would rebind a man's favourite book beautifully and leave it on his step without a note",
+   "when_attracted": "hides behind the door more often and reads anything he has ever written",
+   "expectations": "someone gentle who reads, and who does not mind silence or glue",
+   "openness": "guarded",
+   "boundaries": "no one who laughs at halflings or at books",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "retreats behind the bench for a month and then nods to him in the street as if nothing happened"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the bench from the morning bell; customers only after midday; pressing and drying by the evening bell, Moonday to Market day",
+  "leisure": "the river meadows on Restday; tea with the barge wives at the wharf",
+  "rest": "the room over the shop, stacked with books waiting for repair"
+ },
+ "hooks": [
+  "Dimity found the drafts of the Gooseberry Letters in Euphemia Arkwright's commonplace book while rebinding it, and Proctor Sevrin Ashdown has offered ten silver for the author's name.",
+  "Master Ledsham has offered Dimity forty ledgers to rebind before the autumn term if she uses wheat paste instead of hide glue; otherwise the Collegiate Library's work goes to a stationer."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a shy halfling craftswoman in plain work clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dimity-sedgewick.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "a shop barely wider than its door, shelves of books in boards to the ceiling, a small iron press, an alley outside between two stone colleges",
+    "pose": "half behind the open door holding a book to her chest, peering out",
+    "expression": "shy and startled, about to retreat",
+    "framing": "full figure, three-quarter view",
+    "lighting": "soft daylight from the alley",
+    "constraints": [
+     "round spectacles",
+     "bare halfling feet",
+     "kerchief over curls"
+    ],
+    "negative": [
+     "wizard robes",
+     "glowing books",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dimity-sedgewick.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "the bench, a book in a sewing frame, linen thread, a needle, gatherings stacked beside her",
+    "pose": "sewing a gathering onto the cords with quick small stitches, spectacles low on her nose",
+    "expression": "calm and absorbed",
+    "framing": "waist up at the bench",
+    "lighting": "clear morning light from a narrow window",
+    "constraints": [
+     "sewing frame",
+     "needle and thread"
+    ],
+    "negative": [
+     "magic",
+     "customers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She rebinds books at the bench from the morning bell (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "the bench with a book drying in the press, a pot of tea, a slice of seed cake on a paper",
+    "pose": "reading an open book propped against the press while she eats seed cake, crumbs on the page",
+    "expression": "utterly engrossed",
+    "framing": "waist up, seated",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "book open against the press",
+     "seed cake"
+    ],
+    "negative": [
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She reads every book while the glue dries (contradiction, living.food)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "An old hooded cloak of brown frieze dragging at her heels, the rust kirtle, a basket on her arm, bare feet, spectacles on their ribbon.",
+    "environment": "a river meadow below the college towers on a summer morning, wildflowers in the grass",
+    "pose": "kneeling in the grass laying a flower carefully between two sheets of paper",
+    "expression": "peaceful and private",
+    "framing": "full figure kneeling",
+    "lighting": "soft summer morning light",
+    "constraints": [
+     "paper sheets",
+     "wildflowers"
+    ],
+    "negative": [
+     "picnic",
+     "companions"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She presses wildflowers from the college meadows (living.hobby, life_outside).",
+    "wardrobe_change_reason": "She wears her old heel-dragging cloak and carries a basket for the meadows (wardrobe.travel)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "the bench at night, a fine leather commonplace book open, a candle, loose sheets of handwriting",
+    "pose": "staring at an open page with both hands over her mouth",
+    "expression": "shocked, guilty and thrilled at once",
+    "framing": "head and shoulders",
+    "lighting": "single candle",
+    "constraints": [
+     "open commonplace book",
+     "loose handwritten sheets"
+    ],
+    "negative": [
+     "other people",
+     "ghosts"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She found the Gooseberry Letters drafts in a commonplace book (history.facts secret)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "the wharf at Ambleby, halfling barge families on a moored barge, a teapot on a barrel top",
+    "pose": "sitting on a coil of rope with a cup of tea among barge wives, laughing for once",
+    "expression": "relaxed and talkative",
+    "framing": "full figure among unnamed barge folk",
+    "lighting": "warm afternoon light on water",
+    "constraints": [
+     "ordinary halfling barge folk"
+    ],
+    "negative": [
+     "scholars",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Tea with the halfling barge wives at the wharf (living.life_outside)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A moss-green wool gown with a white embroidered collar, her hair loose in curls without the kerchief, spectacles on, bare feet.",
+    "environment": "a round-doored halfling burrow at the Midwinter Feast, a long table of food, lanterns, a crowd of cheerful relatives",
+    "pose": "seated at the long table being handed a plate by an unnamed relative, smiling shyly",
+    "expression": "shy, pleased and at home",
+    "framing": "waist up at the table",
+    "lighting": "warm lantern light",
+    "constraints": [
+     "embroidered collar",
+     "loose curls"
+    ],
+    "negative": [
+     "wine",
+     "dancing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She wears her green gown home to the burrow for the Midwinter Feast (wardrobe.formal, family_note)."
+   },
+   {
+    "id": "npc-dimity-sedgewick.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A rust-brown wool kirtle, sleeves shoved to the elbow, a long canvas apron smeared with glue and pocketed for bone folders and awls, a cream linen kerchief over her hair, round wire spectacles on a ribbon, and bare halfling feet.",
+    "environment": "the narrow shop, a tall man in a proctor's black gown filling the doorway, a handbill on the counter",
+    "pose": "clutching a commonplace book behind her back and looking up at him",
+    "expression": "terrified, trying to look innocent",
+    "framing": "full figure, the proctor seen from behind",
+    "lighting": "cold doorway light",
+    "constraints": [
+     "proctor seen from behind",
+     "handbill"
+    ],
+    "negative": [
+     "arrest",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The proctor's ten silver for the author's name, and what she knows (history.facts public and secret)."
+   }
+  ]
+ },
+ "source": "authored",
+ "unit": "u00310"
+}

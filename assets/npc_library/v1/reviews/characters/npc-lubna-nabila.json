@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-lubna-nabila",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:54:40+00:00",
+ "content_hash": "b3f32a12f105de417bd86f8f68e3a2a362a924c69df7e8893fadaa769c0149e3",
+ "contracts": {
+  "s13-court-clerk": "564ec9e3c9d56c74a1e34f76a20f03146b3ec6d90a665f4a14109248ab49abcd",
+  "s41-character-who-treats-office-work-like-adventuring": "84433f3618d26c8bf575cc109df4d33491c424ba4aba09027553425776ed38a0"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 mannerism change verified: day-list writing replaced by the red commission slip handed out as a quest, consistent across habits, gestures and slots 01 and 06. Open, attractive, playful_teasing and not forward: reviewed_romance_candidate kept. Earlier -1 hooks ruling (Torbek Gunvarsson's cut page) stands."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s13-court-clerk": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Second clerk of the Qasrimar assize for eight years: docket, depositions, seal-book (facts[0]).",
+   "source_standard_evidence": "Meticulous records clerk motif; adult apparent 33.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-character-who-treats-office-work-like-adventuring": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Treats lost files as quests, backlogs as dungeons, under-clerks as companions, inside the same clerk's life (biography, samples, habits).",
+   "source_standard_evidence": "Quest-minded administrator motif, written into the occupation, not a second job.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

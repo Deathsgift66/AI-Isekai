@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-nib-of-sluicegate",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:07:15+00:00",
+ "content_hash": "7b6bcc466ce71874bb5e873ce008662a8dd9dd7c0dffc11ca8c964fa93a0b9db",
+ "contracts": {
+  "s37-goblin-engineer": "cd40f15c0fa254d8e669babc6a4aabe47fdbcc758c156a4defd4f2b87e32659a"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (number three pump gearing) backed by a new fact."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-goblin-engineer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Forewoman of the goblin waterworks crew: gates, chain pumps, flood reading, the pay fight; models of water-wheels.",
+   "source_standard_evidence": "Adult goblin woman, apparent 26; waterworks engineer motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

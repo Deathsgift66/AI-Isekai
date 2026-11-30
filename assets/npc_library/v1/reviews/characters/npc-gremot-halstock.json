@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-gremot-halstock",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:42:08+00:00",
+ "content_hash": "29c91f02cfb10fba9e16de7b894f2c66904704962cc8247b1484c92f19880bc2",
+ "contracts": {
+  "s45-memorial-ceremony-leader": "3a5a75d772b7f0f903d3d43858e5a5d80b031abde99977ac002ebbb95121a76f"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Flood bell also echoed by npc-velhild-baudsdotter's fog bell; resolved by asking Velhild to replace her fog-bell hook; Gremot keeps his."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Council motion hook shape shared with npc-bodmar-baldisson-of-clan-gravelmund; different stakes (-1 hooks). 'Marks time from the high-water year' and npc-maelu-of-the-driftice's tide count are both time-reckoning tics, different in kind (-1 originality)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-memorial-ceremony-leader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Leads the Flood Remembrance nineteen years, reading sixty-three names and ringing the flood bell (facts[0-1]); last survivor dead (facts[2]); the motion to move it (facts[3]); the unknown ferryman (facts[4]).",
+   "source_standard_evidence": "Historical society organizer motif; human man 60; the High Water Fellowship of seven.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

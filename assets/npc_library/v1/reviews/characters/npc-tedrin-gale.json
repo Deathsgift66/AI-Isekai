@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tedrin-gale",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T05:00:20+00:00",
+ "content_hash": "1edffebb28fa521f0c5a6a9c44c492584996b516d9e7ba5d310197b2c7d344a3",
+ "contracts": {
+  "s15-apothecary": "34c9aff6c52f7acf067d9f58a8c36478e5560b143ee2237b4e2b7aa02d8833b6"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hobbe/Joan/Annis/Odo renamed Hamund, Elvet, Wenlyn, Wulfram (unique); Guild Walk now an unnamed year-end procession at Harvest Home. Resolved."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'full figure seated'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-apothecary": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Apothecary of the Green Pestle for two years, sealed at twenty-four after seven years' apprenticeship and three as journeyman.",
+   "source_standard_evidence": "Motif 0 'Friendly town apothecary': friendly/impulsive, compounding and dosing, no physician's training.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

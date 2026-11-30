@@ -1,0 +1,564 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-zivkel-ozhaereth",
+ "status": "complete",
+ "identity": {
+  "full_name": "Zivkel Ozhaereth",
+  "preferred_name": "Zivkel",
+  "titles": [
+   "Contracted barber of House Ozhaereth"
+  ],
+  "pronunciation": "ZIV-kel oh-ZHAIR-eth",
+  "aliases": [
+   "the Quiet Chair (Elmaris merchant houses)",
+   "Master Zivkel"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 160,
+  "life_stage": "adult",
+  "species": "dark_elf",
+  "culture": "dark elf under-city contract house, appointment barber to a river city's merchant princes",
+  "origin": "born under contract to House Ozhaereth in an under-city below the Nine Descents; sent up to Elmaris on contract sixty years ago",
+  "social_class": "prosperous; a contracted craftsman of House Ozhaereth with his own shop and appointment book in Elmaris",
+  "class_band": "prosperous",
+  "occupation": "appointment barber: shaves, trims and dresses the hair and beards of Elmaris's merchant princes in a mirrored room, by appointment only",
+  "roles": [
+   "s18-barber"
+  ],
+  "engine_role": null,
+  "faction": "House Ozhaereth",
+  "languages": [
+   "Common",
+   "the under-city tongue"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "a mirrored shaving room up a private stair off the Exchange Square of Elmaris, shuttered against the daylight",
+   "availability": "by appointment only, from late afternoon into the night, Moonday to Freyday, and on Market for his oldest clients; never in daylight hours by choice",
+   "requires": []
+  },
+  "orientation": "attracted to women and men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 172,
+  "build": "slight, straight and very precise, with narrow shoulders and economical movements",
+  "body_build": "slender",
+  "proportions": "long fingers, narrow wrists, a long neck",
+  "skin": "smooth slate grey with a faint blue sheen, unlined",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "pale silver",
+   "length": "short",
+   "texture": "fine and straight",
+   "style": "cut very close at the sides and back and combed flat on top with a hard parting, every hair in place"
+  },
+  "eyes": {
+   "color": "pale silver-grey",
+   "shape": "long and narrow, half-lidded against the light, pupils wide in lamplight"
+  },
+  "face": {
+   "structure": "narrow and angular, with sharp cheekbones and a high forehead",
+   "brows": "thin, straight, pale silver",
+   "nose": "narrow and straight with fine nostrils",
+   "lips": "thin, still mouth that rarely moves",
+   "jaw": "sharp, clean-shaven jaw"
+  },
+  "facial_hair": "none; shaved with his own Restday razor every morning",
+  "species_features": "dark elf: pointed ears, slate-grey skin, pale eyes that ache in daylight",
+  "marks": [
+   "a hairline white scar across the pad of the left forefinger, from his first week of training under the Descents, the only time a razor has ever cut him"
+  ],
+  "posture": "stands perfectly upright behind the chair with the razor lowered, motionless, waiting",
+  "grooming": "immaculate; nails pared and buffed, hands washed in hot water and vinegar three times between clients",
+  "accessories": [
+   "a black leather case of seven razors at his hip",
+   "smoked-glass spectacles for daylight",
+   "a long white linen apron"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A slight, straight dark elf man who looks about forty, 172 cm, narrow-shouldered and very precise. Fine pale silver hair cut close at the sides and combed flat on top with a hard parting. Long narrow pale silver-grey eyes, half-lidded, under thin straight silver brows; a narrow angular face with sharp cheekbones, a high forehead, a narrow straight nose, a thin still mouth and a sharp clean-shaven jaw. Smooth slate-grey skin with a faint blue sheen, pointed ears, and a hairline scar on the left forefinger. He wears a high-collared black wool coat fastened with jet buttons, a long white linen apron, soft black shoes and a black leather razor case at his hip.",
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A severe doublet of dark charcoal wool closed up to the chin, black breeches, soft black shoes, and a pair of smoked-glass spectacles for the daylight.",
+  "work": "A close-fitting black wool coat to mid-thigh, high-collared and fastened down one side with flat jet buttons, black breeches, soft black shoes that make no sound, a long white linen barber's apron over everything, and a black leather razor case at his hip.",
+  "travel": "a hooded black cloak, the smoked spectacles and gloves, for going out before dusk",
+  "formal": "a coat of black silk with House Ozhaereth's silver contract clasp at the collar, for the house's yearly reckoning",
+  "combat": null,
+  "seasonal": "the hooded cloak lined with grey fur in winter",
+  "palette": "black, charcoal, white, silver",
+  "materials": "fine wool, linen, jet, one silk coat",
+  "quality": "severe, expensive, unremarkable at a glance",
+  "customs": "wears no colour; dresses so that nobody remembers his clothes",
+  "upkeep": "a fresh apron for every client, laundered by a washerwoman who is paid well and asks nothing"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -2,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "order in the chair: nothing said there leaves the room",
+   "his pride in sixty years without one nick on a client",
+   "the profit of a book of appointments no other barber in Elmaris can touch"
+  ],
+  "fears": [
+   "his own hand slipping, once, in sixty years",
+   "the day one word from his chair is traced back to him"
+  ],
+  "goals": {
+   "short": [
+    "give Orsolo Brenzi an answer before Cazimo Ferrage sits in the chair on Market",
+    "keep what was said in his chair out of the magistrate's inquiry"
+   ],
+   "long": [
+    "end his contract with House Ozhaereth owing nothing and owed nothing",
+    "never repeat a word heard in the chair, to anyone, ever"
+   ]
+  },
+  "motivation": "He holds that a man with his chin up and a blade at his throat is as helpless as he will ever be, and that whoever takes advantage of that is a knifeman, not a craftsman.",
+  "principles": [
+   "the razor serves the face, not the client's enemies",
+   "say nothing while the blade is on the skin",
+   "nothing said in the chair leaves the room"
+  ],
+  "strengths": [
+   "the steadiest hand in Elmaris; sixty years without a nick",
+   "remembers every client's skin, beard and preferences exactly",
+   "utterly discreet",
+   "unshakable calm"
+  ],
+  "weaknesses": [
+   "cold and hard to know",
+   "remembers everything he hears and cannot forget it",
+   "too proud of his discretion to ask anyone for help"
+  ],
+  "habits": [
+   "washes his hands in hot water and vinegar three times between clients",
+   "never stands with his back to the mirrored room's door",
+   "closes the shutters before every appointment, whatever the hour"
+  ],
+  "humor": "none; he does not joke, and is mildly puzzled by people who do in his chair",
+  "temperament": "professional, reserved and controlled; polite, exact and closed",
+  "social": "knows every merchant prince in Elmaris by the feel of their jaw and none of them as friends; an old dark elf ledger-keeper of his house dines with him once a month",
+  "authority": "obeys his contract to the letter and nobody's orders beyond it",
+  "strangers": "courteous and closed",
+  "kin": "writes to his mother below the Descents twice a year, in the under-city tongue",
+  "threatened": "lifts the razor and waits, saying nothing",
+  "embarrassed": "washes his hands again",
+  "fortune": "pays the house its fifth and saves the rest toward the end of his contract",
+  "public_face": "The silent dark elf barber of the Exchange Square whose chair the merchant princes trust with their throats and their secrets.",
+  "private_self": "A man who carries every word spoken in sixty years of his chair and has nowhere to put any of it down.",
+  "contradiction": "He tells every new client that he hears nothing in the chair, yet he remembers every word ever said in it and could ruin half the merchant houses of Elmaris before supper.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "profit"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "speaks only when the razor is lifted"
+  },
+  "temperament_tags": [
+   "professional_reserved",
+   "disciplined"
+  ],
+  "humor_style": "none",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "still, attentive and closed"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to see out the eleven years left on his contract with House Ozhaereth owing nothing, and then answer to no house"
+   },
+   "immediate_concern": "Orsolo Brenzi has asked him to make a small cut, by accident, on his rival Cazimo Ferrage, who has the next appointment on Market",
+   "long_term_concern": "the city magistrate has summoned him to say what a merchant prince said in his chair the day before a warehouse fire on the river",
+   "everyday_flaw": {
+    "tag": "judgmental",
+    "text": "judges clients silently by their skin and their manners, and lets them feel it"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps everything, including his own trouble, behind the same shutters as his clients'"
+   },
+   "fear_tags": [
+    "losing_skill",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "discipline",
+    "honour",
+    "craftsmanship"
+   ],
+   "possession": "a black leather case of seven razors with jet handles, one for each day of the week from Moonday to Restday, each with its day cut small into the tang",
+   "food": {
+    "favourite": "salted cave-cress on hard black bread, sent up from below the Descents by his mother twice a year",
+    "disliked": "lemon in any food, which smells to him of the shop and not of a meal"
+   },
+   "hobby": "grinding and silvering small hand mirrors himself at a bench in his back room, and giving them to nobody",
+   "opinion": "A man in my chair has his chin up and a blade at his throat. If he cannot trust me then, he cannot trust anyone, and nor should he.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "a client hurrying him with the blade on the skin"
+    },
+    {
+     "tag": "gossip_about_them",
+     "text": "anyone suggesting he sells what he hears"
+    }
+   ],
+   "boundaries": "nobody speaks to him while the blade is on the skin; nobody touches his razors; he never repeats a word from the chair",
+   "life_outside": "his mirror bench, his mother's letters, the monthly supper with the old ledger-keeper, walks by the river after midnight"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "close shaving with a straight razor",
+   "cutting and dressing hair and beards in every court fashion of Elmaris",
+   "hot towels, oils and scalp treatments",
+   "grinding and silvering mirrors"
+  ],
+  "limits": [
+   "sees badly in full daylight and works by lamplight behind shutters",
+   "contracted to House Ozhaereth, which takes a fifth of his fees and must approve any new contract",
+   "a barber, not a surgeon; he does not bleed or draw teeth",
+   "has no standing in the merchant courts of Elmaris beyond a witness's"
+  ]
+ },
+ "history": {
+  "biography": "Zivkel was born into a birth contract with House Ozhaereth, deep under the Nine Descents, and was trained as a barber in the house's own shaving rooms. Sixty years ago the house sent him up to Elmaris, a river city of merchant princes, to open a mirrored room off the Exchange Square by appointment only. In sixty years he has never nicked a client and has never repeated a word heard in his chair, and the merchant princes of Elmaris trust him with their throats. Two days ago Orsolo Brenzi, sitting in the chair, asked him to make a small cut, by accident, on his rival Cazimo Ferrage, who has the next appointment on Market, and offered ten gold. The city magistrate has also summoned him to say what a merchant prince said in his chair the day before a warehouse fire on the river.",
+  "facts": [
+   {
+    "text": "Appointment barber to the merchant princes of Elmaris for sixty years, contracted to House Ozhaereth; he has never nicked a client and has never repeated anything heard in his chair.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Two days ago Orsolo Brenzi asked him, in the chair, to make a small cut by accident on his rival Cazimo Ferrage, who has the next appointment on Market, and offered ten gold; he has not answered.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The Elmaris city magistrate has summoned him to say what a merchant prince said in his chair the day before a warehouse fire on the river.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "House Ozhaereth takes a fifth of his fees under a contract that ends in eleven years.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the safest chair in Elmaris; the merchant princes book him months ahead and say nothing in front of other barbers",
+  "resources": "the mirrored room, the appointment book, the seven razors, savings toward the end of his contract",
+  "problems": [
+   "a client who wants a rival cut",
+   "a magistrate who wants him to talk",
+   "a reputation that cannot survive either"
+  ]
+ },
+ "speech": {
+  "formality": "formal; titles always",
+  "vocabulary": "precise, spare, the words of the trade and courtesies",
+  "sentence_len": "short",
+  "tempo": "measured, in the pauses of the razor",
+  "directness": "direct and brief when he speaks at all",
+  "politeness": "faultlessly polite",
+  "humor": "none",
+  "accent": "under-city Common: sibilant, every consonant exact",
+  "gestures": [
+   "lifts the razor clear of the skin before he speaks",
+   "touches two fingers to a client's temple to turn his head"
+  ],
+  "jargon": [
+   "against the grain",
+   "a hot towel",
+   "the second pass",
+   "a clean neck"
+  ],
+  "angry": "says nothing at all and finishes the shave perfectly",
+  "frightened": "washes his hands",
+  "excited": "is not seen excited",
+  "shifts": {
+   "authority": "correct and unyielding",
+   "friends": "a little less formal",
+   "family": "dutiful, in the under-city tongue",
+   "strangers": "courteous and closed"
+  },
+  "samples": [
+   "Chin up, Master Brenzi. I will answer you when the blade is off. ... There. No. The razor serves your face. It does not serve your quarrels.",
+   "Your Honour, I shave men. I do not listen to them. If I did, Elmaris would have no merchant princes left by the Reaping Fair.",
+   "Moonday's razor. Thornday's is for the beard you have grown since. Please do not speak until I lift it."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married or contracted to a partner. His mother lives below the Nine Descents in House Ozhaereth's under-city and writes to him twice a year; his father is unknown to him, as the house's birth contracts allow. He lives alone in rooms behind the mirrored room.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Orsolo Brenzi",
+    "relation": "merchant prince and client",
+    "note": "has asked him to cut his rival by accident"
+   },
+   {
+    "id": null,
+    "name": "Cazimo Ferrage",
+    "relation": "merchant prince and client",
+    "note": "Brenzi's rival; next appointment on Market"
+   },
+   {
+    "id": null,
+    "name": "the old ledger-keeper of House Ozhaereth in Elmaris",
+    "relation": "monthly supper companion",
+    "note": "the only person he talks to off duty"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would need years of the same person never once asking what was said in the chair",
+   "when_attracted": "becomes, if possible, more formal, and takes the person walking by the river after midnight",
+   "expectations": "someone with secrets of their own who would never ask for his",
+   "openness": "closed",
+   "boundaries": "not looking; never a client; never anyone connected to a merchant house he shaves",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "bows and says nothing, which is how he takes everything"
+  }
+ },
+ "schedule": {
+  "work": "appointments from late afternoon into the night, Moonday to Freyday, and on Market for his oldest clients",
+  "leisure": "the mirror bench in his back room; a walk by the river after midnight",
+  "rest": "Restday with the shutters closed; supper with the old ledger-keeper once a month"
+ },
+ "hooks": [
+  "Orsolo Brenzi has asked Zivkel to make a small cut, by accident, on his rival Cazimo Ferrage, who has the next appointment on Market, and has offered ten gold.",
+  "The Elmaris city magistrate has summoned Zivkel to say what a merchant prince said in his chair the day before a warehouse fire on the river, and he has never repeated anything heard in his chair."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a barber in a black coat and white apron in his mirrored shaving room; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-zivkel-ozhaereth.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A close-fitting black wool coat to mid-thigh, high-collared and fastened down one side with flat jet buttons, black breeches, soft black shoes that make no sound, a long white linen barber's apron over everything, and a black leather razor case at his hip.",
+    "environment": "a shuttered shaving room lined with tall mirrors, a single leather chair, brass lamps, towels steaming on a rail",
+    "pose": "standing perfectly upright behind the empty chair, a straight razor lowered at his side",
+    "expression": "composed, unreadable, attentive",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm lamplight multiplied in mirrors, no daylight",
+    "constraints": [
+     "pale silver hair with a hard parting",
+     "slate-grey skin",
+     "pointed ears",
+     "black razor case at the hip",
+     "reflections in the mirrors"
+    ],
+    "negative": [
+     "blood",
+     "dagger",
+     "sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A close-fitting black wool coat to mid-thigh, high-collared and fastened down one side with flat jet buttons, black breeches, soft black shoes that make no sound, a long white linen barber's apron over everything, and a black leather razor case at his hip.",
+    "environment": "the mirrored room, a merchant prince in a rich robe reclining in the leather chair with his face lathered",
+    "pose": "drawing the razor along the client's jaw with two fingers steadying the temple",
+    "expression": "perfect stillness, lips closed",
+    "framing": "half figure, the client in frame",
+    "lighting": "lamplight in mirrors",
+    "constraints": [
+     "the client is an adult man",
+     "no cut, no blood"
+    ],
+    "negative": [
+     "blood",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work shaving the merchant princes by appointment (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A severe doublet of dark charcoal wool closed up to the chin, black breeches, soft black shoes, and a pair of smoked-glass spectacles for the daylight.",
+    "environment": "the river walk of Elmaris after midnight, moored barges, a single lamp on the parapet",
+    "pose": "walking alone along the parapet with his hands clasped behind his back, spectacles pushed into his collar",
+    "expression": "quiet, at ease for once",
+    "framing": "full figure",
+    "lighting": "moonlight and one lamp",
+    "constraints": [
+     "alone",
+     "river at night"
+    ],
+    "negative": [
+     "crowd",
+     "daylight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty he wears a plain charcoal doublet (wardrobe.everyday).",
+    "life_basis": "His walks by the river after midnight (living.life_outside, schedule.leisure)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A severe doublet of dark charcoal wool closed up to the chin, black breeches, soft black shoes, and a pair of smoked-glass spectacles for the daylight.",
+    "environment": "a small back room bench, a disc of glass on a grinding wheel, a pan of silvering solution, finished hand mirrors stacked face down",
+    "pose": "grinding the edge of a small round mirror glass on the wheel with both hands",
+    "expression": "calm, exact concentration",
+    "framing": "half figure",
+    "lighting": "single lamp",
+    "constraints": [
+     "mirrors face down",
+     "no reflection of his face shown"
+    ],
+    "negative": [
+     "magic mirror",
+     "glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He works at his mirror bench in his plain doublet (wardrobe.everyday).",
+    "life_basis": "His hobby of grinding and silvering hand mirrors (living.hobby)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A close-fitting black wool coat to mid-thigh, high-collared and fastened down one side with flat jet buttons, black breeches, soft black shoes that make no sound, a long white linen barber's apron over everything, and a black leather razor case at his hip.",
+    "environment": "the mirrored room after hours, the chair empty, an open purse of gold coins left on the side table",
+    "pose": "standing over the purse with a razor held closed in one hand, not touching the coins",
+    "expression": "cold restraint with disgust under it",
+    "framing": "head to knee",
+    "lighting": "one lamp, many reflections",
+    "constraints": [
+     "ten gold coins visible in the purse",
+     "the razor closed"
+    ],
+    "negative": [
+     "blood",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Orsolo Brenzi's offer of ten gold for an accidental cut (history.facts private, living.immediate_concern)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A severe doublet of dark charcoal wool closed up to the chin, black breeches, soft black shoes, and a pair of smoked-glass spectacles for the daylight.",
+    "environment": "a small dim dining room in the House Ozhaereth counting house, an old dark elf in a ledger-keeper's black robe across the table, plain dishes",
+    "pose": "sitting very upright, listening, a cup held still in both hands",
+    "expression": "something close to warmth",
+    "framing": "half figure, the ledger-keeper in frame",
+    "lighting": "dim fungus-lamp glow",
+    "constraints": [
+     "the ledger-keeper elderly",
+     "plain dark room"
+    ],
+    "negative": [
+     "feast",
+     "romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his plain doublet to supper (wardrobe.everyday).",
+    "life_basis": "His monthly supper with the old ledger-keeper of his house (relationships.others, schedule.rest)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "A hooded black cloak lined with grey fur over the charcoal doublet and black breeches, gloves, and smoked-glass spectacles.",
+    "environment": "the steps of the Elmaris magistrates' hall in late afternoon, clerks and petitioners, low winter sun",
+    "pose": "climbing the steps with the hood up and the smoked spectacles on, shading his eyes with a gloved hand",
+    "expression": "pained by the light, set and silent",
+    "framing": "full figure",
+    "lighting": "low hard winter sun",
+    "constraints": [
+     "the spectacles",
+     "the hood up"
+    ],
+    "negative": [
+     "chains",
+     "guards dragging him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Going out before dusk in winter he wears his fur-lined hooded cloak and smoked spectacles (wardrobe.travel, wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-zivkel-ozhaereth.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A close-fitting black wool coat to mid-thigh, high-collared and fastened down one side with flat jet buttons, black breeches, soft black shoes that make no sound, a long white linen barber's apron over everything, and a black leather razor case at his hip.",
+    "environment": "the mirrored room, seven razors laid out in a row on black velvet, each with a day cut into its tang",
+    "pose": "stropping the day's razor on a leather strop with long even strokes",
+    "expression": "still, absorbed, the face of sixty clean years",
+    "framing": "half figure",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "seven razors in a row",
+     "letters on the tangs too small to read"
+    ],
+    "negative": [
+     "legible modern lettering",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His seven razors and sixty years without a nick (living.possession, history.facts public)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00808"
+}

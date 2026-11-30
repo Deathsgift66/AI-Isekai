@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-liraveth-of-house-thaelmiren",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:29:23+00:00",
+ "content_hash": "33d9bc72a5f4a83760437ed75418ad5d7724a3829d43893e58f198af87dcfb96",
+ "contracts": {
+  "s37-elven-cultural-historian": "e8ee0274885406482eaa097e409b7d5edb8d060d7a2e34533ef2da07970d29f0",
+  "s44-person-who-distrusts-flattery": "14eea123e1dd3383cfa72c182185db5834a4f837e42ea89551da2acf83a1379b"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Tic now says 'Claim.' (distinct from Ennaveth's question back); principle, public face, reputation and sample 1 no longer answer praise with a question; contradiction aligned with the four-line letter in the back cover; hobby now hand-ball in the college ball-court, swept through leisure, life_outside and v04; unique in NPC/."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-elven-cultural-historian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "copier, restorer and translator of her house's old song-histories in the Arvenstow university library; Has kept, copied and restored House Thaelmiren's song-histories in the Arvenstow university library for two hundred years, since the house lent the rolls to the university in return for a library and a seat at its feasts.",
+   "source_standard_evidence": "Motif 3 'female manuscript scholar' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-person-who-distrusts-flattery": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "copier, restorer and translator of her house's old song-histories in the Arvenstow university library; Has kept, copied and restored House Thaelmiren's song-histories in the Arvenstow university library for two hundred years, since the house lent the rolls to the university in return for a library and a seat at its feasts.",
+   "source_standard_evidence": "Motif 3 'reserved scholar' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

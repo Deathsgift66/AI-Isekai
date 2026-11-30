@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-ugrash-of-the-redclay",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T05:00:13+00:00",
+ "content_hash": "14764068a126cc4fd948d99e9d161aea785f65eace8549d5e1a38f0a4d07c675",
+ "contracts": {
+  "s12-military-beast-handler": "3ef478aa8bcf5f4a806d332f372d5afb22b23f5a3bbe1aa38dc57642f9669463"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ox-goad possession and never-strike principle replaced (red clay pouch); knucklebones replaced by burnt herd-marks; fear_tags now failure and being found out. Slot 05 head to knee."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-military-beast-handler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Beast-master of a siege train's twelve draught aurochs (facts[0]); requisitioned half-wild beasts (facts[1]).",
+   "source_standard_evidence": "Motif index 3: army beast handler arguing for tame breeding stock (facts[2]) and hiding a cow in calf (facts[3-4]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

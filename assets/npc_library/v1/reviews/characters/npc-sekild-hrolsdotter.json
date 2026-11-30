@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-sekild-hrolsdotter",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:59:09+00:00",
+ "content_hash": "b3d8f80b7ceda845fcfb783e9c558f89ae2b0c46375d8776f02f210feb6c44c3",
+ "contracts": {
+  "s14-pilgrim": "a8a794119b1f70f700a2b609e9f544253950e27abfc85dd2b4aaf411079b7dc8"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-pilgrim": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has walked the twelve-day shrine road to Hvitstead every summer for twenty-four years under her vow (facts[0],[1]).",
+   "source_standard_evidence": "Elderly devotee: failing knees, son's wish, the closed barn at the pass, the sea six days past the temple (facts[2],[3],[4]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

@@ -1,0 +1,57 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s17-magical-crystal-refiner",
+   "source_digest": "6261574e27648b59a4ccd43fe2e566dfdd6dc66f4e2ddf83cad05bbd4b5d1dc4",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:12:07+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 17 (alchemy, enchantment, magic): all 40 roles adult incl. apprentices; distinguish manufacturing from magical effects; medieval workshops; no invented powers, cures or automatic curse removal. Row: Magical Crystal Refiner.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 25\u201365 is a plain range, now compiled as hard mandatory apparent_age between 25\u201365 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species dwarf, gnome, human, high_elf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "4 motifs (dwarf crystal refiner; gnome precision researcher; elven mana-material specialist; female commercial refiner); minimums [1, 1, 1, 1], sum 4 <= qty 4; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 4 (source line 35). Row standard: 'Actual grades and provenance.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category forbids actionable real-world hazardous procedures and modern labs; ratings per AUTHORING, no ambiguous-age adult variants; original names per NAMING_CONVENTIONS; eight-slot visuals (NPC-10).",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 25\u201365 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8c54a8fb8013e2849cbe01e822708f7f273f38a0fd1fe9f74033ae3f8d14cb6e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

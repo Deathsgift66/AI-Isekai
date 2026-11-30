@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-kromek-lisenek",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:38:43+00:00",
+ "content_hash": "9c8ceb02ec78231ec3fd6d3fc2f3e62cfc4fbb27c11ea17f5d8506f75180c57b",
+ "contracts": {
+  "s25-gamekeeper": "51ba59de2c020a6c9e594532b2f1cba6a0c0df620ae5e736d43f63ee732a3208",
+  "s41-hero-skeptic": "8f7bc571b2dce6d9905035c8ff10ad7439ed058deb34e223d48640cbad21e923"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-halreth-of-the-oakshaw (0.202): shared role words (baron, covert); devices differ (staging a kill for a hero and an old lie vs an overhunt against a compact count). Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Drystone walling hobby checked by concept: within the one-other-profile limit; validate clean."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s25-gamekeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Drevnik Chase for thirty-four years, third generation (facts[0]).",
+   "source_standard_evidence": "Motif 0 stern estate gamekeeper: counting deer, tracking wounded beasts, the baron's order (facts[4]).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-hero-skeptic": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The overlay lives in the same life: he finished the hero's stag and made the ballad true by his own lie (facts[2]).",
+   "source_standard_evidence": "Motif 6 disappointed former admirer: admired Talvo Restrand from the ballads, saw him close (facts[1], biography).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-ilex-of-the-frost-court",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:14:23+00:00",
+ "content_hash": "9cd7572575273fe0cc256df4b046ddac449d90692481aa29d192476f81fc52bd",
+ "contracts": {
+  "s04-druid": "dee2e9ba77a13a5b53fae8f025b7fc85b90c87dc0163769473d383dced842e2f"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "rename",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Renamed from Hollin; name unique in NPC/; all fields and prompts updated. Resolved."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-druid": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Go-between with the courts under the hill for parties in the Wychwood; reads the wood's seasons; a small glamour and earth-and-water working.",
+   "source_standard_evidence": "Motif 3 'fae nature mediator': bound by a lost riddling wager until Gunnet Rye's line ends; renamed from Hollin (reservation renamed).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

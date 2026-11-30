@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-faelis-kilnroad",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:34:05+00:00",
+ "content_hash": "84faee3cdaf295906f7acbf01ed47722eda382044211c4d7cbdb8f7ae9dfe0b5",
+ "contracts": {
+  "s45-professional-duelist": "8850b7a8ec437a3add0ca9af742f3e64b39edd79766c9388dfaed4af8b81e97a"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s45-professional-duelist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Hired champion in duels of honour under the Masters of Defence rules: 34 bouts in eight years, 31 won (facts[0]); the dyers' contract for four gold (facts[1]).",
+   "source_standard_evidence": "Pragmatic professional: reads every contract twice, measures blades against the contract, keeps a ledger; the bribe and the provost's prize are backed by facts[2]-[4]. Fox-kindred with a Collarbreak-chosen family name; open, attractive adult reviewed as a credible romance candidate and not forward.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

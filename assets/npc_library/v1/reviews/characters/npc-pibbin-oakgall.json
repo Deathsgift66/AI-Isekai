@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-pibbin-oakgall",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:58:38+00:00",
+ "content_hash": "0c739b06f92873f281f4ded1836f1c098972940327b873027c86b7b668c0404c",
+ "contracts": {
+  "s19-ink-maker": "588adcb848761905823ec3c06a67b0a6524944b7c548947d62b8d4821ce57b27"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook replaced: no exclusion from the institution remains; the Scoresby will is a new, distinct shape from Mizzelda's."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s19-ink-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ink maker on Kestwold's Gall Street ninety-one years, testing every batch on twenty papers (facts[0]).",
+   "source_standard_evidence": "Motif index 2: master ink maker against cheap ink (facts[1-2]) and a browned will two heirs want read their way (facts[4-5]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 8,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

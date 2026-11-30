@@ -1,0 +1,542 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-hamon-bellweather",
+ "status": "complete",
+ "identity": {
+  "full_name": "Hamon Bellweather",
+  "preferred_name": "Hamon",
+  "titles": [],
+  "pronunciation": "HAM-un BELL-weth-er",
+  "aliases": [
+   "Old Byre"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 55,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "culture": "river kingdoms, market town",
+  "origin": "Hensford, a cattle-market town on the middle river",
+  "social_class": "middling; owns a tavern and its yard outright",
+  "class_band": "middling",
+  "occupation": "tavern owner (the Low Byre, by Hensford cattle market)",
+  "roles": [
+   "s20-tavern-owner"
+  ],
+  "engine_role": "innkeeper",
+  "faction": null,
+  "languages": [
+   "Common",
+   "drovers' cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the Low Byre, Market Lane, beside the Hensford cattle market",
+   "availability": "behind his own bar from the market bell to the curfew bell; open early on sale days",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 55,
+  "height_cm": 172,
+  "build": "heavy and barrel-chested, thick neck, a belly he carries like a sack of grain",
+  "body_build": "heavy",
+  "proportions": "short thick arms, big red hands, bowed legs",
+  "skin": "ruddy and weathered, deep lines across the forehead",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "iron grey",
+   "length": "very short",
+   "texture": "coarse",
+   "style": "cropped to stubble round a bald crown"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "small and deep-set under a heavy brow, permanently narrowed"
+  },
+  "face": {
+   "structure": "broad and square, heavy jowls",
+   "brows": "thick grey brows in a near-permanent scowl",
+   "nose": "broken twice and set crooked, flattened at the bridge",
+   "lips": "thin, turned down",
+   "jaw": "heavy, grey stubble"
+  },
+  "facial_hair": "two days of grey stubble, always",
+  "species_features": "human",
+  "marks": [
+   "a crooked, twice-broken nose",
+   "a missing tip of the left little finger"
+  ],
+  "posture": "planted behind the bar with both forearms on it, chin down",
+  "grooming": "shaves on market eve and not otherwise",
+  "accessories": [
+   "a stub of chalk for the drovers' slate",
+   "a heavy leather purse on a chain",
+   "a horn cup he drinks from himself"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "nose"
+  },
+  "master": "A heavy, barrel-chested human man of fifty-five, 172 cm, thick-necked with short arms, big red hands and bowed legs. Coarse iron-grey hair cropped to stubble round a bald crown. Small deep-set brown eyes under a heavy brow and thick grey brows set in a scowl; a broad square face with heavy jowls, a twice-broken nose set crooked and flattened at the bridge, thin downturned lips and a heavy jaw with grey stubble. Ruddy weathered skin with deep forehead lines; the tip of his left little finger is missing. He wears a collarless shirt, a stained leather jerkin, a sacking apron and heavy boots.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+  "work": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+  "travel": "a drover's oilskin cape and broad hat for the twice-yearly ride to the Pellbridge horse fair",
+  "formal": "a brown wool coat with horn buttons, too tight across the belly, for guild suppers and funerals",
+  "combat": null,
+  "seasonal": "a sheepskin vest over the jerkin and fingerless mitts in winter",
+  "palette": "brown, unbleached, dun",
+  "materials": "linen, leather, wool, sacking",
+  "quality": "hard-wearing, stained, never replaced",
+  "customs": "market-town publican: apron worn even to the market cross",
+  "upkeep": "pays the laundress by the month and argues every bill"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": 2,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "a house that pays its way: coin in the till, beer that is not watered",
+   "the drovers and market men who have drunk at the Low Byre for thirty years",
+   "his house rules, kept the same for everyone"
+  ],
+  "fears": [
+   "the new market hall moving the sale yards to the other side of town",
+   "being thought soft"
+  ],
+  "goals": {
+   "short": [
+    "get the brewer to drop his price for winter",
+    "throw out the card-sharp who has started sitting by the hearth"
+   ],
+   "long": [
+    "keep the Low Byre open as long as the cattle market stands",
+    "see his son Rafe buy his own herd"
+   ]
+  },
+  "motivation": "He likes things as they are: his tavern, his regulars, his rules, and no one telling him he is kind.",
+  "principles": [
+   "no dogs on the tables",
+   "no dice after the curfew bell",
+   "a man out of work drinks on the slate, and the slate is nobody's business"
+  ],
+  "strengths": [
+   "knows every drover and dealer on the river",
+   "keeps honest measures and a clean cellar",
+   "cannot be bullied"
+  ],
+  "weaknesses": [
+   "shouts first and listens later",
+   "rude to everyone, including people he likes",
+   "will not change anything, ever"
+  ],
+  "habits": [
+   "growls 'aye, well' before answering",
+   "wipes the bar where it is already clean when he is annoyed",
+   "chalks and rubs out the slate without looking at it"
+  ],
+  "humor": "growled insults that his regulars take as affection",
+  "temperament": "gruff, loud and short-tempered; generous in ways he denies",
+  "social": "a regular crowd of drovers and dealers; few friends; rings the tenor bell with the market church ringers on Restday evenings",
+  "authority": "argues the market toll every quarter and pays it on the last day",
+  "strangers": "growls at them until they have bought a second drink",
+  "kin": "proud of his son and says so to everyone except his son",
+  "threatened": "comes round the bar with the cudgel and his chin out",
+  "embarrassed": "shouts at the pot-boy",
+  "fortune": "puts it in the strongbox and says nothing",
+  "public_face": "The bad-tempered landlord of the Low Byre who growls at everyone who comes through the door and serves an honest pint.",
+  "private_self": "A man who misses his wife's noise in the house and fills the quiet by working until the curfew bell.",
+  "contradiction": "He growls that charity ruins a trade, yet the drovers' slate behind his bar is the longest in Hensford and he has never once collected it in full.",
+  "engine": {
+   "values": [
+    "profit",
+    "loyalty",
+    "order"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "bitter",
+   "tic": "growls 'aye, well' before answering"
+  },
+  "temperament_tags": [
+   "gruff",
+   "bold"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "grumbling contentment; most irritated when things are going well"
+   },
+   "ambition": {
+    "tag": "tradition",
+    "text": "to keep the Low Byre exactly as it is for as long as there is a cattle market"
+   },
+   "immediate_concern": "a card-sharp from upriver fleecing drovers at his hearth",
+   "long_term_concern": "the town council's talk of a new market hall across the bridge",
+   "everyday_flaw": {
+    "tag": "quick_temper",
+    "text": "bawls at the pot-boy for a dropped tankard"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "would rather lose the trade than change one house rule"
+   },
+   "fear_tags": [
+    "change",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "loyalty",
+    "fairness",
+    "tradition"
+   ],
+   "possession": "the horn drinking cup his father carved, which no one else may touch",
+   "food": {
+    "favourite": "black pudding fried with onions on a sale-day morning",
+    "disliked": "fish of any kind; it is a cattle town"
+   },
+   "hobby": "ringing the heavy tenor bell with the Hensford market church band every Restday evening, the one place he keeps exact time with other men and does not argue",
+   "opinion": "A market hall with a roof is a market for clerks, not drovers.",
+   "triggers": [
+    {
+     "tag": "pity",
+     "text": "anyone calling him kind or thanking him for the slate"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "anyone suggesting his measures are short"
+    }
+   ],
+   "boundaries": "no one behind the bar but him and the pot-boy; nobody mentions his marriage",
+   "life_outside": "bell-ringing practice, Restday dinner at Ivy's cookshop, and the Pellbridge horse fair twice a year to see his son"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "tavern keeping and cellar work",
+   "judging cattle and horses",
+   "reckoning tabs in his head",
+   "throwing out trouble"
+  ],
+  "limits": [
+   "bad back; cannot lift barrels alone now",
+   "cannot cook beyond broth and pudding",
+   "reads slowly"
+  ]
+ },
+ "history": {
+  "biography": "Hamon took over the Low Byre from his father at twenty-five and has run it the same way for thirty years: low ceilings, sawdust floor, broth and black pudding, brown ale and small beer, drovers in on sale days and dealers on the others. He married Ivy Tucker at twenty-eight; she ran the kitchen and the conversation for eighteen years and then, worn down by his temper and his hours, asked the guild court to dissolve the marriage nine years ago. She married Corwen Fench the cooper two years later and now runs the cookshop across Market Lane, where Hamon still eats his Restday dinner and pays like any other customer. Their son Rafe drives cattle for a Pellbridge dealer. The Low Byre's slate for drovers between jobs began with his father; Hamon has kept it, cursed it and never collected it in full.",
+  "facts": [
+   {
+    "text": "Owns the Low Byre by the Hensford cattle market; bad-tempered, honest measures, house rules posted behind the bar.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Keeps a slate for drovers out of work and has never collected one in full.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "A card-sharp from upriver has taken to sitting at the Low Byre's hearth and fleecing drovers at cards; Hamon wants him gone.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His marriage to Ivy was dissolved before the guild court nine years ago; she has remarried and runs the cookshop across Market Lane, where he eats every Restday.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a foul-tempered landlord and an honest one; the drovers would not drink anywhere else",
+  "resources": "the Low Byre and its yard free of debt, a strongbox of about sixty silver, a long uncollected slate",
+  "problems": [
+   "a card-sharp at the hearth",
+   "talk of a new market hall",
+   "a bad back"
+  ]
+ },
+ "speech": {
+  "formality": "rough; no titles for anyone",
+  "vocabulary": "cattle, drink and money words",
+  "sentence_len": "short",
+  "tempo": "slow, loud",
+  "directness": "blunt to the point of insult",
+  "politeness": "none to speak of",
+  "humor": "growled insults",
+  "accent": "broad middle-river, dropped h's",
+  "gestures": [
+   "jabs a thick finger at the house rules board",
+   "slaps the bar flat with one hand"
+  ],
+  "jargon": [
+   "on the slate",
+   "sale day",
+   "a pot of brown",
+   "store cattle"
+  ],
+  "angry": "roars, then goes quiet and points at the door",
+  "frightened": "gets louder",
+  "excited": "slaps the bar and buys a round, then denies it",
+  "shifts": {
+   "authority": "argumentative",
+   "friends": "insulting and present",
+   "family": "awkward and gruff",
+   "strangers": "growling and suspicious"
+  },
+  "samples": [
+   "Aye, well. Brown or small. I don't do wine, I don't do cordial, and I don't do whatever that is you're pointing at.",
+   "Put it on the slate. No, I don't want to hear when you'll pay. Drink it and get out of my light.",
+   "Dog off the table. Off. I don't care if he's tired, so am I."
+  ],
+  "style": "blunt"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced from Ivy, now Ivy Fench, who remarried a cooper and runs the cookshop across Market Lane; their grown son Rafe drives cattle for a Pellbridge dealer. His parents are dead; no other family.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Ivy Fench",
+    "relation": "former wife",
+    "note": "runs the cookshop across Market Lane; serves him his Restday dinner"
+   },
+   {
+    "id": null,
+    "name": "Rafe Bellweather",
+    "relation": "son",
+    "note": "a drover, twenty-four"
+   },
+   {
+    "id": null,
+    "name": "Old Gammage",
+    "relation": "captain of the market church bell-ringers",
+    "note": "the only man who tells Hamon he is late and gets away with it"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would not know how to start again and does not intend to try",
+   "when_attracted": "growls less at that person and gives them the good stool by the fire",
+   "expectations": "someone who will put up with his hours and his temper, which he doubts exists",
+   "openness": "closed",
+   "boundaries": "no matchmaking from the regulars; nobody brings up Ivy",
+   "jealousy": "moderate",
+   "marriage_interest": "opposed",
+   "rejection": "grunts, says 'aye, well', and pours himself a small beer"
+  }
+ },
+ "schedule": {
+  "work": "opens at the market bell, all day behind the bar, cellar after the curfew bell",
+  "leisure": "Restday evening bell-ringing at the market church; the Pellbridge horse fair twice a year",
+  "rest": "the rooms over the Low Byre, alone"
+ },
+ "hooks": [
+  "The Low Byre's landlord keeps a slate for out-of-work drovers and gets furious if anyone thanks him for it.",
+  "A card-sharp from upriver has started fleecing drovers at the Low Byre's hearth, and the landlord wants him gone."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a heavy middle-aged publican in work clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-hamon-bellweather.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the Low Byre: a low-ceilinged taproom with sawdust on the floor, smoke-black beams hung with cow bells, a chalk slate of names behind the bar, a board of house rules",
+    "pose": "planted behind the bar with both forearms on it, chin down",
+    "expression": "scowling and suspicious, one brow lower than the other",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "smoky amber lamplight",
+    "constraints": [
+     "crooked broken nose",
+     "stubble round a bald crown",
+     "missing tip of the left little finger"
+    ],
+    "negative": [
+     "smiling broadly",
+     "fine clothes",
+     "beard"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hamon-bellweather.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the Low Byre cellar, casks of brown ale and small beer, a pump, sawdust",
+    "pose": "rolling a cask into place with one boot, wincing, hand on his back",
+    "expression": "stubborn effort",
+    "framing": "full figure",
+    "lighting": "lantern light in the cellar",
+    "constraints": [
+     "real casks"
+    ],
+    "negative": [
+     "wine racks"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He keeps the cellar and honest measures himself despite his back (strengths, abilities.limits)."
+   },
+   {
+    "id": "npc-hamon-bellweather.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the Hensford cattle market at dawn on sale day, pens of bullocks, drovers with sticks, mud",
+    "pose": "leaning on a pen rail with a horn cup, looking over the cattle",
+    "expression": "critical and almost pleased",
+    "framing": "full figure at the rail",
+    "lighting": "cold pale dawn",
+    "constraints": [
+     "cattle pens",
+     "mud"
+    ],
+    "negative": [
+     "horse racing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He opens early on sale days and knows every drover and dealer on the river (placement.availability, strengths)."
+   },
+   {
+    "id": "npc-hamon-bellweather.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the ringing chamber of the Hensford market church tower, bell ropes with striped sallies hanging through the ceiling, a few ordinary ringers in a circle",
+    "pose": "hauling down on the tenor bell rope with both thick hands, eyes fixed on the next ringer",
+    "expression": "fierce concentration, almost peaceful",
+    "framing": "full figure in the ringing circle",
+    "lighting": "evening light through a tower slit window",
+    "constraints": [
+     "bell ropes with striped sallies",
+     "ordinary unnamed ringers"
+    ],
+    "negative": [
+     "bells in view",
+     "choir"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His Restday evening bell-ringing (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-hamon-bellweather.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the bar, a young drover holding out a coin and saying something earnest",
+    "pose": "turning away to wipe an already clean stretch of bar",
+    "expression": "embarrassed anger, jaw working",
+    "framing": "head and shoulders",
+    "lighting": "lamplight",
+    "constraints": [
+     "same jerkin and apron as the primary"
+    ],
+    "negative": [
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hamon-bellweather.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the Low Byre on a sale-day evening, drovers crammed on benches, dogs under tables, a fiddler in the corner",
+    "pose": "pointing a thick finger at a dog on a table, mouth open mid-bellow, drovers laughing",
+    "expression": "outraged, enjoying it more than he shows",
+    "framing": "full figure behind the bar",
+    "lighting": "crowded warm lamplight",
+    "constraints": [
+     "ordinary drovers, no named people"
+    ],
+    "negative": [
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His house rules and his regular drover crowd (principles, social)."
+   },
+   {
+    "id": "npc-hamon-bellweather.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A brown wool coat with horn buttons strained across the belly over a clean shirt, a drover's oilskin cape and broad felt hat, heavy boots, a stick.",
+    "environment": "the Pellbridge horse fair, rows of horses and dealers, banners on poles, a young drover in the distance",
+    "pose": "standing at the edge of the fair with his hat pushed back, watching someone far off",
+    "expression": "gruff and proud, trying not to show it",
+    "framing": "full figure",
+    "lighting": "bright fair-day sunshine",
+    "constraints": [
+     "same broken nose and stubble"
+    ],
+    "negative": [
+     "riding a horse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He puts on his good coat and a drover's cape for the twice-yearly trip to the Pellbridge fair to see his son (wardrobe.travel, wardrobe.formal)."
+   },
+   {
+    "id": "npc-hamon-bellweather.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A collarless unbleached linen shirt with the sleeves rolled over thick forearms, a stained brown leather jerkin left open, a sacking apron, brown wool breeches, heavy hobnailed boots, a chalk stub tucked behind his ear.",
+    "environment": "the bar at closing, the chalk slate of drovers' names on the wall behind him",
+    "pose": "rubbing out a name on the slate with his thumb while growling at a departing drover not to come back till he has work",
+    "expression": "scowling to hide that he is wiping a debt",
+    "framing": "waist up behind the bar",
+    "lighting": "low lamplight",
+    "constraints": [
+     "no named characters"
+    ],
+    "negative": [
+     "smile"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His contradiction: he growls about charity yet never collects the drovers' slate (personality.contradiction, history.facts local)."
+   }
+  ]
+ },
+ "source": "authored",
+ "unit": "u00107"
+}

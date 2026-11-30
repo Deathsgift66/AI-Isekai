@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-saelin-coldwater",
+ "status": "complete",
+ "identity": {
+  "full_name": "Saelin Coldwater",
+  "preferred_name": "Saelin",
+  "titles": [
+   "Buyer of Wines to the Royal Cellars of Ardlow"
+  ],
+  "pronunciation": "SAY-lin COLD-wa-ter",
+  "aliases": [
+   "the cellar man (among the noble houses' stewards)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "half_elf",
+  "culture": "wood elf father and human mother, raised in a river capital",
+  "origin": "the river quarter of Ardlow, a river capital, where his father still pilots barges and his mother keeps a laundry",
+  "social_class": "middling; a royal household officer on a buyer's wage and commission",
+  "class_band": "middling",
+  "occupation": "wine buyer for the royal cellars of Ardlow, which takes him into every noble house in the capital; in secret, an informant reporting to the queen's privy secretary",
+  "roles": [
+   "s32-royal-spy"
+  ],
+  "engine_role": null,
+  "faction": "the royal household of Ardlow (openly the cellars; secretly the privy secretary's office)",
+  "languages": [
+   "Common",
+   "the wood elven tongue, from his father",
+   "the trade cant of the river vintners"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "capital"
+   ],
+   "site": "the royal cellars under the palace of Ardlow, the wine wharf on the river, and the cellars and supper tables of the noble houses",
+   "availability": "the royal cellars in the mornings; noble houses' cellars by appointment in the afternoons; suppers in the evenings when invited, which is often",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 181,
+  "build": "tall, lean and loose-limbed, with an easy, unhurried way of moving",
+  "body_build": "lean",
+  "proportions": "long legs, narrow hips, long-fingered expressive hands",
+  "skin": "light olive skin, smooth, with faint laughter lines at the eyes",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "very dark brown, almost black",
+   "length": "to the jaw",
+   "texture": "thick and wavy",
+   "style": "brushed back loosely from the forehead and tucked behind the ears, one wave always falling forward"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "long and slightly tilted, heavy-lidded, with a lazy look that is not lazy"
+  },
+  "face": {
+   "structure": "a narrow, good-humoured face with high cheekbones from his father",
+   "brows": "dark, straight, one usually lifted",
+   "nose": "long and straight with a narrow bridge",
+   "lips": "wide and mobile, at rest in a half-smile",
+   "jaw": "clean-shaven and narrow, a cleft in the chin"
+  },
+  "facial_hair": "clean-shaven",
+  "species_features": "half-elf: ears ending in a short point, half the length of his father's; slower ageing than a human",
+  "marks": [
+   "a cleft in the chin",
+   "a thin white scar along the left jawline from a burst bottle in his apprentice years"
+  ],
+  "posture": "leans on things: doorframes, cellar racks, the backs of chairs, one ankle crossed over the other",
+  "grooming": "well kept and faintly scented with cedar; never quite as formal as the room",
+  "accessories": [
+   "a shallow silver tasting cup on a fine chain",
+   "a leather satchel of tasting notes",
+   "a ring of cellar keys on his belt"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A tall, lean half-elf man who looks about thirty-three, 181 cm, loose-limbed with long expressive hands. Thick, wavy, very dark brown hair to the jaw, brushed back and tucked behind short-pointed ears, one wave falling forward. Long, slightly tilted, heavy-lidded green eyes under straight dark brows, one lifted; a narrow good-humoured face with high cheekbones, a long straight nose, a wide mobile mouth in a half-smile, a cleft chin and a thin white scar along the left jaw. Smooth light olive skin. He wears a wine-red wool doublet with a white linen collar, a short black cloak and a silver tasting cup on a chain.",
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A loose shirt of good white linen open at the throat, a sleeveless jerkin of soft brown leather, dark breeches and boots, the silver tasting cup tucked inside the shirt.",
+  "work": "A well-cut doublet of dark wine-red wool with a falling collar of white linen, black hose and short soft black boots, a short black cloak thrown back from one shoulder, a leather satchel of tasting notes, and on a fine chain round his neck a shallow silver tasting cup.",
+  "travel": "a long riding coat of brown wool, boots, a leather case of sample bottles packed in straw",
+  "formal": "a doublet of black velvet slashed with wine-red silk, a lace-edged collar, the silver cup on its chain, for royal suppers",
+  "combat": null,
+  "seasonal": "a fur-lined short cloak in winter, worn open",
+  "palette": "wine red, black, white, brown",
+  "materials": "good wool, linen, leather, velvet for the palace",
+  "quality": "well-cut and good, bought with commission; dressed to be welcome in a noble cellar",
+  "customs": "wears the royal cellars' cup openly as his badge of office",
+  "upkeep": "pays a tailor in the river quarter; brushes his own doublet"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": -2,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "loyalty to the queen he reports to, which he took up freely and means",
+   "mercy: no one should hang for a supper they went to",
+   "his own freedom to come and go through every house in Ardlow as a friend"
+  ],
+  "fears": [
+   "that a man is going to hang because of something he wrote",
+   "being known for what he is in the houses where he is welcome"
+  ],
+  "goals": {
+   "short": [
+    "find out whether his report on the Fenrow supper was altered before Corby Wranne's trial at the spring assize",
+    "keep his servants' names out of Prosper Huckle's hands"
+   ],
+   "long": [
+    "buy his own vineyard terrace on the south bank one day",
+    "keep his secret work and his conscience in the same body"
+   ]
+  },
+  "motivation": "He enjoys being welcome everywhere and knowing more than anyone at the table, and has believed until this winter that he was doing it for something decent.",
+  "principles": [
+   "report what you saw, never what you guess",
+   "never give up the servants who talk to you",
+   "praise the wine first; everyone relaxes"
+  ],
+  "strengths": [
+   "a superb palate and a real knowledge of wine",
+   "charming, easy company in any house",
+   "a precise memory for who sat where and who said what",
+   "a good liar who keeps his lies small"
+  ],
+  "weaknesses": [
+   "lies by reflex, even when the truth would serve",
+   "enjoys the game more than he should",
+   "trusts his own charm too far"
+  ],
+  "habits": [
+   "praises the wine before he says anything true",
+   "does coin tricks with a copper across his knuckles while he listens",
+   "writes his tasting notes and his reports in the same small book, the reports in the margins"
+  ],
+  "humor": "teasing and light; flatters outrageously and lets you see that he is doing it",
+  "temperament": "sly, charming and easy; a cheerful liar with a conscience that has started to bother him",
+  "social": "welcome at every noble table and every wine wharf in Ardlow; trusted by stewards and kitchen servants",
+  "authority": "deferential to his handler, privately sceptical of everyone above him",
+  "strangers": "warm, curious and a little too interested",
+  "kin": "visits his parents on Restday and lies to them about nothing but his second work",
+  "threatened": "smiles more and agrees with everything",
+  "embarrassed": "makes a joke at his own expense and refills your glass",
+  "fortune": "would put it toward the vineyard terrace",
+  "public_face": "The palace's charming wine buyer, welcome in every noble cellar in Ardlow, who knows every vintage and every steward by name.",
+  "private_self": "The queen's eyes in the noble houses, who liked the work until he began to suspect his own words had been bent into a noose.",
+  "contradiction": "He says he only ever reports what he saw, never what he guesses, and his whole welcome in those houses rests on lying about why he is there.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "mercy",
+    "freedom"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "hopeful",
+   "tic": "praises the wine before saying anything true"
+  },
+  "temperament_tags": [
+   "sly",
+   "friendly"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "easy on the surface, uneasy underneath since Frostfall"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a vineyard terrace of his own on the south bank, and no more second work"
+   },
+   "immediate_concern": "Corby Wranne, a dyer arrested in Frostfall after Saelin's report named him among the guests at the Fenrow supper, will be tried at the spring assize, and the charge says he stayed for the toasts when Saelin's report said he left before them",
+   "long_term_concern": "Prosper Huckle, the privy secretary's new deputy, has asked him for the names of the servants who talk to him in every noble house",
+   "everyday_flaw": {
+    "tag": "liar",
+    "text": "tells small pleasant lies to everyone, about everything, out of habit"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has never told anyone the truth about his work, and cannot now ask anyone for help with it"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "betrayal"
+   ],
+   "value_tags": [
+    "loyalty",
+    "compassion",
+    "pleasure"
+   ],
+   "possession": "the shallow silver tasting cup his first master, an old vintner of the wine wharf, gave him when he finished his apprenticeship",
+   "food": {
+    "favourite": "a paper twist of whitebait fried crisp on the wine wharf, with a splash of cider vinegar",
+    "disliked": "sweet dessert wines, which he says are for covering up a poor supper"
+   },
+   "hobby": "coin tricks: making a copper walk across his knuckles and vanish, practised on the barge boys at the wine wharf",
+   "opinion": "Every house in Ardlow has two cellars: the one they show you and the one the steward drinks from. The second is always better.",
+   "triggers": [
+    {
+     "tag": "injustice",
+     "text": "an innocent person punished on a report"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "his handler's office smoothing over a question with a smile"
+    }
+   ],
+   "boundaries": "will not give up the servants who talk to him; will not plant evidence; will not court anyone in a house he reports on",
+   "life_outside": "coin tricks for the barge boys, Restday dinner with his parents, the wine wharf's cookshops, tastings for pleasure"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "judging and buying wine",
+   "memory for people, seating and talk",
+   "easy social charm",
+   "sleight of hand with coins"
+  ],
+  "limits": [
+   "he reports what he sees and hears at tables and in cellars; he has no warrant, no men and no right to search anyone",
+   "he does not know what the privy secretary's office does with his reports",
+   "no magic and no disguise; he is everywhere as himself"
+  ]
+ },
+ "history": {
+  "biography": "Saelin is the son of Ivrael of the Reedfast, a wood elf river pilot who came down to Ardlow before Saelin was born and has piloted barges there ever since, and of Mellony Coldwater, who keeps a laundry in the river quarter; he took his mother's name, as river-quarter children do. He was apprenticed at fourteen to an old vintner on the wine wharf, had a palate nobody could match, and was taken on as buyer for the royal cellars at twenty-six. Eight years ago the queen's privy secretary, Lenard Scarrot, asked him to keep his eyes open in the noble houses his work took him into, and he has reported to Scarrot ever since, gladly. In Frostfall he reported on a supper at the house of the Fenrow family, and named among the guests a dyer, Corby Wranne, who, he wrote, left before the toasts and spoke to no one. Wranne was arrested a week later for treasonous talk at that supper and will be tried at the spring assize; the charge, cried in the market, says Wranne stayed for the toasts. Saelin has said nothing to anyone. Scarrot has a new deputy, Prosper Huckle, who has asked Saelin for the names of the servants who talk to him in every house. He has given none so far.",
+  "facts": [
+   {
+    "text": "Buyer of wines for the royal cellars of Ardlow for twelve years, welcome in every noble cellar and supper in the capital.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "For eight years he has reported to the queen's privy secretary Lenard Scarrot on what he sees and hears in the noble houses.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "His report on the Fenrow supper in Frostfall named the dyer Corby Wranne among the guests and said he left before the toasts; Wranne was arrested a week later and will be tried at the spring assize on a charge that says he stayed for the toasts.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Prosper Huckle, the privy secretary's new deputy, has asked him for the names of the servants who talk to him in every noble house; he has given none.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the charming cellar man from the palace: good company, good palate, never short of a story",
+  "resources": "a buyer's wage and commission, a room over a cooper's on the wine wharf, the palace cellar keys, a book of tasting notes",
+  "problems": [
+   "a report that may have been bent",
+   "a deputy who wants his servants",
+   "a secret he cannot share"
+  ]
+ },
+ "speech": {
+  "formality": "easy and polished; formal only to his handler",
+  "vocabulary": "wine words and court manners, river-quarter slang when he forgets himself",
+  "sentence_len": "medium",
+  "tempo": "relaxed and unhurried",
+  "directness": "indirect; reaches the point by way of the wine",
+  "politeness": "charming",
+  "humor": "teasing flattery",
+  "accent": "the smooth Common of Ardlow's court with a river-quarter edge",
+  "gestures": [
+   "swirls a glass before speaking",
+   "walks a copper across his knuckles"
+  ],
+  "jargon": [
+   "the nose",
+   "a long finish",
+   "the cellar book",
+   "the second cellar"
+  ],
+  "angry": "goes very pleasant and very quiet",
+  "frightened": "talks about wine faster",
+  "excited": "drops the court accent",
+  "shifts": {
+   "authority": "smooth deference",
+   "friends": "teasing and loose",
+   "family": "plain river-quarter speech",
+   "strangers": "charming curiosity"
+  },
+  "samples": [
+   "Now this is lovely. Smell that: black cherry and wet stone. And your steward, I think, has been selling the old red out of the back gate. Shall I tell him or will you?",
+   "Master Huckle, I would love to help. Truly. But a kitchen girl who talks to me is a kitchen girl who stops talking the day she sees your face.",
+   "He left before the toasts. I wrote it down. I watched him go. So why does the crier say he stayed?"
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Ivrael of the Reedfast, a wood elf river pilot, and Mellony Coldwater, a laundress; both live in the river quarter of Ardlow and are still together. He took his mother's family name, as river-quarter children do. Unmarried, no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Lenard Scarrot",
+    "relation": "the queen's privy secretary, his handler",
+    "note": "has received his reports for eight years"
+   },
+   {
+    "id": null,
+    "name": "Prosper Huckle",
+    "relation": "the privy secretary's new deputy",
+    "note": "wants the names of his servants"
+   },
+   {
+    "id": null,
+    "name": "Corby Wranne",
+    "relation": "a dyer he named in a report",
+    "note": "arrested in Frostfall, to be tried at the spring assize"
+   },
+   {
+    "id": null,
+    "name": "Ivrael of the Reedfast",
+    "relation": "his father",
+    "note": "wood elf barge pilot on the Ardlow river"
+   },
+   {
+    "id": null,
+    "name": "Mellony Coldwater",
+    "relation": "his mother",
+    "note": "keeps a laundry in the river quarter"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "brings a bottle he chose for the person and teases them about their taste in wine until they laugh",
+   "when_attracted": "flatters outrageously but plainly, and for once tells the truth about small things",
+   "expectations": "someone quick, who can be teased and teases back, and who asks no questions about his evenings",
+   "openness": "guarded",
+   "boundaries": "nobody from a house he reports on; nothing he would have to lie about to begin",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "bows, laughs and chooses the next bottle for someone else, and is sorry for a week"
+  }
+ },
+ "schedule": {
+  "work": "the royal cellars in the mornings, Moonday to Freyday; noble houses' cellars by appointment in the afternoons; the wine wharf on Market mornings when the barges come in",
+  "leisure": "suppers in noble houses most evenings; coin tricks for the barge boys; Restday dinner with his parents in the river quarter",
+  "rest": "a room over a cooper's yard on the wine wharf"
+ },
+ "hooks": [
+  "Corby Wranne, a dyer arrested in Frostfall after Saelin's report named him among the guests at the Fenrow supper, will be tried at the spring assize on a charge that says he stayed for the toasts, when Saelin's report said he left before them.",
+  "Prosper Huckle, the privy secretary's new deputy, has asked Saelin for the names of the servants who talk to him in every noble house, and he has given none."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a well-dressed wine buyer in cellars and supper rooms; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-saelin-coldwater.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A well-cut doublet of dark wine-red wool with a falling collar of white linen, black hose and short soft black boots, a short black cloak thrown back from one shoulder, a leather satchel of tasting notes, and on a fine chain round his neck a shallow silver tasting cup.",
+    "environment": "the royal cellars under the palace of Ardlow: brick vaults, long racks of bottles and great casks, candles in iron sconces",
+    "pose": "leaning against a cask with one ankle crossed over the other, swirling a little wine in the silver tasting cup",
+    "expression": "amused, one brow lifted",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "warm candlelight in a dark vault",
+    "constraints": [
+     "dark wavy hair tucked behind short-pointed ears",
+     "green eyes",
+     "thin white scar on the left jaw",
+     "silver tasting cup on a chain"
+    ],
+    "negative": [
+     "dagger",
+     "mask",
+     "black hood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-saelin-coldwater.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A well-cut doublet of dark wine-red wool with a falling collar of white linen, black hose and short soft black boots, a short black cloak thrown back from one shoulder, a leather satchel of tasting notes, and on a fine chain round his neck a shallow silver tasting cup.",
+    "environment": "a noble house's cellar with a steward in livery holding a candle, dusty bottles on a rack",
+    "pose": "holding a bottle up to the candle, reading the sediment, talking over his shoulder",
+    "expression": "charming and attentive",
+    "framing": "half figure, steward in frame",
+    "lighting": "candlelight",
+    "constraints": [
+     "bottle held to the light",
+     "steward in livery"
+    ],
+    "negative": [
+     "theft",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Buying wine in the noble houses' cellars (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose shirt of good white linen open at the throat, a sleeveless jerkin of soft brown leather, dark breeches and boots, the silver tasting cup tucked inside the shirt.",
+    "environment": "the wine wharf on the river at Ardlow on Market morning, barges unloading casks, a cookshop with a hatch",
+    "pose": "eating fried whitebait from a paper twist, leaning on a bollard, watching the barges",
+    "expression": "easy contentment",
+    "framing": "full figure",
+    "lighting": "bright morning light on the water",
+    "constraints": [
+     "paper twist of whitebait",
+     "barges and casks"
+    ],
+    "negative": [
+     "fine dining"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the wharf he dresses down in shirt and leather jerkin (wardrobe.everyday).",
+    "life_basis": "Market mornings on the wine wharf and his favourite food (schedule.work, living.food)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose shirt of good white linen open at the throat, a sleeveless jerkin of soft brown leather, dark breeches and boots, the silver tasting cup tucked inside the shirt.",
+    "environment": "the wine wharf steps at dusk, three barge boys in patched shirts watching",
+    "pose": "walking a copper across his knuckles, the boys leaning in to watch",
+    "expression": "playful, mock-solemn",
+    "framing": "half figure with the boys",
+    "lighting": "golden dusk light",
+    "constraints": [
+     "copper coin on his knuckles",
+     "boys in patched clothes"
+    ],
+    "negative": [
+     "gambling",
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty on the wharf he wears his shirt and jerkin (wardrobe.everyday).",
+    "life_basis": "Coin tricks practised on the barge boys (living.hobby)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A well-cut doublet of dark wine-red wool with a falling collar of white linen, black hose and short soft black boots, a short black cloak thrown back from one shoulder, a leather satchel of tasting notes, and on a fine chain round his neck a shallow silver tasting cup.",
+    "environment": "his room over the cooper's yard at night, a small book of tasting notes open on the table, a crier's broadsheet beside it",
+    "pose": "sitting at the table in his wine-red doublet with one hand over his mouth, reading the broadsheet against the margin of his book, the silver cup on its chain",
+    "expression": "troubled, all charm gone",
+    "framing": "half figure",
+    "lighting": "a single candle",
+    "constraints": [
+     "broadsheet",
+     "small notebook with margin notes",
+     "silver tasting cup on a chain",
+     "dark wavy hair tucked behind short-pointed ears"
+    ],
+    "negative": [
+     "blood",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The charge against Corby Wranne against his own report (history.facts private, living.immediate_concern)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A doublet of black velvet slashed with wine-red silk, a lace-edged collar, the silver cup on its chain.",
+    "environment": "a candlelit supper in a noble house, a long table of guests in velvet, servants with jugs",
+    "pose": "seated mid-table, raising a glass toward his host and laughing, his eyes on a guest at the far end",
+    "expression": "merry and watchful",
+    "framing": "half figure at the table",
+    "lighting": "warm candlelight",
+    "constraints": [
+     "guests unnamed",
+     "glass raised"
+    ],
+    "negative": [
+     "drunkenness",
+     "romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "To noble suppers he wears his velvet doublet (wardrobe.formal).",
+    "life_basis": "Suppers in the noble houses most evenings (schedule.leisure, history.facts public)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long riding coat of brown wool, boots, a leather case of sample bottles packed in straw on a strap.",
+    "environment": "a narrow riverside lane in the river quarter, a laundry yard with sheets on lines, a tall wood elf man in a pilot's coat at the gate",
+    "pose": "standing at the laundry gate with the sample case, greeting the old elf with a hand on his shoulder",
+    "expression": "fond and relaxed",
+    "framing": "full figure, the father in frame",
+    "lighting": "soft afternoon light",
+    "constraints": [
+     "laundry sheets",
+     "father's long pointed ears"
+    ],
+    "negative": [
+     "courtly setting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Coming from a buying trip he wears his riding coat (wardrobe.travel)."
+   },
+   {
+    "id": "npc-saelin-coldwater.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A well-cut doublet of dark wine-red wool with a falling collar of white linen, black hose and short soft black boots, a short black cloak thrown back from one shoulder, a leather satchel of tasting notes, and on a fine chain round his neck a shallow silver tasting cup.",
+    "environment": "the public gallery of the Ardlow assize court, the dock below with a thin man in a dyer's stained smock, judges in red",
+    "pose": "standing at the gallery rail gripping it, the silver cup forgotten at his chest",
+    "expression": "torn and deciding",
+    "framing": "full figure at the rail",
+    "lighting": "cold high window light",
+    "constraints": [
+     "man in the dock unnamed in frame",
+     "court in session"
+    ],
+    "negative": [
+     "execution",
+     "noose"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Corby Wranne's trial at the spring assize (history.facts private, hooks)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00406"
+}

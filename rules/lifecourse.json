@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "inherited_confidence": 0.6,
+  "mortality_default": "standard",
+  "mortality_modes": [
+    "standard",
+    "gentle",
+    "off"
+  ],
+  "role_age": {
+    "child": [
+      4,
+      12
+    ],
+    "apprentice": [
+      14,
+      19
+    ],
+    "widow": [
+      58,
+      80
+    ],
+    "sexton": [
+      45,
+      70
+    ],
+    "midwife": [
+      35,
+      65
+    ],
+    "default": [
+      20,
+      62
+    ]
+  },
+  "bands": [
+    {
+      "max": 15,
+      "onset_yearly": 0.01,
+      "recover_daily": 0.06,
+      "death_daily": 0.01
+    },
+    {
+      "max": 39,
+      "onset_yearly": 0.02,
+      "recover_daily": 0.05,
+      "death_daily": 0.015
+    },
+    {
+      "max": 59,
+      "onset_yearly": 0.04,
+      "recover_daily": 0.035,
+      "death_daily": 0.025
+    },
+    {
+      "max": 74,
+      "onset_yearly": 0.08,
+      "recover_daily": 0.02,
+      "death_daily": 0.04
+    },
+    {
+      "max": 200,
+      "onset_yearly": 0.15,
+      "recover_daily": 0.01,
+      "death_daily": 0.06
+    }
+  ],
+  "elder_at": 60,
+  "illnesses": [
+    {
+      "name": "a wasting cough",
+      "remedy": "herb",
+      "signal": "coughing, pale"
+    },
+    {
+      "name": "a fever of the lungs",
+      "remedy": "herb",
+      "signal": "flushed, short of breath"
+    },
+    {
+      "name": "a failing heart",
+      "remedy": null,
+      "signal": "grey, tired easily"
+    }
+  ],
+  "treated_days": 14,
+  "treated_recover_x": 3.0,
+  "healer_in_town_x": 1.5,
+  "cure_chance_with_remedy": 0.08,
+  "treated_death_x": 0.5,
+  "bedridden_after": 7,
+  "decline_days": 21,
+  "gentle_decline_x": 2,
+  "partner_births_yearly": 0.2,
+  "fertile_ages": [
+    20,
+    40
+  ],
+  "grown_at": 16,
+  "graduate_at": 22,
+  "graduate_on_master_death_at": 18,
+  "graduate_default_role": "farmer",
+  "max_major_life_events": 3,
+  "bond_stages": [
+    "acquaintance",
+    "friend",
+    "close friend",
+    "wary",
+    "rival",
+    "enemy"
+  ],
+  "close_stages": [
+    "friend",
+    "close friend"
+  ],
+  "keepsake_things": [
+    "a worn ring",
+    "a carved comb",
+    "a brass thimble",
+    "a little prayer book",
+    "a whittled bird"
+  ],
+  "dispute_settles_days": 45,
+  "season_days": 90,
+  "summary_items": 5,
+  "statements": {
+    "onset": "{actor} has taken ill: {illness}",
+    "bedridden": "{actor} is not getting up any more",
+    "recovered": "{actor} is up and about again",
+    "dying": "{actor} is dying, and has been asking for people",
+    "death": "{actor} has died; the town gathers at the graveyard",
+    "birth": "{actor} and {target} have a new baby, {child}",
+    "succession": "{actor} has taken over from the late {target}",
+    "graduated": "{actor} has finished their apprenticeship and is a {trade} in their own right",
+    "dispute": "{actor} and {target} are at odds over what the late {dead} left",
+    "settled": "the quarrel over what {dead} left has been settled",
+    "took_trade": "{actor} has taken up the {trade} that stood empty",
+    "newcomer": "{actor} has come to town and settled as a {trade}"
+  },
+  "salience": {
+    "onset": 1,
+    "bedridden": 2,
+    "recovered": 1,
+    "dying": 3,
+    "death": 3,
+    "birth": 2,
+    "succession": 2,
+    "graduated": 1,
+    "dispute": 2,
+    "settled": 1,
+    "took_trade": 2,
+    "newcomer": 2
+  },
+  "old_age_onset": [
+    [
+      65,
+      0.08
+    ],
+    [
+      75,
+      0.2
+    ],
+    [
+      85,
+      0.5
+    ],
+    [
+      95,
+      1.0
+    ]
+  ],
+  "refill": {
+    "every_days": 7,
+    "apprentice_min_age": 18,
+    "essential_trades": [
+      "innkeeper",
+      "stallholder",
+      "gate warden",
+      "chapel keeper",
+      "smith",
+      "ferryman",
+      "water carrier",
+      "night watchman"
+    ],
+    "newcomer_chance": 0.25,
+    "newcomer_age": [
+      22,
+      40
+    ],
+    "newcomer_faction_chance": 0.5,
+    "newcomer_roles": [
+      "porter",
+      "drover",
+      "farmer",
+      "fiddler",
+      "herbalist",
+      "scribe"
+    ]
+  },
+  "estate": {
+    "_doc": "D1 (owner decision): debts pass to the estate, not the heir. A debt owed to the dead passes to the executor and falls due no sooner than grace_days after the estate is settled.",
+    "grace_days": 30
+  }
+}

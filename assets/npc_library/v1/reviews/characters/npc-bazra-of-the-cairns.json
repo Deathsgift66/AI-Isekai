@@ -1,0 +1,73 @@
+{
+ "character_id": "npc-bazra-of-the-cairns",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b3-3",
+ "timestamp": "2026-11-25T22:49:44+00:00",
+ "content_hash": "1f48559a001b17d1a789f5e41475dd003ea95797064a63eac6955be6f02bbf5f",
+ "contracts": {
+  "s03-berserker": "3cb27f46ce0a332baa941c7dee29ed92b22254dd329a6d04964e6cabeb79ef64",
+  "s05-loud-boastful-adventurer": "ef53dab608d499ebf68d125bc8fbeb127b94939ac2cbce48135c8a219c132189"
+ },
+ "findings": [
+  {
+   "id": "r-variant",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 07 is her own Long Light revel outfit; adult apparent 26, proud/bold/flirtatious throughout (pride 2, assertiveness 2, sociability 2), constraint 'no nudity'; primary PG-13."
+  },
+  {
+   "id": "romance-not-forward",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Openly flirtatious with tavern strangers as part of her character; nothing aimed at the player; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Checklist confirmed: canonical weekdays only; festivals from rules/place.json; copper/silver/gold only; no metric units in prose; every hook backed by an explicit history fact with its specifics; no fabricated past; ages and durations add up."
+  },
+  {
+   "id": "side-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side and place names checked against all 300 profiles (equal or one edit away): no clash beyond intended shared places of the same cast."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s03-berserker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Battle-fury ('the red') called by beating her chest; consequences shown: shaking, hunger, half a day's sleep, and striking her own leader's shield arm.",
+   "source_standard_evidence": "Adult woman, apparent 26 (22-50); orc battle-fury warrior motif; fury has costs and is not indiscriminate madness.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s05-loud-boastful-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Claims a shared troll-kill as her own; a ballad of the lie is due at the Reaping Fair where her cousin reports to the clan.",
+   "source_standard_evidence": "Insecure exaggerator motif: the boasting covers fear of being ordinary.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

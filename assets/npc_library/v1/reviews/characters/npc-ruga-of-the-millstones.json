@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-ruga-of-the-millstones",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:55:53+00:00",
+ "content_hash": "c3d3c4ffe473ff0a2c284f84a8284c1c2ae486620d870e6d775c48f32e66d5ff",
+ "contracts": {
+  "s38-orc-civilian": "911f3c1f94cb225104d277358c2b6f3e5d46959588bb83bb1a0e13a06f9d9e3e",
+  "s33-grandmother": "697fd280c1705f342bdc33d27452401bcb28a44cc08d08f274cbb1703b7996b9"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Earlier defect fixed: identity.life_stage is now elder (orc old_at 50, Borgath precedent); 'middle' appears only in the body description. Timeline 30 + 20 = 50, stood down two years ago at 52: checked. Thumb-to-scars habit and gesture are one deliberate trait."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired palisade guard of Gharnholt (twenty years, stood down two years ago, facts[0]); now minds the settlement's children and settles quarrels for the clan mothers (facts[1-2]).",
+   "source_standard_evidence": "Adult orc woman of 52; actual livelihood (child-minding fed by the field families); retired guard motif.",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s33-grandmother": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Grandmother of Dakko, living in the Millstones bakehouse with Murga, Ozrog and Dakko; has kept his loaf-trading to herself waiting for him to own up (facts[3]).",
+   "source_standard_evidence": "Actual descendants and chronology (Murga her only child, Dakko eleven); stiff knee, autonomy and a livelihood of her own; community caregiving grandmother motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

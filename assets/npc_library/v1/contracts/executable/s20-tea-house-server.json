@@ -1,0 +1,108 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s20-tea-house-server",
+   "source_digest": "8d41a33a8b80b41bfd59fbee12ea5829a1362d2cf823966536658b85b1fc4d75",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:25:39+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      50
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_graceful_or_attractive_women_apparent_20_32",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        32
+       ]
+      }
+     ],
+     "evidence": "reviewed_graceful_or_attractive_presentation",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 20 (inns, taverns, hospitality): 39 roles; adults except the mixed-age daughter/son roles; rooms, stock, prices, guests engine-owned; service never implies attraction, romance or consent. Row: Tea House Server.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 20\u201350 is a plain range, now compiled as hard mandatory apparent_age between 20\u201350 (NPC-18/19: floor never replaces the narrower bracket). Row quotas (NPC-18 'target' = hard minimum): women>=5; women apparent 20\u201332>=4 with token reviewed_graceful_or_attractive_presentation.",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, wood_elf, beastkin, halfling are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (graceful young adult female server; cheerful adult female server; refined elven adult server; reserved adult female server; friendly beastkin adult server; professional male tea server); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 42). Row standard: 'Target 5/6 women, at least four apparent 20\u201332 and graceful or attractive; practical service clothing and personal boundaries.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: adult bath roles non-explicit, ordinarily clothed, no sexual acts, erotic imagery, solicitation or minors; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: none beyond category rules."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 20\u201350 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "538b7755948540d16e3da5136c77486395bca6f761258e365598376e0a158b5a",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

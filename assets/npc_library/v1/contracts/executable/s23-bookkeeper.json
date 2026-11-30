@@ -1,0 +1,99 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s23-bookkeeper",
+   "source_digest": "92f9a737ff05f7998443b1eca05d6610c587b9e7607c6a01ac6074374f70d6eb",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:08:01+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_women_apparent_22_35",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 24: 6 people 'Bookkeeper'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201365' is a plain range, now compiled as hard bracket apparent_age between [22, 65] for every holder; it is narrower than the floor, which is kept and does not replace it. Row 'Target 4/6 women, including two apparent 22\u201335. Actual records, employer, bookkeeping duties and limitations' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_women>=4 [gender in [\"female\", \"woman\"]]; src_women_apparent_22_35>=2 [gender in [\"female\", \"woman\"]; apparent_age between [22, 35]]. The 'including' subgroup is one joint quota inheriting the parent predicates (gender, apparent band, evidence token), counted within the parent cohort, not added to it.",
+    "canonical_species_and_world_features": "Favoured species (human; gnome; dwarf; halfling; half_elf; high_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 23 finance: actual institution/appointment, capital, contracts, jurisdiction and knowledge bounds; personal vs managed funds; engine owns debts, taxes and outcomes. Row specifics: Target 4/6 women, including two apparent 22\u201335. Actual records, employer, bookkeeping duties and limitations; no automatic audit or executive authority.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: no automatic audit or executive authority.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "39f95d8a299e5e740a1166f6ab188c7619c911fc6b3a28477ba5cdce28f2c12f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-brurek-brackton",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:28:38+00:00",
+ "content_hash": "678e0e1a06722dba3fd2e29cfa5e9fbf3e5800a719a63840a4397360ec1ceeac",
+ "contracts": {
+  "s31-gang-enforcer": "2c19ef1b2ee56186c0181bd3291272b6d3b43c64ef318ad2057af11f839b6023"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-2 defect fixed: the boathook wound is now a local fact and slot 08 cites it. Adjudicated overlap with npc-gromak-brazany / npc-dagun-redbrake (ordered arson/violence) accepted as before: here the order is to burn a family asleep, with the finger rule and his mother's leverage his own."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gang-enforcer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seventeen years collecting for the Tallyhouse moneylending ring under Mother Prinnow's finger rule; now ordered by Quorrin Gammock to burn the Brisbey workshop (facts).",
+   "source_standard_evidence": "Slow, known to every watchman, cudgel only (abilities.limits); ruthless career enforcer motif; src_men quota by gender.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,80 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s31-gang-leader",
+   "source_digest": "bf16ffdc4a784848eb9210d84a35722059f31e17b514b5f8af1c1032677c88a4",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:28:16+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s31-gang-leader (Gang Leader): 12 people, 6 motifs, requires none; standard opens 'Two per motif, at least four women'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual gang, influence, members and individual motives) is checked per character.",
+    "demographics_and_maturity": "Section 31 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '28\u201370' is a plain range, so it compiles as a hard bracket apparent_age between [28, 70] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_women>=4 (gender in ['female', 'woman']). Source: 'Two per motif, at least four women; actual gang, influence, members and individual motives; no automatic allegiance.'. Numbers match the row. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; half_elf; dwarf; orc; beastkin; high_elf' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "Source 'Two per motif' encoded as motif_minimums 2 each (sum 12 = qty 12).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: no automatic allegiance.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [28,70] verified against the plain apparent-age column; 1 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "b26168b485db0221fc6623a4432d01c8566443e833e4b18439277f7ac00566b6",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-milnock-fallowstall",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:40:49+00:00",
+ "content_hash": "d753ec4110d629a51a5b62895db79e6dedfa69eb4a26723bff43cfe576e87a43",
+ "contracts": {
+  "s46-monster-ecology-researcher": "82d123a022103477528a3dd0de3e37c5e2d7bcfd87621873e67e20cef986f697"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature scene (first autumn on the ridge) supported by facts[0] and biography; established label accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ages: ridge at 28 after his father died, eleven autumns, 38."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-monster-ecology-researcher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Eleven autumns recording the russet wyvern passage over the Scathe Gap (facts[0], facts[1]).",
+   "source_standard_evidence": "Motif 1 migration researcher: earlier arrivals each year, roost desertion, pellet evidence against the bounty (facts[2], facts[6]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

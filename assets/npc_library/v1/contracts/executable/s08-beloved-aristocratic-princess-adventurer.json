@@ -1,0 +1,103 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s08-beloved-aristocratic-princess-adventurer",
+   "source_digest": "651ed5bd6a29851b553cb5356edecf7de55890eecc0a4346841f372833ec7c04",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:08:41+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    },
+    {
+     "field": "identity.species",
+     "op": "eq",
+     "value": "human"
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      28
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "signature_original_identity",
+     "minimum": 1,
+     "predicates": [],
+     "evidence": "reviewed_original_signature_identity",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "signature_public_private_contrast",
+     "minimum": 1,
+     "predicates": [],
+     "evidence": "reviewed_signature_public_private_contrast",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "signature_supported_prestige",
+     "minimum": 1,
+     "predicates": [],
+     "evidence": "reviewed_signature_canonical_rank_and_competence",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "signature_beautiful",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_beautiful_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s08-beloved-aristocratic-princess-adventurer (1 people): \"Dedicated signature slot; see mandatory design brief below.\" Compiled rules re-checked against this wording after the recompile (changes: approved strengthening carried (curated), row-level demographic quotas (NPC-18)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 1, capacity 1).",
+    "demographics_and_maturity": "Category 08: canonical adulthood; explicit minor roles PG-only; mixed-age roles declare exact age and life stage; adult beauty/handsomeness targets are hard minimums (NPC-18 'Target') and never apply to older monarchs or minors. Plain range '22\u201328 adult' compiled as hard bracket (22, 28); meets the NPC-19 adult floor of 20. Fixed gender ('female', 'woman') from the gendered title (NPC-18 fixed gender). Species species eq human from the signature brief. Quotas: signature_original_identity>=1 [] ev=reviewed_original_signature_identity ADULT; signature_public_private_contrast>=1 [] ev=reviewed_signature_public_private_contrast ADULT; signature_supported_prestige>=1 [] ev=reviewed_signature_canonical_rank_and_competence ADULT; signature_beautiful>=1 [gender in ('female', 'woman')] ev=reviewed_beautiful_presentation ADULT.",
+    "canonical_species_and_world_features": "Brief fixes species human (draft mandates identity.species eq human). requires=[]; the SS+ rank is an aspirational reference only, actual rank must be canonically supported (engine-owned).",
+    "motif_minimums_and_distinctness": "1 motifs, each a distinct representative; motif_minimums [1] (sum 1 <= qty 1). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; family/marriage/succession links are household evidence checked at character and household review (RELATIONSHIP_STANDARDS reciprocity), not a pair contract.",
+    "naming_visuals_and_safety": "Category 08: original names, houses, heraldry and clothing, no franchise copying; minors PG with no adult-coded visuals or hooks; adult visual rules otherwise.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5976ee68a47ad990fe5430ebe6b1ed0a880285761237867764fc70874af4ea33",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

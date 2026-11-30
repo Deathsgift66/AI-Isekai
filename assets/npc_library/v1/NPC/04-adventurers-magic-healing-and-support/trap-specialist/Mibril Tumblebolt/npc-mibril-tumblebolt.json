@@ -1,0 +1,561 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-mibril-tumblebolt",
+ "status": "complete",
+ "identity": {
+  "full_name": "Mibril Tumblebolt",
+  "preferred_name": "Mibril",
+  "titles": [],
+  "pronunciation": "MIB-ril TUM-bul-bolt",
+  "aliases": [
+   "Pratfall",
+   "Half-Fee Mibril",
+   "the Copperlane lockwright"
+  ],
+  "pronoun": "she",
+  "culture": "gnome foothill workshop family, trap and lock specialist for hire",
+  "origin": "born into the Tumblebolt workshop, a lock-and-puzzle workshop on Copperlane in the gnome quarter of a foothill town, and trained at its benches by her grandmother Orrabet",
+  "social_class": "middling; paid by the lock and the trap, keeps a bench and a bed at the Tumblebolt workshop between jobs",
+  "occupation": "trap and lock specialist for hire to adventuring parties: finds, names and disarms trap-puzzles and opens locked doors underground",
+  "engine_role": null,
+  "faction": "the Tumblebolt workshop",
+  "languages": [
+   "Common",
+   "the foothill gnome speech",
+   "the lockwrights' marks, read and cut"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "wilderness"
+   ],
+   "site": "the Tumblebolt workshop on Copperlane between jobs, and whatever barrow, vault or tomb a party has hired her for",
+   "availability": "underground with a hired party for days at a time; at her bench on Copperlane between jobs; in the workshop yard with her egg machine on Restday",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 70,
+  "life_stage": "adult",
+  "species": "gnome",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "roles": [
+   "s04-trap-specialist"
+  ]
+ },
+ "appearance": {
+  "height_cm": 103,
+  "build": "small, wiry and springy, long in the arm",
+  "body_build": "slight",
+  "proportions": "long thin arms, very long nimble fingers, a narrow body, big feet",
+  "skin": "pale and freckled, with soot in the creases of the knuckles",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "carrot-orange",
+   "length": "chin-length",
+   "texture": "frizzy and springing in every direction",
+   "style": "crammed under a leather cap, the frizz escaping at the sides and the back"
+  },
+  "eyes": {
+   "color": "bright blue",
+   "shape": "very large and round, wide open, gnomish"
+  },
+  "face": {
+   "structure": "a small pointed face with round cheeks",
+   "brows": "thin orange brows that shoot up when she is pleased",
+   "nose": "small, sharp and freckled, often smudged",
+   "lips": "a wide mouth always about to grin",
+   "jaw": "small and pointed"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs the soot off her knuckles only for the guild; trims the frizz with workshop shears when it gets in her lenses",
+  "species_features": "gnome: about a metre tall, outsized round eyes, very long fingers, ears that rise to a soft point through the frizz",
+  "marks": [
+   "a shiny pink scar across the back of the right hand from a flame jet she misnamed",
+   "freckles across the nose and cheeks"
+  ],
+  "posture": "bounces on her toes with her hands in her jacket pockets, leaning forward as if the next door might be more interesting than you",
+  "accessories": [
+   "brass-rimmed lenses pushed up on her cap",
+   "a long-handled brass probe with a feather at the tip"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small, wiry, springy gnome woman of seventy who looks about thirty-four, 103 cm, long in the arm, her fingers very long and nimble. Pale freckled skin, soot in the knuckle creases, and a shiny pink burn scar on her right hand's back. Frizzy carrot-orange hair crammed under a leather cap with brass-rimmed lenses pushed up on it. Huge round bright blue eyes, thin orange brows, a small sharp smudged nose, round cheeks and a wide mouth about to grin; ears rising to a soft point through the frizz. A mustard quilted jacket of many pockets and a brass probe at her belt.",
+  "apparent_age": 34,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+  "work": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+  "travel": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+  "formal": "The Tumblebolt workshop's guild coat: a long sky-blue coat with brass buttons cast as tiny padlocks, over a clean white shirt and black breeches, her frizz combed and tied back with a blue ribbon, her lenses polished.",
+  "combat": null,
+  "seasonal": "a fur-lined hood buttoned to the jacket collar and knitted fingerless gloves underground in the cold deep places",
+  "palette": "mustard yellow, brown, brass, sky blue for the guild",
+  "materials": "quilted canvas, linen, leather, felt, brass",
+  "quality": "good, practical and battered; the probe and lenses are fine workshop pieces",
+  "customs": "Copperlane workshops wear their colours, Tumblebolt sky blue, to the lockwrights' guild sitting",
+  "upkeep": "re-sews a pocket after every job; oils the probe's joint every evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "knowing how a clever puzzle works, and learning it from the inside",
+   "the Tumblebolt workshop's name and her pride in her craft",
+   "her grandmother and the family's workshop rules"
+  ],
+  "fears": [
+   "a lock she cannot read",
+   "being the Tumblebolt who broke the workshop's oldest rule"
+  ],
+  "goals": {
+   "short": [
+    "find out whether the last door of Tessilon's barrow is her grandmother's work before Ellender's party reaches it",
+    "decide what to tell Ellender"
+   ],
+   "long": [
+    "build a puzzle-lock good enough that her grandmother cannot open it"
+   ]
+  },
+  "motivation": "She wants to meet every clever puzzle ever made and understand it, and she gets paid for it, which still surprises her.",
+  "principles": [
+   "a clever lock is worth more, a dull lock is worth less",
+   "name it before you touch it",
+   "a Tumblebolt never opens a Tumblebolt lock without the client's word"
+  ],
+  "strengths": [
+   "reads a trap-puzzle faster than anyone on Copperlane",
+   "very long, very steady fingers",
+   "keeps a party laughing in places where they would otherwise panic"
+  ],
+  "weaknesses": [
+   "clowns at the wrong moment",
+   "takes a clever puzzle as a personal challenge and stops counting the risk",
+   "talks to locks more than to people"
+  ],
+  "habits": [
+   "names every lock, trap and puzzle out loud before she touches it, and refers to them by name for years after",
+   "falls over on purpose in any room she has already cleared, to make the party laugh",
+   "lies flat on her back on the floor to look at the underside of a door before she looks at its face"
+  ],
+  "humor": "slapstick; pratfalls, trips, hats knocked off, a whole performance of nearly dying in a room she knows is safe",
+  "temperament": "playful, curious and showy; a clown in camp and a careful artist at a lock, though her care runs out when the puzzle gets clever",
+  "social": "loved by the parties who hire her and by the Copperlane children; exhausting to everyone else",
+  "authority": "respects the lockwrights' guild and laughs at everyone else's",
+  "strangers": "introduces herself by falling over",
+  "kin": "eats with her grandmother at the workshop table every evening she is in town and argues about locks",
+  "threatened": "makes a joke and edges towards the nearest door she has already named",
+  "embarrassed": "falls over on purpose so the laugh is hers",
+  "fortune": "buys brass, springs and eggs",
+  "public_face": "The Tumblebolt lockwright who pratfalls in safe rooms, names every trap she meets, charges extra for a clever puzzle and gives half her fee back for a dull one.",
+  "private_self": "A craftswoman who has spent her whole life trying to be as good as her grandmother, and who is not sure she wants to find out on the last door of Tessilon's barrow.",
+  "contradiction": "She swears by the workshop rule that a Tumblebolt never opens a Tumblebolt lock without the client's word, yet she has taken Ellender's money to open a door she thinks her grandmother made, and has not told him so.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "pride",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "gives puzzles names"
+  },
+  "temperament_tags": [
+   "playful_teasing",
+   "cheerful"
+  ],
+  "humor_style": "slapstick",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "bouncy, curious and pleased with the world; quieter since she saw the barrow door"
+   },
+   "ambition": {
+    "tag": "mastery",
+    "text": "to build a puzzle-lock her grandmother cannot open"
+   },
+   "immediate_concern": "the last door of Tessilon's barrow, and whether the spiral ward on it is her grandmother's",
+   "long_term_concern": "her grandmother's memory going, and the workshop's secrets with it",
+   "everyday_flaw": {
+    "tag": "impatient",
+    "text": "cannot wait at a door; wants to be at the next one"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "forgets every danger the moment a puzzle turns clever"
+   },
+   "fear_tags": [
+    "failure",
+    "losing_family"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "family",
+    "pleasure"
+   ],
+   "possession": "a long-handled brass probe with a grey goose feather fixed at its tip, which she calls Featherjack, made at her own bench at forty",
+   "food": {
+    "favourite": "giant puffball mushrooms sliced thick and fried in butter, which she gathers herself in autumn",
+    "disliked": "pickled eggs, which she says look at her"
+   },
+   "hobby": "on Restday, building contraptions in the workshop yard that crack an egg into a bowl by a long chain of falling weights, levers and rolling balls; none has yet cracked one cleanly",
+   "opinion": "There's no such thing as a trap. There's a puzzle somebody hasn't been introduced to yet.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "a party that wants a lock smashed instead of opened"
+    },
+    {
+     "tag": "family_mentioned",
+     "text": "anyone comparing her to her grandmother"
+    }
+   ],
+   "boundaries": "will not open a door a party has not paid for; will not let anyone touch Featherjack; is not courting and not looking",
+   "life_outside": "her bench on Copperlane, suppers with her grandmother, the egg machine on Restday, the Copperlane children who come to watch it fail"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "finding and disarming trap-puzzles: pressure plates, falling weights, needle locks, flooding rooms",
+   "opening puzzle-locks and old wards by feel and by reading their makers' marks",
+   "naming a lock's maker from the cut of its wards",
+   "keeping a frightened party calm"
+  ],
+  "limits": [
+   "no magic; a warded or spelled seal needs a mage",
+   "too small and light to force anything",
+   "loses her caution when a puzzle is clever"
+  ]
+ },
+ "history": {
+  "biography": "Mibril was born into the Tumblebolt workshop on Copperlane, the gnome quarter of a foothill town, and learned locks and puzzles at its benches from her grandmother Orrabet, who was the finest puzzle-lock maker in the foothills a century and a half ago. At forty Mibril went underground with her first adventuring party and found she liked meeting other people's locks better than making her own. For thirty years since she has hired out to parties as a trap and lock specialist. She names every trap she meets, charges a gold extra for a clever puzzle and gives back half her fee for a dull one, and she falls over on purpose in safe rooms. This autumn the party of Ellender hired her for the barrow of the march-lord Tessilon, sealed a hundred and forty years ago, and paid her three gold, half her fee, to have the last door open by the first frost. On their first descent she saw the barrow's inner doors cut with a left-handed spiral ward, the Tumblebolt workshop's own mark. Orrabet, who is two hundred and thirty, took commissions for great tombs in those years. The workshop's oldest rule is that a Tumblebolt never opens a Tumblebolt lock without the client's word, and Tessilon's line is long gone. Mibril has not told Ellender, and she has not yet asked her grandmother, whose memory has begun to wander.",
+  "facts": [
+   {
+    "text": "Has hired out to adventuring parties as a trap and lock specialist for thirty years; charges a gold extra for a clever puzzle and gives back half her fee for a dull one.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "This autumn the party of Ellender hired Mibril for the barrow of the march-lord Tessilon, sealed a hundred and forty years ago, and paid her three gold, half her fee, to have the last door open by the first frost.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The barrow's inner doors are cut with a left-handed spiral ward, the Tumblebolt workshop's own mark; her grandmother Orrabet Tumblebolt, now two hundred and thirty, took commissions for great tombs in those years.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The Tumblebolt workshop's oldest rule is that a Tumblebolt never opens a Tumblebolt lock without the client's word; the march-lord Tessilon's line is long gone.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Mibril has not told Ellender that the barrow's locks may be her grandmother's work, and has not yet asked Orrabet, whose memory has begun to wander.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Pratfall Mibril of Copperlane, the lockwright who names every trap, refunds a dull one and falls over in safe rooms",
+  "resources": "her probe and lenses, a bench at the Tumblebolt workshop, thirty years of parties who owe her their feet",
+  "problems": [
+   "a barrow door that may be her grandmother's",
+   "a workshop rule and a fee already paid",
+   "a grandmother whose memory is wandering"
+  ]
+ },
+ "speech": {
+  "formality": "familiar and theatrical",
+  "vocabulary": "lockwright's words, names for every trap she has met, a great many sound effects",
+  "sentence_len": "short",
+  "tempo": "fast, then dead slow at a lock",
+  "directness": "direct about locks, roundabout about herself",
+  "politeness": "friendly and cheeky",
+  "humor": "slapstick",
+  "accent": "the quick, bouncing speech of the foothill gnome quarters",
+  "gestures": [
+   "wiggles her long fingers at a lock like a pianist before she touches it",
+   "clutches her chest and staggers when a party says something she likes"
+  ],
+  "jargon": [
+   "a ward",
+   "a tell",
+   "a sleeper plate",
+   "the throw",
+   "a dull one",
+   "a clever one"
+  ],
+  "angry": "stops joking entirely, which frightens the party",
+  "frightened": "names things faster and faster",
+  "excited": "bounces on her toes and talks to the lock",
+  "shifts": {
+   "authority": "cheerful and precise",
+   "friends": "a clown",
+   "family": "argumentative and fond",
+   "strangers": "falls over to break the ice"
+  },
+  "samples": [
+   "Don't touch that. That's Clatterjaw. Clatterjaw drops a portcullis on whoever steps on him. Say hello to Clatterjaw, everyone. From over there.",
+   "Oh, this one is dull. A plate and a spring. I'll give you half back. No, take it, I'm embarrassed for it.",
+   "Room's clear. Watch. Whoa-whoa-WHOA. There. Now nobody's nervous any more. You're welcome."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her grandmother Orrabet Tumblebolt, two hundred and thirty, once head of the Tumblebolt workshop, lives above it and eats with her every evening Mibril is in town; her memory has begun to wander. Her mother heads the workshop now; her father keeps its accounts. She has two cousins at the benches. She has never married.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Orrabet Tumblebolt",
+    "relation": "her grandmother, the old workshop head",
+    "note": "took commissions for great tombs a hundred and forty years ago; memory wandering"
+   },
+   {
+    "id": null,
+    "name": "Ellender",
+    "relation": "leader of the party that hired her",
+    "note": "paid her three gold to open the last door by the first frost"
+   }
+  ],
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "none; she teases everyone the same and is not looking for anyone",
+   "when_attracted": "she is not seeking a partner; if someone shows interest she makes a joke of it and says plainly she is not looking",
+   "expectations": "none; the workshop and the next door underground are all she wants",
+   "openness": "open",
+   "boundaries": "not looking for a partner; nobody touches her probe or her bench",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "laughs, falls over, and means it kindly"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "underground with a hired party for days at a time; cutting practice wards at her Copperlane bench between jobs",
+  "leisure": "the egg machine in the workshop yard on Restday; supper with her grandmother",
+  "rest": "her bed in the loft over the Tumblebolt workshop, or a bedroll in a cleared room underground"
+ },
+ "hooks": [
+  "The barrow of the march-lord Tessilon, which the party of Ellender has paid Mibril three gold to open by the first frost, has inner doors cut with the Tumblebolt workshop's left-handed spiral ward, and the workshop's oldest rule is that a Tumblebolt never opens a Tumblebolt lock without the client's word.",
+  "Mibril has not told Ellender that the barrow's locks may be her grandmother's work, and has not yet asked Orrabet Tumblebolt, who is two hundred and thirty and whose memory has begun to wander."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a gnome lockwright in working dress; traps shown without injury.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-mibril-tumblebolt.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+    "environment": "an underground passage of dressed stone, a heavy iron-bound door cut with odd spiral wards, a lantern set on the floor",
+    "pose": "bouncing on her toes with her hands in her jacket pockets, leaning towards the door, grinning back at the viewer",
+    "expression": "delighted, huge eyes shining",
+    "framing": "whole figure, head to boots, three-quarter view",
+    "lighting": "warm lantern light from below",
+    "constraints": [
+     "frizzy carrot-orange hair under a leather cap",
+     "brass-rimmed lenses on the cap",
+     "scar on the back of the right hand",
+     "brass probe with a feather at the belt"
+    ],
+    "negative": [
+     "sword",
+     "magic wand",
+     "pointed wizard hat",
+     "glowing runes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+    "environment": "a dusty tomb floor of square flagstones, one slightly raised, a thin tripwire glinting at ankle height",
+    "pose": "kneeling with her lenses down, touching the raised flagstone with the feather tip of her brass probe",
+    "expression": "pure focus, tongue between her teeth",
+    "framing": "full figure kneeling on the flagstones",
+    "lighting": "lantern light and dust motes",
+    "constraints": [
+     "lenses down over her eyes",
+     "feather-tipped probe",
+     "tripwire"
+    ],
+    "negative": [
+     "explosion",
+     "skeletons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She finds and disarms trap-puzzles for adventuring parties (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "Her brown linen shirt with the sleeves rolled, leather breeches and felt boots, a leather bench apron in place of the jacket, the lenses on her cap.",
+    "environment": "a gnome lock workshop: long benches crowded with half-built locks, springs, files and tiny vices, a round window onto a crooked street",
+    "pose": "perched on a tall stool at her bench, cutting a practice ward with a tiny file, a lock in a vice",
+    "expression": "contented and absorbed",
+    "framing": "half figure at the bench",
+    "lighting": "clear daylight from the round window",
+    "constraints": [
+     "tiny files",
+     "lock in a vice"
+    ],
+    "negative": [
+     "forge",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Between jobs she cuts practice wards at her bench in the Tumblebolt workshop (schedule.work).",
+    "wardrobe_change_reason": "At her own bench she takes off the quilted jacket and puts on a leather bench apron."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "Her brown linen shirt with the sleeves rolled, leather breeches and felt boots, a leather bench apron in place of the jacket, the lenses on her cap.",
+    "environment": "a cobbled workshop yard: a tall rickety contraption of ramps, levers, a swinging weight and a rolling ball aimed at an egg over a bowl, gnome children watching from a wall",
+    "pose": "releasing the first ball at the top of the contraption, leaning back with one arm flung out",
+    "expression": "breathless suspense",
+    "framing": "full figure beside the whole contraption",
+    "lighting": "bright Restday morning light",
+    "constraints": [
+     "egg balanced over a bowl",
+     "children unnamed on the wall"
+    ],
+    "negative": [
+     "magic",
+     "explosion"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "On Restday she builds egg-cracking contraptions in the workshop yard, none of which has cracked one cleanly (living.hobby).",
+    "wardrobe_change_reason": "At the workshop on Restday she wears her bench apron, not the jacket."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+    "environment": "a barrow's inner passage, a great stone door with a left-handed spiral ward cut at its centre, a lantern raised",
+    "pose": "standing frozen with her hands in her jacket pockets, staring up at the spiral ward",
+    "expression": "the grin gone, shocked and very quiet",
+    "framing": "whole figure, the door towering over her",
+    "lighting": "single lantern light on carved stone",
+    "constraints": [
+     "left-handed spiral ward on the door",
+     "she does not touch it"
+    ],
+    "negative": [
+     "ghost",
+     "glowing ward"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She saw the Tumblebolt workshop's own spiral ward on the inner doors of Tessilon's barrow (history.facts private)."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+    "environment": "a cleared stone chamber underground, four adventurers in travel gear sitting round a lantern laughing",
+    "pose": "sprawled on her back on the floor mid-pratfall, cap flying off, limbs in the air",
+    "expression": "mock outrage, eyes sparkling",
+    "framing": "whole figure on the floor, the party around",
+    "lighting": "warm lantern light in a dark chamber",
+    "constraints": [
+     "party unnamed",
+     "she is unhurt"
+    ],
+    "negative": [
+     "injury",
+     "trap going off"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She falls over on purpose in rooms she has already cleared to make the party laugh (personality.habits, history.facts public)."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A long sky-blue coat with brass buttons cast as tiny padlocks over a clean white shirt and black breeches, her frizz combed and tied back with a blue ribbon, lenses polished on her cap.",
+    "environment": "a lockwrights' guild hall: panelled walls hung with great old locks, gnomes in workshop colours at long tables",
+    "pose": "standing very straight in the blue coat with her hands behind her back, rocking on her heels",
+    "expression": "trying very hard to look solemn",
+    "framing": "head to boots",
+    "lighting": "lamplight in a panelled hall",
+    "constraints": [
+     "same carrot-orange frizz",
+     "blue padlock-button coat"
+    ],
+    "negative": [
+     "crown",
+     "ball gown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Copperlane workshops wear their colours, Tumblebolt sky blue, to the lockwrights' guild sitting (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-mibril-tumblebolt.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short quilted jacket of mustard-yellow canvas with a dozen small buttoned pockets, over a brown linen shirt, close-fitting leather breeches patched at both knees, soft-soled felt boots, a leather cap with a pair of brass-rimmed lenses pushed up on it, and a long-handled brass probe with a grey feather at its tip through her belt.",
+    "environment": "the threshold of an underground vault, a massive iron door, a party's legs and lanterns behind her",
+    "pose": "lying flat on her back on the floor with her head under the edge of the door, lenses down, looking up at its underside",
+    "expression": "rapt concentration",
+    "framing": "whole figure on the floor, low angle",
+    "lighting": "lantern light from beside her",
+    "constraints": [
+     "she looks at the underside first",
+     "party seen only from the knees down"
+    ],
+    "negative": [
+     "door opening",
+     "monster"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She lies flat on her back to look at the underside of a door before she looks at its face (personality.habits)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00813"
+}

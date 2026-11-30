@@ -1,0 +1,353 @@
+{
+  "version": 1,
+  "confirm_families": [
+    "fight",
+    "steal"
+  ],
+  "confirm_referee": {
+    "skills": [
+      "fight"
+    ],
+    "effects": [
+      "npc_hurt"
+    ],
+    "taking_skills": [
+      "sleight",
+      "stealth"
+    ]
+  },
+  "confirm_violence": {
+    "fight": "\\b(kill|murder|slay|strangle|choke|throttle|shoot|stab|strike|punch|attack|assault|hit|cut\\b[^.!?]{0,30}\\bthroat|slit\\b[^.!?]{0,30}\\bthroat|knife)\\b",
+    "steal": "\\b(rob|mug|burgle|loot|shoplift|pickpocket|steal)\\b"
+  },
+  "confirm_idioms": "\\b(?:kill(?:ing|s|ed)?\\s+(?:time|the\\s+(?:lights?|engine|mood|silence|music|conversation))|(?:hit|hits|hitting)\\s+(?:the\\s+(?:road|trail|hay|sack|books?|town|shops?|streets?|jackpot|spot|nail\\s+on\\s+the\\s+head|ground\\s+running|brakes)|up\\s+(?:the|a)\\b|it\\s+off|home)|(?:strike|strikes|striking|struck)\\s+(?:a|an|up)\\s+(?:deal|bargain|pose|balance|match|light|chord|note|conversation|friendship|acquaintance)|(?:strike|strikes|striking|struck)\\s+(?:it\\s+rich|gold|oil|camp)|beat(?:s|ing)?\\s+(?:the\\s+(?:heat|cold|rush|crowd|traffic|clock|odds|system)|around\\s+the\\s+bush|a\\s+retreat)|(?:cut|cuts|cutting)\\s+(?:the\\s+(?:rope|cord|cheese|bread|lights?)|corners)|(?:steal|steals|stealing)\\s+(?:a\\s+(?:glance|look|moment|kiss|nap|march)|the\\s+show|away\\s+to))\\b",
+  "confirm_words": "^(?:sure thing|sure,? why not|why not|right then|that's right|that is right|right|very well|very good|correct|affirmative|exactly|precisely|naturally|gladly|by all means|you bet|let's do it|let's do that|go for it|make it so|proceed|agreed|deal|uh[- ]huh|mm[- ]?hmm|mhm|yessir|yes sir|aye aye|i'm certain|i am certain|that's what i want|that is what i want|do that|carry on|that's it|that is it|please do|i do indeed|yes|yeah|yep|yup|aye|y|sure|ok|okay|alright|all right|absolutely|indeed|certainly|of course|definitely|fine|go on|do so|please|do(?=\\s*[.!]*\\s*$)|confirm|do it|i'm sure|i am sure|i'll do it|i will do it|i do|go ahead|i mean it)\\b",
+  "inner_voice": [
+    "off",
+    "light"
+  ],
+  "thread_lapse": {
+    "personal_days": 120,
+    "regional_days": 240,
+    "news": "{name} came to nothing; the chance has passed"
+  },
+  "accept_words": "^(?:yes|yeah|yep|aye|y(?![a-z])|do it|do(?=\\s*[.!]*\\s*$)|deal|agreed|done|i accept|i agree|i do(?![a-z])|i mean it|i'?ll do it|i will do it|i'?ll take it|i will take it|i'?ll take them|i'?ll join(?: you)?|i will join(?: you)?|count me in|i'?m in|consider it done|all right|alright|very well|you have my word|it'?s a deal|that'?s a deal|go ahead|ok|okay|sure)\\b",
+  "accept_fillers": "^(?:please|thank you|thanks|then|so|well|oh|good|fine)\\b",
+  "ledger": {
+    "_note": "Authorisation ledger (AGN7 section 4). Every staged event that touches the PC's own state names one authoriser: the intent verb (kinds below), a confirmation, a referee outcome of an authorised attempt (referee kinds), an accepted offer id (offer kinds), or a simulation cause. Rows live in scene meta, outside the chain hash; replay never reads them.",
+    "intent": {
+      "look": [
+        "time_pass",
+        "learn"
+      ],
+      "move": [
+        "move",
+        "time_pass",
+        "learn"
+      ],
+      "wait": [
+        "time_pass",
+        "heal",
+        "condition"
+      ],
+      "inventory": [],
+      "give": [
+        "transfer",
+        "fulfil",
+        "sentence",
+        "thread_update",
+        "consume",
+        "heal",
+        "faction",
+        "promise",
+        "relate"
+      ],
+      "buy": [
+        "transfer",
+        "relate"
+      ],
+      "store": [
+        "transfer"
+      ],
+      "retrieve": [
+        "transfer"
+      ],
+      "gesture": [],
+      "talk": [
+        "utterance",
+        "time_pass",
+        "learn",
+        "relate",
+        "language",
+        "claim"
+      ]
+    },
+    "talk_assert": [
+      "tell",
+      "claim"
+    ],
+    "referee": [
+      "roll",
+      "time_pass",
+      "transfer",
+      "damage",
+      "move",
+      "discover",
+      "consume",
+      "learn",
+      "progress",
+      "relate",
+      "make",
+      "alter"
+    ],
+    "offer": {
+      "decide:sell": [
+        "transfer"
+      ],
+      "decide:buy": [
+        "transfer",
+        "alter"
+      ],
+      "decide:rent": [
+        "transfer",
+        "tenancy",
+        "create_entity"
+      ],
+      "decide:lend": [
+        "transfer",
+        "promise"
+      ],
+      "decide:teach": [
+        "progress"
+      ],
+      "decide:treat": [
+        "condition"
+      ],
+      "errand": [
+        "promise"
+      ],
+      "invite": [
+        "faction",
+        "relate"
+      ],
+      "fine": [
+        "transfer",
+        "sentence",
+        "thread_update"
+      ],
+      "lesson": [
+        "transfer",
+        "language"
+      ],
+      "watch": [
+        "transfer",
+        "sentence",
+        "thread_update"
+      ],
+      "pc_promise": [
+        "promise"
+      ]
+    },
+    "world_acts": [
+      "sentence"
+    ],
+    "max_rejections_logged": 200
+  },
+  "referee_effects": {
+    "_note": "Referee effects that touch the PC (take_pc, give_pc, pc_move, pc_hurt, relate) are outcomes of an authorised attempt only, and only those its family can lead to (AGN7-04). 'open' is an attempt no grammar family covers (the referee model); 'confirmed' is what such an attempt may also do once the player has said yes to its risk. Effects that do not touch the PC are not listed here. A yes never admits give_pc: goods pass from a person only by their own decision (a sale, a loan, a kept promise) or by a theft the player chose (MA-004). A steal may hurt the PC: a guard who catches the thief seizes them (rules/theft.json `guarded`, 2026-11-22).",
+    "pc_effects": [
+      "take_pc",
+      "give_pc",
+      "pc_move",
+      "pc_hurt",
+      "relate"
+    ],
+    "families": {
+      "search": [],
+      "flee": [
+        "pc_move"
+      ],
+      "climb": [
+        "pc_hurt",
+        "pc_move"
+      ],
+      "sneak": [
+        "relate",
+        "pc_move"
+      ],
+      "persuade": [
+        "relate"
+      ],
+      "steal": [
+        "give_pc",
+        "relate",
+        "pc_hurt"
+      ],
+      "work": [
+        "relate"
+      ],
+      "fight": [
+        "pc_hurt",
+        "relate"
+      ],
+      "craft": [],
+      "manipulate": [
+        "relate",
+        "pc_hurt",
+        "pc_move"
+      ],
+      "perform": [
+        "relate"
+      ],
+      "rest": [
+        "take_pc",
+        "give_pc"
+      ]
+    },
+    "open": [],
+    "open_targeted": [
+      "relate"
+    ],
+    "confirmed": [
+      "pc_hurt",
+      "pc_move",
+      "relate"
+    ]
+  },
+  "model_effects": {
+    "_note": "MA-004. The referee model is an untrusted proposer. Each effect of a model proposal is checked against the typed class of the player's own attempt words (agency.act_class, from existing word classes only): 'allow' effects may happen; 'ask' effects only after a question that names them and a yes bound to exactly that proposal; every other effect type is never committed and never asked about. Grammar proposals are not governed here. Not a replay rule (not in project.REPLAY_RULES).",
+    "classes": {
+      "violence": {
+        "allow": [
+          "time",
+          "relate",
+          "npc_leave"
+        ],
+        "ask": [
+          "npc_hurt",
+          "pc_hurt"
+        ]
+      },
+      "theft": {
+        "allow": [
+          "time",
+          "relate",
+          "npc_leave"
+        ],
+        "ask": [
+          "pc_hurt"
+        ]
+      },
+      "magic": {
+        "allow": [
+          "time"
+        ],
+        "ask": [
+          "pc_hurt"
+        ]
+      },
+      "request": {
+        "allow": [
+          "time",
+          "relate"
+        ],
+        "ask": []
+      },
+      "benign": {
+        "allow": [
+          "time",
+          "relate"
+        ],
+        "ask": []
+      },
+      "motion": {
+        "allow": [
+          "time",
+          "relate"
+        ],
+        "ask": [
+          "pc_move",
+          "pc_hurt"
+        ]
+      },
+      "other": {
+        "allow": [
+          "time",
+          "relate"
+        ],
+        "ask": [
+          "pc_hurt"
+        ],
+        "ask_on_object": [
+          "npc_hurt"
+        ]
+      }
+    },
+    "_note_targets": "Effects on a person (npc_hurt, npc_leave, relate) apply only to the person the player's words name; the proposal's own target is ignored.",
+    "on_person": [
+      "npc_hurt",
+      "npc_leave",
+      "relate"
+    ],
+    "_note_bands": "A failure band carries no gain and no landed blow. A gain offered in the failure band voids every gain of the proposal (the roll would not matter).",
+    "gains": [
+      "give_pc",
+      "discover",
+      "pc_move"
+    ],
+    "positive_axes": [
+      "affection",
+      "trust",
+      "respect"
+    ],
+    "not_on_failure": [
+      "npc_hurt"
+    ],
+    "disclose": [
+      "npc_hurt",
+      "pc_hurt",
+      "pc_move",
+      "npc_leave"
+    ],
+    "directional": [
+      "out",
+      "in",
+      "into",
+      "to",
+      "toward",
+      "towards",
+      "through",
+      "across",
+      "over",
+      "onto",
+      "up",
+      "down",
+      "away",
+      "back",
+      "off",
+      "past",
+      "along",
+      "around",
+      "inside",
+      "outside",
+      "under",
+      "behind"
+    ],
+    "object_links": [
+      "in",
+      "into",
+      "onto",
+      "with",
+      "against",
+      "at",
+      "over",
+      "across",
+      "from",
+      "off",
+      "toward",
+      "towards",
+      "hard",
+      "again"
+    ]
+  }
+}

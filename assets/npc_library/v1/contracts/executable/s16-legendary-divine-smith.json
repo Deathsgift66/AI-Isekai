@@ -1,0 +1,89 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s16-legendary-divine-smith",
+   "source_digest": "2f975926012d52786cd8a043cdffbfda101487cd78050d1d2c7a87ebee567968",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:25:10+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      40,
+      80
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": 3
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Legendary Divine Smith: 4 people, source line 48; specific standard binds the occupation as described; draft carries qty, 4 motifs and source digest.",
+    "demographics_and_maturity": "Section 16 context: all templates adults incl. apprentices; actual age >= max(18, adult_at), apparent >=20; no minors or ambiguous-age adult variants. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '40\u201380' is a plain range: compiled as hard bracket apparent_age between 40/80 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): heavy_forge_men >= 3 (max 3) [gender in male/man]; heavy_forge_rugged >= 3 token reviewed_sturdy_or_muscular. Section 16 heavy-forge category target (category_rules mapping: heavy forge excludes fine-metal, metallurgy and non-forge trades) checked: 70\u201380% men of 4 -> [3, 3], 75% sturdy_or_muscular -> 3.",
+    "canonical_species_and_world_features": "Species guidance 'dwarf; human; high_elf': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "4 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Legendary Divine Smith', unit people, no pair relationship types. Source: \"Four only if world supports; documented provenance and divine prerequisite; no guaranteed access.\" Needs real trade expertise, forge/workshop access, commissions and clientele; craft skill is not adventurer rank.",
+    "naming_visuals_and_safety": "Section 16: trade-appropriate clothing, attractive female artisans must be competent varied adults; materials, curses and magical forges must be world-supported; no narrator-created items.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"Four only if world supports;\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "note: 'four only if world supports' and divine prerequisite: authorable library content; deployment depends on world/deities support (NPC-13)."
+    },
+    {
+     "severity": "note",
+     "text": "heavy-forge category quotas men 3..3 and sturdy_or_muscular 3 of 4 meet 70\u201380% / 75% exactly; the 80% cap is source-stated (range), not an invented maximum."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1a105db9c95f1e40c25c43e4fb3fbe5d0c2d75c04b003cff35a6edf079a8729e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

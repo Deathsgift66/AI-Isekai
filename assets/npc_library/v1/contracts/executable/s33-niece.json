@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-niece",
+   "source_digest": "0c818ba167876588ac3e1610c8e8bdc1c4f644746c1083a4d2811feed0a80d0e",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:35:55+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "household_adults",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        45
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "household_minors",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        6,
+        17
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": true,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-niece: 6 people, requires none; standard: \"Three adults and three minors; actual family links, minors PG only with guardians and ordinary interests.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Section 33 adult templates actual >= max(18, species adult_at) with NPC-19 floor apparent >= 20; explicit minor cohorts PG, actual < 18. Mandatory: gender in ('female', 'woman'). Quotas: household_adults >= 3 [apparent_age between (20, 45)] adult_only; household_minors >= 3 [apparent_age between (6, 17)]. Mixed column '20\u201345 adults or 6\u201317 minors': adult and PG-minor profiles kept separate; household quotas match the category split (Older Sibling 5/3, Younger 4/4, Cousin 5/3, Niece/Nephew 3/3) with the column's brackets. Earlier approved quotas are re-issued (renamed src_* where sourced from the row) with the same predicates and minimums; nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance (human; halfling; dwarf; half_elf; beastkin; high_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Household/family role (section 33 inherits RELATIONSHIP_STANDARDS.md): actual reciprocal family, guardian or employment links are verified at character/household review; no executable relationship field on people units.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (none beyond category rules) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

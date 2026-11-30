@@ -1,0 +1,50 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s42-retired-dragon-who-runs-an-inn",
+   "source_digest": "17acda5bdf730119e24566429d79cbfa7b04cba1bbfad10374749d24e96b483c",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:26:00+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:dragon"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Retired Dragon Who Runs an Inn: 6 people. Source: 'Two per motif; actual inn and supported form, same identity across forms'. Re-review of the recompiled contract: changes species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'mature-equivalent' has no numeric bracket; maturity per supported definition, reviewer-checked. Other mandatory: identity.species in kind:dragon. No row-level demographic quota in the source; none invented.",
+    "canonical_species_and_world_features": "Species column 'enabled dragon definition' compiled as mandatory identity.species in kind:dragon; each kind/pack carries its own gate in packs.json and the role keeps requires ['dragons']; unsupported definitions block generation.",
+    "motif_minimums_and_distinctness": "3 motifs, minimums [2, 2, 2] (sum 6 of 6) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "8c95d80750f4bcbdd2ca7192a826228ad42aa2f7e383f278c5c424a094fe3fb1",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

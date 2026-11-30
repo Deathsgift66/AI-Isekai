@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-shato-fairbrook",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b5-5",
+ "timestamp": "2026-11-26T05:00:40+00:00",
+ "content_hash": "a60d710978ac75cc1ee300edc06055f6298591aedf22500d4d8db25aa2ff8684",
+ "contracts": {
+  "s17-magical-tattoo-artist": "d8c0f2ba9e0684cc7e47e99c68da01e2cb3cbe61553b82e678737238d9c2506c"
+ },
+ "findings": [
+  {
+   "id": "b5-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-5 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, 'the only', concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains the constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; batch-brief Lessons 1-4 and saturated devices checked against all 500; new side/place names run through namecheck; premise screen (--include-open) re-run; validate 0 errors 0 warnings. Grilled cuttlefish on a skewer sits close to the library's grilled-squid favourites; ordinary quay food, originality deduction only."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-magical-tattoo-artist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ward and luck marks and loft-rings on Saltgutter Steps nine years (facts[0]); Vantreuil's offer refused twice (facts[2]-[3]); register refused (facts[4]).",
+   "source_standard_evidence": "Motif 2 'beastkin cultural artist': cat-kindred loft-rings from the collar-years (Collarbreak is in rules/species.json); possession now his aunt's mark-pot, matching accessories.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 3
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

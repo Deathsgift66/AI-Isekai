@@ -1,0 +1,69 @@
+{
+ "character_id": "npc-asleif-thorgeirsdotter",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:34:58+00:00",
+ "content_hash": "6f1a73805069e431ed6e8d919232132ad9e4a162ef4eca4f6846cdb1faa11b45",
+ "contracts": {
+  "s39-time-displaced-traveler": "a67bf764be4850403f987207af761b9aba428c5f35ccd3b79aa03f976808d21a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Bio says she was 'born two hundred years ago' while she was 29 when displaced two centuries ago; loose round figure, not contradicted by any fact."
+  },
+  {
+   "id": "minor-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 07 war-gear drill scene extends wardrobe.upkeep slightly; acceptable as a possible scene."
+  },
+  {
+   "id": "minor-note-3",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs Aldgar Thatchwell (0.089): different devices."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-time-displaced-traveler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Shieldmaiden of Jarl Hallbjorn displaced two centuries through the Myrvatn stones, now guarding Thyra Eiriksdotter's carts; past is history facts, not secret; v02, v08.",
+   "source_standard_evidence": "Human, apparent 29; former-soldier motif; no power over time, the stones have not reopened, knows nothing of two centuries but what she is told.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 8,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

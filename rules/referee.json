@@ -1,0 +1,203 @@
+{
+  "version": 1,
+  "dice": "2d6",
+  "bands": {
+    "success": 10,
+    "partial": 7
+  },
+  "difficulty_mod": {
+    "easy": 2,
+    "standard": 0,
+    "hard": -2,
+    "extreme": -4
+  },
+  "factor_clamp": 2,
+  "skills": [
+    "notice",
+    "athletics",
+    "stealth",
+    "persuade",
+    "sleight",
+    "labor",
+    "fight",
+    "craft",
+    "perform",
+    "lore",
+    "endure",
+    "other"
+  ],
+  "limits": {
+    "time_minutes": [
+      1,
+      240
+    ],
+    "transfer_qty": [
+      1,
+      20
+    ],
+    "discover_qty": [
+      1,
+      5
+    ],
+    "hurt": [
+      1,
+      3
+    ],
+    "relate_delta": [
+      -2,
+      1
+    ]
+  },
+  "discover": {
+    "itypes": [
+      "copper",
+      "bread",
+      "torch",
+      "rope",
+      "herb",
+      "arrow"
+    ],
+    "per_location_per_day": 1,
+    "tags": [
+      "alley",
+      "warehouse",
+      "market",
+      "square",
+      "docks",
+      "graveyard",
+      "goods",
+      "crowd",
+      "shadow",
+      "crime"
+    ],
+    "per_location_per_week": 1
+  },
+  "families": [
+    {
+      "name": "flee",
+      "skill": "athletics",
+      "re": "\\b(flee|run away|escape|bolt|make a run for it|slip away)\\b",
+      "minutes": 2
+    },
+    {
+      "name": "search",
+      "skill": "notice",
+      "re": "\\b(search|rummage|look for|hunt for|dig|forage|scavenge|check under|pry)\\b",
+      "minutes": 20
+    },
+    {
+      "name": "climb",
+      "skill": "athletics",
+      "re": "\\b(climb|clamber|scramble|jump|leap|swim|vault|scale|run after|chase)\\b",
+      "minutes": 5
+    },
+    {
+      "name": "sneak",
+      "skill": "stealth",
+      "re": "\\b(sneak|hide|creep|slip past|tiptoe|eavesdrop|listen in|spy)\\b",
+      "minutes": 10
+    },
+    {
+      "name": "persuade",
+      "skill": "persuade",
+      "re": "\\b(persuade|convince|haggle|bargain|negotiate|bribe|flatter|charm|plead|reason with)\\b",
+      "minutes": 5,
+      "needs_target": true
+    },
+    {
+      "name": "steal",
+      "skill": "sleight",
+      "re": "\\b(steal|pickpocket|pocket|lift|swipe|filch|snatch)\\b",
+      "minutes": 2,
+      "needs_target": true
+    },
+    {
+      "name": "work",
+      "skill": "labor",
+      "re": "\\b(help|assist|work for|work at|offer to work|carry|sweep|chop|haul|clean)\\b",
+      "minutes": 60,
+      "needs_target": true
+    },
+    {
+      "name": "fight",
+      "skill": "fight",
+      "re": "\\b(attack|hit|punch|kick|stab|strike|fight|shove|tackle|slap)\\b",
+      "minutes": 1,
+      "needs_target": true
+    },
+    {
+      "name": "craft",
+      "skill": "craft",
+      "re": "\\b(craft|repair|mend|build|cook|carve|sew|forge|brew|fix)\\b",
+      "minutes": 60
+    },
+    {
+      "name": "perform",
+      "skill": "perform",
+      "re": "\\b(sing|play|perform|dance|juggle|recite|tell a story|whistle)\\b",
+      "minutes": 15
+    },
+    {
+      "name": "rest",
+      "skill": "endure",
+      "re": "\\b(pray|meditate|stretch|bathe|wash|eat|drink)\\b",
+      "minutes": 20
+    }
+  ],
+  "models": {
+    "referee": "claude-haiku-5-5",
+    "referee_premium": "claude-sonnet-5-5"
+  },
+  "premium_when": {
+    "tension_at_least": 0.7
+  },
+  "escalate_words": "\\b(magic|magical|spell|summon|fly|teleport|curse|enchant|moonlight|resurrect|transform|invisible|portal|ritual|potion|other world|my world)\\b",
+  "family_factors": {
+    "search": [
+      "darkness",
+      "knows_the_place",
+      "crowded"
+    ],
+    "climb": [
+      "darkness",
+      "injured"
+    ],
+    "sneak": [
+      "darkness_hides",
+      "crowd_cover",
+      "wary_target"
+    ],
+    "persuade": [
+      "trusted",
+      "distrusted",
+      "stubborn_target",
+      "kindly_target",
+      "coin_to_offer",
+      "wary_target"
+    ],
+    "steal": [
+      "guarded_purse",
+      "crowd_cover",
+      "darkness_hides",
+      "wary_target",
+      "injured"
+    ],
+    "work": [
+      "trusted",
+      "kindly_target",
+      "injured"
+    ],
+    "fight": [
+      "injured",
+      "darkness"
+    ],
+    "craft": [
+      "knows_the_place",
+      "injured"
+    ],
+    "perform": [
+      "crowded"
+    ],
+    "rest": []
+  }
+}

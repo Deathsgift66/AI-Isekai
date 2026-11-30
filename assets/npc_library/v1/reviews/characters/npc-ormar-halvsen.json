@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-ormar-halvsen",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:33:43+00:00",
+ "content_hash": "9f323c418eefc73fe98e18df54e14db4813399b158490d299b300488d1f3375c",
+ "contracts": {
+  "s32-labor-organizer": "0f2bc9d28423f6988f026cd5bac8ae59a2a8b25d0549c4c9f54fa7cb1e734cec"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline 20+22=42; marriage 26-37, divorced five years; daughter 14 agree. Signature scene hypothetical although the two established walkouts would rank first (rule 5)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-labor-organizer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Broadcloth weaver and spokesman of the weavers' and dyers' fellowship at the Ketteridge and Swale works for twelve years; led two walkouts.",
+   "source_standard_evidence": "Experienced workshop labor advocate (motif 0): workers, institution, conditions, goals and local law (Fair Peace by-law); speaks only for 140 of 320 hands.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

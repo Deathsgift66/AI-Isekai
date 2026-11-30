@@ -1,0 +1,230 @@
+{
+  "_note": "Who carries what, and how hard it is to lift it (runtime/theft.py; docs/working/THEFT_REALISM_2026-11-21.md). A theft is bounded by what its victim has on them today, not by a daily allowance: a beggar has nothing worth taking, a labourer a few coppers, a trader a day's float (the till and the strongbox stay at the stall or at home), gentry a fuller purse and closer watch. Purses are in copper against economy.json prices (bread 2, a room 4, a job's wage 2), and within the most one hand-over can move (referee.json limits.transfer_qty, 20). What someone carries is drawn once per person per day from the campaign seed, never more than they own, less what was already lifted from them that day. The projector never reads this file, so it is not part of rules_version (project.REPLAY_RULES).",
+  "stations": {
+    "destitute": {
+      "purse": [
+        0,
+        1
+      ],
+      "difficulty": "easy",
+      "tell": "has nothing on them worth the risk"
+    },
+    "common": {
+      "purse": [
+        1,
+        6
+      ],
+      "difficulty": "standard",
+      "tell": "carries a few coppers at most"
+    },
+    "watch": {
+      "purse": [
+        1,
+        6
+      ],
+      "difficulty": "hard",
+      "tell": "is a watchman, and watches"
+    },
+    "trade": {
+      "purse": [
+        3,
+        12
+      ],
+      "difficulty": "hard",
+      "tell": "keeps only the day's float on them"
+    },
+    "gentry": {
+      "purse": [
+        8,
+        20
+      ],
+      "difficulty": "extreme",
+      "tell": "carries a good purse and is used to keeping it"
+    },
+    "underworld": {
+      "purse": [
+        2,
+        12
+      ],
+      "difficulty": "extreme",
+      "tell": "knows every trick of the trade"
+    },
+    "merchant": {
+      "purse": [
+        8,
+        20
+      ],
+      "difficulty": "hard",
+      "tell": "carries a merchant's purse"
+    }
+  },
+  "roles": {
+    "beggar": "destitute",
+    "porter": "common",
+    "widow": "common",
+    "apprentice": "common",
+    "drover": "common",
+    "fiddler": "common",
+    "midwife": "common",
+    "water carrier": "common",
+    "sexton": "common",
+    "attendant": "common",
+    "crier": "common",
+    "ferryman": "common",
+    "local": "common",
+    "gate warden": "watch",
+    "night watchman": "watch",
+    "watchman": "watch",
+    "stallholder": "trade",
+    "smith": "trade",
+    "innkeeper": "trade",
+    "scribe": "trade",
+    "guild clerk": "trade",
+    "chapel keeper": "trade",
+    "merchant": "merchant",
+    "steward": "gentry",
+    "noble": "gentry",
+    "fence": "underworld",
+    "bodyguard": "watch",
+    "house guard": "watch",
+    "bandit": "underworld",
+    "traveller": "common",
+    "pilgrim": "common",
+    "peddler": "trade"
+  },
+  "default_station": "common",
+  "steps": [
+    "easy",
+    "standard",
+    "hard",
+    "extreme"
+  ],
+  "levels": {
+    "easy": "An easy lift",
+    "standard": "A fair lift",
+    "hard": "A hard lift",
+    "extreme": "A very hard lift"
+  },
+  "wary_tell": ", and is already on guard",
+  "risk": "{who} {tell}{wary}. {heat}{level}; {caught}.",
+  "most_carried": 20,
+  "by_difficulty": {
+    "_note": "The difficulty the player chose at the start (rules/difficulty.json; campaign meta `difficulty`) shapes theft. step: how many steps easier (-) or harder (+) every lift is. purse_scale: how much fuller purses run (never past most_carried, the referee's largest single hand-over). wary_days: how long a victim stays on guard after a lift or a caught hand (0: never). reported: whether a caught hand is a witnessed incident the watch can hear of; when false the victim shoos the thief off and that is the end of it. A campaign with no level recorded plays as `unset`. heat_days: how many days a theft keeps a town on its guard (theft.heat; 0: no heat).",
+    "easy": {
+      "step": -1,
+      "purse_scale": 1.5,
+      "wary_days": 0,
+      "reported": false,
+      "caught": "if it goes wrong, they will shoo you off",
+      "heat_days": 0
+    },
+    "moderate": {
+      "step": 0,
+      "purse_scale": 1.0,
+      "wary_days": 1,
+      "reported": true,
+      "caught": "if it goes wrong, they will see your face and may tell the watch",
+      "heat_days": 3
+    },
+    "realism": {
+      "step": 0,
+      "purse_scale": 1.0,
+      "wary_days": 3,
+      "reported": true,
+      "caught": "if it goes wrong, they will see your face and may tell the watch",
+      "heat_days": 7
+    },
+    "unset": {
+      "step": 0,
+      "purse_scale": 1.0,
+      "wary_days": 1,
+      "reported": true,
+      "caught": "if it goes wrong, they will see your face and may tell the watch",
+      "heat_days": 3
+    }
+  },
+  "retinues": [
+    {
+      "_note": "A merchant where the town trades, out in the open by day (the square, else the docks) and at the guildhall or the inn by night: 1-2 bodyguards. Purses within the economy's cap on a newly created person (agendas.json trader_wealth_cap).",
+      "role": "merchant",
+      "sites": [
+        "square",
+        "docks"
+      ],
+      "copper": [
+        30,
+        70
+      ],
+      "guards": [
+        1,
+        2
+      ],
+      "guard_role": "bodyguard",
+      "night_sites": [
+        "guildhall",
+        "inn"
+      ]
+    },
+    {
+      "_note": "A noble where the town has a manor (invited guests only: reaching one takes a plan): house guards.",
+      "role": "noble",
+      "sites": [
+        "manor"
+      ],
+      "copper": [
+        50,
+        80
+      ],
+      "guards": [
+        2,
+        2
+      ],
+      "guard_role": "house guard",
+      "night_sites": [
+        "manor"
+      ]
+    }
+  ],
+  "guarded": {
+    "step": 1,
+    "tell": ", with {n} close by",
+    "one": "a guard",
+    "many": "{k} guards",
+    "caught": {
+      "easy": "if it goes wrong, the guard will shove you off",
+      "moderate": "if it goes wrong, the guard will seize you and you will be hurt",
+      "realism": "if it goes wrong, the guard will seize you and you will be hurt",
+      "unset": "if it goes wrong, the guard will seize you and you will be hurt"
+    },
+    "hurt": {
+      "easy": 0,
+      "moderate": 1,
+      "realism": 2,
+      "unset": 1
+    },
+    "fight_hurt": {
+      "easy": 0,
+      "moderate": 1,
+      "realism": 1,
+      "unset": 1
+    },
+    "_note": "A guard here with their charge: a lift is `step` harder, a caught thief is seized (`hurt`, by difficulty), and a fight with the charge is hard and brings the guard in: every band strikes the PC `fight_hurt` more (within the referee's hurt bound), or on Easy only shoves them back."
+  },
+  "fence": {
+    "_note": "Selling stolen goods (psychology.decide, kind `buy`). A fence buys anything worth a copper, stolen or not, no questions asked, at `rate` of its price (an honest trader pays psychology.json buy_goods_rate, more, but only for what they deal in). An honest trader will not buy goods the PC came by through theft when they would know: it was theirs, or they hold word of the PC as a thief.",
+    "roles": [
+      "fence"
+    ],
+    "rate": 0.35,
+    "theirs": "knows it at once: it was stolen from them",
+    "known_thief": "has heard the PC is a thief and will not touch it"
+  },
+  "heat": {
+    "_note": "A town's heat (theft.heat): recent thefts in it, each fading linearly to nothing over the difficulty's `heat_days`. A caught hand counts `caught`, an unnoticed lift `lifted` (the victim finds the purse light later). Every `per_step` of heat makes lifts in that town a step harder, at most `max_steps`; another town is not warned. 0 heat_days: no heat.",
+    "caught": 2,
+    "lifted": 1,
+    "per_step": 3,
+    "max_steps": 2,
+    "tell": "Word of thieves has the town on its guard."
+  }
+}

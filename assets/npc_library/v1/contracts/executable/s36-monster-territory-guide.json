@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s36-monster-territory-guide",
+   "source_digest": "75b3415560e8a230cd78e6110560a7e6a6b5fb98468315b307d4b5078847268b",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:32:44+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s36-monster-territory-guide: 16 people, requires none; standard: \"Two variants per motif; actual local ecology and known routes; no perfect monster knowledge or guaranteed safe passage.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 36 all adults (actual >= max(18, species adult_at)); NPC-19 floor apparent >= 20 kept. Mandatory: apparent_age gte 20; apparent_age between (22, 65). Quotas: none. Column '22\u201365 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 22-65.",
+    "canonical_species_and_world_features": "Species guidance (human; beastkin; wood_elf; dwarf; orc; half_elf; dark_elf; lizardfolk) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2] (sum 16 <= qty 16); every slot is a motif slot, so each motif gets exactly its own representative(s). Multiplicity matches the source's per-motif variant count.",
+    "occupation_or_overlay_and_relationships": "Frontier occupational role; actual site, routes, supplies, permits, employment and bounded knowledge reviewed per character; overlays reuse existing identities; people unit, no pair relationship types.",
+    "naming_visuals_and_safety": "Original names per species conventions; practical regional clothing; adult visuals per AUTHORING.md.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no perfect monster knowledge or guaranteed safe passage) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ef503af90a1ff14025d8054f774257f86e0fd429429634c5f357b95e72e175a7",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

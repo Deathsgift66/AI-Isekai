@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-boulder",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:33:04+00:00",
+ "content_hash": "5398746052dda6a9715f17897a520fbad0228e53629fddcf3eef89443a3e7f71",
+ "contracts": {
+  "s43-royal-familys-bonded-guardian-beast": "e2dbd13967093c8d8102c4efedfc497773ddea858f057fbf62de0e96b1d5e6a4"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise rewrite (loft-ladder guard of Vannulf) checked against Vannulf, Yrvild and household: consistent and reciprocal; age 19 = 7 in the war year twelve years ago; Midwinter Feast canonical."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature slot 08 is labelled hypothetical but depicts the established raider-war role (the Vagsfjord horse carrying the queen in mail); accepted under NPC-30 rule 5."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-royal-familys-bonded-guardian-beast": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The queen's warhorse through the raider war, kept in the royal paddock; reciprocal others link with Yrvild (royal mount) on both files, also with Vannulf.",
+   "source_standard_evidence": "Protective family beast motif; kind:horse, animal, PG only, call-name only, no tic or speech; library-only (not deployable), as planned.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

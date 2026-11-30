@@ -1,0 +1,557 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ithrel-dunning",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ithrel Dunning",
+  "preferred_name": "Ithrel",
+  "titles": [],
+  "pronunciation": "ITH-rel DUN-ing",
+  "aliases": [
+   "Master Dunning",
+   "the Lowgate tongue (the quarter's name for him)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 47,
+  "life_stage": "adult",
+  "species": "half_elf",
+  "culture": "high elf mother, raised in a human migrant quarter",
+  "origin": "the Lowgate migrant quarter of Brenmarch, a river-kingdom city",
+  "social_class": "working; a freelance interpreter paid by the job, when he is paid at all",
+  "class_band": "working",
+  "occupation": "interpreter for the Lowgate migrant families",
+  "roles": [
+   "s37-cultural-interpreter"
+  ],
+  "engine_role": "scribe",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Qasri",
+   "steppe Orcish",
+   "High Elvish (his mother's, rusty)",
+   "march Vendish (working)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the Lowgate quarter of Brenmarch: the market, the magistrate's court on Tollgate Street, and the quarter's temples",
+   "availability": "at the Lowgate market from the dawn bell; at the magistrate's court on sitting days; at home over the cobbler's shop in the evenings",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 179,
+  "build": "tall and slender, a little stooped from leaning down to hear people",
+  "body_build": "slender",
+  "proportions": "long-limbed, long fingers, narrow shoulders",
+  "skin": "light olive with a faint grey undertone from tiredness, smooth for his years",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "light brown with a few early threads of grey",
+   "length": "to the collar",
+   "texture": "fine and straight",
+   "style": "parted to one side and usually falling across his forehead"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "long and slightly tilted, with dark smudges beneath from short nights"
+  },
+  "face": {
+   "structure": "long and fine-boned, a high forehead",
+   "brows": "light brown and expressive, lifting when he listens",
+   "nose": "long and fine, slightly hooked",
+   "lips": "thin and mobile",
+   "jaw": "narrow and smooth"
+  },
+  "facial_hair": "a sparse light-brown beard along the jaw, more a shadow than a beard",
+  "species_features": "ears lightly pointed at the tips, features finer than a human's, a sparse beard",
+  "marks": [
+   "a small birthmark like a thumbprint on the right side of the neck",
+   "ink on the side of his right hand"
+  ],
+  "posture": "leans in and down toward whoever is speaking, head tilted, hands clasped behind him",
+  "grooming": "clean but hurried; shaves badly; spectacles always somewhere on his person",
+  "accessories": [
+   "horn-rimmed reading spectacles",
+   "a portable writing case",
+   "a satchel of forms and letters"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "ear"
+  },
+  "master": "A tall, slender half-elf man who looks thirty-eight, 179 cm, long-limbed and a little stooped from leaning down to listen. Fine straight light brown hair with early threads of grey, collar length and falling across a high forehead. Long, slightly tilted grey eyes with dark smudges of tiredness beneath, under expressive light brows; a long fine-boned face with a long slightly hooked nose, thin mobile lips and a narrow jaw shadowed by a sparse beard. Light olive skin, ears lightly pointed at the tips, a thumbprint birthmark on the right side of the neck, ink on his right hand. He wears a worn dark green wool coat over a grey linen shirt and black neckcloth, a satchel of papers at his hip.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A loose oatmeal linen shirt with the sleeves rolled, a brown knitted waistcoat with one button missing, old breeches and soft shoes; reading spectacles pushed up into his hair.",
+  "work": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+  "travel": "a brown hooded cloak over the coat and a second satchel for other people's letters",
+  "formal": "a black wool coat with silver buttons that his father made over from a dead customer's, worn for weddings and temple namings in the quarter",
+  "combat": null,
+  "seasonal": "a long grey muffler from a Qasri family he helped, wound three times round in winter",
+  "palette": "dark green, grey, oatmeal and brown",
+  "materials": "wool and linen",
+  "quality": "decent, old and mended",
+  "customs": "covers his head inside the coast temple and takes off his shoes in the orc households, as each expects",
+  "upkeep": "his father resoles his shoes; nobody mends the waistcoat"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": -1,
+   "sociability": 1
+  },
+  "values": [
+   "mercy for families lost in a city that will not speak their language",
+   "knowledge of the words and customs that keep people out of trouble",
+   "the freedom to work for the quarter and not against it"
+  ],
+  "fears": [
+   "that the quarter will see him as the court's man if he ever takes its coin",
+   "making a mistake in court that costs someone their home or their liberty"
+  ],
+  "goals": {
+   "short": [
+    "get the Haddu family's market licence through before the autumn fees rise",
+    "finish the court petition for the steppe drover held without charge"
+   ],
+   "long": [
+    "write down a proper phrase-book of the quarter's languages for the city clerks",
+    "rest, one day, without someone knocking"
+   ]
+  },
+  "motivation": "He grew up translating for his own parents and has never stopped believing that a misunderstood word can ruin a family; he cannot leave people to that.",
+  "principles": [
+   "he softens nothing, for either side",
+   "nobody pays him to say less than was said",
+   "a family in trouble before a fee"
+  ],
+  "strengths": [
+   "fluent and precise in several languages and their manners",
+   "patient and easy to talk to",
+   "knows the quarter's families and the city's offices"
+  ],
+  "weaknesses": [
+   "cannot say no to anyone",
+   "works himself past exhaustion",
+   "swallows his resentment until it comes out in small sharpness"
+  ],
+  "habits": [
+   "pushes his spectacles up into his hair and forgets them there",
+   "rubs the bridge of his nose where the spectacles sit before he begins a rendering",
+   "hums coast temple hymns under his breath while he waits in any queue"
+  ],
+  "humor": "gentle and wordplay-heavy; jokes that only work in two languages at once",
+  "temperament": "approachable, patient and kind; tired underneath, with a small sharp edge when pushed past it",
+  "social": "known and liked by nearly every family in the Lowgate; friendly with the market wardens, the coast temple's priest and the orc boarding-house keeper",
+  "authority": "correct and careful with magistrates and clerks, and immovable on the words",
+  "strangers": "friendly at once, and asks which language they would prefer",
+  "kin": "lives above his widowed father's cobbler's shop; his mother returned to her house in the elven city when he was fifteen and writes twice a year",
+  "threatened": "speaks more slowly and more formally and keeps translating",
+  "embarrassed": "laughs and pushes his spectacles up",
+  "fortune": "lends it out in the quarter and seldom sees it back",
+  "public_face": "The patient half-elf interpreter who will stand beside anyone at the market, the court or the temple and make sure they are understood, often for nothing.",
+  "private_self": "A tired man who resents every knock at the door and opens it anyway, and who sometimes lies awake wondering whether he is kind or only unable to refuse.",
+  "contradiction": "He tells himself he turned down the court post to stay free to serve the quarter, but part of the reason is that he is afraid of being needed by people who could actually judge his work.",
+  "engine": {
+   "values": [
+    "mercy",
+    "knowledge",
+    "freedom"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "hopeful",
+   "tic": "says 'in other words' too often"
+  },
+  "temperament_tags": [
+   "approachable",
+   "warm"
+  ],
+  "humor_style": "punning",
+  "living": {
+   "baseline_mood": {
+    "tag": "weary",
+    "text": "kind and tired, always a little behind"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "to see the quarter's families dealt with fairly in the city's offices, and to write the phrase-book that would let the clerks manage without him"
+   },
+   "immediate_concern": "a steppe drover from the quarter has been held at the magistrate's lock-up for four days without a charge anyone can explain",
+   "long_term_concern": "his father is getting old, and when he dies Ithrel will have no house and no income he has not given away",
+   "everyday_flaw": {
+    "tag": "people_pleaser",
+    "text": "promises three families the same afternoon"
+   },
+   "significant_flaw": {
+    "tag": "self_pity",
+    "text": "keeps a private tally of what he has given and nobody has returned, and sulks over it alone"
+   },
+   "fear_tags": [
+    "failure",
+    "being_replaced"
+   ],
+   "value_tags": [
+    "compassion",
+    "fairness",
+    "knowledge"
+   ],
+   "possession": "the child's last his father carved to his foot when he was six, which sits on his desk as a paperweight",
+   "food": {
+    "favourite": "Qasri flatbread with chickpea paste from the Haddu family's stall, which they will not let him pay for",
+    "disliked": "the elven seed-cakes his mother sends, which taste of nothing"
+   },
+   "hobby": "resoles the quarter children's shoes at his father's bench on Freyday evenings, badly but for nothing",
+   "opinion": "A city that makes people sign papers they cannot read ought to pay for someone to read them.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "clerks talking loudly and slowly to people who do not speak Common"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "a magistrate hurrying an interpretation to save time"
+    }
+   ],
+   "boundaries": "will not interpret for anyone he believes is cheating a family, will not shade a translation for either side, and does not work on Restday",
+   "life_outside": "his father's workshop and supper table, Freyday evenings at his father's bench resoling children's shoes, the coast temple's festivals and orc weddings he is invited to"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "interpreting Common, Qasri and steppe Orcish fluently, march Vendish and High Elvish less well",
+   "the customs and manners of the quarter's peoples",
+   "court and market procedure",
+   "a fair clerk's hand"
+  ],
+  "limits": [
+   "no Dwarvish or isle speech; he cannot help everyone",
+   "no official standing in court beyond the magistrate's leave",
+   "no money to speak of"
+  ]
+ },
+ "history": {
+  "biography": "Ithrel's mother, a high elf from a minor house, lived twenty years with a human cobbler in the Lowgate quarter of Brenmarch and left for her own people's city when Ithrel was fifteen; she writes to him twice a year in careful, distant letters. His father Osgood Dunning stayed in the shop, and Ithrel grew up the only half-elf in a street of coast families, steppe orcs, march drovers and dwarven tinkers, translating for his parents and their customers from the time he could talk. He apprenticed to a notary, never finished, and drifted into interpreting because people kept asking. For more than twenty years he has stood beside the quarter's families at the market wardens' tables, at the magistrate's court and in the city temples, and the court has twice offered him the salaried post of sworn interpreter. He turned it down both times. The post would bar him from working for the families he knows and put him in court against them.",
+  "facts": [
+   {
+    "text": "An interpreter for the Lowgate migrant families at the market, the magistrate's court and the temples; he often works for nothing.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "A steppe drover from the Lowgate has been held at the magistrate's lock-up for four days without a clear charge, and Ithrel is preparing a petition for him.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has twice refused the magistrate's offer of the salaried post of sworn court interpreter.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Lends most of what he earns to families in the quarter and keeps a private tally of what has never been repaid.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the man you send for when your Common fails; patient, exact and always tired",
+  "resources": "five languages of varying fluency, the trust of the quarter, a room over his father's shop and very little money",
+  "problems": [
+   "too many people needing him",
+   "a drover held without charge",
+   "a father getting old"
+  ]
+ },
+ "speech": {
+  "formality": "adjusts to the room; formal in court, easy in the market",
+  "vocabulary": "precise, with words from five languages slipping in",
+  "sentence_len": "medium",
+  "tempo": "even and patient",
+  "directness": "direct about meaning, gentle about everything else",
+  "politeness": "courteous to everyone, including the rude",
+  "humor": "bilingual wordplay",
+  "accent": "a soft Lowgate mixture, nothing anyone can place",
+  "gestures": [
+   "pushes his spectacles up into his hair",
+   "lays his spectacles flat on the table when he needs a moment"
+  ],
+  "jargon": [
+   "the sworn word",
+   "a fair rendering",
+   "market licence",
+   "lock-up"
+  ],
+  "angry": "goes formal and very exact, and says 'that is not what he said' once",
+  "frightened": "keeps translating, more slowly",
+  "excited": "talks fast and forgets to eat",
+  "shifts": {
+   "authority": "careful and exact",
+   "friends": "playful and punning",
+   "family": "tired and honest",
+   "strangers": "warm and helpful"
+  },
+  "samples": [
+   "One moment, your honour. In Orcish the word for minding a goat and the word for keeping one are cousins, and like most cousins they are not the same. In other words: he was minding it for his brother.",
+   "Bring the paper tomorrow at the first bell and I will read it with you. Do not sign anything before then. Nothing.",
+   "No, no money. Give me the word for that bread instead. Again? Write it for me, then I will have paid myself."
+  ],
+  "style": "courteous"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father Osgood Dunning, a human cobbler, lives with him above the shop in the Lowgate. His mother, Saelith of House Ivaranne, a high elf, returned to her own people when Ithrel was fifteen and writes twice a year; she is alive and distant. He has no siblings, no wife and no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Osgood Dunning",
+    "relation": "father",
+    "note": "cobbler in the Lowgate, getting old"
+   },
+   {
+    "id": null,
+    "name": "Saelith of House Ivaranne",
+    "relation": "mother",
+    "note": "a high elf in her own people's city; writes twice a year"
+   },
+   {
+    "id": null,
+    "name": "the Haddu family",
+    "relation": "friends and clients",
+    "note": "Qasri flatbread sellers at the Lowgate market"
+   },
+   {
+    "id": null,
+    "name": "Magistrate Corwen Thale",
+    "relation": "would-be employer",
+    "note": "has twice offered him the sworn interpreter's post"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "slow and gentle: an offer to read someone's letters, then a walk to the market, then months of suppers before he says anything",
+   "when_attracted": "finds reasons to help with things that do not need help, and loses his place in sentences",
+   "expectations": "someone who will not mind the knocks at the door, and who will make him stop now and then",
+   "openness": "gradual",
+   "boundaries": "never anyone he is interpreting for in a matter still open",
+   "jealousy": "none",
+   "marriage_interest": "open_to_it",
+   "rejection": "says he understands, means it, and is a little lonelier for a while"
+  }
+ },
+ "schedule": {
+  "work": "the Lowgate market from the dawn bell; the magistrate's court on sitting days; temple namings and petitions in between",
+  "leisure": "supper with his father; resoling children's shoes at his father's bench; quarter weddings",
+  "rest": "his room above his father's cobbler's shop, rarely before midnight"
+ },
+ "hooks": [
+  "A steppe drover from the Lowgate quarter has been held at the magistrate's lock-up for four days without a clear charge, and Ithrel Dunning is preparing a petition.",
+  "The Brenmarch magistrate has twice offered Ithrel the sworn court interpreter's post, and may ask a third time."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: ordinary working coat and everyday scenes; he is not a showy personality and no variant is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ithrel-dunning.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+    "environment": "the Lowgate market of Brenmarch, stalls of Qasri bread, orc felts and march cheeses, families of several peoples crowding the lanes",
+    "pose": "standing between two stalls with his head tilted down to listen, satchel at his hip",
+    "expression": "attentive and kind, a little tired",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright morning market light",
+    "constraints": [
+     "lightly pointed ears",
+     "spectacles pushed up in his hair",
+     "thumbprint birthmark on the neck"
+    ],
+    "negative": [
+     "courtly robes",
+     "magic glow"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ithrel-dunning.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+    "environment": "the magistrate's court on Tollgate Street, a magistrate on the bench, a broad-shouldered steppe orc drover in the dock",
+    "pose": "standing beside the dock with his spectacles held up toward the bench",
+    "expression": "earnest and firm",
+    "framing": "waist up, bench and dock partly in frame",
+    "lighting": "high court windows, cool light",
+    "constraints": [
+     "real court setting",
+     "same coat and neckcloth"
+    ],
+    "negative": [
+     "chains on the drover"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His interpreting at the magistrate's court and the drover held without charge (identity.occupation, living.immediate_concern)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose oatmeal linen shirt with the sleeves rolled, a brown knitted waistcoat with one button missing, old breeches and soft shoes; reading spectacles pushed up into his hair.",
+    "environment": "the back room of a cobbler's shop at supper, an old man in a leather apron at the table, lasts and boots on the shelves",
+    "pose": "eating bread at the table with his father, spectacles in his hair",
+    "expression": "tired and fond, half smiling",
+    "framing": "waist up, father partly in frame",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "cobbler's lasts",
+     "simple supper"
+    ],
+    "negative": [
+     "feast"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home in the evening in his shirt and waistcoat (wardrobe.everyday).",
+    "life_basis": "His supper with his father above the cobbler's shop (living.life_outside, schedule.rest)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose oatmeal linen shirt with the sleeves rolled, a brown knitted waistcoat with one button missing, old breeches and soft shoes; reading spectacles pushed up into his hair.",
+    "environment": "his father's cobbler's workshop on a Freyday evening, lasts on the shelves, a row of small worn children's shoes waiting on the bench",
+    "pose": "bent over a child's shoe on the last, tapping in a new sole with a cobbler's hammer, spectacles on his nose",
+    "expression": "content, tongue at the corner of his mouth",
+    "framing": "waist up at the bench",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "cobbler's last and hammer",
+     "small worn children's shoes"
+    ],
+    "negative": [
+     "modern tools"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "An evening at the bench in his shirt and waistcoat (wardrobe.everyday).",
+    "life_basis": "His hobby of resoling the quarter children's shoes at his father's bench (living.hobby)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+    "environment": "his desk late at night, a pile of petitions and letters, a guttering candle, the window dark",
+    "pose": "sitting with his forehead in one hand, spectacles off in the other",
+    "expression": "exhausted, close to resentment",
+    "framing": "head and shoulders",
+    "lighting": "a single guttering candle",
+    "constraints": [
+     "same face, beard shadow and pointed ears"
+    ],
+    "negative": [
+     "tears",
+     "drink"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His overwork and private tally of unrepaid loans (living.significant_flaw, history.facts private)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+    "environment": "the market wardens' licence table under an awning, a Qasri family with a stall licence form, a warden with a ledger",
+    "pose": "leaning between the family and the warden, pointing at a line of the form",
+    "expression": "patient, gently insistent",
+    "framing": "waist up, family and warden partly in frame",
+    "lighting": "dappled awning shade",
+    "constraints": [
+     "ordinary market office"
+    ],
+    "negative": [
+     "argument"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work getting the Haddu family's market licence through (goals.short, relationships.others)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black wool coat with silver buttons, made over by his father, a white shirt, a dark grey neckcloth, brushed breeches; his hair combed and his shoes off, set neatly by the door.",
+    "environment": "inside a steppe orc family's house for a wedding, felt hangings, a low table of food, guests sitting on cushions",
+    "pose": "sitting cross-legged among the guests, raising a cup to the couple",
+    "expression": "happy and unhurried",
+    "framing": "full figure in the room",
+    "lighting": "warm firelight and lamps",
+    "constraints": [
+     "same face and ears",
+     "shoes off by the door"
+    ],
+    "negative": [
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Quarter weddings call for his made-over black coat, and the orc household's custom calls for his shoes off (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-ithrel-dunning.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long sober coat of dark green wool, worn at the cuffs, over a grey linen shirt buttoned to the throat, a plain black neckcloth, dark brown breeches, scuffed buckled shoes, and a leather satchel stuffed with papers and a portable writing case.",
+    "environment": "a clerk's counter in the city hall, a clerk shouting slowly at an elderly coast woman who clutches a paper",
+    "pose": "stepping between them with one hand on the counter, speaking quietly",
+    "expression": "calm, firm, a small sharp edge",
+    "framing": "waist up, the clerk and the old woman partly in frame",
+    "lighting": "dusty office light",
+    "constraints": [
+     "no violence"
+    ],
+    "negative": [
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His trigger at clerks condescending to people who do not speak Common (living.triggers, personality.principles)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

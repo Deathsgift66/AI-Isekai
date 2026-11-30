@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s37-merfolk-merchant",
+   "source_digest": "d0febc2721f50b344271c157706675b027b4a4e7432abc18a428140b827576a0",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:15:52+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "merfolk"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 147: 10 people, 'Two reserves; actual goods and coastal access.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 37 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 20\u201365 from the plain age column '20\u201365 adults' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: none; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'merfolk'; compiled species in ('merfolk',). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 10). Reserves beyond one per motif vary freely.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Naming per section 37 merfolk society: shortened song-names; keep-wet requirement and aquatic habitat, no automatic land mobility. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "67d52859ddadf0a2771f8d8ba828849c9758898dc5b40ea611e8e4fa590055bf",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

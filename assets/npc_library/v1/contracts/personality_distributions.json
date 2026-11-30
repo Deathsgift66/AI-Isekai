@@ -1,0 +1,63 @@
+{
+ "version": 1,
+ "_doc": "Cohort distributions for personality and romance (NPC-03, NPC-04). Shares are fractions of the role cohort (one primary role per character). count 'any': a character counts toward every category among its temperament_tags (ranges overlap, so minima may sum past 100%); count 'primary': only the first tag counts. by 'category' maps tags through vocabulary.json; by 'tag' matches tags literally. Resolution per key: roles[role id] > the first category listing the role or its section > defaults. Checked at cohort completion (members >= role_catalog qty): outside a range by more than the tolerance is an error, within it a warning. Incomplete cohorts only warn, and only once the excess can no longer be absorbed; cohorts smaller than small_cohort_size are checked only at completion.",
+ "tolerance": {"people": 1, "small_cohort_size": 8},
+ "defaults": {
+  "temperament": {
+   "status": "owner_ruling_NPC-03",
+   "count": "any",
+   "by": "category",
+   "ranges": {
+    "warm": [0.20, 0.35], "reserved": [0.15, 0.25], "cold": [0.10, 0.20], "cheerful": [0.10, 0.20], "shy": [0.10, 0.20],
+    "abrasive": [0.05, 0.15], "arrogant": [0.05, 0.15], "mischievous": [0.05, 0.15], "bold": [0.10, 0.25], "reckless": [0.05, 0.15],
+    "serious": [0.10, 0.25], "lazy": [0.05, 0.15], "eccentric": [0.05, 0.15], "pessimistic": [0.05, 0.15]
+   }
+  },
+  "romance": {
+   "status": "owner_ruling_NPC-04",
+   "_doc": "Among romance-open adults of the cohort (relationships.availability.interest == open), by relationships.romance.style.",
+   "count": "primary",
+   "by": "tag",
+   "ranges": {
+    "shy_flustered": [0.20, 0.30], "reserved_slow": [0.15, 0.25], "playful_teasing": [0.10, 0.20], "confident_direct": [0.05, 0.15],
+    "oblivious": [0.05, 0.15], "cautious_guarded": [0.05, 0.15], "openly_flirtatious": [0.00, 0.10], "traditional_courtship": [0.00, 0.10]
+   }
+  },
+  "humour_max_share": 0.30,
+  "all_singles_open_allowed": false
+ },
+ "categories": {
+  "guild_receptionists": {
+   "status": "owner_ruling_NPC-03_example",
+   "roles": ["s01-guild-receptionist", "s01-senior-guild-receptionist"],
+   "temperament": {
+    "count": "primary",
+    "by": "tag",
+    "ranges": {
+     "friendly": [0.20, 0.30], "professional_reserved": [0.10, 0.20], "shy_flustered": [0.10, 0.20], "playful_teasing": [0.10, 0.20],
+     "cold_strict": [0.05, 0.15], "energetic": [0.05, 0.15], "sarcastic_impatient": [0.00, 0.10], "proud_sophisticated": [0.00, 0.10]
+    }
+   },
+   "all_singles_open_allowed": true
+  },
+  "criminals": {
+   "status": "proposed_pending_review",
+   "sections": [31],
+   "temperament": {
+    "count": "any",
+    "by": "category",
+    "ranges": {
+     "warm": [0.05, 0.20], "reserved": [0.10, 0.25], "cold": [0.15, 0.30], "cheerful": [0.05, 0.15], "shy": [0.00, 0.10],
+     "abrasive": [0.15, 0.30], "arrogant": [0.05, 0.20], "mischievous": [0.15, 0.30], "bold": [0.15, 0.30], "reckless": [0.15, 0.30],
+     "serious": [0.05, 0.20], "lazy": [0.05, 0.15], "eccentric": [0.05, 0.15], "pessimistic": [0.10, 0.25]
+    }
+   }
+  },
+  "eligible_bachelors": {
+   "status": "owner_ruling_NPC-04",
+   "roles": ["s34-eligible-adult-bachelor", "s34-eligible-adult-bachelorette"],
+   "all_singles_open_allowed": true
+  }
+ },
+ "roles": {}
+}

@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-sixth-of-the-warm-reeds",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:07:21+00:00",
+ "content_hash": "7bcd02cd08fa63d40584d7d5fe3c8c0dc9553165bab74442206b954d8fcb8416",
+ "contracts": {
+  "s37-lizardfolk-merchant": "b8651424d8621c8e16d979250a43343fb033cc96144e3557ea0d1463c4c34b60"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (river dropping before the load is sold) backed by a new fact."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-lizardfolk-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Clutch trader working the landings from the Sedge to the weir with her own brass weights; reed goods, punt, haggling notebook.",
+   "source_standard_evidence": "Adult lizardfolk woman, apparent 29; translated clutch-name with the native form in aliases; reed craft trader motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

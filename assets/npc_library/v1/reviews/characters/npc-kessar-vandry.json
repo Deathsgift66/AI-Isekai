@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-kessar-vandry",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:53:50+00:00",
+ "content_hash": "d6d6f3cc2db71ac538108308c5ac0e49436f7879f0f06f89e44a46c34893d857",
+ "contracts": {
+  "s07-foreign-language-interpreter": "8d3bf5034c4ef647e558c0a72720ee2d8186b4c74b91b54064864c6300b5bd69"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Biography says he smoothed 'a nervous candidate's' answer (one, she) twice; facts[3], living.long_term_concern and Fizzet Ledgerby's facts speak of several candidates (-1 continuity)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Crayfish favourite is shared by seven library profiles (-1 originality; accepted as ordinary river food)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s07-foreign-language-interpreter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Interpreter for nine years between the university clerks and the fox-kindred river wards and at the oral entrance examinations (facts[0]).",
+   "source_standard_evidence": "Fox beastkin man 31; beastkin community interpreter motif; the sworn-post ambition and the secret softening are backed (facts[1]-[3]). Single, open, attractive, playful_teasing and not forward (reviewed_romance_candidate).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

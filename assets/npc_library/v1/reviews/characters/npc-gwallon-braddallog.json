@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-gwallon-braddallog",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:55:55+00:00",
+ "content_hash": "5c5f9f6403ec47688c68cfe3cadbe599a82d8537beb541e48e7916637e59f0b4",
+ "contracts": {
+  "s24-farmers-spouse-partner": "d7d40bbda5223172788d778333146afccf4c7c92957a2ce7b8bc5b27e13d86f1",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Married at 27, 18 years, age 45: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-spouse-partner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Farmer's husband who works an unrelated trade: dry-stone waller and thatcher for wages across the Lledrin valley (facts[0]).",
+   "source_standard_evidence": "Spouse with unrelated profession motif; took the Braddallog name on marriage, stated in family_note.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reciprocal spouse link with Eilwedd, married/unavailable, eighteen years, same household.",
+   "source_standard_evidence": "Rural farming partners: walls, roof and wage vs her stock and cheese; refuses to sign the Garthwyn deed (facts[1]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-wimlin-hollyhatch",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:39:52+00:00",
+ "content_hash": "779aeeb192b209c475ee796fae1feb88afae08150824f5f231a291a354500f97",
+ "contracts": {
+  "s24-farmers-son": "a7b4bdcd220c6645ee314b95192c108513c6def8d5a31204b9f0b4c79ba61ce9"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'Has one silver six copper of three silver' is a short-of-the-sum stake; accepted for a child replacing a book, not savings toward a dream (-1 hooks)."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Brindlecote is the fifth Brindle- place in the library; accepted for household B; the clashing Brindlemere is to be renamed in npc-tharnot-lodderidge (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-farmers-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps his mother's rotation chart three years (biography); dame school scholar; scholarship entry needing a parent's mark (facts[0-1]); torn borrowed reckoning book (facts[2-3]).",
+   "source_standard_evidence": "Studious school-age son motif; halfling minor 16, apparent 11, PG, both parents as guardians.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

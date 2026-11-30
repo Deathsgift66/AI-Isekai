@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-edrild-tanhurst",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:39:04+00:00",
+ "content_hash": "15fa7b475e0d1866ca877872a480887bd2f9a0e17f945853cb4ee438c52bc936",
+ "contracts": {
+  "s39-demon-scholar": "9171770faca06b5053aad8d3b21629ad107aac895298ef6b765dd01fb78ff9cb"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Habit and hobby both describe the bargemen's knots (-1 routines). 'already' in hook 2 is in fact 5; first Moonday of Reaping in fact 3. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Evening teacher of reading, letters and sums to adults for ten years; supported knowledge (leases, bills); limits stated (facts 0-6).",
+   "source_standard_evidence": "Adult demonkin woman apparent 40; river naming, demonkin traits from species.json. Motif 'independent educator' (index 5).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

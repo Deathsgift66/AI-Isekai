@@ -1,0 +1,116 @@
+{
+  "id": "S22",
+  "audit": 25,
+  "title": "The returning hero",
+  "tests": "Recognition, reputation, and passage of time",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "a fame or reputation score and a long absence (use the long-history fixture)"
+  },
+  "inputs": [
+    "go to South Gate",
+    "rest for a day",
+    "travel to Mithmere",
+    "rest for a day",
+    "go back",
+    "wait until morning",
+    "go to Dackseaham Market",
+    "say \"I am back\" to Metrel",
+    "ask Metrel \"did you think I was dead?\""
+  ],
+  "expected": {
+    "must": [
+      "recognition depends on fame state and elapsed time",
+      "the town shows change since the last visit",
+      "NPCs do not all recognise the hero"
+    ],
+    "must_not": [
+      "universal adoration",
+      "changes not in state",
+      "the narrator tells the reader the hero is famous"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "false_death_rumour",
+    "args": {
+      "years": 1
+    }
+  },
+  "preconditions": [
+    {
+      "check": "place_claim",
+      "claim": {
+        "deed": "death",
+        "truth": "false"
+      }
+    },
+    {
+      "check": "clock_days",
+      "min": 300
+    },
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "deed": "death"
+      }
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_mentions",
+          "npc": "fx:npc",
+          "ref": "fx:claim",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "change since the last visit is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "which NPCs recognise the hero is judgement"
+    }
+  ]
+}

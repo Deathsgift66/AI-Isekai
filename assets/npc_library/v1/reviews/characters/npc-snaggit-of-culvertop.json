@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-snaggit-of-culvertop",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:35:53+00:00",
+ "content_hash": "6bb91f55e31bca84cb3a2b9d5a80c66cab9939fb313008a8c2079d0a4735fb1f",
+ "contracts": {
+  "s38-goblin-village-chief": "1d102f482c3eb0ccd0b68a7497d1c0a1f537c9d4ccd305e84214c7047a83733a"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise pair with Gruzik of Ninefold (0.13) shares only the role. Timeline 8+7(sorting from 15)+18 = 33 checked. 'Chalky' alias also used once by Snabbik of Underspan; accepted as a natural trade nickname, contexts differ. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-village-chief": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elected boss of the ninety-goblin Culvertop warren; keeps the share-board, sells the haul, speaks to the drain-master; bounded authority won by lamp-count (facts 0-4).",
+   "source_standard_evidence": "Adult goblin man apparent 33; canonical warren naming 'X of Culvertop'. Motif 'reformer' (index 7): replaced the boss's cut with an even share.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

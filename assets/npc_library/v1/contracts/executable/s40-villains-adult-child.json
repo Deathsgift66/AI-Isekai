@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s40-villains-adult-child",
+   "source_digest": "28229438059c9442ee86bc0b0eecc409b23307504f8ddbd3f747dbdc101c3a94",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:29:34+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      55
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 98: 24 people, 'Three variants per motif; actual family links, independent motives. Existing prerequisites: none.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 40 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 20\u201355 from the plain age column '20\u201355' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: none; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'human; high_elf; half_elf; dwarf; beastkin; demonkin; orc; dark_elf'; compiled no species predicate (preference list, not a hard set). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [3, 3, 3, 3, 3, 3, 3, 3] (sum 24 of 24). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Family/household links must be actual and reciprocal (RELATIONSHIP_STANDARDS).",
+    "naming_visuals_and_safety": "Original names; no copied fictional villain identity; hidden facts stay in private/secret scope. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "fd6cf49fdce5dd4f8758efdda2f050bdbb33cc0dd4de790efe22d91c6406510e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

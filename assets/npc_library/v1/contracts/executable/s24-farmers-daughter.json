@@ -1,0 +1,95 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s24-farmers-daughter",
+   "source_digest": "44f1e225803b564f4538758b3f559e6aa2198b46769eaf89bd1b7460c2a7d2c5",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:11:19+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "family_adults",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "family_minors",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        8,
+        17
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": true,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 25: 8 people 'Farmer's Daughter'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Column 'Explicit adult 20\u201335 or minor 8\u201317' with row 'Four adult and four minor profiles proposed': age_policy mixed_family, quotas family_adults>=4 (adult_only, apparent 20\u201335) and family_minors>=4 (minor_only, PG household minor, apparent 8\u201317); no 20+ floor on the minor half, correctly (NPC-19 applies to adult-only roles). Fixed gender now compiled: mandatory identity.gender in female/woman from the kin word in the id and all eight motifs (my earlier strengthening, now carried by the compiler).",
+    "canonical_species_and_world_features": "Favoured species (human; halfling; dwarf; beastkin; half_elf; wood_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 8); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 24 agriculture: actual land rights, crops/livestock, water, tools, season, labour and markets; tenancy vs ownership vs employment; engine owns harvests and animals. Row specifics: Four adult and four minor profiles proposed. Actual family links and independent interests; minors exclusively PG, normal modest clothing, guardians and childhood activities, no adult labor or romance hooks. Family links must be actual reciprocal household relationships (NPC-09), checked at household review.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Minor members PG only with no romance hooks or adult labour (enforced by household_minor).",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [
+    {
+     "id": "kinship-review",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Row requires actual family links but the compiler emits no people_relationship for this role (not a reviewer-strengthenable field); reciprocal kinship is checked at household/character review (NPC-09)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "f89bbe29b884575af89622b9db9ab9a5e2ebd1f56d62fc800bc953e16dc3453f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

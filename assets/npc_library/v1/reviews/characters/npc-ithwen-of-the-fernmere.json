@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-ithwen-of-the-fernmere",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:33:03+00:00",
+ "content_hash": "14185bf0009ff6af1b5bf0adedb6634847f05f2ce566c981fef6d89c58101ebb",
+ "contracts": {
+  "s15-herbalist": "ed848c870d6b4bd2c71ca74fb660d42e66b1ddcb50cfd4ac83c1256708b32fd2"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Text fix verified (public_face 'shy elf woman'). Concealment hook backed by the private fact. Signature scene hypothetical (rule 5 prefers an established moment)."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s15-herbalist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Forest root gatherer selling at the Ambermead herb market for six summers; season, soil and strength of roots.",
+   "source_standard_evidence": "Motif 1 'young adult forest herbalist': wood elf apparent 24, young_adult; src_women (female); open attractive adult, credible shy_flustered candidate.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

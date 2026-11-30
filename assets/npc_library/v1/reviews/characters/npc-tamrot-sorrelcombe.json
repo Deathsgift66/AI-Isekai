@@ -1,0 +1,55 @@
+{
+ "character_id": "npc-tamrot-sorrelcombe",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:54:06+00:00",
+ "content_hash": "06474688c0fbe73fcc481a2857d6f19eb1d8c738fb35f151f322ff42bf27c509",
+ "contracts": {
+  "s40-cult-leader": "d354a0866ecd5040f4cc1230a07709103bca740935d6748e432c2fef4d2e5e8e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "final-fix-round-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-4 defects fixed: hook 3 now rests on facts[1] (never heard the stars) and facts[5] (Mirrel claims the stars spoke to her and meant the ban for every hand): lifting the ban means contradicting her; the unbacked 'let Mirrel speak for them' option is gone. triggers[0] now 'being called the carter's son'; no 'boy' or 'lad' anywhere in the profile."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s40-cult-leader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head of the Listeners, about 140 mill hands tithing a tenth of wages, Listening Hall on Weir Street, sermons Freyday and Restday (facts[0], occupation).",
+   "source_standard_evidence": "Actual following and doctrine (stars speak through the vessel; the night ban); no supernatural patron (abilities.limits: no gift of prophecy); no coercive recruitment instructions. Fraudulent visionary motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zaelira-mezharoth",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-5",
+ "timestamp": "2026-11-26T08:59:12+00:00",
+ "content_hash": "828604f4723484149d93d57e0325f7b59f30c5420cfb6e6ff8f577d4cd3ffc17",
+ "contracts": {
+  "s40-villains-loyal-retainer": "0eb483657314c5e162267265c7d5e6fb3dea9dcc2ebd34fd227da8b1a86f46e6"
+ },
+ "findings": [
+  {
+   "id": "b6-5-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 re-review checklist (reviewer-b6-5): canonical weekdays only; every hook specific and backed by an explicit history fact, no fabricated past; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing and slot 08 canon label checked; no present-tense juvenile term for an adult; age and duration sums rechecked; batch_brief lessons honoured; no residue of replaced devices or mannerisms in any field (visuals included); banned devices, framing, canon labels, hook facts, real-world terms and names read; cross-library mannerism/food/device grep over all 600 profiles; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-5-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Earlier defects fixed: accent (clipped counting-house Common, numbers in Under-speech), threatened (practical questions), frightened (fast, in sums), angry (draws off her cuffs), shifts and humour (Sabbat river cant) now differ from Shyvra; wardrobe.upkeep now three gowns changed every second morning. Shared under-city contract-house culture with Shyvra remains by design."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-villains-loyal-retainer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Steward and Ledger-keeper to Ignatius Sabbat for nineteen years under a twenty-year house contract; keeps the books, payrolls, safe-houses and bribes (facts[0]); refuses the heir's early contract on her own judgment (facts[1]).",
+   "source_standard_evidence": "Actual service and independent judgment; practical administrator motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

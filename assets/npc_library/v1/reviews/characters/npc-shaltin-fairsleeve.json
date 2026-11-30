@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-shaltin-fairsleeve",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:39:59+00:00",
+ "content_hash": "2dd6ebf963b0bc10d7ce11dba6bbf755f3fcac604a01e0b6611b4a1f80f99273",
+ "contracts": {
+  "s37-beastkin-artisan": "21458d28ee03abf09b62e95d68390673d96cb6c764b36f97aba296502ed47213"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open, attractive adult: credible romance candidate, flirtation stated as a manner, not forward toward the player. Timeline 12/14 +7 +2 = 23 freed, shop six years = 30. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s37-beastkin-artisan": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Free tailor of the Wendlebridge Tailors' Company after seven years' apprenticeship and two as journeyman; first cat-kindred admitted (fact 0).",
+   "source_standard_evidence": "Adult cat-kindred man apparent 30 (kindred_cat quota); light clipped cat name with Collarbreak-era family name. Motif 'cat tailor' (index 1).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

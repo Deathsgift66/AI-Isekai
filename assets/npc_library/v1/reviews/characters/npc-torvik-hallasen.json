@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-torvik-hallasen",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:07:55+00:00",
+ "content_hash": "0aeb7d8aca3da8f3e7ffecc4f0a3ca8a49e672726eaab3dbc378af7175353be4",
+ "contracts": {
+  "s01-monster-material-appraiser": "1a1f307bc690429b311cee8973c0b5064ae6fa816e4c8ec239459a86c3d37a28"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Worked the station until thirty-six; 36 + 22 years at the counter = 58, matching his age."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s01-monster-material-appraiser": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Grades hides, horns, cores; detects stitched and glued forgeries; tracks the forged wyvern horns; v02 probing a seam.",
+   "source_standard_evidence": "Adult human man, apparent 58; seasoned trophy buyer motif; heavy build, working leathers.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

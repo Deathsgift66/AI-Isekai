@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s27-horse-handler",
+   "source_digest": "22c251619e31b4775dfe9fd9ee8957d7a715f08394c89dbf43ee8ad91a8e6539",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:10:45+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s27-horse-handler (Horse Handler): 8 people, 8 motifs, requires none; standard opens 'Target four women'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual training, animals, equipment and welfare) is checked per character.",
+    "demographics_and_maturity": "Section 27 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '20\u201365' is a plain range, so it compiles as a hard bracket apparent_age between [20, 65] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Row demographics compile as hard minimum quotas (Target/at least = hard, NPC-18), joint where combined: src_women>=4 (gender in ['female', 'woman']). Source: 'Target four women; actual training, animals, equipment and welfare.'. Numbers match the row and the section's category 'Proposed targets' sentence. Subgroups ('including ...') are joint with the parent gender and carry their own apparent-age band and evidence token; all prior reviewer-added floors are implied by these compiled quotas, nothing weakened.",
+    "canonical_species_and_world_features": "Species guidance 'human; beastkin; wood_elf; halfling; dwarf; orc' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1, 1, 1, 1], sum 8 of 8); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: No guaranteed obedience or automatic animal speech.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [20,65] verified against the plain apparent-age column; 1 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "e2b1fa64513982605b86df12db77e5987789342d8005e67e6bbe09186c939f0c",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

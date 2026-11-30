@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-ingra-thalsdottir-of-clan-bremmar",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b3-4",
+ "timestamp": "2026-11-25T23:12:40+00:00",
+ "content_hash": "9902dd231e92bedbbbe3209c332807f60ebeef58c585385c20e033983bbbffd7",
+ "contracts": {
+  "s23-moneylender": "d6ef99a0b2c6e3d2edad68777ab590a243f69890a2b08394c1bb1533c83b20f3"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: brother renamed Vestein Thalsson."
+  },
+  {
+   "id": "b3-4-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Accepted repetition: father Thal from the reserved patronymic (one letter from Thale in npc-ithrel-dunning), reserved-name item."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s23-moneylender": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lends five silver to five gold to Stellbury market traders from a counting room on Weighbeam Lane; her rate, one copper on the silver each season, is painted on her door, and she refuses any loan she thinks will ruin the borrower. (facts[0])",
+   "source_standard_evidence": "Motif 'fair-minded local lender'; Actual capital, contractual terms, risks and legal context; include honest and opportunistic personalities without automatic predation. No universal loan approval.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

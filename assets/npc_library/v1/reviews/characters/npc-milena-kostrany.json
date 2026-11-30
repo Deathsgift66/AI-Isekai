@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-milena-kostrany",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:14:37+00:00",
+ "content_hash": "cf1ac42d684be688324105bb82af121769459012639593d248e8a776a164508f",
+ "contracts": {
+  "s15-midwife": "f4d43719ed7bbb2411422350cd7d7dd8bbbccfc06cf0f018ab7f31994953f5b1"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "rename",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Renamed from Dravka Velkovany; family name updated in origin, biography, family note and brother; name unique. Resolved."
+  }
+ ],
+ "evidence": [
+  "reviewed_compassionate",
+  "reviewed_experienced_in_role"
+ ],
+ "role_evidence": {
+  "s15-midwife": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Midwife of three march villages for thirty years, more than six hundred births; licensing petition at the Reaping Fair.",
+   "source_standard_evidence": "Motif 0 'Experienced rural midwife'; compassion in value_tags; thirty years in the trade (fact 0), apparent 56.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

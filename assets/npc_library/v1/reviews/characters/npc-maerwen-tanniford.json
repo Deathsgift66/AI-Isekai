@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-maerwen-tanniford",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:11:17+00:00",
+ "content_hash": "e5857e86438298076abc106ca22084967599e1b4edd45c49dd931ac365817735",
+ "contracts": {
+  "s40-misunderstood-antagonist": "b0fb5c2a5704974d29808ea2267612fb588d506650ebd81819ee59defacd26d4"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise overlap with npc-pimbeck-sluicewright (lower-town flux, tanner waste, clean water) adjudicated: this profile is the stronger and is kept; the rewrite falls on Pimbeck."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-misunderstood-antagonist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Ward councillor six years, former water-bailiff eleven (facts[0]); Tannery Ordinance that would close the yards (facts[1]) on the evidence of her flux tallies (facts[2]).",
+   "source_standard_evidence": "Motif 'unpopular reformer': called a murderer of trades by the tanners (facts[5]); right on the numbers, hard on four hundred families.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

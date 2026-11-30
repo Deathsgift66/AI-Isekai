@@ -1,0 +1,46 @@
+{
+ "character_id": "npc-catkin-of-the-bloom-court",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b4-3",
+ "timestamp": "2026-11-26T00:58:03+00:00",
+ "content_hash": "195be16f5f1b28bc96c9b85f1717c2e1fabbd50c69b0f932a51a1248407110cd",
+ "contracts": {
+  "s39-fae-trickster": "2c22ec5ebd514d393fd25067e5f9c3be7baf5edc2671271bebe524a221b8f13c"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s39-fae-trickster": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Pot-washer and cellar hand on a month's trial at the Whitethorn; forty years in its attic (facts[0-2]).",
+   "source_standard_evidence": "Fae trickster whose tricks are harmless (boots, glamoured mug) with no binding bargain or automatic deception; harmless prankster motif; open, attractive adult, playful_teasing and not forward toward the player (reviewed_romance_candidate).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 8,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

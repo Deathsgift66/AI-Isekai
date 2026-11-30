@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s02-merchants-guild-master",
+   "source_digest": "d89b606c9bfcb980a7d16a2a8e0bc2e64e4123911caa5796f800c4c1608ae1f2",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:11:10+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      35,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 17: Merchants' Guild Master, 5 people. Standard: \"Negotiates trade privileges, tariffs and market access; balances members' competing interests. Wealth shown through quality cloth, seals and retainers, not identical ostentation.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 02: all staff and guild leaders adults; apparent-age column '35\u201365' is a plain range, compiled as hard bracket appearance.apparent_age between [35, 65] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'human; dwarf; halfling; half_elf; high_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "5 motifs (Human merchant prince with polished manners; dwarf caravan-financier who values reliable contracts; halfling market-network matriarch; half-elf cross-border trade diplomat; high elf luxury-goods magnate) each minimum 1; sum 5 <= qty 5, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role; guild leaders need institutional authority and a reason for position (gate 2); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 02 inherits section 01 naming/visual rules; professional clothing fits duties, no franchise copying; clandestine trades stay fictional with no real-world procedure",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'Wealth shown through quality cloth, seals and retainers, not identical ostentation' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0737fab66fc34526b9d3efd02603f6ee314096a462c5617eb45ef67d60b49328",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

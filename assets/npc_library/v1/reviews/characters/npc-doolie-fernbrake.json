@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-doolie-fernbrake",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:28:59+00:00",
+ "content_hash": "231ecfa645126abc055b20ef33f7f2139526665e6bf12769d06444fa97ec2bb3",
+ "contracts": {
+  "s36-frontier-innkeeper": "95ee1e03cdf62455991115ef289390de7d0b624fc9ee252ba3c83427ab1abdcf"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: bantam hobby replaced by the sunflower contest against the stable hand's row ('he' in the hobby is the stable hand); slot 04 and slot 07 reworked (slot 07 now the Reaping Fair letter home, backed by personality.kin); no bantam trace left. Hook 2's 'no business at her table' now facts[5] in the same words."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s36-frontier-innkeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the Long Table, the last inn on the Haybarrow road below Fort Ashdale, eleven years (facts[0]); token and recruiting hooks (facts[2],[3],[5]).",
+   "source_standard_evidence": "Cheerful halfling host motif; woman apparent 32 presented attractive (src_attractive_women_apparent_25_40, src_women); single, open, playful_teasing romance with clear boundaries.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

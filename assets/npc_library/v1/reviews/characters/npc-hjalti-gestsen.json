@@ -1,0 +1,72 @@
+{
+ "character_id": "npc-hjalti-gestsen",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:57:10+00:00",
+ "content_hash": "c89a719ad5bf0bbd99e77cb75383620275d4f0af36bc204cadec629187a4e8c5",
+ "contracts": {
+  "s36-dungeon-entrance-guard": "2aa1e1298dc722f0bc8e7bd356b683cc579e0817fb6eb911651b032f4afcf4a9",
+  "s44-former-party-members-with-unresolved-conflict": "20ed9c7bfab52404e0ac1177509ddf0621344eed1a9b0bdecbec32ddcd8b9d66"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-2 defect fixed: the finder's tenth is now eight ingots, two to each of four; Kolfinna spent hers, Brynjolf took his south, Rodana sent hers back, so four (his two and her two) sit unspent; facts[2], fortune, resources and others[3] agree, and Rodana Coldfallow's facts[1] (two of eight sent back) agrees."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Kirrik of the Harrier Bluff flight (0.188) adjudicated: role adjacency only. Pair u00605 with Rodana exempt by design."
+  },
+  {
+   "id": "b6-6-pair",
+   "severity": "warning",
+   "resolved": true,
+   "note": "u00605 pair review not re-recorded here: Rodana Coldfallow's character review (reviewer-b6-2) is stale after her arithmetic edit and must be re-reviewed first."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-dungeon-entrance-guard": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Mouth, the only gate of the Kvernhole, for six years on the reeve's wage (facts[2], facts[3]); v02.",
+   "source_standard_evidence": "Adult north human man, ex-delver gatekeeper who will not go below; PG.",
+   "motif_indices": [
+    6
+   ]
+  },
+  "s44-former-party-members-with-unresolved-conflict": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Spear and purse of the Vestgard company for twelve years with Rodana; she says he traded the chest for his post; reciprocal link (facts[1], facts[2], facts[5]).",
+   "source_standard_evidence": "Reciprocal former_party_member link to npc-rodana-coldfallow; disputed reward history motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

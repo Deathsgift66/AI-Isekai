@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-lisset-tamsow",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b3-3",
+ "timestamp": "2026-11-25T22:50:55+00:00",
+ "content_hash": "79adb0a8552aff77bfb8bb1f85b97e1fabffb815bb4d45843585804415cc8f81",
+ "contracts": {
+  "s03-monster-slayer": "65f477b88df7f40f10adc6f74868ac5f204ff5f6101a39ce4c974cc093d8abd0",
+  "s05-veteran-adventurer-mentoring-rookies": "2e3ef57a24e29d54bad449df68a5d6cd5409d4273f34e5ad1be24b1fc15c6198"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Checklist confirmed: canonical weekdays only; festivals from rules/place.json; copper/silver/gold only; no metric units in prose; every hook backed by an explicit history fact with its specifics; no fabricated past; ages and durations add up."
+  },
+  {
+   "id": "side-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side and place names checked against all 300 profiles (equal or one edit away): no clash beyond intended shared places of the same cast."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-monster-slayer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank frontier slayer with guild-witnessed kills (nine wyverns, three river-trolls, a man-killing bear); tracking and witness procedure.",
+   "source_standard_evidence": "Adult woman, apparent 47 (25-60); beastkin tracking specialist motif.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s05-veteran-adventurer-mentoring-rookies": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Takes one rookie at a time (now Pedder Heskey) after a rookie was mauled while she had two; teaches by 'again'.",
+   "source_standard_evidence": "Practical scout teacher motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

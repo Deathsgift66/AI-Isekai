@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-slowest-of-the-moundfield",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b4-3",
+ "timestamp": "2026-11-26T01:01:13+00:00",
+ "content_hash": "689b1aa88984c2f2fbe9035ba651d659e45342bb32ff6bac697dcfcd74e74b72",
+ "contracts": {
+  "s36-tomb-keeper": "90d3d9df1b5151d74eca8d5a5e6db411eccf94e5f0252713c4dde96e386b6611"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "names-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Side surname Fulcher shared with a given name in npc-aldgar-thatchwell (same file); two profiles only, different people: accepted as natural overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-tomb-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Moundfield for Nocton parish for twenty years at four silver a quarter (facts[0]).",
+   "source_standard_evidence": "Actual custodial duties on canonical lizardfolk burial custom (Slow Water, memory-keepers); no necromancy; quiet groundskeeper motif; translated clutch-name with native form in aliases.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

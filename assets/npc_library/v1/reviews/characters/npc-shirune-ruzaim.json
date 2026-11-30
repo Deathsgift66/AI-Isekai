@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-shirune-ruzaim",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:38:02+00:00",
+ "content_hash": "b4bccac66c3e0b087eba029dfd02dc475e17b355970db3369f7b9b60210654b8",
+ "contracts": {
+  "s34-young-adult-resident": "e927889ed7662edf4facdf72bab8778002380f48e2fe51aa476f3ce5fcfd6c5a"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Qeshmira is built on a real island name (-1 naming), accepted as an invented sun-coast city."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Her saffron tunic and blue headscarf are echoed by npc-sufara-khidun and npc-tarzim-juhaim (batch 7); resolved by the fix asked of Sufara (palette change); Shirune keeps hers."
+  },
+  {
+   "id": "b7-1-note-3",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open attractive adult reviewed as a credible romance candidate: open, attractive presentation, never forward toward the player."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s34-young-adult-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lamp-oil seller of Qeshmira's old quarter for six years since her father's knees failed (facts[0]); Jalouf Ommadi's quarter-share offer (facts[1-2]); green smoke at Lalia Zuhrami's (facts[3]).",
+   "source_standard_evidence": "Cheerful young woman motif: human woman 23, bubbly and nosy; attractive presentation (attractiveness attractive), open, playful_teasing and not forward.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

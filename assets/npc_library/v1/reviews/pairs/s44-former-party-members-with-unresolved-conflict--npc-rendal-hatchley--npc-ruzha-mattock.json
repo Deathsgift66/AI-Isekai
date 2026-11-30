@@ -1,0 +1,28 @@
+{
+ "role": "s44-former-party-members-with-unresolved-conflict",
+ "members": [
+  "npc-rendal-hatchley",
+  "npc-ruzha-mattock"
+ ],
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-7",
+ "timestamp": "2026-11-26T03:05:43+00:00",
+ "contract_hash": "20ed9c7bfab52404e0ac1177509ddf0621344eed1a9b0bdecbec32ddcd8b9d66",
+ "content_hashes": {
+  "npc-rendal-hatchley": "68433ad9ee6a4281b987168fe91bca224a64f8253056060e2d5cc7bf2a2b4f2a",
+  "npc-ruzha-mattock": "ee148b0eb13ac2c7b64f5dfdb48e08004691ae08f7771ddb2613211b6f76a885"
+ },
+ "relationship_evidence": "Reciprocal former_party_member links in both files (relationships.others). Both served in the Lampwick Company, a five-strong silver-rank party: Ruzha eleven years as shield-bearer, Rendal eleven years as spearman and quartermaster; chronology agrees (Drowned Chapel and break-up twelve years ago). Actual unresolved conflict over a disputed reward: Rendal sold the reliquary at the appraiser's price and split it by charter shares (his local fact); Ruzha's share would not pay for her shoulder and she accuses him publicly but has twice refused the arbiter (her facts); he secretly knows it was resold for nearly four times the price. No reunion implied; neither file records attraction; both divorced and not seeking. Round-4 hook fix in Ruzha's file keeps the shoulder consistent with her facts.",
+ "motif_indices": [
+  4
+ ],
+ "findings": [
+  {
+   "id": "npc30-pair-recheck",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-recorded by reviewer-npc30-7 after the NPC-30 fix round: Rendal's only change is the v05 emotional variant (primary clothing, framing, constraints; stale wardrobe_change_reason removed); reciprocal links, shared history, conflict/friendship facts and pair motif evidence unchanged; both members have current approved character reviews."
+  }
+ ]
+}

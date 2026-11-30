@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-odelle-rookley",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b3-2",
+ "timestamp": "2026-11-25T22:56:26+00:00",
+ "content_hash": "deaa42dbe27a8f8b79594dcf4bbbfe8d0c3345e182ee0c0dc2d0ca0e09cac49b",
+ "contracts": {
+  "s40-bandit-king-queen": "6e79e27c0657ddfac530395f24eca133673b0ab34f43171ce1a36a6bbeddc0d4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the height fields; timeline sums checked; batch-1 and batch-2 lessons honoured; side and place names checked against all 300 profiles (none equal or one letter away); validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-bandit-king-queen": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Holds the Craghallow toll fort with sixty outlaws and charges three copper a cart against the duke's silver (facts[0], facts[1]).",
+   "source_standard_evidence": "Formidable half-orc bandit queen, adult woman (balanced_women quota satisfied by gender); own harsh law and protection of three villages; plans and tendencies, no scripted player reactions.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

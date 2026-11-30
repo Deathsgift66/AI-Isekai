@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-gamrok-of-the-woolgates",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:37:14+00:00",
+ "content_hash": "8d842d3ca3ddd4ba7d34384ad1691b49c400d74f64444503c1a95dba370e007b",
+ "contracts": {
+  "s38-monster-human-trade-negotiator": "84eaca8a185736bc0b55ee77f5147285ca097676b0e6991de891a3f1b76a838b"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-monster-human-trade-negotiator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Trade envoy of the Red Fords clans to three river towns for twenty-two years (facts[0]).",
+   "source_standard_evidence": "Orc merchant envoy: the Fleecetongue bargain (facts[1]); the short scale kept from the chiefs and the Oxwith lie backed by facts[2]-[3].",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

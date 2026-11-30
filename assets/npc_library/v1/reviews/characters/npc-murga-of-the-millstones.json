@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-murga-of-the-millstones",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:24:33+00:00",
+ "content_hash": "69fa4d559a4232107b775be78ede217dc9f2632e9196ce4ba54228fa983875df",
+ "contracts": {
+  "s21-village-baker": "f84cb8ed5e04480455ca26f371039cc9c1345cff805a6d9b065bb28cb541c55e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "principles[2] rewritten as a clear principle (price of a loaf follows the millet, never the buyer's hunger), consistent with her careless-with-numbers generosity tension and Ozrog's reckoning in facts[4]. Slot 08 established habit scene accepted (-1 technical)."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [
+  "reviewed_warm_or_dependable"
+ ],
+ "role_evidence": {
+  "s21-village-baker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has kept the Gharnholt clay oven for thirteen years, millet loaves and barley rounds for the settlement; second-oven bargain with Chief Vuzhgar; v02, v08.",
+   "source_standard_evidence": "Orc woman, 33; cheerful maternal village baker who never sends a child from the hatch hungry (reviewed_warm_or_dependable).",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

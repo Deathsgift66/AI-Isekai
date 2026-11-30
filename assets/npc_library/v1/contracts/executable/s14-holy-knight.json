@@ -1,0 +1,137 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s14-holy-knight",
+   "source_digest": "dbe300b0276048639adb8536fb89c643e18e11bea59c68dce1d30895286f011b",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:17:06+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      55
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "striking_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "striking_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Holy Knight: 7 people, source line 41; specific standard binds the occupation as described; draft carries qty, 7 motifs and source digest.",
+    "demographics_and_maturity": "Section 14 context: all templates adults incl. apprentices, candidates and novices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '22\u201355' is a plain range: compiled as hard bracket apparent_age between 22/55 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): src_attractive >= 5 token reviewed_attractive_presentation; mixed_women >= 1 [gender in female/woman]; mixed_men >= 1 [gender in male/man]; striking_women >= 1 [gender in female/woman] token reviewed_attractive_presentation; striking_men >= 1 [gender in male/man] token reviewed_attractive_presentation.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; dwarf; drakekin; half_elf; beastkin': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "7 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 7 <= qty 7).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Holy Knight', unit people, no pair relationship types. Source: \"Actual knightly order, oath, training, functional armor and faith. Target 5/7 distinguished or striking adults across genders; divine combat abilities only if canonical.\" Needs canonical faith or tradition, institution/vocation, doctrine, duties and limits; claims vs verified divine power kept separate.",
+    "naming_visuals_and_safety": "Section 14: modest functional vestments, no sexualized religious clothing; appearance preferences are not proof of virtue or availability; no real-world extremist propaganda or coercive practice; no invented gods or miracles.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"divine combat abilities only if canonical.\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "a883a07fd05bc29304366440549c927236548842ddb9af511b7f824101c9c41b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

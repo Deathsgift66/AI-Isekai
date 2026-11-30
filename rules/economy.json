@@ -1,0 +1,144 @@
+{
+  "version": 1,
+  "currency": {
+    "copper": 1,
+    "silver": 10,
+    "gold": 100
+  },
+  "itypes": [
+    "copper",
+    "silver",
+    "gold",
+    "bread",
+    "ale",
+    "torch",
+    "rope",
+    "arrow",
+    "herb",
+    "candle",
+    "meat",
+    "leather",
+    "remedy",
+    "cloth",
+    "salt",
+    "spice",
+    "iron",
+    "flour"
+  ],
+  "prices_copper": {
+    "bread": 2,
+    "ale": 1,
+    "meal": 2,
+    "room_night": 4,
+    "torch": 3,
+    "rope": 5,
+    "arrow": 1,
+    "herb": 2,
+    "horseshoe": 6,
+    "repair": 8,
+    "candle": 1,
+    "meat": 3,
+    "leather": 4,
+    "remedy": 3,
+    "cloth": 6,
+    "salt": 2,
+    "spice": 8,
+    "iron": 3,
+    "flour": 1
+  },
+  "role_sells": {
+    "innkeeper": [
+      "ale",
+      "meal",
+      "room_night"
+    ],
+    "stallholder": [
+      "bread",
+      "herb",
+      "torch",
+      "rope",
+      "flour"
+    ],
+    "smith": [
+      "horseshoe",
+      "repair",
+      "arrow",
+      "iron"
+    ],
+    "ferryman": [],
+    "attendant": [],
+    "fence": [],
+    "guild clerk": [],
+    "steward": [],
+    "night watchman": [],
+    "crier": [],
+    "water carrier": [],
+    "sexton": [],
+    "chapel keeper": [
+      "candle"
+    ],
+    "gate warden": [],
+    "drover": [
+      "meat",
+      "leather"
+    ],
+    "midwife": [
+      "remedy"
+    ],
+    "merchant": [
+      "cloth",
+      "salt",
+      "spice",
+      "flour"
+    ],
+    "peddler": [
+      "rope",
+      "torch",
+      "salt",
+      "herb"
+    ]
+  },
+  "stock_goods": [
+    "bread",
+    "herb",
+    "torch",
+    "rope",
+    "arrow",
+    "candle",
+    "meat",
+    "leather",
+    "remedy",
+    "cloth",
+    "salt",
+    "spice",
+    "iron",
+    "flour"
+  ],
+  "served_window_minutes": 90,
+  "services": [
+    "ale",
+    "meal",
+    "room_night",
+    "horseshoe",
+    "repair"
+  ],
+  "stock_range": [
+    4,
+    12
+  ],
+  "_trades_note": "Owner direction 2026-11-22 (docs/working/ECONOMY_CRAFTING_PLAN_2026-11-22.md, step 1): every trade that would sell sells something: the chapel keeper candles, the drover meat and leather, the midwife remedies, the merchant cloth, salt and spice. Words are kept unambiguous for the reader (leather, not 'hide', which is also a verb). The smith sells iron, the metal a forge needs (rules/recipes.json).",
+  "stock_goods_first_stream": [
+    "bread",
+    "herb",
+    "torch",
+    "rope",
+    "arrow"
+  ],
+  "_stock_goods_first_stream_note": "The goods whose seeded stock is drawn on the seed's main stream, as they always were. Stock of any good added later is drawn on a stream of its own per person (seed.py step 7), so adding a good to role_sells never shifts a later draw: the same seed keeps the same townsfolk, roles and names.",
+  "retinue_wares_first_stream": [
+    "cloth",
+    "salt",
+    "spice"
+  ],
+  "_retinue_wares_first_stream_note": "The wares of a retinue's head (seed.py step 9) drawn on the retinues stream, as they always were. Any good added to that role since is drawn on a stream of its own per person, so adding a good never moves a later draw of the step (the guards, the next retinue): found when flour was added to the merchant's wares (2026-11-23)."
+}

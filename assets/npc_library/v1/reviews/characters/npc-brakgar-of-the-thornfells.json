@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-brakgar-of-the-thornfells",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:28:48+00:00",
+ "content_hash": "eee7c96074feec218819eb488c767bfc7d07f218cb6ed9ecaaa43b1439a7e0f9",
+ "contracts": {
+  "s38-orc-civilian": "911f3c1f94cb225104d277358c2b6f3e5d46959588bb83bb1a0e13a06f9d9e3e"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 defect fixed: the pratfall habit and its echoes (embarrassed, humour, when_attracted) are replaced by staged goat quarrels on his knees, a nose-darkening goat-hair speech and dropping the goat voices; no 'falls' remains."
+  },
+  {
+   "id": "b8-6-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Animal-noise humour also appears in npc-hruoda-of-saltcairn ('bleats back at a bleat') and npc-gwion-dolhirach (a child answering yard beasts); Brakgar's bit is an acted two-goat quarrel for children, ordinary for a goat herder. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Herds the Thornfells clan's goats alone on the high pastures for six summers (facts[0]).",
+   "source_standard_evidence": "Motif 2 herder: the herd's surplus hair, the weavers' custom and his promise to the Bellcrag felt-maker.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

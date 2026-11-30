@@ -1,0 +1,40 @@
+# Runs the whole runtime test suite on every pull request. No secrets and no model calls: every test uses the scripted
+# offline provider. Uses GitHub-hosted runner minutes (about 30 per run).
+name: tests
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: tests-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  pytest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run the suite
+        run: python3 -m pytest -q
+
+  npc-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run focused NPC regression gates
+        run: python assets/npc_library/v1/run_regressions.py

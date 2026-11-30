@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s12-elite-palace-guard",
+   "source_digest": "ce9de770f8d9219fa1596c0063c930a888b1a6f8e63ad256cb9f90146be4681b",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:08:36+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      23,
+      55
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Elite Palace Guard: 8 people, source line 36; specific standard binds the occupation as described; draft carries qty, 8 motifs and source digest.",
+    "demographics_and_maturity": "Section 12 context: all military templates adults incl. squires; actual age >= max(18, adult_at) and apparent >=20. Draft keeps age_policy adult with apparent_age gte 20 (added in review). Apparent-age column '23\u201355' is a plain range: compiled as hard bracket apparent_age between 23/55 for every holder (NPC-18/19), matches the column; 20+ floor kept. No numeric demographic target in the source row; no quota compiled, none invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; drakekin; dwarf; high_elf; beastkin; half_elf': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "8 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 8 <= qty 8).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Elite Palace Guard', unit people, no pair relationship types. Source: \"Selective appointment, palace jurisdiction, practical ceremonial armor and security responsibilities. No automatic omniscience or instant lethal response to disrespect.\" Needs actual faction, unit, rank/status, service history and equipment; knight is status not automatic rank; outcomes engine-owned.",
+    "naming_visuals_and_safety": "Section 12: fictional character-level military only, no actionable operational combat or weapon-construction instructions, no sexualized military attire, no universal beauty quota, prisoners/injured keep dignity; original names; standard 8-slot visuals. Role-specific: No automatic omniscience or instant lethal response to disrespect.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional modes or explicit role exclusions beyond the adult-only category rule."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "added mandatory appearance.apparent_age gte 20 (category context requires apparent >=20; compiler omitted it for section 12)"
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "241fb714d4cc44d7cdf93cfa6bfec7958cb64f2af8e0e48ae4cb33f2b90c3b12",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

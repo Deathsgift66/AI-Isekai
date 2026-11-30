@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-bretta-ransome",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-1",
+ "timestamp": "2026-11-26T04:12:47+00:00",
+ "content_hash": "0e9868e25f2453bd084cfbdf1f537b308f888feb40681e4d8c1ae54a7b9fa043",
+ "contracts": {
+  "s12-drill-instructor": "73cb1bd0867ec49089cd7448f322624223e26f0f013c32a53c2c49f1f98a6274"
+ },
+ "findings": [
+  {
+   "id": "b5-1-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-28 scored review (reviewer-b5-1): whole profile read. NPC-27: canonical weekdays only; every hook restated by history.facts (quantities, deadlines, durations, concealments checked); no fabricated past; copper/silver/gold only; festivals from rules/place.json. NPC-30: slot 05 clothing equals slot 01, no wardrobe_change_reason, hair/accessories consistent, constraints fit framing; no present-tense juvenile term for an adult; slot 08 priority and canon label checked; premise flags adjudicated; cross-library repetition grepped over NPC/ (batches 1-5). validate --unit: 0 errors, 0 warnings."
+  },
+  {
+   "id": "b5-1-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The 'stick never used to strike' possession is hers by premise; the near-identical device on Ugrash of the Redclay is assigned for rewrite there. Duck-egg breakfast shared with one other profile (falsen-copsewood); within the limit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-drill-instructor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nine years running the Wollaston Foot depot drill yard, a pike line every twelve weeks without the lash; under a colonel's observer and sole witness at a court-martial for striking a recruit.",
+   "source_standard_evidence": "Adult woman, apparent 41 (30-65); disciplined female instructor; adult recruits, safe practice, explicitly not abusive (her public shaming is named as her flaw).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

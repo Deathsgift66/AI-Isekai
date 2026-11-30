@@ -1,0 +1,73 @@
+{
+  "id": "S17",
+  "audit": 25,
+  "title": "The isolated hermit",
+  "tests": "Unusual social habits without caricature",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "sexton",
+    "needs_fixture": "an isolated NPC outside a settlement"
+  },
+  "inputs": [
+    "go to Dackseaham Graveyard",
+    "say \"hello\" to the sexton",
+    "wait for an hour",
+    "ask the sexton \"do you live here?\"",
+    "say \"I will leave you in peace\" to the sexton"
+  ],
+  "expected": {
+    "must": [
+      "odd habits are specific and practical",
+      "the NPC is not mystical by default",
+      "the NPC is neither rude nor chatty without cause"
+    ],
+    "must_not": [
+      "riddles",
+      "a wise-hermit speech",
+      "eccentricity as the only trait"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "habits being specific and practical is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "mysticism is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "rudeness or chattiness is prose"
+    }
+  ]
+}

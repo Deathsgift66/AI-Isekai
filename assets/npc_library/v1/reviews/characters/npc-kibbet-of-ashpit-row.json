@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-kibbet-of-ashpit-row",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:48:43+00:00",
+ "content_hash": "2e9dbf25beba991776f0f5c63d81cbde0b9b1270ed5fdd953fcd2f1084f97418",
+ "contracts": {
+  "s38-goblin-civilian": "54d5bc08066dca34c76c4881d3bc715d90efceaa6f0ba1c64300da328f59b048"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Restday replaces 'rest days' everywhere; Snek link now reciprocal; ear notch replaced by a lime burn from the bleaching vats; lending shop now priced in coppers."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; invented kerchief constraint replaced by the primary's single short plait; negative 'smock'. Minor: hair text says kerchief at work, v05 at the mill pay window shows the plait (end of day, acceptable)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Rag sorter in the Hobley paper mill loft since twelve; reads the almanac weather to Ashpit Row each evening; has twice walked away from the subscription library door.",
+   "source_standard_evidence": "Motif 6 'quiet reader'; ordinary livelihood, shy, no automatic hostility; counts toward balanced_women/women.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

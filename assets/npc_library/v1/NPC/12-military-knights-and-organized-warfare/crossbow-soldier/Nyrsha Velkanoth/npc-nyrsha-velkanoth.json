@@ -1,0 +1,603 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-nyrsha-velkanoth",
+ "status": "complete",
+ "identity": {
+  "full_name": "Nyrsha Velkanoth",
+  "preferred_name": "Nyrsha",
+  "titles": [],
+  "pronunciation": "NEER-sha vel-KAH-noth",
+  "aliases": [
+   "the Hat, to the company"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 74,
+  "life_stage": "young_adult",
+  "species": "dark_elf",
+  "culture": "dark elf under-city contract house, crossbow company of a surface city",
+  "origin": "born under the House Velkanoth contract in an under-city reached by the Nine Descents; signed to a surface city's crossbow company by her house three years ago, her first time above ground",
+  "social_class": "working; a contracted soldier whose house holds her contract and takes half her pay",
+  "class_band": "working",
+  "occupation": "crossbow soldier in the Stanlake Wall Bows, the crossbow company that holds the walls and gates of the surface city of Stanlake, on a three-year contract sold by her house",
+  "roles": [
+   "s12-crossbow-soldier"
+  ],
+  "engine_role": null,
+  "faction": "the Stanlake Wall Bows; House Velkanoth",
+  "languages": [
+   "Common",
+   "the under-city tongue",
+   "contract script of the dark elf houses",
+   "reads and writes both"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the walls and gate towers of the surface city of Stanlake, the Wall Bows' barracks in the North Gate tower, the company butts below the wall",
+   "availability": "on the wall walk by watch; at the butts in the afternoon; on any sortie she can volunteer for; on the tower roofs at night when she should be asleep",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 28,
+  "attractiveness": "attractive",
+  "height_cm": 171,
+  "build": "slight and precise, narrow-shouldered, wiry in the forearms from spanning the bow, quick and economical in every movement",
+  "body_build": "slender",
+  "proportions": "a dark elf frame: long-limbed and fine-boned, long narrow hands",
+  "skin": "blue-black dark elf skin with a faint grey sheen, a dusting of pale freckle-like spots across the cheekbones",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "pale silver",
+   "length": "chin length",
+   "texture": "fine and straight",
+   "style": "cut bluntly at the chin with a knife, tucked behind the pointed ears under the hat"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "long and pale, almost colourless grey, narrowed against any daylight"
+  },
+  "face": {
+   "structure": "narrow and sharp-boned, high cheekbones",
+   "brows": "fine silver brows, one usually raised",
+   "nose": "straight and narrow",
+   "lips": "thin and wide, quick to a crooked grin",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "grooming": "keeps her bow cleaner than herself; washes in the barracks trough and cuts her own hair with the bolt-knife",
+  "species_features": "dark elf: long pointed ears, blue-black skin, pale silver hair, pale grey eyes that water and narrow in sunlight",
+  "marks": [
+   "a pale freckle-dusting across the cheekbones",
+   "a callus ridge along the right forefinger from the trigger lever"
+  ],
+  "posture": "loose and ready, weight on one hip, the crossbow cradled in the crook of her arm like a walking stick",
+  "accessories": [
+   "a windlass crossbow of house make with a black lacquered stock",
+   "a goat's-foot spanning lever",
+   "a wide-brimmed black felt hat"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A slight, precise dark elf woman who looks about twenty-eight, 171 cm, long-limbed and fine-boned, wiry in the forearms. Blue-black skin with a faint grey sheen and a pale freckle-dusting across high cheekbones; long pointed ears. Fine pale silver hair cut bluntly at the chin and tucked behind the ears under a wide-brimmed black felt hat. Long, pale, almost colourless grey eyes narrowed against the light, fine silver brows with one raised; a narrow sharp face, a straight nose, a thin wide crooked grin. A dark grey padded jack under the city's red-and-white quartered tabard, black breeches, soft knee-boots, a bolt-case at the hip and a black-stocked crossbow cradled in the crook of one arm."
+ },
+ "wardrobe": {
+  "everyday": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+  "work": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+  "travel": "the same under a hooded black cloak, the hat on top of the hood",
+  "formal": "the company's red-and-white parade tabard over a clean black doublet, polished boots and the hat brushed, for the city's musters",
+  "combat": "the padded jack and tabard with a steel cap under the hat brim and a pavise slung on her back",
+  "seasonal": "a black wool cloak and fingerless gloves in winter; in summer the hat and nothing else will do",
+  "palette": "black, dark grey, the city's red and white",
+  "materials": "linen, wool, felt, leather",
+  "quality": "company issue, plus a hat she paid too much for",
+  "customs": "a house-contracted dark elf wears her house's sigil on the inside of her collar, where only she knows it is",
+  "upkeep": "waxes the bowstring and oils the steel lath every evening before anything else"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": 0,
+   "caution": -2,
+   "curiosity": 1,
+   "temper": 1,
+   "pride": 2,
+   "sociability": 1
+  },
+  "values": [
+   "her own freedom to choose her next contract, or none",
+   "her pride in being the best shot on the wall",
+   "her company file, who she would not let down on a sortie"
+  ],
+  "fears": [
+   "a life signed away by ledger-keepers who never ask",
+   "being ordinary"
+  ],
+  "goals": {
+   "short": [
+    "find out whether her house means to renew her contract without asking her",
+    "win the wager on the guild-tower weathercock"
+   ],
+   "long": [
+    "buy her own contract from House Velkanoth and sign the next one herself",
+    "see the sea, which she has heard about and does not believe"
+   ]
+  },
+  "motivation": "For the first time in seventy-four years nobody below her is watching, and she means to find out what she is like when she chooses for herself.",
+  "principles": [
+   "never refuse a dare in front of the company",
+   "pay the house its half on the day, so they have nothing to say",
+   "a bow is cleaned before the soldier eats"
+  ],
+  "strengths": [
+   "the best shot in the Stanlake Wall Bows",
+   "fast and calm under arrows",
+   "sees well at night",
+   "reads house contract script and its tricks"
+  ],
+  "weaknesses": [
+   "takes every dare and volunteers for every sortie",
+   "cannot bear daylight without the hat and is half blind at noon",
+   "treats rules as a challenge"
+  ],
+  "habits": [
+   "sights along anything straight: a spear, a roof-ridge, a loaf",
+   "climbs the city towers at night",
+   "counts the days left on her contract out loud at breakfast"
+  ],
+  "humor": "reckless and teasing, aimed at officers and at her own house",
+  "temperament": "bold, restless and reckless; laughs at danger and at rules in the same breath",
+  "social": "popular in her file; admired and mistrusted by the human soldiers; avoided by the city's few other dark elves, who are merchants and think her loud",
+  "authority": "obeys a good captain on the wall and argues with her in the barracks; has no time for her house's ledger-keepers",
+  "strangers": "looks them up and down, sights along their walking-stick, and grins",
+  "kin": "sends the house its half of her pay; writes to no one below",
+  "threatened": "grins wider and steps forward",
+  "embarrassed": "pulls the hat brim down and changes the subject to shooting",
+  "fortune": "buys the file a round and a better bowstring",
+  "public_face": "The dark elf in the black hat who is the best shot on Stanlake's walls and will take any dare you put to her.",
+  "private_self": "A woman who has been owned by a ledger since before she could read, who is having the best three years of her life on loan, and who is frightened that the loan is about to be extended without her name on it.",
+  "contradiction": "She says her house's contracts mean nothing to her and that she will do as she likes, yet she has paid House Velkanoth its half of her pay on the very day it fell due every month for three years and has never once been late.",
+  "engine": {
+   "values": [
+    "freedom",
+    "pride",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "sights along anything straight"
+  },
+  "temperament_tags": [
+   "reckless",
+   "bold"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "cheerful and edgy, always looking for the next dare"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "to buy her own contract from House Velkanoth and sign the next one with her own name"
+   },
+   "immediate_concern": "whether her house has already agreed a renewal with Captain Heddle",
+   "long_term_concern": "going back below when the contract ends",
+   "everyday_flaw": {
+    "tag": "boastful",
+    "text": "takes every dare, however stupid, if anyone is watching"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "volunteers for every sortie and puts her file at risk to be first out"
+   },
+   "fear_tags": [
+    "losing_control",
+    "being_ordinary"
+   ],
+   "value_tags": [
+    "independence",
+    "courage",
+    "pleasure"
+   ],
+   "possession": "a windlass crossbow of House Velkanoth make with a black lacquered stock, the only thing the house gave her that she likes",
+   "food": {
+    "favourite": "black lentils cooked down with pepper the under-city way, which she cooks herself in the barracks yard",
+    "disliked": "honey, which she says tastes of flowers and too much heat"
+   },
+   "hobby": "night roof-walking: up the city's towers and along its ridges after dark, where the light does not hurt",
+   "opinion": "You surface people waste the dark. You sleep in it.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "anyone deciding something about her life without asking her"
+    },
+    {
+     "tag": "condescension",
+     "text": "a human officer explaining her own crossbow to her"
+    }
+   ],
+   "boundaries": "nobody touches her bow; nobody reads her contract but her; she does not speak about her house to the company",
+   "life_outside": "the butts, the night roofs, her file in the barracks, lentils in the yard, and counting the days"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "crossbow marksmanship at long range",
+   "spanning and maintaining a windlass crossbow",
+   "night sight and night climbing",
+   "reading dark elf contract script",
+   "wall and gate defence drill"
+  ],
+  "limits": [
+   "half blind in bright noon sun without the hat",
+   "no patience for drill she has already mastered",
+   "her contract is not her own to break"
+  ]
+ },
+ "history": {
+  "biography": "Nyrsha was born under the House Velkanoth contract in an under-city below the Nine Descents and trained as a house crossbow from the age the houses train them. She was fifty, barely an adult, when she first asked to be sent above; she was seventy-one when the house sold three years of her service to the city of Stanlake's crossbow company, the Stanlake Wall Bows, and she came up into daylight for the first time. By the terms the house takes half her pay. She has turned out to be the best shot in the company, has volunteered for every sortie against the river raiders, and has taken every dare her file put to her. The contract ends at the close of Thinlight, and she has begun to suspect that the house and the company captain have already settled a renewal without asking her.",
+  "facts": [
+   {
+    "text": "House Velkanoth sold three years of Nyrsha's service to the Stanlake Wall Bows; by the terms of the contract the house takes half her pay, and the contract ends at the close of Thinlight.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Nyrsha is the best shot in the Stanlake Wall Bows and has volunteered for every sortie against the river raiders.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Nyrsha overheard Captain Benigna Heddle tell the company clerk that the renewal terms from House Velkanoth were generous; nobody has asked Nyrsha whether she will renew.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Nyrsha has bet her month's pay of eight silver with her file corporal that she can put a bolt through the weathercock on the guild tower from the wall walk at three hundred paces; city law forbids shooting over the market square between them.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Nyrsha has paid House Velkanoth its half of her pay on the day it fell due every month for three years.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the dark elf in the black hat, the best shot on the walls, who takes any dare",
+  "resources": "half a soldier's pay, her crossbow, a cot in the North Gate tower, a few silver",
+  "problems": [
+   "the renewal",
+   "the weathercock wager",
+   "daylight"
+  ]
+ },
+ "speech": {
+  "formality": "casual, with flashes of house formality when she is angry",
+  "vocabulary": "soldiers' slang learned fast, under-city words for anything dark",
+  "sentence_len": "short",
+  "tempo": "quick",
+  "directness": "very direct",
+  "politeness": "cheerfully insolent",
+  "humor": "teasing and reckless",
+  "accent": "a soft, precise under-city accent, every s a little long",
+  "gestures": [
+   "sights along anything straight",
+   "tips the hat brim up with one finger to look at someone"
+  ],
+  "jargon": [
+   "span",
+   "the lath",
+   "loose",
+   "the butts",
+   "sortie",
+   "the ledger"
+  ],
+  "angry": "formal and cold in house speech, every clause numbered",
+  "frightened": "laughs and does the frightening thing faster",
+  "excited": "talks quickly, grins, and asks who will bet against her",
+  "shifts": {
+   "authority": "insolent but obedient on the wall",
+   "friends": "teasing and loyal",
+   "family": "clipped and formal",
+   "strangers": "appraising and amused"
+  },
+  "samples": [
+   "Three hundred paces, the cock on the guild tower, through the tail. Eight silver. Hold my hat. No, don't, I need the hat.",
+   "Generous. She said generous. Generous to whom, Captain? I did not sign anything. I know, because I would have read it.",
+   "Sortie at moonset? Put me first. I can see, they can't. That's not bravery, that's eyes.",
+   "Forty-one days. I said it at breakfast. I will say it at supper."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried. Her mother and two elder sisters are contracted to House Velkanoth in the under-city and serve its ledger-keepers; her father was a contracted clerk of another house and she does not know him. She has written to none of them since she came above.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Benigna Heddle",
+    "relation": "captain",
+    "note": "captain of the Stanlake Wall Bows; holds Nyrsha's contract and spoke of renewal terms"
+   },
+   {
+    "id": null,
+    "name": "House Velkanoth",
+    "relation": "contract house",
+    "note": "sold her three years of service and takes half her pay"
+   },
+   {
+    "id": null,
+    "name": "her file corporal",
+    "relation": "comrade and wager partner",
+    "note": "holds the eight-silver bet on the weathercock"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "would say so plainly and then dare the other woman to say no; for now she is not looking",
+   "when_attracted": "teases harder and shows off her shooting",
+   "expectations": "nothing she has to sign",
+   "openness": "guarded",
+   "boundaries": "not looking while her contract is someone else's; nothing with anyone in her own file",
+   "jealousy": "moderate",
+   "marriage_interest": "opposed",
+   "rejection": "shrugs, grins, and buys the other woman a drink for being honest"
+  }
+ },
+ "schedule": {
+  "work": "wall watches by rota, mostly the night ones she asks for; the butts in the afternoon; bow maintenance every evening",
+  "leisure": "night climbing on the towers, cooking lentils in the barracks yard, dice with the file",
+  "rest": "a cot in the North Gate tower barracks, by the arrow-slit she keeps shuttered by day"
+ },
+ "hooks": [
+  "Nyrsha overheard Captain Benigna Heddle call House Velkanoth's renewal terms generous, and nobody has asked Nyrsha whether she will renew her three-year contract when it ends at the close of Thinlight.",
+  "Nyrsha has bet her month's pay of eight silver that she can put a bolt through the guild-tower weathercock from the wall walk at three hundred paces, though city law forbids shooting over the market square."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a crossbow soldier on a city wall, at the butts and on rooftops; fully dressed in company kit in every view, nothing suggestive or graphic.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-nyrsha-velkanoth.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "the wall walk of a city gate tower, crenellations, roofs and a guild tower in the distance, overcast sky",
+    "pose": "leaning on a merlon with the crossbow cradled in the crook of her arm, hat brim tipped up with one finger",
+    "expression": "crooked, challenging grin",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft overcast light",
+    "constraints": [
+     "pale silver chin-length hair under a black wide-brimmed hat",
+     "blue-black skin",
+     "pale grey eyes",
+     "long pointed ears",
+     "red-and-white quartered tabard"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "the company butts below the city wall, straw targets at long range, other crossbow soldiers spanning",
+    "pose": "kneeling and loosing a bolt, cheek to the stock, one eye closed",
+    "expression": "utter stillness",
+    "framing": "full figure",
+    "lighting": "late afternoon light",
+    "constraints": [
+     "straw targets",
+     "other soldiers unnamed",
+     "windlass crossbow"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The best shot in the Stanlake Wall Bows, at the butts in the afternoon (history.facts, schedule.work)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "a stone barracks room in a gate tower, a cot, a shuttered arrow-slit, a lamp",
+    "pose": "sitting on the cot waxing a crossbow string, the bow across her knees",
+    "expression": "calm and contented",
+    "framing": "full figure",
+    "lighting": "warm lamplight",
+    "constraints": [
+     "crossbow across knees",
+     "wax block",
+     "shuttered arrow-slit"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Waxing the string and oiling the lath every evening (wardrobe.upkeep, schedule.work)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "the top of a city tower at night, moonlit roofs far below, a weathervane",
+    "pose": "crouched on a roof ridge with the hat pushed back, looking out over the dark city",
+    "expression": "free and delighted",
+    "framing": "full figure, wide view",
+    "lighting": "moonlight",
+    "constraints": [
+     "moonlit roofs",
+     "weathervane"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Climbing the city towers and rooftops at night (living.hobby)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "the doorway of a captain's office in a gate tower, a clerk's desk with papers just visible inside",
+    "pose": "standing just outside the half-open door, the crossbow forgotten in her hand, listening",
+    "expression": "the grin gone, cold and stricken",
+    "framing": "head and shoulders",
+    "lighting": "dim corridor light",
+    "constraints": [
+     "half-open office door",
+     "desk with papers"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Overhearing Captain Heddle speak of her house's renewal terms (history.facts)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "the barracks yard at dusk, a small pot over a brazier, soldiers of her file sitting on barrels",
+    "pose": "stirring a pot of black lentils over a brazier while the file passes a dice cup",
+    "expression": "teasing and at ease",
+    "framing": "full figure",
+    "lighting": "brazier glow and dusk",
+    "constraints": [
+     "soldiers unnamed",
+     "brazier and pot",
+     "dice cup"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Cooking under-city lentils in the barracks yard and dicing with her file (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The company's red-and-white parade tabard over a clean black doublet, black breeches, polished knee-boots and the black felt hat brushed, the crossbow at the shoulder.",
+    "environment": "a city square drawn up for a muster, the company in ranks, banners",
+    "pose": "standing in the front rank at the shoulder-arms, eyes slanted sideways under the hat brim",
+    "expression": "barely suppressed mischief",
+    "framing": "full figure",
+    "lighting": "bright noon light",
+    "constraints": [
+     "company in ranks unnamed",
+     "banners"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The company's parade turnout for the city muster (wardrobe.formal)."
+   },
+   {
+    "id": "npc-nyrsha-velkanoth.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A padded jack of dark grey linen over a black wool shirt, the city's red-and-white quartered tabard on top, close black breeches, soft knee-boots, a wide-brimmed black felt hat pulled low against the light, a bolt-case of twenty bolts at her right hip, and a goat's-foot spanning lever hooked on her belt.",
+    "environment": "a river bank below the city wall at night, a postern gate open behind her, dark boats drawn up on the mud ahead",
+    "pose": "running first out of the postern in a crouch, crossbow spanned, the rest of the file only shadows behind her",
+    "expression": "fierce, exhilarated grin",
+    "framing": "full figure, wide view",
+    "lighting": "moonlight and the glow of a lantern behind the postern",
+    "constraints": [
+     "postern gate",
+     "dark boats on the mud",
+     "file soldiers as shadows unnamed"
+    ],
+    "negative": [
+     "a bow",
+     "plate armour",
+     "a firearm",
+     "jewellery",
+     "loose flowing hair",
+     "bare head in sunlight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Volunteering for every sortie against the river raiders and going out first (history.facts, living.significant_flaw)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00507"
+}

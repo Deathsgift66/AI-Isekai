@@ -1,0 +1,104 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s36-frontier-homesteaders-family-member",
+   "source_digest": "5d3ff578fffb38542b9ad74f1d93caa75ee2513e24bcf1a0a73cdebd4d64eb50",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:25+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      80
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "gendered_motif_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s36-frontier-homesteaders-family-member: 12 people, requires none; standard: \"Four reserves; adult-only role, children under section 35; actual reciprocal family links and independent interests.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Apparent-age column '20\u201380 adults' compiled as hard bracket apparent_age between 20/80 for every holder (NPC-18/19); matches the column. Adult floor apparent_age gte 20 kept. Quotas (hard minimums, NPC-18): gendered_motif_men >= 1 [gender male/man]; gendered_motif_women >= 1 [gender female/woman].",
+    "canonical_species_and_world_features": "Species guidance (human; halfling; dwarf; beastkin; half_elf; orc; wood_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 <= qty 12); 4 further slot(s) are reserves that must vary name, appearance and personality.",
+    "occupation_or_overlay_and_relationships": "Frontier occupational role; actual site, routes, supplies, permits, employment and bounded knowledge reviewed per character; overlays reuse existing identities; people unit, no pair relationship types. Source requires reciprocal links: compiled people_relationship needs a reciprocal link of type aunt_uncle/child/cousin/grandchild/grandparent/guardian/in_law/niece_nephew/parent/partner/sibling/spouse/ward, counterpart adult (people_relationship_errors). [RF] people_relationship: reciprocal link of any kin type, same_role False, adult_counterpart False.",
+    "naming_visuals_and_safety": "Original names per species conventions; practical regional clothing; adult visuals per AUTHORING.md.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (none beyond category rules) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "id": "rf-strengthen-gendered_motif_men",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_men >= 1 [gender male/man] (motif 'adult son')."
+    },
+    {
+     "id": "rf-strengthen-gendered_motif_women",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 1 [gender female/woman] (motif 'adult daughter')."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ef503af90a1ff14025d8054f774257f86e0fd429429634c5f357b95e72e175a7",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

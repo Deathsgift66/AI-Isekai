@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "gossip_tags": [
+    "gossip",
+    "crowd",
+    "lodging",
+    "food",
+    "announcements"
+  ],
+  "trades_that_hire": [
+    "innkeeper",
+    "stallholder",
+    "smith",
+    "ferryman",
+    "water carrier",
+    "night watchman"
+  ],
+  "low_coin": 10,
+  "shortage": {
+    "_doc": "How an empty shelf shows, by what the seller is like (ENV-06). 'ask' keeps the errand hook from rules/emergence.json; 'make_do' offers no hook.",
+    "order": ["ask", "share", "hoard", "make_do"],
+    "score": {"ask_base": 0.5, "assertive": 0.5, "goal": 2},
+    "hooks": {
+      "share": "{name} has asked a neighbouring stall to cover the gap where the {item} should be",
+      "hoard": "{name} mutters about what {item} costs these days and who will get it first"
+    }
+  },
+  "cooldown_scenes": 90,
+  "motif_window": 12,
+  "min_score": 0.45,
+  "weights": {
+    "urgency": 0.35,
+    "relevance": 0.35,
+    "novelty": 0.3,
+    "burden": 0.3
+  },
+  "terminal_stages": [
+    "close",
+    "missed",
+    "solved",
+    "solved_by_watch",
+    "settled",
+    "fulfilled",
+    "farewell",
+    "fined",
+    "banished",
+    "warned",
+    "jailed",
+    "dropped",
+    "bribed"
+  ],
+  "real_job": {
+    "stock_max": 1,
+    "busy_agendas": [
+      "save_for",
+      "open_stall"
+    ]
+  },
+  "news": {
+    "max_age_days": 30,
+    "limit": 2
+  },
+  "agenda_hooks": {
+    "save_for": "{name} counts coins into a small pouch, plainly saving toward something",
+    "open_stall": "{name} looks over the empty pitches of the market with a measuring eye",
+    "court": "{name} keeps glancing toward {other} and looking away when seen",
+    "feud": "{name} turns away whenever {other} is near, jaw set",
+    "mend": "{name} hovers as if working up to an apology"
+  },
+  "agenda_plain": {
+    "save_for": "{name} is counting coins.",
+    "open_stall": "{name} eyes the market pitches.",
+    "court": "{name} steals a glance across the room.",
+    "feud": "{name} will not look toward {other}.",
+    "mend": "{name} seems about to say something."
+  },
+  "ill_hook": "{name} looks unwell: {signal}",
+  "news_hook": "a snatch of talk nearby: {statement}"
+}

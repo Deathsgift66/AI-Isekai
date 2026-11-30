@@ -1,0 +1,544 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-turvey-bramblecote",
+ "status": "complete",
+ "identity": {
+  "full_name": "Turvey Bramblecote",
+  "preferred_name": "Turvey",
+  "titles": [],
+  "pronunciation": "TUR-vee BRAM-bul-coat",
+  "aliases": [
+   "the Sedgecombe lad",
+   "Cellar Turvey"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 58,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling shallows, married into a village inn",
+  "origin": "the Sedgecombe burrow, a barley farm two days upriver of Wetherdip",
+  "social_class": "middling; joint keeper of a family-owned inn",
+  "class_band": "middling",
+  "occupation": "cellarman and brewer of the Bramblecote; the innkeeper's husband",
+  "roles": [
+   "s20-innkeepers-spouse-business-partner"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Shallows halfling"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "village",
+    "road"
+   ],
+   "site": "the cellar and brewhouse of the Bramblecote, Wetherdip ford",
+   "availability": "in the cellar or the brewhouse most of the day; behind the bar for the evening rush",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 53,
+  "height_cm": 108,
+  "build": "wiry and long-armed for a halfling, ropy forearms from rolling casks, a slight stoop from the low cellar",
+  "body_build": "lean",
+  "proportions": "long arms, big knuckly hands, narrow shoulders, long bony bare feet",
+  "skin": "pale from the cellar, thickly freckled on the face, neck and forearms",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "faded ginger going sandy grey",
+   "length": "short",
+   "texture": "fine and straight",
+   "style": "cropped short, mostly hidden under a knitted cap"
+  },
+  "eyes": {
+   "color": "pale grey, almost colourless in the cellar light",
+   "shape": "narrow and long-lashed, turned down at the outer corners"
+  },
+  "face": {
+   "structure": "long and narrow for a halfling, with hollow cheeks",
+   "brows": "sparse and ginger, drawn together",
+   "nose": "long and thin, red at the tip in the cold",
+   "lips": "thin, turned down at rest",
+   "jaw": "narrow with a pointed chin"
+  },
+  "facial_hair": "a short ginger-grey stubble he shaves on Restday",
+  "species_features": "halfling: pointed ears, long tough-soled bare feet with sparse ginger hair on the tops",
+  "marks": [
+   "thick freckles across the face and forearms",
+   "the tip of the left little finger missing, lost to a cask hoop"
+  ],
+  "posture": "stooped slightly, arms folded, weight on one hip as if waiting for bad news",
+  "grooming": "clean-shaven once a week, hands always stained with malt",
+  "accessories": [
+   "a brass dipping tube in his apron loop",
+   "a stub of tallow candle in his breeches pocket"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A wiry middle-aged halfling man, 108 cm, long-armed with ropy forearms, big knuckly hands and a slight stoop. Short fine faded-ginger hair going sandy grey, mostly hidden under a knitted grey cap, pointed ears showing beneath it. Narrow pale grey eyes, long-lashed and turned down at the outer corners, under sparse ginger brows drawn together. A face long for a halfling, hollow in the cheeks, with a thin nose red at the tip, thin down-turned lips, a pointed chin and ginger-grey stubble. Pale skin thickly freckled on the face and forearms; his left little finger ends short at the first joint. He wears a collarless undyed linen shirt, a split-leather cellar apron stained dark at the hem, brown breeches, a brass dipping tube in the apron loop, and goes barefoot.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+  "work": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+  "travel": "a waxed hooded cape over a brown wool jerkin for the cart to the Copsey cooper; still barefoot",
+  "formal": "a clean blue linen shirt, a brown wool waistcoat and the same breeches, cap off, for weddings and the moot",
+  "combat": null,
+  "seasonal": "a thick oiled-wool jersey under the apron in winter; in summer the shirt alone",
+  "palette": "undyed cream, leather brown, cellar grey",
+  "materials": "linen, split leather, wool, brass",
+  "quality": "hard-worn and mended; the apron is older than his son",
+  "customs": "halfling barefoot custom, even on the wet cellar flags",
+  "upkeep": "oils the apron at the first frost every year"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": 0,
+   "pride": -1,
+   "sociability": -1
+  },
+  "values": [
+   "keeping the household safe from the trouble he can always see coming",
+   "family, Posy and the boy above everything else he names",
+   "a sound cask and a proper, careful job"
+  ],
+  "fears": [
+   "the cellar flooding once the wing's footings go in",
+   "a sour batch that loses the drovers to the Pinchcombe alehouse"
+  ],
+  "goals": {
+   "short": [
+    "find out what soured the last two brews of Ford Brown",
+    "get the wing's footings moved away from the cellar's north wall"
+   ],
+   "long": [
+    "see the Bramblecote's ale named first on the drove road",
+    "leave Dill a sound cellar, whatever else happens to the inn"
+   ]
+  },
+  "motivation": "He expects the worst so that the worst never catches the family unready.",
+  "principles": [
+   "never serve a cask you would not drink yourself",
+   "say the bad news at supper, not after it has happened",
+   "a job worth complaining about is worth doing properly"
+  ],
+  "strengths": [
+   "a brewer's nose for a cask on the turn",
+   "can roll and stack a full hogshead alone",
+   "does every job he predicted would fail, and does it well"
+  ],
+  "weaknesses": [
+   "talks every plan down before it starts",
+   "lets Posy decide and then sulks about it",
+   "slow to trust anything new: hops from a new grower, a new cooper, a new road"
+  ],
+  "habits": [
+   "says 'mark me' before every prediction",
+   "sniffs the bung of every cask he passes",
+   "notches each rainy day on the cellar door post"
+  ],
+  "humor": "gallows humour about the end of the world and the inn in particular",
+  "temperament": "gloomy, steady and hardworking; says it will go wrong and then sees that it does not",
+  "social": "quiet in company; talks freely only to Posy, the cooper and his casks",
+  "authority": "distrusts the vale moot's schemes and votes against most of them",
+  "strangers": "polite and suspicious; assumes they mean to leave without paying",
+  "kin": "devoted without a word for it; carries his mother-in-law's chair to the fire every evening while she insults him",
+  "threatened": "stands in the cellar door with a mallet and says nothing at all",
+  "embarrassed": "goes down to the cellar for something he does not need",
+  "fortune": "assumes it is a mistake and waits for it to be taken back",
+  "public_face": "The Bramblecote's gloomy cellarman who swears every season will be the inn's last and pours the best ale on the drove road.",
+  "private_self": "A man who has loved his wife since the Copsey brewhouse and still feels like a guest in the house he has worked in for thirty years.",
+  "contradiction": "He says the new wing will flood the cellar and ruin them, yet he has spent every Restday since the Seed Blessing hauling stone for its footings.",
+  "engine": {
+   "values": [
+    "safety",
+    "family",
+    "order"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "says 'mark me' before a prediction"
+  },
+  "temperament_tags": [
+   "cynical",
+   "quiet"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "a settled gloom that lifts for an hour when a new cask comes out clear"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "a hopped brown ale the drovers ask for by name from Copsey to the coast road"
+   },
+   "immediate_concern": "the last two brews of Ford Brown soured in the old oak vat, and a new copper-lined vat would come out of the wing fund",
+   "long_term_concern": "the wing's footings will cut near the cellar's north wall, and he believes the spring line will flood it every thaw",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "greets every new plan at supper with a list of the ways it will fail"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "gives way to Posy on the big decisions and then works himself sick proving them wrong"
+   },
+   "fear_tags": [
+    "failure",
+    "change"
+   ],
+   "value_tags": [
+    "family",
+    "craftsmanship",
+    "safety"
+   ],
+   "possession": "a long brass dipping tube for drawing samples from a cask, bought with his first wage at the Copsey brewhouse",
+   "food": {
+    "favourite": "cold pork crackling and a heel of rye bread with the first pull of a new cask",
+    "disliked": "fennel seed in any dish, which Dill has started putting in everything"
+   },
+   "hobby": "keeping a weather tally: thirty years of rainy days notched on the cellar door post, from which he forecasts every wet harvest",
+   "opinion": "Hops keep ale through the summer; gale-ale is bog water with ideas.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "a cask left on its side or a tap left dripping"
+    },
+    {
+     "tag": "being_ignored",
+     "text": "a warning brushed off as 'Turvey's gloom'"
+    }
+   ],
+   "boundaries": "no one draws from a cask he has not tasted; nobody but Posy comes into the brewhouse while the wort is cooling",
+   "life_outside": "his weather tally, the monthly cart to the Copsey cooper, a pipe on the cellar steps at dusk, and letters from his brother Mungo at the Sedgecombe burrow"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "brewing hopped ale and small beer",
+   "cellarmanship and cask care",
+   "simple coopering and hoop repair",
+   "reading the weather from long tally"
+  ],
+  "limits": [
+   "no head for the inn's accounts",
+   "bad back after a long cask day",
+   "cannot cook and will not try"
+  ]
+ },
+ "history": {
+  "biography": "Turvey grew up on the Sedgecombe barley farm upriver and went to the Copsey brewhouse at eighteen. He met Posy Bramblecote there when she came to argue the price of a cask, married her at twenty-eight, moved into the Bramblecote and took its name, as Shallows custom asks. He has kept the cellar and the brewhouse for thirty years and brews the inn's small beer and its hopped Ford Brown. Nettle has called him 'the Sedgecombe lad' for all of those years and still prefers the bog-myrtle gale-ale she brewed herself. This season two brews of Ford Brown have soured in the old oak vat, and Posy's new wing is planned against the cellar's north wall, where Turvey believes the spring line runs.",
+  "facts": [
+   {
+    "text": "Keeps the Bramblecote's cellar and brewhouse and brews its hopped Ford Brown and small beer.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The last two brews of Ford Brown soured in the old oak vat; a new copper-lined vat from the Copsey cooper costs twelve silver, which would come out of the wing fund.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "He has measured the spring line and told Posy the new wing's footings will flood the cellar's north wall every thaw; she called it his usual gloom.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Has hauled stone for the wing's footings every Restday since the Seed Blessing.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the gloomiest man at Wetherdip ford and the best brewer on the Copsey drove",
+  "resources": "a joint share in the inn; his own brewing tools; a cart and a share of the family mule",
+  "problems": [
+   "soured brews and an old vat",
+   "the wing against the cellar's north wall",
+   "Nettle's thirty years of 'the Sedgecombe lad'"
+  ]
+ },
+ "speech": {
+  "formality": "plain, few words",
+  "vocabulary": "cellar and brewing words, weather, short sayings of doom",
+  "sentence_len": "short",
+  "tempo": "slow",
+  "directness": "blunt about trouble, vague about feelings",
+  "politeness": "civil and grudging",
+  "humor": "dark remarks delivered flat",
+  "accent": "upriver Shallows, slower and flatter than Wetherdip's",
+  "gestures": [
+   "taps the cask with a knuckle and listens",
+   "spreads his hands as if presenting a disaster"
+  ],
+  "jargon": [
+   "wort",
+   "on the turn",
+   "bung",
+   "spring line",
+   "hogshead"
+  ],
+  "angry": "stops talking and works harder, louder",
+  "frightened": "lists what can go wrong in order",
+  "excited": "admits that a thing 'might not be ruined'",
+  "shifts": {
+   "authority": "sullen",
+   "friends": "dry and talkative",
+   "family": "gentle under the gloom",
+   "strangers": "terse"
+  },
+  "samples": [
+   "Mark me, that wall will weep by Thaw Day. You'll have Ford Brown floating out the door and drovers paddling for it.",
+   "It's not the hops. It's the vat. Smell that. No, closer. That's thirty years of oak gone sour on us.",
+   "Yes, Nettle, it's hops. It's been hops since before your grandson could walk. Here's your chair."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": "hh-bramblecote-inn",
+  "family_note": "Married to Posy Bramblecote for thirty years; born Turvey Sedgecombe, he moved into the Bramblecote at marriage and took the household name. Their son Dill, twenty-eight, cooks for the inn. His mother-in-law Nettle lives with them. His parents are dead; his elder brother Mungo Sedgecombe farms the family barley upriver and writes at harvest.",
+  "family": [
+   {
+    "id": "npc-posy-bramblecote",
+    "relation": "spouse",
+    "note": "Born a Sedgecombe; he moved into the Bramblecote burrow at the marriage and took its household name, as Shallows custom asks."
+   },
+   {
+    "id": "npc-dill-bramblecote",
+    "relation": "child"
+   },
+   {
+    "id": "npc-nettle-bramblecote",
+    "relation": "in_law",
+    "note": "His wife's mother; he took her household's name at the marriage, and she still calls him 'the Sedgecombe lad'."
+   }
+  ],
+  "others": [
+   {
+    "id": null,
+    "name": "Mungo Sedgecombe",
+    "relation": "elder brother",
+    "note": "farms the Sedgecombe barley upriver; sends the inn's malt barley"
+   },
+   {
+    "id": null,
+    "name": "Gammer Wroot",
+    "relation": "cooper and friend",
+    "note": "the Copsey cooper who sells the inn its casks and quoted for the new vat"
+   }
+  ],
+  "availability": {
+   "status": "married",
+   "interest": "unavailable",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "brews before dawn on brewing days, turns and taps casks through the morning, behind the bar for the evening rush",
+  "leisure": "a pipe on the cellar steps at dusk; the weather tally every evening; stone for the wing on Restday",
+  "rest": "the family room behind the kitchen; sleeps badly on brewing nights"
+ },
+ "hooks": [
+  "Two brews of the Bramblecote's Ford Brown have soured in the old oak vat, and the new copper-lined vat costs twelve silver out of the wing fund.",
+  "Turvey has told Posy the new wing's footings will flood the cellar's north wall every thaw; she has called it his usual gloom, and the stone is already hauled."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a cellarman in working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-turvey-bramblecote.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the Bramblecote cellar: a low brick-vaulted burrow cellar, rows of casks on cradles, chalk marks on their heads, a lantern on a hook, the cellar door post notched in long rows",
+    "pose": "standing beside a cask with arms folded, one knuckle resting on its head",
+    "expression": "glum and watchful, brows drawn together",
+    "framing": "top of the head to the knee, three-quarter view",
+    "lighting": "warm lantern light in a cool dark cellar",
+    "constraints": [
+     "barefoot",
+     "freckles",
+     "tip of the left little finger missing",
+     "knitted grey cap",
+     "brass dipping tube"
+    ],
+    "negative": [
+     "smiling broadly",
+     "shoes",
+     "a sword"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-turvey-bramblecote.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the brewhouse behind the inn: a steaming copper, a mash tun, sacks of malt, hop pockets hanging from a beam",
+    "pose": "stirring the mash with a long wooden paddle, sleeves tied up",
+    "expression": "intent, nose wrinkled at the steam",
+    "framing": "waist up beside the mash tun",
+    "lighting": "early morning light through steam",
+    "constraints": [
+     "real brewing gear, no machinery"
+    ],
+    "negative": [
+     "modern equipment",
+     "glass bottles"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work brewing Ford Brown and small beer (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-turvey-bramblecote.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the taproom hearth in the evening, an old high-backed chair and a footstool",
+    "pose": "carrying the high-backed chair to the fire with both arms",
+    "expression": "patient and long-suffering",
+    "framing": "full figure",
+    "lighting": "firelight",
+    "constraints": [
+     "the chair empty, no named person shown"
+    ],
+    "negative": [
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He carries his mother-in-law's chair to the fire every evening (personality.kin)."
+   },
+   {
+    "id": "npc-turvey-bramblecote.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the cellar door post scored with rows of notches, a rain-pot on the step outside, grey sky through the hatch",
+    "pose": "cutting a fresh notch with a pocket knife, counting under his breath",
+    "expression": "grim satisfaction",
+    "framing": "waist up at the door post",
+    "lighting": "flat grey daylight from the hatch",
+    "constraints": [
+     "rows of tally notches"
+    ],
+    "negative": [
+     "calendar",
+     "writing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His thirty-year weather tally (living.hobby)."
+   },
+   {
+    "id": "npc-turvey-bramblecote.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the old oak vat with its lid off, a sour smell shown by a curl of vapour, a ladle in his hand",
+    "pose": "leaning over the vat, ladle half raised, other hand flat on the rim",
+    "expression": "bitter disappointment, mouth tight",
+    "framing": "waist up",
+    "lighting": "lantern light",
+    "constraints": [
+     "same apron and cap as the primary"
+    ],
+    "negative": [
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-turvey-bramblecote.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A waxed hooded cape over a brown wool jerkin and the linen shirt, brown breeches, bare feet, cap under the hood.",
+    "environment": "a cooper's yard in Copsey, stacked staves and hoops, a human cooper rolling a new cask",
+    "pose": "rapping a new cask's head with his knuckle and listening, the cooper waiting",
+    "expression": "suspicious and unconvinced",
+    "framing": "full figure, the cooper partly in frame",
+    "lighting": "bright market-day sun",
+    "constraints": [
+     "ordinary townsfolk, no named people shown by face"
+    ],
+    "negative": [
+     "royal crest"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Travel wear for the monthly cart to the Copsey cooper (wardrobe.travel).",
+    "life_basis": "His monthly visit to the Copsey cooper and the new vat question (history.facts local, living.life_outside)."
+   },
+   {
+    "id": "npc-turvey-bramblecote.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean blue linen shirt, a brown wool waistcoat, brown breeches, bare feet, no cap, his ginger-grey hair combed flat.",
+    "environment": "a halfling wedding feast in a meadow, trestle tables and garlands, a cask he has brought on a cradle",
+    "pose": "standing by his cask, mug in hand, one foot tapping despite himself",
+    "expression": "almost smiling, trying not to",
+    "framing": "full figure",
+    "lighting": "golden afternoon sun",
+    "constraints": [
+     "same face, freckles and missing fingertip"
+    ],
+    "negative": [
+     "dancing wildly"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His good shirt and waistcoat for a village wedding (wardrobe.formal)."
+   },
+   {
+    "id": "npc-turvey-bramblecote.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A collarless undyed linen shirt with the sleeves tied above the elbow, a long split-leather cellar apron stained dark at the hem, brown wool breeches, a knitted grey cap pulled low, a brass dipping tube in the apron loop, bare feet.",
+    "environment": "the east side of the inn at dusk, a pile of quarried stone by marked footings, the cellar hatch beside it",
+    "pose": "setting down a heavy stone on the pile with his back bent, looking at the cellar hatch",
+    "expression": "tired, gloomy and dogged",
+    "framing": "full figure",
+    "lighting": "red dusk light",
+    "constraints": [
+     "no named characters"
+    ],
+    "negative": [
+     "builders' crane"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His contradiction: he hauls stone for the wing he says will flood the cellar (personality.contradiction, history.facts local)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00201"
+}

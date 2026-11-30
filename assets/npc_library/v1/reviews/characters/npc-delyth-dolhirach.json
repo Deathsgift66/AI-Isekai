@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-delyth-dolhirach",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:55:17+00:00",
+ "content_hash": "939ce167175367125c7ab97f126c3d4d726684991e13ccc3fba3421da736f325",
+ "contracts": {
+  "s20-innkeepers-daughter": "91f311222e2199046d5ba822cb2eb5b2459b919605741a03394782261a99bed3"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 'keeps one finger in a shut book' is unique; posture updated, no 'book against chest' residue anywhere. Timeline with Heledd and Ednyfed (13, school five years, bound book) consistent. Minor PG, guardians named."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-daughter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Elder child of the Dolhirach innkeepers; lays tables, scrubs and peels in the inn kitchen in the afternoons and reads the drovers' waybills in the yard (schedule.work, facts[0]).",
+   "source_standard_evidence": "Book-loving school-age daughter, 13, PG minor with both parents as guardians: church school five years, the curate's clerks'-hand offer and the chapman's chewed book, all in facts[1]-[5]; family likeness (grey eyes, dark hair, mother's cheekbones).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

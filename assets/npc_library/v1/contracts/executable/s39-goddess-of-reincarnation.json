@@ -1,0 +1,98 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s39-goddess-of-reincarnation",
+   "source_digest": "a061c777c0e62359c1ccc76bd384e2a61a083e0f0d664f053dfb93d090904bcd",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:25:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:deity"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      45
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive_apparent_20_35_women",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        35
+       ]
+      },
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 21: 8 people, 'Eight adult women, at least six attractive apparent 20\u201335; original identities; support comedic divine HR opening without copying fiction; actual reincarnation rules, no automatic grants. Existing prerequisites: deities, reincarnation.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 39 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 20\u201345 from the plain age column '20\u201345' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: [\"gender in ('female', 'woman')\"]. Quotas: [\"src_attractive_apparent_20_35_women>=6 [apparent_age between (20, 35); gender in ('female', 'woman')] adult\"]; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'enabled deity definition'; compiled species in ('kind:deity',). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "8 distinct motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 8). Reserves beyond one per motif vary freely.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; fae use-names keep true names out of public identity; no copied fictional identity. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5b80d0a0570006351c79e0dc4a85818a8454971bd732b1c89a8fe116ba672b68",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-bodrak-lednar",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:57:26+00:00",
+ "content_hash": "33405038fe2f995e3a619ceb62983dbf2fb7c6f14e25b0f137a8def6114eb9d2",
+ "contracts": {
+  "s24-elderly-farm-relative": "20a6adf21682b2c6d584155f085a66bcac168b1fcff01204ee7fb50e579f4566"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s24-elderly-farm-relative": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Held the Lednar tenancy thirty-six years, retired ten years ago on the old man's portion (facts[0-1]).",
+   "source_standard_evidence": "Elder man apparent 71, widowed; gruff retired grandfather motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

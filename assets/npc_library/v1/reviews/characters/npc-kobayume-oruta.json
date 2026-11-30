@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-kobayume-oruta",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:36:47+00:00",
+ "content_hash": "6e4bbb533b2a9eb50bc28d156dc9217e165c9761d33f048b824396ea5f23207c",
+ "contracts": {
+  "s21-butcher": "ff141ad74cd5f29c14404523df786e0cb29efa07e8cbc19715576690d3514205",
+  "s41-terrifying-looking-character-who-is-very-kind": "84295855e574f6d3a3e8c1b43f0490ec74c9490ceafe8371bccbbeb22c8d09b1"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "alternative_appearance lacks life_basis (-1 technical). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s21-butcher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Butcher at a lower stall of the Kettlewade meat market for twenty years (fact 0), refused by the masters three times (fact 1); terrifying-looking but very kind: hand-rears orphaned lambs (fact 2).",
+   "source_standard_evidence": "Adult oni man apparent 45, 216 cm, body_build muscular (reviewed_sturdy_or_muscular; counts toward src_men and src_sturdy_or_muscular); clan-first oni naming. Motif 'intimidating but kind town butcher' (index 1).",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s41-terrifying-looking-character-who-is-very-kind": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Butcher at a lower stall of the Kettlewade meat market for twenty years (fact 0), refused by the masters three times (fact 1); terrifying-looking but very kind: hand-rears orphaned lambs (fact 2).",
+   "source_standard_evidence": "Adult oni man apparent 45, 216 cm, body_build muscular (reviewed_sturdy_or_muscular; counts toward src_men and src_sturdy_or_muscular); clan-first oni naming. Motif 'gentle monster-looking resident' (index 1).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

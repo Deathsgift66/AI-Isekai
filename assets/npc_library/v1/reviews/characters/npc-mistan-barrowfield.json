@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-mistan-barrowfield",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:50:17+00:00",
+ "content_hash": "bb2246ce87a008bc58571ebde4f4ff1c7d01b52435d3041fac835e7bae38048f",
+ "contracts": {
+  "s34-local-political-complainer": "4d0da584d7e44784c05a3c1fbe253429f21e245fe08194e94b2330a7afb922fe"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only (no real or invented day names); every hook detail (quantities, deadlines, durations, concealments, promises) stated in a history.facts entry, no fabricated past; coins copper/silver/gold only; named feasts only from rules/place.json; timeline sums checked; batch 1-3 lessons checked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "food-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Favourite mutton broth with barley is shared with npc-iddwal-morgannach; an ordinary dish, different people: accepted."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 black-doublet constraint removed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-local-political-complainer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sign-writer who has written to the council weekly for six years (facts[0]).",
+   "source_standard_evidence": "Actual local policy (drains, committee) and personal, partly self-interested opinions; no office; infrastructure critic motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 8,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

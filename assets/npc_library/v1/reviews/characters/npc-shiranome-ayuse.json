@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-shiranome-ayuse",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:27:47+00:00",
+ "content_hash": "bc6567d7d486e9b10fbf71eefc381a701a177797de45187735f4a37c801090da",
+ "contracts": {
+  "s08-queen-regnant": "dae92b7b0c9b1463227401d3e89fdfaf474650f2e5146122d9a1e45f7f138d75"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defects fixed: facts[3] reclassified private (shared with her father); u00801 now has one secret-fact holder (Renjo, the required concealment), Odaku and Yunoha also moved to private with their samples/notes adjusted. long_term_concern now matches the figures (two-thirds of treasury from salt, three parts in five of salt to one buyer); goals.long remains consistent."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-queen-regnant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Queen regnant of the Amasura Isles in her own right for nine years, holding the salt monopoly and the seal (facts[0]).",
+   "source_standard_evidence": "Motif 0 elegant politically adept queen: balances Velmorrant, the Gorumaze clans and Sannavel; succession through Isuzue's proposed marriage.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s07-mathematician",
+   "source_digest": "50990f18f30d47ce623e0b7d37cd53838d80b1bd82bf98efb4c7ab749a2e3854",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:07:35+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s07-mathematician (4 people): \"Period-appropriate counting boards, geometry, tables and calculations; specialty visible in actual work. No modern computational apparatus by default.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 4).",
+    "demographics_and_maturity": "Category 07: all adult educators/scholars, apparent >=18 and adult visuals >=20 (NPC-19 floor 20 met by the bracket); female targets only for village-schoolteacher and orphanage-educator; no attractiveness quotas elsewhere. Plain range '25\u201365' compiled as hard bracket (25, 65); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, gnome, high_elf \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; no pair or household relationship type required by the source.",
+    "naming_visuals_and_safety": "Category 07: original names/faces, no modern uniforms or technology, minors appearing in history or scenes PG with guardians; no attractiveness quotas beyond explicit educator targets, no compulsory daring attire. Role-specific exclusion: 'No modern computational apparatus by default.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "1a3b4dd18cc14d3f514cab931b7753ebd29677ab50f5d337864c3f39790a9595",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

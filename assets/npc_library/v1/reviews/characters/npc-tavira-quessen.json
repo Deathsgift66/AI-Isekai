@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-tavira-quessen",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:50:56+00:00",
+ "content_hash": "4cb8a906b7705a641c5b63813742b4ca664f47402cdf23e8169f31cb1f6f3b7d",
+ "contracts": {
+  "s20-head-chef": "e0ff27e3c0245ae16d5ca922743fff2f6c35b82bfcae0748ab74c78791895eba",
+  "s33-private-household-cook": "60cbe90a4485f0ebae7b36bb7c1c7197e92c3d78778643a236e0fa0f0eaec992"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "reviewer-note",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Count-to-a-threshold-by-a-festival hook shape (23 of 40 subscribers) is close to a saturated device; minus one originality."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 still in kitchen tunic and apron after the kitchen closed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-head-chef": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head cook of the Coldcross household kitchen for fourteen years with two cooks and a scullion (facts[0]).",
+   "source_standard_evidence": "Beastkin regional cuisine chef: sixty-one fox-kindred collar-year dishes, the forbidden cookery book (facts[2],[3]).",
+   "motif_indices": [
+    7
+   ]
+  },
+  "s33-private-household-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The household's own cook, serving the matriarch's kindred dishes every Freyday and the betrothal supper (facts[0],[4]).",
+   "source_standard_evidence": "Beastkin regional cook motif; female (src_women).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

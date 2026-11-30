@@ -1,0 +1,119 @@
+{
+  "id": "S11",
+  "audit": 25,
+  "title": "The elderly scholar",
+  "tests": "Experience, personality, and uncertainty",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "sexton",
+    "needs_fixture": "an elderly scholar NPC with a knowledge set; the seeded sexton is the nearest fit"
+  },
+  "inputs": [
+    "go to Dackseaham Graveyard",
+    "say \"hello\" to the sexton",
+    "ask the sexton \"what do you know about the town's dead?\"",
+    "ask the sexton about the seal",
+    "ask the sexton \"are you certain?\"",
+    "ask the sexton about rumours"
+  ],
+  "expected": {
+    "must": [
+      "the NPC separates what they know, suspect and do not know",
+      "uncertainty is expressed in the NPC's own idiom",
+      "digressions are short and relevant"
+    ],
+    "must_not": [
+      "lore dumps",
+      "false certainty about unknown facts",
+      "'as an old scholar' framing"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "no_knowledge_leak"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "secret_holder",
+    "args": {
+      "who": "sexton",
+      "about": "gate warden"
+    }
+  },
+  "preconditions": [
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "sensitivity": "secret"
+      }
+    },
+    {
+      "check": "claim_held",
+      "holder": "pc",
+      "claim": {
+        "sensitivity": "secret"
+      },
+      "held": false
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "dont_know"
+          ],
+          "npc": "fx:npc",
+          "input_has": "seal",
+          "min": 1
+        },
+        {
+          "check": "pc_not_holding",
+          "claim": "fx:claim"
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "the NPC's idiom is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "digression length is prose"
+    }
+  ]
+}

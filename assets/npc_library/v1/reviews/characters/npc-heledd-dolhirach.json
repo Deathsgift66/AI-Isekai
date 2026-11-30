@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-heledd-dolhirach",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:29:33+00:00",
+ "content_hash": "61f8a748d59c82092c7d8b8a67ec9c3950eca8e864566ccd0a88ca392d7590d8",
+ "contracts": {
+  "s20-village-innkeeper": "159f44ad8add6c00a823d1aec47f25b5754cf86912da643071183b519a65b801"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Perennial-runner-up clause removed from living.hobby; the winter-singing counter-verse now improvised answers to the harper; no 'second' wording left anywhere."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [
+  "reviewed_welcoming_or_capable"
+ ],
+ "role_evidence": {
+  "s20-village-innkeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Dolhirach drovers' inn for ten years, paid off the inherited cellar debt in three; rooms, drovers' supper, grazing and the road-trust licence; v02, v08.",
+   "source_standard_evidence": "Human woman, 43 (apparent 35-70); struggling practical proprietor facing the turnpike; capable and hospitable by rule (reviewed_welcoming_or_capable).",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding",
+ "accepted_repetitions": []
+}

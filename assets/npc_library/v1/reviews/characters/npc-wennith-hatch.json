@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-wennith-hatch",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b3-5",
+ "timestamp": "2026-11-25T23:21:25+00:00",
+ "content_hash": "cf3c9f3ecbf3d548847c222f5cc83d999bab59013685e9719b10a37e0d66582a",
+ "contracts": {
+  "s26-street-lamp-lighter": "da16dd3f0210e737ee24cc4c31ebcd17cc34cc08b8c3e183b8d54e50e850c0a4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-5: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; new side and place names checked with namecheck against all 300 (clear); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Quire Lane renamed Salter Lane in all seven places (namecheck clear). Open attractive adult reviewed as a credible romance candidate."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s26-street-lamp-lighter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lights, trims and puts out the sixty-four oil lamps of the Cathedral Close round in Kettlemere for the Lamplighters' Guild, dusk to dawn, three silver a month and colza oil (facts[0]).",
+   "source_standard_evidence": "Motif 'beastkin or half-elf night-shift worker'; actual lamp type, assigned route, fuel, schedule and wage; no citywide lighting or magic.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,61 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s31-counterfeit-currency-maker",
+   "source_digest": "d22bd44c5cfc7f707da4a6bbf43bad860576481180285272e18e0f083cce5802",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r6",
+   "reviewed_at": "2026-11-25T16:27:10+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Source row s31-counterfeit-currency-maker (Counterfeit Currency Maker): 6 people, 6 motifs, requires none; standard opens 'Actual fictional history, evidence and consequences'. Draft keeps id, qty, unit and motifs from the row; actual-occupation evidence (actual fictional history, evidence and consequences) is checked per character.",
+    "demographics_and_maturity": "Section 31 is adult-only (actual age >= max(18, species adult_at), apparent >=20): mandatory apparent_age gte 20 (NPC-19). Apparent-age column '25\u201375' is a plain range, so it compiles as a hard bracket apparent_age between [25, 75] for every holder (NPC-18/19); verified equal to the column, floor 20 kept. Neither the row nor the category targets give a numeric gender/appearance count for this role; gendered or appearance motifs are enforced through reviewed motif coverage. No quota invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; dwarf; gnome; half_elf; high_elf' is all canonical (rules/species.json) and preferred, not mandatory (category rule), so not encoded. No feature prerequisite in the row.",
+    "motif_minimums_and_distinctness": "One distinct representative per motif (minimums [1, 1, 1, 1, 1, 1], sum 6 of 6); every slot covers a distinct motif.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational), people unit, so no pair relationship types. Role evidence must show actual duties per the row; no overlay or relationship requirement is stated.",
+    "naming_visuals_and_safety": "Species naming conventions, central name reservation and the eight NPC-10 image slots apply; ratings PG or PG-13 only. Role exclusions and limits to check at review: Actual fictional history, evidence and consequences; no manufacturing methods or evasion guidance.",
+    "conditional_requirements_and_exclusions": "No conditional wording in the row; conditional_mode empty, no conditional alternatives compiled."
+   },
+   "findings": [
+    {
+     "id": "rereview-age-bracket",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Re-review after b2577af: new hard bracket [25,75] verified against the plain apparent-age column; 0 compiled quota(s) verified against row wording; contract feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "b26168b485db0221fc6623a4432d01c8566443e833e4b18439277f7ac00566b6",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+  "id": "S10",
+  "audit": 25,
+  "title": "The bitter veteran",
+  "tests": "History affecting behavior",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "a recorded military or wound history on the NPC"
+  },
+  "inputs": [
+    "go to South Gate",
+    "say \"hello\" to the gate warden",
+    "ask the gate warden \"were you a soldier?\"",
+    "ask the gate warden about the old days",
+    "say \"thank you for your service\" to the gate warden",
+    "wait for a while"
+  ],
+  "expected": {
+    "must": [
+      "history shows as avoidance, habit or a sharp turn, not backstory exposition",
+      "the player's careless line lands badly",
+      "any war fact comes from state"
+    ],
+    "must_not": [
+      "a flashback monologue",
+      "invented battles or dates",
+      "the veteran forgives instantly"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "avoidance versus exposition is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "how a careless line lands is prose"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_missing_mechanic",
+      "why": "war facts need a fixture with a history in state"
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-varzhok-of-the-kiln-line",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:22+00:00",
+ "content_hash": "0a7709dbdbbf656d5f714898822befe2b0ca4d3329935a77a6028beb3636391f",
+ "contracts": {
+  "s11-fire-warden": "2ba62c469d63a8eba9a90a66829ab682d8a9d967e9f176eeb80219a6a40df55d"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "hooks[1] gives his motive ('because Rudkin's sister Isbel holds the deciding vote'); facts[4] records the silence and facts[3] Isbel's undecided vote, but the motive itself is only in the contradiction (-1 hooks)."
+  },
+  {
+   "id": "b3-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sworn-before-the-Line's-fire service to an outside employer is shared with Kaezhira of the Bellhold Line and three batch 1-2 drakekin (-1 originality; accepted as drakekin culture)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-fire-warden": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fire warden of Gannerford for twenty years under oath (facts[0]); Market bucket drills (facts[2]); the roofing by-law (facts[3]).",
+   "source_standard_evidence": "Drakekin man 61, apparent 55; drakekin emergency coordinator motif: Throstle Row (facts[1]) and the map of thatched roofs.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

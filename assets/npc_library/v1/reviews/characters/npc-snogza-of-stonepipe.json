@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-snogza-of-stonepipe",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-6",
+ "timestamp": "2026-11-26T16:29:20+00:00",
+ "content_hash": "b7e355ce0c280195854830716dc5e5d52d6a3fa551b8a964b78b2717ab949788",
+ "contracts": {
+  "s38-goblin-village-chief": "1d102f482c3eb0ccd0b68a7497d1c0a1f537c9d4ccd305e84214c7047a83733a"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-6 scored re-review after fix round 1 (diff 7d4665af..13781e13), whole profile read: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; no trace of replaced wording in any field; replacements grepped across all NPC/ profiles."
+  },
+  {
+   "id": "b8-6-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 defects fixed: contradiction now a real tension (she alone picks and words the rules and holds the brush) that agrees with facts[1] and the habits; life_outside says 'quarrymen'."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-village-chief": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Chief of Stonepipe since last winter, chosen by a show of hands, 58 to 41 (facts[0]).",
+   "source_standard_evidence": "Motif 7 reformer: fourteen picture-rules agreed by hands; Skeeza's hearth disputes the vote and withholds its harvest share.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 13,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

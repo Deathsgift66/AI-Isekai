@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-fethar-ambergrove",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:46:11+00:00",
+ "content_hash": "359135cd47a8a04ca087e3a97aaedaa051e610c42ec503f71d8365198ec6fd65",
+ "contracts": {
+  "s46-curse-insurance-broker": "330f9a443894381199dda0eb4fe99a715a43b73c6e71021d990b59b1f144b1c1"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-benedin-ravensby (same role, 0.17): only the role is shared."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sefford is a surname here and a town in npc-delbet-fernhatch (same author); accepted as a place-derived surname (-1 originality). Slots 02 and 08 put the added garment in constraints (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-curse-insurance-broker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Brasswell broker eleven years at the Guild Hall Arms (facts[0]); the knowingly-carried clause (facts[1]); the passed ring and the fourth claim (facts[2-3]); the book forty gold behind (facts[4]); the misspelt claim (facts[5]).",
+   "source_standard_evidence": "Adventurer policy broker motif; fox beastkin man 38; Collarbreak Night is canonical (rules/species.json).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

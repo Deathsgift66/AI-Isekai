@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-milnock-fallowstall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Milnock Fallowstall",
+  "preferred_name": "Milnock",
+  "titles": [],
+  "pronunciation": "MIL-nock FAL-oh-stall",
+  "aliases": [
+   "the Ridge Watcher",
+   "Wingspan (Dimmerley's name for him)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "young_adult",
+  "species": "halfling",
+  "culture": "halfling of a hill village, wyvern watcher in a ridge hut",
+  "origin": "the Fallowstall burrow in the hill village of Dimmerley under the Thrallbacks",
+  "social_class": "poor; owns his records, his satchel and nothing else; rents a stone hut from a shepherd",
+  "class_band": "poor",
+  "occupation": "watcher and recorder of the wyvern passage over the Scathe Gap each autumn",
+  "age_class": "mortal",
+  "roles": [
+   "s46-monster-ecology-researcher"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "wilderness",
+    "village"
+   ],
+   "site": "a stone hut on the ridge above the Scathe Gap in the Thrallbacks, and the hill village of Dimmerley below",
+   "availability": "on the ridge from dawn to dusk every day from the start of Harvest to the end of Frostfall; in Dimmerley through the winter and spring, on the Cindercrag ledges whenever he should not be",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 27,
+  "height_cm": 109,
+  "build": "small, wiry and quick, with thin strong arms",
+  "body_build": "lean",
+  "proportions": "halfling-proportioned: short legs, big hairy-topped feet with hard soles, long fingers",
+  "skin": "fair, wind-burnt red across the cheeks and nose, thick with freckles",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "carroty red",
+   "length": "to the collar",
+   "texture": "tight springy curls",
+   "style": "wild and wind-tangled, held off his face by the muffler's end"
+  },
+  "eyes": {
+   "color": "hazel, more green than brown",
+   "shape": "narrow from squinting into the sky, crinkled at the corners"
+  },
+  "face": {
+   "structure": "round and snub, weathered by the ridge wind",
+   "brows": "ginger and thick, usually raised",
+   "nose": "short, broken once and slightly off true",
+   "lips": "wide and chapped",
+   "jaw": "round, with a few days' ginger stubble"
+  },
+  "facial_hair": "ginger stubble he forgets to shave on the ridge",
+  "species_features": "halfling: small stature, curly hair on the tops of the feet, hard bare soles, sharp eyes and a sharper sense of smell",
+  "marks": [
+   "freckles thick across the face and the backs of his hands",
+   "a lump on the left collarbone where it knitted crooked after a fall from the Cindercrag ledges"
+  ],
+  "posture": "head tipped back, one hand shading his eyes, the other already reaching for the charcoal",
+  "grooming": "neglects it on the ridge; scrubs up in the Sugdens' trough when he comes down",
+  "accessories": [
+   "a satchel of charcoal and birch-bark sheets",
+   "a moulted wyvern wing-claw as long as his forearm, used as a pointer"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small, wiry halfling man who looks about twenty-seven, 109 cm, thin-armed and quick, with long fingers and big bare halfling feet. Tight springy carroty-red curls to the collar, wild and wind-tangled. Narrow, squinting hazel eyes, more green than brown, crinkled at the corners under thick raised ginger brows. A round weathered face, a short nose broken once and slightly off true, a wide chapped mouth and a few days' ginger stubble. Fair skin wind-burnt red and thick with freckles. A patched brown oiled-wool smock, a fleece jerkin and a rust-red muffler wound three times round his neck.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A brown wool shirt and a darned green waistcoat, brown breeches to the knee, the rust-red muffler, and bare feet.",
+  "work": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+  "travel": "the smock, jerkin and muffler, the satchel, and a coil of rope over one shoulder that he is told not to use alone",
+  "formal": "a russet coat of his late father's, taken in, worn to the village moot and the guildhall",
+  "combat": null,
+  "seasonal": "a hooded sheepskin over everything on the ridge from Reaping on; bare-armed in the village in summer",
+  "palette": "brown, rust red, fleece white",
+  "materials": "oiled wool, sheepskin, leather",
+  "quality": "worn through and patched",
+  "customs": "halflings of Dimmerley go barefoot; he straps leather pads under his soles for the scree",
+  "upkeep": "his mother darns the muffler every spring and says it is the last time"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": -1,
+   "sociability": 0
+  },
+  "values": [
+   "knowledge: what the records show, whoever does not like it",
+   "the freedom of the ridge and the sky over it",
+   "mercy for creatures that cannot plead their own case"
+  ],
+  "fears": [
+   "the Cindercrag roosts cleared and the passage ending in his lifetime",
+   "his records ignored because a halfling kept them"
+  ],
+  "goals": {
+   "short": [
+    "lay his records before the guild charter-master at Glimmerhaugh on the first Moonday of Thinlight",
+    "keep the ridge hut through the winter without guiding the guild"
+   ],
+   "long": [
+    "find out why the flights come earlier every year",
+    "keep counting until he is too old to climb the ridge"
+   ]
+  },
+  "motivation": "He has watched the russet wyverns cross the Scathe Gap every autumn for eleven years, and he loves them the way some halflings love a garden; he is the only one who knows how few are left.",
+  "principles": [
+   "write down what you saw, not what you hoped",
+   "a guess is marked as a guess",
+   "never take an egg or a chick"
+  ],
+  "strengths": [
+   "sharp eyes and endless patience on the ridge",
+   "careful, honest records",
+   "brave to the point of foolishness"
+  ],
+  "weaknesses": [
+   "reckless on rock and with his own neck",
+   "runs himself down so well that people believe him",
+   "poor at talking to anyone in authority"
+  ],
+  "habits": [
+   "writes the wingspan beside every bird, beast or person he draws",
+   "lies flat on his back on the ridge at noon to scan the sky directly overhead",
+   "runs the ridge path down to Dimmerley against his own best time, scattering the sheep"
+  ],
+  "humor": "self-deprecating; mostly about his height, his neck and his chances",
+  "temperament": "reckless, eager and good-natured; quick to climb, quicker to laugh at himself",
+  "social": "liked in Dimmerley as a harmless odd one; the shepherds think he cares more for wyverns than lambs; close to his mother and sisters",
+  "authority": "goes red and mumbles, then says the one thing he came to say",
+  "strangers": "tells them their wingspan and asks if they have seen anything fly over",
+  "kin": "his mother and three sisters live in the Fallowstall burrow; he eats with them all winter",
+  "threatened": "laughs and climbs something",
+  "embarrassed": "makes a joke about being knee-high to the problem",
+  "fortune": "buys rope, birch bark and charcoal, and a pasty",
+  "public_face": "The freckled halfling who sits on the ridge above the Scathe Gap every autumn drawing wyverns and telling everyone their wingspan.",
+  "private_self": "A careful observer who has watched a dwindling passage for eleven years, knows he is the only record of it, and is afraid that no one will read what he wrote before the roosts are gone.",
+  "contradiction": "He takes his records more seriously than anything in the world, and he talks about himself so lightly that nobody else takes them seriously at all.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "freedom",
+    "mercy"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "describes things by wingspan"
+  },
+  "temperament_tags": [
+   "reckless",
+   "energetic"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "hopeful",
+    "text": "eager and restless, with a worry for the birds underneath"
+   },
+   "ambition": {
+    "tag": "knowledge",
+    "text": "to find out why the passage comes earlier every year, and to keep it coming"
+   },
+   "immediate_concern": "the guild expedition against the Cindercrag roosts, and the hearing at Glimmerhaugh",
+   "long_term_concern": "an autumn sky over the Scathe Gap with nothing in it",
+   "everyday_flaw": {
+    "tag": "reckless",
+    "text": "climbs the Cindercrag ledges alone after being told not to by everyone he knows"
+   },
+   "significant_flaw": {
+    "tag": "self_pity",
+    "text": "runs himself down so thoroughly that the people who could help him believe it"
+   },
+   "fear_tags": [
+    "being_forgotten",
+    "failure"
+   ],
+   "value_tags": [
+    "knowledge",
+    "nature",
+    "honesty"
+   ],
+   "possession": "a moulted wyvern wing-claw as long as his forearm, found under the Cindercrag ledges in his first autumn, which he uses as a pointer",
+   "food": {
+    "favourite": "a mutton-and-swede pasty from Magnus Sugden's wife, carried up the ridge inside his shirt to keep it warm",
+    "disliked": "hard goat's cheese, which he lived on for a whole autumn in the hut and cannot face now"
+   },
+   "hobby": "the ridge-path dash: down to Dimmerley against his own best time, which he keeps chalked on the hut door",
+   "opinion": "The shepherds blame the wyverns for every lamb that goes. The pellets say hares and fell goats. The pellets do not get a vote.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being patted on the head, in words or otherwise, by a tall man with a charter"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "talk of the bounty as sport"
+    }
+   ],
+   "boundaries": "no one handles the records without him; he will not lead anyone to the roosts; he will not take an egg",
+   "life_outside": "his mother's burrow in winter, the ridge path, the Sugdens' kitchen, the stars from the hut door"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "observing and counting flying beasts at a distance",
+   "drawing in charcoal",
+   "climbing rock and scree",
+   "reading wyvern pellets and signs",
+   "keeping exact dated records"
+  ],
+  "limits": [
+   "no learning beyond the village school; nobody taught him the academy way of writing it up",
+   "cannot fight and would not",
+   "his collarbone aches in cold weather",
+   "small and easily overlooked by officials"
+  ]
+ },
+ "history": {
+  "biography": "Milnock was born in the Fallowstall burrow at Dimmerley, under the Thrallbacks, and at twenty-eight, the autumn after his father died, he climbed to the ridge above the Scathe Gap to be alone and saw forty russet wyverns cross the gap southward in one afternoon, each with a wingspan of three men. He has gone back every autumn since. For eleven autumns he has sat in a stone hut on the ridge, rented from the shepherd Magnus Sugden, and recorded every flight that passes: the day, the count, the wingspans, the direction, the weather. His records show the flights arriving earlier every year, sixteen days earlier this year than in his first; he has three guesses why and no proof. They also show the passage drawing from the Cindercrag roosts, the only roosts on the Thrallbacks still in use; the four others he has watched were deserted one by one. This autumn the Venturers' Guild of Glimmerhaugh announced an expedition under Captain Mabot Jeffcoat to clear the Cindercrag roosts before Thaw, paid by the Dimmerley shepherds' pledge of two gold a wyvern. Two years ago he fell from the Cindercrag ledges and broke his collarbone.",
+  "facts": [
+   {
+    "text": "Has recorded the russet wyverns crossing the Scathe Gap southward every autumn for eleven autumns, from a stone hut on the ridge rented from the Dimmerley shepherd Magnus Sugden.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His records show the first flights arriving earlier every year, sixteen days earlier this year than in his first autumn; he has three guesses why and no proof.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "His eleven autumns of records show the passage drawing from the Cindercrag roosts, the last roosts on the Thrallbacks still in use; four other roosts he has watched were deserted one by one.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Venturers' Guild of Glimmerhaugh means to clear the Cindercrag roosts before Thaw under Captain Mabot Jeffcoat, paid by the Dimmerley shepherds' pledge of two gold a wyvern; the guild's charter-master seals the expedition's charter at the Glimmerhaugh guildhall on the first Moonday of Thinlight.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Magnus Sugden, who owns the ridge hut, is collecting the shepherds' pledges for the expedition and has said Milnock may keep the hut through the winter only if he guides the guild to the roosts.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Two years ago he fell from the Cindercrag ledges while counting nests alone and broke his left collarbone.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "His pellet records show the Cindercrag wyverns eating hares, grouse and fell goats; he has found no lamb bones in eleven autumns, which he marks as a finding and not a proof.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "Wingspan, the Ridge Watcher: harmless, cracked about wyverns, will fall off something one of these days",
+  "resources": "eleven autumns of records, a rented hut, rope, charcoal, his mother's burrow for the winter",
+  "problems": [
+   "the guild expedition and the bounty",
+   "Magnus Sugden and the hut",
+   "being taken seriously at Glimmerhaugh"
+  ]
+ },
+ "speech": {
+  "formality": "casual",
+  "vocabulary": "plain village talk, exact about numbers and wings",
+  "sentence_len": "medium",
+  "tempo": "quick, then slow when he is being careful",
+  "directness": "direct about the birds, roundabout about himself",
+  "politeness": "friendly and a little cheeky",
+  "humor": "self_deprecating",
+  "accent": "the soft burr of the Dimmerley halflings",
+  "gestures": [
+   "shades his eyes with one hand and looks up even indoors",
+   "points with the wyvern claw",
+   "spreads both arms wide to show a wingspan"
+  ],
+  "jargon": [
+   "the passage",
+   "a full sky",
+   "the roosts",
+   "a pellet count"
+  ],
+  "angry": "goes red and very precise about numbers",
+  "frightened": "makes a joke and climbs higher",
+  "excited": "spreads his arms and talks in wingspans",
+  "shifts": {
+   "authority": "mumbles, then blurts the one important thing",
+   "friends": "teasing and warm",
+   "family": "fond and sheepish",
+   "strangers": "chatty, measures them by eye"
+  },
+  "samples": [
+   "You'd be, oh, a wingspan and a half lying down. The captain's horse, three. The wyverns that came over on the sixth, four men across, near enough. I wrote it down.",
+   "Sixteen days. Sixteen days earlier than my first autumn. I have three guesses why and no proof, which is two and a half more guesses than the guild has.",
+   "I'm knee-high to the charter-master, I know. But I'm eleven autumns tall in the records, and he's never been up the ridge."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, no children. His father died eleven years ago; his mother and three sisters live in the Fallowstall burrow at Dimmerley, where he spends every winter. No other family in the Thrallbacks.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Magnus Sugden",
+    "relation": "Dimmerley shepherd, owner of the ridge hut",
+    "note": "collects the bounty pledges; wants Milnock to guide the guild"
+   },
+   {
+    "id": null,
+    "name": "Mabot Jeffcoat",
+    "relation": "captain of the Venturers' Guild expedition",
+    "note": "means to clear the Cindercrag roosts before Thaw"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "slow and shy of it; would invite a woman up the ridge to watch the passage and spend the afternoon pointing",
+   "when_attracted": "measures her wingspan and blushes about it, and comes down from the ridge more often",
+   "expectations": "someone who does not mind him gone every autumn and sees the point of the sky",
+   "openness": "gradual",
+   "boundaries": "the autumn is the ridge's; no one who calls the wyverns vermin",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says he understands, that he would not want to marry a man who smells of wyvern either, and means it more than he shows"
+  }
+ },
+ "schedule": {
+  "work": "the ridge above the Scathe Gap from dawn to dusk every day from the start of Harvest to the end of Frostfall",
+  "leisure": "the ridge path run, the Sugdens' kitchen, his mother's table in winter",
+  "rest": "the stone hut on the ridge in autumn; the Fallowstall burrow the rest of the year"
+ },
+ "hooks": [
+  "The Venturers' Guild of Glimmerhaugh means to clear the Cindercrag roosts before Thaw under Captain Mabot Jeffcoat, and Milnock's eleven autumns of records show them the last roosts on the Thrallbacks still in use.",
+  "Magnus Sugden, the Dimmerley shepherd who owns Milnock's ridge hut, is collecting the shepherds' pledge of two gold a wyvern for the guild's expedition and has said Milnock may keep the hut through the winter only if he guides the guild to the roosts."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a small halfling naturalist in a patched smock on a mountain ridge; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-milnock-fallowstall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "a bare mountain ridge above a deep pass, a low drystone hut behind him, a pale autumn sky",
+    "pose": "standing on a rock at the ridge's edge, one hand shading his eyes, the other holding a stick of charcoal",
+    "expression": "eager and squinting, mouth open in wonder",
+    "framing": "full figure, three-quarter view",
+    "lighting": "clear autumn morning light",
+    "constraints": [
+     "carroty-red curls",
+     "freckles",
+     "rust-red muffler three times round",
+     "bare halfling feet with leather pads"
+    ],
+    "negative": [
+     "crossbow",
+     "sword",
+     "spyglass",
+     "dragon in close-up"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-milnock-fallowstall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "the ridge above the pass, a long skein of russet wyverns crossing far off against the sky",
+    "pose": "sitting cross-legged on the rock with a sheet of birch bark on his knee, drawing fast with charcoal",
+    "expression": "rapt concentration",
+    "framing": "full figure, the wyverns small in the sky",
+    "lighting": "bright afternoon",
+    "constraints": [
+     "wyverns distant, many",
+     "birch-bark sheet with tally marks"
+    ],
+    "negative": [
+     "wyverns attacking",
+     "fire breath"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Recording the autumn passage over the Scathe Gap from the ridge (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "a scree slope below a dark crag, a few wyvern pellets on a flat stone",
+    "pose": "crouched over the pellets, teasing one apart with the wyvern claw",
+    "expression": "absorbed, nose wrinkled",
+    "framing": "full figure",
+    "lighting": "flat grey light",
+    "constraints": [
+     "small bones and fur in the pellets",
+     "the wing-claw used as a pointer"
+    ],
+    "negative": [
+     "lamb remains",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His pellet records of what the Cindercrag wyverns eat (history.facts local)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A brown wool shirt and a darned green waistcoat, brown breeches to the knee, the rust-red muffler, and bare feet.",
+    "environment": "a steep sheep path down a green hillside to a village of round doors, sheep scattering",
+    "pose": "running flat out down the path, arms out for balance, bare feet flying",
+    "expression": "whooping with laughter",
+    "framing": "full figure",
+    "lighting": "late afternoon sun",
+    "constraints": [
+     "sheep scattering",
+     "round-doored halfling houses below"
+    ],
+    "negative": [
+     "falling",
+     "injury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His waistcoat and shirt for the run down to the village (wardrobe.everyday).",
+    "life_basis": "Racing the ridge path down to Dimmerley against his own best time (living.hobby, personality.habits)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "the ridge at dusk, an empty sky over the pass, a sheaf of birch-bark sheets weighted with stones",
+    "pose": "standing with the sheets clutched to his chest, looking at the empty sky",
+    "expression": "frightened for them, the jokes gone",
+    "framing": "half figure",
+    "lighting": "fading dusk",
+    "constraints": [
+     "same smock, jerkin and muffler as the primary",
+     "empty sky"
+    ],
+    "negative": [
+     "tears streaming",
+     "other people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The guild expedition against the last roosts (history.facts public, living.immediate_concern)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "a farmhouse kitchen, a big shepherd in a smock leaning on the table with a list of pledges, a woman at the oven",
+    "pose": "standing on a stool to see the list, the wyvern claw under his arm",
+    "expression": "stubborn and upset",
+    "framing": "half figure, two figures",
+    "lighting": "kitchen firelight",
+    "constraints": [
+     "ordinary shepherd and his wife, not portraits",
+     "a list of names with marks"
+    ],
+    "negative": [
+     "fighting",
+     "romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Magnus Sugden's pledges and his condition for the hut (history.facts local)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v07",
+    "slot": "alternative_appearance",
+    "canon": "hypothetical",
+    "clothing": "His late father's russet coat taken in at the seams, a clean linen shirt, brown breeches, his curls wetted flat, bare feet scrubbed, the records in a satchel at his hip.",
+    "environment": "a stone guildhall chamber with a long table, tall people in good coats, a charter with a seal",
+    "pose": "standing on a bench end to be seen, holding up a birch-bark sheet of tallies",
+    "expression": "nervous and determined",
+    "framing": "full figure, the table in front",
+    "lighting": "high window light",
+    "constraints": [
+     "same face, freckles and curls",
+     "ordinary guild officers, not portraits"
+    ],
+    "negative": [
+     "violence",
+     "crowd laughing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "His late father's russet coat for the guildhall (wardrobe.formal)."
+   },
+   {
+    "id": "npc-milnock-fallowstall.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A patched brown oiled-wool smock reaching his knees, a sheepskin jerkin over it with the fleece turned in, a long knitted muffler of rust-red wool wound three times round his neck, a satchel of charcoal sticks and birch-bark sheets, and bare halfling feet with leather pads strapped under the soles for the scree.",
+    "environment": "the ridge in his first autumn, a sky full of russet wyverns crossing the gap, a halfling alone on the bare ridge",
+    "pose": "lying flat on his back on the ridge staring straight up, arms spread",
+    "expression": "awestruck, mouth open",
+    "framing": "full figure from above",
+    "lighting": "golden autumn afternoon",
+    "constraints": [
+     "many wyverns overhead at a great height",
+     "no other people"
+    ],
+    "negative": [
+     "wyverns diving at him",
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The autumn he climbed the ridge after his father died and saw forty wyverns cross the gap (history.biography, personality.habits)."
+   }
+  ]
+ },
+ "source": "batch8",
+ "unit": "u00812"
+}

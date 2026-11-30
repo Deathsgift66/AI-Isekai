@@ -1,0 +1,578 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-wendric-pennyrue",
+ "status": "complete",
+ "identity": {
+  "full_name": "Wendric Pennyrue",
+  "preferred_name": "Wendric",
+  "titles": [],
+  "pronunciation": "WEN-drick PEN-ee-roo",
+  "aliases": [
+   "the Piecrust (Lowmarket street talk)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 49,
+  "life_stage": "adult",
+  "species": "halfling",
+  "culture": "halfling family, back room of a river city pie shop",
+  "origin": "the halfling quarter of Lowmarket, a river city of quays and stairs",
+  "social_class": "prosperous; owner of a well-known pie shop and head of the city's thieves' guild",
+  "class_band": "prosperous",
+  "occupation": "pie-shop owner and head of the Steps, the thieves' guild of Lowmarket",
+  "roles": [
+   "s02-thieves-guild-master"
+  ],
+  "engine_role": "fence",
+  "faction": "the Steps (the thieves' guild of Lowmarket); Pennyrue's pie shop",
+  "languages": [
+   "Common",
+   "Lowmarket thieves' cant",
+   "the halfling burrow speech"
+  ],
+  "tier": "major",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "Pennyrue's pie shop halfway up the Quarrington Steps in Lowmarket, and the back room behind its ovens",
+   "availability": "at the ovens before dawn, behind the counter in the morning, in the back room from noon to evening, at the Lowmarket fish quay on Market mornings",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 45,
+  "height_cm": 108,
+  "build": "round and solid, broad in the belly and chest, with strong forearms from the dough trough",
+  "body_build": "stocky",
+  "proportions": "short thick neck, round shoulders, small quick hands with floury nails",
+  "skin": "ruddy pink skin, flushed at the cheeks by the ovens, with a fine web of lines at the eyes",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "sandy fair going grey",
+   "length": "short",
+   "texture": "tight curls",
+   "style": "cropped close for the ovens, thinning at the crown"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "small and bright, creased at the corners, very steady"
+  },
+  "face": {
+   "structure": "round and full, a double chin",
+   "brows": "sandy and bushy",
+   "nose": "small and round, red at the tip",
+   "lips": "full and smiling",
+   "jaw": "soft under the chin"
+  },
+  "facial_hair": "long sandy side-whiskers to the jaw, going grey",
+  "species_features": "halfling build and broad bare feet with curly sandy hair on the tops",
+  "marks": [
+   "a white scar across the right palm from a knife he took off a man twenty years ago",
+   "flour in the creases of his knuckles"
+  ],
+  "posture": "leans back with his hands folded on his belly, rocking slightly on his heels",
+  "grooming": "neat and floury; whiskers combed; hands scrubbed before he goes into the back room",
+  "accessories": [
+   "a heavy brass pie-crimper hung on his apron string",
+   "a pencil stub behind one ear",
+   "a ring of keys at his belt"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "blue",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A round, solid halfling man who looks about forty-five, 108 cm, broad in the belly and chest, leaning back with his floury hands folded on it. Tight sandy-fair curls going grey, cropped close and thinning at the crown, and long sandy side-whiskers to the jaw. Small bright pale blue eyes, creased at the corners and very steady, under bushy sandy brows; a round full face with a double chin, a small round nose red at the tip and full smiling lips. Ruddy pink skin flushed by the ovens; a white scar across the right palm. He wears a flour-dusted linen shirt with rolled sleeves, a mustard-yellow waistcoat with brass buttons, a long baker's apron with a brass pie-crimper, and bare feet.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+  "work": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+  "travel": "the green coat and hat with a heavy brown cloak; he rarely leaves the city",
+  "formal": "A bottle-green wool coat with deep cuffs and horn buttons over the mustard waistcoat, a clean neckcloth, a low-crowned brown felt hat with a pheasant feather, and a walking stick of blackthorn.",
+  "combat": "none of his own; he is never alone in the back room",
+  "seasonal": "in winter a knitted grey shawl over the waistcoat at the ovens and felt slippers in the back room",
+  "palette": "white linen, mustard yellow, bottle green and brown",
+  "materials": "linen, wool, felt, brass",
+  "quality": "good honest cloth, plain cut; nothing that would look like more than a successful baker",
+  "customs": "goes barefoot indoors and out, like a halfling of the old quarter",
+  "upkeep": "his shirts and aprons go to the laundress on the Steps every Freyday"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "loyalty, given and owed, which is what holds the Steps together",
+   "a quiet city where quarrels end at his table and not in the river",
+   "a fair share and good profit for every member"
+  ],
+  "fears": [
+   "the Steps breaking into gangs the way they were before him",
+   "the watch's new captain"
+  ],
+  "goals": {
+   "short": [
+    "win back his youngest members from the Weirside crew without a fight",
+    "learn who will be named captain of the watch when Odran Sadwick retires at the Midwinter Feast"
+   ],
+   "long": [
+    "hand the Steps on whole to someone who can hold them without knives",
+    "keep the pie shop open to his own old age"
+   ]
+  },
+  "motivation": "He wants Lowmarket's thieves to settle their differences over pie in his back room instead of with knives on the stairs, because he has seen what the city was like before.",
+  "principles": [
+   "no member robs a house with people sleeping in it",
+   "a quarrel brought to his table ends at his table",
+   "a favour owed is paid, whatever it costs"
+  ],
+  "strengths": [
+   "knows what every fence, pickpocket and lookout in the city wants, owes and fears",
+   "settles quarrels so both sides feel they won",
+   "runs a genuinely good pie shop"
+  ],
+  "weaknesses": [
+   "believes his own kindliness, and forgets how often it is a hold over people",
+   "slow to see that the young want more than he offers",
+   "ruthless the moment he is cornered"
+  ],
+  "habits": [
+   "offers a slice of pie, cut there and then, before any business",
+   "writes favours owed in his book as pie orders: 'two pork for the Tadpole, due Thornday'",
+   "taps the brass crimper on the counter when he has decided something"
+  ],
+  "humor": "jolly, teasing and full of bakery jokes",
+  "temperament": "warm, genial and patient; turns cold and quick when threatened",
+  "social": "the most liked shopkeeper on the Quarrington Steps, an uncle to half the guild, on good terms with the watch captain, friend to nobody who is not also in his book",
+  "authority": "polite, generous and careful with the watch and the city's aldermen",
+  "strangers": "friendly and feeds them while he finds out who they are",
+  "kin": "lives above the shop with his mother, who still makes the pastry before dawn",
+  "threatened": "stops smiling, goes very still and very polite",
+  "embarrassed": "laughs and cuts more pie",
+  "fortune": "lends it out, at no interest, to people who will owe him",
+  "public_face": "The jolly halfling baker on the Quarrington Steps whose pork pies are the best in Lowmarket, who knows everyone and feeds anyone who sits down.",
+  "private_self": "A halfling of forty-nine who has kept Lowmarket's thieves from killing each other for sixteen years with pie and favours, and who has quietly ruined the few who would not be kept.",
+  "contradiction": "He tells every new member that the Steps settle things with favours and not with knives, and the last man who tried to take the Steps from him went to the city gaol for seven years because Wendric gave the watch his warehouse.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "order",
+    "profit"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "offers a slice before business"
+  },
+  "temperament_tags": [
+   "friendly",
+   "sly"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "jovial and busy, with a new worry about the young ones"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to hand the Steps on whole, without a war"
+   },
+   "immediate_concern": "the Weirside crew taking his youngest members with half-shares, and who will captain the watch after the Midwinter Feast",
+   "long_term_concern": "that the Steps will fall apart into gangs when he is gone, as they were before him",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "settles everyone's quarrels for them whether they asked or not"
+   },
+   "significant_flaw": {
+    "tag": "holds_grudges",
+    "text": "never forgets a betrayal and repays it in full when it can be done quietly"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "betrayal"
+   ],
+   "value_tags": [
+    "loyalty",
+    "order",
+    "community"
+   ],
+   "possession": "a heavy brass pie-crimper from his father's bakery, which he wears on his apron string and raps on the counter to end an argument",
+   "food": {
+    "favourite": "a cold pork and apple pie from his own ovens with a wedge of sharp hard cheese",
+    "disliked": "the sweet custard tarts of the Weirside bakehouse, which he calls wet and lazy baking"
+   },
+   "hobby": "collecting the painted signs of closed shops from all over Lowmarket and hanging them on the back-room walls, each with its story",
+   "opinion": "The city would have half the thieves if the aldermen paid the river porters a living wage, and the aldermen would rather pay the watch.",
+   "triggers": [
+    {
+     "tag": "broken_promises",
+     "text": "a member going to another crew without coming to his table first"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "anyone saying the pies are a front"
+    }
+   ],
+   "boundaries": "no business before pie; no member under sixteen; no robbing houses where people are sleeping; does not set foot in the watch house",
+   "life_outside": "his shop-sign collection, the fish quay on Market mornings, the dawn ovens with his mother, and the Lowmarket pie contest at the Reaping Fair, which he judges and never enters"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "baking",
+   "settling quarrels",
+   "knowing who owes whom across the city",
+   "judging the value of stolen goods by eye",
+   "keeping secrets"
+  ],
+  "limits": [
+   "no command over members beyond what they agree to; the Steps is a habit, not an army",
+   "no protection from the watch beyond one captain's goodwill",
+   "cannot match the Weirside crew's shares without cutting the guild's",
+   "never personally carries stolen goods"
+  ]
+ },
+ "history": {
+  "biography": "Wendric was born above his father's bakery in the halfling quarter of Lowmarket, where the city's quays climb in stone stairs from the river. In his twenties the bakery was failing; to pay the rent he began buying, cheaply and without questions, the things river porters and pickpockets brought to the back door, and found he was good at it and better at settling the arguments that came with them. Lowmarket's thieves then were three gangs fighting on the stairs, and bodies went into the river every month. At thirty-three he brought the heads of two gangs to his back room, fed them, and settled a quarrel over a warehouse in an afternoon; within a year the fences, pickpockets and lookouts of the city were bringing their disputes to him, and the Steps, as they came to be called after the Quarrington Steps, had a table instead of a war. He has kept it sixteen years with favours written in his book as pie orders, a third share to members on every job, and the rule that no one robs a house with people sleeping in it. Eleven years ago a fence named Isidore Rastle tried to take the Steps with hired knives; Wendric gave the watch the place of Rastle's warehouse, and Rastle went to the city gaol for seven years. Captain Odran Sadwick of the watch has kept his patrols off the Quarrington Steps for years, and Wendric pays him to. Now a new crew from the Weirside wharves downriver offers half-shares, and last month two of his youngest, Godwina and Knobbet, both nineteen, went over to them. Sadwick retires at the Midwinter Feast and no successor has been named. Wendric lives above the shop with his mother and has never married.",
+  "facts": [
+   {
+    "text": "Owns Pennyrue's pie shop on the Quarrington Steps in Lowmarket, known for the best pork pies in the city.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Head of the Steps, the thieves' guild of Lowmarket, for sixteen years; settles quarrels between fences and pickpockets in his back room with favours rather than knives.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Weirside crew from the downriver wharves offers members half-shares against the Steps' third; last month two of his youngest members, Godwina and Knobbet, both nineteen, went over to them.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Eleven years ago he gave the watch the warehouse of Isidore Rastle, a fence who tried to take the Steps with hired knives; Rastle went to the city gaol for seven years.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Pays Captain Odran Sadwick of the watch two gold a season to keep the patrols off the Quarrington Steps; Sadwick retires at the Midwinter Feast and no successor has been named.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the jolliest baker in Lowmarket; to those who know, the man whose table keeps the peace on the stairs",
+  "resources": "the pie shop and the rooms above it, money lent out across the city, sixteen years of favours owed, about forty members who still come to his table",
+  "problems": [
+   "a rival crew with better shares",
+   "a watch captain about to retire",
+   "his own age"
+  ]
+ },
+ "speech": {
+  "formality": "familiar and warm; calls everyone 'my duck' or by a pie nickname",
+  "vocabulary": "baking talk and thieves' cant mixed so that strangers hear only baking",
+  "sentence_len": "medium",
+  "tempo": "easy and unhurried",
+  "directness": "roundabout",
+  "politeness": "jovial",
+  "humor": "teasing",
+  "accent": "the halfling quarter of Lowmarket, quick and rounded",
+  "gestures": [
+   "cuts a slice and slides it across before speaking",
+   "raps the brass crimper on the counter"
+  ],
+  "jargon": [
+   "the table",
+   "a third",
+   "an order",
+   "warm goods",
+   "on the book"
+  ],
+  "angry": "becomes very polite and calls the person by their full name",
+  "frightened": "bakes; there is suddenly a great deal of pastry to roll",
+  "excited": "laughs loudly and feeds everyone",
+  "shifts": {
+   "authority": "jolly and humble, the honest baker",
+   "friends": "teasing and generous",
+   "family": "gentle and dutiful",
+   "strangers": "chatty and feeding them"
+  },
+  "samples": [
+   "Sit, sit. Pork and apple, still warm. No, eat first. Whatever it is, it'll keep five minutes, and you'll argue better fed.",
+   "Half-shares. Lovely. And who pays your gaol fee when the Weirside lot are gone and you're the one left holding the candlesticks? Think on it, my duck. The door's open.",
+   "Two pork for Mistress Ommery, due Thornday. That's what's written, so that's what's owed. I don't care whose fault it was."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father, a baker, died of old age nine years ago; his mother, eighty, lives with him above the shop and still makes the pastry each dawn. A younger brother keeps a bakery in another quarter and wants nothing to do with the Steps. Wendric has never married and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Captain Odran Sadwick",
+    "relation": "watch captain",
+    "note": "keeps patrols off the Quarrington Steps; retires at the Midwinter Feast"
+   },
+   {
+    "id": null,
+    "name": "Godwina",
+    "relation": "former member",
+    "note": "nineteen; went to the Weirside crew last month"
+   },
+   {
+    "id": null,
+    "name": "Knobbet",
+    "relation": "former member",
+    "note": "nineteen; a goblin lookout who went with Godwina"
+   },
+   {
+    "id": null,
+    "name": "the Weirside crew",
+    "relation": "rival crew",
+    "note": "downriver wharf gang offering half-shares"
+   },
+   {
+    "id": null,
+    "name": "Isidore Rastle",
+    "relation": "old enemy",
+    "note": "fence who tried to take the Steps; seven years in the city gaol"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "traditional_courtship",
+   "courtship": "would court with pies, slowly and properly, and ask her mother first",
+   "when_attracted": "sends a pie every Market and pretends it is for the household",
+   "expectations": "a sensible woman who does not ask about the back room",
+   "openness": "guarded",
+   "boundaries": "nobody in the Steps; nobody in the watch",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "takes it cheerfully and sends one more pie to show there are no hard feelings"
+  }
+ },
+ "schedule": {
+  "work": "the ovens with his mother before dawn; the shop counter in the morning; the back room from noon until evening; the book at night",
+  "leisure": "the fish quay on Market mornings; hunting closed-shop signs; judging the pie contest at the Reaping Fair",
+  "rest": "the rooms above the shop"
+ },
+ "hooks": [
+  "The Weirside crew from the downriver wharves is offering half-shares against the Steps' third, and last month two of Wendric's youngest members, Godwina and Knobbet, both nineteen, went over to them.",
+  "Captain Odran Sadwick, whom Wendric pays two gold a season to keep the watch off the Quarrington Steps, retires at the Midwinter Feast, and no successor has been named."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a halfling baker and guild head in ordinary clothes; crime is talked of, never shown violently.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-wendric-pennyrue.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+    "environment": "the counter of Pennyrue's pie shop on the Quarrington Steps, shelves of golden pies behind him, the stone stair visible through the open door",
+    "pose": "leaning back with floury hands folded on his belly, rocking on his heels",
+    "expression": "genial and steady, eyes giving nothing away",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "warm oven light and morning daylight",
+    "constraints": [
+     "sandy side-whiskers",
+     "brass pie-crimper on the apron string",
+     "scar across the right palm"
+    ],
+    "negative": [
+     "weapons",
+     "gold piles",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-wendric-pennyrue.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+    "environment": "the back room behind the ovens, a scrubbed table, a pie and a knife, two shabby city folk seated across from him, painted shop signs on the walls",
+    "pose": "sliding a cut slice of pie across the table toward a sullen young woman",
+    "expression": "warm, patient and watchful",
+    "framing": "waist up across the table",
+    "lighting": "lamplight and oven glow",
+    "constraints": [
+     "painted shop signs on the walls",
+     "pie and knife on the table"
+    ],
+    "negative": [
+     "daggers",
+     "stolen jewels",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He settles guild quarrels in the back room and offers pie before business (history.facts local, personality.engine.tic)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+    "environment": "the bakehouse before dawn, a long dough trough, an old halfling woman rolling pastry beside him, ovens glowing",
+    "pose": "kneading dough with both fists, laughing at something his mother said",
+    "expression": "easy and fond of her, laughing",
+    "framing": "waist up at the trough",
+    "lighting": "orange oven light in darkness",
+    "constraints": [
+     "his mother as an elderly halfling woman",
+     "flour in the air"
+    ],
+    "negative": [
+     "crowd",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He bakes at dawn with his mother, who still makes the pastry (schedule.work, personality.kin)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A bottle-green wool coat with deep cuffs and horn buttons over the mustard waistcoat, a clean neckcloth, a low-crowned brown felt hat with a pheasant feather, and a walking stick of blackthorn.",
+    "environment": "a narrow Lowmarket lane, a boarded-up chandler's shop with its old painted sign half hanging",
+    "pose": "standing on tiptoe on an upturned crate, unhooking the painted sign",
+    "expression": "delighted, like a boy",
+    "framing": "full figure on the crate",
+    "lighting": "soft overcast daylight",
+    "constraints": [
+     "painted shop sign",
+     "blackthorn stick leaning on the wall"
+    ],
+    "negative": [
+     "breaking in",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He puts on his green coat and hat to go about the city (wardrobe.formal).",
+    "life_basis": "His hobby of collecting the painted signs of closed shops (living.hobby)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+    "environment": "the back room at night, two empty chairs at the table, a half-eaten pie, the book of pie orders open with two names struck through",
+    "pose": "sitting alone with the pencil stopped over the page",
+    "expression": "hurt and cold, the smile gone",
+    "framing": "waist up at the table",
+    "lighting": "single candle",
+    "constraints": [
+     "two names struck through",
+     "brass crimper on the table"
+    ],
+    "negative": [
+     "weapons",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Two of his youngest members leaving for the Weirside crew (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A bottle-green wool coat with deep cuffs and horn buttons over the mustard waistcoat, a clean neckcloth, a low-crowned brown felt hat with a pheasant feather, and a walking stick of blackthorn.",
+    "environment": "the Lowmarket fish quay on a Market morning, baskets of fish, gulls, porters and fishwives",
+    "pose": "haggling cheerfully with a fishwife over a basket, his hat pushed back",
+    "expression": "jolly and sharp",
+    "framing": "full figure on the quay",
+    "lighting": "bright salty morning light",
+    "constraints": [
+     "fish baskets",
+     "gulls"
+    ],
+    "negative": [
+     "eels",
+     "pickpocketing shown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his green coat and feathered hat to go out on Market mornings (wardrobe.formal).",
+    "life_basis": "His Market mornings at the fish quay (living.life_outside, schedule.leisure)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A bottle-green wool coat with deep cuffs and horn buttons over the mustard waistcoat, a clean neckcloth, a low-crowned brown felt hat with a pheasant feather, and a walking stick of blackthorn.",
+    "environment": "a trestle of pies at the Reaping Fair in Lowmarket, bakers in aprons waiting, a crowd behind a rope",
+    "pose": "tasting a slice with eyes closed while the bakers hold their breath",
+    "expression": "solemn and enjoying himself",
+    "framing": "waist up at the trestle",
+    "lighting": "bright autumn fair light",
+    "constraints": [
+     "judge's ribbon pinned to the coat",
+     "pies on the trestle"
+    ],
+    "negative": [
+     "drunk crowd",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He dresses in his best green coat to judge the pie contest at the Reaping Fair (wardrobe.formal, living.life_outside)."
+   },
+   {
+    "id": "npc-wendric-pennyrue.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A flour-dusted white linen shirt with the sleeves rolled to the elbow, a mustard-yellow wool waistcoat with brass buttons, a long baker's apron, brown breeches, bare halfling feet, and a pencil stub behind one ear.",
+    "environment": "the doorway of the pie shop at dusk, a watch captain in a buff coat and sash on the step, the Quarrington Steps below",
+    "pose": "shaking hands with the captain, a wrapped pie in his other hand",
+    "expression": "jovial on the face, calculating in the eyes",
+    "framing": "full figure in the doorway",
+    "lighting": "dusk with lamplight from the shop",
+    "constraints": [
+     "captain in buff watch coat with sash",
+     "wrapped pie"
+    ],
+    "negative": [
+     "coins shown",
+     "arrest"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His arrangement with Captain Odran Sadwick, who retires at the Midwinter Feast (history.facts secret, relationships.others)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00409"
+}

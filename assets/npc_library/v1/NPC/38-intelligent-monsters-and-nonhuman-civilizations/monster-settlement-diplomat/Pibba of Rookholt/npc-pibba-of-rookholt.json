@@ -1,0 +1,569 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-pibba-of-rookholt",
+ "status": "complete",
+ "identity": {
+  "full_name": "Pibba of Rookholt",
+  "preferred_name": "Pibba",
+  "titles": [],
+  "pronunciation": "PIB-ba of ROOK-holt",
+  "aliases": [
+   "the Loud One (Blenkett market)",
+   "Market-mouth (Rookholt warren)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 28,
+  "life_stage": "young_adult",
+  "species": "goblin",
+  "culture": "goblin warren on a human border, envoy at the border market",
+  "origin": "Rookholt, a free goblin warren of about two hundred in a cave-riddled limestone hill on the human border",
+  "social_class": "working; a warren goblin chosen to speak for it, paid in the warren's shared pot",
+  "class_band": "working",
+  "occupation": "envoy and market-speaker of Rookholt warren at the Stone Cross border market",
+  "roles": [
+   "s38-monster-settlement-diplomat"
+  ],
+  "engine_role": null,
+  "faction": "Rookholt warren, under its boss Gritch and the warren elders",
+  "languages": [
+   "Goblin",
+   "Common",
+   "the border villages' dialect"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "village"
+   ],
+   "site": "the Stone Cross border market on the last Market day of each month, and Rookholt warren the rest of the time",
+   "availability": "the Stone Cross market from dawn to dusk on the last Market day of each month; the warren's cook-fire cave most evenings; the three villages' gates when there is a quarrel",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 28,
+  "height_cm": 112,
+  "build": "wiry and quick, narrow-shouldered, all tendon",
+  "body_build": "slight",
+  "proportions": "long arms, long fingers, long ears, big bare feet",
+  "skin": "yellow-green, darker olive at the elbows and knuckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "shoulder length when loose",
+   "texture": "coarse and frizzed",
+   "style": "piled on top of her head and tied with a strip of red rag, wisps everywhere"
+  },
+  "eyes": {
+   "color": "bright yellow-amber",
+   "shape": "very large and round night-eyes with wide pupils"
+  },
+  "face": {
+   "structure": "triangular, wide at the cheekbones and sharp at the chin",
+   "brows": "sparse and very expressive",
+   "nose": "small and upturned",
+   "lips": "wide, showing sharp small teeth when she grins",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "goblin: long pointed ears that swivel toward sound, yellow-green skin, large night-eyes, sharp small teeth",
+  "marks": [
+   "three brass rings in each long ear",
+   "a pale burn scar on the back of the left hand from a market brazier"
+  ],
+  "posture": "stands on a crate or a cart-tail to be level with the people she is talking to, hands on hips",
+  "grooming": "clean for a warren goblin and proud of it; rag in her hair changed for market days",
+  "accessories": [
+   "three brass rings in each ear",
+   "a tally board of notched wood on her belt",
+   "a patchwork coat"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A wiry goblin woman of twenty-eight, 112 cm, narrow-shouldered and all tendon, standing on a crate with her hands on her hips. Coarse black frizzed hair piled on her head and tied with a strip of red rag, wisps everywhere. Very large round bright yellow-amber night-eyes, sparse expressive brows, a small upturned nose, a wide mouth showing sharp small teeth, and a triangular face sharp at the chin. Long pointed ears with three brass rings in each and yellow-green skin. She wears a long patchwork coat of salvaged cloths with mismatched brass buttons over a leather tunic, a notched tally board at her belt, and goes barefoot.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short sleeveless leather tunic over a striped shirt with the sleeves cut off, the cut-down trousers rolled to the knee, bare feet, the brass ear-rings, and her hair tied up with a strip of red rag.",
+  "work": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+  "travel": "the patchwork coat and a hood made from a flour sack",
+  "formal": "the patchwork coat with every button polished and a clean red rag, which is as formal as the warren gets",
+  "combat": null,
+  "seasonal": "a sheepskin traded off a Blenkett shepherd, worn under the patchwork coat in winter",
+  "palette": "red, ochre, blue, stripes and brass",
+  "materials": "salvaged wool and linen, leather, brass",
+  "quality": "salvage, sewn carefully, and deliberately loud",
+  "customs": "every patch on the coat is a cloth some family of the warren gave her for the market, as a warren speaker's coat should be",
+  "upkeep": "adds a patch whenever a family brings one"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 2,
+   "honesty": 0,
+   "caution": -1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 1,
+   "sociability": 2
+  },
+  "values": [
+   "the warren and its kin, who eat together or not at all",
+   "a fair bargain at the market, counted in good coin and weighed in front of everyone",
+   "the warren's freedom to walk its own paths without snares"
+  ],
+  "fears": [
+   "a village headman deciding goblins are a pest and the warren being smoked out, as the old clearances did",
+   "standing in the market and having no one listen"
+  ],
+  "goals": {
+   "short": [
+    "stare down Headman Dunmoss of Ingleby at his first market day",
+    "get a written charter for the Stone Cross market signed by all three headmen before the Reaping Fair"
+   ],
+   "long": [
+    "a charter the warren's grandchildren can point at",
+    "a market where a goblin's weight is believed without a second weighing"
+   ]
+  },
+  "motivation": "She wants the warren's place at the market written down and witnessed, because she has learned that whatever is only remembered by the big folk is forgotten the first time it costs them something.",
+  "principles": [
+   "weigh it in front of everyone",
+   "never take the first offer, never make the last",
+   "the warren eats together, so the warren bargains together"
+  ],
+  "strengths": [
+   "quick with numbers and faces",
+   "impossible to bluff and loud enough to be heard over a market",
+   "knows every trader of the three villages by name"
+  ],
+  "weaknesses": [
+   "picks fights she could walk round",
+   "too sure of herself to wait",
+   "treats every quiet moment as a loss"
+  ],
+  "habits": [
+   "repeats the other side's offer back, louder",
+   "climbs onto something to talk to anyone taller",
+   "notches every agreed price on her tally board in front of the buyer"
+  ],
+  "humor": "loud, quick and teasing, aimed at whoever is trying to cheat her",
+  "temperament": "bold, loud and fearless; enjoys an argument the way some people enjoy a dance",
+  "social": "known to every trader at the Stone Cross; the warren's favourite noise; respected by Blenkett's headwoman, hated by Ingleby's new headman",
+  "authority": "answers to Gritch and the elders, and argues with them as loudly as with anyone",
+  "strangers": "sizes them up out loud",
+  "kin": "lives in her mother's family alcove in the warren and shares the pot with forty cousins",
+  "threatened": "gets louder and climbs higher",
+  "embarrassed": "laughs and makes it a joke against herself before anyone else can",
+  "fortune": "puts it in the warren's pot and keeps one brass button",
+  "public_face": "Pibba of Rookholt, the loud goblin in the patchwork coat who sets the warren's prices at the Stone Cross and cannot be bluffed.",
+  "private_self": "A young envoy who has kept a fragile market going for four years on noise and nerve and is quietly afraid that noise is all she has.",
+  "contradiction": "She tells the warren that nothing the big folk only remember can be trusted and that it must have a written charter, yet she herself cannot read more than numbers and her own name, and would have to trust a village scribe to write it.",
+  "engine": {
+   "values": [
+    "family",
+    "profit",
+    "freedom"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "suspicious",
+   "tic": "repeats offers back louder"
+  },
+  "temperament_tags": [
+   "bold",
+   "assertive"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "keyed up, cheerful and combative, never quite sitting down"
+   },
+   "ambition": {
+    "tag": "security",
+    "text": "a written charter that keeps the warren's place at the market"
+   },
+   "immediate_concern": "Ingleby's new headman Dunmoss has called the warren vermin and set snares on its paths, and he comes to the next market",
+   "long_term_concern": "that one bad headman can end the market and the warren with it",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "says exactly what she thinks of a price, a person or a headman, to his face"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "would rather win an argument than keep a friend, and has lost the warren goodwill it needed that way"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "harm_to_children"
+   ],
+   "value_tags": [
+    "community",
+    "fairness",
+    "independence"
+   ],
+   "possession": "her patchwork market coat, every patch given by a different family of the warren",
+   "food": {
+    "favourite": "white cave mushrooms fried on a shovel blade over the cook-fire with a scrap of bacon",
+    "disliked": "mint in anything, because the warren burns it to drive out fleas and it tastes to her of flea-smoke"
+   },
+   "hobby": "leading the warren's call-and-answer shouting songs at the cook-fire in the evenings",
+   "opinion": "A village headman is just a goblin boss with a bigger pot and a smaller memory.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being talked over or talked down to because of her height"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "a trader claiming the warren's weights are short"
+    }
+   ],
+   "boundaries": "never sells below the warren's agreed price; never lets anyone weigh goblin goods out of sight; never speaks for the warren on anything the elders have not given her",
+   "life_outside": "the warren's cook-fire and its songs, her mother's family alcove, rat-catching days in the villages' barns, and the long walk to the Stone Cross"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "haggling and fast reckoning",
+   "weights, measures and the market's prices",
+   "reading faces and bluffs",
+   "carrying a crowd's attention",
+   "rat-catching"
+  ],
+  "limits": [
+   "speaks only for prices and the market; a treaty or charter needs the elders' marks",
+   "reads only numbers and her own name",
+   "no standing in any village court"
+  ]
+ },
+ "history": {
+  "biography": "Pibba was born in Rookholt, a free warren of about two hundred goblins in a cave-riddled limestone hill on the human border, and grew up shouting over forty cousins at the cook-fire. The warren lives on what it scavenges, the white mushrooms it grows in the caves, salvaged copper and iron, and rat-catching for the three villages below the hill: Blenkett, Ingleby and Otterburn. Every month on the last Market day the warren and the villages trade at the Stone Cross, a border market at a crossroads. Four years ago the old market-speaker went blind, and Gritch, the warren boss, and the elders chose Pibba because she was the loudest goblin in Rookholt and could count faster than any of them. She has kept the market going since: setting prices, weighing in public, out-shouting cheats and getting the villages used to the warren's coats in the crowd. Blenkett's headwoman deals fairly. This autumn Ingleby chose a new headman, Dunmoss, who has called the warren vermin and set snares on its paths, and the next market is the first he will attend. Pibba wants a written charter for the market before the Reaping Fair; Gritch and the elders say a mark on paper gives the big folk a hook in the warren.",
+  "facts": [
+   {
+    "text": "Market-speaker of Rookholt warren for four years; sets the warren's prices with Blenkett, Ingleby and Otterburn at the Stone Cross market on the last Market day of each month.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Ingleby's new headman, Dunmoss, has called the Rookholt goblins vermin and set snares on the warren's paths; the next market day is the first he will attend.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Wants a written charter for the Stone Cross market signed by all three headmen before the Reaping Fair; Gritch and the warren elders say putting the warren's mark on paper gives the big folk a hook in it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Otterburn's miller has begun buying the warren's cave mushrooms from two goblin families at his back door, below the price Pibba holds out for at the market.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the loud goblin of the Stone Cross: hard to cheat and impossible to ignore",
+  "resources": "the warren's goods to trade and its trust, her tally board, her coat",
+  "problems": [
+   "a hostile headman",
+   "elders who will not mark paper",
+   "warren families selling round her"
+  ]
+ },
+ "speech": {
+  "formality": "informal and loud",
+  "vocabulary": "market numbers, weights and warren slang; village insults in three dialects",
+  "sentence_len": "short",
+  "tempo": "fast",
+  "directness": "very direct",
+  "politeness": "cheeky; polite only on purpose",
+  "humor": "loud teasing",
+  "accent": "a warren accent, clicking on the hard consonants, louder than it needs to be",
+  "gestures": [
+   "climbs onto a crate or cart-tail",
+   "slaps the tally board"
+  ],
+  "jargon": [
+   "the pot",
+   "a short weight",
+   "the Cross",
+   "big folk",
+   "the elders' mark"
+  ],
+  "angry": "louder, higher and with more numbers",
+  "frightened": "louder still, and she will not show it any other way",
+  "excited": "talks over herself and laughs",
+  "shifts": {
+   "authority": "argues with Gritch as with a cousin",
+   "friends": "shouting, songs and teasing",
+   "family": "bossy and fond",
+   "strangers": "loud and appraising"
+  },
+  "samples": [
+   "Six copper the sack? Six? Six copper the sack, he says! Hear that, Blenkett? He wants our mushrooms for six!",
+   "Weigh it here. On the stone. Where everyone can see your thumb.",
+   "Vermin, is it, Headman? Then who's been catching your rats for four winters? Count the tails, I kept them."
+  ],
+  "style": "loud"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her mother and her mother's sisters' families share an alcove in Rookholt warren with forty cousins; her father lives in the same warren and is on good terms. Goblin kin are not marked in names; all are of Rookholt. She has never partnered and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Gritch of Rookholt",
+    "relation": "warren boss",
+    "note": "chose her as market-speaker; will not put the warren's mark on paper"
+   },
+   {
+    "id": null,
+    "name": "Dunmoss",
+    "relation": "hostile headman",
+    "note": "the new headman of Ingleby; has called the warren vermin and set snares"
+   },
+   {
+    "id": null,
+    "name": "the headwoman of Blenkett",
+    "relation": "fair trading partner",
+    "note": "deals honestly at the Stone Cross"
+   },
+   {
+    "id": null,
+    "name": "the miller of Otterburn",
+    "relation": "undercutting buyer",
+    "note": "buys cave mushrooms from warren families at his back door"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "unconventional"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "would out-shout and out-bargain them in front of the whole warren and call it courting",
+   "when_attracted": "argues with them more and louder, and saves them the best mushrooms",
+   "expectations": "someone who can keep up and does not mind sharing a pot with forty cousins",
+   "openness": "open",
+   "boundaries": "nobody who would take her from the warren; nobody she has to bargain against at the Cross",
+   "jealousy": "moderate",
+   "marriage_interest": "undecided",
+   "rejection": "laughs loudly and tells everyone the price was too high anyway"
+  }
+ },
+ "schedule": {
+  "work": "the Stone Cross market from dawn to dusk on the last Market day of each month; the days before, gathering the warren's goods and agreeing its prices with the elders",
+  "leisure": "the cook-fire songs in the evenings; rat-catching days in the villages' barns",
+  "rest": "her mother's family alcove in Rookholt warren"
+ },
+ "hooks": [
+  "Ingleby's new headman, Dunmoss, has called the Rookholt goblins vermin and set snares on the warren's paths, and the next market day is the first he will attend.",
+  "Pibba wants a written charter for the Stone Cross market signed by all three headmen before the Reaping Fair, and Gritch and the warren elders say putting the warren's mark on paper gives the big folk a hook in it.",
+  "Otterburn's miller has begun buying Rookholt's cave mushrooms from two goblin families at his back door, below the price Pibba holds out for at the market."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin trader in a loud patchwork coat at a market; no violence or suggestive content. Bold and loud, but not vain or showy in body.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-pibba-of-rookholt.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+    "environment": "the Stone Cross border market at a crossroads, an old stone cross, human traders' stalls and carts, goblins with sacks of white mushrooms and salvaged copper",
+    "pose": "standing on an upturned crate with her hands on her hips, level with a human trader",
+    "expression": "a wide sharp-toothed grin, daring him",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "bright market-day sunlight",
+    "constraints": [
+     "patchwork coat with mismatched brass buttons",
+     "three brass rings in each ear",
+     "red rag in her hair"
+    ],
+    "negative": [
+     "child",
+     "monster",
+     "weapons",
+     "squalor"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+    "environment": "a set of scales on a flat stone at the market, sacks of mushrooms, a human trader and onlookers gathered",
+    "pose": "pointing at the scale pan, her other hand slapping the tally board",
+    "expression": "fierce, mid-shout",
+    "framing": "full figure at the scales",
+    "lighting": "midday light",
+    "constraints": [
+     "real balance scales",
+     "notched tally board"
+    ],
+    "negative": [
+     "fighting",
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Weighing the warren's goods in public at the Stone Cross (identity.occupation, personality.principles)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short sleeveless leather tunic over a striped shirt with the sleeves cut off, the cut-down trousers rolled to the knee, bare feet, the brass ear-rings, and her hair tied up with a strip of red rag.",
+    "environment": "the warren's cook-fire cave, shored with salvaged planks and lit by mismatched lamps, many goblins of all ages round a big pot",
+    "pose": "sitting on a crate stirring the pot with a long spoon, talking over her shoulder",
+    "expression": "easy and fond, laughing",
+    "framing": "full figure by the pot",
+    "lighting": "warm firelight and lamplight",
+    "constraints": [
+     "goblins as ordinary families",
+     "salvaged lamps"
+    ],
+    "negative": [
+     "filth",
+     "monster lair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In the warren she wears her plain tunic and cut-down trousers (wardrobe.everyday).",
+    "life_basis": "The warren's shared pot and her family's alcove (personality.kin, values)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short sleeveless leather tunic over a striped shirt with the sleeves cut off, the cut-down trousers rolled to the knee, bare feet, the brass ear-rings, and her hair tied up with a strip of red rag.",
+    "environment": "the cook-fire cave at night, goblins in a ring clapping, shadows on the rock",
+    "pose": "standing on a barrel with her arms raised, leading a shouting song",
+    "expression": "joyful, mouth wide open",
+    "framing": "full figure on the barrel",
+    "lighting": "leaping firelight",
+    "constraints": [
+     "ordinary goblin families singing",
+     "no weapons"
+    ],
+    "negative": [
+     "ritual",
+     "sacrifice"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Evening at the warren in her everyday tunic (wardrobe.everyday).",
+    "life_basis": "Leading the call-and-answer shouting songs at the cook-fire (living.hobby)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+    "environment": "a path through scrubby hillside, a snare of cord set across it, the warren's hill behind",
+    "pose": "crouched over the snare, holding the cord in two fingers",
+    "expression": "cold anger, ears flat back",
+    "framing": "full figure on the path",
+    "lighting": "grey morning light",
+    "constraints": [
+     "snare with nothing in it",
+     "same coat and ear-rings"
+    ],
+    "negative": [
+     "dead animal",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Ingleby's headman setting snares on the warren's paths (history.facts local, living.immediate_concern)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+    "environment": "the gate of Blenkett village, a stout human headwoman in an apron, a cart of sacks between them",
+    "pose": "on the cart-tail, shaking the headwoman's hand over a sack",
+    "expression": "satisfied, a business grin",
+    "framing": "full figure on the cart",
+    "lighting": "afternoon light",
+    "constraints": [
+     "the headwoman as an ordinary village woman"
+    ],
+    "negative": [
+     "violence",
+     "crowds jeering"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her fair dealings with Blenkett's headwoman (relationships.others, personality.social)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sheepskin worn under the patchwork coat, a flour-sack hood with eye-slits rolled up, cut-down trousers tucked into straw-stuffed rag wrappings on her feet.",
+    "environment": "the road to the Stone Cross in winter, snow on the hedges, a line of goblins with sacks behind her",
+    "pose": "striding at the head of the line, hood rolled up, shouting back to someone",
+    "expression": "cheerful and cold-nosed",
+    "framing": "full figure on the road",
+    "lighting": "flat winter light",
+    "constraints": [
+     "same coat and ear-rings",
+     "sheepskin under the coat"
+    ],
+    "negative": [
+     "summer",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In winter she wears a traded sheepskin and a sack hood under the coat (wardrobe.seasonal, wardrobe.travel)."
+   },
+   {
+    "id": "npc-pibba-of-rookholt.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long patchwork coat sewn from a dozen salvaged cloths, red, ochre, blue and striped, with brass buttons that do not match, over a short leather tunic, a broad belt hung with a tally board and a purse, wide trousers cut down from a human's, bare feet, and three brass rings in each long ear.",
+    "environment": "the Stone Cross on a market day, a big human headman in a good coat glaring, the crowd turned to watch, the old stone cross behind",
+    "pose": "standing on top of the cross's stepped base, taller than the headman for once, tally board held up",
+    "expression": "triumphant defiance",
+    "framing": "full figure on the steps",
+    "lighting": "bright sun",
+    "constraints": [
+     "the headman shown side-on",
+     "no weapons drawn"
+    ],
+    "negative": [
+     "fight",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her goal of staring down Headman Dunmoss at his first market day (goals.short, history.facts local)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

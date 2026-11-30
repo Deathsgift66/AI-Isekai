@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-brodwin-mosswick",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:35:02+00:00",
+ "content_hash": "2a0267c5be545538a9700a0a52ce80af4b6c88246e29bd77b9595329f368279c",
+ "contracts": {
+  "s20-traveling-food-critic": "eca8e0f317bdf29a51c014b8555cdecbecfc1efea5e8e2c2ce6fbb10b4f08e14"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 31 + 27 = 58 holds. Signature shows a five-loaf inn that fact 0 says has never existed (aspirational, priority 5); deducted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-traveling-food-critic": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Author of Mosswick's Road Table for 27 years, one to five loaves, sold in the vales (facts[0]); the Brookmallow slander claim and the ostler's boy (facts[1-3]).",
+   "source_standard_evidence": "Jovial halfling regional food expert motif: merry at table, cruel on the page, walks the vales this year.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 4,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

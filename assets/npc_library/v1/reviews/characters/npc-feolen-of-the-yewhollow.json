@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-feolen-of-the-yewhollow",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:35:36+00:00",
+ "content_hash": "2e861866bf55835cde01358d348075ba7b12903ec81c3d0204e51a43060b3113",
+ "contracts": {
+  "s30-puppeteer": "d6c5a8b6dddd5317b59f4eff39cd691dbc70714712449d551e932c28c2811421"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-puppeteer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Travelling puppeteer playing hand-puppet comedies from a fold-out booth at the river-kingdom fairs, three shows an afternoon (occupation, schedule.work).",
+   "source_standard_evidence": "Wood elf traveling puppeteer: twelve years away from the Yewhollow (facts[0]); Prior Swillwell, Gobey's threat and the grove-keeper naming backed by facts[1]-[4]. Premise flag with Tolly Pottinger adjudicated: shares only the role.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kobbi-of-ladlebank",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:42:03+00:00",
+ "content_hash": "05f36649dd7b2e160ea3ba51ca5a9f9dd89aeb5f21a4309ec645473207fd4f21",
+ "contracts": {
+  "s38-goblin-civilian": "54d5bc08066dca34c76c4881d3bc715d90efceaa6f0ba1c64300da328f59b048"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Darvel->Sandor->Hemmeck Prockett (CLEAR, unique, no franchise echo) in goals, concern, facts, others, hooks; pitch timeline consistent (five years unofficial, three at the given pitch)."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "pot, pan and bucket mender with a Market stall on Ashlecombe green; Has mended pots, pans and buckets on Ashlecombe green every Market for eight years, taking payment in food: for five years at the edge of the green without leave, and for the last three at a pitch the village gave her.",
+   "source_standard_evidence": "Motif 4 'repair worker' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-snabbik-of-underspan",
+ "status": "complete",
+ "identity": {
+  "full_name": "Snabbik of Underspan",
+  "preferred_name": "Snabbik",
+  "titles": [
+   "Keeper of the Gadbridge tolls"
+  ],
+  "pronunciation": "SNAB-bik of UN-der-span",
+  "aliases": [
+   "Chalky (Gadbridge carters)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 31,
+  "life_stage": "adult",
+  "species": "goblin",
+  "culture": "goblin warren under a town bridge, toll keeper",
+  "origin": "Underspan, the goblin warren in the dry arches under the east end of the Gadbridge, a stone bridge over the river at the town of Gadbridge",
+  "social_class": "poor; a council-appointed toll keeper paid a share of the takings",
+  "class_band": "poor",
+  "occupation": "toll keeper of the Gadbridge for the Gadbridge town council",
+  "roles": [
+   "s27-bridge-toll-keeper"
+  ],
+  "engine_role": "gate warden",
+  "faction": "the Gadbridge town council (as its appointee); the Underspan warren",
+  "languages": [
+   "Common",
+   "Goblin warren-cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the east end of the Gadbridge, a five-arch stone bridge, with his bed in the first dry arch beneath it",
+   "availability": "at the toll chain on the bridge from the dawn bell to full dark every day but Restday morning; under the first arch at night",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 31,
+  "height_cm": 112,
+  "build": "wiry and narrow, all elbows and knees, with a slight forward hunch",
+  "body_build": "slight",
+  "proportions": "long thin arms, big hands with long knuckly fingers, long narrow feet",
+  "skin": "grey-green goblin skin, paler on the belly of the throat and dusted white with chalk at the fingertips",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short tufts",
+   "texture": "wiry",
+   "style": "a stiff black crest down the middle of his head, the sides cropped close by his own knife"
+  },
+  "eyes": {
+   "color": "yellow-amber",
+   "shape": "large, round night-eyes with a quick sideways flick"
+  },
+  "face": {
+   "structure": "narrow and triangular, wide at the eyes and pointed at the chin",
+   "brows": "sparse and black, very mobile",
+   "nose": "long and thin, hooked at the tip",
+   "lips": "wide and thin over small pointed teeth",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "long goblin ears that stand out sideways and twitch at the sound of wheels, large night-eyes, small sharp teeth",
+  "marks": [
+   "a dark mottled birthmark like a spilled drop of ink above his right eye",
+   "chalk always ground into the fingertips"
+  ],
+  "posture": "crouches on the bridge parapet rather than standing beside it, chin on his knees",
+  "grooming": "washes in the river every morning and is chalky again by noon",
+  "accessories": [
+   "the town's tin bridge badge on his lapel",
+   "a stub of white chalk behind one ear",
+   "a coin pouch on a strap across the chest",
+   "a heavy brass lantern hung on a hook beside the chain"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "birthmark"
+  },
+  "master": "A wiry, narrow goblin man of thirty-one, 112 cm, all elbows and knees, crouched on a stone bridge parapet. A stiff black crest of wiry hair runs down the middle of his cropped head; long ears stand out sideways. Large round yellow-amber night-eyes under sparse, mobile black brows, and a dark mottled birthmark above the right eye. A narrow triangular face with a long hooked nose and a wide thin mouth over small pointed teeth. Grey-green skin, chalk ground white into the long fingertips. He wears a patched blue-grey wool coat cut down from a watchman's, a tin bridge badge on the lapel, a knitted waistcoat, rolled canvas trousers and bare feet, with chalk behind one ear.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+  "work": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+  "travel": "he does not travel; for errands in town he puts on the coat and the borrowed shoes",
+  "formal": "The same blue-grey coat brushed and buttoned to the throat, a clean linen neckcloth, borrowed shoes a size too big, and the tin badge polished.",
+  "combat": "none; a long iron-hooked boat pole for hooking things out of the river, which he waves at anyone who rushes the chain",
+  "seasonal": "in winter two waistcoats, rags wound round his feet and an old horse blanket over his shoulders in the arch",
+  "palette": "blue-grey, brown, tin and chalk white",
+  "materials": "wool, canvas, leather",
+  "quality": "cast-offs, patched with whatever he fishes out of the river",
+  "customs": "keeps his tally in Underspan chalk-marks that only warren goblins read, and wipes it every Restday morning",
+  "upkeep": "patches his own coat with river finds"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 1,
+   "sociability": 1
+  },
+  "values": [
+   "every coin the board allows, counted to the copper, and his tenth of it",
+   "his standing with the council, which keeps him the post",
+   "a roof and a door of his own, free of the arch",
+   "the Underspan warren, which crossed the bridge free before there was a goblin at the chain"
+  ],
+  "fears": [
+   "being found out and losing the bridge to a human appointee",
+   "another spring flood in the arch"
+  ],
+  "goals": {
+   "short": [
+    "make this year's takings top last year's forty-one gold so the council grants leave for a tollhouse",
+    "find the two gold he is short without charging his own warren"
+   ],
+   "long": [
+    "a stone tollhouse with a door, a stove and a bed off the ground at the east end of the bridge",
+    "be the first goblin in Gadbridge with a house the council built"
+   ]
+  },
+  "motivation": "He wants a house above the river, built by the council that pays him, so that nobody can call him the goblin under the bridge again.",
+  "principles": [
+   "the board binds every stranger; Underspan crosses free",
+   "a carter who argues pays the full toll",
+   "never take a coin from a child or a priest"
+  ],
+  "strengths": [
+   "counts quickly and remembers every regular carter, their load and their usual excuse",
+   "knows every stone of the bridge and reports cracks before the masons see them",
+   "talks a queue into patience"
+  ],
+  "weaknesses": [
+   "lets his own kin through the chain free and calls it fair",
+   "boasts about his cleverness to people who can repeat it",
+   "cannot leave a puzzle or a lost thing alone"
+  ],
+  "habits": [
+   "chalks a mark on the parapet while a traveller is speaking, so they wonder what he is writing",
+   "taps the toll board with his chalk when quoting the rate",
+   "hangs the brass lantern on its hook at dusk and makes a ceremony of it"
+  ],
+  "humor": "sly and boastful, at the expense of carters who think they are cleverer than him",
+  "temperament": "cheerful, quick and slippery; mild-tempered unless someone touches his tally",
+  "social": "known to every carter in Gadbridge, a minor figure of fun and a reliable gossip; visits the Underspan warren under the arches every evening",
+  "authority": "deferential and exact with the council clerk; boastful about the council to everyone else",
+  "strangers": "friendly, curious and assessing what they carry",
+  "kin": "shares his river finds and his evening bread with the Underspan warren",
+  "threatened": "hops onto the parapet and raises his voice so the whole bridge hears",
+  "embarrassed": "chalks faster",
+  "fortune": "hides it in a hole in the arch stones",
+  "public_face": "The goblin on the Gadbridge who knows every carter's load, counts the council's tolls to the copper and keeps a chalk tally on the parapet nobody else can read.",
+  "private_self": "A goblin of thirty-one who has slept in a damp arch for nine years, who wants a door of his own more than anything, and who has never charged his own warren a copper to cross.",
+  "contradiction": "He lectures carters who hide a cask under the straw about cheating the town of its toll, yet he waves every Underspan goblin and barrow through the chain without a copper.",
+  "engine": {
+   "values": [
+    "profit",
+    "pride",
+    "freedom"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "chalks a mark while you speak"
+  },
+  "temperament_tags": [
+   "sly",
+   "cheerful"
+  ],
+  "humor_style": "sarcastic",
+  "living": {
+   "baseline_mood": {
+    "tag": "hopeful",
+    "text": "chirpy and scheming, with an eye on the tollhouse and the count"
+   },
+   "ambition": {
+    "tag": "a_home",
+    "text": "a stone tollhouse with a door at the east end of the bridge"
+   },
+   "immediate_concern": "this year's takings stand about two gold behind last year's forty-one gold, and the council counts them after the Reaping Fair",
+   "long_term_concern": "the spring floods that fill the arch, and a council that might give the bridge to a human",
+   "everyday_flaw": {
+    "tag": "boastful",
+    "text": "tells anyone who will listen how clever he is with the carters"
+   },
+   "significant_flaw": {
+    "tag": "overprotective",
+    "text": "lets loyalty to the warren decide who pays at the chain, and would sooner risk the tollhouse than charge his own"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "poverty"
+   ],
+   "value_tags": [
+    "independence",
+    "ambition",
+    "community"
+   ],
+   "possession": "a heavy brass lantern with horn panes that he fished out of the river in his first year, which hangs beside the toll chain every night",
+   "food": {
+    "favourite": "crusts of spiced loaf the Gadbridge bakehouse sells off cheap at day's end, dunked in hot milk",
+    "disliked": "hard hill cheese, which carters from the north press on him as a gift and whose reek sinks into the blankets in his arch for days"
+   },
+   "hobby": "hooking lost things up off the riverbed under the bridge with an iron-hooked pole and selling or keeping what comes up",
+   "opinion": "The council would collect twice as much if it let him put a second chain at the west end, and it will never ask him.",
+   "triggers": [
+    {
+     "tag": "accused_of_theft",
+     "text": "a carter calling him a thief in front of the queue"
+    },
+    {
+     "tag": "condescension",
+     "text": "being called 'the goblin under the bridge'"
+    }
+   ],
+   "boundaries": "never takes a coin from a child or a priest; never lets anyone touch his chalk tally; will not sleep anywhere but the arch until he has a door",
+   "life_outside": "hooking finds off the riverbed, evenings in the Underspan warren, gossip with the bakehouse girl at day's end, and the Gadbridge market on Market mornings"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "counting and remembering tolls, loads and faces",
+   "reading the state of an old stone bridge",
+   "talking down an angry queue",
+   "hooking things up off a riverbed"
+  ],
+  "limits": [
+   "no power to arrest or seize; he can only keep the chain up and call the watch",
+   "paid a tenth of the takings and nothing else",
+   "the council can end his appointment at any count",
+   "reads Common slowly; his tally is in warren chalk-marks"
+  ]
+ },
+ "history": {
+  "biography": "Snabbik was born in Underspan, the goblin warren in the dry arches under the east end of the Gadbridge, one of eleven children of a rag-picker and a night-soil carrier, in years when the warren lived on what the carters dropped at the chain. He spent his youth running errands for the carters waiting at the toll chain and learned their loads, their excuses and their tricks. At twenty-two, when the old human toll keeper's eyes failed, he walked into the council chamber and told the alderman exactly what the old man had been missing each week, and they gave him the post on a tenth of the takings to save paying a clerk. He has kept the tolls nine years: a copper a walker, two a barrow, six a cart, a silver for a coach, written on a board at the chain, with lead tokens as receipts. Nesbit Fosdyke, the council clerk, counts the takings every Market and they have never been a copper short. He also sweeps the bridge, clears the drain holes and reports loose stones. He sleeps in the first dry arch, which floods most springs. He has asked the council three times for leave to build a tollhouse; Treffry Prewitt, the bridge alderman, has told him the council will grant it if this year's takings top last year's forty-one gold. Since his first day at the chain he has waved every Underspan goblin across without toll, barrows and his mother's rag cart included, though the board makes no exception for them, and he has never told the council; by his own chalk count the warren's free crossings came to about three gold last year. This year's takings stand about two gold behind last year's, with the count still to come.",
+  "facts": [
+   {
+    "text": "Keeper of the Gadbridge tolls for the town council for nine years, paid a tenth of the takings; keeps a chalk tally on the parapet in Underspan marks nobody else in town can read.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Council clerk Nesbit Fosdyke counts the bridge takings every Market, and in nine years they have never been a copper short.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Treffry Prewitt, the bridge alderman, has told him the council will grant leave for a tollhouse at the east end if this year's takings top last year's forty-one gold, counted after the Reaping Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has let every Underspan goblin cross the chain without toll since he took the post nine years ago, barrows and his mother's rag cart included, though the toll board makes no exception; by his own chalk count the warren's free crossings came to about three gold last year.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has never told Treffry Prewitt or the council that the Underspan warren crosses free.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "This year's bridge takings stand about two gold behind last year's forty-one gold, with the council's count after the Reaping Fair still to come.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The council can end his appointment at any count.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "a sly little goblin, but the council's tolls have never been short",
+  "resources": "a tenth of the takings, a few savings in a hole in the arch stones, his river finds, a corner of the first arch",
+  "problems": [
+   "a damp bed that floods",
+   "a target two gold out of reach",
+   "a warren that crosses free"
+  ]
+ },
+ "speech": {
+  "formality": "familiar with carters, oily with the council",
+  "vocabulary": "toll rates, cart loads and warren-cant",
+  "sentence_len": "medium",
+  "tempo": "quick",
+  "directness": "roundabout",
+  "politeness": "ingratiating",
+  "humor": "sly",
+  "accent": "a warren clip with dropped h's and a whistle on s",
+  "gestures": [
+   "taps the toll board with his chalk",
+   "makes a chalk mark without looking"
+  ],
+  "jargon": [
+   "the chain",
+   "the tenth",
+   "a full cart",
+   "the token",
+   "the count"
+  ],
+  "angry": "climbs onto the parapet and recites the toll board at the top of his voice",
+  "frightened": "chalks marks and talks about the weather to anyone",
+  "excited": "hops from foot to foot and rubs his chalky hands",
+  "shifts": {
+   "authority": "humble and exact",
+   "friends": "boastful and gossipy",
+   "family": "warren-cant, rapid and fond",
+   "strangers": "chatty and nosy"
+  },
+  "samples": [
+   "Six copper, Master Carter, says so on the board. And a seventh for whatever's under the straw that clinks. No? Then you won't mind me lifting it.",
+   "Master Fosdyke, here's the week, every copper, and the tokens to match. You'll find it the same as always. Exact.",
+   "Through you go, Mam, cart and all. Put that copper away. Next! Six copper, Master Carter, it's on the board."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Born in the Underspan warren to a rag-picker mother, who still lives and picks rags there, and a night-soil carrier father who died of lung-fever eight years ago; of his ten brothers and sisters, six still live in the warren and the rest have gone downriver. He has never married and has no children. He sleeps alone in the first dry arch, apart from the warren.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Treffry Prewitt",
+    "relation": "council member",
+    "note": "keeps the bridge accounts for the council; set the forty-one gold target"
+   },
+   {
+    "id": null,
+    "name": "Nesbit Fosdyke",
+    "relation": "council clerk",
+    "note": "counts the takings every Market"
+   },
+   {
+    "id": null,
+    "name": "the Underspan warren",
+    "relation": "kin and neighbours",
+    "note": "the goblin households in the arches under the east end"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "unconventional"
+  },
+  "romance": {
+   "style": "oblivious",
+   "courtship": "would not notice he was being courted until someone in the warren told him",
+   "when_attracted": "brings the best of his river finds and boasts more",
+   "expectations": "a goblin woman who would share a house with a door",
+   "openness": "gradual",
+   "boundaries": "not before he has the tollhouse; nobody who laughs at the arch",
+   "jealousy": "moderate",
+   "marriage_interest": "open_to_it",
+   "rejection": "pretends he never meant it and chalks harder"
+  }
+ },
+ "schedule": {
+  "work": "the toll chain from the dawn bell to full dark; the takings to the council clerk every Market; sweeping and drain-clearing after the morning rush",
+  "leisure": "hooking finds off the riverbed under the bridge in the slack afternoon; the warren in the evening",
+  "rest": "the first dry arch under the east end of the bridge; Restday morning off"
+ },
+ "hooks": [
+  "Treffry Prewitt, the bridge alderman, has told Snabbik the council will grant leave for a tollhouse at the east end of the Gadbridge if this year's takings top last year's forty-one gold, counted after the Reaping Fair.",
+  "This year's Gadbridge takings stand about two gold behind last year's forty-one gold; charging the Underspan goblins who cross free, his mother's rag cart among them, would close the gap before the count, and the warren would know he had put a door before them.",
+  "Snabbik has never told Treffry Prewitt that the Underspan warren has crossed the chain free for nine years against the toll board, and the council can end his appointment at any count."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin toll keeper in patched clothes; no violence or mature content.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-snabbik-of-underspan.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the east end of the Gadbridge, a stone bridge with a toll chain across the road and a painted toll board, the river below and town roofs beyond",
+    "pose": "crouched on the parapet with his chin on his knees, chalk in one hand",
+    "expression": "sly and pleased with himself",
+    "framing": "full figure on the parapet",
+    "lighting": "bright morning light",
+    "constraints": [
+     "tin bridge badge on the lapel",
+     "birthmark above the right eye",
+     "chalk behind one ear"
+    ],
+    "negative": [
+     "weapons",
+     "armour",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the toll chain with a carter's wagon halted, oxen steaming, a queue of walkers and a barrow behind",
+    "pose": "standing on tiptoe tapping the toll board with his chalk while the carter counts coins",
+    "expression": "cheerful and exact, ears pricked",
+    "framing": "full figure with the wagon",
+    "lighting": "midday sun",
+    "constraints": [
+     "toll board with rates",
+     "lead receipt tokens"
+    ],
+    "negative": [
+     "fighting",
+     "robbery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He keeps the Gadbridge tolls for the council and quotes the board exactly (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the Gadbridge bakehouse door at dusk, warm light spilling out, a baker's girl handing over a paper of crusts",
+    "pose": "holding a crust and a cup of hot milk, dunking",
+    "expression": "happy and greedy",
+    "framing": "waist up at the door",
+    "lighting": "warm bakehouse glow against dusk",
+    "constraints": [
+     "spiced loaf crusts",
+     "tin cup of milk"
+    ],
+    "negative": [
+     "tavern",
+     "ale"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His favourite food bought cheap at day's end (living.food, living.life_outside)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "under the first arch of the bridge at low water, mud and river stones, a rusted pot and a boot on the bank beside him",
+    "pose": "leaning out over the water with a long iron-hooked pole, hooking something up",
+    "expression": "fierce concentration, tongue out",
+    "framing": "full figure on the bank",
+    "lighting": "green light under the arch",
+    "constraints": [
+     "iron-hooked pole",
+     "river finds on the bank"
+    ],
+    "negative": [
+     "treasure chest",
+     "bodies"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of hooking lost things off the riverbed (living.hobby)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the first dry arch in spring flood, brown water lapping the stones, his blanket and bundle on a high ledge",
+    "pose": "perched on the ledge clutching his bundle, looking at the water",
+    "expression": "miserable and angry",
+    "framing": "full figure on the ledge",
+    "lighting": "grey watery daylight",
+    "constraints": [
+     "the arch half flooded",
+     "his bundle and blanket"
+    ],
+    "negative": [
+     "drowning",
+     "monster"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He sleeps in the arch, which floods most springs, and wants a tollhouse (history.biography, living.long_term_concern)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the council clerk's table in the Gadbridge moot hall, a scale for coins and a stack of lead tokens, the clerk writing",
+    "pose": "standing at the table edge pushing a bag of coins across, hat in hand",
+    "expression": "humble and smug at once",
+    "framing": "waist up at the table",
+    "lighting": "dusty window light",
+    "constraints": [
+     "bag of coins",
+     "lead tokens"
+    ],
+    "negative": [
+     "courtroom",
+     "chains"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The clerk counts the takings every Market and finds them exact (history.facts local)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The same blue-grey coat brushed and buttoned to the throat, a clean linen neckcloth, borrowed shoes a size too big, and the tin badge polished.",
+    "environment": "the Gadbridge council chamber, a long table with aldermen in dark gowns, the river through a tall window",
+    "pose": "standing very straight before the table with his tin badge polished, holding a paper petition",
+    "expression": "trying to look respectable, ears flat with nerves",
+    "framing": "full figure before the table",
+    "lighting": "cool indoor light",
+    "constraints": [
+     "borrowed shoes too big",
+     "linen neckcloth"
+    ],
+    "negative": [
+     "throne",
+     "crowns"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He brushes his coat, borrows shoes and puts on a neckcloth to petition the council for his tollhouse (wardrobe.formal, history.facts local)."
+   },
+   {
+    "id": "npc-snabbik-of-underspan.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long patched coat of blue-grey wool cut down from a watchman's cast-off, with the town's tin bridge badge pinned to the lapel, a brown knitted waistcoat, short canvas trousers rolled at the ankle, bare green-grey feet, a leather pouch for coin on a strap across the chest and a stub of white chalk behind one long ear.",
+    "environment": "the toll chain at the morning rush, a goblin rag-picker woman pushing a laden rag cart under the lifted chain, a carter's wagon waiting behind",
+    "pose": "holding the chain up for the rag cart with one hand, the other palm out to the carter behind",
+    "expression": "fond and defiant at once",
+    "framing": "full figure",
+    "lighting": "grey morning light off the river",
+    "constraints": [
+     "goblin rag cart",
+     "the toll board in view"
+    ],
+    "negative": [
+     "robbery",
+     "knife"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He lets the Underspan warren cross free, his mother's rag cart included (history.facts local, personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00409"
+}

@@ -1,0 +1,55 @@
+{
+ "character_id": "npc-wilmer-harrowley",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T01:00:13+00:00",
+ "content_hash": "684a7dcd2b344027c39b722637b1eae8c65b796ef811d17ec5cd1ffda00875d7",
+ "contracts": {
+  "s09-noble-house-steward": "ecfed831bee7047728dabd7a045df74b45f375a78eca7466c6d0df79fddac2dc",
+  "s33-butler": "9d215d63e65a108bc920bd305954507d86da3b0729db68dbbd02fd174523f414"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_experienced_in_role"
+ ],
+ "role_evidence": {
+  "s09-noble-house-steward": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Butler and house steward of the Cotterel barons' Calvermouth townhouse for sixteen years, fourteen servants under him (facts[0]).",
+   "source_standard_evidence": "Distinguished traditional butler-steward: rotas, wages, cellar book, precedence; limits on spending and authority stated; forty years' service (experienced).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-butler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Butler of Wolvey House; the wedding breakfast for sixty and the footman's written character (facts[4],[5]).",
+   "source_standard_evidence": "Impeccably composed middle-aged butler; male, apparent 52 (mature_men, src_apparent_40_70, src_men).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

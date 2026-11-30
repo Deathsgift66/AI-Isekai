@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-skeld-aasen",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-5",
+ "timestamp": "2026-11-26T02:52:28+00:00",
+ "content_hash": "7e4e9ad8477430fcdbca3a9d60ca2dc7fc6eee548ba71657c8bd4aed724262f0",
+ "contracts": {
+  "s28-dockworker": "7e828e4e6326422ca29f0cc7e82b34a4c549a96f926bc770420541368c1904a6"
+ },
+ "findings": [
+  {
+   "id": "npc30-r2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 round-2 re-review (reviewer-npc30-5): whole profile re-scored; NPC-27/29 checks (canonical weekdays, hooks restated by facts, copper/silver/gold, registered feasts); slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions with clothing, hair and accessories; no juvenile term for the adult in present descriptions or visual prompts; validate 0 errors 0 warnings. Signature-scene labelling left to the pending owner decision."
+  },
+  {
+   "id": "npc30-r2-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "v05 wharf end at dusk in the sweat-dark shirt, shoulder-mantle and fid; jersey reason gone. Minor: the 'folded scrap of paper' stands for word 'sent by a timber ship', not stated as written; acceptable."
+  }
+ ],
+ "evidence": [
+  "reviewed_physically_capable_or_weathered",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s28-dockworker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Wharf labourer in Moss Quilter's gang on the Wrayburn grain wharf for four years at twelve copper a day; offered the gang boss's tally-stick.",
+   "source_standard_evidence": "Rugged muscular dockworker (motif 0): body_build muscular, callused shoulder; employer, dock, tasks, tools and wages documented; open reserved romance, not forward.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

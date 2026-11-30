@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-oadra-of-greyhowe",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:50:32+00:00",
+ "content_hash": "5cd1259ff4e27fdc66d6587604e93dbd1e92fb05b1b450f07a9ea05f53a6bbb3",
+ "contracts": {
+  "s03-guardian-tank": "0e2d916786b06cf3718b2134aa6ece7e7e529efdd52ab0c3ac4da6d822d522c1",
+  "s44-adventurers-with-a-deep-personal-friendship": "6aac804bf435583ef29ce040e6bbd721822a6838a87157f955178f436b1e83b3"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-guardian-tank": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank shield guardian of the Tillowford guild; holds doorways and fords behind a door-sized shield; carries the wounded.",
+   "source_standard_evidence": "Motif 3 'giantkin bulwark'; mixed_women (female). Limits honest (no wards, useless in low tunnels).",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s44-adventurers-with-a-deep-personal-friendship": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Partner of Orvi for nine years; reciprocal 'friend' link; knows why he left the quarries (matches his fact 3).",
+   "source_standard_evidence": "Pair role: friendship only, cross-species; her overprotective steering of contracts gives the friendship its own tension. Motif 5 cross-species friends.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

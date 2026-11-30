@@ -1,0 +1,54 @@
+{
+ "character_id": "npc-mizzelda-stillwhistle",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b5-2",
+ "timestamp": "2026-11-26T04:12:07+00:00",
+ "content_hash": "6edf3ae043352e77d84a9c11d6125ed067fe4b61cc39af9ffce1676b2fd67d23",
+ "contracts": {
+  "s17-master-alchemist": "6904657be1e7ac6d972b70e617af86b76f2b0664555a855e7a5091c727db27a9",
+  "s42-wheelchair-using-alchemist": "a83f2531a4462bb05d51d530d6eb9d6f364d7b51e9f9b9a6781a12cf48c7f753"
+ },
+ "findings": [
+  {
+   "id": "b5-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-2 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, constraints fit the framing, no present-tense juvenile term for the adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons lists 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s17-master-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Vellisford Company and head of the Stillwhistle workshop: solvents, spirits of salt, tinctures (facts[0]).",
+   "source_standard_evidence": "Motif 'gnome experimental master': designed the whistle-valve and proved it in a night run (facts[2]).",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s42-wheelchair-using-alchemist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Her chair, ramps, chair-height benches and counterweighted shelves are her workshop, shown with respect (biography, master portrait); the fourteen-step court room and the ramp (facts[4-5]).",
+   "source_standard_evidence": "Motif 'workshop proprietor': owns and rebuilt the workshop around her chair; overlay lived in the same life, not a second job.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

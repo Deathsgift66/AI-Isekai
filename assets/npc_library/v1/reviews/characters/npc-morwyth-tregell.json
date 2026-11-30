@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-morwyth-tregell",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:33:26+00:00",
+ "content_hash": "7fcd55b09c9e3d4cdd7a580443ff57b3493b64321bd9cc0b4bbd40cc0b85628a",
+ "contracts": {
+  "s21-village-baker": "f84cb8ed5e04480455ca26f371039cc9c1345cff805a6d9b065bb28cb541c55e"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 20 silver at a silver a quarter over five years makes the midwinter payment the last one, which the profile never says; read as the final payment. Hook 2 is thin."
+  }
+ ],
+ "evidence": [
+  "reviewed_warm_or_dependable"
+ ],
+ "role_evidence": {
+  "s21-village-baker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Pennallt bakehouse by the chapel green, bread cart to Gwynant twice a week, gorse faggot fuel, mill flour price rises, a twenty-silver chapel loan at a silver a quarter.",
+   "source_standard_evidence": "Apparent 31; hardworking young bakery owner (motif 3); warmth 2 supports warm_or_dependable; no free food beyond name-day buns.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

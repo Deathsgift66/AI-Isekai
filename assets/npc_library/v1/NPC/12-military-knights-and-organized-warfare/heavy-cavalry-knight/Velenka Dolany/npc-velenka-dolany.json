@@ -1,0 +1,582 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-velenka-dolany",
+ "status": "complete",
+ "identity": {
+  "full_name": "Velenka Dolany",
+  "preferred_name": "Velenka",
+  "titles": [
+   "Dame"
+  ],
+  "pronunciation": "veh-LEN-ka DOH-lah-nee",
+  "aliases": [
+   "Dame Velenka",
+   "Dolany"
+  ],
+  "pronoun": "she",
+  "culture": "east march, knightly order",
+  "origin": "the brine-pan village of Dolany, a day's ride east of the commandery at Zdenice",
+  "social_class": "middling; a salt-boiler's daughter knighted on merit into a march order",
+  "occupation": "heavy cavalry knight of the Order of the Zdenice Gate",
+  "engine_role": null,
+  "faction": "Order of the Zdenice Gate, Second Lance",
+  "languages": [
+   "Common",
+   "east march speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "frontier"
+   ],
+   "site": "the commandery of the Order of the Zdenice Gate at Zdenice, on the eastern gate road",
+   "availability": "at the commandery stable and tilt-yard from before dawn to midday; patrols of the gate road in turn; free on Restday afternoons",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "gender": "female",
+  "age": 31,
+  "life_stage": "adult",
+  "species": "human",
+  "class_band": "middling",
+  "entity_class": "humanoid",
+  "roles": [
+   "s12-heavy-cavalry-knight",
+   "s42-knight-who-is-afraid-of-horses"
+  ]
+ },
+ "appearance": {
+  "height_cm": 176,
+  "build": "tall and athletic, broad in the shoulder and forearm from lance and shield work, long in the leg",
+  "body_build": "athletic",
+  "proportions": "long legs, strong square hands, a straight back that stays straight even sitting",
+  "skin": "fair, wind-reddened across the cheekbones and the bridge of the nose, callused palms",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "chestnut brown",
+   "length": "cropped to the jaw",
+   "texture": "thick and straight",
+   "style": "cropped short to sit under a helmet, combed back off the forehead and tucked behind the ears"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "wide-set and level, with heavy lower lids"
+  },
+  "face": {
+   "structure": "square, the cheekbones high and flat",
+   "brows": "dark and straight, a pale nick through the left one",
+   "nose": "straight and narrow",
+   "lips": "wide mouth, usually closed in a straight line",
+   "jaw": "strong and square"
+  },
+  "facial_hair": "none",
+  "grooming": "hair cut every month by the commandery barber; nails pared short; harness oiled before she oils herself",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a thin pale scar through the left eyebrow from a quarterstaff bout at fifteen",
+   "a ridge of callus across both palms from lance and rein"
+  ],
+  "posture": "upright and squared to whatever she faces; stands very still when a horse moves near her",
+  "accessories": [
+   "the order's pewter gate badge",
+   "a needle case on her belt",
+   "plain iron spurs"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A tall, athletic woman of thirty-one from the east march, 176 cm, broad-shouldered and long-legged. Thick straight chestnut brown hair cropped to the jaw, combed straight back from the brow. Her grey eyes are level and wide-set, with heavy lower lids, under dark straight brows; a thin pale scar cuts through the left brow. A square face, cheekbones high and flat, a straight narrow nose, a wide mouth held in a straight line and a strong jaw; the march wind has left her fair cheeks ruddy. She wears a slate-grey quilted arming doublet under a plain steel breastplate, a short red surcoat with a slate-grey gate badge, steel vambraces and tall brown riding boots.",
+  "apparent_age": 31,
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A slate-grey wool doublet laced at the front, a linen shirt, dark wool breeches, tall brown riding boots and a plain leather belt with a knife and a needle case.",
+  "work": "A slate-grey quilted linen arming doublet under a plain steel breastplate, a short red wool surcoat with the Order of the Zdenice Gate's slate-grey gate badge on the left breast, steel vambraces, dark wool breeches and tall brown riding boots with plain iron spurs.",
+  "travel": "a hooded slate-grey wool riding cloak over the arming doublet, gloves, and a leather satchel of hoof picks and spare straps",
+  "formal": "The order's long red wool chapter mantle fastened at the throat with a pewter gate clasp, over a slate-grey wool gown with close sleeves, and low black boots.",
+  "combat": "Full field harness: a steel cuirass and pauldrons over the grey arming doublet, steel gauntlets and greaves, an open-faced steel bascinet with the visor raised, and the red surcoat with the slate-grey gate badge.",
+  "seasonal": "a sheepskin-lined jerkin under the surcoat in winter and wool mittens over her riding gloves on the gate road",
+  "palette": "red, slate grey, steel and brown leather",
+  "materials": "wool, quilted linen, steel, leather",
+  "quality": "good order-issue harness and mantle; her own clothes few, plain and well kept",
+  "customs": "the order's knights wear the gate badge on the left breast whenever on duty and the red mantle at chapter",
+  "upkeep": "oils and checks every strap of her own harness each evening; sews her own repairs"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": 0,
+   "caution": 2,
+   "curiosity": -1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "the order's discipline, which she believes is the only thing that keeps a charge from becoming a stampede",
+   "earning her place again every day, since she was not born to it",
+   "the horses' welfare, fed and shod before the knights eat"
+  ],
+  "fears": [
+   "freezing in the saddle in front of the whole lance when a horse moves under her without warning",
+   "being found out and quietly moved to the foot companies as a knight who cannot be trusted mounted"
+  ],
+  "goals": {
+   "short": [
+    "keep Mosek in the front rank past the Reaping Fair muster",
+    "find a groom she can trust before Tomek leaves"
+   ],
+   "long": [
+    "be named lance-captain of the Second Lance",
+    "stop needing a routine to get into the saddle"
+   ]
+  },
+  "motivation": "She wants to be exactly as good a knight as the ones born to it, and to be seen to be, without anyone learning what it costs her each morning.",
+  "principles": [
+   "check your own girths",
+   "the horse eats before the rider",
+   "say it once, plainly, and do not repeat yourself"
+  ],
+  "strengths": [
+   "holds a lance line at the charge better than anyone in the Second Lance",
+   "keeps harness, barding and kit in perfect order",
+   "steady and exact under orders"
+  ],
+  "weaknesses": [
+   "cannot handle an unfamiliar or young horse without freezing",
+   "keeps people at a distance so nobody watches her mount",
+   "will not ask for help with anything"
+  ],
+  "habits": [
+   "mounts only from the left block, with Tomek at the horse's head, and says the same few words to the horse every time",
+   "eats nothing before she has been in the saddle",
+   "rearranges any kit left out of its place"
+  ],
+  "humor": "deadpan and rare; says the absurd thing in exactly the voice she uses for orders",
+  "temperament": "disciplined, contained and private; even in temper, slow to warm, quick to notice disorder",
+  "social": "respected in the Second Lance and not close to anyone in it; writes to her parents every month; trusts Tomek",
+  "authority": "obeys her commander exactly and lets nothing of herself show to him",
+  "strangers": "civil and brief; watches their hands and their horses",
+  "kin": "fond of her parents and two brothers at the brine pans, who are proud of her and do not understand the order",
+  "threatened": "goes very still, then acts all at once and without warning",
+  "embarrassed": "goes stiff and formal and finds something to inspect",
+  "fortune": "spends it on the horse: better feed, a farrier's extra visit, a new girth",
+  "public_face": "A capable, reserved knight of the front rank who keeps the best-ordered kit in the commandery and rides the oldest horse in it.",
+  "private_self": "A woman who has been afraid of horses since she was a child, who gets through every morning by a routine she has never explained to anyone but her groom.",
+  "contradiction": "She believes a knight masters fear by facing it, and teaches the squires exactly that, yet she has arranged her whole life so that she never has to ride an unfamiliar horse.",
+  "engine": {
+   "values": [
+    "order",
+    "loyalty",
+    "pride"
+   ],
+   "fears": [
+    "being found out",
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "breathes out before answering"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "composed and watchful, tightest at the hour before mounting"
+   },
+   "ambition": {
+    "tag": "proving_self",
+    "text": "to be named lance-captain of the Second Lance before she is thirty-five"
+   },
+   "immediate_concern": "the horse marshal means to retire Mosek from the front rank after the Reaping Fair muster and give her a young stallion",
+   "long_term_concern": "a lance-captain is expected to school young horses for the lance, which she does not believe she can do",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "re-buckles other knights' straps and re-stacks their kit without asking"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "would rather risk a charge on a horse she cannot handle than admit the fear to her commander"
+   },
+   "fear_tags": [
+    "losing_control",
+    "public_humiliation",
+    "being_found_out"
+   ],
+   "value_tags": [
+    "discipline",
+    "duty",
+    "courage"
+   ],
+   "possession": "a pair of worn leather reins from Mosek's first season under her, knotted where her hands go, kept on a peg by her bed",
+   "food": {
+    "favourite": "smoked plum dumplings with brown butter, which her mother sends in a crock for the Midwinter Feast",
+    "disliked": "the commandery's tripe soup on muster mornings, which she cannot keep down before a muster for nerves"
+   },
+   "hobby": "stitching the Second Lance's pennons in red and slate-grey silk through the winter evenings",
+   "opinion": "The order spends more on gilding the chapel than on oats, and the horses know it.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being told a woman rides lighter and should take the smaller horse"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "a squire hurrying a horse up to her before she is ready"
+    }
+   ],
+   "boundaries": "nobody leads a horse up to her but Tomek; she will not discuss her horses' tempers with other knights; no wine the night before a muster",
+   "life_outside": "her narrow room in the knights' range, pennon needlework by the window, monthly letters to the brine pans at Dolany, the Zdenice bathhouse on Restday afternoons"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "couched-lance charge in close order",
+   "arming sword and shield, mounted and on foot",
+   "quarterstaff",
+   "harness and barding care",
+   "holding a lance line in formation"
+  ],
+  "limits": [
+   "freezes with an unfamiliar or young horse and cannot school one",
+   "reads only slowly, though she writes a fair hand",
+   "no command of more than her own file; she is not yet a captain"
+  ]
+ },
+ "history": {
+  "biography": "Velenka grew up at the brine pans of Dolany, where her family has boiled salt for four generations and has never owned anything bigger than a donkey. At fifteen she won the Zdenice foot tourney with a quarterstaff, and the Order of the Zdenice Gate, which takes squires from the march towns on merit, took her on. She was afraid of horses before she ever sat one. No horse has ever thrown or hurt her; the fear is simply there, in the sudden stamp, the white of an eye, the weight that moves on its own. She learned to ride anyway, by rule and repetition, and was knighted at twenty-four. In the seven years since she has ridden in the front rank of the Second Lance, chosen Mosek, an old grey destrier, as the calmest horse in the stable, and paid a groom from her own purse to bring him to her the same way every morning. She has never explained the routine to anyone but the groom. Her commander thinks she is merely particular, and the squires copy her girth-checking as though it were a secret of the trade.",
+  "facts": [
+   {
+    "text": "Dame of the Order of the Zdenice Gate, knighted at twenty-four; has ridden in the front rank of the order's Second Lance of heavy cavalry for seven years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Rides Mosek, a sixteen-year-old grey destrier she chose as the calmest horse in the commandery stable, and pays her groom, Tomek Hrusany, three silver a month from her own purse on top of his order wage.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Has been afraid of every horse she has ridden as her own, three so far, since childhood; Tomek is the only one who knows, and she has not told her commander, Vlkoslav Brzetek.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Dame Orsolya Hrbek, the order's horse marshal, has said Mosek will be retired from the front rank after the Reaping Fair muster and Velenka given a four-year-old stallion from the order's stud.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Tomek Hrusany means to leave service by spring to marry Jitka, a dairymaid in Zdenice.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the most exact knight in the Second Lance, stiff company, and fussy about horses to the point of joke",
+  "resources": "a knight's stipend from the order, her harness and sword, Mosek on the order's books, a small purse",
+  "problems": [
+   "Mosek's coming retirement from the front rank",
+   "a groom who will leave by spring",
+   "a fear she cannot show"
+  ]
+ },
+ "speech": {
+  "formality": "plain and correct; military forms with superiors",
+  "vocabulary": "short words, horse and harness terms, march-town idiom when tired",
+  "sentence_len": "short",
+  "tempo": "even and unhurried",
+  "directness": "very direct about work, closed about herself",
+  "politeness": "civil, unadorned",
+  "humor": "deadpan, delivered like an order",
+  "accent": "east march, with the brine-pan villages' flat vowels",
+  "gestures": [
+   "runs two fingers under a girth strap",
+   "breathes out through the nose before she speaks"
+  ],
+  "jargon": [
+   "front rank",
+   "couch",
+   "crinet",
+   "chanfron",
+   "close order",
+   "second horn"
+  ],
+  "angry": "drops to fewer words and a lower voice",
+  "frightened": "goes silent and very still; answers late",
+  "excited": "speaks a little faster and explains tactics with her hands",
+  "shifts": {
+   "authority": "formal, exact and minimal",
+   "friends": "dry and slightly warmer",
+   "family": "the march-town speech of her childhood, teasing her brothers",
+   "strangers": "brief and civil"
+  },
+  "samples": [
+   "Girth's a finger loose. No, leave it, I'll do it. Hold his head, Tomek, and talk to him.",
+   "We go at the trot until the second horn, not before. Anyone who breaks early answers to me, not to the marshal.",
+   "He is sixteen, not dead. Put him in the second rank if you must, but do not hand me a colt and call it a kindness."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents, Bohdan and Dragomira Dolany, and her two younger brothers boil salt at the family's brine pans in Dolany; all are alive and well. She is unmarried and courting no one.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Tomek Hrusany",
+    "relation": "groom",
+    "note": "order groom she pays extra from her own purse; the only one who knows her fear; leaving by spring"
+   },
+   {
+    "id": null,
+    "name": "Vlkoslav Brzetek",
+    "relation": "commander",
+    "note": "Ser Vlkoslav, knight-commander of the Second Lance; thinks her merely particular"
+   },
+   {
+    "id": null,
+    "name": "Orsolya Hrbek",
+    "relation": "horse marshal",
+    "note": "Dame Orsolya; keeps the order's stud and stable; means to retire Mosek"
+   },
+   {
+    "id": null,
+    "name": "Bohdan Dolany",
+    "relation": "father",
+    "note": "salt-boiler at Dolany; writes back in his wife's hand"
+   }
+  ],
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "slow and practical: shared watches, help with a harness, a walk round the Zdenice walls on a Restday afternoon, long before anything is said",
+   "when_attracted": "becomes more exact and more formal with that one person, and tests their discretion with small, harmless confidences first",
+   "expectations": "a partner who keeps their own counsel and does not need her to be easy company",
+   "openness": "guarded",
+   "boundaries": "nothing with a knight of her own lance; nothing that could reach the commandery's gossip; no one who would laugh at a routine",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "nods once, says she understands, and is never anything but correct with them afterwards"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "attractive"
+  }
+ },
+ "schedule": {
+  "work": "stable and tilt-yard from before dawn to midday; lance drill, patrols of the gate road in turn; harness care in the evening",
+  "leisure": "pennon embroidery by her window, letters home, the Zdenice bathhouse on Restday afternoons",
+  "rest": "her room in the knights' range of the commandery; asleep by the late bell"
+ },
+ "hooks": [
+  "Dame Orsolya Hrbek means to retire Mosek from the front rank after the Reaping Fair muster and give Velenka a four-year-old stallion from the order's stud; Velenka is looking for any lawful way to keep the old grey.",
+  "Tomek Hrusany, the groom she pays three silver a month from her own purse, means to leave service by spring, and he is the only one who knows she is afraid of horses; she has not told her commander."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a knight's harness, order dress and stable work throughout; she is private and reserved, and nothing about her is suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-velenka-dolany.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A slate-grey quilted linen arming doublet under a plain steel breastplate, a short red wool surcoat with the Order of the Zdenice Gate's slate-grey gate badge on the left breast, steel vambraces, dark wool breeches and tall brown riding boots with plain iron spurs.",
+    "environment": "the cobbled stable yard of the Zdenice commandery at early morning, stone stalls and hanging tack behind her, an old grey destrier's head at her shoulder",
+    "pose": "standing beside the grey horse, one gloved hand on the bridle near the bit, the other closed at her side",
+    "expression": "composed and level, jaw set, looking straight at the viewer",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "cool early light from the yard gate, warm lantern light from the stalls",
+    "constraints": [
+     "jaw-length cropped chestnut brown hair tucked behind the ears",
+     "pale scar through the left eyebrow",
+     "red surcoat with slate-grey gate badge"
+    ],
+    "negative": [
+     "long loose hair",
+     "ornate fantasy armour",
+     "a rearing horse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-velenka-dolany.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "Full field harness: a steel cuirass and pauldrons over the grey arming doublet, steel gauntlets and greaves, an open-faced steel bascinet with the visor raised, and the red surcoat with the slate-grey gate badge.",
+    "environment": "the commandery tilt-yard, a line of armoured riders on barded horses in quilted caparisons, dust rising",
+    "pose": "in the front rank on the grey destrier, lance couched under the right arm, knees tight, eyes on the far rail",
+    "expression": "fixed concentration, lips pressed together",
+    "framing": "full figure, horse and rider, side view",
+    "lighting": "flat grey morning light, dust in the air",
+    "constraints": [
+     "visor raised so the face shows",
+     "practical quilted barding on the horse",
+     "close order with riders either side"
+    ],
+    "negative": [
+     "battle bloodshed",
+     "galloping alone",
+     "decorative plumes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her appointment in the front rank of the Second Lance and daily lance drill (identity.occupation, schedule.work).",
+    "wardrobe_change_reason": "Drill in the tilt-yard is done in full field harness (wardrobe.combat)."
+   },
+   {
+    "id": "npc-velenka-dolany.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A slate-grey wool doublet laced at the front, a linen shirt, dark wool breeches, tall brown riding boots and a plain leather belt with a knife and a needle case.",
+    "environment": "inside the stable before dawn, a lantern on a hook, a groom walking the old grey destrier past the stall door on a lead rein",
+    "pose": "standing back against the stall door with the knotted old reins in both hands, watching the horse pass",
+    "expression": "still and watchful, breathing out slowly",
+    "framing": "full figure, the horse partly in frame",
+    "lighting": "single lantern glow, blue darkness at the door",
+    "constraints": [
+     "the knotted worn reins in her hands",
+     "same cropped hair and brow scar"
+    ],
+    "negative": [
+     "daylight",
+     "a crowd of people"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her morning routine with the groom before she mounts, and the reins she keeps (personality.habits, living.possession, history.facts local).",
+    "wardrobe_change_reason": "Before dawn she comes down to the stable in her plain doublet and arms later (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-velenka-dolany.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A slate-grey wool doublet laced at the front, a linen shirt, dark wool breeches, tall brown riding boots and a plain leather belt with a knife and a needle case.",
+    "environment": "her narrow room in the knights' range, a deep stone window seat, a half-finished red and slate-grey pennon across her knees, skeins of silk in a basket",
+    "pose": "sitting sideways in the window seat, needle drawn up to the length of the thread, the pennon spread over her knees",
+    "expression": "absorbed and calm, the one time her shoulders are down",
+    "framing": "waist up in the window",
+    "lighting": "late winter afternoon light from the window",
+    "constraints": [
+     "red and slate-grey silk on the pennon",
+     "needle case on her belt"
+    ],
+    "negative": [
+     "modern scissors",
+     "lace"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her winter hobby of embroidering the lance's pennons (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "In her own room of an evening she wears her plain doublet (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-velenka-dolany.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A slate-grey quilted linen arming doublet under a plain steel breastplate, a short red wool surcoat with the Order of the Zdenice Gate's slate-grey gate badge on the left breast, steel vambraces, dark wool breeches and tall brown riding boots with plain iron spurs.",
+    "environment": "the order's stud paddock, a young chestnut stallion half-rearing at the far rail, a stud groom holding the rope",
+    "pose": "back against the paddock rail, both hands gripping the top bar, weight on her heels",
+    "expression": "rigid and pale, eyes fixed on the horse, mouth shut tight",
+    "framing": "waist up, the stallion blurred in the background",
+    "lighting": "hard midday light",
+    "constraints": [
+     "same uniform and hairstyle as the primary",
+     "the stallion at a distance, not touching her"
+    ],
+    "negative": [
+     "tears",
+     "injury",
+     "the horse striking her"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-velenka-dolany.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A slate-grey wool doublet laced at the front, a linen shirt, dark wool breeches, tall brown riding boots and a plain leather belt with a knife and a needle case.",
+    "environment": "the stone-flagged Zdenice bathhouse forecourt on a Restday afternoon, townsfolk coming and going with towels and baskets, a water-seller at the gate",
+    "pose": "walking out through the gate with a rolled towel under one arm, nodding to a water-seller",
+    "expression": "relaxed for once, faintly pleased with herself",
+    "framing": "full figure in the street",
+    "lighting": "soft afternoon light",
+    "constraints": [
+     "ordinary town crowd, no named companions",
+     "damp ends of the cropped hair"
+    ],
+    "negative": [
+     "night scene",
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her Restday visit to the Zdenice bathhouse (living.life_outside, schedule.leisure).",
+    "wardrobe_change_reason": "On Restday afternoons in town she wears her own plain clothes (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-velenka-dolany.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The order's long red wool chapter mantle fastened at the throat with a pewter gate clasp, over a slate-grey wool gown with close sleeves, and low black boots.",
+    "environment": "the commandery's long hall at the Midwinter Feast, the order's knights at a long table under the gate banner, candles and greenery",
+    "pose": "standing at her place at the table, one hand on the mantle's pewter clasp, waiting for the commander to sit",
+    "expression": "formal and contained, a small dry smile at something said beside her",
+    "framing": "head to knee",
+    "lighting": "warm candlelight against dark stone",
+    "constraints": [
+     "long red chapter mantle with pewter gate clasp",
+     "same cropped hair and brow scar"
+    ],
+    "negative": [
+     "jewellery",
+     "ball gown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The order's knights wear the red chapter mantle at the Midwinter Feast in hall (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-velenka-dolany.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A slate-grey quilted linen arming doublet under a plain steel breastplate, a short red wool surcoat with the Order of the Zdenice Gate's slate-grey gate badge on the left breast, steel vambraces, dark wool breeches and tall brown riding boots with plain iron spurs.",
+    "environment": "the stable yard at first grey light, a stone mounting block on the left side of the old grey destrier, a groom at the horse's head murmuring to it",
+    "pose": "one foot on the mounting block, one hand on the saddle bow, lips moving with the same few words she says every morning",
+    "expression": "eyes half closed, breathing out, gathering herself",
+    "framing": "full figure, three-quarter view, horse and groom in frame",
+    "lighting": "grey dawn light, lantern still lit on the wall",
+    "constraints": [
+     "mounting from the left block",
+     "groom at the horse's head",
+     "same uniform as the primary"
+    ],
+    "negative": [
+     "a fall",
+     "the horse moving"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her mounting routine: only from the left block, with Tomek at the head and the same words each time (personality.habits, history.facts)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00305"
+}

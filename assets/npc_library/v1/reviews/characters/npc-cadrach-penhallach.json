@@ -1,0 +1,58 @@
+{
+ "character_id": "npc-cadrach-penhallach",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b6-7",
+ "timestamp": "2026-11-26T09:28:17+00:00",
+ "content_hash": "cc60d73bfcbcf536ad81e7c2c72623faa9b41429094fa205a79bcd6af685eb8e",
+ "contracts": {
+  "s40-fallen-hero": "7b0a34e24a061c6e167ca7aa60a98ce2e0504db85e201db63e59ee58749320f5"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/30 checked by reading: canonical weekdays only; every hook and its specifics backed by history.facts; no fabricated past; slot 05 clothing equals slot 01 and the scene fits; no juvenile terms for the adult."
+  },
+  {
+   "id": "final-fix-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 05 contradiction fixed: 'broadsword at the hip' replaced by 'sword belt unbuckled', pose and constraints agree on the sword laid at his feet, framing now full figure so the feet show; clothing stays the primary's (NPC-30). Naming -1 carried (Cefnllys, Garthmyl, Hafodunos are real toponyms), not blocking."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Each replacement grepped across all 600 profiles (NPC/): no duplicate or residue of the replaced wording in any field."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-fallen-hero": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fifteen years captain of the border wall, stripped after refusing the charge at Garthmyl ford; seven years a hired guard (facts[0-2]).",
+   "source_standard_evidence": "Exhausted protector motif; adult apparent 50.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-nuraima-uthaib",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:38:09+00:00",
+ "content_hash": "076c0ab3d3467ba214b813d21f5623e3b834da0d03efaf5d6ea5fa3a465b7786",
+ "contracts": {
+  "s11-road-commissioner": "b98a2cb2aaf6fdef2dbc55fb4a0834e80a9007ae18f4d0435ae73b7c81afae63",
+  "s41-hero-skeptic": "8f7bc571b2dce6d9905035c8ff10ad7439ed058deb34e223d48640cbad21e923"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise pair with Varzhena of the Milestone Line (0.10, same role) adjudicated: both chase unpaid road money, an ordinary occupational burden; motives (hero damage vs. baronial dues and an oath) differ. Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s11-road-commissioner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Commissioner of roads and bridges of Tazirah for twenty years (fact 0), practical road administrator; hero skeptic through the hero-damage bills and the Sunbrand's route (facts 1-6), written into the same job.",
+   "source_standard_evidence": "Adult human woman apparent 50. Motif 'Practical road administrator' (index 0).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-hero-skeptic": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Commissioner of roads and bridges of Tazirah for twenty years (fact 0), practical road administrator; hero skeptic through the hero-damage bills and the Sunbrand's route (facts 1-6), written into the same job.",
+   "source_standard_evidence": "Adult human woman apparent 50. Motif 'distrustful official' (index 4).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-hessa-kemp",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-3",
+ "timestamp": "2026-11-26T02:32:49+00:00",
+ "content_hash": "57bf085c09f57a68d5609d6e122aa066c5f29d0226a1da9757ffd1e4a29ef056",
+ "contracts": {
+  "s21-fishmonger": "0003cb8576fde618a3912df3244d1b32a4e1a05c7c49796774cede49423a5dc9"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-30 re-review by reviewer-npc30-3: NPC-27/29 checks (canonical weekdays, every hook specific and concealment stated in a fact, copper/silver/gold, registered feasts), slot 05 clothing equals slot 01 with no wardrobe_change_reason, adult terms in present descriptions and visual prompts, story premise not a duplicate. Sample audit. Timeline 44-11=33 agrees with private_self; concealment ('has not told them') backed. First hook has modest stakes; signature scene hypothetical."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-fishmonger": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Stall on the Pellmouth Fish Steps: herring a copper for two, mackerel a copper each, cod and skate when landed, unsold by noon to the gulls; buys from the dawn boats; harbour-assayed weights.",
+   "source_standard_evidence": "Outspoken female fish seller (motif 1); provenance and freshness actual; woman for the quota.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,575 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-sigvor-ulfarsdotter",
+ "status": "complete",
+ "identity": {
+  "full_name": "Sigvor Ulfarsdotter",
+  "preferred_name": "Sigvor",
+  "titles": [
+   "Sergeant"
+  ],
+  "pronunciation": "SIG-vor OOL-farz-dot-ter",
+  "aliases": [
+   "the Quiet Sergeant (Tolbridge recruits)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 40,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "north, fjord hold, garrison sergeant in the river kingdoms",
+  "origin": "Kolvang, a soapstone-quarrying hold where a northern fjord ends in cliffs; for eighteen years the river garrison of Tolbridge",
+  "social_class": "working; a long-serving enlisted sergeant on garrison pay, with no land and no family name the river kingdoms recognise",
+  "class_band": "working",
+  "occupation": "drill and training sergeant of the Tolbridge garrison's recruit company",
+  "roles": [
+   "s12-sergeant"
+  ],
+  "engine_role": null,
+  "faction": "the Tolbridge garrison, under Captain Teobald Coldridge and the provincial marshal",
+  "languages": [
+   "Common",
+   "the northern tongue of the fjord holds"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the drill yard and barracks of the Tolbridge garrison, on the river bank below the bridge tower",
+   "availability": "the drill yard from the morning bell to the noon meal, the barracks store and the recruits' mess in the afternoon, her own room off the sergeants' passage in the evening",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 40,
+  "height_cm": 178,
+  "build": "tall and solid, broad through the shoulders and hips, with a straight back and heavy forearms",
+  "body_build": "sturdy",
+  "proportions": "long back, long arms, large square hands with short nails",
+  "skin": "fair northern skin weathered to a ruddy brown on the face and the backs of the hands, with fine lines at the eyes",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "ash-fair, greying at the temples",
+   "length": "long, to the middle of the back",
+   "texture": "straight and thick",
+   "style": "a single tight braid wound into a flat coil at the nape so a steel cap sits over it"
+  },
+  "eyes": {
+   "color": "pale grey",
+   "shape": "level and slightly narrow, with heavy lids"
+  },
+  "face": {
+   "structure": "long and square, with high flat cheekbones",
+   "brows": "fair and straight, the left one split by a small white scar",
+   "nose": "long and straight",
+   "lips": "wide and thin, usually closed",
+   "jaw": "square and firm"
+  },
+  "facial_hair": "none",
+  "species_features": "none beyond the human; northern colouring",
+  "marks": [
+   "a small white scar splitting the outer end of her left eyebrow, from a recruit's pike butt eleven years ago",
+   "a ridge of callus across the right palm from the drill staff"
+  ],
+  "posture": "stands square with her hands clasped behind her back and her weight even; moves without hurry",
+  "grooming": "scrubbed and plain; braid redone every morning; nails cut short",
+  "accessories": [
+   "a brass drill whistle on a cord",
+   "a sergeant's knot of green cord on the left shoulder",
+   "a soapstone weight from Kolvang that holds down her duty roster"
+  ],
+  "look": {
+   "hair": "fair",
+   "eyes": "grey",
+   "build": null,
+   "mark": "scar"
+  },
+  "master": "A tall, solid human woman of forty, 178 cm, broad through the shoulders and hips, standing square with her hands clasped behind her back. Ash-fair hair greying at the temples, worn in one tight braid coiled flat at the nape. Level pale grey eyes under heavy lids; a long, square face with broad flat cheekbones, a long nose straight as a rule, a wide thin mouth held closed and a firm jaw. Fair northern skin weathered ruddy at the face and hands, with fine lines at the eyes and a small white scar splitting the end of her left eyebrow. She wears a buff wool garrison coat with green facings and pewter buttons, a green cord sergeant's knot on the left shoulder, a short sword and a brass whistle.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A dark green wool kirtle with long sleeves under a sleeveless sheepskin jerkin of the north, a linen shawl crossed and tied at the back, grey stockings and low boots.",
+  "work": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+  "travel": "the garrison coat under a heavy grey wool cloak with a hood, and a canvas pack",
+  "formal": "the garrison coat brushed and the buttons polished, with a green sash for the marshal's inspection",
+  "combat": "a padded jack and a mail shirt under the coat, the steel cap and a short spear",
+  "seasonal": "in winter a sheepskin-lined hood and fingerless mittens her mother knitted, which she wears on the drill yard against regulations",
+  "palette": "buff, garrison green, grey and undyed sheepskin",
+  "materials": "wool, linen, sheepskin, leather",
+  "quality": "issue cloth kept better than issue; the jerkin is the only good thing she owns",
+  "customs": "wears a plain soapstone bead on the end of her braid, as Kolvang women do",
+  "upkeep": "brushes and mends her own coat every Restday evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": -2,
+   "pride": 1,
+   "sociability": -1
+  },
+  "values": [
+   "doing the work properly whoever takes the credit",
+   "the recruits in her charge, who are not toys for officers",
+   "a promotion she has earned twice on paper"
+  ],
+  "fears": [
+   "teaching recruits for twenty more years and being thanked by nobody",
+   "losing her temper in front of the company and becoming every sergeant she despises"
+  ],
+  "goals": {
+   "short": [
+    "bring her thirty-two recruits through the marshal's inspection at midsummer without a single one dropping a crossbow in the count",
+    "decide before spring whether to sit the officers' examination a third time or send her complaint to Marshal Haldane"
+   ],
+   "long": [
+    "hold a commission and command a company of her own",
+    "go back to Kolvang one summer with something to show for twenty years away"
+   ]
+  },
+  "motivation": "She wants the work to be counted for what it is: she has made soldiers of a decade of farm boys and shop girls, and she wants a rank that says so without having to beg for it.",
+  "principles": [
+   "a sergeant who shouts has already lost",
+   "never punish a recruit for a fault you have not taught them out of",
+   "a promise to the company is kept or not made"
+  ],
+  "strengths": [
+   "patient, exact instruction that holds under fear",
+   "a long memory for every recruit's name, village and weakness",
+   "calm under an officer's temper"
+  ],
+  "weaknesses": [
+   "proud of her patience to the point of stubbornness",
+   "lets grievances sit for years instead of acting",
+   "cool with anyone she does not command"
+  ],
+  "habits": [
+   "lowers her voice when she wants a whole yard to listen",
+   "writes each recruit's name and village on a slate the first morning and wipes it on the last",
+   "presses her thumb against the soapstone weight while she reads orders"
+  ],
+  "humor": "seldom, and very dry; mostly aimed at officers who are not in the room",
+  "temperament": "level, disciplined and slow to anger; she corrects without heat and does not chatter",
+  "social": "respected by the other sergeants, liked by recruits once they have left her company, nodded to at market; drinks one cup with the other sergeants on Freyday and goes to bed",
+  "authority": "correct and exact with officers; obeys orders to the letter and lets the letter make her point",
+  "strangers": "polite, brief and watchful",
+  "kin": "sends a parcel home to Kolvang with the autumn traders every year and gets one back in spring",
+  "threatened": "goes very quiet and steps closer, never back",
+  "embarrassed": "becomes more formal and finds a task",
+  "fortune": "puts it away; she has saved half her pay for eighteen years toward the cost of an officer's kit",
+  "public_face": "The Tolbridge garrison's drill sergeant who never shouts, turns any raw intake into a company in a season and has no interest in anything but the yard.",
+  "private_self": "A woman of forty who has passed the officers' examination twice, watched two young men of good family take the commissions, and has been drafting the same complaint for two years without sending it.",
+  "contradiction": "She teaches every recruit that a soldier who sees a wrong done reports it through the proper channel the same day, and she has kept her own report folded under her mattress for two years.",
+  "engine": {
+   "values": [
+    "order",
+    "pride",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "drops her voice to make a point"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "stoic"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "steady and contained, with a slow-burning grievance under it"
+   },
+   "ambition": {
+    "tag": "recognition",
+    "text": "a commission on merit, and her own company"
+   },
+   "immediate_concern": "two of her thirty-two recruits still fumble the crossbow drill, and the marshal's inspection is at midsummer",
+   "long_term_concern": "that commissions in Tolbridge will always go by family name, and that she will be a sergeant at sixty",
+   "everyday_flaw": {
+    "tag": "stubborn",
+    "text": "will not change a drill once she has decided it is right, even when a recruit finds a better way"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "lets a grievance sit for years rather than risk the one thing she has, and calls it patience"
+   },
+   "fear_tags": [
+    "being_ordinary",
+    "losing_control"
+   ],
+   "value_tags": [
+    "discipline",
+    "fairness",
+    "duty"
+   ],
+   "possession": "a palm-sized soapstone weight cut at the Kolvang quarry by her father, which holds down her duty roster",
+   "food": {
+    "favourite": "flatbread fried in butter with a slice of brown whey cheese, the way Kolvang eats it, which she makes on the barracks stove",
+    "disliked": "the garrison's boiled salt beef, which she has eaten twice a week for eighteen years"
+   },
+   "hobby": "carving small lamp bowls from soapstone in the evenings, as the women of Kolvang do, and giving them to recruits who finish her course",
+   "opinion": "The river kingdoms would have twice the army for half the cost if they commissioned the people who already do the officers' work.",
+   "triggers": [
+    {
+     "tag": "noble_arrogance",
+     "text": "a young officer of good family treating her recruits as servants"
+    },
+    {
+     "tag": "reminded_of_failure",
+     "text": "anyone congratulating Ensign Gascoyne on his commission in her hearing"
+    }
+   ],
+   "boundaries": "never strikes a recruit; will not carry an officer's personal errands; does not discuss her examinations with anyone below the rank of captain",
+   "life_outside": "her soapstone carving, one cup with the other sergeants on Freyday, the Tolbridge market on Market mornings, and a yearly parcel to and from Kolvang"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "drill and weapons instruction for raw recruits",
+   "crossbow, spear and short sword",
+   "garrison regulations and the officers' examination syllabus",
+   "keeping a company's welfare, pay and kit in order",
+   "soapstone carving"
+  ],
+  "limits": [
+   "no commission, so no authority over officers or the garrison's orders",
+   "no family name or patron in the river kingdoms",
+   "a garrison soldier, not a field commander: she has never led more than a section in a real fight"
+  ]
+ },
+ "history": {
+  "biography": "Sigvor grew up in Kolvang, a soapstone-quarrying hold where a northern fjord ends in cliffs, the eldest daughter of Ulfar Kolsen, a quarryman, and Hallgerd, who keeps the hold's loom-house. At nineteen she went south as a hired shield in a river lord's levy, liked the order of it, and at twenty-two took the garrison oath at Tolbridge. She has served there eighteen years: file soldier, then section leader, then, at thirty-one, sergeant of the recruit company. She married Rainald Burrage, a Tolbridge cooper, at twenty-five; within five years they found they had nothing left to say to each other, and parted without a quarrel ten years ago. She learned her letters at the garrison school to sit the officers' examination, and passed it at thirty-four and again at thirty-eight. Both times the commission went to a younger man of a landed family: first Alaric Hartwell, then Crispin Gascoyne, cousin of the castellan's wife. Captain Coldridge has told her plainly that a sergeant who embarrasses her captain will not stay on the drill yard. She has kept training recruits, and she has kept a written complaint under her mattress.",
+  "facts": [
+   {
+    "text": "Drill sergeant of the Tolbridge garrison's recruit company for nine years and a soldier of the garrison for eighteen years; known for never raising her voice.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Passed the officers' examination of the provincial board twice, six years ago and two years ago; both commissions went to young men of landed families, the second to Ensign Crispin Gascoyne, cousin of the castellan's wife.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The provincial examination board sits again in spring.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Her company of thirty-two recruits, farm boys and shop girls, stands Marshal Haldane's inspection at midsummer; the marshal sees the garrison drill for himself one day each year.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Captain Teobald Coldridge has warned her that a sergeant who embarrasses her captain will find herself posted to the bridge toll-house by autumn.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Has written a complaint to Marshal Haldane setting her two passing marks beside the two appointments, and has not sent it.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the sergeant who never shouts; recruits who pass through her company are said to be the steadiest in the province",
+  "resources": "sergeant's pay and half of eighteen years of it saved, a room off the sergeants' passage, her carving tools",
+  "problems": [
+   "two commissions given past her",
+   "a captain who wants her quiet",
+   "a complaint she has not sent"
+  ]
+ },
+ "speech": {
+  "formality": "plain and correct; uses ranks and full names",
+  "vocabulary": "drill words and garrison regulations, with northern turns of phrase she has never lost",
+  "sentence_len": "short",
+  "tempo": "slow and even",
+  "directness": "direct, without heat",
+  "politeness": "courteous by the book",
+  "humor": "dry and rare",
+  "accent": "a northern hold accent, long vowels and rolled r, worn smooth by eighteen years on the river",
+  "gestures": [
+   "clasps her hands behind her back",
+   "taps two fingers on her own forearm to mark the beat of a drill"
+  ],
+  "jargon": [
+   "the count",
+   "make ready",
+   "the slate",
+   "section",
+   "the board"
+  ],
+  "angry": "drops her voice almost to a whisper and gets very exact",
+  "frightened": "slows down and speaks more formally",
+  "excited": "lets a northern word slip in and corrects herself",
+  "shifts": {
+   "authority": "correct, minimal and exact",
+   "friends": "a little more northern and a little more dry",
+   "family": "the northern tongue, and warmer",
+   "strangers": "polite and short"
+  },
+  "samples": [
+   "Again. Slower. Speed is what you get when you stop thinking about the string, Clayhithe, and you are still thinking about it.",
+   "The captain has his reasons, I am sure. I have mine written down.",
+   "No, you do not apologise to me. You apologise to the man beside you, whose ear you nearly took off. Then we do it again."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Her parents, Ulfar Kolsen, a quarryman, and Hallgerd, keeper of the hold's loom-house, are alive in Kolvang, as are two younger brothers who work the quarry; they exchange a parcel each year by the autumn and spring traders. She was married to Rainald Burrage, a Tolbridge cooper, for five years and divorced ten years ago without bitterness; he has remarried and they nod at market. No children. She lives alone in the barracks.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Captain Teobald Coldridge",
+    "relation": "commanding officer",
+    "note": "captain of the Tolbridge garrison; wants her quiet and her recruits good"
+   },
+   {
+    "id": null,
+    "name": "Crispin Gascoyne",
+    "relation": "ensign, junior officer",
+    "note": "took the second commission she passed for; twenty-three and polite to her"
+   },
+   {
+    "id": null,
+    "name": "Rainald Burrage",
+    "relation": "former husband",
+    "note": "a cooper of Tolbridge; remarried; on nodding terms"
+   },
+   {
+    "id": null,
+    "name": "Effie Clayhithe",
+    "relation": "recruit",
+    "note": "a chandler's daughter, one of the two recruits who still fumble the crossbow drill"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would expect a long acquaintance, plain words and no fuss, and would not notice it was a courtship for a season",
+   "when_attracted": "becomes more formal and finds reasons to be in the same place at the same hour",
+   "expectations": "an equal who has his own work and does not need hers explained",
+   "openness": "guarded",
+   "boundaries": "nobody in her chain of command, and nobody who wants her to leave the garrison",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "nods, says 'understood', and leaves it there"
+  }
+ },
+ "schedule": {
+  "work": "drill yard from the morning bell to the noon meal; kit, pay and welfare of the recruits in the afternoon; the duty roster at the evening bell",
+  "leisure": "soapstone carving in her room most evenings; one cup with the sergeants on Freyday; Market mornings at the Tolbridge market",
+  "rest": "her narrow room off the sergeants' passage, lights out at the second evening bell"
+ },
+ "hooks": [
+  "The provincial examination board sits again in spring, and Sigvor must choose between sitting the officers' examination a third time and sending Marshal Haldane her two passing marks with the complaint she has written.",
+  "Her thirty-two recruits stand Marshal Haldane's inspection at midsummer, the one day each year the marshal sees the garrison drill for himself.",
+  "Captain Coldridge has warned Sigvor that a sergeant who embarrasses her captain will find herself posted to the bridge toll-house by autumn."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a garrison sergeant in uniform and plain northern dress; drill weapons only, no wounds. A disciplined, self-contained woman.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-sigvor-ulfarsdotter.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+    "environment": "the Tolbridge garrison drill yard on a clear morning, a row of recruits in buff coats behind her slightly out of line, the stone bridge tower and the river beyond",
+    "pose": "standing square with her hands clasped behind her back, chin level",
+    "expression": "calm, appraising, the faintest patience at the mouth",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "clear morning light from the left",
+    "constraints": [
+     "green cord knot on the left shoulder",
+     "scar through the end of the left eyebrow",
+     "braid coiled flat at the nape"
+    ],
+    "negative": [
+     "shouting",
+     "battle",
+     "plate armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+    "environment": "the drill yard butts, straw targets and a rack of crossbows, a recruit kneeling to span a crossbow",
+    "pose": "crouched beside the recruit, one hand steadying the stock, the other pointing at the string",
+    "expression": "intent and exact, speaking low",
+    "framing": "full figure with the recruit",
+    "lighting": "morning sun, long shadows",
+    "constraints": [
+     "real crossbow drill",
+     "only her own two hands on the stock"
+    ],
+    "negative": [
+     "shooting at people",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her post as drill sergeant and the two recruits who still fumble the crossbow drill (identity.occupation, living.immediate_concern)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A dark green wool kirtle with long sleeves under a sleeveless sheepskin jerkin of the north, a linen shawl crossed and tied at the back, grey stockings and low boots.",
+    "environment": "the Tolbridge market on a Market morning, stalls of cheese and kale under awnings, the river behind",
+    "pose": "choosing a wedge of brown whey cheese from a northern trader's board",
+    "expression": "relaxed, a little homesick",
+    "framing": "waist up at the stall",
+    "lighting": "soft overcast light",
+    "constraints": [
+     "sheepskin jerkin",
+     "soapstone bead at the braid's end"
+    ],
+    "negative": [
+     "uniform",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty she wears her own kirtle and northern jerkin (wardrobe.everyday).",
+    "life_basis": "Her Market mornings and her favourite food (schedule.leisure, living.food)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark green wool kirtle with long sleeves under a sleeveless sheepskin jerkin of the north, a linen shawl crossed and tied at the back, grey stockings and low boots.",
+    "environment": "her narrow barracks room by one candle, soapstone dust on a cloth, a row of small grey lamp bowls on the sill",
+    "pose": "carving the inside of a lamp bowl with a gouge, the block held in her lap",
+    "expression": "absorbed and easy",
+    "framing": "waist up at a small table",
+    "lighting": "single candle, warm on grey stone",
+    "constraints": [
+     "soapstone lamp bowls",
+     "carving gouge"
+    ],
+    "negative": [
+     "jewellery",
+     "toys"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Carving in her room in her own clothes (wardrobe.everyday).",
+    "life_basis": "Her hobby of carving soapstone lamp bowls for recruits who finish her course (living.hobby)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+    "environment": "the garrison's stone stair outside the officers' hall, a newly commissioned ensign's sash glimpsed going in through the door above",
+    "pose": "standing on the lower step, one hand flat against the cold wall",
+    "expression": "controlled anger, jaw set, eyes lowered",
+    "framing": "head and shoulders",
+    "lighting": "grey afternoon light",
+    "constraints": [
+     "same face and scar",
+     "same knot on the left shoulder"
+    ],
+    "negative": [
+     "tears",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The two commissions given past her and her grievance (history.facts local, living.triggers)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+    "environment": "the sergeants' table in the corner of the garrison canteen on a Freyday evening, three other sergeants with cups, a fire behind",
+    "pose": "sitting with one cup in front of her, listening, not drinking much",
+    "expression": "dry amusement at someone else's story",
+    "framing": "waist up at the table",
+    "lighting": "firelight and lamplight",
+    "constraints": [
+     "ordinary garrison sergeants, no named officers"
+    ],
+    "negative": [
+     "drunkenness",
+     "brawl"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her one cup with the other sergeants on Freyday (living.life_outside, personality.social)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The garrison coat brushed and every pewter button polished, a green sash over the right shoulder, gaiters blacked and the steel cap on.",
+    "environment": "the parade ground at midsummer, flags of the province, the recruit company formed in three ranks behind her",
+    "pose": "at attention at the right of the company, short sword at the carry",
+    "expression": "perfectly still, eyes forward",
+    "framing": "full figure with the ranks behind",
+    "lighting": "high summer sun",
+    "constraints": [
+     "green sash for inspection",
+     "same braid coil under the cap"
+    ],
+    "negative": [
+     "battle",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Parade dress for the marshal's midsummer inspection (wardrobe.formal, history.facts local)."
+   },
+   {
+    "id": "npc-sigvor-ulfarsdotter.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The Tolbridge garrison's buff wool coat with green facings and pewter buttons, a sergeant's knot of green cord on the left shoulder, grey wool breeches, brown leather gaiters to the knee, a plain leather belt with a short sword and a brass whistle on a cord, and a round steel cap carried under the arm.",
+    "environment": "her barracks room at night, the straw mattress lifted at one corner, a folded paper in her hand, the soapstone weight on the table",
+    "pose": "sitting on the edge of the bed holding the folded complaint, not opening it",
+    "expression": "torn, turning it over in her mind",
+    "framing": "waist up",
+    "lighting": "a single candle",
+    "constraints": [
+     "the folded paper unopened",
+     "soapstone weight visible"
+    ],
+    "negative": [
+     "writing materials thrown about",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The complaint to Marshal Haldane she has written and not sent, and her contradiction (history.facts private, personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00309"
+}

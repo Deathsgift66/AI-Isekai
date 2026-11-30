@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "about": "D5: the marital make-up of a seeded town and the pace of courtship. Not a replay file. Shares are estimates for a pre-industrial market town (late first marriage in the mid-twenties, roughly one adult in ten never marrying, widowhood common from the fifties); they are tunables, not data, until playtests say otherwise.",
+  "adult_age": 18,
+  "status_by_age": [
+    {"max": 24, "single": 0.56, "engaged": 0.10, "married": 0.28, "widowed": 0.01, "divorced": 0.01, "uninterested": 0.04},
+    {"max": 34, "single": 0.20, "engaged": 0.06, "married": 0.62, "widowed": 0.03, "divorced": 0.04, "uninterested": 0.05},
+    {"max": 49, "single": 0.08, "engaged": 0.03, "married": 0.68, "widowed": 0.08, "divorced": 0.06, "uninterested": 0.07},
+    {"max": 64, "single": 0.04, "engaged": 0.01, "married": 0.60, "widowed": 0.22, "divorced": 0.06, "uninterested": 0.07},
+    {"max": 200, "single": 0.02, "engaged": 0.00, "married": 0.40, "widowed": 0.48, "divorced": 0.03, "uninterested": 0.07}
+  ],
+  "role_status": {"widow": "widowed", "apprentice": "single", "child": "single"},
+  "pairing": {
+    "max_age_gap": 15,
+    "wed_at_age": [18, 30],
+    "engaged_courted_days": [90, 300],
+    "engaged_wed_in_days": [20, 150]
+  },
+  "former": {
+    "widowed_years_ago": [1, 20],
+    "divorced_years_ago": [1, 15]
+  },
+  "ties": {
+    "married": {"affection": 3, "trust": 2},
+    "engaged": {"affection": 3, "trust": 1}
+  },
+  "courtship": {
+    "start_yearly": 0.5,
+    "inclination": {"single": 1.0, "divorced": 0.5, "widowed": 0.35, "uninterested": 0.0},
+    "inclination_trait": {"warmth": 0.15, "sociability": 0.1, "caution": -0.05},
+    "mourning_days": 365,
+    "compatibility": {"traits": 0.4, "values": 0.2, "circumstances": 0.4},
+    "trait_axes": ["warmth", "temper", "honesty", "caution", "sociability"],
+    "circumstances": {"wealth": 0.5, "age": 0.3, "trade": 0.2},
+    "trade": {"same": 0.4, "different": 0.7, "none": 0.5},
+    "meeting_daily": 0.1,
+    "warm_chance": [0.25, 0.9],
+    "reciprocate_base": 0.25,
+    "reciprocate_per_warmth": 0.1,
+    "reciprocate_per_compat": 0.5,
+    "sour_per_meeting": 0.08,
+    "courtship_days": [90, 365],
+    "engagement_days": [45, 180],
+    "poor_copper": 20,
+    "poor_extra_days": 60,
+    "abandon_after_days": 540
+  }
+}

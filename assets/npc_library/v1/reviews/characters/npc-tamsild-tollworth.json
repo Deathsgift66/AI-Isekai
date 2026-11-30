@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-tamsild-tollworth",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:41:40+00:00",
+ "content_hash": "887fc863fefec8c63509e2d488853236a42d0038c1132b799d4a6fcda655b4de",
+ "contracts": {
+  "s45-wedding-planner": "f086b6cdb154c4b76b9e545884c235e975451a6947fc15da4c0317360a0e215b"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-aurelle-brightwater (same role, 0.21): only the role is shared."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Surname Tollworth sits close to Tollhithe (npc-nimi-larkhallow's city); resolved by keeping both and renaming Tolhame in the Fibbelle/Ichibane fixes (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-wedding-planner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Arranges weddings between peoples for two silver a guest-day with a fallback for every part (facts[0]); Reedfords-Qussai two-rite plan (facts[2-3]); ex-husband's request (facts[5]).",
+   "source_standard_evidence": "Cross-cultural ceremony specialist motif; half-orc woman 39; divorce with a lesson, not a saturated device.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-ginsaru-teruna",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:35:00+00:00",
+ "content_hash": "8aba0151cc84f589e10d1f78f5ed5389d18af16c801580a0533ced8017fa528a",
+ "contracts": {
+  "s07-examination-proctor": "b1a91e0f94256bda279fb91ee8b8e9f8d50d63fa42ca1194265204149612923c",
+  "s41-character-who-treats-office-work-like-adventuring": "84433f3618d26c8bf575cc109df4d33491c424ba4aba09027553425776ed38a0"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-fizzet",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-fizzet-ledgerby (proctor suspecting a coaching ring): exam cheating is the role's natural problem; Teruna's leak from the office's fair copy, with her own unrecorded night with it, is a different device. Accepted."
+  },
+  {
+   "id": "slot08-wardrobe",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 at the autumn sitting uses everyday clothing although wardrobe.work names the apron for sitting days; minor visual continuity, technical deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s07-examination-proctor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Examination officer of the crown clerk service at Seddlemouth running the spring and autumn sittings: seals, identities, sealed papers and marks (facts[0],[1]).",
+   "source_standard_evidence": "Patient procedural proctor: fair assessment and identity checks, no truth magic; the leaked fair copy and the secretary's haste are documented (facts[2],[3],[4]).",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s41-character-who-treats-office-work-like-adventuring": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs every sitting as an expedition with a supply list, a numbered map of the hall and a tea debriefing, taken from her delver brother (facts[1], biography).",
+   "source_standard_evidence": "Quest-minded administrator inside a real administrative role; the only quest is the leak in her own office, in which she is one of four suspects (facts[3],[5]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

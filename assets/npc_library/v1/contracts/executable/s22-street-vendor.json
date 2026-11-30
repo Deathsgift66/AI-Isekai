@@ -1,0 +1,79 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s22-street-vendor",
+   "source_digest": "b31903ed14c27fb85c336a799ebc25d15214ef165a5054080ae27646094a0826",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:07:38+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 12,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 19: 24 people 'Street Vendor'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201370' is a plain range, now compiled as hard bracket apparent_age between [22, 70] for every holder; it is narrower than the floor, which is kept and does not replace it. Row '24 slots, two per motif. Target 12/24 women, varied ages and appearance. Distinguish nonfood street retail from section 21 food stalls, and fixed stall owners from mobile sellers.' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_women>=12 [gender in [\"female\", \"woman\"]].",
+    "canonical_species_and_world_features": "Favoured species (human; halfling; beastkin; dwarf; half_elf; orc; gnome) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "12 motifs, minimums [2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2] (sum 24 of 24); row 'two per motif' is encoded by the minimums. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 22 retail: real shop/stall, stock, suppliers, prices and financial limits; trade distinct from manufacture, magic, healing and combat; engine owns transactions. Row specifics: 24 slots, two per motif. Target 12/24 women, varied ages and appearance. Distinguish nonfood street retail from section 21 food stalls, and fixed stall owners from mobile sellers.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "aba9e8bffb1ca662dfeaaf29edba4dfba96fbc9d27112dc72d05fb766c9e4d56",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

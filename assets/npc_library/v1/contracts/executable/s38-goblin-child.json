@@ -1,0 +1,87 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s38-goblin-child",
+   "source_digest": "affe15ca0dc4936c1238a69af4c68f44c58c54d2b796bda158d59b44d5e3ebb4",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g8",
+   "reviewed_at": "2026-11-25T15:04:21+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      4,
+      12
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    },
+    {
+     "field": "identity.species",
+     "op": "eq",
+     "value": "goblin"
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "goblin"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 19: 20 people, 'Four variants per motif; minors actual and apparent under 18, canonical maturation respected, PG only, named guardian, ordinary clothing and activities; no adult roles. Existing prerequisites: none.' Draft preserves id, qty, unit and requires.",
+    "demographics_and_maturity": "Minor role ('4\u201312'): draft mandates age 0\u201317, apparent age range, child/adolescent life stage and rating PG; no attractiveness, romance or adult tokens (NPC-11). Gender rule: none fixed; quotas: none.",
+    "canonical_species_and_world_features": "Guidance 'goblin'; contract fixes species in ['goblin']. Ungated role; ungated titles do not authorize unsupported powers.",
+    "motif_minimums_and_distinctness": "5 distinct motifs, minimums [4, 4, 4, 4, 4] (sum 20 of 20). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Family/household links must be actual and reciprocal (RELATIONSHIP_STANDARDS).",
+    "naming_visuals_and_safety": "Original species-appropriate names (goblin short name plus warren, orc clan naming, pack conventions for pack species); distinct anatomy and equipment. PG only in every field and variant (minor).",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [
+    {
+     "id": "review_note",
+     "severity": "note",
+     "text": "'named guardian' is a household link checked by relationship validation and character review; no executable predicate exists."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "ea1e6c6fd759d59ee069b8d63b447f9610b2eefde38620b9f475ffc6e92bc7e1",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

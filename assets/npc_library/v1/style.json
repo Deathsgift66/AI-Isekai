@@ -1,0 +1,240 @@
+{
+ "version": 1,
+ "_doc": "One art direction for the whole library. A variant names a style id; export expands it. Change the direction here, never per character.",
+ "styles": {
+  "default": {
+   "name": "Premium JRPG / visual-novel anime",
+   "prompt": "Premium Japanese fantasy anime RPG and visual novel character illustration. Exceptionally crisp, clean linework, precisely defined facial features, expressive detailed anime eyes, refined cel shading, clearly defined hair strands, controlled gradients, rich balanced colours and intricate clothing details. Sharp character rendering with distinct edges, defined highlights and shadows, believable fabric folds and detailed accessories. Cinematic directional lighting and professionally illustrated medieval fantasy environments. Consistent stylized anime anatomy appropriate to the character's age, species, height and physique. Professional commercial RPG illustration quality, following the approved game-wide visual style references. Distinct cel shading, rich natural colour saturation, natural bright clean lighting without excessive bloom, crisp precise linework without heavy outlines, no blur on the character.",
+   "negative": [
+    "photorealism",
+    "3D render",
+    "western cartoon",
+    "chibi",
+    "pixel art",
+    "watercolour wash",
+    "modern clothing",
+    "modern objects",
+    "text",
+    "watermark",
+    "signature",
+    "extra fingers",
+    "extra limbs",
+    "duplicate subject",
+    "different hair colour",
+    "different eye colour",
+    "changed age",
+    "exaggerated anatomy",
+    "blurry rendering",
+    "painterly softness",
+    "excessive atmospheric haze",
+    "excessive bloom",
+    "artificial sharpening",
+    "plastic-looking 3D rendering",
+    "unfinished brushwork"
+   ],
+   "aspect": {
+    "portrait": "3:4",
+    "scene": "3:2"
+   },
+   "resolution": {
+    "portrait": [
+     1536,
+     2048
+    ]
+   },
+   "technique_reference": "Owner-approved style reference 2026-11-25 (stored outside git): replicate the artistic technique only, never the reference character's appearance; men, women, elders, dwarves, elves, monsters and every species keep their individuality while looking drawn by the same artist.",
+   "portrait_framing": "head to mid-thigh"
+  }
+ },
+ "slots": [
+  {
+   "id": "master_portrait",
+   "n": 1,
+   "title": "Primary portrait",
+   "priority": "essential",
+   "aspect": "portrait",
+   "direction": "Canonical identity portrait: top of the head to mid-thigh, 3:4, natural posture, face clearly visible, strong visual presence; hairstyle, age, species features, signature clothing and accessories fully readable; a detailed, vibrant occupational or cultural setting relevant to the character, kept in clean focus behind the figure without competing with the face; personality shown through posture, facial expression and clothing.",
+   "requires_primary_reference": false,
+   "nonhuman_direction": "Nonhuman (NPC-12): the canonical form as identity anchor; for an animal or creature its whole body, coat, markings and size cue; for a construct or object its material, shape and wear; for a spirit its manifestation."
+  },
+  {
+   "id": "occupation",
+   "n": 2,
+   "title": "Occupational activity",
+   "priority": "high",
+   "aspect": "scene",
+   "direction": "Perform an actual occupation, duty or age/species-appropriate role; show real tools and skilled action, not just posing.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: role or function instead of a trade (guarding, hunting, carrying, warding, a familiar's task, a construct's duty, a spirit's domain work)."
+  },
+  {
+   "id": "daily_life",
+   "n": 3,
+   "title": "Everyday life",
+   "priority": "high",
+   "aspect": "scene",
+   "direction": "Show a plausible everyday routine independent of the player, distinct from work and hobbies.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: an ordinary routine of its kind (feeding, grooming, patrol, rest, idling where it is kept or bound)."
+  },
+  {
+   "id": "personal_hobby",
+   "n": 4,
+   "title": "Personal interests / hobby",
+   "priority": "high",
+   "aspect": "scene",
+   "direction": "Show an established interest, hobby, private routine or preference that reveals individuality; no invented history.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: a habit, preference or play the profile records (a favourite perch, a toy, a hoard, a pastime of the spirit)."
+  },
+  {
+   "id": "emotional",
+   "n": 5,
+   "title": "Emotional variation",
+   "priority": "high",
+   "aspect": "portrait",
+   "direction": "Same person and wardrobe as the primary; one character-specific emotion the profile supports (joy, worry, anger, grief, embarrassment), shown by face and posture.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: emotion shown through posture, ears, tail, feathers, glow, sound cues or material change, never a borrowed human face."
+  },
+  {
+   "id": "social_environmental",
+   "n": 6,
+   "title": "Social environment",
+   "priority": "high",
+   "aspect": "scene",
+   "direction": "Show the NPC in their own social or environmental context; alone if appropriate; no invented named relationships or events.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: with its bond, pack, keeper or territory as recorded; alone if appropriate."
+  },
+  {
+   "id": "alternative_appearance",
+   "n": 7,
+   "title": "Alternative appearance",
+   "priority": "high",
+   "aspect": "portrait",
+   "direction": "Same person in a documented clothing or situational variation (festival dress, work gear, travel or weather wear, off-duty); show the entire figure; record the wardrobe change reason.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: a documented situational variation (winter coat, harness or barding, a different manifestation); for a shapeshifter, a recorded alternative form with its own look."
+  },
+  {
+   "id": "signature_scene",
+   "n": 8,
+   "title": "Signature scene",
+   "priority": "high",
+   "aspect": "scene",
+   "direction": "A memorable moment that represents the personality, drawn from established profile facts; no invented history, named relationships or events.",
+   "requires_primary_reference": true,
+   "nonhuman_direction": "Nonhuman: one memorable moment that represents its temperament, drawn from established profile facts."
+  }
+ ],
+ "storage": {
+  "_doc": "Images never live in git. Each variant has one destination object in Cloudflare R2, derived from its ids; a variant's `asset` holds that key only once the object exists there. Bucket access and generation are separately authorised. The rating is part of the key and of every exported job (`rating`).",
+  "provider": "cloudflare_r2",
+  "bucket": "isekai-prefab-assets",
+  "key_pattern": "prefabs/npcs/{npc_id}/rev{revision}/{rating}/{variant_id}.webp",
+  "rating_folders": {
+   "PG": "pg",
+   "PG-13": "pg13"
+  }
+ },
+ "visual_standard_revision": 4,
+ "reference_policy": {
+  "anchor_slot": "master_portrait",
+  "approval_required": true,
+  "direct_image_input_required": true,
+  "chain_references": false,
+  "immutable_identity": [
+   "facial structure",
+   "eyes",
+   "nose",
+   "mouth",
+   "brows",
+   "hairstyle and color",
+   "apparent age",
+   "species anatomy",
+   "body proportions",
+   "signature clothing and accessories",
+   "art style"
+  ],
+  "contextual_wardrobe_changes": "Document intentional changes; preserve the signature visual identity.",
+  "approval_scope": "Same NPC ID, character revision, profile hash, style hash, R2 key and image SHA-256. Reject missing, stale, mismatched or unapproved anchors."
+ },
+ "style_references": {
+  "_doc": "Owner-approved technique references (NPC-17, NPC-22). Stored only in R2; never in git. Supply as style input for technique only: linework, cel shading, detail, colour, lighting, framing. Never copy face, body type, outfit, hair or setting; every character keeps its own profile. All seven show young adult women, so they say nothing about men, elders, children, other builds or nonhuman forms. A minor's or PG image may use only PG-rated references.",
+  "bucket": "isekai-prefab-assets",
+  "use": "technique_only",
+  "items": [
+   {
+    "id": "ref-01",
+    "key": "style-references/ref-01.png",
+    "sha256": "9a29849ed978bc3b0a445b405d5a1ba14e77898c5dc33e660ee56fd95144b0ba",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG",
+    "subject": "timid adult woman, market street, modest dress"
+   },
+   {
+    "id": "ref-02",
+    "key": "style-references/ref-02.png",
+    "sha256": "60cf2d65e80242c4037365ab272ca220353fb1cb76de4cbc8752581f30882d2f",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "shy herbalist, apothecary interior, cleavage"
+   },
+   {
+    "id": "ref-03",
+    "key": "style-references/ref-03.png",
+    "sha256": "0b5725c77ee4727e6913a9e1a2e8a10b4e23ce88a994873a63f4720f42f5998f",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "shy elf, market street, cleavage"
+   },
+   {
+    "id": "ref-04",
+    "key": "style-references/ref-04.png",
+    "sha256": "59fa67f3640f80e5773d31adba262cf4cd465c3affa9aa903b71fdb15b18a7d0",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "confident flirt, market street, cleavage, stockings and garters"
+   },
+   {
+    "id": "ref-05",
+    "key": "style-references/ref-05.png",
+    "sha256": "1c3ab3dbda6ae9ef6e87e66d2909ff7c90d78c8704d545361db0a52b0a0a37f0",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "cheerful woman, market street, cleavage"
+   },
+   {
+    "id": "ref-06",
+    "key": "style-references/ref-06.png",
+    "sha256": "7502ec3a7fa83b20c8a90749ad688adbe7b6cd1184431c9119e9ce0510516628",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "angry swordswoman, market street, cleavage, stockings and garters"
+   },
+   {
+    "id": "ref-07",
+    "key": "style-references/ref-07.png",
+    "sha256": "41705776398c7e2d7eeaad7e05a216e70a664b0ba4943021f845af99e1bdd087",
+    "width": 1086,
+    "height": 1448,
+    "aspect": "3:4",
+    "rating": "PG-13",
+    "subject": "thoughtful scholar, library, cleavage"
+   }
+  ]
+ }
+}

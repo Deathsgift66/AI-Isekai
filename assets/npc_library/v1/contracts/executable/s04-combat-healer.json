@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s04-combat-healer",
+   "source_digest": "863c7d15ebeef04d647e023ea9cfa3d65ddef218229f322d2d2f431fb5a7cfc7",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:16:42+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate_women",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "age_majority_20_45",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        45
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 42: Combat Healer, 8 people. Standard: \"Target at least 5/8 compassionate adult women; competence and triage first; no resurrection unless canonical.\". 'Target at least 5/8 compassionate adult women' is now a hard joint quota src_compassionate_women>=5 (female, adult_only, reviewed_compassionate) per NPC-18; section 04 has no design-target gate. Executable quotas after review: src_compassionate_women>=5 [reviewed_compassionate]; age_majority_20_45>=5.",
+    "demographics_and_maturity": "Section 04: all templates adults, actual adulthood by canonical species; 'vary gender' is guidance without a count; apparent-age column '20\u201345 dominant' is qualified ('dominant'), compiled as majority quota age_majority_20_45>=5 of 8 (more than half) plus NPC-19 floor apparent_age >=20; not a hard bracket, correctly.",
+    "canonical_species_and_world_features": "Favored species 'human; high_elf; half_elf; beastkin; dwarf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('no resurrection unless canonical') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "8 motifs (Calm field medic; gentle young healer; stern combat nurse; elven triage caster; dwarf trauma specialist; beastkin mobile medic; veteran male healer; pragmatic female healer) each minimum 1; sum 8 <= qty 8, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational magic/healing/support class as primary role; must be a viable distinct party role, not an interchangeable spellcaster; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 04 inherits sections 01-03 naming/visual rules; no franchise copying; profile review before images",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no resurrection unless canonical' are qualitative character-review checks, not typed predicates. Conditional wording flagged (conditional_language, world_or_feature_support) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [
+    {
+     "id": "healer-target",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthened since last review: 5/8 compassionate adult women is now an executable hard quota (NPC-18 Target = hard), joint with the 20-45 majority; feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "f4d894377ee0c881df70d1f06592d4bd336757084cc7284314b4c309baac9dbd",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

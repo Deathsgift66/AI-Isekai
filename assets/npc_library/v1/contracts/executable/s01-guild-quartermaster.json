@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s01-guild-quartermaster",
+   "source_digest": "cda6040544ddd0909888408baaaa625e8648a2406fb8686e8beba00bee533c75",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:08:35+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 33: Guild Quartermaster, 16 people. Standard: \"At least one each; stock, rations and requisitions rather than specialist repair.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 01: all guild staff adults (actual age >= max(18, species adult_at)); apparent-age column '30\u201360' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 60] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'dwarf; human; orc; beastkin; halfling; gnome' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "6 motifs (Gruff dwarf stores master; retired soldier; strict inventory clerk; resourceful scavenger; cheerful supply merchant; field logistics specialist) each minimum 1; sum 6 <= qty 16, leaving 10 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational); guild staff role boundaries stated by the row; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 01: original culturally differentiated names, no repeated first names within role, late-medieval uniforms, no scandalous workplace clothing; master NPC-10 image rules apply unchanged",
+    "conditional_requirements_and_exclusions": "Row states no explicit exclusion beyond category rules. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "7236f9010ca58115fab12fa844533de9b3f059ade347ca49c4bac033c29aacbe",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-solgerd-ivarsdotter",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:14:30+00:00",
+ "content_hash": "ccb2b7b764c53f85f6273703ec9fdcbb61370b4f76ae49a9a8260465128f3076",
+ "contracts": {
+  "s14-temple-healer": "1a5aade6f275b27c9ee7f6fe8b29f9e3c3e8f826a27e8e1f78ef8a11f3ed7414"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Brother Eskil renamed Hallgeir (no clash with Eskil Vegsen); habits/sample refreshed. Resolved."
+  }
+ ],
+ "evidence": [
+  "reviewed_compassionate"
+ ],
+ "role_evidence": {
+  "s14-temple-healer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Night ward sister at the Vardholm temple infirmary for twenty years: night triage, fever and chest care, sitting with the dying.",
+   "source_standard_evidence": "Motif 2 'experienced infirmary sister'; apparent 44 within 22-45; warmth 2 and compassion in value_tags.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

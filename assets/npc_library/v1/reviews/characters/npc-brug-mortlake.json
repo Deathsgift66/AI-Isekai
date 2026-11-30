@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-brug-mortlake",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:23:04+00:00",
+ "content_hash": "f42ead4cc681df045ccb255e87a00b3db1635a478acb982427a6f017b0bb974d",
+ "contracts": {
+  "s12-war-veteran-with-lasting-injuries": "7201ffee72e6c1522216f846e8caeea25cd85e8b2444b0fe5581981eb6b860eb"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: v01 now turns his good right ear toward someone off to his right with the left cheek (grit flecks) toward the viewer; consistent with master, marks and posture. Sand-tray hobby and grit flecks unique in the library."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-war-veteran-with-lasting-injuries": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Discharged sapper, twenty-four years' service, most of the hearing in the left ear lost to a siege mine eight years ago; mends harness from a lean-to in Duxbury (facts[0]); reads lips (facts[4]).",
+   "source_standard_evidence": "Motif 1 'veteran with sensory impairment': competent tradesman with practical accommodations (good ear, lip-reading), agency in the pension claim; no helplessness, cure or graphic injury.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

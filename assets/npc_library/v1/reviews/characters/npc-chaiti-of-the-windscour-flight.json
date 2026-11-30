@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-chaiti-of-the-windscour-flight",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:40:46+00:00",
+ "content_hash": "0593f0227dda66aaa4288d118bf59bd43eadb83d3e38a8036d55d295ec835f81",
+ "contracts": {
+  "s06-magical-creature-professor": "8eb49bbfbea37a9dbd5610ec03a2d4574b01da139876666bd88b03cf99c7c53c"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s06-magical-creature-professor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of forest creatures at the Lyceum for sixteen years; runs the Puckeridge field hut (facts[0]).",
+   "source_standard_evidence": "Forest creature scholar: moss-sprites and grove stags; budget notes and torn wing backed by facts[1]-[4]. Wingfolk: no call-note written, not a mapper or courier.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

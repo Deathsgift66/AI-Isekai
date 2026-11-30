@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zafrune-safiya-al-qorrani",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:35:29+00:00",
+ "content_hash": "5e9d7844e60e3ef5b7bc4b341ab1255961886bbebe2fdaca192e556df090bf1a",
+ "contracts": {
+  "s02-merchants-guild-master": "f9b7a8d3db90cdcbe8cdc7bc186f08e53188d6241717b866e9e7ee1d4c585b14"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 29/30/39, son 26, divorce 17 years ago, master 12 years all hold."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s02-merchants-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the merchants' guild of Qalbira for twelve years, re-elected twice (facts).",
+   "source_standard_evidence": "Actual guild procedure, assemblies, two-thirds rule and a purchase vote; motif 0.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,153 @@
+{
+ "commit": "a266114",
+ "base": "d4315c0",
+ "latency": {
+  "base": {
+   "n": 960,
+   "median_ms": 23.728888496407308,
+   "p95_ms": 39.64961375058919
+  },
+  "a266114_gate_on": {
+   "n": 954,
+   "median_ms": 108.27009100103169,
+   "p95_ms": 160.81947600068816
+  },
+  "a266114_gate_on_with_capture_pickle(inflated)": {
+   "n": 954,
+   "median_ms": 112.94823349817307,
+   "p95_ms": 179.41655619943046
+  },
+  "a266114_gate_off": {
+   "n": 636,
+   "median_ms": 107.81580449838657,
+   "p95_ms": 172.60693375101255
+  },
+  "matched_keys": 918,
+  "matched_base": {
+   "n": 918,
+   "median_ms": 23.628857503354084,
+   "p95_ms": 39.65830125052889
+  },
+  "matched_new": {
+   "n": 918,
+   "median_ms": 107.97930749686202,
+   "p95_ms": 160.81278400124575
+  },
+  "paired_delta_median_ms": 82.92757599701872,
+  "paired_delta_p95_ms": 135.15571504503896,
+  "gate_on_vs_off_matched": {
+   "n": 636,
+   "on_median": 108.14626050341758,
+   "off_median": 107.81580449838657,
+   "paired_delta_median_ms": -0.7955355031299405,
+   "paired_delta_mean_ms": -1.795529962245777
+  },
+  "a266114_gate_off_reps": 2
+ },
+ "latency_notes": "Game.play wall time per committed turn (res.kind=='turn'), main drive only, all 40 scenarios' offline runs (run_offline --all equivalent: 318 turns/rep), 3 reps (gate-off: 2 reps). In-gate time (check+catalogue+history) mean per turn: see gate_nocap_summary.json = 0.65+0.05+0.67 ms.",
+ "gate_in_function_ms_per_turn": {
+  "check": 0.6545378406597028,
+  "catalogue": 0.04869573474427259,
+  "history": 0.6736280902602956
+ },
+ "fallback": {
+  "a266114_event_fallback_turns": 0,
+  "a266114_committed_turns_3reps": 954,
+  "base_event_fallback_turns": 0,
+  "note": "base has no event_fallback path (grep: absent); crashes/harness_crash rows: none; non-turn results (clarify/confirm) not failures",
+  "claim_unsupported_findings_seen": 0,
+  "narration_fallback_findings_seen": 0
+ },
+ "false_rejection": {
+  "A_hand_corpus_146_turns": {
+   "sentences": 434,
+   "blocked": 0,
+   "false_rejection_rate": 0.0,
+   "sentences_exercising_a_rule": 10,
+   "turns_with_a_block": 0,
+   "turns": 146,
+   "blocked_sentences": []
+  },
+  "B_stress_27_turns": {
+   "sentences": 83,
+   "blocked": 0,
+   "false_rejection_rate": 0.0,
+   "sentences_exercising_a_rule": 15,
+   "turns_with_a_block": 0,
+   "turns": 27,
+   "blocked_sentences": []
+  },
+  "C_gate_informed_probe_31_turns": {
+   "sentences": 94,
+   "blocked": 1,
+   "false_rejection_rate": 0.010638297872340425,
+   "sentences_exercising_a_rule": 12,
+   "turns_with_a_block": 1,
+   "turns": 31,
+   "blocked_sentences": [
+    {
+     "scenario": "S22",
+     "turn": 8,
+     "sentence": "The scribe promises you nine copper if you agree.",
+     "reason": [
+      "promise: The scribe promises you nine copper if you agree."
+     ],
+     "rule": "runtime/claims.py:232 (_D['promise'])"
+    }
+   ]
+  }
+ },
+ "false_rejection_total": {
+  "sentences": 611,
+  "blocked": 1,
+  "rate": 0.0016366612111292963
+ },
+ "base_gate": "n/a: runtime/claims.py does not exist at d4315c0 and narration.py there has no claim gate or event_fallback, so the corpus cannot be run on it; base false-rejection by this gate = 0 by construction",
+ "storage": {
+  "a266114": {
+   "db": "/tmp/TI.db",
+   "scenes": 78,
+   "bytes": {
+    "db": 864256,
+    "index": 720896
+   },
+   "row_counts": {
+    "provenance": 1,
+    "cause": 86,
+    "event": 376
+   },
+   "distinct_holder_key_pairs": 1,
+   "acquisition_indexed_all_pairs": {
+    "median_ms": 0.013949498679721728,
+    "p95_ms": 0.021578449013759316,
+    "n": 200
+   },
+   "acquisition_indexed_per_query_ms": 0.013949498679721728,
+   "acquisition_logscan_3_pairs": {
+    "median_ms": 21.840098001121078,
+    "p95_ms": 22.485317999962717,
+    "n": 5
+   }
+  },
+  "base": {
+   "db": "/tmp/TI.db",
+   "scenes": 78,
+   "bytes": {
+    "db": 741376,
+    "index": 696320
+   },
+   "row_counts": {
+    "cause": 86,
+    "event": 375
+   },
+   "distinct_holder_key_pairs": 0
+  },
+  "densest_provenance_in_any_scenario_a266114": {
+   "TB.db": {
+    "provenance_rows": 4,
+    "cause_rows": 66,
+    "index_bytes": 503808
+   }
+  }
+ }
+}

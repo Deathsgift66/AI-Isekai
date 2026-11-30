@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-shaerna-of-the-lodestone-line",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:57:45+00:00",
+ "content_hash": "7061d4badadb116d7803881b39d1fcc57b6fc5b49cd2218f6b4395a78adad068",
+ "contracts": {
+  "s38-mixed-monster-settlement-resident": "e4038a3ad772c14bc3db5caa5a6de2002548c8ad2b2193403b990a17c9972eb6"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ring-test tic replaced by warming a pot between her palms; public_face, sample 1, habits and slot 01 swept, no tap/listen residue; unique in library. Slot 08 is a habit scene where the kiln-building accomplishment exists (-1 technical). Premise flag with Hanazuke Ronji (0.226) adjudicated: kilns only; his knees/retirement and the cracked wall vs her double-promised firing and the furnace-floor vote."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-mixed-monster-settlement-resident": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Potter of Spoil Row in Rustbarrow, a goblin, orc and lizardfolk town, keeper of its only good kiln for fourteen years (facts[0]-[2]); v02.",
+   "source_standard_evidence": "Artisan motif 1; drakekin woman, apparent 30; actual mixed settlement with council and neighbours of three peoples.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

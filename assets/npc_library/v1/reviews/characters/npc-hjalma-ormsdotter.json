@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-hjalma-ormsdotter",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T18:57:24+00:00",
+ "content_hash": "91e9de23cb9f31760b663f0a05f901fac4095860b439c74679ba691fcfb8e122",
+ "contracts": {
+  "s34-reclusive-neighbor": "ae3f017615fb91542916c81c5d1aaab6ab6ee424258b6b5e9c3fd310d351471e"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 4 re-score: only canonical weekdays, no weekday stand-ins, no real-world coins or feasts (festivals from place.json); every hook detail is stated in a history.facts entry; validate shows 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-reclusive-neighbor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Goat-keeper and smoker past the last mill who keeps everyone at the gate; real trade, residence and routine.",
+   "source_standard_evidence": "Adult werewolf (human-born) woman, apparent 44; resident preferring solitude motif with a concrete reason; her nature never shown.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

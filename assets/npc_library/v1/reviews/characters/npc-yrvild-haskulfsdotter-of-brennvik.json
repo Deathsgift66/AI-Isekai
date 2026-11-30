@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-yrvild-haskulfsdotter-of-brennvik",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:52:27+00:00",
+ "content_hash": "24e810ffaf51c4a1ab4f4aef8d6ea161d9c7a0bf5fcfdfff1ec45203903c99a0",
+ "contracts": {
+  "s08-queen-regnant": "dae92b7b0c9b1463227401d3e89fdfaf474650f2e5146122d9a1e45f7f138d75"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook shape shared in file A (counted assembly vote at Thaw Day) with Durmek and Malzir: accepted here as the household anchor; Malzir is sent back for it."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline: married at 21, 23 years, heir 22, princess of 32 twelve years ago, crown nine years ago: holds."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings. v05 re-staged coherently (thumb on the mended shoulder of the mail she wears); others[3] note edit consistent."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-queen-regnant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Queen regnant in her own right for nine years; rules the hold-thing, hall law, herring tithe and hearth-guard (facts[0-3], abilities.limits); succession explicit through Eydrun the heir and the crown passing through her.",
+   "source_standard_evidence": "Female, apparent 44 (30-70); experienced warrior queen motif: led the levy at Vagsfjord twelve years ago, mail shirt possession, axe scar.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

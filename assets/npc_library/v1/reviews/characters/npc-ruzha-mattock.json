@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-ruzha-mattock",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T18:56:54+00:00",
+ "content_hash": "ee148b0eb13ac2c7b64f5dfdb48e08004691ae08f7771ddb2613211b6f76a885",
+ "contracts": {
+  "s34-retired-adventurer": "122a6bae7108b3152b87379a0437cae4fd1cfbc40d4bdefdc1558ded8065803f",
+  "s44-former-party-members-with-unresolved-conflict": "20ed9c7bfab52404e0ac1177509ddf0621344eed1a9b0bdecbec32ddcd8b9d66"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round 4 re-score: only canonical weekdays, no weekday stand-ins, no real-world coins or feasts (festivals from place.json); every hook detail is stated in a history.facts entry; validate shows 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-retired-adventurer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Silver-rank shield-bearer of the Lampwick Company for eleven years, retired twelve years with a ruined shoulder; now a fence and roof mender with a real trade and residence.",
+   "source_standard_evidence": "Adult woman (src_women), apparent 44; supported rank and career, no legendary deeds (limits); retired shield bearer motif.",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s44-former-party-members-with-unresolved-conflict": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "former_party_member link to Rendal Hatchley; publicly accuses him over the reliquary sale and has twice refused the guild arbiter (facts[1], facts[3]).",
+   "source_standard_evidence": "Actual party (Lampwick Company), actual disputed-reward conflict, no reunion implied; divorced and not seeking.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100
+}

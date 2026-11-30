@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "role_weight": {"actor": 1.0, "target": 1.0, "witness": 0.7, "present": 0.45},
+  "salience_tau_days": [2, 7, 30, 180, 720, 100000],
+  "trace_floor": 0.7,
+  "salience_floor": {"3": 0.3, "4": 0.45, "5": 0.6},
+  "recall_threshold": 0.25,
+  "observer_kinds": ["npc", "pc"],
+  "class_salience": {"_doc": "MEM7-03: the weight of a moment by its typed class (index.memory_class), not by the constant its call site passed. An event's memory salience is the larger of its own and its class's. With the floors above, a participant never loses a salience-3 moment below recall; witnesses and bystanders still fade by the curve.",
+                     "utterance:introduce": 3, "utterance:insult": 3, "utterance:threat": 3, "utterance:warn": 3, "utterance:rebuke": 2,
+                     "utterance:apology": 3, "utterance:deny": 2, "utterance:reveal": 3, "utterance:thanks": 2,
+                     "transfer:give": 3, "transfer:gift": 3, "transfer:loan": 3, "transfer:debt": 3, "transfer:take": 3, "transfer:covert": 3,
+                     "transfer:pay": 2, "promise": 3, "fulfil": 3, "break_promise": 3, "damage": 4, "heal": 3, "attempt:steal": 4,
+                     "attempt:fight": 4, "status_change": 3},
+  "attempt": {"_doc": "MEM7-07: harmful or taking acts recorded as a typed `attempt` event (verb, target, outcome) with the target as a participant, before the relationship change they cause; the change cites it (MEM7-08).",
+              "verbs": ["steal", "fight"], "salience": 4,
+              "summary": {"steal": {"success": "the PC lifts something from {name}", "partial": "the PC reaches for {name}'s purse and thinks better of it",
+                                    "failure": "the PC tries to steal from {name} and is caught"},
+                          "fight": {"success": "the PC attacks {name}", "partial": "the PC attacks {name} and they trade blows",
+                                    "failure": "the PC attacks {name}, who strikes back"}}}
+}

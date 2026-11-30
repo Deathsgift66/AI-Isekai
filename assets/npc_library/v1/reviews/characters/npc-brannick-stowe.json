@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-brannick-stowe",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "scored-reviewer-3",
+ "timestamp": "2026-11-25T19:06:29+00:00",
+ "content_hash": "a5f29685f1864ee81514cce04f9d039fdb22d72577c5f7aa465e13a7a374441f",
+ "contracts": {
+  "s40-corrupt-guild-master": "3a1d35f7cc90e0401472c42ab905a0ea6568cf82b9f7b9eb05f626ac704512e1"
+ },
+ "findings": [
+  {
+   "id": "round4",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Michaelmas -> Reaping sitting throughout; St Ancel's -> the Ancel chapel; daughter renamed Maudry; fact order fixed. Olvard's divorce now differs."
+  },
+  {
+   "id": "stock-names",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ambrose, Gervase, Osric are stock English names (naming 9). Fixed: side names reworked (Zahile, Dharim / Hodwin, Cadwin, Ancrel)."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: NPC-27 (canonical weekdays only; every hook specific in a history fact; no fabricated past) and NPC-29 (copper/silver/gold coins only; no real-world feasts) checked across profile, hooks and image prompts."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-corrupt-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Wheelwrights' and Coopers' Guild of Harrowford for fourteen years; kin hold five of seven paid offices; journeymen struck and petitioning the reeve.",
+   "source_standard_evidence": "Motif 2 'nepotistic administrator'; actual guild, authority and misconduct within legal limits (books open on petition).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

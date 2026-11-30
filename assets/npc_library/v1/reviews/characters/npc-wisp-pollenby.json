@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-wisp-pollenby",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T21:13:45+00:00",
+ "content_hash": "bc33d6ba9a027ae6ea8b74dceb762f76e769ea9f2a85b92beda2d9ac6fca1241",
+ "contracts": {
+  "s14-shrine-keeper": "996560f18c4d5a1adec106450f39f28b3bc22a88c990b9a820afd0e6b9931a46"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 re-checked after the fix round across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals only from rules/place.json. Timelines re-summed; library links reciprocal; new side names checked unique in NPC/."
+  },
+  {
+   "id": "fix-r1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Old keeper renamed Gaffer Dannet Crookshaw (unique; no Underhay clash). Resolved."
+  }
+ ],
+ "evidence": [
+  "reviewed_graceful"
+ ],
+ "role_evidence": {
+  "s14-shrine-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Threeways hearth-shrine for six years: dawn sweeping, the bread shelf, hearth-keeping rites.",
+   "source_standard_evidence": "Motif 6 'halfling roadside shrine keeper'; reviewed_graceful: posture and build describe poise and grace; apparent 30 within 20-32.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

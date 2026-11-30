@@ -1,0 +1,72 @@
+"""Proposed tests (part 2) from audit round 4 / 01: watch, offscreen economy, language, store guards."""
+import pytest
+
+from runtime import llm, narration as N, turn
+from runtime.tests.test_audit_core import BRIEF, NOW
+
+
+@pytest.fixture
+def g():
+    game = turn.Game.create(":memory:", BRIEF, "audit4b", llm.ScriptedProvider(N.scripted_narrator), now_fn=NOW)
+    game._triples = []
+    return game
+
+
+# --- M35: town talk alone is weak evidence (rumor weight), never a warrant
+def test_rumor_alone_is_weak_watch_evidence():
+    from runtime import watch as W
+    from runtime.tests import test_p39_watch as T
+    g = T.game()
+    cid = T.crime(g)                                           # nobody saw it
+    tw = T.town(g)
+
+    def build(st, t, n):
+        st, e = g._raw(st, "rumor", {"claim_id": cid, "place": tw, "hops": 1}, t, t, n)
+        return st, [e]
+    T.commit(g, build)
+    ev = W.evidence(g.state, g.region, tw, g.pc)
+    assert ev == pytest.approx(W.WT["evidence_weights"]["rumor"]) and ev < W.WT["warrant_at"]
+    ew = W.WT["evidence_weights"]
+    assert ew["rumor"] < ew["inferred"] < ew["told_by"] < ew["witnessed"]
+
+
+# --- M38 / M39 / M47: a trader's day cannot create coin, overfill stock, or pile up wealth forever
+def test_trade_day_bounds(monkeypatch):
+    from runtime import offscreen as OFF
+    from runtime.world import WR
+    items = OFF._sells("stallholder")
+    top = WR["economy"]["max_stock"]
+    cost = WR["economy"]["restock_cost"]
+    for d in range(40):
+        full = OFF.trade_day({"id": "N1"}, {"copper": 1000, **{i: top for i in items}}, "stallholder", d, "s")
+        assert all(full.get(i, 0) <= top for i in items), "restock must respect max_stock"
+        monkeypatch.setitem(WR["economy"], "daily_sales", [0, 0])      # no revenue: every unit restocked was paid for
+        poor = OFF.trade_day({"id": "N1"}, {"copper": 3}, "stallholder", d, "s")
+        bought = sum(poor.get(i, 0) for i in items)
+        assert bought * cost <= 3 and poor["copper"] == 3 - bought * cost, "stock cannot be bought with coin the trader does not have"
+        monkeypatch.undo()
+        rich = OFF.trade_day({"id": "N1"}, {"copper": 5000, **{i: top for i in items}}, "stallholder", d, "s")
+        assert rich["copper"] < 5000, "surplus above trader_wealth_cap is spent"
+
+
+# --- M44: at rank 0 the PC understands only the courtesy acts
+def test_rank0_understands_only_courtesies():
+    from runtime import language as L
+    assert L.understands_request("greet", 0) and L.understands_request("anything", 1)
+    assert not L.understands_request("demand", 0)
+
+
+# --- M25 / M43: store-level guards stand on their own (defence in depth)
+def test_store_rejects_stale_base_and_gapped_events(g):
+    from runtime.store import Conflict
+    g.play("look around", "r1")
+    st = g.store
+    head, last = st.head()[0], st.last_turn()
+    with pytest.raises(Conflict):
+        st.commit_turn(request_id=None, turn=last + 1, base_seq=head - 1, events=[], scene_text="x", segments=[], scene_meta={}, usage=[], response={})
+    s0 = g.state
+    s1, e1 = g._raw(s0, "time_pass", {"minutes": 5}, s0["clock"], s0["clock"] + 5, last + 1)
+    s2, e2 = g._raw(s1, "time_pass", {"minutes": 5}, s1["clock"], s1["clock"] + 5, last + 1)
+    e2 = dict(e2, seq=e2["seq"] + 1)
+    with pytest.raises(Conflict):
+        st.commit_turn(request_id=None, turn=last + 1, base_seq=head, events=[e1, e2], scene_text="x", segments=[], scene_meta={}, usage=[], response={})

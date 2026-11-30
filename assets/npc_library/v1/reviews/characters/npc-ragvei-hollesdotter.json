@@ -1,0 +1,47 @@
+{
+ "character_id": "npc-ragvei-hollesdotter",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:55:42+00:00",
+ "content_hash": "274b22d1ce638a5a0332e8b7c4c5cba31b091bf95433676e98af8377773a6102",
+ "contracts": {
+  "s01-guild-receptionist": "ec354f817a58d568b4b57d247a9cb7eda0eeddc715c353663ed212fd902cb939"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  }
+ ],
+ "evidence": [
+  "reviewed_beautiful_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s01-guild-receptionist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Quest-claims window clerk at the Kesmere hall for five years, trained by Saefrel; rank-rule reader with straightedge and clause numbers; Gorse Knot complaint before the registrar.",
+   "source_standard_evidence": "Motif 3 'strict no-nonsense beauty': very attractive, apparent 24 (band 20-28), single/open/attractive; cold_strict temperament with a motivated private reason (cousin Hjarn) and a real flaw (bends rules by pretext). Competence, not looks, carries the role.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

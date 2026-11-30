@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ferrath-of-the-sallowbeck",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:53:05+00:00",
+ "content_hash": "f63024bdb1367ada6d7124252ff43e850f3ce009d3cf107cd69db0c9372532be",
+ "contracts": {
+  "s37-elven-craft-master": "4a6ef480f00f7358286a94cd43e34f342656f25310a3762b7217791480cceba1"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (Ellisk's apprenticeship request) backed by a new fact; it turns his contradiction into play."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-elven-craft-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master bowyer of the Sallowbeck band for nearly two centuries; stave store, wardens' bows, refusals of careless buyers; limits: no enchantment.",
+   "source_standard_evidence": "Adult wood elf man, actual 290, apparent 55, age_class long_lived; woodland bowyer motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 100,
+ "grade": "exceptional"
+}

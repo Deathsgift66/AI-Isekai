@@ -1,0 +1,56 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s43-intelligent-dog-wolf-familiar",
+   "source_digest": "55375d16971f7e4ba7027b7cf20570d4023e95de3352dea5152eefaeecbc2588",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:52:08+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:hound",
+      "kind:wolf"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Intelligent Dog / Wolf Familiar: 28 people. Source: 'Four per motif; distinguish domestic dog and wolf needs, training and supported intelligence'. Re-review of the recompiled contract: changes PG-only, species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'supported maturity' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. Mandatory: identity.species in kind:hound/kind:wolf. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species column 'enabled dog/wolf familiar definition' compiled as mandatory identity.species in kind:hound/kind:wolf; each kind/pack carries its own gate in packs.json and the role keeps requires ['familiars']; unsupported definitions block generation. [RF] species predicate(s): identity.species in kind:hound/kind:wolf; requires familiars.",
+    "motif_minimums_and_distinctness": "7 motifs, minimums [4, 4, 4, 4, 4, 4, 4] (sum 28 of 28) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Companion catalogue role; actual care/owner/bond, institution or household links required, no automatic taming, loyalty or recruitment.",
+    "naming_visuals_and_safety": "Original names per species convention. NPC-26: section 43 no longer blanket PG; the former mandatory rating eq PG is removed by owner ruling. every allowed kind (kind:hound/kind:wolf) is beast/construct-class or pg_only in packs.json, so production_entities.pg_only forces PG on the character and every variant. No romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "rf-npc26",
+     "severity": "note",
+     "text": "rating eq PG removed per owner ruling NPC-26 (not a compiler weakening). every allowed kind (kind:hound/kind:wolf) is beast/construct-class or pg_only in packs.json, so production_entities.pg_only forces PG on the character and every variant."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1160699a328a99ca3074894d3bb0bdf539e9576d844b15eef846c18d2996ca39",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

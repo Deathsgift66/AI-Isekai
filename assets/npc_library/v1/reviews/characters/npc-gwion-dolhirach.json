@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-gwion-dolhirach",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:26:29+00:00",
+ "content_hash": "e6b21f44c833ae9a64dec8c9a20f5c07225d11721ae21299525261570d27b7dd",
+ "contracts": {
+  "s35-village-child": "44200683aec0a8da9ab92b2a936cd018ea5b8b322383a1e914da26f0f8679140"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-4 defects fixed: the naming-every-animal device is gone from values, principles, strengths, strangers, excited, opinion, sample 1, skills and slot 06 (Bwbach's name as the lamb's name only); hoop hobby replaced by snail droves (unique) with slot 03 and life_basis updated; contradiction now matches principles ('if a beast calls, you answer it'). Accepted overlaps: the animal-noise answering is a child's game, distinct from Chaiti's lecture imitations; 'whinnies at their horse before he says good day' resembles Pelna Lowlark's 'answers the horse before the rider' only in order of greeting (a stable worker settling the horse vs a child mimicking it), reshaped as the earlier reviewer asked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s35-village-child": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Village child of eight at the Dolhirach inn: church school when caught, paddock, yard and loft (schedule, placement).",
+   "source_standard_evidence": "Playful animal enthusiast, PG minor with both parents as guardians: kicked by everything and goes back with a crust (facts[0]); the hidden lame lamb Bwbach stated by facts[1]-[3]; counts toward balanced_men.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

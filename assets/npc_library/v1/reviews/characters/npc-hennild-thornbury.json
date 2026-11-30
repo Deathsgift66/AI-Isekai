@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-hennild-thornbury",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:34:12+00:00",
+ "content_hash": "6ec8325d40252835ea92bac74b946e7894f350876a6d4ae0ea3ae107871cc228",
+ "contracts": {
+  "s14-exorcist": "41e90968c0fed85602ddc6afa97c8c6d86f08904d0ee16eb362e9f4b5152a0d5"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: 12/18/25+8=33; hooks backed; Lamp Vigil canonical."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Starborn given to a temple as a child is near the saturated batch-2 pattern but differs (mother's request, no collection or praise); accepted; -1 originality, -1 technical."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s14-exorcist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Exorcist of the diocese of Tremerton on the bishop's warrant for eight years, eleven rites (facts[0],[1]).",
+   "source_standard_evidence": "Composed female exorcist: honest casebook, three real cases, Fothering Mill and the chapter's report (facts[2],[3]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

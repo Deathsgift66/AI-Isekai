@@ -1,0 +1,81 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-demon-lord-with-a-family",
+   "source_digest": "2890f564f554a0c50b8a983019467eaf345cda0b4ace0d292959415afd2bc635",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:15:00+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:demon",
+      "kind:demon_lord"
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Demon Lord with a Family: 8 people. Source: 'Actual family links; no automatic player ties; minors use category 35'. Re-review of the recompiled contract: changes species checked against the row; all prior approved rules retained or strengthened. Strengthened here: gendered_motif_women >= 1 from gendered motif(s) 'family-oriented queen' at their motif minimums (gendered titles preserve role meaning).",
+    "demographics_and_maturity": "Apparent-age column 'mature adult equivalent' has no numeric bracket; maturity per supported definition, reviewer-checked. Other mandatory: identity.species in kind:demon/kind:demon_lord. Quotas: gendered_motif_women >= 1 [identity.gender in female/woman].",
+    "canonical_species_and_world_features": "Species column 'enabled demon realm entity' compiled as mandatory identity.species in kind:demon/kind:demon_lord; each kind/pack carries its own gate in packs.json and the role keeps requires ['demon_realm']; unsupported definitions block generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [1, 1, 1, 1, 1, 1, 1, 1] (sum 8 of 8) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 1 from gendered motif(s) 'family-oriented queen' at their motif minimums (gendered titles preserve role meaning)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-dagun-redbrake",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-2",
+ "timestamp": "2026-11-26T07:33:22+00:00",
+ "content_hash": "684e4d980c1691a38bb28b8845c099aa75f36d265852bffc3eae80efdb0c0031",
+ "contracts": {
+  "s31-gang-enforcer": "2c19ef1b2ee56186c0181bd3291272b6d3b43c64ef318ad2057af11f839b6023"
+ },
+ "findings": [
+  {
+   "id": "b6-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b6-2): canonical weekdays only; every hook specific, concealment and deadline stated in a history fact; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01 and hair/accessories unchanged; no present-tense juvenile term for the adult; age and duration sums checked; batch_brief lessons 1-5 honoured; premise screen and cross-batch read (batches 1-6) adjudicated; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "b6-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Kept over Kurobata Sozue for the shared 'family told the money is dock work' beat (rewrite assigned to Kurobata). Hand-breaking order overlaps Velka Strozar's finger-breaking device only as role mechanics; personalities, motives and outcome differ: accepted. Collarbreak surname origin follows NAMING_CONVENTIONS. 'boyish' describes his manner with his mother, not the adult: accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gang-enforcer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Collector for the Axletree carters' gang on the Wainway, two years on the round, debt worked off at two silver a week (facts[0-2]).",
+   "source_standard_evidence": "Adult man (src_men); reluctant indebted adult motif: borrowed four gold for his mother's doctor; tendencies and stakes, no scripted reaction to the player; two secret/private beats only.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

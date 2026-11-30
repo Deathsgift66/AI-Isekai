@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-groana-of-heathrigg",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:58:57+00:00",
+ "content_hash": "853b8a486471a71b4b013ee97f7eb5bf764c9839b8834810eba3f2423b0b924f",
+ "contracts": {
+  "s26-cemetery-groundskeeper": "be5dabca0ff9d79e48d139afa92d906637c209203b689310f19cb1141829c80c",
+  "s41-terrifying-looking-character-who-is-very-kind": "84295855e574f6d3a3e8c1b43f0490ec74c9490ceafe8371bccbbeb22c8d09b1"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 05 hood stays on her shoulders; possession now the bridge crew's iron lewis, swept into v03."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-cemetery-groundskeeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Groundskeeper and gravedigger of the Tewksmere burying ground on Yew Bank twenty-nine years (facts[0]).",
+   "source_standard_evidence": "Motif index 0: keeper of a burying ground with an unknown mourner (facts[3]) and a complaint before the wardens (facts[4]).",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s41-terrifying-looking-character-who-is-very-kind": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Massive tattooed giantkin who kneels to speak, plants snowdrops on paupers' graves and carried a fallen boy home (facts[2],[4],[5]).",
+   "source_standard_evidence": "Overlay motif 1 in the same life: frightening look, gentle conduct, arranged so nobody has to look at her.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

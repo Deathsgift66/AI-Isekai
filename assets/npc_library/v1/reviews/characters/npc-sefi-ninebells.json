@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-sefi-ninebells",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:06:58+00:00",
+ "content_hash": "64a6a30c1c879ed433e39edd3a27b1b3f66523df85c865a5825abe1ddd83aa2d",
+ "contracts": {
+  "s20-innkeepers-daughter": "91f311222e2199046d5ba822cb2eb5b2459b919605741a03394782261a99bed3"
+ },
+ "findings": [
+  {
+   "id": "rowing-repeat",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Rowing-race hobby repeats Hessa Kemp's regatta gig."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-innkeepers-daughter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Runs the taproom and cellar, brewer's deliveries, barrel counts; wants the inn and is refused signing authority.",
+   "source_standard_evidence": "Capable adult daughter learning ownership (motif 1); age 21; independent aspirations (rowing race, cookshop counter).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "accepted_repetitions": [
+  {
+   "warning": "hobby:rowing",
+   "reason": "Rowing is an ordinary staithe and harbour pursuit; Sefi's crew race and Hessa's regatta gig belong to different towns, ages and personalities."
+  }
+ ]
+}

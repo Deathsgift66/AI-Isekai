@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dorgo-wickton",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dorgo Wickton",
+  "preferred_name": "Dorgo",
+  "titles": [],
+  "pronunciation": "DOR-goh WICK-tun",
+  "aliases": [
+   "the Mule Tailor (the camps)",
+   "Pins (the Redscar cookhouse)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 38,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc mother and a human drover father, travelling tailor of the mining camps",
+  "origin": "born on the drove roads to an orc herder and a human drover, Ennet Wickton, whose name he carries; raised on the move between the hill pastures and the lowland fairs",
+  "social_class": "poor; an itinerant tradesman who owns a mule, a folding frame and what he can carry",
+  "class_band": "poor",
+  "occupation": "travelling tailor: walks a circuit of six mining camps in the Redscar hills with a mule and a folding sewing frame, making and mending work clothes on the spot",
+  "roles": [
+   "s18-tailor"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Orcish (spoken, not read)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "frontier",
+    "village"
+   ],
+   "site": "the cookhouse yards of six copper and lead camps in the Redscar hills, and the hill tracks between them",
+   "availability": "at one camp for four or five days at a time, set up beside the cookhouse; on the tracks between",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 188,
+  "build": "big-boned and broad through the chest and shoulders, with a comfortable belly and surprisingly delicate hands",
+  "body_build": "broad",
+  "proportions": "long trunk, short thick legs, hands small for his size with long nimble fingers",
+  "skin": "greyish green, weathered on the face and neck, with a pale patch of calluses on the right middle finger from the thimble",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "tight curls",
+   "style": "cropped close all over, mostly hidden under the day's hat"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "small and round, set deep, crinkled with good humour"
+  },
+  "face": {
+   "structure": "broad and heavy with a low forehead and full cheeks",
+   "brows": "thick black brows that meet in the middle",
+   "nose": "wide and flat",
+   "lips": "wide mouth usually holding three or four pins",
+   "jaw": "heavy underslung jaw; of the two short lower tusks, the right is worn flat across the top"
+  },
+  "facial_hair": "a black stubble he shaves every third day with the shears, badly",
+  "species_features": "half-orc: skin of a grey-green cast, an underslung orc jaw and short lower tusks that show when he talks",
+  "marks": [
+   "the right lower tusk ground flat from twenty years of biting off thread"
+  ],
+  "posture": "sits hunched forward over the frame with his elbows out, or stands with his head on one side sizing you up",
+  "grooming": "washes in camp troughs; keeps his hands scrupulously clean for the cloth",
+  "accessories": [
+   "a broad belt with shears, a chalk bag and a fat pincushion",
+   "a deerskin measuring strip inked in bars round his neck",
+   "a home-made rush hat"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A big-boned, broad half-orc man of thirty-eight, 188 cm, deep-chested with a comfortable belly and small nimble hands. Close-cropped tightly curled black hair mostly under a plaited rush hat he made himself. Small deep-set brown eyes crinkled with humour under thick black brows that meet; a broad heavy face, a wide flat nose, a wide mouth holding three pins, and a heavy underslung jaw whose right lower tusk is worn flat. Weathered greyish-green skin and black stubble. He wears a long patchwork waistcoat of wool scraps over a brown linen shirt, leather-patched moleskin trousers, hobnailed boots, a belt of shears and pincushion, and a deerskin measuring strip inked in bars round his neck.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "The brown linen shirt and moleskin trousers without the waistcoat or belt, boots unlaced, the day's home-made hat.",
+  "work": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+  "travel": "the work clothes with an oilcloth cape over everything and a second oilcloth over the frame on Parsnip's back",
+  "formal": "a good dark brown wool coat he made himself and has worn four times, for burials in the camps",
+  "combat": null,
+  "seasonal": "in winter a sheepskin vest under the waistcoat and a knitted cap under the hat",
+  "palette": "brown, a dozen faded colours in the waistcoat, rush gold",
+  "materials": "linen, moleskin, wool scraps, leather patches, rushes",
+  "quality": "patched, strong and very well sewn",
+  "customs": "wears a different home-made hat on every circuit; mends his own clothes with scraps from every camp",
+  "upkeep": "mends his own clothes the moment anything tears; washes them in camp troughs"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": -1,
+   "sociability": 1
+  },
+  "values": [
+   "his freedom to be gone by the end of the week",
+   "the knowledge of how everybody's body and work wear out a coat",
+   "kindness to people who pay in turnips when they have no coin"
+  ],
+  "fears": [
+   "waking up in the same bed for a year and finding he likes it",
+   "Parsnip dying on the road and leaving him stuck"
+  ],
+  "goals": {
+   "short": [
+    "give the Redscar company steward an answer about the shop before the circuit brings him back",
+    "refuse the ore pockets without losing three of his best customers"
+   ],
+   "long": [
+    "keep walking the circuit as long as his knees and Parsnip hold out",
+    "one day sew a coat for a fine lady, just to see how it is done"
+   ]
+  },
+  "motivation": "He has been on the move since he was born, and he thinks that if he stops he will find out what he actually wants, which frightens him more than the road.",
+  "principles": [
+   "mend it now, or it tears worse",
+   "never take more cloth than the coat needs",
+   "a camp that feeds the tailor gets its patches free"
+  ],
+  "strengths": [
+   "can fit and cut a work coat by eye in half an hour",
+   "sews faster than any tailor in the hills, frame on his knees in the rain",
+   "everyone in six camps trusts him",
+   "cheerful in cold, mud and bad pay"
+  ],
+  "weaknesses": [
+   "cannot make a decision that would keep him anywhere",
+   "undercharges people he likes, which is most people",
+   "gets distracted by a good scrap of cloth or a strange hat"
+  ],
+  "habits": [
+   "makes every miner swing an empty arm as if at the rock face before he cuts a sleeve, and watches where the old coat splits",
+   "sews a scrap of every camp's cloth into his own waistcoat",
+   "unpacks the frame before he unloads Parsnip, which Parsnip resents"
+  ],
+  "humor": "earthy and odd; jokes about trousers, privies and what the mine does to a man's seat",
+  "temperament": "whimsical, easy and curious; never in a hurry and never still",
+  "social": "every cookhouse saves him a bowl; miners' wives bring him mending and gossip; the company stewards tolerate him because he keeps the crews in boots and coats",
+  "authority": "polite and slippery; agrees to everything and leaves on Freyday",
+  "strangers": "asks what they do with their arms all day",
+  "kin": "sees his mother's herd once a year where the drove road crosses the hills; his father is dead",
+  "threatened": "takes the pins out of his mouth, which is how people know he is serious",
+  "embarrassed": "puts on a sillier hat",
+  "fortune": "buys good thread and a better hat; the rest goes on Parsnip's feed",
+  "public_face": "The big cheerful half-orc tailor in the rush hat who turns up with his mule every few weeks and mends anything.",
+  "private_self": "A restless man who has never stayed anywhere long enough to be missed, and is beginning to wonder whether he would like to be.",
+  "contradiction": "He tells every camp that the road is the only life for a free man, yet he keeps a list in his pocket of everything he would put in a shop, and adds to it at every camp.",
+  "engine": {
+   "values": [
+    "freedom",
+    "knowledge",
+    "mercy"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "talks with pins in his mouth"
+  },
+  "temperament_tags": [
+   "whimsical",
+   "friendly"
+  ],
+  "humor_style": "earthy",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "easy, chatty and a little distracted"
+   },
+   "ambition": {
+    "tag": "freedom",
+    "text": "to keep the circuit and never owe anyone his staying"
+   },
+   "immediate_concern": "the Redscar company steward has offered him a shop, a room and the only tailoring rights in the valley for five years, and wants an answer when the circuit next brings him back",
+   "long_term_concern": "Parsnip is fourteen and slower on the hills every year",
+   "everyday_flaw": {
+    "tag": "indecisive",
+    "text": "answers a hard question with a joke and a promise to think about it on the road"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "would rather leave a camp than say no to anyone in it"
+   },
+   "fear_tags": [
+    "change",
+    "solitude"
+   ],
+   "value_tags": [
+    "freedom",
+    "craftsmanship",
+    "compassion"
+   ],
+   "possession": "his folding sewing frame of ash with brass hinges, which he built himself at twenty and which straps flat onto Parsnip's pack saddle",
+   "food": {
+    "favourite": "rabbit stewed with prunes, which the Redscar cookhouse woman makes when she knows he is due",
+    "disliked": "the camps' grey suet dumplings, which sit in him like a lump of slag all afternoon"
+   },
+   "hobby": "making hats from whatever the road gives him, birch bark, plaited rushes, a scrap of sacking, and wearing each one for a whole circuit",
+   "opinion": "A shop is a coat that only fits one way. I like a coat you can let out.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "good cloth cut badly or thrown away"
+    },
+    {
+     "tag": "cruelty_to_animals",
+     "text": "anyone kicking a pit pony or a mule"
+    }
+   ],
+   "boundaries": "nobody touches the frame or Parsnip's pack; he will not sew anything he thinks is meant to cheat the camp",
+   "life_outside": "his hats, the cookhouse women's gossip, Parsnip, the yearly meeting with his mother's herd on the drove road"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "cutting and sewing work coats, trousers and shirts to fit by eye",
+   "mending heavy canvas, moleskin and leather",
+   "sewing on a frame in the open in bad weather",
+   "handling a pack mule on hill tracks"
+  ],
+  "limits": [
+   "works plain sturdy cloth; has never made fine or fashionable clothes and does not own the cloth for them",
+   "carries only what Parsnip can, so takes big orders as measurements and brings them next circuit",
+   "reads and writes numbers and a few words; keeps measurements as inked bars and chalk marks",
+   "no right to trade in the Redscar camp beyond the steward's yearly leave"
+  ]
+ },
+ "history": {
+  "biography": "Dorgo was born on the drove roads to an orc herder and a human drover, Ennet Wickton, and grew up between the hill pastures and the lowland fairs. At fifteen he was apprenticed to a travelling tailor who worked the drovers' inns, and at twenty he built his own folding frame and walked up into the Redscar hills. For eighteen years he has walked a circuit of six copper and lead camps with his mule, Parsnip, staying four or five days at each, and has never stayed anywhere longer than a month. This year the Redscar company steward offered him a shop, a room and the only tailoring rights in the valley for five years, and three Redscar miners asked him, quietly, to sew hidden pockets for ore into their work coats.",
+  "facts": [
+   {
+    "text": "Has walked a circuit of six mining camps in the Redscar hills for eighteen years with his mule Parsnip and a folding sewing frame, and has never stayed anywhere longer than a month.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Redscar company steward has offered him a shop, a room and the only tailoring rights in the valley for five years, and wants an answer when the circuit next brings him back.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Three Redscar miners have asked him to sew hidden pockets for carrying ore out of the mine into their work coats; he has not said no, and has told nobody.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Parsnip is fourteen and slower on the hill tracks every year.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the tailor every camp is glad to see; known for his hats, his mule and his speed",
+  "resources": "the frame, shears, thread and scraps, Parsnip, a few silver sewn into the waistcoat lining",
+  "problems": [
+   "an offer to stop travelling",
+   "a request to help steal ore",
+   "an ageing mule"
+  ]
+ },
+ "speech": {
+  "formality": "none; calls everyone by their trade",
+  "vocabulary": "tailor's words and camp slang",
+  "sentence_len": "medium",
+  "tempo": "slow and mumbled round the pins, fast when they come out",
+  "directness": "cheerfully direct about bodies and clothes, evasive about himself",
+  "politeness": "friendly and easy",
+  "humor": "earthy jokes about seats and seams",
+  "accent": "drove-road speech, flat vowels, orc gutturals when he is cross",
+  "gestures": [
+   "lays a flat hand on a customer's shoulder blade while they move, feeling where a seam will pull",
+   "strokes a good piece of cloth with the backs of his knuckles before naming a price"
+  ],
+  "jargon": [
+   "a seat gone through",
+   "let it out",
+   "a hill coat",
+   "a pick gusset (a diamond of cloth let in under the arm)"
+  ],
+  "angry": "takes the pins out and speaks very clearly",
+  "frightened": "packs the frame and leaves a day early",
+  "excited": "drops the pins",
+  "shifts": {
+   "authority": "agreeable and noncommittal",
+   "friends": "teasing and generous",
+   "family": "shy and fond",
+   "strangers": "curious and chatty"
+  },
+  "samples": [
+   "Swing it, digger. No, like you mean it, like the rock owes you money. There. That's where your last coat went, under the arm. You want a pick gusset, and you'll have one by Freyday.",
+   "A shop, Steward. With a door. That stays where it is. I'll think on it. I think best walking.",
+   "Pockets inside the lining, deep enough for a fist of ore? I could. I'm not saying I will. Let me put the pins in first, I can't think without them."
+  ],
+  "style": "folksy"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. His father, the drover Ennet Wickton, died eight years ago; his mother herds with her people on the hill pastures and he meets her herd once a year where the drove road crosses the Redscar hills. No brothers or sisters. He sleeps wherever the circuit puts him.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Parsnip",
+    "relation": "his pack mule",
+    "note": "fourteen years old; carries the frame"
+   },
+   {
+    "id": null,
+    "name": "the Redscar company steward",
+    "relation": "mine official",
+    "note": "has offered him a shop and the valley's tailoring rights"
+   },
+   {
+    "id": null,
+    "name": "the Redscar cookhouse woman",
+    "relation": "friend",
+    "note": "stews him rabbit with prunes"
+   },
+   {
+    "id": null,
+    "name": "three Redscar miners",
+    "relation": "customers",
+    "note": "have asked him for hidden ore pockets"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would mend the person's things free for a year and only then ask whether they might walk part of the circuit with him",
+   "when_attracted": "stays an extra day at that camp and invents mending to do",
+   "expectations": "a partner content to see him go on Freyday and back again a month later",
+   "openness": "gradual",
+   "boundaries": "nothing with a customer while he is fitting them; nobody who wants him to stop travelling, or so he says",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "says \"fair enough\", packs the frame, and is quiet for one camp"
+  }
+ },
+ "schedule": {
+  "work": "four or five days at each of six camps in turn, sewing from first light in the cookhouse yard; a day's walk between camps",
+  "leisure": "hat-making by the cookhouse fire; gossip with the cookhouse women",
+  "rest": "wherever the camp lets him sleep, usually the cookhouse loft; Restday on the road"
+ },
+ "hooks": [
+  "The Redscar company steward has offered Dorgo a shop, a room and the only tailoring rights in the valley for five years, and wants an answer when the circuit next brings him back.",
+  "Three Redscar miners have asked Dorgo to sew hidden pockets for carrying ore out of the mine into their work coats, and he has not said no."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a travelling tailor in patched work clothes at mining camps; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dorgo-wickton.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+    "environment": "the muddy yard of a hill mining camp beside a cookhouse, spoil heaps and a winding wheel behind, a grey mule with a folded frame on its pack",
+    "pose": "standing with his head on one side, the deerskin measuring strip held taut between both hands",
+    "expression": "cheerful appraisal, three pins between his lips",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "cool overcast hill light",
+    "constraints": [
+     "plaited rush hat",
+     "right lower tusk worn flat",
+     "patchwork waistcoat",
+     "greyish-green skin",
+     "pins in his mouth"
+    ],
+    "negative": [
+     "armour",
+     "axe",
+     "war paint"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dorgo-wickton.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+    "environment": "the cookhouse yard in light rain, a folding wooden frame set up under an oilcloth, a miner in his shirt waiting",
+    "pose": "sitting hunched at the frame with a heavy canvas coat stretched on it, sewing a patch with fast short stitches",
+    "expression": "happy absorption",
+    "framing": "half figure",
+    "lighting": "grey rain light",
+    "constraints": [
+     "rain on the oilcloth",
+     "the miner is an adult in work clothes"
+    ],
+    "negative": [
+     "sewing machine",
+     "fine silk"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His work mending miners' clothes on the spot (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The brown linen shirt and moleskin trousers without the waistcoat or belt, boots unlaced, the day's home-made hat.",
+    "environment": "a stony hill track at evening between two camps, heather and scree, the grey mule beside him",
+    "pose": "walking beside the mule with one hand on its pack, the other holding his hat on against the wind",
+    "expression": "contented, whistling through his tusks",
+    "framing": "full figure",
+    "lighting": "golden low evening light",
+    "constraints": [
+     "the mule carrying the folded frame",
+     "a long empty track ahead"
+    ],
+    "negative": [
+     "horse",
+     "cart"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "On the road between camps he walks in shirt and trousers (wardrobe.everyday).",
+    "life_basis": "His circuit of the six camps with Parsnip (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The brown linen shirt and moleskin trousers without the waistcoat or belt, boots unlaced, the day's home-made hat.",
+    "environment": "a cookhouse fire at night, a heap of birch bark strips and rushes beside him",
+    "pose": "sitting on a log plaiting rushes into the brim of a new hat, the half-finished hat on his knee",
+    "expression": "whimsical concentration, tongue at the corner of his mouth",
+    "framing": "full figure",
+    "lighting": "warm firelight",
+    "constraints": [
+     "birch bark and rushes",
+     "an odd half-made hat"
+    ],
+    "negative": [
+     "top hat",
+     "wizard hat"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "By the evening fire he has taken off the waistcoat and belt (wardrobe.everyday).",
+    "life_basis": "His hat-making hobby (living.hobby)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+    "environment": "a lamp-lit cookhouse loft at night, a work coat spread open on the boards with its lining turned out",
+    "pose": "kneeling over the open coat with a pin held in his fingers, not yet pushing it in",
+    "expression": "troubled hesitation, the pins out of his mouth",
+    "framing": "half figure",
+    "lighting": "single lamp",
+    "constraints": [
+     "the coat lining open",
+     "no ore visible"
+    ],
+    "negative": [
+     "gold",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The miners' request for hidden ore pockets, which he has not refused (history.facts private)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+    "environment": "a camp cookhouse at noon, long trestle, a big pot, the cookhouse woman ladling stew, two miners' wives holding out mending",
+    "pose": "sitting at the trestle end with a bowl of stew, laughing, a pile of mending at his elbow",
+    "expression": "loud easy laughter",
+    "framing": "half figure, the women in frame",
+    "lighting": "warm cookhouse light",
+    "constraints": [
+     "the women ordinary working adults",
+     "a pile of torn shirts"
+    ],
+    "negative": [
+     "tavern brawl",
+     "romance"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The cookhouses that save him a bowl and the wives who bring him mending (personality.social, relationships.others)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark brown wool coat he made himself, buttoned, over the brown linen shirt and moleskin trousers, boots blacked, the rush hat held in his hands.",
+    "environment": "a small hillside burying ground above a mining camp, a crowd of miners in their best, a fresh grave",
+    "pose": "standing at the back of the mourners with his hat held in both hands at his chest",
+    "expression": "quiet sorrow, eyes on the grave",
+    "framing": "full figure",
+    "lighting": "flat grey morning",
+    "constraints": [
+     "hat in his hands",
+     "no body visible"
+    ],
+    "negative": [
+     "coffin open",
+     "skeleton"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He wears his good brown coat for burials in the camps (wardrobe.formal)."
+   },
+   {
+    "id": "npc-dorgo-wickton.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long patchwork waistcoat of a dozen different wool scraps over a collarless brown linen shirt, moleskin trousers patched at the knees with leather, a broad belt hung with shears, a chalk bag and a pincushion, worn hobnailed boots, a strip of pale deerskin inked in bars for measuring round his neck, and a hat he has made himself out of plaited rushes.",
+    "environment": "the main yard of the Redscar camp, a small empty timber shop with a painted door, the company steward in a good coat holding out a key",
+    "pose": "standing in front of the empty shop with Parsnip's lead in one hand, not taking the key",
+    "expression": "torn between longing and alarm",
+    "framing": "full figure, the steward in frame",
+    "lighting": "clear morning light",
+    "constraints": [
+     "the shop empty",
+     "the key held out to him"
+    ],
+    "negative": [
+     "crowd cheering",
+     "gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Redscar steward's offer of a shop and the valley's tailoring rights (history.facts local, living.immediate_concern)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00808"
+}

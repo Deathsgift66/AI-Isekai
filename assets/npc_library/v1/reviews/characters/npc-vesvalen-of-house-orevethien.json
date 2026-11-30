@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-vesvalen-of-house-orevethien",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:37:07+00:00",
+ "content_hash": "a49e8988dd212ed40a92a825fad4c428991c315c27826502dbeb3d2602c36086",
+ "contracts": {
+  "s31-forger": "0fbd3cb0bedeade0a1f49c8b2b2cb25438e0badb98287326d21f3b247dc36e74"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-iddwal-thazava",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-iddwal-morgannach and npc-thazava-of-the-sepia-line: the guardian-of-records-turned-forger irony is the motif; Vesvalen fled a real crime and a pending elven trial, Iddwal was framed, Thazava was set aside for her fame. Accepted."
+  },
+  {
+   "id": "name-chandry",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Chandry (Chandry Rise) also names a ward in npc-halwin-isvaren; a place token in two profiles, different cities. Accepted."
+  },
+  {
+   "id": "slot07",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 07 (trying on the Keeper's robe at a mirror) is labelled established without a fact recording it; it is a private habit implied by wardrobe.formal. Technical deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-forger": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Former Keeper of the Seal Registry of Liraethon who fled trial after selling seal impressions and has forged warrants and passes in Morrowcombe for twenty years (facts[0],[1],[2]).",
+   "source_standard_evidence": "Disgraced official with actual misconduct, records and pending legal consequence (the trial, his cousin's visits, the Dallowens held at the gate); no forgery method shown (facts[3],[4]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

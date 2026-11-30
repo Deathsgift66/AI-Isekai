@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-elmith-of-the-rowanfall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Elmith of the Rowanfall",
+  "preferred_name": "Elmith",
+  "titles": [
+   "Memory-reader to the Ludderby bench"
+  ],
+  "pronunciation": "EL-mith of the ROW-an-fall",
+  "aliases": [
+   "Master Elmith",
+   "the Listener (Ludderby's name for him)"
+  ],
+  "pronoun": "he",
+  "culture": "wood elf band, memory mage consulted by magistrates",
+  "origin": "the Rowanfall band of the eastern Ysmere; among humans for thirty years, twenty-two of them in Ludderby",
+  "social_class": "middling; a fee from the bench for each reading and lodgings in a widow's attic, no wish for more",
+  "occupation": "memory-reader to the magistrates of the Ludderby bench, walking alongside the memories of willing witnesses",
+  "engine_role": null,
+  "faction": "the Ludderby bench",
+  "languages": [
+   "Common",
+   "Wood Elven"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Ludderby, an assize town on the edge of the Ysmere: the bench chamber in the moot hall, the small reading room behind it, his attic over a chandler's widow's house, and the river path",
+   "availability": "in the reading room when the bench sends for him; on the river path or in his attic otherwise, at any hour",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 140,
+  "life_stage": "adult",
+  "species": "wood_elf",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "age_class": "long_lived",
+  "orientation": "attracted to women",
+  "roles": [
+   "s46-memory-mage"
+  ]
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 176,
+  "build": "lean and loose-limbed, a little round-shouldered, never quite still",
+  "body_build": "lean",
+  "proportions": "long-legged, with long bony feet and long restless hands",
+  "skin": "green-bronze, weathered at the back of the neck and hands",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "very dark, nearly black",
+   "length": "past the shoulders",
+   "texture": "coarse and unruly",
+   "style": "loose except for three thin braids on the left side strung with tokens of the dead: a bone bead, a wren's feather and a twist of copper wire"
+  },
+  "eyes": {
+   "color": "hazel flecked with green",
+   "shape": "large, deep-set and often half closed"
+  },
+  "face": {
+   "structure": "long and narrow, with hollow cheeks and a high domed forehead",
+   "brows": "dark, thick and uneven, one higher than the other",
+   "nose": "long and visibly crooked, bent left at the bridge",
+   "lips": "wide and mobile, moving silently when he thinks",
+   "jaw": "narrow and long"
+  },
+  "facial_hair": "none",
+  "grooming": "washes in the river most mornings and forgets to comb; rebraids the token braids each Restday",
+  "species_features": "wood elven: long pointed ears, green-bronze skin, three braids worn with tokens of the dead in the way of the Green Road",
+  "marks": [
+   "a crooked nose, broken by a fall from a rowan tree at forty"
+  ],
+  "posture": "stands with his head tilted and his eyes half closed, as if listening to something in another room",
+  "accessories": [
+   "a small horn box of earth hung on a thong round his neck",
+   "the black cord armband of a sworn bench officer"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "nose"
+  },
+  "master": "A lean, loose-limbed wood elf man who looks about thirty-eight, 176 cm, a little round-shouldered, standing with his head tilted and his eyes half closed. Coarse, unruly black hair past the shoulders, three thin braids on the left strung with a bone bead, a wren's feather and a twist of copper wire. Large deep-set hazel eyes flecked with green under thick uneven brows. A long narrow face with hollow cheeks, a high domed forehead, a long crooked nose bent left at the bridge and a wide mobile mouth. Long pointed ears and green-bronze skin. A long green-brown felted wool coat with a frayed hem and a black cord armband.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The loose linen shirt with the sleeves pushed up, leather breeches, a knitted waistcoat of undyed wool with one button missing, and bare feet, the boots tied together by their laces and slung over a shoulder.",
+  "work": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+  "travel": "the long coat with a rush cape over it in rain, the boots on for once",
+  "formal": "The dress of the Rowanfall band: a sleeveless knee-length tunic of soft grey-green deerskin fringed at the hem, a belt of plaited bark fibre, leggings bound with green cord, a short cape of woven rush and rowan leaves, and every token of the dead braided into his hair.",
+  "combat": null,
+  "seasonal": "a second coat over the first in winter, both unbuttoned",
+  "palette": "green-brown, undyed, grey-green",
+  "materials": "felted wool, linen, leather, deerskin",
+  "quality": "worn, patched and comfortable",
+  "customs": "the token braids are never taken out; the band dress is worn only for the dead",
+  "upkeep": "the widow he lodges with mends the coat when she can catch it"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": -1,
+   "sociability": -2
+  },
+  "values": [
+   "knowledge of what was truly seen, beneath what was believed",
+   "the Green Road: the dead remembered by name",
+   "mercy toward witnesses, whose memories are lent and not given"
+  ],
+  "fears": [
+   "a memory he has carried changing the life of someone who trusted him",
+   "the names of the band's dead going under with Hwyfen, the band's elder"
+  ],
+  "goals": {
+   "short": [
+    "decide what to write in his report to the bench on the Tibenham beating",
+    "answer the elder Hwyfen's summons home before the Lamp Vigil"
+   ],
+   "long": [
+    "understand why people remember wrongly what they saw rightly"
+   ]
+  },
+  "motivation": "He finds memory the strangest thing in the world, more than any spell, and the bench gives him the one honest way to look into it: with permission.",
+  "principles": [
+   "no reading without the witness's free leave, given twice",
+   "the witness hears the report first and may take it back",
+   "report to the bench and to nobody else"
+  ],
+  "strengths": [
+   "sees what a witness saw and did not notice",
+   "absolutely discreet",
+   "patient with frightened people"
+  ],
+  "weaknesses": [
+   "forgets meals, boots, appointments and his own coat",
+   "keeps what he knows so long the keeping does harm",
+   "drifts out of conversations in the middle"
+  ],
+  "habits": [
+   "sits down on the floor, below the speaker's eyes, whenever anyone comes to tell him something",
+   "takes off his boots whenever he sits down and leaves without them",
+   "says a dead person's name twice, the second time with the band they were born into"
+  ],
+  "humor": "absurd and accidental; says the odd true thing at the wrong moment and is puzzled by the laughter",
+  "temperament": "odd, gentle and distracted, a long way inside his own head, utterly trustworthy",
+  "social": "known to all Ludderby as the Listener; trusted by the bench, wary of crowds, fond of the chandler's widow he lodges with, who feeds him when she remembers he has not eaten",
+  "authority": "polite to the magistrates and quietly unbiddable about his principles",
+  "strangers": "sits on the floor below them and lets them talk for an uncomfortably long time before answering",
+  "kin": "loves the band and has not been home in thirty years",
+  "threatened": "goes still and silent and opens his eyes very wide",
+  "embarrassed": "begins talking about moss",
+  "fortune": "gives it to the widow for his keep and forgets the rest",
+  "public_face": "The Listener: the odd, barefoot wood elf the Ludderby bench sends for when a witness cannot remember, who sits holding your hands, looking down at them, and tells the magistrates what you really saw.",
+  "private_self": "He has carried other people's worst moments for twenty-two years without telling anyone what it costs, and he is not sure he still knows which memories are his own.",
+  "contradiction": "His oath is to tell the bench what a witness truly saw, and the one thing he has truly seen this year is a member of that bench, so the oath that makes him trustworthy now makes him keep silent.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "faith",
+    "mercy"
+   ],
+   "fears": [
+    "dying unremembered"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "tilts his head toward a sound nobody else hears"
+  },
+  "temperament_tags": [
+   "odd",
+   "gentle"
+  ],
+  "humor_style": "absurd",
+  "living": {
+   "baseline_mood": {
+    "tag": "wistful",
+    "text": "mild and far away, attending to something no one else can hear"
+   },
+   "ambition": {
+    "tag": "knowledge",
+    "text": "to understand why people remember wrongly what they saw rightly"
+   },
+   "immediate_concern": "what he saw under the second hood in Perkyn Nuttall's memory, and his report to the bench",
+   "long_term_concern": "the Rowanfall's dead, whose names live now only in the elder Hwyfen's memory",
+   "everyday_flaw": {
+    "tag": "forgetful",
+    "text": "forgets meals, boots and appointments, and once his own coat at a hanging"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "keeps what he has seen to himself so long that the keeping does more harm than the telling would"
+   },
+   "fear_tags": [
+    "losing_skill",
+    "being_forgotten"
+   ],
+   "value_tags": [
+    "knowledge",
+    "compassion",
+    "nature"
+   ],
+   "possession": "a small horn box of earth from the Rowanfall's burial grove, hung round his neck on a thong, which he opens and smells when he cannot sleep",
+   "food": {
+    "favourite": "sorrel soup with an egg broken into it, as the band makes it in spring, which the widow has learned to make for him",
+    "disliked": "anything stewed in a covered pot, because he cannot see what is in it"
+   },
+   "hobby": "growing small moss gardens on broken roof tiles along his attic sill, each one named after a witness whose memory he has walked",
+   "opinion": "Nobody lies about what they saw so often as an honest person does.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "being asked to read someone who has not freely agreed"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "the War of Leaf and Ash spoken of as a story"
+    }
+   ],
+   "boundaries": "never reads anyone unwilling; never tells anyone but the bench; never reads the same memory twice",
+   "life_outside": "the river path at dawn, the moss tiles, the widow's kitchen, long silences, and the band he has not seen in thirty years"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "walking alongside a willing person's memory: seeing and hearing what they saw and heard, including what they did not notice",
+   "calming frightened witnesses",
+   "woodcraft and the Green Road's rites for the dead"
+  ],
+  "limits": [
+   "the witness must be awake, willing and holding his hands for the hour; an unwilling memory closes to him",
+   "sees only through the witness's eyes, where they looked and as clearly as they saw; nothing they turned from",
+   "cannot add, remove or change a memory, and cannot walk the same memory twice",
+   "each reading costs him a day abed with a splitting head, and his report is his sworn word, not proof"
+  ]
+ },
+ "history": {
+  "biography": "Elmith was born to the Rowanfall, a wood elf band of the eastern Ysmere, and was taught by its elders the old Green Road way of walking alongside a remembering person so that the names of the dead are not lost. At a hundred and ten he grew too curious about humans to stay and walked out of the wood. For twenty-two years he has served the magistrates of the Ludderby bench as memory-reader: a willing witness holds his hands for an hour while he walks alongside the memory, and he tells the bench in writing what was truly seen beneath what the witness believes. His first reading found that a witness to a rick fire had seen a lame man, and freed a carter with two sound legs. This autumn the bench sent him the shepherd Perkyn Nuttall, who saw the tithe-collector Tibenham beaten on the Ludderby road by two men in sacking hoods. In the reading Elmith saw a face Nuttall did not know. And the same week, word came from the wood that Hwyfen, the band's elder, is failing and wants him home.",
+  "facts": [
+   {
+    "text": "Has served the magistrates of the Ludderby bench as memory-reader for twenty-two years, under an oath to report only to the bench, in writing, after the witness has heard the report first.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "His first reading for the Ludderby bench, twenty-two years ago, found that a witness to a rick fire had seen a lame man, and freed a carter with two sound legs.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "This autumn the three magistrates of the Ludderby bench jointly commissioned him to read the shepherd Perkyn Nuttall, who saw the tithe-collector Tibenham beaten on the Ludderby road at night by two men in sacking hoods; Tibenham lost an eye.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "In the reading, when the second man's hood caught on a bramble, Elmith saw for half a breath by lantern light the face of the magistrate Hughelin Haverhill, one of the three magistrates who commissioned it; Nuttall has never seen Haverhill close and did not know the face, and Elmith has told no one.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "His report on the Nuttall reading is due at the bench's next sitting, on the first Moonday of Frostfall, and by his oath Perkyn Nuttall must hear it before the bench does.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Thewa, warden of the Rowanfall, has sent word that Hwyfen, the band's elder, is failing and asks Elmith home before the Lamp Vigil to walk alongside her memories of the band's dead of the War of Leaf and Ash, whose names no one else now holds; he has not been home in thirty years.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the Listener: odd, barefoot, gentle, never wrong about what a witness saw and never tells anyone anything",
+  "resources": "a fee from the bench for each reading, an attic, the trust of the bench, and the band's welcome if he goes home",
+  "problems": [
+   "Haverhill's face in Nuttall's memory",
+   "the report due at Frostfall",
+   "the elder Hwyfen's summons before the Lamp Vigil"
+  ]
+ },
+ "speech": {
+  "formality": "courteous and odd, half formal, half wandering",
+  "vocabulary": "plain words in strange orders, with wood elven words when Common fails him",
+  "sentence_len": "medium",
+  "tempo": "slow, with long gaps",
+  "directness": "indirect, then suddenly very direct",
+  "politeness": "gentle and courteous",
+  "humor": "absurd and accidental",
+  "accent": "a soft wood elven lilt with the stress on odd syllables",
+  "gestures": [
+   "tilts his head toward a sound nobody else hears",
+   "lays two fingers on his own wrist and counts his pulse before a reading",
+   "holds out both hands, palms up, when he asks leave"
+  ],
+  "jargon": [
+   "walking alongside",
+   "the memory closes",
+   "beneath the belief",
+   "the Green Road"
+  ],
+  "angry": "opens his eyes and keeps them open",
+  "frightened": "talks to himself in Wood Elven",
+  "excited": "stands up in the middle of a sentence and walks about without his boots",
+  "shifts": {
+   "authority": "courteous and immovable",
+   "friends": "rambling and fond",
+   "family": "quiet and formal, the band's way",
+   "strangers": "sits below them, waits a long time, then says something odd"
+  },
+  "samples": [
+   "Will you give me your hands? You may say no. You may say yes and then no. I will ask you again in a moment, and then we will begin.",
+   "You believe the cart was blue. You looked at it three times and each time it was grey. Belief is very loud. It is not the same as looking.",
+   "Hwyfen has eleven hundred names in her. If I walk with her I will carry all of them back out. I am not sure there is room. I am going to have to go and find out."
+  ],
+  "style": "soft_spoken"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and childless. His mother is living with the Rowanfall band in the eastern Ysmere; his father died in his youth and wears a token in Elmith's braid; he has a younger sister in the band whom he has not seen in thirty years.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Perkyn Nuttall",
+    "relation": "shepherd and witness",
+    "note": "his memory showed Elmith the face under the hood"
+   },
+   {
+    "id": null,
+    "name": "Hughelin Haverhill",
+    "relation": "magistrate of the Ludderby bench",
+    "note": "the face Elmith saw"
+   },
+   {
+    "id": null,
+    "name": "Hwyfen of the Rowanfall",
+    "relation": "elder of his band",
+    "note": "failing, and asking him home"
+   },
+   {
+    "id": null,
+    "name": "Thewa of the Rowanfall",
+    "relation": "warden of his band",
+    "note": "sent the summons"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "a very long time of walking beside someone on the river path without saying much, which she may not notice is courtship",
+   "when_attracted": "remembers to put his boots on before he sees her",
+   "expectations": "someone patient with silences who would never ask him what anyone else remembers",
+   "openness": "gradual",
+   "boundaries": "he will never read her and she must never ask; nothing in front of the bench",
+   "jealousy": "none",
+   "marriage_interest": "undecided",
+   "rejection": "hears the whole of it sitting on the floor, thanks her and goes for a long walk"
+  }
+ },
+ "schedule": {
+  "work": "the reading room behind the bench chamber when the bench sends for him, and a day abed after each reading",
+  "leisure": "the river path at dawn, the moss tiles on his sill, the widow's kitchen in the evening",
+  "rest": "the attic over the chandler's widow's house on Water Lane"
+ },
+ "hooks": [
+  "Reading the shepherd Perkyn Nuttall for the Ludderby bench, Elmith saw for half a breath by lantern light the face of the magistrate Hughelin Haverhill under the hood of one of the two men who beat the tithe-collector Tibenham, and he has told no one; his report is due at the bench's next sitting on the first Moonday of Frostfall.",
+  "Thewa, warden of the Rowanfall, has asked Elmith home before the Lamp Vigil to walk alongside the elder Hwyfen's memories of the band's dead of the War of Leaf and Ash before she dies, and he has not been home in thirty years."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a wood elf in a worn coat in a moot hall and on a river path; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-elmith-of-the-rowanfall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+    "environment": "a whitewashed antechamber in a timber moot hall, a bench along the wall, a pair of boots abandoned beside it",
+    "pose": "standing with his head tilted and his eyes half closed, hands loosely clasped in front of him",
+    "expression": "gentle, far away, listening",
+    "framing": "half figure, three-quarter view",
+    "lighting": "soft grey light from a small high window",
+    "constraints": [
+     "three thin braids with a bone bead, a wren feather and copper wire",
+     "hazel eyes",
+     "crooked nose",
+     "black cord armband on the left sleeve"
+    ],
+    "negative": [
+     "glowing eyes",
+     "magic aura",
+     "crown of leaves",
+     "bow and arrows"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+    "environment": "a small bare reading room, two chairs facing each other knee to knee, a frightened weathered shepherd in a smock, a clerk at a side table with a pen",
+    "pose": "sitting facing the shepherd, holding both the shepherd's hands in his, looking down at the joined hands",
+    "expression": "deeply inward, a faint frown of attention",
+    "framing": "waist up, three figures",
+    "lighting": "a single candle on the table and dim daylight",
+    "constraints": [
+     "hands joined",
+     "ordinary shepherd and clerk, not portraits"
+    ],
+    "negative": [
+     "glowing light between the hands",
+     "ghosts",
+     "visions shown in the air"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Walking alongside a willing witness's memory for the bench (abilities.skills, history.facts public)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The loose linen shirt with the sleeves pushed up, leather breeches, a knitted waistcoat of undyed wool with one button missing, and bare feet, the boots tied together by their laces and slung over a shoulder.",
+    "environment": "a willow-lined river path at dawn outside a small town, mist on the water",
+    "pose": "walking barefoot along the path with his boots slung over one shoulder by their laces",
+    "expression": "peaceful and absent-minded",
+    "framing": "full figure",
+    "lighting": "pale misty dawn",
+    "constraints": [
+     "bare feet",
+     "boots slung over the shoulder"
+    ],
+    "negative": [
+     "forest elves in the background",
+     "animals talking"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His dawn walks on the river path (living.life_outside, schedule.leisure).",
+    "wardrobe_change_reason": "Off duty in shirt and waistcoat, boots off as usual (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The loose linen shirt with the sleeves pushed up, leather breeches, a knitted waistcoat of undyed wool with one button missing, and bare feet, the boots tied together by their laces and slung over a shoulder.",
+    "environment": "a low attic window with a deep sill lined with broken roof tiles, each one covered in a different green moss, a water jug",
+    "pose": "leaning on the sill with the jug, dribbling water onto one moss tile, his face close to it",
+    "expression": "tender and absorbed",
+    "framing": "waist up",
+    "lighting": "warm early evening window light",
+    "constraints": [
+     "row of mossy roof tiles",
+     "small jug"
+    ],
+    "negative": [
+     "potion bottles",
+     "glowing plants"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Growing moss gardens on roof tiles, each named after a witness (living.hobby).",
+    "wardrobe_change_reason": "At home in his attic in shirt and waistcoat (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+    "environment": "a small bare room at night, a writing desk with a blank sheet, a cut quill and an unopened inkpot",
+    "pose": "sitting at the desk with his eyes open for once, staring at the blank sheet, both hands flat on the desk",
+    "expression": "eyes wide open and troubled, mouth tight",
+    "framing": "waist up",
+    "lighting": "a single candle in darkness",
+    "constraints": [
+     "blank sheet",
+     "same coat, braids and armband as the primary"
+    ],
+    "negative": [
+     "writing on the page",
+     "visions in the air"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The report on the Nuttall reading, due at the bench's next sitting (history.facts local, secret, hooks)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+    "environment": "a panelled bench chamber, three magistrates in dark gowns at a long table with papers, one of them leaning forward with his hands steepled",
+    "pose": "sitting cross-legged on the floor before the table, looking up at the magistrate who is speaking",
+    "expression": "still and attentive, giving nothing away",
+    "framing": "waist up, four figures",
+    "lighting": "afternoon light through leaded windows",
+    "constraints": [
+     "ordinary magistrates, not portraits",
+     "papers on the table"
+    ],
+    "negative": [
+     "courtroom crowd",
+     "gavel"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The three magistrates of the Ludderby bench commissioning the Nuttall reading (history.facts local)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The dress of the Rowanfall band: a sleeveless knee-length tunic of soft grey-green deerskin fringed at the hem, a belt of plaited bark fibre, leggings bound with green cord, a short cape of woven rush and rowan leaves, and every token of the dead braided into his hair.",
+    "environment": "the edge of a great old forest at dusk, huge trunks and a path going in under them",
+    "pose": "standing at the forest edge with one hand on a trunk, looking in",
+    "expression": "longing and afraid",
+    "framing": "full figure",
+    "lighting": "green-gold dusk light under trees",
+    "constraints": [
+     "deerskin tunic and rush cape",
+     "every token braid in his hair",
+     "same face and crooked nose"
+    ],
+    "negative": [
+     "treehouse city",
+     "armed elves",
+     "fairy lights"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The band dress of the Rowanfall, worn only for the dead, for the summons home (wardrobe.formal, history.facts private)."
+   },
+   {
+    "id": "npc-elmith-of-the-rowanfall.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long coat of green-brown felted wool with deep pockets and a frayed hem, over a loose linen shirt open at the neck and leather breeches, the black cord armband of a sworn officer of the Ludderby bench on the left sleeve, a worn leather satchel across the body, and soft boots he takes off whenever he sits.",
+    "environment": "the reading room twenty years earlier, a frightened farm woman across from him and, standing by the wall, a sturdy carter with a relieved face",
+    "pose": "looking up from the joined hands and turning to the clerk to speak, still holding the woman's hands",
+    "expression": "quietly certain, a hint of wonder",
+    "framing": "waist up, four figures",
+    "lighting": "candle and window light",
+    "constraints": [
+     "ordinary farm woman, carter and clerk, not portraits"
+    ],
+    "negative": [
+     "glowing magic",
+     "chains"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His first reading for the bench, which freed a carter with two sound legs (history.facts public)."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00612"
+}

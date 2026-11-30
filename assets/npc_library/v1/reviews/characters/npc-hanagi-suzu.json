@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-hanagi-suzu",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:54:40+00:00",
+ "content_hash": "02e4ac72579eabfb7b02c123100ced4f4413a8264df02853fe9b94416fb98a30",
+ "contracts": {
+  "s34-recent-immigrant": "68320f80c3ab03fc79e6b76734085076bc0082a15c5ded30069e0ecd2d699bac"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Employer renamed; background now the canonical oni 'earn silver for the shrine roof', clearly distinct from batch-1 Yonagase."
+  },
+  {
+   "id": "nephew-rival",
+   "severity": "warning",
+   "resolved": true,
+   "note": "The foreman's nephew rival is required by the brief and is the engine of the paper hook; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-recent-immigrant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Spinner and layer at the Coldharbour rope walk, Eddleston, since last spring at ten copper a day; lodges over the hemp store; learning Common ten words a week.",
+   "source_standard_evidence": "Newly settled worker (motif 5): migration origin, language, lodging and livelihood documented; no automatic suspicion.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

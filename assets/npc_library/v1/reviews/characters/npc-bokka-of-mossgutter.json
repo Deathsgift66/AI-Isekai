@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-bokka-of-mossgutter",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:35:34+00:00",
+ "content_hash": "9ecffb20509714abe801803ebe0bcbf42c131e45ccecac9218ffb49281dd3dcd",
+ "contracts": {
+  "s38-goblin-shaman": "3c9d989d8fcbc0f06a9cc7bb7ac00433b7509a0191cd5b708bdff16301ea9af8"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-gubtik-of-ashpit-row (0.161) is the shared goblin faith of the Mother of Leftovers, an established world element; conflicts differ (gardens vs housing refugees; Gubtik's doubting rite-keeper). Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hooks narrow in kind (both about garden resources), strong stakes (-1 hooks); no family by warren custom (-1 household)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-shaman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lamp-mother of Mossgutter: leads the dusk rite of the Mother of Leftovers and keeps the three lamp-gardens (facts[0], identity.occupation); no magic, fever-moss is a plant (abilities.limits).",
+   "source_standard_evidence": "Motif 3 female spiritual leader: a young woman who took the lamps from old Krabbet four years ago and holds the warren's rite and medicine (facts[0], facts[4]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-velka-strozar",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "b2-reviewer-3",
+ "timestamp": "2026-11-25T21:13:54+00:00",
+ "content_hash": "2cf9d274b1c96562584c2326bcb61ca756fa04ba6ff714f8a204270294da6a9c",
+ "contracts": {
+  "s31-gang-enforcer": "2c19ef1b2ee56186c0181bd3291272b6d3b43c64ef318ad2057af11f839b6023"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Gang master renamed Fulke Doane; typo fixed."
+  },
+  {
+   "id": "reserved-name",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Velka is the reserved name; near batch-1 surname Velkar but different culture role and given-name use; accepted."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Re-score after fix round: canonical weekdays only; every hook specific in a history fact; no fabricated past; copper/silver/gold only; festivals from rules/place.json; timeline sums checked."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-gang-enforcer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dues collector for the Ninepins on Gaff Street for ten years; cudgel; ordered to bring Lucan Vey back to work.",
+   "source_standard_evidence": "Capable female enforcer (motif 2): faction, duties, combat skills and accountability (watch record, Penhallow's ultimatum); no automatic aggression; reciprocal with Lucan.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

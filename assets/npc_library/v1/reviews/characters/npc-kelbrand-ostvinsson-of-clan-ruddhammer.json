@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-kelbrand-ostvinsson-of-clan-ruddhammer",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:37:40+00:00",
+ "content_hash": "ff3b9ab13785c2036396e554f3e9cde2db977a7a98d9bf85f9a90cf5c0b6b843",
+ "contracts": {
+  "s15-dentist-tooth-puller": "8fcd857f830f13faf61d05e8a8b580d1788672e7d1fc465c1a65eec0311fbb16"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Guilt-for-a-death is the only such device in u00813. Ages: journey-piece at 70 (110 years ago), teeth from 80, courted at 90, 180."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-dentist-tooth-puller": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Tooth-drawer of Brannagrund for a hundred years with instruments he forges and boils (facts[0]).",
+   "source_standard_evidence": "Motif 1 dwarf precision-instrument dentist: the gold cap, the rival's pincers and the jaw fevers (facts[1], facts[2]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

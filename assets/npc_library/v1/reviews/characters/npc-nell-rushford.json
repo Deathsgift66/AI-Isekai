@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-nell-rushford",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:57:58+00:00",
+ "content_hash": "84800ec3028e2eb16e3310e7a05e9d8ede9bea0217fb4542fbb21a5985e722e7",
+ "contracts": {
+  "s20-tavern-waiter-waitress": "80c6310beb7021e1e197e2c850355271d5de71204be9d466a7d068d1823592da"
+ },
+ "findings": [
+  {
+   "id": "hooks-static",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hooks are descriptive; the turned-down passage (fact 2) would make a stronger lever."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-tavern-waiter-waitress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Waits at the Pike and Pennant, Harrowbridge, noon to curfew with market-day doubles; six tankards, every regular and their dog by name.",
+   "source_standard_evidence": "Cheerful beautiful young waitress (motif 0); very_attractive supports attractive presentation; open, playful_teasing, no courting on shift.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

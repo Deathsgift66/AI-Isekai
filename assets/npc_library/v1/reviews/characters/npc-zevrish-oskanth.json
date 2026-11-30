@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-zevrish-oskanth",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:53+00:00",
+ "content_hash": "23f14fb2d03d0c41db971a356fce3304160212fff44b272ba83c474f99a3a0df",
+ "contracts": {
+  "s13-night-watchman": "9602adba76b681f9a84521ab3a47724abc26dd901212ad6a3dcb5c0147d2e670"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cave-cricket hobby repeats Borvak Veltany's crickets; black fungus broth parallels Kesvarin Zhaloveth's morel broth (-2 originality; accepted as dark elf cuisine and a differently handled hobby)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-night-watchman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Holmbridge night watchman for nine years on the unlit tannery lanes, paid two silver and two more (facts[0]).",
+   "source_standard_evidence": "Dark elf man 140, apparent 35; dark elf low-light watch officer motif; the hides accusation (facts[2]) and the lamps that end his extra wage (facts[3]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

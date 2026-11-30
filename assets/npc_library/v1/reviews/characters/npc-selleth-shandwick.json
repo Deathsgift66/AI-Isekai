@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-selleth-shandwick",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:55:22+00:00",
+ "content_hash": "53398546ca4894b3e0a312638fc8ab241e675457684ee2f3f058c3caaba97cce",
+ "contracts": {
+  "s08-disinherited-royal": "36ff8d6d82f9ec13aac2fff530424f9b5770a3d1facec15e6c353b333523d709"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Engine tic 'sighs before answering' is now in three library profiles; fishing hobby is common (-1 originality; accepted, lazy temperament carries both)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-disinherited-royal": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Beekeeper and crown pensioner on the Ullen above Lusby; the Act of Removal and pension condition documented (facts[0], facts[1]).",
+   "source_standard_evidence": "Half-elf man 52, apparent 40 (bracket 20-55); content former claimant motif: legal removal, consequences and current means; the reformers' petition and withheld pension (facts[2], facts[3]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

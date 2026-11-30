@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-hoalun-of-the-kelpshaw",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:27:05+00:00",
+ "content_hash": "a1c4636f014b2ca00fd967a77f7213a4477065040491f8931eaed39e2bbbda3e",
+ "contracts": {
+  "s28-mermaid-merman-diplomat": "24b64f572b64b1a1dbcde59aa0f92c072f0511bd6c5745e7a964353c006959ac",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defect fixed: the drift shell game (near-copy of Renjo's tide-stones) replaced by pickling sea-grapes judged by the boatmen's tavern cook; swept through social, leisure, life_outside, others[3], slot 04 and hh-kelpshaw-grotto (shared, routine). No trace of drift/shells/pilot in Hoalun, Veilsha or the household; the hobby is unique in NPC/."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-mermaid-merman-diplomat": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Speaker of the Kelpshaw to the Hollinsquay harbour council for forty years, appointed by the head of the shoal; won the anchoring ban over the nursery beds; treaty renewal in two years at the Seed Blessing (facts[0-2]).",
+   "source_standard_evidence": "Canonical merfolk; mandate limited to what the Tide-mother has sung, no authority over divers or the harbour watch, needs water under the table; no royalty, magic or immunity. Distinguished merman diplomat motif.",
+   "motif_indices": [
+    1
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married ninety-eight years to Veilsha, reciprocal spouse links, both married/unavailable, shared ledge in hh-kelpshaw-grotto; forty years in his post and her thirty years with Pirrin Quillary agree in both files.",
+   "source_standard_evidence": "Two consenting adults with independent lives: his council work and sea-grape pickling, her diving and surf-riding; dual-career partners motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

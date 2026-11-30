@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s25-lumberjack",
+   "source_digest": "37151434e5b22d4ddfeebab5574be19ebc01940e155ed70fc9f50ea4c64098c6",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:15:58+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_physically_capable_or_weathered",
+     "minimum": 4,
+     "predicates": [],
+     "evidence": "reviewed_physically_capable_or_weathered",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 27: 6 people 'Lumberjack'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201365' is a plain range, now compiled as hard bracket apparent_age between [22, 65] for every holder; it is narrower than the floor, which is kept and does not replace it. Row 'Target four men and four physically capable adults' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_men>=4 [gender in [\"male\", \"man\"]]; src_physically_capable_or_weathered>=4 [] ev=reviewed_physically_capable_or_weathered adult. 'Physically capable adults' now executable via NPC-21 token reviewed_physically_capable_or_weathered (body_build or weathered skin/marks), replacing my earlier review-only note.",
+    "canonical_species_and_world_features": "Favoured species (human; dwarf; orc; beastkin; wood_elf; giantkin) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 25 resource gathering: actual rights, deposits/ecology, season, equipment, hazards and buyers; extraction vs processing/trade/combat; engine owns discoveries and yields. Row specifics: Target four men and four physically capable adults; actual timber rights, employer or independent work, species-appropriate equipment and local ecology. No automatic combat strength.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: No automatic combat strength.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "be3ab0447a994bb63d4f643ae4dc21f400b8ff979947cb105aed302ce1079698",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

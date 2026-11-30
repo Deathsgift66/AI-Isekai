@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-tiira-of-the-swift-pillar-flight",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b5-4",
+ "timestamp": "2026-11-26T04:56:25+00:00",
+ "content_hash": "ebb0a41f3dffb79a63b6140a25b9f5f6858c95a87d325a3a8cf669b375e269fd",
+ "contracts": {
+  "s26-bridge-builder": "e1172e4768bdd0c3e62d4a8d55e973216e62653f0637c7d40db2aed0d560af53",
+  "s44-mentor-and-former-student": "d9616fc78b9a229fed54bc76fc5c8fe3837e213d582c45f6c7a5824a5fa02a72"
+ },
+ "findings": [
+  {
+   "id": "b5-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-4 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance with no residue of the old premise in any field; NPC-27 canonical weekdays and registered feasts only, every hook restated by a history fact, concealments stated, no fabricated past; NPC-29 coins; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason and constraints inside the framing, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; Lessons 1-4 checked by grep over all 500; side and place names namechecked; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "b5-4-fixes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Frostfall now stated in facts[3]; hook 1 fully grounded. Premise flag with Kazharuk is the deliberate s44 pair (shared Brathwen drawings)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-bridge-builder": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Civilian bridge builder of the high county of Lathom: five footbridges and two trestles with her own crew (facts[0]); glides the pilot lines herself; first stone span at Brathwen (facts[3]).",
+   "source_standard_evidence": "Motif 'gorge-spanning rope and timber builder moving to stone'; the Brathwen seal and the Upcott slate offer are real working stakes.",
+   "motif_indices": [
+    2
+   ]
+  },
+  "s44-mentor-and-former-student": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Trained eight years under Kazharuk of the Chert Line at Knaresby (facts[1]); left against his advice; her drawings sit on his table since Frostfall (facts[3]), consistent with his file.",
+   "source_standard_evidence": "Pair motif 2: former student whose independence is still measured against the mentor's approval (contradiction, facts[4]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-stavrin-brodzany",
+ "status": "complete",
+ "identity": {
+  "full_name": "Stavrin Brodzany",
+  "preferred_name": "Stavrin",
+  "titles": [],
+  "pronunciation": "STAV-rin bro-DZA-nee",
+  "aliases": [
+   "the Low Oven baker",
+   "Old Copper Loaf"
+  ],
+  "pronoun": "he",
+  "culture": "east march, a former assassin now baking cheap bread in a river city",
+  "origin": "Thornmarket, a march town of the east, the son of a tanner; in Wellingmouth, a river city, for seventeen years",
+  "social_class": "poor; owns a small bakehouse he runs at a loss",
+  "occupation": "baker of the Low Oven in the Saltgrave quarter of Wellingmouth, selling the cheapest bread in the city",
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the march speech of the east"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "port"
+   ],
+   "site": "the Low Oven, a one-room bakehouse with a hatch onto Salt Lane in the Saltgrave quarter of Wellingmouth, by the docks",
+   "availability": "at the oven from the third hour after midnight; the hatch opens at dawn and closes when the bread is gone, usually by noon; shut on Restday",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 51,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "roles": [
+   "s21-town-baker",
+   "s42-former-assassin-who-now-runs-a-bakery"
+  ]
+ },
+ "appearance": {
+  "height_cm": 174,
+  "build": "lean and hard, narrow-hipped, with heavy kneader's forearms",
+  "body_build": "lean",
+  "proportions": "long arms, big flat hands, a long neck, and shoulders a little rounded from the trough",
+  "skin": "pale and dry, reddened on the forearms by the oven, deeply lined about the eyes",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "grey",
+   "length": "short",
+   "texture": "straight and thinning",
+   "style": "cut short with scissors he holds himself, hidden under a knotted linen cloth while he works"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "deep-set and heavy-lidded, always on the door"
+  },
+  "face": {
+   "structure": "long and gaunt with hollow cheeks",
+   "brows": "sparse grey brows",
+   "nose": "long, thin and slightly hooked",
+   "lips": "thin, pressed together",
+   "jaw": "long and bony, shaved every morning"
+  },
+  "facial_hair": "none; shaves before the oven every morning",
+  "grooming": "shaves at the water butt before he fires the oven; scrubs the flour from his nails every night",
+  "species_features": "human",
+  "marks": [
+   "a short pale knife scar along the outer edge of the left thumb",
+   "old oven burns in a row along both forearms"
+  ],
+  "posture": "kneads standing side-on to the trough so he faces the door, shoulders rounded, head still",
+  "accessories": [
+   "a bone-handled bread knife on a cord at his apron string",
+   "a wooden bread stamp in his apron pocket"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A lean, hard man of fifty-one, 174 cm, narrow-hipped with heavy forearms reddened by the oven and long big-handed arms, shoulders a little rounded. Pale dry skin, deeply lined about the eyes. Thinning straight grey hair cut short, mostly hidden under a knotted grey linen cloth. Deep-set heavy-lidded pale blue eyes under sparse grey brows, fixed on something past the viewer; a gaunt hollow-cheeked face, long in the jaw, with a thin nose hooked at the tip and lips pressed into a line. A short pale scar runs along the edge of his left thumb. He wears a floury canvas apron over a coarse linen shirt.",
+  "apparent_age": 51,
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+  "work": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+  "travel": "A dark brown wool jacket buttoned high over the collarless linen shirt, brown wool trousers, scuffed leather shoes and a flat brown cap; no apron.",
+  "formal": "the brown wool jacket brushed, a clean shirt buttoned to the throat and the flat cap, for the guild hall or the market court",
+  "combat": null,
+  "seasonal": "a grey wool muffler and fingerless mittens for the walk to the flour wharf in winter; the bakehouse is warm",
+  "palette": "undyed linen, flour white, brown, grey",
+  "materials": "linen, canvas, wool, wood",
+  "quality": "cheap, plain and clean; two of everything",
+  "customs": "march men keep their heads covered at work; he owns nothing with a colour in it",
+  "upkeep": "washes his aprons himself every Restday and dries them over the cooling oven"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": -2,
+   "temper": -1,
+   "pride": -2,
+   "sociability": -1
+  },
+  "values": [
+   "mercy: bread for people who cannot pay for it",
+   "keeping his past buried",
+   "the oven lit every morning but Restday"
+  ],
+  "fears": [
+   "being recognised by someone from the march",
+   "the day the money runs out and the hatch stays shut"
+  ],
+  "goals": {
+   "short": [
+    "keep the Low Oven open past the Lamp Vigil without selling at the guild price",
+    "decide what to do about Vlodek Krasmar's petition"
+   ],
+   "long": [
+    "bake until he drops at the trough; he does not expect the account to balance"
+   ]
+  },
+  "motivation": "He killed for money for twelve years, and now he gives bread away below cost every morning, because it is the only answer he has found.",
+  "principles": [
+   "the loaf costs a copper",
+   "never let anyone stand behind you",
+   "never tell anyone why"
+  ],
+  "strengths": [
+   "a good plain baker who never misses a morning",
+   "patient, sober and steady",
+   "notices everything that moves in a room"
+  ],
+  "weaknesses": [
+   "expects the worst of every day",
+   "cannot accept thanks",
+   "will not let anyone close, or help him"
+  ],
+  "habits": [
+   "kneads side-on to the trough so that he faces the door",
+   "presses a wooden stamp into every loaf, a different pattern for each street he sells to",
+   "puts the last six loaves on the bench by the hatch at closing for anyone who comes, and does not watch who takes them"
+  ],
+  "humor": "almost none; a flat grim remark now and then",
+  "temperament": "pessimistic, quiet and watchful; kind in what he does and bleak in what he says",
+  "social": "known to every docker and widow in Saltgrave and close to none of them; disliked by the other bakers",
+  "authority": "polite, flat and immovable; pays every fee and will not change his price",
+  "strangers": "watches them from the moment they come through the door until they leave",
+  "kin": "has none he will speak of; sent his mother money every year until she died",
+  "threatened": "goes very calm, puts his hands flat on the trough, and does nothing at all",
+  "embarrassed": "turns back to the oven",
+  "fortune": "it all goes into flour",
+  "public_face": "The sour grey baker of Salt Lane, who sells a two-pound rye loaf for a copper and does not want to be thanked for it.",
+  "private_self": "A man who killed seven people for money, bakes because bread is the opposite of what he used to do, and does not believe it will ever be enough.",
+  "contradiction": "He believes nothing he does can make up for what he did, and he gets up at the third hour every morning to try anyway.",
+  "engine": {
+   "values": [
+    "mercy",
+    "safety",
+    "order"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "watches the door while he kneads"
+  },
+  "temperament_tags": [
+   "pessimistic",
+   "quiet"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "brooding",
+    "text": "flat, watchful and quietly bleak"
+   },
+   "ambition": {
+    "tag": "redemption",
+    "text": "to keep the Low Oven baking for the poor of Saltgrave until he dies, without expecting it to settle anything"
+   },
+   "immediate_concern": "Vlodek Krasmar asking him to swear before the march court, and the guild warden's order to raise his price",
+   "long_term_concern": "the money from the march running out and the hatch staying shut",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "answers every kindness and every piece of good news with the worst that could follow"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "has built his whole life on never telling anyone the truth about himself, and would rather lose the oven than tell it"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "poverty"
+   ],
+   "value_tags": [
+    "compassion",
+    "discipline"
+   ],
+   "possession": "a bone-handled bread knife, the only blade he has owned since he left the march",
+   "food": {
+    "favourite": "barley groats with fried onion, the way his mother made them in Thornmarket",
+    "disliked": "fine white wheaten manchet, because it is what the march lord's table ate"
+   },
+   "hobby": "bread stamps of pear wood, a new pattern cut on Restday afternoons for each street he sells to",
+   "opinion": "Nobody ever went hungry because bread was too cheap.",
+   "triggers": [
+    {
+     "tag": "the_past_raised",
+     "text": "an east march accent at the hatch, or the name Zdravek"
+    },
+    {
+     "tag": "praise",
+     "text": "being thanked or called good"
+    }
+   ],
+   "boundaries": "nobody stands behind him; nobody comes round the trough; he does not talk about the march or why he left",
+   "life_outside": "the stamps on Restday, the walk to the flour wharf, a cup of small beer on the bench outside at noon, sleep in the loft over the oven"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "plain baking: rye, barley and maslin loaves",
+   "firing and keeping a wood oven",
+   "keeping still and watching a room",
+   "knife work, long put away"
+  ],
+  "limits": [
+   "no fine baking: no pastry, no white bread, no cakes",
+   "reads slowly and writes only his name and figures",
+   "will not fight, whatever the provocation",
+   "the march money is nearly gone"
+  ]
+ },
+ "history": {
+  "biography": "Stavrin is a tanner's son from Thornmarket, a march town of the east. At nineteen he went into the household of the march lord, Lord Zdravek, as a groom; the steward found he could keep his mouth shut and use a knife, and for twelve years he killed for money on the steward's orders. Twenty years ago he was sent to drown Vlodek Krasmar, a young clerk of the counting house who had copied the steward's false accounts, in the Thornmarket millrace; instead he put him on a barge going downriver, told him to change his name, and reported him drowned. Two years later he walked out of the march and did not go back. He came to Wellingmouth, a river city, seventeen years ago, worked as an oven-hand in the Saltgrave quarter, and twelve years ago bought the Low Oven on Salt Lane with what was left of the march money. He sells a two-pound rye loaf for a copper, half the guild price, to dockers and widows, and loses money on every batch. He does not expect it to make up for anything. Last month a grey-haired man came to the hatch, bought a loaf, and said his name was Vlodek Krasmar. He has brought a petition before the march court at Thornmarket to recover his dead father's land, which the Zdravek household seized, and he has asked Stavrin to swear before the court that the old steward ordered his death. Meanwhile Tilbury, warden of the bakers' guild, has told him to sell at the guild price of two copper by the Lamp Vigil or have his oven sealed.",
+  "facts": [
+   {
+    "text": "Baker of the Low Oven on Salt Lane in the Saltgrave quarter of Wellingmouth for twelve years; sells a two-pound rye loaf for a copper, half the guild price, to dockers and widows, and loses money on every batch.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Tilbury, warden of the Wellingmouth bakers' guild, has told Stavrin to sell at the guild price of two copper by the Lamp Vigil, or the guild will have his oven sealed.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "For twelve years, from nineteen, he killed for money for the household of Lord Zdravek, the march lord at Thornmarket, on the old steward's orders: seven people.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Twenty years ago he was sent to drown Vlodek Krasmar, a young clerk who had copied the steward's false accounts, in the Thornmarket millrace; he put him on a barge downriver instead and reported him drowned.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Last month Vlodek Krasmar came to the hatch of the Low Oven and named himself; he has brought a petition before the march court at Thornmarket to recover his dead father's land from the Zdravek household, and has asked Stavrin to swear before the court that the old steward ordered his death.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Bought the Low Oven twelve years ago with what was left of the money the Zdravek household paid him, and it is nearly gone.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the sour baker of Salt Lane with the copper loaf, who will not be thanked",
+  "resources": "the Low Oven and its loft, the last of the march money, a name for cheap bread",
+  "problems": [
+   "a man he spared asking him to swear in court",
+   "a guild order to double his price",
+   "money running out"
+  ]
+ },
+ "speech": {
+  "formality": "plain and polite, with the stiffness of a man who learned the river speech late",
+  "vocabulary": "plain bakehouse words; march words slip in when he is tired",
+  "sentence_len": "short",
+  "tempo": "slow, with long silences",
+  "directness": "direct about bread and evasive about everything else",
+  "politeness": "civil and flat",
+  "humor": "grim, rare",
+  "accent": "a flattened east march accent he has worked for seventeen years to lose",
+  "gestures": [
+   "wipes his hands on his apron before he answers",
+   "lifts his eyes to the door between sentences"
+  ],
+  "jargon": [
+   "the trough",
+   "the proof",
+   "the peel",
+   "maslin",
+   "a batch"
+  ],
+  "angry": "goes quieter and kneads harder",
+  "frightened": "puts both hands flat on the trough and keeps them there",
+  "excited": "never seen",
+  "shifts": {
+   "authority": "civil, flat and unmoving",
+   "friends": "has none he would call so; a nod and a loaf",
+   "family": "none living he will speak of",
+   "strangers": "watches them all the way to the door"
+  },
+  "samples": [
+   "Copper a loaf. Rye. No, I don't do white. Take two if there are children. Next.",
+   "The guild price is two copper. Mine is one. The warden can seal the oven. He can't make me charge it.",
+   "You should have stayed drowned, Vlodek. For your own sake. ... What is it you want me to say to them?"
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His father and mother, tanners of Thornmarket, are both dead; he sent his mother money until she died. A younger brother still works the tannery in Thornmarket and has not seen him in eighteen years. He is unmarried and childless.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Vlodek Krasmar",
+    "relation": "the clerk he spared twenty years ago, now grey-haired",
+    "note": "has asked him to swear before the march court"
+   },
+   {
+    "id": null,
+    "name": "Tilbury",
+    "relation": "warden of the Wellingmouth bakers' guild",
+    "note": "has ordered him to sell at two copper by the Lamp Vigil"
+   },
+   {
+    "id": null,
+    "name": "Lord Zdravek",
+    "relation": "the march lord at Thornmarket; son of the lord he served",
+    "note": "his household seized the Krasmar land"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none for many years; it would have been a loaf kept back every morning for a year, and nothing said",
+   "when_attracted": "keeps further away and keeps the loaf back",
+   "expectations": "nothing; he has decided he has no right to anyone",
+   "openness": "closed",
+   "boundaries": "not looking for anyone and will not let anyone close enough to ask about the march",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "nods once, as though he had known all along"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "fires the oven at the third hour after midnight; kneads and bakes until dawn; sells from the hatch until the bread is gone, usually by noon; scrubs out and sets the sponge for the next day in the afternoon",
+  "leisure": "bread stamps on Restday afternoons; a cup of small beer on the bench outside at noon",
+  "rest": "the loft over the oven, from early evening until the third hour after midnight"
+ },
+ "hooks": [
+  "Vlodek Krasmar, the man Stavrin spared twenty years ago, came to the Low Oven's hatch last month and has asked him to swear before the march court at Thornmarket that the old steward of the Zdravek household ordered his death.",
+  "Tilbury, warden of the bakers' guild, has told Stavrin to sell at the guild price of two copper by the Lamp Vigil or have his oven sealed, and the march money that pays for his copper loaf is nearly gone."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a baker; his past is spoken of and never shown with violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-stavrin-brodzany.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+    "environment": "a small one-room bakehouse before dawn, a wooden kneading trough, a brick oven glowing behind, a plank door with a hatch",
+    "pose": "standing side-on at the kneading trough with his hands in the dough, head turned toward the door",
+    "expression": "flat, watchful and unsmiling",
+    "framing": "waist up, three-quarter view, the door to one side",
+    "lighting": "orange oven glow and a single candle",
+    "constraints": [
+     "head turned toward the door",
+     "floury apron",
+     "knotted grey linen head cloth",
+     "pale scar along the left thumb"
+    ],
+    "negative": [
+     "weapon visible",
+     "dagger",
+     "smiling",
+     "white bread"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-stavrin-brodzany.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+    "environment": "the bakehouse hatch onto a narrow dockside lane at dawn, dockers and women in shawls queueing, a slate chalked '1 copper'",
+    "pose": "handing a dark rye loaf through the hatch to a woman in a shawl while taking a single copper",
+    "expression": "curt and attentive",
+    "framing": "waist up from inside the bakehouse, the queue through the hatch",
+    "lighting": "grey dawn light",
+    "constraints": [
+     "dark rye loaves stacked",
+     "slate with the price",
+     "queue of dockers and widows"
+    ],
+    "negative": [
+     "coins piled",
+     "cakes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He sells a two-pound rye loaf for a copper, half the guild price (history.facts public, hooks)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+    "environment": "the bench outside the bakehouse at noon, the hatch shut, six loaves set on the bench end, a narrow lane",
+    "pose": "sitting at the bench's far end, small beer in hand, not looking at the six loaves",
+    "expression": "tired, still and closed",
+    "framing": "full figure on the bench",
+    "lighting": "flat noon light in a narrow lane",
+    "constraints": [
+     "six loaves on the bench end",
+     "cup of small beer"
+    ],
+    "negative": [
+     "people thanking him",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He leaves the last six loaves on the bench at closing and does not watch who takes them (personality.habits, schedule.leisure)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark brown wool jacket buttoned high over the collarless linen shirt, brown wool trousers, scuffed leather shoes and a flat brown cap; no apron.",
+    "environment": "the loft over the bakehouse on a Restday afternoon, a small table under a dormer window, wood shavings, a row of finished bread stamps",
+    "pose": "cutting a pattern into a round wooden bread stamp with the bone-handled knife",
+    "expression": "absorbed and almost at peace",
+    "framing": "waist up at the table",
+    "lighting": "soft afternoon light through the dormer",
+    "constraints": [
+     "round wooden bread stamps",
+     "bone-handled knife",
+     "wood shavings"
+    ],
+    "negative": [
+     "dagger",
+     "blood",
+     "weapons on the wall"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He makes wooden bread stamps on Restday afternoons (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "On Restday he takes off the apron and head cloth and wears his brown jacket (wardrobe.travel)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+    "environment": "the bakehouse hatch, a grey-haired man in a worn traveller's coat standing outside with a loaf in his hands, the lane behind",
+    "pose": "standing behind the hatch with both hands pressed flat on the counter, looking at the man",
+    "expression": "frozen, pale and very still",
+    "framing": "waist up from inside, the man through the hatch",
+    "lighting": "grey morning light",
+    "constraints": [
+     "both hands flat on the counter",
+     "grey-haired man with a loaf",
+     "same apron and head cloth"
+    ],
+    "negative": [
+     "fight",
+     "knife drawn",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Vlodek Krasmar came to the hatch last month and named himself (history.facts private, hooks)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A collarless shirt of coarse undyed linen, sleeves bunched above both elbows, a long canvas apron floury to the chest and tied twice round, brown wool trousers, wooden-soled clogs, and a grey linen cloth knotted over his head against the flour.",
+    "environment": "the bakehouse doorway, a stout man in a guild warden's blue gown with a chain of office, a clerk with a wax seal and tapes behind him",
+    "pose": "standing in the doorway with floury arms folded, facing the warden",
+    "expression": "flat, polite and immovable",
+    "framing": "waist up, the warden and clerk in frame",
+    "lighting": "overcast daylight",
+    "constraints": [
+     "guild warden's chain",
+     "clerk holding seal and tapes",
+     "floury forearms"
+    ],
+    "negative": [
+     "violence",
+     "oven broken"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Tilbury, the guild warden, has ordered him to sell at the guild price or have his oven sealed (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A grey wool muffler wound twice round his neck, fingerless grey mittens, the brown wool jacket buttoned high over the linen shirt, brown trousers, scuffed shoes and the flat cap.",
+    "environment": "the flour wharf on the river at first light in winter, frost on the cobbles, sacks being swung off a barge",
+    "pose": "carrying a sack of rye flour on one shoulder up the wharf steps",
+    "expression": "bleak and patient, breath steaming",
+    "framing": "full figure on the steps",
+    "lighting": "cold blue first light",
+    "constraints": [
+     "sack of flour on his shoulder",
+     "muffler and mittens",
+     "barge behind"
+    ],
+    "negative": [
+     "snowstorm",
+     "fight on the wharf"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In winter he walks to the flour wharf in a muffler and mittens (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-stavrin-brodzany.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A plain dark grey wool coat and breeches of a march household servant, a groom's leather jerkin over a linen shirt, riding boots, a hooded cloak.",
+    "environment": "a millrace in a march town at night twenty years ago, a moored river barge with a lantern, a young man in a clerk's gown being pushed aboard",
+    "pose": "gripping the young clerk by the collar and thrusting him onto the barge, looking back over his shoulder at the dark town",
+    "expression": "hard, urgent and frightened for once",
+    "framing": "full figure of both men and the barge's edge",
+    "lighting": "a single lantern against night",
+    "constraints": [
+     "younger, his hair not yet grey",
+     "barge lantern",
+     "pushing the clerk aboard, not into the water"
+    ],
+    "negative": [
+     "drowning",
+     "knife",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Twenty years ago he put Vlodek Krasmar on a barge downriver instead of drowning him (history.facts secret, history.biography).",
+    "wardrobe_change_reason": "Twenty years ago he wore the dark household livery of the Zdravek servants."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00606"
+}

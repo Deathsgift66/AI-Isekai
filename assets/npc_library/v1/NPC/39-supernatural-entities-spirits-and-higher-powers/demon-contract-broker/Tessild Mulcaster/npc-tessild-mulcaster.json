@@ -1,0 +1,570 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-tessild-mulcaster",
+ "status": "complete",
+ "identity": {
+  "full_name": "Tessild Mulcaster",
+  "preferred_name": "Tessild",
+  "titles": [],
+  "pronunciation": "TESS-ild MULL-cast-er",
+  "aliases": [
+   "Mistress A-Month (Caddlesford's name for her)",
+   "House Saldrith (her family's house name, used only among demonkin)"
+  ],
+  "pronoun": "she",
+  "culture": "demonkin family of a river city, writer of tenancy and apprenticeship contracts",
+  "origin": "born in the demonkin houses of Caddlesford's Ropewalk ward; has written contracts in Caddlesford for twenty-six years",
+  "social_class": "middling; a licensed contract-writer of the Caddlesford Scriveners' Company with her own front room and a steady trade",
+  "occupation": "contract-writer: draws leases, apprenticeship indentures, marriage settlements and partnership papers for ordinary people",
+  "engine_role": "scribe",
+  "faction": "the Scriveners' Company of Caddlesford",
+  "languages": [
+   "Common",
+   "the law-hand of the river courts"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "Caddlesford, a walled river city: her front room on Inkhorn Lane with its long table, the Scriveners' Company hall, and the market-cross steps where clients wait",
+   "availability": "at her table on Inkhorn Lane from the second bell to the evening bell, Moonday to Freyday; at the Company hall on quarter-days",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 50,
+  "life_stage": "middle_aged",
+  "species": "demonkin",
+  "entity_class": "humanoid",
+  "class_band": "middling",
+  "age_class": "mortal",
+  "orientation": "attracted to men",
+  "roles": [
+   "s39-demon-contract-broker"
+  ]
+ },
+ "appearance": {
+  "apparent_age": 50,
+  "height_cm": 163,
+  "build": "small-boned and narrow, slightly round-shouldered from twenty-six years at a writing table",
+  "body_build": "slender",
+  "proportions": "narrow hands with long, ink-darkened fingers, a thin neck",
+  "skin": "dusky violet, paler at the throat, fine lines at the corners of the eyes and mouth",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "iron grey",
+   "length": "long",
+   "texture": "fine and straight",
+   "style": "wound in a tight flat coil at the nape, under a starched coif cut back for her horns"
+  },
+  "eyes": {
+   "color": "pale grey, one colour from rim to pupil",
+   "shape": "small and deep-set, slightly narrowed"
+  },
+  "face": {
+   "structure": "narrow and oval, with a long upper lip and a small pointed chin",
+   "brows": "thin, straight and grey",
+   "nose": "narrow and long, a little pinched at the nostrils",
+   "lips": "thin and precise",
+   "jaw": "small and neat"
+  },
+  "facial_hair": "none",
+  "grooming": "scrubs the ink from her fingers with pumice every evening and never quite gets it all",
+  "species_features": "demonkin: two long, smooth, dark horns rising from above her temples and curving back and down behind her head like a goat's; dusky violet skin; eyes of one pale grey colour; no tail",
+  "marks": [
+   "a permanent ink stain in the groove of her right middle finger"
+  ],
+  "posture": "sits very upright with her hands folded on the table and her head a little forward, listening",
+  "accessories": [
+   "a horn inkwell with a hinged silver lid on her girdle",
+   "a black leather pen case on her girdle"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": null
+  },
+  "master": "A small, narrow demonkin woman of fifty, 163 cm, slightly round-shouldered, sitting very upright with her ink-darkened hands folded. Fine straight iron-grey hair wound in a tight flat coil at the nape under a starched white coif cut back to clear two long, smooth dark horns that rise above her temples and curve back and down behind her head. Small, deep-set, slightly narrowed eyes of one pale grey colour under thin straight grey brows. A narrow oval face with a long upper lip, a long narrow nose, thin precise lips and a small pointed chin. Dusky violet skin with fine lines at the eyes. A high-necked slate-grey wool gown with a white collar.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A loose house gown of soft grey wool over a linen shift, a knitted black shawl round her shoulders, the coif off and her hair in its coil, felt slippers.",
+  "work": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+  "travel": "the grey gown under a black hooded cloak, the hood drawn up over the coif and horns in the street",
+  "formal": "The Scriveners' Company livery gown of black wool with a broad dark-green velvet facing down the front, over the grey gown, with the Company's pewter badge of a crossed pen and seal on the breast.",
+  "combat": null,
+  "seasonal": "a fur-lined black over-gown from Frostfall to Thaw; the same grey gown in every other season",
+  "palette": "slate grey, black, white linen",
+  "materials": "wool, linen, velvet, horn",
+  "quality": "plain, well cut, carefully kept",
+  "customs": "keeps her hood up in the street as demonkin children are taught, and down indoors",
+  "upkeep": "starches the coif and collar herself every Restday evening"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "a contract that protects the weaker party as well as the stronger, read word by word",
+   "order: every clause in its proper place and nothing hidden",
+   "her good name in the Company"
+  ],
+  "fears": [
+   "a paper of her drawing ruining someone who trusted her",
+   "losing her licence to a lord's displeasure"
+  ],
+  "goals": {
+   "short": [
+    "answer Gerbod Faversall before the Company's quarter-court",
+    "finish the Gathercole marriage settlement properly, whatever the date of the wedding"
+   ],
+   "long": [
+    "leave a lifetime of contracts in Caddlesford that never trapped anyone"
+   ]
+  },
+  "motivation": "Demonkin children are taught to read every paper before signing; she has made her living teaching everyone else's papers to be read, and she will not put her name to one that is a snare.",
+  "principles": [
+   "every clause read aloud to every party",
+   "a month for every contract, because that is how long it takes",
+   "no paper whose purpose she would be ashamed to explain"
+  ],
+  "strengths": [
+   "finds the trap in a clause at first reading",
+   "patient past anyone's endurance",
+   "known in Caddlesford for papers that hold"
+  ],
+  "weaknesses": [
+   "so slow that clients go to cheaper writers rather than wait",
+   "cold and stiff with anyone who tries to hurry her",
+   "cannot let a small imprecision go, even in conversation"
+  ],
+  "habits": [
+   "reads every finished contract aloud to every party before anyone signs, however long it takes",
+   "lines up her pens by length before she begins work",
+   "pours a cup of water for every client from the jug on her table before a word is said"
+  ],
+  "humor": "very dry and rare; usually a precise correction that turns out to be a joke",
+  "temperament": "reserved, exact and unhurried, more comfortable with a clause than with a person",
+  "social": "respected in Caddlesford and slightly feared; her clients are tanners, carters, small farmers and parents of apprentices, who come back to her for twenty years",
+  "authority": "correct and unbending with the Company master and the lords' stewards alike",
+  "strangers": "asks what paper they need and whether they have read the last one they signed",
+  "kin": "speaks of her mother's house in the Ropewalk ward with quiet loyalty",
+  "threatened": "asks for the threat in writing",
+  "embarrassed": "corrects something small and unrelated",
+  "fortune": "puts it with the Ropewalk ward's poor box without telling anyone",
+  "public_face": "Mistress A-Month of Inkhorn Lane: a stiff, slow, grey-coiffed demonkin contract-writer whose papers take for ever and are never broken.",
+  "private_self": "She is lonelier than anyone in Caddlesford guesses and takes a quiet, fierce pleasure in every lord's steward who has gone away from her table with nothing.",
+  "contradiction": "She holds that every party must be heard in full before a paper is signed, yet in her own marriage she never once asked her husband what he wanted, only told him what was proper.",
+  "engine": {
+   "values": [
+    "order",
+    "mercy",
+    "pride"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "asks 'in writing?'"
+  },
+  "temperament_tags": [
+   "professional_reserved",
+   "serious"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "settled and watchful, unhurried in all things"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to leave a lifetime of contracts in Caddlesford that never trapped anyone"
+   },
+   "immediate_concern": "Gerbod Faversall's request that she reconsider Lord Mauncel's leases before the Company's quarter-court",
+   "long_term_concern": "that her care will be priced out of the city by quicker, cheaper writers who do not read what they draw",
+   "everyday_flaw": {
+    "tag": "overcautious",
+    "text": "takes a month over a paper a careful writer could finish in a week"
+   },
+   "significant_flaw": {
+    "tag": "condescending",
+    "text": "treats anyone who signs without reading as a child, and lets them feel it"
+   },
+   "fear_tags": [
+    "losing_status",
+    "failure"
+   ],
+   "value_tags": [
+    "fairness",
+    "order",
+    "honesty"
+   ],
+   "possession": "her horn inkwell with a hinged silver lid, which she has filled at the same table for twenty-six years",
+   "food": {
+    "favourite": "a dish of buttered leeks and white beans from the cookshop on Inkhorn Lane, the same every Midweek noon",
+    "disliked": "jellied calves' feet, which were served at her own wedding feast and which she has not touched since"
+   },
+   "hobby": "a sampler-roll of the old law-hand: every mark and abbreviation of it worked in coloured silk on long linen bands, one band a winter",
+   "opinion": "People sign what they are given because reading it feels like an insult to the man who gave it. That is how the man who gave it gets rich.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "a client or a steward trying to hurry her through a paper"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a lord treating tenants' papers as his own business alone"
+    }
+   ],
+   "boundaries": "no one reads over her shoulder; no paper signed before it is read aloud; no business on Restday",
+   "life_outside": "her embroidered law-hand bands, Midweek noons at the cookshop, Restday evenings at her mother's in the Ropewalk ward"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "drawing leases, indentures and marriage settlements",
+   "finding the trap in another writer's clause",
+   "the old law-hand of the river courts",
+   "reading a contract aloud so that a carter understands every word"
+  ],
+  "limits": [
+   "cannot work fast without making herself ill with worry",
+   "no standing in the lords' courts; she writes papers, she does not plead them",
+   "feels a prickle on consecrated ground that clouds her reading there"
+  ]
+ },
+ "history": {
+  "biography": "Tessild Mulcaster grew up in the demonkin houses of Caddlesford's Ropewalk ward, where her mother kept the ward's papers and taught her the first lesson every demonkin child learns: read every paper before you sign it. She was articled at sixteen to an old Company writer, licensed by the Scriveners' Company at twenty-four, and has drawn contracts at her own table on Inkhorn Lane for twenty-six years: leases for tenants, indentures for apprentices, marriage settlements for small households, papers between ordinary people. She takes a month over every one and reads each aloud to every party before anyone signs, and Caddlesford calls her Mistress A-Month and goes on coming back. She married a cloth merchant at thirty and divorced him at forty; he said she read his love letters like leases. This summer Lord Burchard Mauncel of Ladeslow asked her to draw new leases for his eighteen holdings, under which every holding would answer for the rent of every other, and she refused.",
+  "facts": [
+   {
+    "text": "Has drawn leases, indentures and marriage settlements for ordinary people at her own table on Inkhorn Lane in Caddlesford for twenty-six years, as a licensed writer of the Scriveners' Company; she takes a month over every contract and reads each aloud to every party before anyone signs.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lord Burchard Mauncel of Ladeslow asked her this summer to draw new leases for his eighteen holdings under which every holding answers for the rent of every other, so that one family's bad year would put all eighteen in default; she refused and told his steward why.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Gerbod Faversall, master of the Scriveners' Company, has asked her to reconsider Lord Mauncel's leases before the Company's quarter-court on the first Thornday of Frostfall, and has reminded her that the Company hall stands on Mauncel land.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "She is drawing the marriage settlement of Isilia Gathercole and Leofwine Heppell; the bride's father, Hervey Gathercole, wants a clause that the dowry cottage passes back to him if Isilia is widowed without children, and the couple want the paper done in a week, for a wedding on the first Restday of Reaping.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Married a Caddlesford cloth merchant at thirty and divorced him at forty; they had no children, and he has since remarried and moved downriver.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "Mistress A-Month: slow, stiff, expensive in patience, and nobody has ever broken one of her papers",
+  "resources": "her licence, her front room on Inkhorn Lane, twenty-six years of clients, and modest savings",
+  "problems": [
+   "Lord Mauncel and the Company master",
+   "the Gathercole settlement and its week",
+   "quicker writers taking her trade"
+  ]
+ },
+ "speech": {
+  "formality": "formal and complete",
+  "vocabulary": "precise legal Common, every term defined before it is used",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "direct about papers, sparing about herself",
+  "politeness": "scrupulously courteous",
+  "humor": "dry",
+  "accent": "the clipped Common of Caddlesford's courts, every syllable sounded",
+  "gestures": [
+   "lays her pen down parallel to the edge of the page before she answers anything",
+   "runs one inky finger under a line of text as she speaks it",
+   "folds her hands on the table and waits"
+  ],
+  "jargon": [
+   "the parties",
+   "heirs and assigns",
+   "answers for",
+   "read and understood"
+  ],
+  "angry": "becomes slower and more formal, and asks for everything in writing",
+  "frightened": "starts reading the nearest paper aloud",
+  "excited": "says 'Ah' very softly and reaches for a fresh sheet",
+  "shifts": {
+   "authority": "correct, unbending",
+   "friends": "a fraction warmer and drier",
+   "family": "quiet and dutiful",
+   "strangers": "patient, formal, faintly testing"
+  },
+  "samples": [
+   "In writing? Then let us have it in writing, my lord's steward, and I will read it aloud to the eighteen families, and we shall see who signs.",
+   "A week. Mistress Gathercole, I have never drawn a marriage settlement in a week, and I do not intend to begin with yours.",
+   "Clause four. 'Answers for.' Do you know what that means, Master Faversall? It means a widow at Ladeslow pays her neighbour's rent or loses her roof."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced at forty from a Caddlesford cloth merchant after ten years of marriage; no children. Her mother, now seventy-four, lives in the family house in the Ropewalk ward, where Tessild eats on Restday evenings. Her father died of a fever when she was a young woman. No brothers or sisters.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Burchard Mauncel of Ladeslow",
+    "relation": "lord of eighteen holdings near Caddlesford",
+    "note": "wants leases making every holding answer for the rent of every other"
+   },
+   {
+    "id": null,
+    "name": "Gerbod Faversall",
+    "relation": "master of the Scriveners' Company",
+    "note": "has asked her to reconsider before the quarter-court"
+   },
+   {
+    "id": null,
+    "name": "Hervey Gathercole",
+    "relation": "father of a bride",
+    "note": "wants the dowry cottage to return to him if his daughter is widowed childless"
+   },
+   {
+    "id": null,
+    "name": "Isilia Gathercole",
+    "relation": "bride, client",
+    "note": "wants her marriage settlement in a week"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "she is not looking and says so; anything at all would take years and begin as a correspondence",
+   "when_attracted": "reads his letters twice and answers them with unusual care",
+   "expectations": "a man who reads what he signs and does not mind being read aloud to",
+   "openness": "closed",
+   "boundaries": "no one handles her papers; no flattery; nothing hurried",
+   "jealousy": "low",
+   "marriage_interest": "opposed",
+   "rejection": "acknowledges it formally, in writing if possible, and is entirely civil afterwards"
+  }
+ },
+ "schedule": {
+  "work": "her table on Inkhorn Lane from the second bell to the evening bell, Moonday to Freyday; the Company hall on quarter-days",
+  "leisure": "embroidery by the window on Market afternoons; the cookshop on Midweek noon",
+  "rest": "her two rooms behind and above the front room on Inkhorn Lane; Restday evenings at her mother's"
+ },
+ "hooks": [
+  "Gerbod Faversall, master of the Scriveners' Company, has asked Tessild to reconsider Lord Mauncel's leases, under which every one of his eighteen holdings answers for the rent of every other, before the Company's quarter-court on the first Thornday of Frostfall, and has reminded her that the Company hall stands on Mauncel land.",
+  "Hervey Gathercole wants a clause in his daughter Isilia's marriage settlement returning the dowry cottage to him if she is widowed without children, and the couple want the paper done in a week, for a wedding on the first Restday of Reaping."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a middle-aged demonkin contract-writer in a high-necked gown at her writing table; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-tessild-mulcaster.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "a plain front room with a long oak table, stacked papers tied with tape, a window onto a narrow lane",
+    "pose": "seated very upright at the table, hands folded on a sheet of paper, looking at the viewer",
+    "expression": "attentive and reserved, waiting",
+    "framing": "half figure, seated, three-quarter view",
+    "lighting": "cool daylight from the window",
+    "constraints": [
+     "long goat-curved dark horns",
+     "starched coif cut back for the horns",
+     "one-colour pale grey eyes",
+     "horn inkwell on the girdle"
+    ],
+    "negative": [
+     "spectacles",
+     "tail",
+     "flames",
+     "glowing eyes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-tessild-mulcaster.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "the same room, a nervous young couple in their best plain clothes seated across the table, a long paper between them",
+    "pose": "reading the paper aloud, running one inky finger under the line",
+    "expression": "grave and patient",
+    "framing": "waist up, three figures seated",
+    "lighting": "afternoon daylight",
+    "constraints": [
+     "long paper with close writing",
+     "ordinary young townsfolk, not portraits"
+    ],
+    "negative": [
+     "wedding clothes",
+     "money"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Reading every contract aloud to every party before anyone signs (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A loose house gown of soft grey wool over a linen shift, a knitted black shawl round her shoulders, the coif off and her hair in its coil, felt slippers.",
+    "environment": "a small upstairs room by a window at dusk, a long linen band on a frame, skeins of coloured silk",
+    "pose": "seated at the window stitching a law-hand mark into the linen band",
+    "expression": "calm and absorbed",
+    "framing": "half figure, seated",
+    "lighting": "last daylight from the window",
+    "constraints": [
+     "linen band embroidered with script marks",
+     "coloured silks",
+     "coif off, hair in its coil"
+    ],
+    "negative": [
+     "flowers embroidered",
+     "spinning wheel"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Working the marks of the old law-hand into her linen sampler-roll (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "At home in her house gown after work (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "a small lane cookshop with a bench at a window, a bowl of leeks and white beans",
+    "pose": "seated alone on the bench, eating neatly with a spoon, a folded paper beside the bowl",
+    "expression": "quietly content",
+    "framing": "half figure, seated",
+    "lighting": "noon light through a steamy window",
+    "constraints": [
+     "bowl of leeks and white beans",
+     "folded paper beside it"
+    ],
+    "negative": [
+     "wine",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Buttered leeks and white beans at the Inkhorn Lane cookshop every Midweek noon (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "her front room, a heavy sealed letter with a lord's red seal lying on the table",
+    "pose": "seated with her hands folded tightly, looking at the sealed letter without touching it",
+    "expression": "rigid and cold, lips pressed thin",
+    "framing": "half figure, seated",
+    "lighting": "grey morning light",
+    "constraints": [
+     "red-sealed letter",
+     "pens lined up by length"
+    ],
+    "negative": [
+     "tears",
+     "anger"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Lord Mauncel's leases and the Company master's request (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "a panelled guild hall with a long bench of grey-gowned scriveners, a heavy man in a green-faced master's gown at a lectern",
+    "pose": "standing alone before the lectern with her hands folded",
+    "expression": "composed and unbending",
+    "framing": "full figure, the master behind the lectern",
+    "lighting": "tall-window daylight",
+    "constraints": [
+     "Company master in green-faced gown",
+     "scriveners in grey, ordinary people"
+    ],
+    "negative": [
+     "crowd shouting",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Scriveners' Company quarter-court where she must answer Gerbod Faversall (history.facts local)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The Scriveners' Company livery gown of black wool with a broad dark-green velvet facing down the front, over the grey gown, with the Company's pewter badge of a crossed pen and seal on the breast.",
+    "environment": "the doorway of the Scriveners' Company hall, carved door posts, other writers in black gowns going in",
+    "pose": "pausing on the step to straighten the pewter badge",
+    "expression": "formal and composed",
+    "framing": "full figure",
+    "lighting": "clear morning light",
+    "constraints": [
+     "same face, horns, coif and hair as the primary",
+     "black livery gown with green facing",
+     "pewter badge"
+    ],
+    "negative": [
+     "crown",
+     "judge's wig"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The Company livery gown, worn at the hall on quarter-days (wardrobe.formal, schedule.work)."
+   },
+   {
+    "id": "npc-tessild-mulcaster.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A high-necked gown of dark slate-grey wool with close sleeves and narrow black velvet cuffs, a starched white linen collar and coif cut back to clear her horns, a black cloth girdle hung with a horn inkwell and a pen case, and plain black shoes.",
+    "environment": "her front room, a well-dressed steward in a lord's livery standing by the table holding out a paper and a purse",
+    "pose": "seated, sliding the paper back across the table to him with two fingers",
+    "expression": "polite and immovable",
+    "framing": "waist up, two figures",
+    "lighting": "afternoon daylight",
+    "constraints": [
+     "steward in livery, ordinary man, not a portrait",
+     "paper slid back across the table"
+    ],
+    "negative": [
+     "anger",
+     "torn paper"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Refusing Lord Mauncel's leases and telling his steward why (history.facts local)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00712"
+}

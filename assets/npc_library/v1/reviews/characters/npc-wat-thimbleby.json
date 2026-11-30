@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-wat-thimbleby",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "scored-reviewer-2",
+ "timestamp": "2026-11-25T19:06:20+00:00",
+ "content_hash": "c017c4bf35507498a3856c4f77533da2d1502365a13c41f163579aaacd0e2c44",
+ "contracts": {
+  "s34-local-gossip": "99558bf44dee043f8e336660f8e1ef01c4a479d01bdfd0b07150ad5d837e74f4"
+ },
+ "findings": [
+  {
+   "id": "accepted-judgement",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Jolly town gossip is the shape the s34-local-gossip role asks for; the empty-rooms dread and the slander demand make him distinct, so the originality point is a scored judgement, not a defect."
+  },
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 is now a real, fact-backed stake (slander demand on Market day); barber renamed Corley, no clash with npc-ithrel-dunning."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s34-local-gossip": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired cobbler who spends every day at the barber's bench and the Three Oars passing on news, with a documented untrue story.",
+   "source_standard_evidence": "Adult man (src_men), apparent 57; jovial male regular motif.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

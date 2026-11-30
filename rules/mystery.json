@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "items": [
+    "silver locket",
+    "brass compass",
+    "wedding ring",
+    "ledger of debts",
+    "carved ivory comb",
+    "seal ring"
+  ],
+  "traces": [
+    {
+      "mark": "a scrap of green wool caught on the shutter",
+      "trait": "wears a green wool cloak"
+    },
+    {
+      "mark": "a smear of black forge soot on the sill",
+      "trait": "always has soot on their hands"
+    },
+    {
+      "mark": "a trail of spilled flour by the door",
+      "trait": "comes home white with flour every evening"
+    },
+    {
+      "mark": "a sprig of river mint crushed underfoot",
+      "trait": "chews river mint all day"
+    },
+    {
+      "mark": "a smell of lamp oil that will not fade",
+      "trait": "smells of lamp oil"
+    }
+  ],
+  "motives": [
+    "owes money to half the town",
+    "has wanted that {item} for years",
+    "was turned away by {victim} last month",
+    "lost a bet and needs coin fast"
+  ],
+  "statements": {
+    "announce": "{victim}'s {item} was stolen from {site}",
+    "truth": "{culprit} stole {victim}'s {item}",
+    "witness": "{culprit} was seen near {site} the night the {item} went missing",
+    "motive": "{culprit} {motive}",
+    "physical": "At {site}: {mark}",
+    "connector": "{culprit} {trait}",
+    "alibi": "{suspect} was at {alibi_site} all that night",
+    "solved": "{actor} exposed {culprit} as the thief of {victim}'s {item}",
+    "false": "{actor} accused {culprit} of a theft they did not commit",
+    "baseless": "{actor} accused {culprit} of theft without a shred of proof"
+  },
+  "weights": {
+    "witness": 1.0,
+    "motive": 0.5,
+    "physical": 0.5,
+    "connector": 0.5
+  },
+  "evidence_needed": 1.5,
+  "accuse_words": "\\b(?:stole|stolen|took|thief|did it|culprit|guilty|accuse|it was you|it was)\\b",
+  "talk_words": "\\b(?:stole|stolen|theft|thief|robbed|robbery|took|missing|went missing)\\b",
+  "min_people": 6
+}

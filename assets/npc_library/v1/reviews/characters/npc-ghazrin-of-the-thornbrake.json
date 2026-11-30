@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ghazrin-of-the-thornbrake",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:53:24+00:00",
+ "content_hash": "f251ba4f920996552eb94c2a8166f1375c718b2a19e78771dddd47cec0363b97",
+ "contracts": {
+  "s12-retired-soldier": "ddff3d0062a89f0ddf692b9f4d45e41377c94e026552388b8e190495af7991c2"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-4: NPC-27/28/29 checklist confirmed: canonical weekdays only; every hook backed by an explicit history.facts entry carrying its specifics (numbers, deadlines, concealments, promises); no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles (none equal or one letter away except reserved-name items noted); validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-4-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fix verified: Sergeant Hartley Cardew replaces Bellamy; weight-hanging test replaced by the Thornbrake thorn mark scratched under each repair."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'waist up'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s12-retired-soldier": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Served twenty years in the auxiliary foot of the Shardmoor Legion, the last nine as a file-leader, and retired six years ago to Gurzhan Ford with a half-yearly pension; mends harness by the drovers' yard. (facts[0])",
+   "source_standard_evidence": "Motif 'orc community elder veteran'; Current civilian livelihood, actual prior service and remaining abilities. No mandatory trauma, secret elite status or return to service.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

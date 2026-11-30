@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "gestures": ["nods", "nod", "shrugs", "shrug", "smiles", "smile", "sighs", "sigh", "frowns", "frown", "grins", "grin",
+               "raises an eyebrow", "crosses her arms", "crosses his arms", "crosses their arms", "leans back", "leans forward",
+               "glances away", "narrows her eyes", "narrows his eyes", "tilts her head", "tilts his head", "purses her lips",
+               "clenches", "smirks", "chuckles", "laughs softly", "rubs the back of", "scratches", "taps"],
+  "closings": {"last_words": "[\"”]\\s*$", "question": "\\?\\s*$", "waits": "\\b(waits|waiting|watches you|look(s)? at you|expectant)\\b[^.]*\\.?\\s*$",
+               "turns_away": "\\b(turns? (away|back)|goes back to|returns to|back to (her|his|their|the) work)\\b[^.]*\\.?\\s*$",
+               "silence": "\\b(silence|quiet|still)\\b[^.]*\\.?\\s*$", "gaze": "\\b(eyes|gaze|stare)\\b[^.]*\\.?\\s*$"},
+  "ngram": 4,
+  "ngram_scene_window": 50,
+  "worn_after_scenes": 3,
+  "max_avoid_phrases": 8,
+  "gesture_window": 20,
+  "gesture_cap": 2,
+  "closing_window": 2,
+  "end_on_window": 6,
+  "end_on": {
+    "action": {"ask": "a small physical action by someone present, not anyone waiting", "counts": ["other"], "scripted": "{Ref} sets something down and goes on."},
+    "place": {"ask": "a detail of the place around you", "counts": ["other"], "scripted": "Somewhere behind {ref} a door bangs shut."},
+    "turns_away": {"ask": "someone going back to what they were doing", "counts": ["turns_away"], "scripted": "{Ref} turns back to the work."},
+    "silence": {"ask": "a pause, with nobody prompting you", "counts": ["silence"], "scripted": "For a moment {ref} is quiet."},
+    "last_words": {"ask": "the speaker's last words: end on their line, nothing narrated after it ([stop] may hold only the quoted line)",
+                   "counts": ["last_words"], "scripted": "", "needs": "speech_stop",
+                   "acts": ["refuse", "farewell", "leave", "deflect", "accept_comfort", "receive_forgiveness", "warn", "confront", "rebuke"],
+                   "act_weight": 3,
+                   "_doc": "LIT-07: offered only when the stop beat is a spoken line; preferred after a refusal, a farewell, comfort received or a warning."}
+  },
+  "opener_share": 0.5,
+  "fp_ngrams_kept": 80,
+  "phrases": {
+    "_doc": "Phrases for the weather state and part of day in a template ({wx_under}, {wx_is}, {part_at}); variety.pick fills them, so a state that is an adjective (clear) and one that is a noun (drizzle) both read as English.",
+    "under": {
+      "clear": "under a clear sky",
+      "overcast": "under an overcast sky",
+      "drizzle": "in a light drizzle",
+      "rain": "in the rain",
+      "fog": "in fog",
+      "hazy": "under a hazy sky",
+      "thunderstorm": "in a thunderstorm",
+      "wind": "in a stiff wind",
+      "snow": "in the snow",
+      "sleet": "in sleet",
+      "blizzard": "in a blizzard"
+    },
+    "is": {
+      "clear": "clear",
+      "overcast": "overcast",
+      "drizzle": "drizzling",
+      "rain": "raining",
+      "fog": "foggy",
+      "hazy": "hazy",
+      "thunderstorm": "stormy",
+      "wind": "windy",
+      "snow": "snowing",
+      "sleet": "sleeting",
+      "blizzard": "a blizzard"
+    },
+    "part_at": {
+      "deep night": "in the deep of night",
+      "dawn": "at dawn",
+      "morning": "in the morning",
+      "midday": "at midday",
+      "afternoon": "in the afternoon",
+      "evening": "in the evening",
+      "night": "at night"
+    }
+  },
+  "templates": {
+    "arrive_first": ["{place} lies before you {part_at}, {wx_under}.", "You come to {place} {part_at}, {wx_under}.",
+                     "{place}: {part}, and {wx_is}.", "The way brings you to {place} {part_at}, {wx_under}."],
+    "arrive_familiar": ["Back at {place}.", "You are at {place} again.", "{place}, familiar now."],
+    "present": ["{who} is here.", "{who} is about.", "You see {who}.", "{who} is nearby."],
+    "wait": ["Time passes. It is {part} now.", "The hours slip by into {part}.", "{Part} comes.", "Time goes by; it is {part}."],
+    "inventory": ["You carry {items}.", "On you: {items}.", "Your belongings: {items}."]
+  }
+}

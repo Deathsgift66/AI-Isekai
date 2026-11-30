@@ -1,0 +1,570 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-hadisa-jalun",
+ "status": "complete",
+ "identity": {
+  "full_name": "Hadisa Jalun",
+  "preferred_name": "Hadisa",
+  "titles": [
+   "Head of the House of Jalun"
+  ],
+  "pronunciation": "ha-DEE-sa ja-LOON",
+  "aliases": [
+   "Mistress Jalun",
+   "Jalun of Quell Quay"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 44,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "sun coast (south), caravan port merchant houses",
+  "origin": "Marabesh, a caravan port on the sun coast; settled twenty years in the river city of Ostravel",
+  "social_class": "prosperous merchant; head of an import house with three warehouses and a harbour council seat",
+  "class_band": "prosperous",
+  "occupation": "importer and head of a merchant house",
+  "roles": [
+   "s40-crime-syndicate-mastermind"
+  ],
+  "engine_role": "fence",
+  "faction": "House of Jalun, Ostravel",
+  "languages": [
+   "Common",
+   "Qasri",
+   "caravan cant",
+   "harbour Dwarvish (trade words only)"
+  ],
+  "tier": "major",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the House of Jalun counting room on Quell Quay, Ostravel",
+   "availability": "in the counting room from mid-morning to dusk; at the harbour council on the first day of each month",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 44,
+  "height_cm": 168,
+  "build": "tall for a coast woman, long-limbed and straight, narrow waist, a little fuller at the hips with age",
+  "body_build": "slender",
+  "proportions": "long arms and long narrow hands, a long neck",
+  "skin": "deep olive-brown, smooth, faint lines at the eye corners",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "black with two streaks of white at the left temple",
+   "length": "long, to the middle of the back",
+   "texture": "heavy and straight",
+   "style": "a single thick plait wound into a flat coil at the nape and pinned with a silver comb"
+  },
+  "eyes": {
+   "color": "dark amber",
+   "shape": "long and heavy-lidded, unhurried"
+  },
+  "face": {
+   "structure": "long and narrow, cheekbones broad and set high",
+   "brows": "dark, fine and level",
+   "nose": "long and straight with a slight hook at the tip",
+   "lips": "wide and well shaped, usually closed",
+   "jaw": "narrow and firm"
+  },
+  "facial_hair": "none",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a small tattooed dot of indigo on the chin, a coast girl's coming-of-age mark",
+   "pierced ears with plain silver hoops"
+  ],
+  "posture": "very still; sits upright with her hands folded on the desk and lets others fidget",
+  "grooming": "immaculate; nails oiled and short; a faint scent of bitter orange",
+  "accessories": [
+   "a silver comb",
+   "a ring of warehouse keys at her belt",
+   "a silver signet worn on the thumb",
+   "plain silver hoop earrings"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "birthmark"
+  },
+  "master": "A tall, composed woman of the sun coast, forty-four, 168 cm, long-limbed and straight with long narrow hands. Heavy straight black hair with two streaks of white at the left temple, worn in a thick plait coiled flat at the nape and pinned with a silver comb. Long, heavy-lidded dark amber eyes under fine level brows; a long narrow face with broad high-set cheekbones, a long straight nose hooked slightly at the tip, wide well-shaped lips and a narrow firm jaw. Deep olive-brown skin with faint lines at the eyes, a small indigo dot tattooed on the chin, plain silver hoops in her ears. She wears a fitted deep teal coat closed with silk frogs over charcoal trousers, a ring of warehouse keys at her belt.",
+  "attractiveness": "attractive"
+ },
+ "wardrobe": {
+  "everyday": "A loose sand-coloured linen robe over trousers, a teal sash, her hair under a light cotton wrap, and flat leather slippers.",
+  "work": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+  "travel": "a hooded dove-grey travelling cloak over the work coat, and a closed litter rather than a horse",
+  "formal": "a gown of dark wine-red silk cut close in the bodice and open at the throat in the coast fashion, a long gauze scarf of gold-shot cream over her shoulders, gold hoops and her mother's coral necklace",
+  "combat": null,
+  "seasonal": "in the river winter a quilted teal over-robe lined with lambswool, which she hates the weight of",
+  "palette": "teal, charcoal, sand and cream, wine-red for state occasions",
+  "materials": "silk-wool, fine linen, coast cotton, silver",
+  "quality": "expensive and plain; nothing that looks bought to impress",
+  "customs": "covers her hair loosely at home and in the coast temple; bare-headed in business",
+  "upkeep": "a maid keeps her clothes; she checks every seam before the harbour council"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": -2,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -2,
+   "pride": 1,
+   "sociability": 0
+  },
+  "values": [
+   "the profit of the House of Jalun, which her grandfather founded on one camel string",
+   "keeping her own hands, and her daughter's name, clean of what the house does",
+   "a debt paid in full and on the day"
+  ],
+  "fears": [
+   "a single careless man in her warehouses talking to the harbour watch",
+   "her daughter learning what pays for her schooling"
+  ],
+  "goals": {
+   "short": [
+    "settle a quarrel between two of her warehouse foremen before it becomes noise",
+    "buy the bankrupt Sennick ropewalk before the harbour council auctions it"
+   ],
+   "long": [
+    "make the House of Jalun one of the three houses that sit on the river toll board",
+    "retire to Marabesh with her daughter married well and the house's lower trade in other hands"
+   ]
+  },
+  "motivation": "She wants the house to be large enough that nobody can ever again do to her what was done to her father's house, and she sees no difference between a lawful margin and an unlawful one except the risk.",
+  "principles": [
+   "never in writing",
+   "nobody is hurt who has not first been warned twice",
+   "pay your people better than anyone else does, and they will not need to talk"
+  ],
+  "strengths": [
+   "patient, exact and unreadable in negotiation",
+   "remembers every figure she has heard",
+   "builds lasting loyalty in the people she pays"
+  ],
+  "weaknesses": [
+   "cannot delegate the dangerous parts and so carries them alone",
+   "treats people as accounts to be balanced",
+   "a cold arrogance about what other houses miss"
+  ],
+  "habits": [
+   "drinks bitter coffee standing at the counting-room window at the noon bell",
+   "turns the silver thumb-ring a quarter turn when she has decided something",
+   "writes figures in Qasri numerals that her clerks cannot read"
+  ],
+  "humor": "almost none in company; a very dry remark now and then that her foremen repeat for weeks",
+  "temperament": "cold, courteous and unhurried; never raises her voice and never seems surprised",
+  "social": "keeps many acquaintances and no friends; is respected on the quay and feared by those who know her lower trade",
+  "authority": "punctiliously correct with the harbour council and the watch captains, many of whom she has helped",
+  "strangers": "gracious, attentive and entirely uncommitted until she knows what they want",
+  "kin": "her daughter Zahile is the one person she softens for; writes to her weekly at the temple school in Varre",
+  "threatened": "becomes slower and quieter, asks one precise question, and ends the conversation politely",
+  "embarrassed": "she does not show it; she remembers who saw",
+  "fortune": "puts every windfall back into the house within a week",
+  "public_face": "The courteous, respected head of an old coast import house who sits on the harbour council and gives to the river orphanage.",
+  "private_self": "A cold and careful woman who runs smuggled goods, stolen cargo and bought debts through her warehouses and has stopped feeling anything about it.",
+  "contradiction": "She believes she is a woman of strict honour who pays every debt and keeps every word, and she has built that honour on cargo stolen from other people who kept their words.",
+  "engine": {
+   "values": [
+    "profit",
+    "family",
+    "safety"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "repeats any figure softly once"
+  },
+  "temperament_tags": [
+   "cold",
+   "proud_sophisticated"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "even and watchful, morning to night"
+   },
+   "ambition": {
+    "tag": "power",
+    "text": "a seat on the river toll board, so the house helps set the tolls it now evades"
+   },
+   "immediate_concern": "two of her warehouse foremen are quarrelling over a woman, and quarrelling men talk",
+   "long_term_concern": "her daughter will finish at the temple school in two years and will want to come into the house",
+   "everyday_flaw": {
+    "tag": "controlling",
+    "text": "rewrites her clerks' letters and rechecks their sums at night"
+   },
+   "significant_flaw": {
+    "tag": "secretive",
+    "text": "trusts no one with the whole of the house, so if she falls there is no one to keep it standing"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "losing_family"
+   ],
+   "value_tags": [
+    "family",
+    "wealth",
+    "discipline"
+   ],
+   "possession": "her grandfather's brass camel bell, kept on her desk and never rung",
+   "food": {
+    "favourite": "lamb with dried apricots and black rice, the way her mother made it, which her cook almost manages",
+    "disliked": "the sticky suet puddings served at every river-house dinner, and northern ale"
+   },
+   "hobby": "grows bitter oranges and lemons in a small glasshouse on the counting-house roof",
+   "opinion": "The river cities are run by men who inherited their ships and think it was skill; a coast house earns its place twice.",
+   "triggers": [
+    {
+     "tag": "waste",
+     "text": "spoiled cargo, idle hands and money left lying in a chest"
+    },
+    {
+     "tag": "family_mentioned",
+     "text": "anyone outside the house speaking her daughter's name"
+    }
+   ],
+   "boundaries": "conducts no business at her house, never meets a foreman alone in a public place, and does not drink with anyone she pays",
+   "life_outside": "her roof glasshouse, weekly letters to her daughter, the coast temple on holy days and a long patient game of draughts by post with her old caravan master in Marabesh"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "import trade, valuation and harbour law",
+   "negotiation",
+   "running a large household of clerks and foremen",
+   "reading Qasri, Common and caravan cant"
+  ],
+  "limits": [
+   "no fighting skill at all",
+   "no office beyond one harbour council vote",
+   "her lower trade depends entirely on men she cannot watch every hour"
+  ]
+ },
+ "history": {
+  "biography": "Hadisa grew up in the counting house of her father's caravan firm in Marabesh and kept its second ledger from fourteen. When she was twenty the firm was ruined by a river-city partner who sold its goods and refused to pay, and her father died the next winter with his debts unsettled. She married a spice broker, Dharim Sefani, mostly to take his ships north, and in Ostravel she rebuilt the House of Jalun under her own grandfather's name. The marriage ended in her thirtieth year; he went home and she kept the house. The lawful trade in dyes, glass and coffee was never quite enough against the old river houses, so she began storing what other men could not land openly, then buying what had been taken off other ships, then buying the debts of traders she knew were about to fail. Twenty years on, the House of Jalun gives to the river orphanage, sits on the harbour council and is the most orderly receiving house on the quay. She has never raised her voice when ordering anything done, and she does not consider herself a criminal so much as a merchant who stopped pretending the rules were fair.",
+  "facts": [
+   {
+    "text": "Means to buy the bankrupt Sennick ropewalk when the harbour council auctions it at its next sitting.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "House Corringe, a rival river house, has begun asking quay clerks where the House of Jalun's margins come from.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Head of the House of Jalun, importers of dyes, glass and coffee on Quell Quay; holds one seat on the Ostravel harbour council.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Lends to struggling traders on the quay at easy-looking terms, and has taken over three of their businesses when they failed.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Her warehouses store and move smuggled goods and stolen cargo through a handful of foremen she pays well.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "on the quay, a hard, fair, very rich woman; among the river's thieves, the buyer who always pays and never forgets",
+  "resources": "three warehouses, two coastal ships on charter, a counting house of six clerks, forty labourers, a harbour council vote and the goodwill of several watch officers",
+  "problems": [
+   "two foremen at odds",
+   "a rival river house that has started asking where her margins come from",
+   "a daughter who will soon want a share in the house"
+  ]
+ },
+ "speech": {
+  "formality": "formal and correct with everyone, servants included",
+  "vocabulary": "precise merchant's language; Qasri for anything private",
+  "sentence_len": "short",
+  "tempo": "slow, with pauses she lets others fill",
+  "directness": "indirect; she asks questions and lets people state their own terms",
+  "politeness": "unfailingly courteous, which people find more frightening than threats",
+  "humor": "a rare deadpan line",
+  "accent": "a soft coast accent with careful northern vowels",
+  "gestures": [
+   "turns the thumb-ring a quarter turn",
+   "folds her hands on the desk and waits"
+  ],
+  "jargon": [
+   "landed weight",
+   "bonded store",
+   "short cargo",
+   "paper",
+   "the lower ledger"
+  ],
+  "angry": "becomes even more polite and asks for things to be repeated",
+  "frightened": "goes quiet and very precise",
+  "excited": "she does not show it; she asks for coffee",
+  "shifts": {
+   "authority": "correct and helpful",
+   "friends": "she has none to shift for",
+   "family": "softer, in Qasri, almost teasing",
+   "strangers": "gracious and noncommittal"
+  },
+  "samples": [
+   "Sit, please. Coffee? No? Then tell me what you think the cargo is worth. Take your time.",
+   "He was asked twice. I do not ask a third time, and I would rather you did not make me.",
+   "The harbour council will vote on the ropewalk on the first. I would like it to vote sensibly. Nothing more than that."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Divorced from Dharim Sefani, a spice broker who went back to the sun coast fourteen years ago; they exchange formal letters at the new year. Her daughter Zahile, nineteen, studies at the temple school in Varre. Her father died in debt when she was twenty; her mother lives with a brother in Marabesh.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Zahile Jalun",
+    "relation": "daughter",
+    "note": "nineteen, at the temple school in Varre; knows only the lawful house"
+   },
+   {
+    "id": null,
+    "name": "Dharim Sefani",
+    "relation": "former husband",
+    "note": "spice broker in Marabesh"
+   },
+   {
+    "id": null,
+    "name": "Ossel Varrick",
+    "relation": "senior warehouse foreman",
+    "note": "has run her lower trade on the night tides for twelve years"
+   },
+   {
+    "id": null,
+    "name": "House Corringe",
+    "relation": "rival river house",
+    "note": "has begun asking questions about her margins"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "attractive"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "if it ever happened, slowly and on her terms: long dinners, a long exchange of letters, nothing in public",
+   "when_attracted": "becomes, if anything, more formal, and finds a business reason to keep meeting",
+   "expectations": "a man of his own means who asks no questions about the house",
+   "openness": "closed",
+   "boundaries": "never with anyone she employs, owes or is owed by",
+   "jealousy": "moderate",
+   "marriage_interest": "opposed",
+   "rejection": "inclines her head, thanks him for his candour, and conducts their business afterwards at exactly the old distance"
+  }
+ },
+ "schedule": {
+  "work": "the counting room on Quell Quay from mid-morning to dusk; the night tide twice a month, from her own window",
+  "leisure": "her roof glasshouse at dawn; letters in the evening",
+  "rest": "her tall house behind the coast temple; sleeps little and early"
+ },
+ "hooks": [
+  "A rival river house has begun asking where the House of Jalun's margins come from.",
+  "The bankrupt Sennick ropewalk goes to auction at the next harbour council, and Hadisa means to have it."
+ ],
+ "rating": "PG-13",
+ "rating_note": "PG-13: her formal coast gown is fashionable adult dress open at the throat; everything else is ordinary business and household dress, and she is not a showy personality.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-hadisa-jalun.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "the House of Jalun counting room, tall shelves of ledgers, a broad desk with a brass camel bell, a window over the masts of Quell Quay",
+    "pose": "standing behind the desk with her hands folded on an open ledger",
+    "expression": "composed and unreadable, a faint courteous attention",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "clear harbour light from the window",
+    "constraints": [
+     "white streaks at the left temple",
+     "indigo dot on the chin",
+     "ring of keys at her belt"
+    ],
+    "negative": [
+     "weapons",
+     "jewels heaped on the desk"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-hadisa-jalun.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "a warehouse floor on Quell Quay, bales of dyed cloth and crates of glass, a foreman holding a bill of lading",
+    "pose": "examining a bale's seal with one hand while the foreman waits",
+    "expression": "attentive and cold",
+    "framing": "waist up, warehouse behind",
+    "lighting": "dim warehouse light from high slit windows",
+    "constraints": [
+     "same coat and keys",
+     "lawful cargo in view"
+    ],
+    "negative": [
+     "drawn knives",
+     "chained prisoners"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her lawful import trade and daily warehouse checks (identity.occupation, history.facts public)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "the counting-room window at the noon bell, the harbour below",
+    "pose": "standing at the window with a small cup of bitter coffee, back straight",
+    "expression": "thoughtful, distant",
+    "framing": "waist up, window light behind",
+    "lighting": "bright noon light",
+    "constraints": [
+     "small coast coffee cup"
+    ],
+    "negative": [
+     "sitting slumped"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of drinking coffee standing at the window at noon (personality.habits)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A loose sand-coloured linen robe over trousers, a teal sash, her hair under a light cotton wrap, and flat leather slippers.",
+    "environment": "a small glasshouse on the counting-house roof, potted bitter orange and lemon trees, a watering can",
+    "pose": "pruning an orange tree with small shears",
+    "expression": "absorbed and, for once, unguarded",
+    "framing": "full figure among the pots",
+    "lighting": "soft early-morning light through the glass",
+    "constraints": [
+     "potted citrus",
+     "hair under a light wrap"
+    ],
+    "negative": [
+     "jungle",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At dawn before business she wears her loose house linen (wardrobe.everyday).",
+    "life_basis": "Her hobby of growing citrus in a roof glasshouse (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "her private study in the House of Jalun at night after the counting room has closed, a letter in Qasri script spread under a lamp",
+    "pose": "standing at the desk reading the letter with one hand pressed flat to the desk",
+    "expression": "a rare softness, close to tears and refusing them",
+    "framing": "waist up",
+    "lighting": "single lamp, deep shadow",
+    "constraints": [
+     "same face and white streaks",
+     "plait coiled at the nape with the silver comb",
+     "teal coat closed with silk frogs"
+    ],
+    "negative": [
+     "sobbing",
+     "anger",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her weekly letters from her daughter Zahile (personality.kin, living.life_outside)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "the Ostravel harbour council chamber, merchants in heavy gowns around a horseshoe table, a clerk reading out an auction notice",
+    "pose": "seated very still among the merchants, hands folded, watching one speaker",
+    "expression": "courteous and patient",
+    "framing": "waist up, other councillors around her",
+    "lighting": "high windows, cool afternoon light",
+    "constraints": [
+     "ordinary council session",
+     "no named companions"
+    ],
+    "negative": [
+     "throne"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her seat on the harbour council and the Sennick ropewalk auction (history.facts public, goals.short)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A gown of dark wine-red silk cut close in the bodice and open at the throat in the coast fashion, a long gold-shot cream gauze scarf over her shoulders, gold hoops and a coral necklace; the silver comb in her hair.",
+    "environment": "the harbour guild's winter banquet hall, long candlelit tables, a musician with a lute",
+    "pose": "standing with a glass of watered wine, the scarf held at one shoulder",
+    "expression": "gracious and coolly amused",
+    "framing": "full figure",
+    "lighting": "warm candlelight and gold reflections",
+    "constraints": [
+     "same face, plait and white streaks",
+     "coral necklace"
+    ],
+    "negative": [
+     "crown",
+     "veil over the face"
+    ],
+    "rating": "PG-13",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "The harbour guild's winter banquet, a state occasion for which she wears her formal coast gown (wardrobe.formal)."
+   },
+   {
+    "id": "npc-hadisa-jalun.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long fitted coat of deep teal silk-wool, closed to the waist with knotted silk frogs and open over loose charcoal trousers, a cream linen under-tunic with a high collar, a narrow belt of tooled black leather with a ring of warehouse keys, and soft black ankle boots.",
+    "environment": "the quay at night under one lantern, a coastal ship unloading crates on a tide, a foreman waiting for her word",
+    "pose": "standing apart in a hooded cloak over the coat, one hand turning the thumb-ring",
+    "expression": "calm and decided, eyes on the foreman, mouth set",
+    "framing": "full figure, the ship in the background",
+    "lighting": "a single lantern and moonlight on wet stone",
+    "constraints": [
+     "no violence",
+     "she touches nothing"
+    ],
+    "negative": [
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her private trade on the night tides and her habit of turning the ring when she decides (history.facts private, personality.habits)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

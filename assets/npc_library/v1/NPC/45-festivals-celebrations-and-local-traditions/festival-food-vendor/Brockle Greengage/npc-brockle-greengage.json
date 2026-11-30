@@ -1,0 +1,558 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-brockle-greengage",
+ "status": "complete",
+ "identity": {
+  "full_name": "Brockle Greengage",
+  "preferred_name": "Brockle",
+  "titles": [],
+  "pronunciation": "BROK-ul GREEN-gayj",
+  "aliases": [
+   "the Broth Man (the fair crowds)",
+   "Big Ladle (the stallholders)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 34,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc mother and a human cook father, river market towns, festival soup stall",
+  "origin": "born over his parents' cookshop by the cattle market in a river town",
+  "social_class": "poor; a stallholder who owns his handcart, his copper and little else",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "festival food vendor: sells barley-and-bone broth by the ladle from a handcart at the fairs",
+  "roles": [
+   "s45-festival-food-vendor"
+  ],
+  "engine_role": "stallholder",
+  "faction": null,
+  "languages": [
+   "Common",
+   "Orcish (his mother's, spoken badly)"
+  ],
+  "tier": "named",
+  "orientation": "attracted to women",
+  "placement": {
+   "settlements": [
+    "town",
+    "village",
+    "road"
+   ],
+   "site": "the fair circuit of the river towns: a pitch at the cold end of whichever fairground he is on, his handcart and fire",
+   "availability": "at his pitch from mid-morning to the last fiddler on fair days; on the road between fairs pushing the handcart; boiling bones at dawn wherever he has slept",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 34,
+  "height_cm": 190,
+  "build": "very big and soft-bellied, heavy in the shoulders and arms from pushing the cart",
+  "body_build": "heavy",
+  "proportions": "broad shoulders, thick arms, a round belly, big hands with blunt fingers",
+  "skin": "grey-green, paler on the palms, with old pale splash burns on both forearms",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "thick and bristly",
+   "style": "cropped short all over to keep it out of the pot"
+  },
+  "eyes": {
+   "color": "brown",
+   "shape": "small, round and kind, set deep under a heavy brow"
+  },
+  "face": {
+   "structure": "broad and fleshy, a heavy brow ridge, round cheeks",
+   "brows": "thick and black, quick to lift",
+   "nose": "wide and flat",
+   "lips": "a wide mouth with two short lower tusks showing at the corners",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "shaved, with a black shadow by noon",
+  "grooming": "clean hands and apron each morning; smells of woodsmoke and broth by evening",
+  "species_features": "half-orc: grey-green skin, two short lower tusks, a heavy brow ridge, slightly pointed ears; otherwise his father's human build",
+  "marks": [
+   "pale splash burns on both forearms",
+   "a chipped left tusk"
+  ],
+  "posture": "stoops a little over the copper even when away from it, big hands folded in front of his apron",
+  "accessories": [
+   "a long iron ladle hooked at his belt",
+   "a red wool scarf wound twice round his neck",
+   "a horn tasting spoon on a thong"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "attractiveness": "average",
+  "master": "A very big, soft-bellied half-orc man of thirty-four, 190 cm, heavy in the shoulders and arms, with big blunt-fingered hands. A broad, fleshy, heavy-browed face with round cheeks, a wide flat nose and a wide mouth showing two short lower tusks, the left one chipped. Grey-green skin with pale splash burns on both forearms. Small, round, kind brown eyes under thick black brows. Black hair cropped short and bristly; slightly pointed ears. He wears a brown wool smock with rolled sleeves over a grey shirt, a long broth-splashed canvas apron, patched breeches, wooden-soled boots, a red scarf wound twice round his neck and a long iron ladle at his belt."
+ },
+ "wardrobe": {
+  "everyday": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+  "work": "the same, with a sacking cape over his shoulders in rain",
+  "travel": "an old oilskin cape and a broad felt hat for pushing the cart between fairs",
+  "formal": "his one good coat, dark brown with wooden buttons, and a clean white shirt, for his mother's clan gatherings",
+  "combat": null,
+  "seasonal": "two scarves and fingerless mittens in winter",
+  "palette": "brown, grey, a red scarf",
+  "materials": "wool, linen, canvas, oilskin",
+  "quality": "patched and much washed",
+  "customs": "a river-town stallholder's working clothes",
+  "upkeep": "washes his aprons in whatever stream is nearest the fairground"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 0,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": -1,
+   "sociability": 1
+  },
+  "values": [
+   "kindness: people fed and warm, whatever they can pay",
+   "a clean pot and honest broth",
+   "his mother and father, who taught him the two halves of his trade"
+  ],
+  "fears": [
+   "making someone sick from his pot",
+   "losing the pitches and going home to his parents' cookshop"
+  ],
+  "goals": {
+   "short": [
+    "put up a roof over the stall before the Reaping Fair",
+    "get the copper re-tinned before anyone takes ill"
+   ],
+   "long": [
+    "a covered stall of his own with a proper stove and two coppers",
+    "a pitch at every fair from the Flower Fair to the Midwinter Feast"
+   ]
+  },
+  "motivation": "Standing in the cold with a ladle of hot broth for people who have been standing in the cold all day is the best thing he knows how to do.",
+  "principles": [
+   "taste it before you sell it",
+   "nobody leaves the stall cold for want of a copper",
+   "scour the copper every night"
+  ],
+  "strengths": [
+   "makes a deep, good broth out of bones and barley for almost nothing",
+   "strong enough to push a full copper on a handcart twenty miles",
+   "friendly with every stallholder on the circuit"
+  ],
+  "weaknesses": [
+   "tongue-tied and red with customers he likes",
+   "gives too much away and cannot save",
+   "puts off bad news until it is worse news"
+  ],
+  "habits": [
+   "offers you a taste from the horn spoon before he answers anything",
+   "stirs the copper in a slow figure of eight",
+   "wipes his tusks with the corner of the red scarf after every taste"
+  ],
+  "humor": "warm and goofy; laughs at himself, mostly about his size",
+  "temperament": "cheerful, gentle, generous and easily flustered",
+  "social": "liked by the stallholders and the fair musicians; the wardens think him untidy; children follow the smell",
+  "authority": "nods, agrees and does not know how he will do it",
+  "strangers": "offers them a taste",
+  "kin": "visits his parents' cookshop each Midwinter Feast; goes to his mother's clan gathering when he can; sends them nothing because he has nothing",
+  "threatened": "gets very big and very quiet, and stands between the trouble and the pot",
+  "embarrassed": "goes darker green to the ears and offers you more broth",
+  "fortune": "gives half of it away in ladles",
+  "public_face": "The big half-orc broth man at the cold end of the fair, with a red scarf and a copper of barley-and-bone, who will give you a taste before he tells you the price.",
+  "private_self": "A shy man who is happiest feeding strangers and lonelier than he lets on, and who is frightened that the warden and the tinsmith are right and he is not quite good enough at the business side.",
+  "contradiction": "He says taste it before you sell it and keeps the cleanest pot on the circuit, yet he has gone on boiling broth in a copper the tinsmith told him is worn through, because he cannot afford both a roof and a re-tinning.",
+  "engine": {
+   "values": [
+    "mercy",
+    "family",
+    "safety"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "offers you a taste before answering"
+  },
+  "temperament_tags": [
+   "cheerful",
+   "shy_flustered"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "cheerful and warm, with a worry under it this season"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "a covered stall of his own with a stove and two coppers"
+   },
+   "immediate_concern": "the warden's roof before the Reaping Fair, and the worn tinning in his copper",
+   "long_term_concern": "that he will never save enough to be more than a handcart",
+   "everyday_flaw": {
+    "tag": "people_pleaser",
+    "text": "gives away ladles to anyone who looks cold and cannot say no"
+   },
+   "significant_flaw": {
+    "tag": "procrastinates",
+    "text": "puts off the hard thing, the re-tinning, until it is a danger"
+   },
+   "fear_tags": [
+    "poverty",
+    "failure"
+   ],
+   "value_tags": [
+    "compassion",
+    "craftsmanship",
+    "family"
+   ],
+   "possession": "the great copper broth pot his father gave him when he left the cookshop at twenty, its tinning now worn through in patches",
+   "food": {
+    "favourite": "sheep's brains fried in butter with sage, which his father made for him on his name-day",
+    "disliked": "flapjack, which sticks to his tusks"
+   },
+   "hobby": "beating time on a pair of polished beef-rib bones with the fair fiddlers after the stalls shut",
+   "opinion": "A man standing in the cold will pay a copper for broth, but he will come back next fair for the taste you gave him first.",
+   "triggers": [
+    {
+     "tag": "cruelty_to_animals",
+     "text": "a fairground dog kicked away from the scraps"
+    },
+    {
+     "tag": "condescension",
+     "text": "being called a pig at a trough by a warden"
+    }
+   ],
+   "boundaries": "nobody puts a hand in his copper; no drunk is served after the fiddlers stop",
+   "life_outside": "the fiddlers' fires at night, the road between fairs, his parents' cookshop and his mother's clan at the Midwinter Feast"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "making a rich broth from bones, barley and roots",
+   "keeping a fire and a copper going in wind and rain",
+   "pushing a heavy handcart long distances",
+   "some of his mother's clan cooking: blood sausage and smoked mutton"
+  ],
+  "limits": [
+   "cannot re-tin a copper himself",
+   "cannot keep accounts beyond what is in his purse",
+   "speaks his mother's Orcish badly"
+  ]
+ },
+ "history": {
+  "biography": "Brockle was born thirty-four years ago over his parents' cookshop by the cattle market in a river town. His father Botolph Greengage is a human cook; his mother Ghuzna of the Sedgeway came down from her clan's steading to sell smoked mutton and stayed to cook with him. Brockle grew up stirring pots for drovers and dealers, too big for the kitchen by fifteen and too shy for the counter. At twenty his father gave him the great copper broth pot and a handcart and told him to take his broth to the people who were standing in the cold. For fourteen years he has worked the fair circuit of the river towns, selling barley-and-bone broth at a copper a ladle at the cold end of each fairground. This season Fewtrell, who keeps the Haymarket fairs, has told him his pitch is untidy and wet, and the tinsmith Purkiss has looked into his copper and shaken his head.",
+  "facts": [
+   {
+    "text": "Brockle has sold barley-and-bone broth from a handcart at the river-town fairs for fourteen years, at a copper a ladle.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Fewtrell, keeper of the Haymarket fairs, will only renew Brockle's pitch for the Reaping Fair if he puts up a proper roof over the stall against the rain; a canvas awning with poles costs two silver, and Brockle has nine copper.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The tinsmith Purkiss has told Brockle that the tinning in his copper is worn through in patches and that broth boiled in it may sicken people; a re-tinning costs six copper, and Purkiss works only at the Lamp Vigil fair this year.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Brockle has gone on boiling broth in the worn copper since Purkiss warned him, scouring it every night.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the big half-orc broth man: a good hot ladle for a copper, and a taste for nothing",
+  "resources": "a handcart, the great copper, a trivet and fire irons, two sacks of barley, nine copper",
+  "problems": [
+   "the warden's roof",
+   "the worn copper",
+   "nine copper"
+  ]
+ },
+ "speech": {
+  "formality": "warm and simple",
+  "vocabulary": "cook's words: a good stock, marrowbone, a rolling boil, the skim",
+  "sentence_len": "short",
+  "tempo": "slow, then rushed when flustered",
+  "directness": "direct about food, hesitant about everything else",
+  "politeness": "very polite",
+  "humor": "self-deprecating",
+  "accent": "river-town speech with his mother's orcish r",
+  "gestures": [
+   "holds out the horn spoon",
+   "rubs the back of his neck with a big hand"
+  ],
+  "jargon": [
+   "a good stock",
+   "marrowbone",
+   "the skim",
+   "a rolling boil"
+  ],
+  "angry": "very quiet and very still",
+  "frightened": "stirs faster",
+  "excited": "gives away a ladle",
+  "shifts": {
+   "authority": "nodding and hesitant",
+   "friends": "warm and goofy",
+   "family": "gentle and fond",
+   "strangers": "a taste first"
+  },
+  "samples": [
+   "Here. Taste. No, go on. Good? A copper the ladle, then. Two if you want the marrowbone in it. I always put the marrowbone in it.",
+   "A roof, the warden says. Two silver, the canvas man says. I said yes to both of them. I don't know why I said yes.",
+   "It's not the broth, it's the pot. The broth's good. I scour the pot every night. Purkiss says scouring is what's worn it."
+  ],
+  "style": "hesitant"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Botolph Greengage, a human cook, and Ghuzna of the Sedgeway, an orc woman from a hill clan; both are alive and keep their cookshop by the cattle market in a river town, and he visits them at the Midwinter Feast. He has no brothers or sisters. He has never married and lives on the road with his handcart.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Botolph Greengage",
+    "relation": "father",
+    "note": "human cook; gave him the copper and the cart"
+   },
+   {
+    "id": null,
+    "name": "Ghuzna of the Sedgeway",
+    "relation": "mother",
+    "note": "orc cook; taught him smoked mutton and blood sausage"
+   },
+   {
+    "id": null,
+    "name": "Fewtrell",
+    "relation": "warden of the Haymarket fairs",
+    "note": "wants a roof over the stall before the Reaping Fair"
+   },
+   {
+    "id": null,
+    "name": "Purkiss",
+    "relation": "travelling tinsmith",
+    "note": "says the copper is worn through; works only at the Lamp Vigil fair"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "feeds the person, at length, and cannot get a sentence out; might manage to ask them to sit by the fiddlers' fire after a season",
+   "when_attracted": "gives them the best ladle with the marrowbone in it, goes green to the ears and talks about barley",
+   "expectations": "someone who does not mind the road and the smell of broth",
+   "openness": "gradual",
+   "boundaries": "slow; will not be hurried or teased about his size",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "takes it quietly, gives them a taste anyway next fair, and is sad by the fiddlers' fire for a while"
+  }
+ },
+ "schedule": {
+  "work": "boiling bones at dawn; at his pitch from mid-morning to the last fiddler on fair days; scouring the copper every night; the road between fairs on the days between",
+  "leisure": "the fiddlers' fire after the stalls shut, with his bones",
+  "rest": "under the handcart's oilcloth or in a hayloft for a copper; the Midwinter Feast at his parents' cookshop"
+ },
+ "hooks": [
+  "Fewtrell, the fair warden who keeps the Haymarket fairs, will only renew Brockle's pitch for the Reaping Fair if he puts up a proper roof over the stall against the rain; a canvas awning with poles costs two silver, and Brockle has nine copper.",
+  "The tinsmith Purkiss has told Brockle that the tinning in his great copper is worn through in patches and that broth boiled in it may sicken people; a re-tinning costs six copper and Purkiss works only at the Lamp Vigil fair this year, and Brockle has gone on boiling broth in it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a soup seller in ordinary working clothes at his stall, on the road and by the fiddlers' fire.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-brockle-greengage.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "the cold end of a busy fairground, a handcart with a big steaming copper over a fire on a trivet, tents and stalls behind",
+    "pose": "standing behind the steaming copper holding out a horn tasting spoon toward the viewer",
+    "expression": "shy, hopeful and friendly",
+    "framing": "half figure behind the copper",
+    "lighting": "cold grey afternoon light and fire glow",
+    "constraints": [
+     "grey-green skin",
+     "two short lower tusks, the left chipped",
+     "black cropped hair",
+     "small brown eyes",
+     "red scarf wound twice"
+    ],
+    "negative": [
+     "armour",
+     "weapons",
+     "long hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-brockle-greengage.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "the same stall on a cold fair day, a queue of townsfolk with wooden bowls, steam rising",
+    "pose": "ladling broth into a bowl held out by a customer, big hand steady",
+    "expression": "warm and content",
+    "framing": "waist up at the stall",
+    "lighting": "cold daylight and steam",
+    "constraints": [
+     "customers ordinary townsfolk in cloaks"
+    ],
+    "negative": [
+     "coins thrown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Selling broth by the ladle at the fairs (history.facts public, occupation)."
+   },
+   {
+    "id": "npc-brockle-greengage.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "a dawn camp at the edge of a field, the handcart, a fire, a heap of bones and a sack of barley, mist",
+    "pose": "crouched by the fire skimming the copper with a long ladle",
+    "expression": "sleepy and focused",
+    "framing": "full figure, crouching",
+    "lighting": "misty dawn and firelight",
+    "constraints": [
+     "sacking cape over his shoulders"
+    ],
+    "negative": [
+     "blood",
+     "carcasses"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Boiling bones at dawn wherever he has slept (schedule.work)."
+   },
+   {
+    "id": "npc-brockle-greengage.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "a fiddlers' fire on a fairground at night, two fiddlers and a piper on barrels, a few stallholders sitting round",
+    "pose": "sitting on an upturned crate clacking a pair of polished rib bones between his fingers in time",
+    "expression": "grinning, eyes half shut",
+    "framing": "half figure, seated",
+    "lighting": "firelight at night",
+    "constraints": [
+     "the bones held between the fingers of one hand"
+    ],
+    "negative": [
+     "drunkenness"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Beating time on bones with the fair fiddlers after the stalls shut (living.hobby)."
+   },
+   {
+    "id": "npc-brockle-greengage.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "beside the handcart in the evening, the copper tipped on its side, its inside dull and patchy, a scouring cloth and a pail",
+    "pose": "holding the scouring cloth and staring into the tipped copper",
+    "expression": "worried and guilty, brows drawn together",
+    "framing": "half figure",
+    "lighting": "low evening light",
+    "constraints": [
+     "same smock, apron and scarf as the primary",
+     "patchy worn tinning visible inside the copper"
+    ],
+    "negative": [
+     "crying"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The worn tinning Purkiss warned him about (history.facts private)."
+   },
+   {
+    "id": "npc-brockle-greengage.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "a fairground lane between stalls, a lean warden in a dark coat with a staff of office pointing at the sky, rain clouds",
+    "pose": "standing with his big hands folded in front of his apron, head bowed, nodding",
+    "expression": "flustered and agreeable, darker green at the ears",
+    "framing": "half figure, the warden beside him",
+    "lighting": "overcast, rain coming",
+    "constraints": [
+     "the warden an ordinary townsman, partly turned away"
+    ],
+    "negative": [
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Warden Fewtrell's demand for a roof before the Reaping Fair (history.facts local)."
+   },
+   {
+    "id": "npc-brockle-greengage.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "An old oilskin cape over his smock and apron, a broad felt hat dripping with rain, the red scarf at his throat.",
+    "environment": "a muddy road between hedges in the rain, the handcart with the copper lashed under oilcloth",
+    "pose": "leaning into the handcart shafts, pushing it up a slope",
+    "expression": "patient and cheerful in spite of the rain",
+    "framing": "full figure with the cart",
+    "lighting": "grey rain",
+    "constraints": [
+     "grey-green skin",
+     "tusks"
+    ],
+    "negative": [
+     "horse",
+     "umbrella"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Oilskin and hat for the road between fairs (wardrobe.travel).",
+    "life_basis": "Pushing the handcart between fairs (schedule.work, abilities.skills)."
+   },
+   {
+    "id": "npc-brockle-greengage.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A brown wool smock with the sleeves pushed past the elbow over a grey linen shirt, a long canvas apron splashed with broth, patched brown breeches, wooden-soled boots, a red wool scarf wound twice round his neck, and a long iron ladle hooked at his belt.",
+    "environment": "a cookshop doorway by a cattle market fourteen years ago, a small human cook in an apron and a tall orc woman watching, a new handcart with a great copper",
+    "pose": "a young half-orc man of twenty taking the handcart shafts for the first time, looking back at his parents",
+    "expression": "nervous and delighted",
+    "framing": "full figure, parents in frame",
+    "lighting": "early morning light",
+    "constraints": [
+     "shown at twenty, the same build, both tusks whole",
+     "the copper bright and new-tinned"
+    ],
+    "negative": [
+     "crying"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The day his father gave him the copper and the handcart and sent him to the fairs (history.biography, living.possession), the start of his trade."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00607"
+}

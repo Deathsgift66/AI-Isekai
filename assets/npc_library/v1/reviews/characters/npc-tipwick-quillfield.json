@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-tipwick-quillfield",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:33:56+00:00",
+ "content_hash": "e19cda91a22b9c920b909dbdb278063ab207057d3c4b42d2447f4832b05ba42a",
+ "contracts": {
+  "s40-villains-loyal-retainer": "0eb483657314c5e162267265c7d5e6fb3dea9dcc2ebd34fd227da8b1a86f46e6"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "apparent-age",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Real age 78, apparent 66: halfling adult 25 and old 90 (rules/species.json); the twelve-year apparent-age correction is consistent across identity, appearance.master and slots. Ruled acceptable."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-villains-loyal-retainer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Valet and taster to the Baroness of Wyvernmere for forty-one years who has carried her brown bottles to other houses' kitchens for twenty (facts[0],[1]).",
+   "source_standard_evidence": "Veteran servant with independent judgment now forced on him: the next bottle is named for Lady Yaretha, whom he taught to ride and who has asked him to travel with her (facts[2],[3],[4]).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

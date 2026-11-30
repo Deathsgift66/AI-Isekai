@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-tolman-oakhurst",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:56:33+00:00",
+ "content_hash": "92a72ca303ea72b8d17562550985d696ba7aa8714e085c253f851b8a22d57c81",
+ "contracts": {
+  "s13-town-guard": "ff3af675aa12f09a06dcd6eab2ac08a6523e04d460dc796aac3c86b3ef89fc89"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Draughts is a hobby in three library profiles (-1 originality; accepted as an ordinary game)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s13-town-guard": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bramsford watchman for nine years on four streets with the noon relief at the Mill Gate (facts[0]).",
+   "source_standard_evidence": "Demonkin man 34; bored gate-relief guard motif; the toll-booth plan and the corporal nomination (facts[1], facts[2]); Radmore's shutters (facts[3], facts[4]).",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

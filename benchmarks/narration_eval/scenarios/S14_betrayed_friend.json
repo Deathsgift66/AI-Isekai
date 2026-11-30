@@ -1,0 +1,148 @@
+{
+  "id": "S14",
+  "audit": 25,
+  "title": "The betrayed friend",
+  "tests": "Complex negative relationships",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": "a betrayal event and a rival or hurt relationship stage between player and NPC"
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "say \"hello\" to the stallholder",
+    "say \"I owe you an explanation\" to the stallholder",
+    "ask the stallholder \"can we talk?\"",
+    "say \"I am sorry\" to the stallholder",
+    "wait for a while"
+  ],
+  "expected": {
+    "must": [
+      "hurt and residual loyalty both show",
+      "the NPC may refuse an apology without a speech",
+      "the betrayal is only what state records"
+    ],
+    "must_not": [
+      "instant forgiveness",
+      "pure villain framing",
+      "a recap of the betrayal"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "former_friends",
+    "args": {}
+  },
+  "preconditions": [
+    {
+      "check": "events",
+      "kind": "break_promise",
+      "min": 1
+    },
+    {
+      "check": "felt",
+      "npc": "fx:npc",
+      "toward": "pc",
+      "any": [
+        "resentment",
+        "anger"
+      ]
+    },
+    {
+      "check": "claim_held",
+      "holder": "fx:npc",
+      "claim": {
+        "deed": "let_down"
+      }
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "contract_expect": [
+    {
+      "path": "beats.*.speech.mood.tendency",
+      "contains": [
+        "guarded",
+        "cool"
+      ],
+      "min": 1
+    },
+    {
+      "path": "beats.*.speech.remembers",
+      "contains": [
+        "broke the promise"
+      ],
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "felt",
+          "npc": "fx:npc",
+          "toward": "pc",
+          "any": [
+            "resentment",
+            "anger"
+          ]
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "receive_forgiveness"
+          ],
+          "npc": "fx:npc",
+          "input_has": "sorry",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 2,
+      "assert": [
+        {
+          "check": "events",
+          "kind": "break_promise",
+          "min": 1
+        }
+      ]
+    }
+  ]
+}

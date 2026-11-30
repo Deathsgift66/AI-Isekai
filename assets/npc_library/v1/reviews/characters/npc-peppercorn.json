@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-peppercorn",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:42:17+00:00",
+ "content_hash": "5536a187d008216f55c4df44e5780f22ea7a4c5d323945006415429f577753a4",
+ "contracts": {
+  "s43-long-lived-companion-mourning-former-owners": "ecb95b64017c0d4ddb517b2a88afb4117ebc596c4166e1f44ac805172a1622ec"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 1 + 18 + 2 = 21. Concealment (fowler hired without telling his mother) stated in fact 3. Clerk Wystred is one edit from a side surname Wystrel (Amfrid Wystrel, a side figure in Haelora Plumbwright); side-to-side, different region and role, accepted. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-long-lived-companion-mourning-former-owners": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Raven of 21 with eighteen years carrying slips for a dead merchant; actual lifespan, prior bond and loss; no player history invented (facts 0-4).",
+   "source_standard_evidence": "Animal, kind:raven, PG. Motif 'former merchant's companion' (index 2).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

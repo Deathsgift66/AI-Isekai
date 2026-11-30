@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-mibril-tumblebolt",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:40:18+00:00",
+ "content_hash": "739ffca53188cf22cdfd8b8f3ba38ef60ce7020b06105d92486c4aebfc023d9d",
+ "contracts": {
+  "s04-trap-specialist": "fa6121dae561b8f88c3ac15ad83e9c5773ac21d7d88a1872407d627273865f48"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Deliberate pratfalls also appear as humour in npc-tomrik-ostrumsson-of-clan-vettrig and npc-hamasoke-toruki and as a habit of npc-brakgar-of-the-thornfells (sent back for a fix); Mibril's are her professional tension-breaker in cleared trap rooms and carry her alias. Accepted for her (-1 originality)."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Ages: underground at 40, thirty years, 70; Orrabet 230, the barrow sealed 140 years ago."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s04-trap-specialist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Trap and lock specialist hired by adventuring parties for thirty years (facts[0]).",
+   "source_standard_evidence": "Motif 2 gnome puzzle expert: naming every trap, reading wards and makers' marks; the Tumblebolt spiral ward (facts[2], facts[3]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,52 @@
+{
+ "character_id": "npc-zubgit-of-weirmouth",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b8-7",
+ "timestamp": "2026-11-26T16:56:42+00:00",
+ "content_hash": "ca3bfb13de84138c751b9447ee1526b4397295b3c3200e308b70af7e3c248770",
+ "contracts": {
+  "s38-goblin-warrior": "b3c58611f499aa66fe7c412b3313c5bd7dd062ae57bfa47767d156507e75f163"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-7, whole profile read after the final fix round, diffed b64dbd43..20d46416 and the working-tree rename): canonical weekdays, months and festivals only; every hook backed by an explicit history.facts entry; no fabricated past; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "chief-rename-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Chief renamed twice (Tozkit, then Hurdak, a sound-alike of the franchise villain Hordak) and now Ozgrib in all five fields (biography, facts[1], hooks[0], immediate_concern, others[0]); the diff changes only the name; no Tozkit or Hurdak remains; Ozgrib namecheck CLEAR, no near sound-alike among library goblins (nearest Ozrog and Ozka are orcs, a different sound), no known franchise match; claimed in batch8/claimed_names.txt."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-warrior": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Nineteen years keeping Weirmouth's river door with hooked pole and grapple, questioning every barge (facts[0], occupation, skills).",
+   "source_standard_evidence": "A peaceful warren affiliation set against smugglers; no guaranteed combat outcome (failing leg, limits). Veteran guard motif.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent",
+ "accepted_repetitions": []
+}

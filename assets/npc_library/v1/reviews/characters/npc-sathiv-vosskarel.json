@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-sathiv-vosskarel",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:43:39+00:00",
+ "content_hash": "42abecb6059acccbcd1e7850729e3f66006610a665de3667562ac1e112be1eaa",
+ "contracts": {
+  "s36-tomb-keeper": "90d3d9df1b5151d74eca8d5a5e6db411eccf94e5f0252713c4dde96e386b6611"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature scene is the established defining moment. Glow-worm hobby has one other holder (within the limit), different form (chart vs breeding). Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-tomb-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the forty-one dark elf graves at Swaledown ford for two hundred years; actual custodial duties and burial customs respected; no necromancy (facts 0-4, abilities.limits).",
+   "source_standard_evidence": "Dark elf man age 300; house naming. Motif 'elven memorial keeper' (index 5).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

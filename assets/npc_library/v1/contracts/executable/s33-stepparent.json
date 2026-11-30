@@ -1,0 +1,111 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-stepparent",
+   "source_digest": "7e80c7030e59f172363bf68c632e69d40516c1b8f236aec54260693fd87bdbed",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:51:19+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "relationships.availability.status",
+     "op": "in",
+     "value": [
+      "married",
+      "partnered"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "gendered_motif_men",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-stepparent: 6 people, requires none; standard: \"Actual adult partnership and reciprocal family links, distinct legal or customary responsibilities. Avoid inherently evil step-parent stereotype; no automatic affection or conflict.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Apparent-age column '25\u201375 adults' compiled as hard bracket apparent_age between 25/75 for every holder (NPC-18/19); matches the column. Adult floor apparent_age gte 20 kept. Mandatory: relationships.availability.status in married/partnered. Quotas (hard minimums, NPC-18): gendered_motif_women >= 2 [gender female/woman]; gendered_motif_men >= 2 [gender male/man].",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; dwarf; halfling; beastkin; high_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Household/family role (section 33 inherits RELATIONSHIP_STANDARDS.md): actual reciprocal family, guardian or employment links are verified at character/household review; reciprocal link now executable (people_relationship_errors). [RF] people_relationship: reciprocal link of child<->parent/in_law<->in_law, same_role False, adult_counterpart False.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no automatic affection or conflict) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "id": "rf-strengthen-gendered_motif_women",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 2 [gender female/woman] (motifs 'warm supportive stepmother' and 'stepmother with independent career', 1 each)."
+    },
+    {
+     "id": "rf-strengthen-gendered_motif_men",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_men >= 2 [gender male/man] (motifs 'patient stepfather' and 'stepfather building family trust', 1 each)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

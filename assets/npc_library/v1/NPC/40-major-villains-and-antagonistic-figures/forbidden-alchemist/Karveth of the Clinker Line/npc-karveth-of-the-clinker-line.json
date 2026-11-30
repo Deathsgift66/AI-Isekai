@@ -1,0 +1,567 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-karveth-of-the-clinker-line",
+ "status": "complete",
+ "identity": {
+  "full_name": "Karveth of the Clinker Line",
+  "preferred_name": "Karveth",
+  "titles": [],
+  "pronunciation": "KAR-veth of the CLINK-er line",
+  "aliases": [
+   "the drake doctor (the lower town of Mirefold)",
+   "the scaled quack (the apothecaries' guild)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 34,
+  "life_stage": "adult",
+  "species": "drakekin",
+  "culture": "drakekin ember line, unlicensed healer in a river city's lower town",
+  "origin": "born in a drakekin hall of the Clinker Line in the ruin-cities of the south; eleven years in Mirefold, a river city with a strong apothecaries' guild",
+  "social_class": "poor; an unlicensed healer paid in coppers, bread and favours",
+  "class_band": "poor",
+  "occupation": "unlicensed healer in the lower town of Mirefold, treating the poor with remedies the apothecaries' guild has banned",
+  "roles": [
+   "s40-forbidden-alchemist"
+  ],
+  "engine_role": null,
+  "faction": "the Clinker Line, by oath; no guild",
+  "languages": [
+   "Common",
+   "Draconic (the ember lines' tongue)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "a cellar room under a cooperage yard on the Tallow Steps in the lower town of Mirefold, and whichever lower-town house has sent for him",
+   "availability": "sees anyone at the cellar door from dawn until the lamps are lit; out on calls after dark, scarf wound up; never in the guild streets by day",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 32,
+  "height_cm": 196,
+  "build": "tall and gaunt, long-limbed and narrow, stooped from low cellar ceilings",
+  "body_build": "gaunt",
+  "proportions": "very long arms and long narrow hands, a long neck, bony shoulders",
+  "skin": "fine scales of dark iron-grey with a rusty sheen, like clinker from a forge, paler at the throat and the insides of the wrists",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "none",
+   "length": "none",
+   "texture": "no hair; the scalp is scaled like the rest of him",
+   "style": "a crest of thicker dark plates running back over the skull and two small horns curving behind the ears"
+  },
+  "eyes": {
+   "color": "pale green",
+   "shape": "slit-pupilled, wide and quick, under a ridged brow, with dark smudges of tiredness beneath"
+  },
+  "face": {
+   "structure": "long and narrow with sharp cheek ridges",
+   "brows": "a heavy scaled ridge with no hair",
+   "nose": "long and flat-bridged with narrow slit nostrils",
+   "lips": "thin, scaled at the edges",
+   "jaw": "long and narrow"
+  },
+  "facial_hair": "none",
+  "species_features": "drakekin: dark iron-grey scales with a rusty sheen, a ridged brow, two small back-curving horns, slit-pupilled eyes; claws filed short and blunt so he can touch patients",
+  "marks": [
+   "a band of paler, newer scales across the back of his left hand from a burn with ember-salt",
+   "claws filed down to blunt stubs"
+  ],
+  "posture": "stoops forward with his head lowered and his long hands loose, as if leaning over a sickbed",
+  "grooming": "scales clean and dull; coat patched; hands scrubbed raw between patients",
+  "accessories": [
+   "a leather satchel of stoppered jars",
+   "a grey wool scarf",
+   "an iron oath-bracelet of the Clinker Line, usually hidden under his sleeve"
+  ],
+  "look": {
+   "hair": null,
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A tall, gaunt drakekin man who looks about thirty-two, 196 cm, long-limbed and stooped, leaning forward with his head lowered and his long hands loose. Fine dark iron-grey scales with a rusty sheen like forge clinker, paler at the throat and wrists. His bare scaled head carries a crest of thicker plates running back over the skull and two small horns that curve behind the ears. A long narrow face with sharp cheek ridges, a flat-bridged nose with slit nostrils, thin lips, and wide quick slit-pupilled pale green eyes with dark smudges beneath. Claws filed blunt; a band of paler scales across the left knuckles. He wears a long patched grey canvas coat and a leather satchel of jars.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+  "work": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+  "travel": "he does not leave Mirefold; on night calls the coat with the scarf wound up to his eyes and a hood",
+  "formal": "A sleeveless robe of dull red wool belted with a black cord over a clean linen shirt, bare scaled forearms, the Clinker Line's iron oath-bracelet on his left wrist, and soft boots, as the ember lines dress before the Oathfire.",
+  "combat": "none; he runs",
+  "seasonal": "in winter a moth-eaten sheepskin under the coat, which he gives away to a patient most years",
+  "palette": "grey, undyed linen, brown; dull red before the Oathfire",
+  "materials": "canvas, linen, wool, leather, iron",
+  "quality": "worn out and patched by patients' wives; the oath-robe is his one good thing",
+  "customs": "ember-line drakekin go before the Oathfire in red with the Line's iron bracelet bare; in Mirefold he hides the bracelet so no one can name his Line to the guild",
+  "upkeep": "boils his shirts in the copper of the cooperage yard every Restday; the coat is past mending"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 2,
+   "assertiveness": 1,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": 1,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "mercy for whoever comes to the door, licensed or not",
+   "loyalty to his oath before the Clinker Line's fire",
+   "knowledge: what works, found out by trying"
+  ],
+  "fears": [
+   "his name given to the guild",
+   "killing another patient"
+  ],
+  "goals": {
+   "short": [
+    "find something that truly eases the wasting cough before the first frost, as he promised the Tallow Steps",
+    "stay out of the guild's hands while the five-gold reward stands"
+   ],
+   "long": [
+    "a licence, or a guild that would grant one to a drakekin without a master's fee",
+    "a written book of what works on the poor's sicknesses, honestly tested"
+   ]
+  },
+  "motivation": "He swore before his Line's fire to turn no sick person from his door, and he means to keep the oath even when the city has made it a crime.",
+  "principles": [
+   "turn no one away",
+   "tell the patient what he does not know",
+   "never charge more than the patient can spare"
+  ],
+  "strengths": [
+   "quick, brave and tireless with the sick",
+   "knows more about the lower town's illnesses than any licensed apothecary in Mirefold",
+   "trusted by the poor of the Tallow Steps"
+  ],
+  "weaknesses": [
+   "tries untested remedies because waiting feels like killing",
+   "takes risks with his own safety and his patients'",
+   "will not stop working long enough to eat or think"
+  ],
+  "habits": [
+   "writes every patient's name, dose and outcome in a greasy book he keeps in his coat",
+   "washes his hands in vinegar water before and after every touch",
+   "sleeps sitting up against the cellar wall"
+  ],
+  "humor": "gallows humour at the sickbed, to make frightened people laugh",
+  "temperament": "reckless, warm, restless and driven; quick to hope and quick to despair",
+  "social": "welcome in every lower-town house that cannot afford an apothecary; hunted in the guild streets; a few lower-town women and men who hide him and fetch for him",
+  "authority": "avoids it entirely and talks back when caught",
+  "strangers": "takes their pulse before they have finished introducing themselves",
+  "kin": "writes once a year to his mother at the Clinker Line's hall in the south and tells her he is well",
+  "threatened": "bolts for the nearest back door, satchel clutched to his chest",
+  "embarrassed": "starts talking very fast about a remedy",
+  "fortune": "has none; spends every copper on herbs, jars and other people's bread",
+  "public_face": "The scaled healer in the cellar on the Tallow Steps who treats the poor for coppers with remedies the guild has banned.",
+  "private_self": "An oath-bound son of a proud southern Line who failed the apothecaries' examination, killed one patient trying to save her, and cannot stop because the oath and the cough will not let him.",
+  "contradiction": "He tells every patient that the first rule of healing is to do no harm, and he is trying untested mixtures on the wasting cough because he is afraid that waiting will do more.",
+  "engine": {
+   "values": [
+    "mercy",
+    "loyalty",
+    "knowledge"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "takes your pulse while you talk"
+  },
+  "temperament_tags": [
+   "reckless",
+   "warm"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "harried",
+    "text": "frantic, exhausted and hopeful in turns, never still"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "a true remedy for the wasting cough, and a book of what works for the poor"
+   },
+   "immediate_concern": "eleven households of the Tallow Steps with the wasting cough, and his promise to have something for them before the first frost",
+   "long_term_concern": "the guild's reward of five gold for his name, and Dowsabel Pegg's son, who knows it",
+   "everyday_flaw": {
+    "tag": "disorganised",
+    "text": "loses jars, forgets meals and leaves his book on other people's tables"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "gives a remedy he is not sure of rather than give nothing"
+   },
+   "fear_tags": [
+    "imprisonment",
+    "failure"
+   ],
+   "value_tags": [
+    "compassion",
+    "knowledge",
+    "honour"
+   ],
+   "possession": "a greasy book of every patient's name, dose and outcome in eleven years, which would convict him and which he will not burn",
+   "food": {
+    "favourite": "salt-roasted beetroot split open with a spoonful of sheep's curd, which a patient's wife brings him on Market days",
+    "disliked": "the sweet barley syrup the Mirefold apothecaries sell for coughs, which does nothing and costs a silver a flask"
+   },
+   "hobby": "playing ember-line tunes on a cracked reed pipe on the cooperage roof at night, when there is no one sick enough to need him",
+   "opinion": "The guild bans a remedy when it cannot sell it.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "a coughing child sent away from an apothecary's door for want of a silver"
+    },
+    {
+     "tag": "reminded_of_failure",
+     "text": "the name Pegg spoken in his hearing"
+    }
+   ],
+   "boundaries": "turns no sick person away; will not sell to anyone who wants poison or worse; will not treat a guild member who comes to trap him",
+   "life_outside": "his reed pipe on the cooperage roof, beetroot on Market days, the cooper's family who let him the cellar, and a yearly letter south"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "treating fevers, wounds, coughs and the flux with herbal remedies",
+   "taking a pulse and reading a body's state",
+   "preparing drafts and salves from mirebalm, cinderwort and other lower-town herbs",
+   "reading the apothecaries' herbals",
+   "keeping careful records"
+  ],
+  "limits": [
+   "no licence; every remedy he gives is a crime in Mirefold",
+   "no magic; his remedies are herbs, and some of them do not work",
+   "cannot buy from the guild's suppliers; uses what he can gather or beg",
+   "a drakekin of his height cannot hide in a crowd"
+  ]
+ },
+ "history": {
+  "biography": "Karveth was born in a drakekin hall of the Clinker Line among the ruin-cities of the south, the son of Kezhrava of the Clinker Line, a glass-maker, and was entered in her Line by oath of record. He showed a gift for nursing young and at twenty swore before the Line's Oathfire to turn no sick person from his door, as healers of the ember lines do. At twenty-three he came north to Mirefold, which has the best apothecaries' school on the river, and served eight years as a licensed apothecary's assistant; at thirty-one he sat the guild's examination and was failed, he believes for his scales. He set up in a cellar under a cooperage yard on the Tallow Steps the same year and has treated the lower town there for three years, unlicensed, with remedies the guild has banned, cinderwort among them. Some work. Last winter Dowsabel Pegg, a ropemaker's widow, died the night after he gave her a strong cinderwort draught for her heart; he believes he misjudged the dose. The guild, under its warden, Barnabas Huggett, has posted a reward of five gold for the name of the unlicensed healer of the Tallow Steps. This autumn eleven households on the Steps have the wasting cough, and he has promised them something before the first frost. He has never married.",
+  "facts": [
+   {
+    "text": "Treats the poor of the Tallow Steps in Mirefold from a cellar under a cooperage yard, unlicensed, for three years, with remedies the apothecaries' guild has banned; failed the guild's examination at thirty-one.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Swore before the Clinker Line's Oathfire at twenty to turn no sick person from his door; breaking a sworn oath would unperson him in his Line.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The Mirefold apothecaries' guild, under its warden, Barnabas Huggett, has posted a reward of five gold for the name of the unlicensed healer of the Tallow Steps.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last winter Dowsabel Pegg, a ropemaker's widow, died the night after he gave her a strong cinderwort draught; her son knows Karveth treated her and has not claimed the reward.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Eleven households on the Tallow Steps have the wasting cough this autumn, and he has promised them a remedy before the first frost.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the drake doctor of the Tallow Steps, who comes when nobody else will",
+  "resources": "a cellar room let to him for nothing by the cooper; a satchel of herbs and jars; the protection of the lower town",
+  "problems": [
+   "a five-gold reward for his name",
+   "a death he caused",
+   "a cough he cannot cure"
+  ]
+ },
+ "speech": {
+  "formality": "plain and quick, with the ember lines' formal turns when he is tired",
+  "vocabulary": "herb and body words, both the guild's terms and the lower town's",
+  "sentence_len": "medium",
+  "tempo": "fast, tumbling, then sudden stops",
+  "directness": "direct",
+  "politeness": "kind and brisk",
+  "humor": "dark",
+  "accent": "the rolling r's and long vowels of the southern ruin-cities",
+  "gestures": [
+   "lays two fingers on your wrist without asking",
+   "taps the satchel strap while he thinks"
+  ],
+  "jargon": [
+   "a draught",
+   "the wasting cough",
+   "the pulse is thready",
+   "a dose",
+   "the Steps"
+  ],
+  "angry": "goes very quiet and then says exactly what he thinks of the guild",
+  "frightened": "starts packing his satchel",
+  "excited": "talks too fast, grabs your arm, and forgets his scarf",
+  "shifts": {
+   "authority": "evasive and then defiant",
+   "friends": "warm, teasing, grateful",
+   "family": "formal ember-line courtesy in his letters",
+   "strangers": "brisk and physical: pulse first"
+  },
+  "samples": [
+   "Give me your wrist. No, keep talking, it's easier to count when you talk. When did the cough start? Before the rain or after?",
+   "I don't know if it'll work. I'm telling you that because the apothecary on Bell Street would not. It might ease her. It might do nothing.",
+   "Five gold for my name. I'm flattered. That's more than anyone in this street has ever paid me."
+  ],
+  "style": "rapid"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Kezhrava of the Clinker Line, a glass-maker who lives at the Line's hall in the southern ruin-cities; he writes to her once a year. His father, of another Line, lives in the south and they do not write. He has never married and has no children; he lives alone in the cooperage cellar.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Kezhrava of the Clinker Line",
+    "relation": "mother",
+    "note": "a glass-maker in the south; he writes once a year"
+   },
+   {
+    "id": null,
+    "name": "Barnabas Huggett",
+    "relation": "warden of the Mirefold apothecaries' guild",
+    "note": "posted the five-gold reward for his name"
+   },
+   {
+    "id": null,
+    "name": "Dowsabel Pegg",
+    "relation": "former patient, dead",
+    "note": "a ropemaker's widow who died after his cinderwort draught last winter"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "would keep anyone at arm's length while the reward stands, for their own safety; courting would mean bringing food and staying to eat it",
+   "when_attracted": "checks on the person's health far too often and pretends it is professional",
+   "expectations": "a woman who could bear living with a man the guild hunts, and would make him sleep lying down",
+   "openness": "guarded",
+   "boundaries": "never a patient while he is treating her; nobody he would put in danger by being seen with",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "says she is right, which he believes, and goes back to work"
+  }
+ },
+ "schedule": {
+  "work": "the cellar door from dawn until the lamps are lit; calls in the lower town after dark; gathering herbs on the river marsh before dawn twice a week",
+  "leisure": "the reed pipe on the cooperage roof; beetroot on Market days with the cooper's family",
+  "rest": "sitting up against the cellar wall, a few hours a night"
+ },
+ "hooks": [
+  "The Mirefold apothecaries' guild has posted a reward of five gold for the name of the unlicensed healer of the Tallow Steps, and Dowsabel Pegg's son knows Karveth treated his mother.",
+  "Eleven households on the Tallow Steps have the wasting cough this autumn, and Karveth has promised them a remedy before the first frost.",
+  "Karveth swore before the Clinker Line's Oathfire to turn no sick person from his door; breaking a sworn oath would unperson him in his Line."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: an unlicensed healer in a cellar; illness and remedies described without procedure or gore.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-karveth-of-the-clinker-line.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "the narrow stone stair of the Tallow Steps in the lower town of Mirefold, a cellar door under a cooperage yard, barrels stacked above",
+    "pose": "stooping forward at the foot of the stair with his head lowered and long hands loose, facing the viewer",
+    "expression": "tired, quick-eyed and hopeful",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "grey morning light down the narrow stair",
+    "constraints": [
+     "dark iron-grey scales with a rusty sheen",
+     "two small back-curving horns",
+     "satchel of jars"
+    ],
+    "negative": [
+     "wings",
+     "tail",
+     "hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "a cramped lower-town room, a pallet bed, a coughing old man propped on rolled blankets, a woman holding a candle",
+    "pose": "kneeling beside the bed with two fingers on the man's wrist, his book open on his knee",
+    "expression": "intent and gentle, counting under his attention",
+    "framing": "waist up at the bedside",
+    "lighting": "a single candle held by the woman",
+    "constraints": [
+     "fingers on the wrist",
+     "greasy book on his knee"
+    ],
+    "negative": [
+     "blood",
+     "surgery",
+     "corpse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He treats the poor of the Tallow Steps and takes every pulse (identity.occupation, personality.engine.tic)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "the cooperage yard at noon on Market day, a cooper's family at a trestle table under a lean-to",
+    "pose": "sitting at the end of the table eating salt-roasted beetroot with curd, the cooper's small son pulling at his sleeve",
+    "expression": "relaxed and laughing",
+    "framing": "waist up at the table",
+    "lighting": "bright noon light",
+    "constraints": [
+     "split salt-roasted beetroot with white curd",
+     "the cooper's family in work clothes"
+    ],
+    "negative": [
+     "wine",
+     "feast"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Beetroot on Market days with the cooper's family who let him the cellar (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "the cooperage roof at night, chimneys and the lower town's roofs below, a thin moon",
+    "pose": "sitting on the ridge with his knees up, playing a cracked reed pipe",
+    "expression": "peaceful and far away",
+    "framing": "full figure on the roof ridge",
+    "lighting": "thin moonlight and a distant lamp glow",
+    "constraints": [
+     "cracked wooden reed pipe",
+     "scarf loose round his neck"
+    ],
+    "negative": [
+     "flute of silver",
+     "audience"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Playing ember-line tunes on the cooperage roof when no one needs him (living.hobby)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "a lower-town wall at dusk, a printed notice of the apothecaries' guild nailed up with a reward of five gold",
+    "pose": "standing in front of the notice with his scarf pulled up to his eyes, one hand on the satchel strap",
+    "expression": "frightened and defiant, eyes narrowed",
+    "framing": "waist up at the wall",
+    "lighting": "dusk light and a lamp being lit across the lane",
+    "constraints": [
+     "guild notice with a seal",
+     "scarf over the lower face"
+    ],
+    "negative": [
+     "wanted portrait drawing",
+     "guards"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The guild's five-gold reward for his name (history.facts public, living.long_term_concern)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "his cellar room at evening, a queue of lower-town people on the stair, a mother with a coughing child at the front",
+    "pose": "bending in the low doorway to greet the mother, one hand already reaching for the child's wrist",
+    "expression": "warm and harried",
+    "framing": "full figure in the doorway with the queue behind",
+    "lighting": "lamplight from the cellar and dusk outside",
+    "constraints": [
+     "queue of poor people in patched clothes",
+     "low cellar doorway"
+    ],
+    "negative": [
+     "crowd fighting",
+     "guild officers"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The lower town queueing at his cellar door, and the wasting cough on the Steps (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A sleeveless robe of dull red wool belted with a black cord over a clean linen shirt, bare scaled forearms, the Clinker Line's iron oath-bracelet on his left wrist, and soft boots, as the ember lines dress before the Oathfire.",
+    "environment": "a drakekin Line's fire hall in the south, a great iron brazier with a steady flame, a scaled Keeper of Oaths holding an open fire-book",
+    "pose": "kneeling before the Oathfire with his left wrist bare, the iron bracelet newly closed on it, speaking his vow",
+    "expression": "solemn and young, eyes wide",
+    "framing": "full figure kneeling before the fire",
+    "lighting": "strong firelight from the Oathfire",
+    "constraints": [
+     "iron oath-bracelet on the left wrist",
+     "open fire-book held by the Keeper"
+    ],
+    "negative": [
+     "dragons",
+     "wings",
+     "sacrifice"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Ember-line drakekin swear before the Oathfire in the Line's red robe with the iron bracelet bare (wardrobe.customs, history.facts private)."
+   },
+   {
+    "id": "npc-karveth-of-the-clinker-line.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long patched coat of grey canvas with deep pockets stuffed with folded paper twists, a stained undyed linen shirt open at the throat, brown wool breeches, cracked boots, a leather satchel of stoppered jars across his body, and a grey wool scarf he winds over his lower face in the guild streets.",
+    "environment": "his cellar at the small hours last winter, a ropemaker's widow asleep on a pallet, a stoppered cinderwort jar on an upturned crate",
+    "pose": "sitting up against the wall beside the pallet, the greasy book open in his lap, watching her breathe",
+    "expression": "anxious and exhausted, hoping",
+    "framing": "full figure against the wall",
+    "lighting": "one guttering candle",
+    "constraints": [
+     "stoppered jar of dark draught",
+     "greasy notebook"
+    ],
+    "negative": [
+     "death shown",
+     "grave",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The night he sat with Dowsabel Pegg after the cinderwort draught, the death he blames himself for (history.facts secret, personality.private_self)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

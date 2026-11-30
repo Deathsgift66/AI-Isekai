@@ -1,0 +1,31 @@
+{
+  "_note": "Surprise scenes on the road between towns (owner direction 2026-11-22: 'running into wolves, bandits, stranded merchants, and more, like a real isekai'). On a journey to another town, a deterministic draw from the campaign seed, the turn and the route may stop the PC on the road into the next town (that town's own place: its outskirts), with real people there to deal with: talk, trade, help, pay, fight or flee. Wolves are resolved at once (they are animals, not people to talk to). The chance and how dangerous a scene may be follow the difficulty chosen at the start. The projector never reads this file. Realism's day-stage journeys (rules/survival.json road) keep their own road events; this file covers the journey made in one move.",
+  "chance": {"easy": 0.15, "moderate": 0.3, "realism": 0.35, "unset": 0.3},
+  "kinds": {
+    "bandits": {"weight": 3, "levels": ["moderate", "realism", "unset"],
+                "people": {"role": "bandit", "count": [2, 3], "hp": [6, 9], "copper": [2, 10]},
+                "demand_share": 0.5, "demand_most": 20,
+                "fact": "on the road into {town}, {n} bandits step out to block the way and demand {demand} copper to let you pass; they look ready to fight for it"},
+    "stranded_merchant": {"weight": 3, "levels": ["easy", "moderate", "realism", "unset"],
+                "people": {"role": "merchant", "count": [1, 1], "hp": [6, 8], "copper": [20, 45], "wares": true},
+                "cart": true,
+                "fact": "on the road into {town}, a merchant stands beside a cart with a broken wheel, stranded, wares and all"},
+    "injured_traveller": {"weight": 2, "levels": ["easy", "moderate", "realism", "unset"],
+                "people": {"role": "traveller", "count": [1, 1], "hp": [2, 3], "copper": [1, 6]},
+                "fact": "on the road into {town}, a traveller sits hurt at the roadside, nursing a bad cut and glad to see anyone"},
+    "peddler": {"weight": 2, "levels": ["easy", "moderate", "realism", "unset"],
+                "people": {"role": "peddler", "count": [1, 1], "hp": [5, 8], "copper": [5, 15], "wares": true},
+                "fact": "on the road into {town}, a peddler with a laden pack falls into step with you, keen to sell"},
+    "pilgrims": {"weight": 2, "levels": ["easy", "moderate", "realism", "unset"],
+                "people": {"role": "pilgrim", "count": [2, 3], "hp": [5, 8], "copper": [1, 5]},
+                "fact": "on the road into {town}, a band of pilgrims rests by a waymarker and waves you over to share the shade"},
+    "wolves": {"weight": 2, "levels": ["easy", "moderate", "realism", "unset"], "terrain": ["forest", "hills", "mountain"],
+                "bite": {"easy": 0, "moderate": 1, "realism": 2, "unset": 1}, "fire_good": "torch",
+                "fact_fire": "on the road into {town}, wolves close in from the trees; you wave a lit torch and they slink off",
+                "fact_bite": "on the road into {town}, wolves close in from the trees; one darts in and bites before they lope away",
+                "fact_safe": "on the road into {town}, wolves watch you from the trees but keep their distance"}
+  },
+  "wares": {"merchant": ["cloth", "salt", "spice"], "peddler": ["rope", "torch", "salt", "herb"]},
+  "_linger_note": "How long someone met on the road stays at the town's edge before going on their way (minutes after the meeting; a status_change to departed, one way). Without it they stayed for ever and every journey added to the crowd.",
+  "linger_minutes": {"bandit": 240, "merchant": 1440, "traveller": 720, "peddler": 480, "pilgrim": 360, "default": 480}
+}

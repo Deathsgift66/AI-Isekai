@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s20-gambling-house-proprietor",
+   "source_digest": "ad502bea090d82961fc925abe63662b94a8af6879939d8c4c852cc3f4fac3047",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:23:12+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 20 (inns, taverns, hospitality): 39 roles; adults except the mixed-age daughter/son roles; rooms, stock, prices, guests engine-owned; service never implies attraction, romance or consent. Row: Gambling House Proprietor.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 30\u201370 is a plain range, now compiled as hard mandatory apparent_age between 30\u201370 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, half_elf, dark_elf, gnome, beastkin are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (shrewd gambling hall proprietor; refined female owner; dwarf dice-hall owner; gnome probability-minded proprietor; discreet dark elf owner; struggling or ethically conflicted proprietor); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 47). Row standard: 'Fictional business characterization, actual rules and consequences; no real-world gambling advice or automatic fraud.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: adult bath roles non-explicit, ordinarily clothed, no sexual acts, erotic imagery, solicitation or minors; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: no real-world gambling advice or automatic fraud."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 30\u201370 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "538b7755948540d16e3da5136c77486395bca6f761258e365598376e0a158b5a",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

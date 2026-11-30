@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-vozhak-of-the-manytents",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:36:58+00:00",
+ "content_hash": "09c912045011bcc336115489174adc1572715383a1a22d2f0b191f2f1e6a6ed4",
+ "contracts": {
+  "s38-orc-warlord": "fea1f4df8ba774fb4a0c4cf982faf32288cc5db9e01f648f74b18a8379ba58a0"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: 'an unstrung bow' in all four fields."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-orc-warlord": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Chosen war-leader of the Five Fires coalition by five mother-councils (facts[0]).",
+   "source_standard_evidence": "Coalition leader motif; orc man apparent 44.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

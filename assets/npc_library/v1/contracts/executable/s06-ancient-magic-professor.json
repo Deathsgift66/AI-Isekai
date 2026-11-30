@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s06-ancient-magic-professor",
+   "source_digest": "681c13a08278ae3d18fe7329e7958a73e9cbd693458891bbf8f269c8c8afb349",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:26:21+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 25: Ancient Magic Professor, 4 people. Standard: \"Ancient text provenance and scholarly uncertainty; no automatic secret ultimate spell.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 06: adult staff need actual age >= max(18, adult_at) and apparent >=18; adult-only visuals need apparent >=20; apparent-age column '30\u201365 adult' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 65] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'high_elf; dwarf; dark_elf; human' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "4 motifs (Long-lived elven scholar; dwarven ancestral-text expert; dark elf under-road historian; human archaeological theorist) each minimum 1; sum 4 <= qty 4, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational academy role as primary; faculty teaching duties, student roles and non-academic staff kept distinct (gate 3); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 06: late-medieval age-appropriate uniforms, no modern school outfits; adult faculty/student boundaries; minors PG in every field and visual",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'no automatic secret ultimate spell' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "eb24ea9a1f6e2a41d3d2155717d67db3822da9c912af85850b8f6e7def60e95b",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

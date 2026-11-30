@@ -1,0 +1,97 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s20-innkeepers-daughter",
+   "source_digest": "eae7d64c48d0c66a07aaf1ecc56f2fae556b0c2f606cfa4c2634d55009282b0d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:23:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.gender",
+     "op": "in",
+     "value": [
+      "female",
+      "woman"
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "family_adults",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        35
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "family_minors",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        8,
+        17
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": true,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 20 (inns, taverns, hospitality): 39 roles; adults except the mixed-age daughter/son roles; rooms, stock, prices, guests engine-owned; service never implies attraction, romance or consent. Row: Innkeeper's Daughter.",
+    "demographics_and_maturity": "Mixed-age family role (category exemption): no single bracket; quotas family_adults 4 (apparent 20\u201335, adult_only) + family_minors 4 (apparent 8\u201317) fill qty 8, so every holder sits in one of the two hard brackets; minors PG per NPC-11. Fixed gender female (my earlier strengthening) is now compiled.",
+    "canonical_species_and_world_features": "Favored species human, halfling, dwarf, beastkin, half_elf, wood_elf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "8 motifs (cheerful adult daughter managing reception; capable adult daughter learning ownership; independent adult daughter pursuing another trade; reserved adult daughter helping accounts; playful school-age daughter; book-loving school-age daughter; curious child interested in cooking; shy child with ordinary family interests); minimums [1, 1, 1, 1, 1, 1, 1, 1], sum 8 <= qty 8; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 8 (source line 22). Row standard: 'Four adult and four minor profiles proposed; adult-only traits apply solely to adults. Minor profiles exclusively PG, modest ordinary clothing, guardians, schooling or ordinary hobbies, no adult labor obligations or romantic hooks. Preserve genuine family links and independent aspirations.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: adult bath roles non-explicit, ordinarily clothed, no sexual acts, erotic imagery, solicitation or minors; minors PG; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: Minor profiles exclusively PG, modest ordinary clothing, guardians, schooling or ordinary hobbies, no adult labor obligations or romantic hooks."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review: my earlier strengthenings are now compiled by the contract compiler (renamed src_*/category_* or carried in demographic_rules) with identical predicates and minimums; not re-added."
+    },
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket Explicit adult 20\u201335 or minor 8\u201317 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "538b7755948540d16e3da5136c77486395bca6f761258e365598376e0a158b5a",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

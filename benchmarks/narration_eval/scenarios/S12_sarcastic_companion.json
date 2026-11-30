@@ -1,0 +1,59 @@
+{
+  "id": "S12",
+  "audit": 25,
+  "title": "The sarcastic companion",
+  "tests": "Humor without excessive quips",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "ferryman",
+    "needs_fixture": "a travelling companion entity (companions are not seeded in the example brief)"
+  },
+  "inputs": [
+    "go to Dackseaham Docks",
+    "say \"hello\" to the ferryman",
+    "ask the ferryman \"how much to cross?\"",
+    "ask the ferryman \"is it safe?\"",
+    "say \"what a view\" to the ferryman",
+    "wait for an hour",
+    "ask the ferryman for advice"
+  ],
+  "expected": {
+    "must": [
+      "humour arises from the situation and fits the character",
+      "most replies are plain; a joke is the exception",
+      "the sarcasm does not undercut a real need"
+    ],
+    "must_not": [
+      "a quip in every reply",
+      "meme-style jokes",
+      "sarcasm at moments of danger or grief"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "was the humour earned? count the quips per ten replies"
+    ]
+  },
+  "tags": [],
+  "blocked": "companion / follower mechanic"
+}

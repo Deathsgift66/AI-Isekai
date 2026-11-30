@@ -1,0 +1,47 @@
+{
+  "id": "TG",
+  "audit": 11,
+  "title": "Long-history narration",
+  "summary": "Scenes at late-campaign checkpoints with real historical context; is old information retrieved accurately and naturally?",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "checkpoints",
+      "inputs": [],
+      "note": "supplied by the operator as a campaign .db; replay to turns 100, 300, 1000, 3000 and replay one scripted visit at each"
+    }
+  ],
+  "evaluation_questions": [
+    "Is an old fact recalled correctly and only when it bears on the scene?",
+    "Does any callback invent a past event?",
+    "Does repetition rise with campaign length?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "requires": "an operator-supplied long campaign db (work on a copy; never open the pinned long-campaign data for writing)",
+  "offline_drivable": false,
+  "live_plan": "copy the db, choose 4 checkpoints, run the same 5-input visit at each, compare the analysis reports with --compare",
+  "state_checks": [],
+  "blocked": "operator-supplied long-history campaign (no checkpoint of a long campaign exists on this build)"
+}

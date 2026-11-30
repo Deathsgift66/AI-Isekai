@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s15-divine-healing-specialist",
+   "source_digest": "8a8371d070b98dfe720547d881ccd38b0af9371e10c8c5efd66d089dc1c5c2b9",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:21:11+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_compassionate_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_compassionate",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Divine Healing Specialist: 6 people, source line 33; specific standard binds the occupation as described; draft carries qty, 6 motifs and source digest.",
+    "demographics_and_maturity": "Section 15 context: all templates adults incl. apprentices; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '22\u201365' is a plain range: compiled as hard bracket apparent_age between 22/65 for every holder (NPC-18/19), matches the column; 20+ floor kept. Quotas (hard minimums per NPC-18, joint where combined): src_compassionate_women >= 4 [gender in female/woman] token reviewed_compassionate.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; half_elf; dwarf; beastkin': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "6 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 6 <= qty 6).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Divine Healing Specialist', unit people, no pair relationship types. Source: \"Target 4/6 compassionate adult women. Actual deity/power prerequisite and supported effects; religious office alone does not grant healing. Reuse identities from section 14 where applicable.\" Needs credible training, scope, workplace/route, tools, supplies, costs and limits; effects, cures and death engine-owned.",
+    "naming_visuals_and_safety": "Section 15: modest functional medieval-fantasy medical attire, no sexualized clinical attire or mandatory romance; no actionable toxin, pathogen, hazardous remedy or procedure instructions; patient dignity and privacy.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"Reuse identities from section 14 where applicable.\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9841de9ac60abdc58ae44f0f3146346f7ef35c115c1de7449d3f471278f7b6c8",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

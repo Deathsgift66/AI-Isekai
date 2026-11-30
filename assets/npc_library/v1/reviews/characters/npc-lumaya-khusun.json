@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-lumaya-khusun",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:39:23+00:00",
+ "content_hash": "f8a9e3d9697acf47b18f911aeb53805faef4561619f9fe5c37491413f9848890",
+ "contracts": {
+  "s26-street-lamp-lighter": "da16dd3f0210e737ee24cc4c31ebcd17cc34cc08b8c3e183b8d54e50e850c0a4"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s26-street-lamp-lighter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lights, trims, fills and puts out the fifty-eight oil lamps of Daralun's customs quarter every night for two silver a week from the Harbour Board (facts[0]).",
+   "source_standard_evidence": "Actual lamp type, route, fuel, schedule and wage; city lighting limited to one quarter; the enchanted globes are a council purchase she knows nothing of; hardworking female lamp lighter motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

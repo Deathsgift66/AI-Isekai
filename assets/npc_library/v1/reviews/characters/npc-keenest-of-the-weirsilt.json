@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-keenest-of-the-weirsilt",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:35:53+00:00",
+ "content_hash": "0438c6a5f971f37959336130185edcd3fdd1cf325d83d10666b7b4d754d44739",
+ "contracts": {
+  "s40-misunderstood-antagonist": "b0fb5c2a5704974d29808ea2267612fb588d506650ebd81819ee59defacd26d4"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "look.eyes 'amber' against eyes.color 'pale gold' (vocabulary nearest; -1 appearance, not a defect). Fact 5 backs hook 2's concealment. Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-misunderstood-antagonist": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Weirsilt envoy confined at Ostermere after Belwin Crouch fell ill (facts 0-2); culturally misunderstood envoy: tasting gifts and a bell of silence read as contempt.",
+   "source_standard_evidence": "Adult lizardfolk man apparent 40; translated clutch-name; unblinking eyes with inner lid (species facts kept). Motif 'culturally misunderstood envoy' (index 2).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

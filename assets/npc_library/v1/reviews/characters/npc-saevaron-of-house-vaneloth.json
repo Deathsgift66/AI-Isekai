@@ -1,0 +1,46 @@
+{
+ "character_id": "npc-saevaron-of-house-vaneloth",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b4-2",
+ "timestamp": "2026-11-26T00:58:57+00:00",
+ "content_hash": "fb64b4ce4d1a3accfb94636af4917822e84513b3e1fac7f99b302c4d6e59697c",
+ "contracts": {
+  "s02-guild-mediator": "b5448caddb9f999258cfd107a4ff31539279a4eee5cb0d39d4d8ed5534f9d5f8"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist: canonical weekdays only; every hook backed by a history.facts entry with each number, deadline, promise and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; timeline sums checked; batch 1-3 lessons honoured; side and place names checked with namecheck.py; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s02-guild-mediator": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Crown arbitrator for the craft guilds of Abbotsley for a hundred and sixty years (facts[0]).",
+   "source_standard_evidence": "Formal elven arbitrator: the Lade award and its hearing, the clerk's sponsorship (facts[1],[2],[3]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

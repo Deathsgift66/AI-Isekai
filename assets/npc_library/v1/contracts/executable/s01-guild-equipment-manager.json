@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s01-guild-equipment-manager",
+   "source_digest": "632af5f84250f807d12fe6c3bd7efabbc22bacbadb7b6821f817dd3110af7c9f",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:08:15+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      28,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 34: Guild Equipment Manager, 6 people. Standard: \"One per specialty; fit, maintenance and safe use. Crafting expertise only where supported.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 01: all guild staff adults (actual age >= max(18, species adult_at)); apparent-age column '28\u201360' is a plain range, compiled as hard bracket appearance.apparent_age between [28, 60] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'dwarf; human; wood_elf; high_elf; gnome; dark_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('Crafting expertise only where supported') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "6 motifs (Dwarf metal and armor expert; human general equipment fitter; wood elf bow/leather specialist; high elf enchanted gear specialist; gnome mechanical gear specialist; dark elf fine blades and underground kit expert) each minimum 1; sum 6 <= qty 6, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role (section kind occupational); guild staff role boundaries stated by the row; no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 01: original culturally differentiated names, no repeated first names within role, late-medieval uniforms, no scandalous workplace clothing; master NPC-10 image rules apply unchanged",
+    "conditional_requirements_and_exclusions": "Row states no explicit exclusion beyond category rules. Conditional wording flagged (conditional_language, world_or_feature_support) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "7236f9010ca58115fab12fa844533de9b3f059ade347ca49c4bac033c29aacbe",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

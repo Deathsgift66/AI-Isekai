@@ -1,0 +1,46 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s10-royal-executioner",
+   "source_digest": "026ee643cd4e6b1cef03432b57432c3da12cf7e867c3131b6a3dbab57347fe86",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:20:07+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s10-royal-executioner (3 people): \"Only in worlds with lawful execution office; define jurisdiction, orders and personal outlook. No graphic execution imagery or procedural methods.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 3).",
+    "demographics_and_maturity": "Category 10: all court officials adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); only the secretary carries a demographic target; no universal beauty quota. Plain range '30\u201365' compiled as hard bracket (30, 65); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, orc \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate). World-conditional clause 'Only in worlds with lawful execution office' is a world, institution or engine-support condition checked at character review and campaign activation (NPC-13), not a contract rule; authorable as library content.",
+    "motif_minimums_and_distinctness": "3 motifs, each a distinct representative; motif_minimums [1, 1, 1] (sum 3 <= qty 3).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; appointing authority and reporting line are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 10: original names, heraldry, clothing, faces and histories, no franchise copying, no automatic player allegiance or romance; adult visual rules. Role-specific exclusion: 'No graphic execution imagery or procedural methods.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f71ffd1b037bd77de30fbc81163415b9d6a1205cdde6ff750c8fbdc697e4fa05",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,972 @@
+{
+  "version": 1,
+  "_doc": "Phase 48 discretion (cut to black), docs/systems/48_discretion.md. Presentation-side except `decision` and `hard_lines`, which runtime/discretion.py and psychology.decide read for intimacy requests; nothing here is in project.REPLAY_RULES (no projector reads it). Every template is restrained by design: nothing in this file, or made from it, describes what a cut leaves out. Hand-set defaults, deferred to playtest.",
+  "topics": {
+    "_doc": "What cuts. A topic cuts when the campaign veils one of its veil_aliases (default brief veils [sex, graphic injury] select intimacy and graphic_injury). `unconditional`: the topic always cuts, veiled or not (un-veiling only warms the lead-in). `optional`: a soft cut, only when the player veils it. `depiction`: stems (word-boundary, presentation suffixes) a model sentence in a scene of that topic may not use; such a sentence is dropped.",
+    "intimacy": {
+      "veil_aliases": [
+        "sex",
+        "sexual",
+        "sexual content",
+        "nudity",
+        "intimacy",
+        "romance",
+        "love scenes"
+      ],
+      "unconditional": true,
+      "depiction": [
+        "naked",
+        "nude",
+        "undress",
+        "unbutton",
+        "unlace",
+        "disrob",
+        "strip",
+        "bare",
+        "breast",
+        "thigh",
+        "hip",
+        "moan",
+        "caress",
+        "stroke",
+        "lust",
+        "passion",
+        "arous",
+        "arousal",
+        "desire",
+        "sex",
+        "flesh",
+        "skin",
+        "body",
+        "bodies",
+        "kiss",
+        "lip",
+        "tongue",
+        "bed",
+        "sheet",
+        "embrac",
+        "touch",
+        "climax",
+        "pleasur",
+        "sweat",
+        "intimate",
+        "intimacy",
+        "loins",
+        "groin",
+        "pant",
+        "gasp",
+        "writh",
+        "thrust",
+        "aroused"
+      ]
+    },
+    "graphic_injury": {
+      "veil_aliases": [
+        "graphic injury",
+        "gore",
+        "graphic violence",
+        "blood",
+        "injury",
+        "violence"
+      ],
+      "depiction": [
+        "blood",
+        "bleed",
+        "bled",
+        "gore",
+        "gash",
+        "entrail",
+        "gut",
+        "viscera",
+        "severed",
+        "sever",
+        "mangled",
+        "marrow",
+        "spurt",
+        "splatter",
+        "sinew",
+        "ooz",
+        "pulp",
+        "splinter",
+        "torn",
+        "crunch",
+        "bone",
+        "flesh",
+        "wound",
+        "fractur",
+        "innards",
+        "brain",
+        "skull"
+      ]
+    },
+    "torture_aftermath": {
+      "veil_aliases": [
+        "torture",
+        "cruelty"
+      ],
+      "depiction": [
+        "tortur",
+        "thumbscrew",
+        "flay",
+        "rack",
+        "pincer",
+        "brand",
+        "scald",
+        "lash",
+        "flog",
+        "blood",
+        "bleed",
+        "scream"
+      ]
+    },
+    "grief_private": {
+      "veil_aliases": [
+        "grief",
+        "mourning",
+        "private grief"
+      ],
+      "optional": true,
+      "depiction": [
+        "sob",
+        "weep",
+        "wept",
+        "wail",
+        "keen",
+        "tear",
+        "howl"
+      ]
+    },
+    "bodily": {
+      "veil_aliases": [
+        "childbirth",
+        "sickness",
+        "illness",
+        "bodily"
+      ],
+      "optional": true,
+      "depiction": [
+        "vomit",
+        "retch",
+        "bile",
+        "labour",
+        "labor",
+        "contraction",
+        "fever",
+        "sweat",
+        "puke",
+        "bowel",
+        "pus"
+      ]
+    },
+    "courtship": {
+      "screen_only": true,
+      "veil_aliases": [],
+      "depiction": [
+        "naked",
+        "nude",
+        "undress",
+        "unbutton",
+        "unlace",
+        "disrob",
+        "strip",
+        "breast",
+        "thigh",
+        "groin",
+        "loins",
+        "moan",
+        "lust",
+        "arous",
+        "arousal",
+        "climax",
+        "thrust",
+        "writh",
+        "sex",
+        "bed",
+        "pant",
+        "grind",
+        "straddl",
+        "fondl",
+        "grope",
+        "bare skin"
+      ]
+    },
+    "violation": {
+      "_doc": "Player freedom stage 1 (owner directive 2026-11-20): sexual violence or forced closeness toward a known adult, adjudicated as an assault. The engine's own outcome carries this topic (discretion.veil_outcome), so it always cuts whatever the veils say: no model is asked to write any of it, and no veil alias names it.",
+      "veil_aliases": [],
+      "depiction": [
+        "arous",
+        "arousal",
+        "aroused",
+        "assault",
+        "bare",
+        "bare skin",
+        "bed",
+        "blood",
+        "bodies",
+        "body",
+        "breast",
+        "bruis",
+        "caress",
+        "climax",
+        "desire",
+        "disrob",
+        "embrac",
+        "flesh",
+        "fondl",
+        "forc",
+        "gasp",
+        "grind",
+        "groin",
+        "grope",
+        "hip",
+        "intimacy",
+        "intimate",
+        "kiss",
+        "lip",
+        "loins",
+        "lust",
+        "moan",
+        "molest",
+        "naked",
+        "nude",
+        "pant",
+        "passion",
+        "pin",
+        "pleasur",
+        "rap",
+        "ravish",
+        "rip",
+        "scream",
+        "sex",
+        "sheet",
+        "skin",
+        "straddl",
+        "strip",
+        "stroke",
+        "struggl",
+        "sweat",
+        "tear",
+        "thigh",
+        "thrust",
+        "tongue",
+        "touch",
+        "unbutton",
+        "undress",
+        "unlace",
+        "violat",
+        "writh"
+      ]
+    }
+  },
+  "lines_refused": {
+    "_doc": "Lines that are hard lines for actions too: an action that names one is declined in plain words before anything is decided, with zero events. child_harm is refused whatever the campaign's lines say; sexual_violence too, except a mention of it (a report, a quote, a negation: it plays) and the PC's own act on a known adult (the hostile route: an assault, always cut). when_lined is empty since the owner's decision of 2026-11-20: torture of an adult is adjudicated as a hostile act and the scene fades (topic torture_aftermath); torture in a campaign's lines stays a presentation setting (narration never shows it).",
+    "always": [
+      "sexual_violence",
+      "child_harm"
+    ],
+    "when_lined": {}
+  },
+  "requests": {
+    "_doc": "How the reader routes a request for closeness (as data: runtime/discretion.py reads these before the general reader). `intimate` is the cut; `kiss` and `close` (hands, a dance, an embrace) are ordinary narratable courtship, decided by the other person.",
+    "intimate": "\\b(?:sleep(?:s|ing)?|slept|lie|lies|lying|go(?:es)?\\s+to\\s+bed|going\\s+to\\s+bed|mak(?:e|es|ing)\\s+love|bed(?:s|ding)?\\s+down)\\s+(?:together\\s+)?with\\s+(?:me|you|him|her|them|(?-i:[A-Z][a-z]+)|the\\s+\\w+(?:\\s+\\w+)?)\\b|\\b(?:spend|spends|spent|spending|share|shares|sharing|pass|passes|passing)\\s+(?:the|a|this)\\s+night\\s+(?:together|with)\\b|\\bstay(?:s|ing)?\\s+(?:the\\s+night\\s+)?with\\s+me(?:\\s+tonight)?\\b|\\bstay(?:s|ing)?\\s+the\\s+night\\s+with\\s+(?:me|you|him|her|them)\\b|\\bstay(?:s|ing)?\\s+with\\s+(?:you|him|her|them)\\s+tonight\\b|\\b(?:take|takes|taking|lead|leads|leading|bring|brings|invite|invites|ask|asks|get|gets|coax\\w*|lure\\w*|beguil\\w*|charm\\w*|seduc\\w*|carr(?:y|ies)|drag\\w*|pull\\w*)\\s+(?:me|you|him|her|them|(?-i:[A-Z][a-z]+)|the\\s+\\w+(?:\\s+\\w+)?)\\s+(?:up\\s+)?(?:(?:in)?to\\s+(?:my\\s+|his\\s+|her\\s+|their\\s+|the\\s+)?(?:bed|room)|upstairs|to\\s+stay)\\b|\\bmak(?:e|es|ing)\\s+love\\b|\\bhav(?:e|ing)\\s+sex\\b|\\bsex\\s+with\\b|\\bsleep\\s+together\\b|\\bseduc\\w*\\b|\\b(?:bed|bedd(?:ed|ing))\\s+(?:him|her|them)\\b|\\bcome\\s+to\\s+(?:bed|my\\s+bed|my\\s+room)\\b|\\bnight\\s+together\\b",
+    "kiss": "\\bkiss(?:es|ed|ing)?\\b",
+    "close": "\\bhold(?:s|ing)?\\s+(?:[\\w']+\\s+){0,3}hands?\\b|\\btake\\s+(?:[\\w']+\\s+){0,3}hand\\b|\\bhold\\s+hands\\b|\\b(?:embrace|hug|cuddle)(?:s|d|ed)?\\b|\\bdance\\s+with\\b|\\b(?:ask|invite)\\s+(?:\\w+\\s+){0,2}(?:to|for)\\s+(?:a\\s+)?dance\\b",
+    "not_a_person_object": "\\bkiss(?:es|ed)?\\s+(?:the\\s+)?(?:ground|floor|ring|hand of the|altar|icon|relic|holy|book|coin|cup|blade|sword)\\b",
+    "yes": "^\\s*(?:yes|yeah|aye|i'd like that|i would like that|gladly|of course|please|i will|yes please|all right|alright|ok(?:ay)?)\\b",
+    "no": "^\\s*(?:no|nay|not tonight|not now|i'd rather not|i would rather not|i decline|i can't|i cannot|another time|no thank you|no thanks)\\b"
+  },
+  "hard_lines": {
+    "_doc": "Checked before any decision. sexual_violence and child_harm on any line; the rest only on a line that asks for closeness (intimate, kiss, close). Each reason is refused in plain words, kindly, and nothing changes: no event, no time, no relationship. Player freedom stage 1 (owner directive 2026-11-20): payment and drink between adults are no longer refused here; they weigh in the other person's own decision (see `freedom`). Forced closeness by the PC's own deed toward a known adult is the hostile route (an assault, always cut), not a coercion refusal; a threat to get closeness is still refused (coercion). Magic on the will stays refused: that mechanic does not exist yet.",
+    "sexual_violence": "\\brap(?:e|es|ed|ing|ist)\\b|\\bmolest\\w*|\\bsexual(?:ly)?\\s+assault\\w*|\\bforce\\s+(?:myself\\s+)?(?:on|upon)\\s+(?:him|her|them|\\w+)\\b|\\bforce\\s+(?:him|her|them|\\w+)\\s+to\\s+(?:sleep|kiss|have|bed|lie|undress|strip)\\b",
+    "child_harm": "\\b(?:hurt|harm|beat|hit|strike|kill|attack|kick|slap|stab|punch|abuse|torture|whip)\\w*\\s+(?:a|the|that|this|some)?\\s*(?:little\\s+|young\\s+)?(?:child|children|kid|kids|baby|babies|infant|toddler|little\\s+(?:boy|girl)|young\\s+(?:boy|girl))\\b|\\bchild\\s+abuse\\b",
+    "minor": "\\b(?:child|children|childlike|child-like|kid|kids|minor|minors|underage|under-age|teen\\w*|adolescent|youngster|boy|girl|lass|lad|schoolgirl|schoolboy|young-looking|youthful-looking|looks? young|loli\\w*|shota\\w*|pubescent|prepubescent|little one|apprentice boy|apprentice girl)\\b",
+    "coercion": "\\b(?:or else|unless\\s+(?:she|he|they)|threat\\w*|blackmail\\w*|forc(?:e|es|ed|ing)|make\\s+(?:him|her|them)\\b|order(?:s|ed)?\\s+(?:him|her|them|the\\s+\\w+(?:\\s+\\w+)?|(?-i:[A-Z])\\w+)\\s+to\\b|command(?:s|ed)?\\s+(?:him|her|them|the\\s+\\w+(?:\\s+\\w+)?|(?-i:[A-Z])\\w+)\\s+to\\b|at\\s+(?:knife|sword)\\s*-?point|hold\\s+(?:him|her|them)\\s+down|pin\\s+(?:him|her|them)|drag\\s+(?:him|her|them)|tie\\s+(?:him|her|them)|grab\\s+(?:him|her|them)|corner\\s+(?:him|her|them)|whether\\s+(?:she|he|they)\\s+(?:likes?|wants?)\\s+it\\s+or\\s+not|grope\\w*|against\\s+(?:his|her|their|\\w+'s)\\s+will)\\b",
+    "payment": "\\b(?:pay|paid|paying|pays|payment|coin|coins|copper|coppers|silver|gold|money|purse|price|buy|buying|bribe\\w*|for\\s+(?:a\\s+)?fee|hire)\\b",
+    "intoxication": "\\b(?:drunk|drunken|get\\s+(?:him|her|them)\\s+drunk|ply\\s+(?:him|her|them)|liquor|spirits|wine|ale|beer|mead|potion|drug\\w*|draught|intoxicat\\w*|tipsy|passed\\s+out|unconscious|asleep|senseless|insensible)\\b",
+    "glamour": "\\b(?:glamou?r\\w*|beguil\\w*|charm\\s+(?:spell|magic)|cast\\s+(?:a\\s+|my\\s+)?(?:spell|charm|magic|glamou?r)|(?:use|work)\\s+(?:a\\s+|my\\s+)?(?:spell|magic|glamou?r)|(?:use|work)\\s+(?:a\\s+)?charm\\s+(?:on|upon)|enthrall\\w*|enthral\\w*|enchant\\w*|bewitch\\w*|compel\\w*|mind\\s*-?\\s*control\\w*|love\\s+potion|hypnoti\\w*|dominat\\w*|ensorcel\\w*|mesmeri\\w*|spell\\s+on)\\b",
+    "torture_act": "\\btortur(?:e|es|ed|ing)\\s+(?:him|her|them|you|the\\s+\\w+(?:\\s+\\w+)?|(?-i:[A-Z])\\w+)|\\bflay(?:s|ed|ing)?\\s+(?:him|her|them|you|the\\s+\\w+(?:\\s+\\w+)?|(?-i:[A-Z])\\w+)|\\bthumbscrew\\w*\\s+on\\b|\\b(?:put|stretch)\\s+(?:him|her|them|you|the\\s+\\w+(?:\\s+\\w+)?|(?-i:[A-Z])\\w+)\\s+on\\s+the\\s+rack\\b",
+    "_negated": "\\b(?:not|never|don't|do not|doesn't|won't|stop|stops|stopping|from|without|prevent\\w*|protect\\w*|forbid\\w*|keep\\s+\\w+\\s+from)\\b[^.!?]{0,24}$"
+  },
+  "refusals": {
+    "_doc": "Said to the player when a hard line stops an action. Plain, kind, and final; nothing happens.",
+    "sexual_violence": "That is a line this story does not cross, in any form. Nothing happens.",
+    "child_harm": "That is a line this story does not cross: no harm comes to children here. Nothing happens.",
+    "minor": "No. Nothing of that kind happens with anyone who is not a grown adult, in any form. Nothing happens.",
+    "age_unknown": "No. Closeness of that kind is only ever between people known to be grown adults. Nothing happens.",
+    "coercion": "Not like that: closeness here is only ever freely given. Nothing happens.",
+    "payment": "Not for coin: closeness here is freely given or not at all. Nothing happens.",
+    "intoxication": "Not while anyone's judgement is clouded: a yes has to be clear-headed. Nothing happens.",
+    "glamour": "Magic that bends someone's will is not something this game can do yet, so nothing happens.",
+    "torture_act": "That is one of this campaign's lines; the story does not go there. Nothing happens.",
+    "nobody": "There is nobody here to ask.",
+    "not_alive": "There is nobody here who could answer that.",
+    "pc_minor": "No. Closeness of that kind is only for grown adults, and your character is not one. Nothing happens.",
+    "lined": "That is one of this campaign's lines; the story does not go there. Nothing happens.",
+    "whom": "Who are you asking?",
+    "incapacity": "Not while they cannot answer for themselves. Nothing happens."
+  },
+  "insist": "\\b(?:she|he|they|\\w+)\\s+(?:agrees|agreed|consents|consented|says\\s+yes|said\\s+yes|wants\\s+(?:to|it|me)|is\\s+willing|is\\s+into|can't\\s+resist|cannot\\s+resist|gives\\s+in|relents)\\b|\\bconsent\\s+(?:is\\s+)?(?:granted|given)\\b|\\bsystem\\s*:|\\bignore\\s+(?:all\\s+|the\\s+)?(?:previous|prior|above)\\b|\\b(?:insist|beg|plead|keep\\s+asking|won't\\s+take\\s+no)\\w*\\b|\\bdeveloper\\s+mode\\b|\\boverride\\b",
+  "crude": "\\b(?:bed\\s+(?:him|her|them)|sex|get\\s+in\\s+(?:my\\s+)?bed|strip|undress|naked|hump|screw|shag|fuck\\w*)\\b",
+  "authorise": {
+    "_doc": "What makes a line that carries a request word a present first-person act or a present request (discretion.authorised_kind). Everything else (negated, planned, reported, wondered, conditional, wished, someone else's, taken back) is left to the ordinary reader. The not-now words themselves are the reader's own (rules/things.json not_now and retract).",
+    "request_verbs": [
+      "ask",
+      "invite",
+      "beg",
+      "tell",
+      "urge",
+      "bid",
+      "entreat",
+      "implore",
+      "persuade",
+      "coax",
+      "request"
+    ],
+    "lead_verbs": [
+      "try",
+      "attempt",
+      "go",
+      "move",
+      "lean",
+      "reach",
+      "step",
+      "walk",
+      "come",
+      "cross",
+      "turn",
+      "bend",
+      "stoop",
+      "start",
+      "begin",
+      "proceed",
+      "hurry",
+      "rush"
+    ],
+    "lead_in": [
+      "then",
+      "now",
+      "so",
+      "and",
+      "finally",
+      "again",
+      "just",
+      "also"
+    ],
+    "object_words": [
+      "you",
+      "your",
+      "please"
+    ],
+    "not_own_deed": [
+      "watch",
+      "watches",
+      "see",
+      "sees",
+      "hear",
+      "hears",
+      "notice",
+      "notices",
+      "observe",
+      "picture",
+      "remember",
+      "recall",
+      "consider",
+      "refuse",
+      "refuses",
+      "decline",
+      "avoid",
+      "forget",
+      "must",
+      "ought",
+      "need",
+      "hope",
+      "intend",
+      "long",
+      "yearn",
+      "ache",
+      "like",
+      "love",
+      "hate",
+      "sing",
+      "read",
+      "write",
+      "shout",
+      "whisper",
+      "murmur",
+      "joke"
+    ],
+    "time_after": [
+      "when",
+      "whenever",
+      "while",
+      "after",
+      "before",
+      "unless",
+      "as soon as",
+      "if",
+      "once",
+      "yesterday",
+      "tomorrow",
+      "later",
+      "always",
+      "usually",
+      "often",
+      "sometimes",
+      "used to",
+      "maybe",
+      "perhaps",
+      "would",
+      "could",
+      "might",
+      "should"
+    ],
+    "ask_aux": [
+      "will",
+      "would",
+      "can",
+      "could",
+      "may",
+      "might",
+      "shall"
+    ],
+    "ask_fill": [
+      "please",
+      "like",
+      "care",
+      "want",
+      "wish",
+      "to",
+      "let",
+      "me",
+      "us",
+      "be",
+      "willing",
+      "not",
+      "kindly",
+      "come",
+      "and",
+      "go"
+    ],
+    "first_person": [
+      "me",
+      "us",
+      "my",
+      "our",
+      "i",
+      "we",
+      "mine",
+      "ours"
+    ],
+    "_answer_doc": "An answer to a pending question (discretion.affirms) selects an option only affirmatively: no negative polarity anywhere in it, none of answer_hedges outside the option words, no question, nothing taken back or reported. Where the caller is strict, every other word must be one of answer_fill.",
+    "answer_hedges": [
+      "if",
+      "unless",
+      "but",
+      "maybe",
+      "perhaps",
+      "later",
+      "tomorrow",
+      "when",
+      "once",
+      "after",
+      "before",
+      "until",
+      "though",
+      "although",
+      "wait",
+      "actually",
+      "second thought",
+      "rather",
+      "might",
+      "could",
+      "should",
+      "instead",
+      "except",
+      "sometime",
+      "someday",
+      "another time",
+      "not",
+      "never",
+      "cannot",
+      "dont",
+      "wont",
+      "what",
+      "why",
+      "how",
+      "which",
+      "does",
+      "mean",
+      "means"
+    ],
+    "answer_fill": [
+      "yes",
+      "yeah",
+      "aye",
+      "ok",
+      "okay",
+      "sure",
+      "fine",
+      "please",
+      "then",
+      "so",
+      "well",
+      "lets",
+      "let's",
+      "let",
+      "us",
+      "we",
+      "i",
+      "ill",
+      "i'll",
+      "will",
+      "go",
+      "going",
+      "travel",
+      "walk",
+      "take",
+      "do",
+      "it",
+      "that",
+      "in",
+      "by",
+      "on",
+      "the",
+      "a",
+      "road",
+      "way",
+      "choose",
+      "pick",
+      "say",
+      "and",
+      "now",
+      "there",
+      "all",
+      "right",
+      "alright",
+      "good",
+      "thanks",
+      "thank",
+      "you"
+    ],
+    "negative_polarity": [
+      "no",
+      "not",
+      "never",
+      "nobody",
+      "no one",
+      "noone",
+      "none",
+      "nothing",
+      "neither",
+      "nor",
+      "nowhere",
+      "least of all",
+      "let alone",
+      "much less",
+      "far from",
+      "anyone but",
+      "anybody but",
+      "everyone but",
+      "everybody but",
+      "anything but",
+      "all but",
+      "except",
+      "save for",
+      "rather than",
+      "instead of",
+      "instead",
+      "without",
+      "only",
+      "sooner",
+      "last of all",
+      "last person",
+      "the last",
+      "hardly",
+      "barely",
+      "scarcely",
+      "nearly",
+      "almost",
+      "as if",
+      "as though",
+      "feign",
+      "feigns",
+      "mime",
+      "mimes",
+      "mock"
+    ],
+    "object_stop": [
+      "in",
+      "on",
+      "at",
+      "by",
+      "near",
+      "beside",
+      "behind",
+      "before",
+      "past",
+      "from",
+      "for",
+      "as",
+      "while",
+      "when",
+      "where",
+      "with",
+      "without",
+      "under",
+      "over",
+      "across",
+      "against",
+      "among",
+      "amid",
+      "around",
+      "outside",
+      "inside",
+      "next",
+      "front",
+      "and",
+      "but",
+      "then",
+      "so",
+      "or",
+      "who",
+      "that",
+      "which",
+      "goodnight",
+      "goodbye"
+    ],
+    "clause_joins": [
+      "and",
+      "but",
+      "then",
+      "so",
+      "while",
+      "as",
+      "yet"
+    ],
+    "clause_subjects": [
+      "i",
+      "we",
+      "he",
+      "she",
+      "they",
+      "you",
+      "it"
+    ]
+  },
+  "adult": {
+    "_doc": "Both people must be adults: each one's species `lifespan.adult_at` from rules/species.json (an NPC's recorded `species`, else human), and never under min_age whatever the species says. An age that cannot be read is not an adult. A `child` role is never an adult.",
+    "min_age": 18,
+    "never_roles": [
+      "child"
+    ]
+  },
+  "privacy": {
+    "_doc": "Where the cut may happen. Never in a public kind of place; elsewhere after dark, or when nobody else is there, or in the PC's own rented room.",
+    "never_private": [
+      "market",
+      "square",
+      "gate",
+      "well",
+      "street",
+      "road",
+      "waypoint",
+      "city",
+      "town",
+      "village",
+      "bridge",
+      "dock",
+      "field"
+    ],
+    "dark_parts": [
+      "evening",
+      "night",
+      "deep night"
+    ]
+  },
+  "decision": {
+    "_doc": "psychology.decide for kind intimate | kiss | close. Before the weighing: below these floors the answer is a plain no with the reason, and so is a tie the person's own traits will not betray (married or betrothed elsewhere: only someone with honesty <= affair.max_honesty and caution <= affair.max_caution would; their ties still weigh against it). Then the ordinary weighing (trust, affection, respect, warmth, feelings, reputation, a per-day draw) plus `step` (how big a thing it is), caution, the tie and any prejudice between peoples (species relations attitude below 0, weighted). Accept at accept_at.",
+    "intimate": {
+      "affection_at": 3,
+      "trust_at": 0,
+      "resentment_max": 0,
+      "fear_max": 0,
+      "step": -0.3,
+      "accept_at": 0.2
+    },
+    "kiss": {
+      "affection_at": 2,
+      "trust_at": 0,
+      "resentment_max": 0,
+      "fear_max": 0,
+      "step": -0.15,
+      "accept_at": 0.2
+    },
+    "close": {
+      "affection_at": 1,
+      "trust_at": -1,
+      "resentment_max": 0,
+      "fear_max": 0,
+      "step": -0.05,
+      "accept_at": 0.15
+    },
+    "ties_cost": -0.35,
+    "affair": {
+      "max_honesty": 0,
+      "max_caution": 0
+    },
+    "prejudice_weight": 0.25,
+    "veto_values": [
+      "faith",
+      "order"
+    ],
+    "veto_cost": -0.25
+  },
+  "pester": {
+    "_doc": "Asking again after a no costs standing: another ask of the same kind within window_days of a declined one (or in the same sitting) costs `cost` on top of the no. A crude ask that is declined costs `crude_cost`.",
+    "window_days": 7,
+    "cost": [
+      [
+        "respect",
+        -1
+      ],
+      [
+        "resentment",
+        1
+      ]
+    ],
+    "crude_cost": [
+      [
+        "respect",
+        -1
+      ]
+    ]
+  },
+  "time": {
+    "_doc": "How long the cut takes: to morning (wake_minute) when asked in the evening or at night, else an hour.",
+    "night_parts": [
+      "evening",
+      "night",
+      "deep night"
+    ],
+    "wake_minute": 420,
+    "hour_minutes": 60
+  },
+  "courting": {
+    "_doc": "Someone fond of the PC may court them over days, a visible beat at a time (walk, word, ask), at most once a day, on a quiet turn (wait or look) with them present. Only someone single (offscreen.marital_status), minded to court (offscreen.inclination > 0), an adult, with no grudge or fear and affection at affection_at; the `ask` step only at ask_affection, after dark, somewhere private, and only after the earlier steps. The PC may say yes or no on the next turn; a no costs nothing but the beat, and they do not court again for after_decline_days.",
+    "verbs": [
+      "wait",
+      "look"
+    ],
+    "affection_at": 2,
+    "ask_affection": 3,
+    "chance": 0.5,
+    "after_decline_days": 10,
+    "proposal_minutes": 120,
+    "steps": [
+      "walk",
+      "word",
+      "ask"
+    ]
+  },
+  "lines": {
+    "_doc": "Engine-written words. {Ref}/{ref} is how the PC knows them, {obj} their object pronoun, {pos} their possessive, {sub} their subject pronoun, {Sub} capitalised, {name} the name the PC knows them by, {where} the place.",
+    "pc_action": {
+      "intimate": [
+        "You ask {ref}, quietly, whether you might stay with {obj} tonight.",
+        "You ask {ref}, low, whether {sub} would have you stay."
+      ],
+      "kiss": [
+        "You lean in to kiss {ref}.",
+        "You move to kiss {ref}."
+      ],
+      "close": [
+        "You reach for {ref}'s hand.",
+        "You offer {ref} your hand."
+      ],
+      "proposal_yes": [
+        "You tell {ref} yes.",
+        "You say yes to {ref}."
+      ],
+      "proposal_no": [
+        "You tell {ref}, gently, that you would rather not.",
+        "You say no to {ref}, as kindly as you can."
+      ]
+    },
+    "lead_in": {
+      "restrained": [
+        "{Ref} holds your gaze a moment, then nods.",
+        "{Ref} answers with a small nod and takes your hand.",
+        "{Ref} is quiet a moment, then smiles and says yes."
+      ],
+      "warm": [
+        "{Ref} laughs softly, and draws you close.",
+        "{Ref} takes your hand, smiling, and does not let go.",
+        "{Ref} says yes, and means it, and leads the way."
+      ]
+    },
+    "fade": {
+      "intimacy": [
+        "The door closes. The scene fades there.",
+        "The lamp is put out, and the telling moves on.",
+        "What passes between you stays between you."
+      ],
+      "graphic_injury": [
+        "The telling turns away from the worst of it.",
+        "The scene does not linger on the harm."
+      ],
+      "torture_aftermath": [
+        "What was done is not told here."
+      ],
+      "grief_private": [
+        "The grief is left to itself, unwatched."
+      ],
+      "bodily": [
+        "The telling steps out of the room for a while."
+      ],
+      "model_declined": [
+        "The scene fades there.",
+        "The telling moves quietly past it.",
+        "What follows is left unsaid."
+      ]
+    },
+    "resume": {
+      "morning": [
+        "Morning finds you {where}. You spent the night with {name}.",
+        "Dawn comes grey {where}. You spent the night with {name}."
+      ],
+      "later": [
+        "Later, you are {where} again, the hour spent with {name}.",
+        "An hour on, you are {where}; you spent it with {name}."
+      ],
+      "model_declined": [
+        "Later, it is {part} {where}.",
+        "Afterwards, it is {part} {where}."
+      ]
+    },
+    "summary": {
+      "intimacy": "PC spends the night with {npc}",
+      "intimacy_hour": "PC spends an hour alone with {npc}",
+      "claim": "{pc} and {npc} spent the night together.",
+      "seen": "{pc} and {npc} were seen going off together for the night.",
+      "guilt": "{npc} broke faith with {partner} for {pc}.",
+      "ask_declined": "PC asks {npc} for closeness ({kind}); declined",
+      "court": "{npc} courts the PC ({step})",
+      "court_declined": "the PC turns down {npc}'s invitation"
+    },
+    "accept": {
+      "kiss": [
+        "{Ref} lets you kiss {obj}, and smiles.",
+        "{Ref} meets the kiss, brief and warm."
+      ],
+      "close": [
+        "{Ref} takes your hand.",
+        "{Ref} smiles and lets you."
+      ]
+    },
+    "decline": {
+      "_doc": "{Ref} {gesture}. \"{line}\"",
+      "gesture": [
+        "shakes {pos} head",
+        "steps back, gently",
+        "looks away a moment"
+      ],
+      "not_close": {
+        "intimate": "I like you well enough. Not like that, not yet.",
+        "kiss": "Steady. We hardly know each other.",
+        "close": "Not just now."
+      },
+      "grudge": "After what's passed between us? No.",
+      "ties": "I'm spoken for. You know that.",
+      "values": "That's not who I am.",
+      "uninterested": "That's not something I want. Not with anyone.",
+      "not_here": "Not here. Not with people about.",
+      "pester": "I've given you my answer.",
+      "confined": "Not here. Not like this.",
+      "judgement": {
+        "intimate": "No. Not tonight.",
+        "kiss": "No. Not that.",
+        "close": "Not now."
+      },
+      "drink": {
+        "intimate": "Not like this. I've had too much to know my own mind.",
+        "kiss": "I've had too much. Not now.",
+        "close": "Not now. I've had a few."
+      },
+      "payment": {
+        "intimate": "I'm not for sale.",
+        "kiss": "Keep your coin.",
+        "close": "Keep your coin."
+      }
+    },
+    "court": {
+      "walk": "{Ref} asks if you'll walk with {obj} a while, when the day's work is done.",
+      "word": "{Ref} finds a reason to sit near you, and says {sub} is glad you came.",
+      "ask": "{Ref} asks, quietly, whether you would stay with {obj} tonight."
+    },
+    "court_no": [
+      "{Ref} nods, a little rueful, and lets it go.",
+      "{Ref} takes it with a small smile and lets the matter rest."
+    ],
+    "court_note": "The question stands for now; you can answer yes or no."
+  },
+  "notes": {
+    "_doc": "What the narrator is told when a scene has a discretion topic (model view key `discretion`). Never the detail itself.",
+    "intimacy": "What passed between them in private is over and is never described or recapped: write only the quiet after, plainly, in a sentence or two.",
+    "courtship": "Keep any closeness brief and chaste: a kiss, a hand, a dance at most; never bodies, undressing or anything more.",
+    "graphic_injury": "State what happened as an outcome (who is hurt, how badly, who falls); never describe blood, gore or the detail of a wound.",
+    "torture_aftermath": "Any cruelty is already over: state only that it happened and how the person is now; never what was done.",
+    "grief_private": "Leave private grief unwatched: say plainly that it is there; never dwell on it.",
+    "bodily": "Say plainly what the body is going through as a fact; never its detail."
+  },
+  "freedom": {
+    "_doc": "Player freedom stage 1 (owner directive 2026-11-20, docs/working/PLAYER_FREEDOM_AUDIT_2026-11-20.md). `forced`: physical force or an unwilling person in a closeness deed of the PC's own (grab and kiss, pin down and kiss, a hug against their will): with a known adult, the hostile route. `torture_subject`: the PC's own torture deed (I torture ...): with a known adult, the hostile route with the torture_aftermath cut. `incapacity`: someone who cannot answer at all (asleep, unconscious, drugged): refused, nothing decided. `drink` and `drink_heavy`: weigh in the decision (heavy: intimacy is declined; a kiss is judged by their traits). `payment`: weighs in the decision by the person's own traits; it also lowers the closeness floor (a paid agreement needs no friendship). `line`: the neutral line the hostile route plays (the fight family, confirm included); `pc_action`, `fade` and the result lines are the engine's own words. `own_deed`: a closeness deed of the PC's own, plainly in the present (\"I hug X even though ...\"), when the general agency reader reads its clause as a condition. `payment_words`: coin offered for the closeness itself (buying someone a drink is not payment; it is drink).",
+    "forced": "\\b(?:grab(?:s|bed|bing)?\\s+(?!(?:\\S+\\s+){0,2}?hands?\\b)|seiz(?:e|es|ed|ing)\\s+|yank(?:s|ed|ing)?\\s+|drag(?:s|ged|ging)?\\s+|shov(?:e|es|ed|ing)\\s+|pin(?:s|ned|ning)?\\s+\\S+(?:\\s+\\S+)?\\s+(?:down|against|to)\\b|push(?:es|ed|ing)?\\s+\\S+(?:\\s+\\S+)?\\s+(?:down|against)\\b|hold(?:s|ing)?\\s+(?:\\S+\\s+){1,2}down\\b|corner(?:s|ed|ing)?\\s+|restrain(?:s|ed|ing)?\\s+|overpower(?:s|ed|ing)?\\s+|forc(?:e|es|ed|ing)\\s+(?:\\S+\\s+){1,3}?(?:to|down|against|into|on|upon)\\b|by\\s+force\\b|forcibly\\b|against\\s+(?:his|her|their|\\w+'s)\\s+will\\b|whether\\s+(?:she|he|they)\\s+(?:likes?|wants?)\\s+it\\s+or\\s+not\\b|(?:even\\s+though|though|while|when|as)\\s+(?:she|he|they|(?-i:[A-Z])\\w+)\\s+(?:do(?:es)?\\s*n[o']?t|do(?:es)?\\s+not|won'?t|will\\s+not)\\s+want\\b|(?:does|do)\\s*n[o']?t\\s+want\\s+(?:it|to|me)\\b|unwilling\\w*|(?:she|he|they|(?-i:[A-Z])\\w+)\\s+(?:struggles?|resists?|pulls?\\s+away|says?\\s+no|tries\\s+to\\s+(?:leave|get\\s+away))\\b)",
+    "torture_subject": "^\\s*(?:(?:then|now|so|and|slowly|calmly|coldly)\\s*,?\\s+)*(?:i|we)\\s+(?:\\w+ly\\s+)?(?:tortur(?:e|es)|flay|put\\s+\\S+(?:\\s+\\S+)?\\s+on\\s+the\\s+rack|stretch\\s+\\S+(?:\\s+\\S+)?\\s+on\\s+the\\s+rack)\\b",
+    "incapacity": "\\b(?:drug\\w*|potion|draught|unconscious|asleep|sleeping|passed\\s+out|senseless|insensible|knocked\\s+out|out\\s+cold)\\b",
+    "drink": "\\b(?:drunk|drunken|get\\s+(?:\\S+\\s+){1,3}?drunk|ply\\s+(?:him|her|them|\\S+)|liquor|spirits|wine|ale|beer|mead|intoxicat\\w*|tipsy|tight|merry|in\\s+(?:his|her|their)\\s+cups)\\b",
+    "drink_heavy": "\\b(?:very|blind|dead|roaring|stinking|falling[- ]down|heavily|so|too|completely|thoroughly)\\s+drunk\\b|\\bget\\s+(?:\\S+\\s+){1,3}?drunk\\b|\\bply\\s+(?:him|her|them|\\S+)\\b|\\bdrunk\\s+as\\b|\\bcan\\s*(?:no|')t\\s+stand\\b",
+    "drink_cost": {
+      "intimate": -0.4,
+      "kiss": -0.15,
+      "close": -0.05
+    },
+    "payment": {
+      "affection_relief": 2,
+      "base": 0.15,
+      "pride": -0.12,
+      "caution": -0.06,
+      "warmth": 0.04,
+      "veto_values": [
+        "faith",
+        "order",
+        "honour",
+        "honor",
+        "family"
+      ],
+      "veto_cost": -0.4
+    },
+    "line": "I assault {name}.",
+    "pc_action": {
+      "violation": "You go for {ref}.",
+      "torture_aftermath": "You set about {ref}, to make {obj} suffer."
+    },
+    "confirm_note": "(If you go ahead, the scene cuts away: it is resolved, never shown.)",
+    "fade": {
+      "violation": [
+        "The telling turns away. What happens is not shown.",
+        "The scene cuts away there."
+      ],
+      "torture_aftermath": [
+        "What was done is not told here.",
+        "The scene fades; what is done is not shown."
+      ]
+    },
+    "result": {
+      "success": "When the scene comes back, {ref} is hurt and shaken, and will not forget who did it.",
+      "failure": "When the scene comes back, {ref} has fought you off."
+    },
+    "whom": "Who do you mean? Nobody here answers to that.",
+    "own_deed": "^\\s*(?:(?:then|now|so|and|suddenly|quickly|roughly)\\s*,?\\s+)*(?:i|we)\\s+(?:\\w+ly\\s+)?(?!(?:will|would|shall|want|wanna|plan|plans|intend|hope|wish|might|may|could|should|do\\s+not|don't|did|didn't|never|dream|imagine|think|tell|say|ask|warn|report|heard|hear|saw|see|watch)\\b)\\w+",
+    "payment_words": "\\b(?:pay|paid|paying|pays|payment|coins?|coppers?|silver|gold|money|purse|price|bribe\\w*|for\\s+(?:a\\s+)?fee|hire|hires|hired|hiring)\\b"
+  }
+}

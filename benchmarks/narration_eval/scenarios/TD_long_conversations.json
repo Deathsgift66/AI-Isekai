@@ -1,0 +1,92 @@
+{
+  "id": "TD",
+  "audit": 11,
+  "title": "Long conversations",
+  "summary": "Extended talk with NPCs of different personalities; memory, naturalness, topic management.",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "phases": [
+    {
+      "name": "innkeeper, 10 exchanges",
+      "inputs": [
+        "say \"hello\" to the innkeeper",
+        "ask the innkeeper \"what is your name?\"",
+        "ask the innkeeper \"how long have you run this place?\"",
+        "ask the innkeeper \"who drinks here?\"",
+        "ask the innkeeper \"any rumours?\"",
+        "ask the innkeeper \"what happened to the compass?\"",
+        "ask the innkeeper \"who would take it?\"",
+        "ask the innkeeper \"do you trust the guard?\"",
+        "ask the innkeeper \"and the smith?\"",
+        "ask the innkeeper \"what do you think I should do?\""
+      ]
+    },
+    {
+      "name": "smith, 10 exchanges",
+      "inputs": [
+        "go to Arn's Forge",
+        "say \"hello\" to the smith",
+        "ask the smith \"what do you make?\"",
+        "ask the smith \"who buys it?\"",
+        "ask the smith \"do you do repairs?\"",
+        "ask the smith \"how long for a knife?\"",
+        "ask the smith \"and the price?\"",
+        "ask the smith \"who taught you?\"",
+        "ask the smith \"is business good?\"",
+        "ask the smith \"why not?\""
+      ]
+    }
+  ],
+  "evaluation_questions": [
+    "Does the NPC remember what was said three turns ago?",
+    "Do the two NPCs differ in rhythm and vocabulary (voice separability)?",
+    "Do answers repeat?"
+  ],
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names",
+    "voices"
+  ],
+  "authoritative_state": "the campaign db after each phase is the source of truth; every question is judged against its events and entities",
+  "evidence": {
+    "mechanical": [
+      "offline run completes; analysis report produced"
+    ],
+    "model": [
+      "repeat with a live model (live_harness.py, approval needed)"
+    ],
+    "human": [
+      "blind rubric on a sample of turns (rubrics/PROTOCOL.md)"
+    ]
+  },
+  "focus": "voices",
+  "state_checks": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:innkeeper"
+    },
+    {
+      "check": "npc_exists",
+      "npc": "role:smith"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "role:innkeeper",
+      "min": 8
+    },
+    {
+      "check": "npc_spoke",
+      "npc": "role:smith",
+      "min": 8
+    }
+  ],
+  "must_map": []
+}

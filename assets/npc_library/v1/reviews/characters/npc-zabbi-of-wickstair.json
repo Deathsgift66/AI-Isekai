@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zabbi-of-wickstair",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:33:36+00:00",
+ "content_hash": "d4a911f6c6a089537bedec8160ca379b7d2360b08968a7dcc284dba5c59005b9",
+ "contracts": {
+  "s38-goblin-merchant": "490e787880af28810805ef7c530afd75af96e0dc144a71dadd5951d3edbaa6e3"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Biography and facts[1] now agree with the monthly order note (first Moonday of each month); no 'year's oil' left."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "shopkeeper in Wickstair's main tunnel, selling lamp oil, candles, string and salt; Has kept the only shop in Wickstair, selling lamp oil, candles, string and salt below the market's prices, for eight years.",
+   "source_standard_evidence": "Motif 2 'female shopkeeper' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

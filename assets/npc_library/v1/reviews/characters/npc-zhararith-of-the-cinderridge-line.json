@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-zhararith-of-the-cinderridge-line",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b8-1",
+ "timestamp": "2026-11-26T15:41:27+00:00",
+ "content_hash": "32ec1829d0705fa38fdad06a778cc7a60aad4caa6000cdbc7094014d11e7504c",
+ "contracts": {
+  "s27-bridge-toll-keeper": "ff5a27e8e70bcca65abf1fa1531d7abd37a0ba1d42e88676bb9f1854f1276e89"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-1, whole profile read): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; side names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-snabbik",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Screened against npc-snabbik-of-underspan (0.143, same role): different bridge, stakes and device. Accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s27-bridge-toll-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Seventeen years keeper of the Firststone toll for the bridge wardens of Haverine: toll by charter, the toll book, the weight rule; no ownership, no arrest power (facts[0-1], abilities.limits).",
+   "source_standard_evidence": "Actual bridge, toll rules, appointment, upkeep duties (she may only ask for the survey) and receipts; capable female toll keeper motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

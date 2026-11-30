@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-uzra-of-the-ironpans",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:29:57+00:00",
+ "content_hash": "0129f221e3106b9e4b9cd00fe9273122f294598cf6181b585a9c55fed1f6d560",
+ "contracts": {
+  "s30-circus-strongman-strongwoman": "5e6fc81c32aa19537edc3ab9fc2d7d8094605c95e59442f99166ca028a7db588"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only; every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; earlier defects (reviewer-b6-4/6, reviewer-b6-8) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cart-lift replaced by the brine-pan carry everywhere (no cart/twins residue). reviewer-b6-8 finding fixed: the morning lift before eating, which echoed Hruoald of Steadmoor's naming-stone habit, is now 'rubs coarse brine-salt into her palms before every lift' (unique, tied to her Ironpans origin); no 'every morning'/'before she eats' remains. Accepted: her truth-in-billing value sits beside Hruoald's false-billboard hook as a value only, not a plot; Haverstock surname shared with an unrelated shipwrights' agent in Stanwold Mallerstang."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s30-circus-strongman-strongwoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Strongwoman of Barrowclough's Travelling Ring for two years: the brine-pan carry, horseshoes, the ponies (facts[0]).",
+   "source_standard_evidence": "Muscular adult strongwoman (body_build muscular); counts toward src_women; pay gap and Kelmarsh rematch backed by facts[2]-[3].",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

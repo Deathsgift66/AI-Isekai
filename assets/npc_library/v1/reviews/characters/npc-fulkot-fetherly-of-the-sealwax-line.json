@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-fulkot-fetherly-of-the-sealwax-line",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-5",
+ "timestamp": "2026-11-26T12:29:54+00:00",
+ "content_hash": "deb9b9d757b9f385b543f65f5cf4cd2997d1f272d801bb3d9bd5d0d5c6094ee2",
+ "contracts": {
+  "s37-vampire-scholar": "e5ba151b18d456e2415522a9c0f2519fd2a53f6d0556e80e3c8d77c1d04b6d2e"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-5 re-review after fix round 1 (dcb3e8a1 -> d69260bb), whole profile read: canonical weekdays only (Moonday..Restday); every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01; adult terminology; signature scene priority and canon label honest; validate (include open) 0 errors 0 warnings; replaced wording grepped out of every field; replacement names/devices checked unique across all 700."
+  },
+  {
+   "id": "b7-5-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: Old English list names replaced by Mildret, Tremald, Dorild, Brennot, Halset in every field (namecheck CLEAR, each in one profile; none of the old names left in the library)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-vampire-scholar": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Genealogist of the river-kingdom gentry for a hundred and eighty years; the Wellbelove descent and wedding-book (facts[2],[3]).",
+   "source_standard_evidence": "Lineage archivist motif; vampire of the licensed Sealwax house, turned at forty.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

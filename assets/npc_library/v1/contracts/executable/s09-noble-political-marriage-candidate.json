@@ -1,0 +1,105 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s09-noble-political-marriage-candidate",
+   "source_digest": "8f8fd0d8ac5a98df538b21d358c5d4c1896cd12e852d07196a1a93b8d2c17c6c",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:16:29+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "relationships.availability.status",
+     "op": "in",
+     "value": [
+      "single",
+      "courting",
+      "divorced",
+      "widowed"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      38
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "mixed_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s09-noble-political-marriage-candidate (6 people): \"Target 5/6 attractive refined adults, both sexes. Adult-only political courtship; agency, consent and possible refusal; no guaranteed spouse or player romance.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row), marital status, row-level demographic quotas (NPC-18)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 5, capacity 6).",
+    "demographics_and_maturity": "Category 09: adults apparent >=18, adult visuals >=20 (NPC-19 floor met by every adult bracket); adult appearance targets are hard minimums (NPC-18) and never apply to minors; younger son/daughter stay minor-only under the existing convention. Plain range '20\u201338' compiled as hard bracket (20, 38); meets the NPC-19 adult floor of 20. Marital status in ('single', 'courting', 'divorced', 'widowed') from the title wording. Quotas: src_attractive>=5 [] ev=reviewed_attractive_presentation ADULT; mixed_women>=1 [gender in ('female', 'woman')]; mixed_men>=1 [gender in ('male', 'man')].",
+    "canonical_species_and_world_features": "Favored species human, high_elf, half_elf, dwarf, drakekin, beastkin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate).",
+    "motif_minimums_and_distinctness": "6 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6). Gendered or species motifs are covered by the per-motif distinct representative at character review.",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; employer and household relationships need reciprocal records (gate 3), checked at household review rather than as a pair contract.",
+    "naming_visuals_and_safety": "Category 09: original first and family names, house identity and heraldry, finery matching actual wealth, no franchise names; minors PG, ordinary clothes, no adult-coded hooks. Role-specific exclusion: 'no guaranteed spouse or player romance.'.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional language or conditional modes in the source row."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "a91f1a40cb336a8d1c8c9d835e3d518ca1c0b735a67ea875a4cec3697209c3ec",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

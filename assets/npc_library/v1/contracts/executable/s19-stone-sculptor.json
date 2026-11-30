@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s19-stone-sculptor",
+   "source_digest": "47712ccddcbf5e80beed310c87c7d8ca5a2ffcd0f9b7b9ddaf1308dd750c540d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r4",
+   "reviewed_at": "2026-11-25T16:21:38+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Section 19 (wood, stone, glass, paper, everyday goods): 38 adult roles; ordinary people, not secret heroes; goods/prices engine-owned; overlapping trades kept distinct. Row: Stone Sculptor.",
+    "demographics_and_maturity": "Category: actual age >= max(18, species adult_at); age_policy adult + apparent_age gte 20 floor (NPC-19). Row bracket 22\u201375 is a plain range, now compiled as hard mandatory apparent_age between 22\u201375 (NPC-18/19: floor never replaces the narrower bracket). No numeric gender/appearance quota in row or category for this role.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, high_elf, gnome, dark_elf are canonical (rules/species.json) and nonexclusive; no species mandate in row or category. No requires tags; no world feature needed.",
+    "motif_minimums_and_distinctness": "6 motifs (dwarf monument sculptor; elegant elven statue artist; young adult female sculptor; human temple sculptor; gnome miniature stone artist; dark elf intricate relief artist); minimums [1, 1, 1, 1, 1, 1], sum 6 <= qty 6; one distinct representative(s) per motif (row gives no multiplicity).",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, qty 6 (source line 27). Row standard: 'Distinct artistic styles, patrons and cultural context; sculptor is not automatically a builder.' \u2014 occupational evidence checked at character review; people unit needs no pair relationship_types.",
+    "naming_visuals_and_safety": "Category: toys and dolls age-appropriate, no modern machinery without lore, functional medieval attire; ratings per AUTHORING; original names; eight-slot visuals.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 not a conditional role (no conditional modes). Exclusions from row: sculptor is not automatically a builder."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review (NPC-18/19): compiled rules checked against the source row and category; apparent-age bracket 22\u201375 correct; nothing weakened from the earlier approval; contract-status lists the role feasible."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5834d21fb00578587b8c69a06737ceb8142d9c753923d3b02bc90b11af8620e4",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

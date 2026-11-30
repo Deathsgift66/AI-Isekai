@@ -1,0 +1,562 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-krob-of-ropewell",
+ "status": "complete",
+ "identity": {
+  "full_name": "Krob of Ropewell",
+  "preferred_name": "Krob",
+  "titles": [],
+  "pronunciation": "KROB of ROPE-well",
+  "aliases": [
+   "Buttons",
+   "the swap goblin"
+  ],
+  "pronoun": "he",
+  "culture": "goblin warren under a human market",
+  "origin": "Ropewell, the goblin warren in the old rope-walk cisterns under Rudloe market",
+  "social_class": "poor; owns his basket, his stock and his place in the warren",
+  "occupation": "barter trader between the warren and the market above",
+  "engine_role": null,
+  "faction": "the warren of Ropewell",
+  "languages": [
+   "Common",
+   "the warren's goblin speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the back lanes and midden yards of Rudloe market, and the warren of Ropewell in the old cisterns beneath it",
+   "availability": "in the market's back lanes on Market days from first light; at the midden yards and the warren's trading shelf the rest of the week",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "gender": "male",
+  "age": 27,
+  "life_stage": "young_adult",
+  "species": "goblin",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "roles": [
+   "s37-goblin-merchant"
+  ]
+ },
+ "appearance": {
+  "height_cm": 118,
+  "build": "small, wiry and quick, all knuckles and elbows",
+  "body_build": "slight",
+  "proportions": "long thin arms, big hands with long fingers, big flat feet, a large head",
+  "skin": "grey-green, darker on the hands and paler on the throat",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "a short tuft",
+   "texture": "coarse and wiry",
+   "style": "a single tuft on the crown held up by a twist of brass wire"
+  },
+  "eyes": {
+   "color": "yellow",
+   "shape": "very large and round night-eyes that flick away from people and back again"
+  },
+  "face": {
+   "structure": "a wide flat face with a sharp chin",
+   "brows": "sparse and black, drawn up anxiously",
+   "nose": "long, thin and pointed",
+   "lips": "a wide thin mouth, usually pressed shut over small sharp teeth",
+   "jaw": "narrow, hairless"
+  },
+  "facial_hair": "none",
+  "grooming": "washes face and hands in the cistern before going up to the market, so humans will trade",
+  "species_features": "goblin: grey-green skin, long ears that lie back when he is nervous, large night-eyes, small sharp teeth",
+  "marks": [
+   "a long thin scar along the left forearm from a rusted saw blade"
+  ],
+  "posture": "hunches with his back to the nearest wall and his basket hugged in front of him, until there is a bargain on the table",
+  "accessories": [
+   "a wicker back-basket",
+   "a cord of sorted buttons round his neck",
+   "a guardsman's brass button on a string"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": null,
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small, wiry goblin man of twenty-seven, 118 cm, all knuckles and elbows, with long thin arms, big long-fingered hands and big flat feet. Grey-green skin, darker on the hands, a long thin pointed nose. Large round yellow night-eyes under sparse black brows, long ears laid back, a wide flat face, a wide thin mouth shut over small sharp teeth and a sharp chin. A coarse black tuft on the crown held up by a twist of brass wire. He wears a patchwork wool coat sewn with forty mismatched buttons and a wicker basket on his back.",
+  "apparent_age": 27,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short sleeveless jerkin of patched leather over bare grey-green arms, the hemp trousers, bare feet and a cord of sorted buttons round his neck.",
+  "work": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+  "travel": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+  "formal": "The patchwork coat brushed and every button polished, a borrowed felt hat too big for him pushed back off his ears, and a pair of old shoes stuffed with rag at the toes.",
+  "combat": null,
+  "seasonal": "a hooded sack-cloth cape over the coat and more sacking round his feet in winter",
+  "palette": "brown, grey, faded blue, and every button colour there is",
+  "materials": "wool scraps, hemp, sacking, leather",
+  "quality": "patched, mended and swapped for; nothing bought new",
+  "customs": "a warren trader carries his own stock on his back and wears his best buttons to market",
+  "upkeep": "sews on a new button for every good swap and takes one off for every bad one"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 0,
+   "caution": 2,
+   "curiosity": 1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "the warren, his kin and home, fed and supplied",
+   "a fair swap, finished with a handshake and owed nothing after, which is the only trade worth the name",
+   "a safe wall at his back"
+  ],
+  "fears": [
+   "a market-day crowd pressing round him",
+   "being taken for a thief",
+   "the warden's men clearing the back lanes"
+  ],
+  "goals": {
+   "short": [
+    "get the warren its stall at Rudloe market",
+    "persuade Wurzik to let him take the ironmonger's coin"
+   ],
+   "long": [
+    "a stall in the market square with the warren's name on it, kept by goblins, every Market"
+   ]
+  },
+  "motivation": "The warren has traded in the back lanes for three generations, and he wants it trading in the square in daylight like everyone else.",
+  "principles": [
+   "swap, don't sell, where you can",
+   "never take anything from the market that isn't thrown away or traded",
+   "a swap shaken on is finished"
+  ],
+  "strengths": [
+   "knows what anything broken is worth to someone",
+   "fearless and stubborn once a bargain starts",
+   "remembers every swap he has made"
+  ],
+  "weaknesses": [
+   "freezes in a crowd and loses his voice",
+   "cannot make himself ask for anything outright, only offer",
+   "too timid to argue with the warren's pot-keeper"
+  ],
+  "habits": [
+   "stands with his back pressed to a wall in any crowd",
+   "rolls a button between finger and thumb while he bargains",
+   "repeats every swap back as a question before he shakes on it"
+  ],
+  "humor": "quiet, sly and mostly to himself",
+  "temperament": "timid and shy in company, sly and unafraid at a bargain",
+  "social": "well liked in the warren, known to the market's back-lane traders, tongue-tied with everyone else",
+  "authority": "goes quiet, hunches, and offers something",
+  "strangers": "flinches, then offers them a swap",
+  "kin": "brings the best of every swap back to the warren's shelf first, and his mother the buttons",
+  "threatened": "drops behind his basket and backs toward the nearest drain",
+  "embarrassed": "his ears flatten right back and he looks at his feet",
+  "fortune": "swaps it for meal for the warren",
+  "public_face": "The shy little goblin in the button coat who turns up in the back lanes with a basket of junk and will swap you anything for anything.",
+  "private_self": "A goblin who wants the warren standing in daylight in the market square, and is ashamed that he is the one too frightened to stand there.",
+  "contradiction": "He has argued for three years that the warren deserves a stall in the square like any other trader, and now that the warden will grant one, he cannot face standing at it.",
+  "engine": {
+   "values": [
+    "family",
+    "profit",
+    "safety"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "offers a swap instead of a price"
+  },
+  "temperament_tags": [
+   "timid",
+   "sly"
+  ],
+  "humor_style": "self_deprecating",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "jumpy and watchful above ground, easy and chattering below"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "a stall in Rudloe's square for the warren, in daylight, every Market"
+   },
+   "immediate_concern": "the warden's terms for the stall, and the ironmonger's offer the pot-keeper has forbidden",
+   "long_term_concern": "that the warren will be cleared out of the cisterns one day for being invisible",
+   "everyday_flaw": {
+    "tag": "cowardly",
+    "text": "slips away from any crowd, even one he needs to trade with"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "will not stand up to Wurzik even when he thinks Wurzik is wrong"
+   },
+   "fear_tags": [
+    "crowds",
+    "public_humiliation"
+   ],
+   "value_tags": [
+    "community",
+    "fairness",
+    "family"
+   ],
+   "possession": "a big brass button off a town guardsman's coat, his first swap at nine years old, worn on a string round his neck",
+   "food": {
+    "favourite": "fried mushrooms from the warren's own beds in the old cistern",
+    "disliked": "soft white bread handed down to goblins as charity, which he will not eat"
+   },
+   "hobby": "sorting buttons by colour and size into a row of old tins, each with its own name",
+   "opinion": "Coin's a promise somebody else keeps for you. A swap's finished when you shake on it.",
+   "triggers": [
+    {
+     "tag": "accused_of_theft",
+     "text": "a stallholder shouting 'thief' when he comes near"
+    },
+    {
+     "tag": "pity",
+     "text": "humans giving him bread instead of trading"
+    }
+   ],
+   "boundaries": "will not take anything that has not been thrown away or traded; will not trade with someone who has called him a thief; will not go into a crowd without a wall to stand against",
+   "life_outside": "the warren's cistern halls, his tins of buttons, fried mushrooms with his mother, quiet talks with Quillit who mends the warren's nets"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "barter and valuing scrap, rope, buttons and broken tools",
+   "remembering every swap",
+   "finding a use for anything",
+   "the back lanes, middens and drains of Rudloe",
+   "seeing in the dark"
+  ],
+  "limits": [
+   "no stall, licence or standing in the market yet",
+   "goes silent and useless in a crowd",
+   "reads only tallies and simple words"
+  ]
+ },
+ "history": {
+  "biography": "Krob was born in Ropewell, the goblin warren in the old rope-walk cisterns under Rudloe market, where goblins have lived for three generations by clearing the market's middens with an old warden's leave and trading what they find. He made his first swap at nine, a scrap of tin for a guardsman's brass button, and has traded ever since: rope ends, buttons, cloth scraps and spoiled tools that the warren's tinker mends, swapped for meal, candle ends and lamp oil, seldom for coin. He is timid in a crowd and loses his voice in the square, but at a bargain he does not give an inch. For three years he has argued that the warren should trade in daylight like everyone else. This autumn Esmerine Sondrun, the market warden, agreed to a stall on her own terms, and the warren's pot-keeper Wurzik says it must be Krob who stands at it. In the same month the ironmonger Bryher Gilliot offered coin for the warren's scrap iron, and Wurzik has forbidden it.",
+  "facts": [
+   {
+    "text": "Trades scrap, buttons, rope ends and spoiled tools between the warren of Ropewell and Rudloe market, mostly by swap; the warren clears the market's middens with an old warden's leave and takes nothing that has not been thrown away or traded.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Esmerine Sondrun, Rudloe's market warden, will grant the warren a stall in the square at the standard pitch fee of four copper a day if one goblin stands at it every Market from the opening bell; Wurzik, the warren's pot-keeper, says it must be Krob.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Bryher Gilliot, an ironmonger, has offered the warren eight silver a month for all its scrap iron; Krob wants to take it to pay the stall fee, and Wurzik has forbidden coin dealings so that the warren does not come to depend on human money.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the shy goblin in the button coat who will swap you anything for anything and never cheats",
+  "resources": "a basket of stock, the warren's trading shelf, a memory for every swap, the regard of the back-lane traders",
+  "problems": [
+   "a stall he cannot face standing at",
+   "a pot-keeper who forbids coin",
+   "a market crowd"
+  ]
+ },
+ "speech": {
+  "formality": "mumbling and polite above ground, quick and chattering in the warren",
+  "vocabulary": "trader's words, swap terms and warren slang",
+  "sentence_len": "short",
+  "tempo": "halting in company, fast at a bargain",
+  "directness": "roundabout until the bargain starts, then exact",
+  "politeness": "very polite, apologetic about his own existence",
+  "humor": "quiet and self-mocking",
+  "accent": "warren goblin, clicking on the k's and dropping the h's",
+  "gestures": [
+   "holds up a button between finger and thumb",
+   "taps the side of his basket"
+  ],
+  "jargon": [
+   "a fair swap",
+   "shaken on",
+   "the shelf",
+   "midden-right",
+   "spoiled but sound"
+  ],
+  "angry": "goes stubborn and silent and will not trade",
+  "frightened": "his voice goes to a whisper and his ears flatten",
+  "excited": "talks very fast and pulls things out of his basket one after another",
+  "shifts": {
+   "authority": "a whisper and an offer",
+   "friends": "chattering and sly",
+   "family": "warren speech, fast and fond",
+   "strangers": "a flinch and a swap"
+  },
+  "samples": [
+   "Price? No, no price. Your broken shears for this coil of rope ends and three good horn buttons. Yes? Shake on it?",
+   "Four copper a day and stand there? In the square? With all of them looking? Wurzik, I can't even stand in the bread line.",
+   "Coin is quick, Wurzik, and the stall needs coin. One swap with the ironmonger, just one, and then we go back to swaps."
+  ],
+  "style": "hesitant"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His mother, a net-mender, is alive and lives in the warren, which raises its young in common; he has brothers and sisters among the warren's families and no father he knows of. He has never paired with anyone.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Wurzik of Ropewell",
+    "relation": "the warren's pot-keeper",
+    "note": "says Krob must keep the stall; forbids coin dealings"
+   },
+   {
+    "id": null,
+    "name": "Esmerine Sondrun",
+    "relation": "market warden of Rudloe",
+    "note": "will grant the warren a stall on her own terms"
+   },
+   {
+    "id": null,
+    "name": "Bryher Gilliot",
+    "relation": "ironmonger",
+    "note": "offers coin for the warren's scrap iron"
+   },
+   {
+    "id": null,
+    "name": "Quillit of Ropewell",
+    "relation": "net-mender of the warren",
+    "note": "a friend he is too shy to say more to"
+   }
+  ],
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would leave the prettiest button of the week on her net-mending stool and run",
+   "when_attracted": "his ears go flat and red and he offers her swaps for things she does not need",
+   "expectations": "someone from the warren who would not mind him being up in the market all day",
+   "openness": "gradual",
+   "boundaries": "nobody who would leave the warren; nobody who thinks a goblin should beg",
+   "jealousy": "low",
+   "marriage_interest": "open_to_it",
+   "rejection": "takes the button back, says 'fair swap', and is miserable for a month"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "the market's back lanes from first light on Market days; the midden yards and the warren's trading shelf on other days",
+  "leisure": "sorting buttons into his tins; fried mushrooms with his mother; sitting near Quillit while she mends nets",
+  "rest": "a dry niche in the warren's cistern halls under Rudloe market"
+ },
+ "hooks": [
+  "Esmerine Sondrun, Rudloe's market warden, will grant the warren of Ropewell a stall in the square at four copper a day if a goblin stands at it every Market from the opening bell, and the pot-keeper Wurzik says it must be Krob, who freezes in a crowd.",
+  "The ironmonger Bryher Gilliot has offered the warren eight silver a month for its scrap iron; Krob wants the coin to pay the stall fee, and Wurzik has forbidden coin dealings."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: patched working clothes and market scenes; nothing suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-krob-of-ropewell.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+    "environment": "a narrow back lane behind a market, stacked crates, a midden heap, a brick wall with a drain grating",
+    "pose": "standing with his back to the brick wall hugging his basket in front of him",
+    "expression": "wary, ears half back, huge yellow eyes flicking sideways",
+    "framing": "full figure, three-quarter view",
+    "lighting": "grey morning light",
+    "constraints": [
+     "patchwork coat with forty mismatched buttons",
+     "black tuft held by brass wire",
+     "long thin pointed nose"
+    ],
+    "negative": [
+     "sword",
+     "dungeon",
+     "loot sack of gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-krob-of-ropewell.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+    "environment": "an upturned barrel used as a table in the back lane, a coil of rope ends, a pair of broken shears, a human chandler's apprentice",
+    "pose": "leaning in over the barrel holding up a horn button between finger and thumb, mid-bargain",
+    "expression": "suddenly sharp and confident, one brow up",
+    "framing": "waist up, the apprentice partly in frame",
+    "lighting": "warm morning light",
+    "constraints": [
+     "rope ends and broken shears",
+     "a button held up"
+    ],
+    "negative": [
+     "coins",
+     "stealing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His barter trade in the back lanes (history.facts public, engine tic)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of patched leather over bare grey-green arms, the hemp trousers, bare feet and a cord of sorted buttons round his neck.",
+    "environment": "the warren's trading shelf in a vaulted brick cistern lit by tallow lamps, shelves of rope, scrap, tins and mended tools",
+    "pose": "laying out the day's swaps on the shelf while two other goblins look on",
+    "expression": "easy and chattering",
+    "framing": "waist up",
+    "lighting": "low warm tallow light",
+    "constraints": [
+     "other goblins in the background",
+     "mended tools"
+    ],
+    "negative": [
+     "treasure hoard",
+     "skulls"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The warren's trading shelf and his trading for the warren (abilities.skills, schedule.work).",
+    "wardrobe_change_reason": "Below ground in the warren he wears his leather jerkin and leaves the coat off (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of patched leather over bare grey-green arms, the hemp trousers, bare feet and a cord of sorted buttons round his neck.",
+    "environment": "a dry niche in the cistern halls, a row of dented tins each chalked with a name, a heap of loose buttons",
+    "pose": "sitting cross-legged sorting buttons into the tins one by one",
+    "expression": "absorbed and content",
+    "framing": "full figure seated",
+    "lighting": "a single tallow lamp",
+    "constraints": [
+     "tins of sorted buttons",
+     "a heap of loose buttons"
+    ],
+    "negative": [
+     "jewels",
+     "gold coins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of sorting buttons into named tins (living.hobby).",
+    "wardrobe_change_reason": "At home in the warren he wears the jerkin and leaves the coat off (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+    "environment": "the edge of Rudloe market square on a crowded Market day, stalls, awnings and a press of human shoppers",
+    "pose": "frozen at the mouth of a lane, basket clutched, ears flat",
+    "expression": "panicked, mouth open, no sound coming out",
+    "framing": "full figure, the crowd looming",
+    "lighting": "bright midday light",
+    "constraints": [
+     "ordinary shoppers, no named people",
+     "no one touching him"
+    ],
+    "negative": [
+     "violence",
+     "guards chasing him"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His fear of market-day crowds (personality.fears, living.fear_tags)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short sleeveless jerkin of patched leather over bare grey-green arms, the hemp trousers, bare feet and a cord of sorted buttons round his neck.",
+    "environment": "a low cistern chamber, an old goblin pot-keeper with a ladle by a big pot, a few warren goblins listening",
+    "pose": "standing in front of the pot-keeper with his hands open, ears drooping",
+    "expression": "pleading and timid",
+    "framing": "waist up, the pot-keeper partly in frame",
+    "lighting": "firelight under the pot",
+    "constraints": [
+     "the pot-keeper old and stern",
+     "no violence"
+    ],
+    "negative": [
+     "throne",
+     "crown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His argument with Wurzik over the ironmonger's coin (history.facts local, hooks).",
+    "wardrobe_change_reason": "In the warren he wears the jerkin and leaves the coat off (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The patchwork coat brushed and every button polished, a borrowed felt hat too big for him pushed back off his ears, and a pair of old shoes stuffed with rag at the toes.",
+    "environment": "a shop door with a painted sign, the market warden's house in Rudloe, a stern woman in a dark gown with a ledger at the door",
+    "pose": "standing on the step in the brushed button coat and a too-big felt hat, holding the hat brim with both hands",
+    "expression": "terrified and determined",
+    "framing": "full figure",
+    "lighting": "clear morning light",
+    "constraints": [
+     "felt hat too big for him",
+     "polished buttons"
+    ],
+    "negative": [
+     "crown",
+     "royal court"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He brushes the coat, polishes every button and borrows a hat to speak to the market warden (wardrobe.formal)."
+   },
+   {
+    "id": "npc-krob-of-ropewell.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A long patchwork coat of brown, grey and faded blue wool scraps sewn with more than forty mismatched buttons, a rope belt hung with little cloth bags, short hemp trousers, bare feet wrapped in strips of sacking, and a wicker back-basket on his shoulders.",
+    "environment": "a small plain market stall under a patched awning at the edge of Rudloe square, laid with rope, buttons and mended tools",
+    "pose": "standing behind the stall with his back pressed to a post, holding up a button to a customer",
+    "expression": "frightened and brave at once, ears half up",
+    "framing": "full figure",
+    "lighting": "bright Market morning light",
+    "constraints": [
+     "a small stall with a chalked board",
+     "ordinary customer, no named person"
+    ],
+    "negative": [
+     "guards",
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The warden's offer of a stall that he must stand at every Market (history.facts local, living.ambition)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00413"
+}

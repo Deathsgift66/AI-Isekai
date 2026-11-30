@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-gisla-colley",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:31:53+00:00",
+ "content_hash": "a6e3cf8abf478c2bdc15a6015e96bb43d58de879f3ad8ad078439556b6458a9d",
+ "contracts": {
+  "s16-general-blacksmith": "6bd22d3e2437b833a5e2797c400c4d18359b52fb14953590dbb2ff58c7a736cb"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'The Colley daughter' fix correct. Bellows arithmetic holds (4 gold = 8 payments of 5 silver, 6 left). Pair with npc-grozar-of-the-bellstone: shared smith ambition is an occupational commonplace with different obstacles; acceptable."
+  }
+ ],
+ "evidence": [
+  "reviewed_sturdy_or_muscular"
+ ],
+ "role_evidence": {
+  "s16-general-blacksmith": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Village smith running the Colley forge four years: ploughshares, farm ironwork, plough-team shoeing (facts[0], skills).",
+   "source_standard_evidence": "Adult woman apparent 36, body_build muscular, heavy forearms (reviewed_sturdy_or_muscular); capable female smith motif filling gendered_motif_women.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

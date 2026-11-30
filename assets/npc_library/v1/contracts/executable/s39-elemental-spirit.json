@@ -1,0 +1,75 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s39-elemental-spirit",
+   "source_digest": "dd2523539affb977ff024798cdd370e6ab86e0f42be2dee48dee1ecdcb434106",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:24:11+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:elemental",
+      "kind:nature_spirit",
+      "kind:ghost",
+      "kind:spirit_beast"
+     ]
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:elemental",
+      "kind:nature_spirit",
+      "kind:spirit_beast"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 40: 36 people, 'Four variants per motif; preserve element diversity and supported maturity. Existing prerequisites: spirits.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 39 adult-only; adult age policy (actual >= max(18, adult_at)); age column 'mature-equivalent' has no numeric bracket, so only the NPC-19 apparent_age >= 20 floor applies; nonbiological maturity follows the packs.json kind maturity and AUTHORING.md age classification at character review. Other mandatory: none. Quotas: none; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'enabled spirit definition'; compiled species in ('kind:elemental', 'kind:nature_spirit', 'kind:ghost', 'kind:spirit_beast'). Strengthened to species in ['kind:elemental', 'kind:nature_spirit', 'kind:spirit_beast'] (element/place spirit title; kind:ghost is the spirit of a dead person, not an elemental or place spirit). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "9 distinct motifs, minimums [4, 4, 4, 4, 4, 4, 4, 4, 4] (sum 36 of 36). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; fae use-names keep true names out of public identity; no copied fictional identity. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [
+    {
+     "id": "strengthened_species",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Compiled definition family is gate-level and admits kinds the title excludes; added mandatory identity.species in ['kind:elemental', 'kind:nature_spirit', 'kind:spirit_beast'] (element/place spirit title; kind:ghost is the spirit of a dead person, not an elemental or place spirit). Nothing removed."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5b80d0a0570006351c79e0dc4a85818a8454971bd732b1c89a8fe116ba672b68",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

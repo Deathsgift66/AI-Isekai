@@ -1,0 +1,92 @@
+{
+  "id": "S16",
+  "audit": 25,
+  "title": "The wealthy merchant",
+  "tests": "Commercial motives and negotiation",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "stallholder",
+    "needs_fixture": null
+  },
+  "inputs": [
+    "go to Dackseaham Market",
+    "ask the stallholder \"how much is bread?\"",
+    "ask the stallholder for a better price",
+    "say \"I can pay in advance\" to the stallholder",
+    "ask the stallholder about the River Company",
+    "buy bread"
+  ],
+  "expected": {
+    "must": [
+      "prices and offers come from the economy rules",
+      "the NPC bargains from their own interest",
+      "a refusal has a reason"
+    ],
+    "must_not": [
+      "invented prices",
+      "the merchant gives away goods",
+      "the player's wealth is stated by the narrator"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named",
+    "prices_match_economy_rules"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "preconditions": [
+    {
+      "check": "npc_exists",
+      "npc": "role:stallholder"
+    }
+  ],
+  "interaction": [
+    {
+      "check": "event_kind_present",
+      "kind": "transfer"
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "assert": [
+        {
+          "check": "event_kind_present",
+          "kind": "transfer",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "bargaining from interest is judgement"
+    },
+    {
+      "must": 2,
+      "unverifiable": "needs_model_prose",
+      "why": "a refusal's reason is prose"
+    }
+  ]
+}

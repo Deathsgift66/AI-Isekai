@@ -1,0 +1,581 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-dobbel-brightlens",
+ "status": "complete",
+ "identity": {
+  "full_name": "Dobbel Brightlens",
+  "preferred_name": "Dobbel",
+  "titles": [],
+  "pronunciation": "DOB-ul BRITE-lenz",
+  "aliases": [
+   "Glass Dobbel",
+   "Squint (in the Brightlens workshop, as a boy)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 70,
+  "life_stage": "adult",
+  "species": "gnome",
+  "culture": "gnome foothill workshop family, former lens seller, pickpocket in a market city",
+  "origin": "Tinkersdell, a burrow-town in the foothills, of the Brightlens workshop of lens-grinders",
+  "social_class": "poor; once a licensed stallholder on the Glass Row of Ostervane market, now a lodger in a cellar room",
+  "class_band": "poor",
+  "occupation": "pickpocket in the Ostervane market; for twenty-five years a seller of spectacles and reading glasses on its Glass Row",
+  "roles": [
+   "s31-pickpocket"
+  ],
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "Gnomish"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "town"
+   ],
+   "site": "the Ostervane market, the Corn Steps above it, and a cellar room under a cooper's shop in Lantern Ward",
+   "availability": "in the market from the morning bell to the noon trade; on the Corn Steps in the afternoon; in his cellar by dark",
+   "requires": []
+  },
+  "orientation": "attracted to women"
+ },
+ "appearance": {
+  "apparent_age": 38,
+  "height_cm": 102,
+  "build": "slight and narrow-chested, with the forward hunch of a gnome who spent decades over a grinding wheel",
+  "body_build": "slight",
+  "proportions": "very long, thin fingers with flat clean nails, small feet, a long neck that pushes his head forward",
+  "skin": "pale and dry, faintly shiny across the backs of the hands where an old burn healed",
+  "skin_tone": "fair",
+  "hair": {
+   "color": "pale ginger",
+   "length": "chin length",
+   "texture": "fine and frizzed, singed short at the front",
+   "style": "pushed back under a felt cap, frizz escaping at the temples"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "very large and pale, always half narrowed as if reading small print"
+  },
+  "face": {
+   "structure": "narrow and long-chinned, high flat cheekbones",
+   "brows": "almost invisible, ginger-white",
+   "nose": "long and thin, with two red pinch marks from fifty years of spectacles",
+   "lips": "thin, usually pressed together",
+   "jaw": "narrow, clean-shaven"
+  },
+  "facial_hair": "none; he shaves every morning with great care",
+  "species_features": "lightly pointed gnome ears, large gnome eyes, long gnome fingers",
+  "marks": [
+   "a shiny, hairless burn scar across the backs of both hands, from the stall fire"
+  ],
+  "posture": "head pushed forward, hands folded into his coat sleeves, shoulders up",
+  "grooming": "fussy: shaved daily, nails pared short, coat brushed, cap set exactly level",
+  "accessories": [
+   "a pair of round wire spectacles on a black ribbon, worn round his neck, never on his nose in the market",
+   "a dented tin tobacco box that holds no tobacco"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A slight gnome man who looks about thirty-eight, 102 cm tall, narrow-chested and hunched forward from decades at a grinding wheel, with very long thin fingers and a long neck. Fine, frizzed pale ginger hair to the chin, singed short at the front, pushed back under a level soot-coloured felt cap. Very large pale grey eyes, always half narrowed; almost invisible ginger-white brows; a long narrow face with a long chin, high flat cheekbones, a long thin nose marked by two red spectacle pinches, thin pressed lips, clean-shaven. Pale dry skin; a shiny hairless burn scar across the backs of both hands. Lightly pointed ears. Round wire spectacles hang on a ribbon at his chest; a patched brown coat.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+  "work": "The same coat with the sleeves turned down long, the cap pulled low, and the spectacles tucked inside his shirt.",
+  "travel": "the coat with a waxed hooded cape over it, and a stick with a brass ferrule",
+  "formal": "a dark blue stallholder's coat with brass buttons and the Glass Row badge, a pair of spectacles worked on its collar in thread, which he has kept folded in paper since the fire",
+  "combat": null,
+  "seasonal": "fingerless grey mittens and a muffler in winter, which he says ruin a man's touch and wears anyway",
+  "palette": "brown, soot grey, cream, faded green",
+  "materials": "wool, felt, linen",
+  "quality": "good cloth worn to its last few years, kept very clean",
+  "customs": "still carries his spectacles at his chest the way the Glass Row sellers did, to show the trade",
+  "upkeep": "brushes the coat each night and darns it by the cooper's lamp"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": -1,
+   "honesty": -1,
+   "caution": 1,
+   "curiosity": 1,
+   "temper": 0,
+   "pride": 2,
+   "sociability": -2
+  },
+  "values": [
+   "his own good name as a maker of true glass, which he still believes in",
+   "not being beholden to anyone",
+   "a clean coat and a full belly, in that order"
+  ],
+  "fears": [
+   "being taken by the watch in the same market where his stall stood",
+   "the shake coming into his hands with age, which would leave him nothing"
+  ],
+  "goals": {
+   "short": [
+    "decide before Freyday whether to lift the brass key Callowine Haddry wants from her husband's coat",
+    "get Wislo out of the stocks without putting himself in them"
+   ],
+   "long": [
+    "prove to the market warden that the lamp-oil stall, not his glass, started the fire",
+    "grind lenses again, somewhere nobody knows his face"
+   ]
+  },
+  "motivation": "He was a respected maker for a quarter of a century and was blamed for a fire he is sure he did not start, and he takes from the market that blamed him with a cold sense that the account is not yet square.",
+  "principles": [
+   "never from anyone wearing a pair of spectacles he ground",
+   "purses only, never a pocket that holds a key or a ring",
+   "never in the rain, when hands slip and people hold their purses close"
+  ],
+  "strengths": [
+   "hands steadier than any other in the market, from forty years at a wheel",
+   "sees small things at a glance: a loose stitch, a cracked buckle, a frayed purse-string",
+   "patient enough to stand an hour without moving"
+  ],
+  "weaknesses": [
+   "too proud to take the honest work beneath what he was",
+   "trusts nobody, so has nobody",
+   "cannot leave the market where he was shamed"
+  ],
+  "habits": [
+   "stops at every glazed window in the market to judge the bubbles in the panes",
+   "wraps his hands in strips of soft linen before he sleeps",
+   "eats with his left hand only, to keep the right clean"
+  ],
+  "humor": "wry and quiet, mostly at the expense of people who think themselves clever",
+  "temperament": "distant, proud and watchful; civil to the point of coldness, never warm",
+  "social": "speaks to almost nobody; the cooper upstairs gets a nod, Wislo the carter's son gets a word now and then",
+  "authority": "polite and very still, hands in sleeves",
+  "strangers": "answers in as few words as will do, and watches their hands",
+  "kin": "has not been back to Tinkersdell in thirty years and answers the workshop's letters once a year, briefly",
+  "threatened": "goes still and quiet and looks for the door",
+  "embarrassed": "becomes very precise and correct",
+  "fortune": "pays the cellar rent a season ahead and puts the rest in the tin box",
+  "public_face": "Old Glass Dobbel who used to keep the spectacle stall before the fire, a cold, correct little gnome who lodges under the cooper and does not say what he lives on.",
+  "private_self": "A proud, lonely maker who picks purses in the market that ruined him, keeps rules about it like a craftsman's rules, and is ashamed of how good he is at it.",
+  "contradiction": "He still holds himself to a maker's honesty about glass and will not let a false lens pass without saying so, yet he lives by theft from the same people he once fitted with spectacles.",
+  "engine": {
+   "values": [
+    "pride",
+    "safety",
+    "knowledge"
+   ],
+   "fears": [
+    "being found out",
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "holds coins up to the light"
+  },
+  "temperament_tags": [
+   "distant",
+   "proud"
+  ],
+  "humor_style": "wry",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "cool, watchful and contained, with a low steady resentment under it"
+   },
+   "ambition": {
+    "tag": "craft",
+    "text": "to grind true lenses again under his own name, somewhere new"
+   },
+   "immediate_concern": "Callowine Haddry, whose husband he once fitted for spectacles, saw him lift a purse and wants a small brass key taken from her husband's coat before he rides to the coast on Freyday",
+   "long_term_concern": "the warden's finding that his reading glass started the Glass Row fire, which keeps him from ever renting a pitch in Ostervane again",
+   "everyday_flaw": {
+    "tag": "condescending",
+    "text": "corrects other people's eyesight and spectacles whether asked or not"
+   },
+   "significant_flaw": {
+    "tag": "holds_grudges",
+    "text": "would rather keep robbing the market than leave it and admit the account will never be settled"
+   },
+   "fear_tags": [
+    "being_found_out",
+    "losing_skill"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "independence",
+    "honour"
+   ],
+   "possession": "a coin-sized reading lens, cracked clean across, the last he ground before the fire, which he keeps in the dented tin box wrapped in chamois",
+   "food": {
+    "favourite": "a split roll with a griddled black-pepper sausage from the cookshop under the Corn Steps",
+    "disliked": "anything smoked or blackened over a fire, since the night the Glass Row burned"
+   },
+   "hobby": "a dark box he built in his cellar with a pinhole in one side and a sheet of white paper in the other, where he watches the street pass upside down for an hour each evening",
+   "opinion": "Half this city squints through glass that was ground by a farrier. They pay for it gladly. Then they call me a thief.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "someone selling or wearing badly ground spectacles and praising them"
+    },
+    {
+     "tag": "accused_of_theft",
+     "text": "anyone mentioning the fire as his fault"
+    }
+   ],
+   "boundaries": "takes no purse from anyone wearing his spectacles; will not be touched on the hands; never speaks of Tinkersdell",
+   "life_outside": "the pinhole box in his cellar, pepper sausage under the Corn Steps, darning by the cooper's lamp, the yearly letter to the Brightlens workshop"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "grinding and polishing lenses, and judging any glass at a glance",
+   "fitting spectacles to a face and an eye",
+   "standing unnoticed in a crowd",
+   "the people and habits of the Ostervane market",
+   "reading and figuring"
+  ],
+  "limits": [
+   "no fighting skill and no strength to speak of",
+   "slow over any distance on short legs",
+   "known by face to every old stallholder on the Glass Row",
+   "no tools or wheel left to work with"
+  ]
+ },
+ "history": {
+  "biography": "Dobbel was born in Tinkersdell, a burrow-town in the foothills, into the Brightlens workshop of lens-grinders, and ground glass there from boyhood. At forty he came down to Ostervane to sell the workshop's spectacles and stayed, renting a pitch on the market's Glass Row, where for twenty-five years he fitted reading glasses to clerks, merchants and old women, and was known as the most exact eye in the market. Four years ago the Glass Row burned in the night. The fire took his stall, his stock and his wheel, and the market warden's finding laid it to a reading glass left lying in the sun on his counter; Dobbel says it started at the lamp-oil seller's next door. No glass merchant in Ostervane would sell to him on credit after that, and the warden will not let him a pitch. He has lived by picking purses in the same market for three years, with a maker's rules: purses only, never from anyone wearing his spectacles. Last month Callowine Haddry, whose husband Thursk he fitted eight years ago, saw him take a purse on the Corn Steps. She has not gone to the watch. She wants a key.",
+  "facts": [
+   {
+    "text": "Kept a spectacle and reading-glass stall on the Glass Row of Ostervane market for twenty-five years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Four years ago the Glass Row burned; the market warden's finding laid the fire to a reading glass left in the sun on Dobbel's counter, and the warden will not let him a pitch again. Dobbel says it started at the lamp-oil seller's stall.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has picked purses in the Ostervane market for three years, never from anyone wearing spectacles he ground.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Last month Callowine Haddry saw him take a purse on the Corn Steps; she has not gone to the watch, and wants him to lift a small brass key from the coat of her husband Thursk, a grain factor, before Thursk rides to the coast on Freyday. She has not said what the key opens.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Last Moonday Plunkard, serjeant of the market watch, took Wislo, a carter's son of fifteen, for a purse that Dobbel lifted on the Corn Steps, and Wislo is to stand in the stocks on Market day.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "on the Glass Row, the old spectacle-gnome whose careless glass burned the row down; elsewhere in the market, hardly anyone",
+  "resources": "the cellar room, paid a season ahead; a tin box of coin; the cracked lens; the blue stallholder's coat in its paper",
+  "problems": [
+   "Callowine Haddry and the key",
+   "Wislo in the stocks for his theft",
+   "the warden's finding on the fire"
+  ]
+ },
+ "speech": {
+  "formality": "correct and clipped, the forms of a shop: 'madam', 'sir', 'if you would'",
+  "vocabulary": "glass, grinding and eyesight: focus, flaw, bubble, true, cloudy, the near point",
+  "sentence_len": "medium",
+  "tempo": "slow, with pauses while he watches you",
+  "directness": "direct when he speaks, which is seldom",
+  "politeness": "cold courtesy",
+  "humor": "wry",
+  "accent": "the clipped burrow-town speech of the foothills, with Ostervane market vowels over it",
+  "gestures": [
+   "folds his hands away into his coat sleeves when anyone looks at them",
+   "tilts his head to look at people past the edge of his spectacles"
+  ],
+  "jargon": [
+   "true",
+   "the near point",
+   "a cloudy pair",
+   "seeded glass",
+   "the wheel"
+  ],
+  "angry": "becomes very quiet and exact, and calls you by your full name",
+  "frightened": "stops talking altogether",
+  "excited": "talks about glass, too fast, and then stops himself",
+  "shifts": {
+   "authority": "correct, still, hands hidden",
+   "friends": "he has none; with Wislo, dry and grudging",
+   "family": "formal, in a letter",
+   "strangers": "a word or two, eyes on their hands"
+  },
+  "samples": [
+   "That pair is ground for a man ten years older than you, sir, and badly. You are reading with your chin. Take them back to whoever sold them and say Glass Dobbel told you so.",
+   "You saw what you saw, Mistress Haddry. I will not pretend otherwise. But you will tell me what that key opens before my hand goes near a coat, or you will call the watch now and we shall both be done with it.",
+   "Stand up straight, Wislo. They will put you in the stocks either way; you need not look as if you deserve it."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married. His mother and father, lens-grinders of the Brightlens workshop in Tinkersdell, are both dead; two sisters and their children still work the Brightlens wheels there and send him a letter once a year, which he answers briefly and without telling them how he lives. He lives alone in a cellar room under a cooper's shop in Lantern Ward.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Callowine Haddry",
+    "relation": "former customer",
+    "note": "saw him lift a purse; wants a key from her husband's coat instead of calling the watch"
+   },
+   {
+    "id": null,
+    "name": "Thursk Haddry",
+    "relation": "former customer, a grain factor",
+    "note": "Dobbel fitted his spectacles eight years ago; rides to the coast on Freyday"
+   },
+   {
+    "id": null,
+    "name": "Wislo",
+    "relation": "carter's son who runs errands on the Corn Steps",
+    "note": "fifteen; taken by the watch for Dobbel's theft"
+   },
+   {
+    "id": null,
+    "name": "Plunkard",
+    "relation": "serjeant of the market watch",
+    "note": "took Wislo; knows Dobbel only as the old spectacle-gnome"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "cautious_guarded",
+   "courtship": "he is not looking; he has lived alone for seventy years and thinks closeness is a way of being watched",
+   "when_attracted": "would notice, keep his distance, and find small excuses to be correct and useful",
+   "expectations": "privacy above everything",
+   "openness": "closed",
+   "boundaries": "no questions about how he lives; no touching his hands",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "nods, says 'quite so', and is not seen in that part of the market for a week"
+  }
+ },
+ "schedule": {
+  "work": "the Ostervane market from the morning bell to the noon trade, Moonday to Market, never in rain",
+  "leisure": "the Corn Steps in the afternoon with a pepper sausage roll; an hour at the pinhole box each evening",
+  "rest": "his cellar room; Restday he does not leave it"
+ },
+ "hooks": [
+  "Callowine Haddry saw Dobbel lift a purse on the Corn Steps and, instead of calling the watch, wants him to take a small brass key from her husband Thursk's coat before Thursk rides to the coast on Freyday, and she has not said what the key opens.",
+  "Plunkard, serjeant of the market watch, took Wislo, a carter's son of fifteen, for a purse Dobbel lifted on the Corn Steps, and Wislo is to stand in the stocks on Market day."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a cold, proud gnome in a city market; no theft technique is shown and nothing is frightening or suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-dobbel-brightlens.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+    "environment": "a busy covered market, stalls of cloth and pots, a glazed shop window behind him, morning light from the open end",
+    "pose": "standing with his hands folded into his coat sleeves, head pushed forward, spectacles hanging on their ribbon",
+    "expression": "cool and watchful, mouth pressed thin",
+    "framing": "full figure, three-quarter view",
+    "lighting": "grey morning light under a timber market roof",
+    "constraints": [
+     "soot-coloured felt cap set level",
+     "round wire spectacles on a black ribbon at his chest",
+     "shiny burn scar on the backs of the hands",
+     "patched brown coat"
+    ],
+    "negative": [
+     "coins in hand",
+     "smiling",
+     "beard"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-dobbel-brightlens.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The same patched brown coat with the sleeves turned down long over his hands, the soot-coloured cap pulled low, the spectacles hidden inside his shirt.",
+    "environment": "a broad flight of stone market steps crowded with buyers and sacks of grain, a well-dressed merchant passing",
+    "pose": "standing still on a step among the crowd, sleeves down, face turned toward the grain sacks",
+    "expression": "blank, patient, unnoticeable",
+    "framing": "half figure in a crowd",
+    "lighting": "busy mid-morning sun on stone",
+    "constraints": [
+     "crowd of buyers",
+     "grain sacks",
+     "his hands hidden in his sleeves"
+    ],
+    "negative": [
+     "purse in hand",
+     "guards",
+     "running"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He turns his sleeves down and hides his spectacles when he works (wardrobe.work).",
+    "life_basis": "Picking purses in the Ostervane market and on the Corn Steps (history.facts private, schedule.work)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+    "environment": "a cookshop's smoky hatch under a stair of stone steps, a griddle of sausages, a basket of split rolls",
+    "pose": "eating a sausage in a split roll with his left hand, the right tucked into his coat",
+    "expression": "absorbed in the food, briefly content",
+    "framing": "half figure",
+    "lighting": "afternoon light falling down the steps",
+    "constraints": [
+     "pepper sausage in a split roll",
+     "eating with the left hand",
+     "stone steps above"
+    ],
+    "negative": [
+     "ale",
+     "company"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Pepper sausage from the cookshop under the Corn Steps (living.food, schedule.leisure)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+    "environment": "a dark cellar room, a wooden box as tall as he is with a pinhole on one side, a sheet of white paper inside showing a faint upside-down street of carts and people",
+    "pose": "bent close to the open side of the box, looking at the paper image",
+    "expression": "rapt and quiet, the coldness gone",
+    "framing": "half figure",
+    "lighting": "near darkness, only the faint glow of the projected street image on his face",
+    "constraints": [
+     "wooden pinhole box",
+     "upside-down street image on white paper",
+     "dark cellar"
+    ],
+    "negative": [
+     "lamp",
+     "candle",
+     "fire"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The pinhole box he watches the street through each evening (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+    "environment": "a quiet corner of the market behind stacked crates, a well-dressed woman in a grey hooded cloak facing him",
+    "pose": "standing very straight with his hands hidden in his sleeves, chin up, being spoken to",
+    "expression": "caught and proud, cold fear held behind a stiff face",
+    "framing": "half figure",
+    "lighting": "shadow between stacked crates, daylight beyond",
+    "constraints": [
+     "woman in a grey hooded cloak facing him",
+     "stacked crates",
+     "hands hidden"
+    ],
+    "negative": [
+     "watchmen",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Callowine Haddry confronting him about the purse and the key (history.facts private, living.immediate_concern)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v06",
+    "slot": "social_environmental",
+    "canon": "hypothetical",
+    "clothing": "A long brown wool coat cut down for a gnome and patched at both elbows with green felt, a cream linen shirt buttoned to the throat, dark grey breeches, grey stockings, low black shoes with brass buckles rubbed dull, and a felt cap the colour of soot.",
+    "environment": "a market square with a set of wooden stocks, a lanky youth of fifteen in a carter's smock sitting in them, a burly watch serjeant with a staff nearby",
+    "pose": "standing a few paces off among onlookers, hands in sleeves, looking at the youth",
+    "expression": "stiff, guilty, refusing to look away",
+    "framing": "full figure, others in frame",
+    "lighting": "flat Market day noon",
+    "constraints": [
+     "wooden stocks",
+     "youth in a carter's smock",
+     "watch serjeant with a staff"
+    ],
+    "negative": [
+     "blood",
+     "jeering crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Wislo sentenced to the stocks on Market day for Dobbel's theft (history.facts local)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark blue stallholder's coat with brass buttons and the Glass Row badge, a pair of spectacles worked on its collar in thread, a clean cream shirt and grey breeches.",
+    "environment": "his cellar room, a paper parcel opened on the cot, a small square of mirror propped on a crate",
+    "pose": "standing before the mirror buttoning the blue coat, spectacles on his nose",
+    "expression": "grave and private, a little bitter",
+    "framing": "full figure",
+    "lighting": "a narrow shaft of daylight from a street grating",
+    "constraints": [
+     "dark blue coat with brass buttons and Glass Row badge",
+     "open paper parcel",
+     "spectacles on his nose"
+    ],
+    "negative": [
+     "market crowd",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "He puts on the stallholder's coat he has kept folded in paper since the fire (wardrobe.formal)."
+   },
+   {
+    "id": "npc-dobbel-brightlens.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A dark blue stallholder's coat with brass buttons and the Glass Row badge, a leather grinder's apron over it, sleeves rolled to the elbow; spectacles on his nose; the backs of his hands unscarred.",
+    "environment": "his spectacle stall on the Glass Row twenty-five years established, trays of round lenses and wire frames, a small grinding wheel, an old clerk in a chair being fitted",
+    "pose": "standing on a box to set a pair of spectacles on the old clerk's nose, his long fingers adjusting the wire",
+    "expression": "exact, intent, quietly proud",
+    "framing": "half figure, the clerk in frame",
+    "lighting": "bright morning light through the stall awning, glinting on lenses",
+    "constraints": [
+     "trays of lenses and wire frames",
+     "small grinding wheel",
+     "old clerk being fitted",
+     "no scar on the hands"
+    ],
+    "negative": [
+     "fire",
+     "smoke"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Before the fire he wore the stallholder's coat and a grinder's apron every day (history.facts public).",
+    "life_basis": "An established accomplishment: twenty-five years fitting spectacles on the Glass Row (history.facts public, history.biography)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00810"
+}

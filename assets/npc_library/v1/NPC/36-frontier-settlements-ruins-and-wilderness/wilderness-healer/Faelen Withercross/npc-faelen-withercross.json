@@ -1,0 +1,581 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-faelen-withercross",
+ "status": "complete",
+ "identity": {
+  "full_name": "Faelen Withercross",
+  "preferred_name": "Faelen",
+  "titles": [],
+  "pronunciation": "FAY-len WITH-er-kross",
+  "aliases": [
+   "the circuit man",
+   "Withercross of the woods"
+  ],
+  "pronoun": "he",
+  "culture": "wood elf mother, raised between a forest band and a charcoal camp, circuit healer of the woods",
+  "origin": "born at the Brackenhurst charcoal camps to a human collier and a wood elf herb-gatherer of the Hollowbeech band; winters at the camp, summers with the band",
+  "social_class": "poor; paid in eggs, firewood, a day's work or nothing",
+  "occupation": "circuit healer of the Brackenhurst woods: walks a round of six charcoal camps, three hermitages and five woodcutters' huts every sixteen days, treating cuts, burns, fevers and adder bites",
+  "engine_role": null,
+  "faction": null,
+  "languages": [
+   "Common",
+   "the wood elven speech of his mother's band",
+   "the colliers' cant of the Brackenhurst camps"
+  ],
+  "tier": "named",
+  "age_class": "long_lived",
+  "placement": {
+   "settlements": [
+    "wilderness",
+    "frontier"
+   ],
+   "site": "the paths of the Brackenhurst woods between its charcoal camps, hermitages and woodcutters' huts; his own bark-roofed lean-to at the main camp",
+   "availability": "on the circuit sixteen days in every eighteen; two days at his lean-to by the main charcoal camp, making up salves",
+   "requires": []
+  },
+  "gender": "male",
+  "age": 52,
+  "life_stage": "adult",
+  "species": "half_elf",
+  "entity_class": "humanoid",
+  "class_band": "poor",
+  "roles": [
+   "s36-wilderness-healer"
+  ]
+ },
+ "appearance": {
+  "height_cm": 176,
+  "build": "lean and stringy, long in the arm, slightly stooped from the pack",
+  "body_build": "lean",
+  "proportions": "long arms and big knuckled hands, narrow hips, a long neck held forward",
+  "skin": "light olive, weathered and darkened by charcoal smoke, deeply lined round the eyes and mouth",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "dark brown with grey at the temples",
+   "length": "short",
+   "texture": "coarse and straight",
+   "style": "hacked short with a knife, sticking up at the crown"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "narrow and deep-set under a jutting brow, permanently screwed up as if against smoke"
+  },
+  "face": {
+   "structure": "long and bony, with hollow cheeks and a long upper lip",
+   "brows": "heavy dark brows grown together over the nose",
+   "nose": "long and thin, a little bent to the left",
+   "lips": "a thin mouth pulled down at the corners",
+   "jaw": "long and narrow"
+  },
+  "facial_hair": "a sparse, patchy dark beard he trims with the same knife every few weeks",
+  "grooming": "washes his hands and forearms in running water a dozen times a day; does nothing else to himself that he can avoid",
+  "species_features": "half-elf: ears lightly pointed, features finer than a collier's under the weathering, a beard that never grows in thick",
+  "marks": [
+   "two small white puncture scars on the back of his right wrist from an adder he was too slow with at twenty",
+   "a shiny burn scar across the left forearm from a collapsing charcoal clamp in boyhood"
+  ],
+  "posture": "stands stooped forward under the pack, head pushed out, as if already looking for the wound",
+  "accessories": [
+   "a lancet and probe in a hinged case of burnt oak",
+   "three stoppered horns of salve at his belt",
+   "an ash staff"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A lean, stringy half-elf man who looks about forty-six, 176 cm, long-armed and slightly stooped, with big knuckled hands. Light olive skin weathered and darkened by charcoal smoke, deeply lined round the eyes. Coarse dark brown hair hacked short and greying at the temples, ears lightly pointed. Narrow deep-set hazel eyes screwed up under heavy dark brows that meet over a long, thin, slightly bent nose; a long, hollow-cheeked, bony face, a thin mouth pulled down at the corners and a sparse patchy beard. A shiny burn scar crosses his left forearm. He wears a smoke-darkened leather jerkin and carries a heavy canvas pack and an ash staff.",
+  "apparent_age": 46,
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+  "work": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+  "travel": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+  "formal": "a clean undyed shirt and the jerkin brushed, with his mother's leaf cord, for the midsummer visit to her band",
+  "combat": null,
+  "seasonal": "a hooded oilskin cape over the pack in rain, and a sheepskin jerkin under the leather one from the Lamp Vigil to Thaw Day",
+  "palette": "smoke brown, undyed grey, ash and soot",
+  "materials": "leather, coarse wool, canvas, oilskin",
+  "quality": "old, patched and smoke-stained; the boots and the pack are the only things he looks after",
+  "customs": "colliers' dress, with a band-woven leaf cord round the left wrist from his mother's people that he has never taken off",
+  "upkeep": "greases the boots every second night and lets the rest go until it falls apart"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 0,
+   "curiosity": 0,
+   "temper": 1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "caring for whoever is hurt on the circuit, whatever they can pay",
+   "going his own free way through the woods",
+   "knowing a plant by what it does, not what it is called"
+  ],
+  "fears": [
+   "the circuit being taken from him and walked badly",
+   "being too slow with a bite again"
+  ],
+  "goals": {
+   "short": [
+    "get Sister Tryphena through the summer without either of them walking off",
+    "decide on Edgytha Tallant's offer"
+   ],
+   "long": [
+    "teach one collier's child his mother's plants and his father's burns before his knees give out"
+   ]
+  },
+  "motivation": "The woods are the one place where being half of two peoples has never mattered, and the work is how he belongs in them.",
+  "principles": [
+   "the wound first, the name after",
+   "take what is given and never ask for more",
+   "never promise a cure"
+  ],
+  "strengths": [
+   "twenty-two years of burns, crush injuries, fevers and adder bites in the woods",
+   "knows every plant on the circuit and when to cut it",
+   "walks thirty miles of forest path in a day with a full pack"
+  ],
+  "weaknesses": [
+   "rude to anyone who wastes his time, including the sick",
+   "cannot explain why a remedy works, only that it does",
+   "will not take help, advice or money he has not earned"
+  ],
+  "habits": [
+   "washes his hands in the nearest running water before and after he touches a wound, frost or not",
+   "walks the circuit sunwise so that he reaches the Cold Spring hermitage on Restday",
+   "ties a sprig of whatever herb he left on his last visit to the hut's door-latch, and checks next time round whether it was used"
+  ],
+  "humor": "flat and rare; says the obvious thing in a tone that makes it funny",
+  "temperament": "gruff, impatient and blunt; honest to the point of insult; steady with pain and blood, short with talk",
+  "social": "known and expected at every camp and hut in Brackenhurst; respected more than liked; the hermits like him best",
+  "authority": "does not take orders and does not argue; walks off",
+  "strangers": "asks where it hurts before he asks their name, and leaves if nothing does",
+  "kin": "spends his two days at the main camp sitting with his deaf father; walks to his mother's band at midsummer and says little there",
+  "threatened": "stands his ground with the staff held crosswise and says exactly what he will do next",
+  "embarrassed": "rubs the back of his neck hard and changes the subject to someone's wound",
+  "fortune": "buys salve fat, linen and a new pair of boots, in that order",
+  "public_face": "The circuit man of the Brackenhurst woods: rude, reliable and always on the path, who will lance your boil before he says good day.",
+  "private_self": "A man who has never felt he belonged at the camp or in the band, and who made the path between them into his home.",
+  "contradiction": "He tells Sister Tryphena that names and reasons do not matter, only what works, yet he cannot bear to hear his mother's remedies called superstition and argues for them by their names and reasons every night.",
+  "engine": {
+   "values": [
+    "mercy",
+    "freedom",
+    "knowledge"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "asks where it hurts before your name"
+  },
+  "temperament_tags": [
+   "gruff",
+   "serious"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "irritable",
+    "text": "short-tempered and preoccupied, easiest on the path between stops"
+   },
+   "ambition": {
+    "tag": "legacy",
+    "text": "to find one collier's child with the hands for it and teach them his mother's plants and his father's burns before his knees go"
+   },
+   "immediate_concern": "Sister Tryphena on the path with him all summer, and the ironmaster's offer",
+   "long_term_concern": "his knees, and who will walk the circuit after him",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "tells people exactly what is wrong with them, in front of their families"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "would rather lose the circuit than change one remedy on someone else's say-so"
+   },
+   "fear_tags": [
+    "poverty",
+    "being_replaced"
+   ],
+   "value_tags": [
+    "compassion",
+    "independence",
+    "nature"
+   ],
+   "possession": "a lancet and probe in a hinged case his father cut from a burnt-oak offcut at the main camp and lined with fleece",
+   "food": {
+    "favourite": "the colliers' burnt-acorn brew, boiled black in a tin can at the edge of a charcoal clamp and drunk scalding with a lump of dark sugar",
+    "disliked": "the honey-sweet wafers of his mother's band, because they were what she gave him every autumn when she sent him back to the camp"
+   },
+   "hobby": "riddles with the old hermit at Cold Spring, one put each way every visit for twenty years, the unanswered ones scratched on the hermitage door",
+   "opinion": "A remedy that works is not superstition because you cannot say why.",
+   "triggers": [
+    {
+     "tag": "condescension",
+     "text": "being talked down to about his remedies by someone with a temple certificate"
+    },
+    {
+     "tag": "waste",
+     "text": "salve or linen thrown away half used"
+    }
+   ],
+   "boundaries": "never takes money a family needs; will not treat anyone who is drunk and swinging; will not promise a cure; does not talk about his parents' marriage",
+   "life_outside": "his deaf father at the main camp, the riddle at Cold Spring, his mother's band at midsummer, his lean-to and his salves"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "treating burns, crush injuries, cuts and adder bites",
+   "setting simple fractures and lancing boils",
+   "gathering and preparing woodland herbs and salves",
+   "reading fever and its turn",
+   "finding his way through any part of Brackenhurst in the dark"
+  ],
+  "limits": [
+   "no healing magic of any kind",
+   "no training in surgery beyond lancing and splinting",
+   "cannot read or write beyond his name",
+   "his salves run short by late winter every year"
+  ]
+ },
+ "history": {
+  "biography": "Faelen was born fifty-two years ago at the Brackenhurst charcoal camps to Cordelin Withercross, a collier, and Faewyth of the Hollowbeech, a wood elf herb-gatherer whose band summers in the deep woods to the north. He spent his winters at the camp with his father and his summers with his mother's band, and learned burns and crushed fingers from the one and plants from the other. At twenty he was bitten by an adder he was too slow with and lay three days in his mother's camp. At thirty he began to walk between the people of the woods who had no healer, and for twenty-two years he has walked the same circuit every sixteen days: six charcoal camps, three hermitages and five woodcutters' huts, taking eggs, firewood, a day's splitting or nothing. His father is eighty-one, deaf, and still lives at the main camp; his mother is still with her band. This spring the temple at Tolliburn sent Sister Tryphena, a temple healer, to walk the circuit with him and learn it, and pays him two silver a month to teach her; she calls his adder poultice and his ash-water wash superstition, and at Harvest Home she reports to the temple whether it should take the circuit over. The ironmaster Edgytha Tallant, who holds the charcoal camps, has offered him three silver a month to stay at the main camp as its healer only.",
+  "facts": [
+   {
+    "text": "Has walked the Brackenhurst circuit every sixteen days for twenty-two years: six charcoal camps, three hermitages and five woodcutters' huts, taking whatever people can give.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The temple at Tolliburn sent Sister Tryphena to walk the circuit with him and learn it this spring, and pays him two silver a month to teach her; she calls his adder poultice and ash-water wash superstition.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "At Harvest Home Sister Tryphena reports to the temple at Tolliburn whether the temple should take the Brackenhurst circuit over.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Edgytha Tallant, the ironmaster who holds the Brackenhurst charcoal camps, has offered him three silver a month to stay at the main camp as its healer only, which would leave the hermitages and woodcutters' huts unvisited; she wants his answer by the Reaping Fair.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Son of the collier Cordelin Withercross, eighty-one and deaf, who still lives at the main camp, and of Faewyth of the Hollowbeech, a wood elf herb-gatherer who is still with her band.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the circuit man of Brackenhurst, rude and reliable, who asks where it hurts before your name",
+  "resources": "a lean-to at the main camp, his salves and knives, two silver a month from the temple for now, and the goodwill of everyone on the circuit",
+  "problems": [
+   "a temple healer at his elbow who may take his circuit",
+   "an ironmaster's wage that would cut the circuit in half"
+  ]
+ },
+ "speech": {
+  "formality": "plain and blunt with everyone",
+  "vocabulary": "colliers' cant, plant names in two languages, and short words",
+  "sentence_len": "short",
+  "tempo": "clipped, with long silences while he works",
+  "directness": "blunt to the point of rudeness",
+  "politeness": "little; he does not say please and does not like being thanked",
+  "humor": "deadpan",
+  "accent": "the flat vowels of the Brackenhurst camps with an elven lilt he does not hear himself",
+  "gestures": [
+   "jabs two fingers at the spot he means on his own body",
+   "rubs the back of his neck hard when someone thanks him"
+  ],
+  "jargon": [
+   "a clamp",
+   "the burn",
+   "the turn of a fever",
+   "a bite in the soft",
+   "sunwise"
+  ],
+  "angry": "goes quiet and packs his bag, slowly",
+  "frightened": "talks to the wound instead of the patient",
+  "excited": "talks fast and in his mother's speech, which nobody on the circuit understands",
+  "shifts": {
+   "authority": "silent, then walks off",
+   "friends": "rude and fond, in the same breath",
+   "family": "patient and nearly wordless",
+   "strangers": "asks where it hurts first, and stops there if nothing does"
+  },
+  "samples": [
+   "Where does it hurt? Not your name, I'll have that later. Show me. Higher. There. Sit down before you fall down.",
+   "You call it superstition, Sister. I call it the thing that kept the Cold Spring hermit's leg on him. Write down whichever you like.",
+   "Three silver a month to sit at one camp. And the hermit at Cold Spring, does the ironmaster send him a wage to stop being old?"
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Son of Cordelin Withercross, a human collier, eighty-one and deaf, who lives at the main Brackenhurst camp, and of Faewyth of the Hollowbeech, a wood elf herb-gatherer who lives with her band in the northern woods; his parents never married and have not lived together since he was small, but both are alive. He has no brothers or sisters, has never married and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Sister Tryphena",
+    "relation": "a temple healer sent by the temple at Tolliburn to learn the circuit",
+    "note": "calls his remedies superstition; reports to the temple at Harvest Home"
+   },
+   {
+    "id": null,
+    "name": "Edgytha Tallant",
+    "relation": "ironmaster who holds the Brackenhurst charcoal camps",
+    "note": "has offered him a wage to stay at the main camp"
+   },
+   {
+    "id": null,
+    "name": "Cordelin Withercross",
+    "relation": "his father, a deaf old collier at the main camp",
+    "note": "Faelen sits with him on his two days off the circuit"
+   },
+   {
+    "id": null,
+    "name": "Faewyth of the Hollowbeech",
+    "relation": "his mother, a wood elf herb-gatherer",
+    "note": "he walks to her band at midsummer"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would turn up at the same door every circuit for years with something useful before he said anything",
+   "when_attracted": "brings the person's family the best of his salves and is ruder to them than usual",
+   "expectations": "someone with their own work who would not mind him gone sixteen days in eighteen",
+   "openness": "closed",
+   "boundaries": "not looking; says plainly there is no room in the circuit for anyone else",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "nods once and is exactly as rude as before"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  }
+ },
+ "schedule": {
+  "work": "sixteen days on the circuit, one or two stops a day, treating whoever is hurt or sick; two days at his lean-to making up salves",
+  "leisure": "the riddle at Cold Spring on Restday; sitting with his father at the main camp",
+  "rest": "wherever the circuit leaves him at dark: a collier's hut, a hermit's floor, or under a blanket by a clamp"
+ },
+ "hooks": [
+  "The temple at Tolliburn pays Faelen two silver a month to teach the Brackenhurst circuit to Sister Tryphena, who calls his adder poultice superstition and will report at Harvest Home whether the temple should take the circuit over.",
+  "Edgytha Tallant, the ironmaster who holds the charcoal camps, has offered Faelen three silver a month to stay at the main camp as its healer only, leaving the hermitages and woodcutters' huts unvisited, and wants his answer by the Reaping Fair."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a woodland healer in working dress; wounds are shown dressed, not open.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-faelen-withercross.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "a narrow path through a beech and oak wood, smoke from a charcoal clamp rising between the trees behind",
+    "pose": "standing stooped forward under the heavy pack, both hands on the ash staff",
+    "expression": "impatient and alert, eyes screwed up",
+    "framing": "waist up, three-quarter view",
+    "lighting": "green-filtered morning light with smoke haze",
+    "constraints": [
+     "hacked short greying hair",
+     "lightly pointed ears",
+     "sparse patchy beard",
+     "three horns at the belt"
+    ],
+    "negative": [
+     "glowing hands",
+     "robes",
+     "elegant elf",
+     "long flowing hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-faelen-withercross.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "a collier's turf hut at a charcoal camp, a sooty collier sitting on an upturned bucket with his forearm held out",
+    "pose": "crouched in front of the collier spreading salve from a horn onto a reddened forearm with two fingers",
+    "expression": "concentrated and scowling",
+    "framing": "half figure, both men in frame",
+    "lighting": "smoky daylight through the hut door",
+    "constraints": [
+     "salve horn",
+     "reddened forearm",
+     "crouched"
+    ],
+    "negative": [
+     "open wound",
+     "blood",
+     "magic light"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He treats burns at the charcoal camps on every circuit (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-faelen-withercross.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "a fast stream among mossy stones in a frosty wood, the pack set down on the bank",
+    "pose": "kneeling on a stone, plunging his hands and forearms into the icy water",
+    "expression": "grim and matter-of-fact, breath steaming",
+    "framing": "full figure kneeling at the stream",
+    "lighting": "cold pale winter light",
+    "constraints": [
+     "hands in the water",
+     "frost on the moss",
+     "pack on the bank"
+    ],
+    "negative": [
+     "bathing",
+     "fishing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He washes his hands in running water before and after every wound, frost or not (personality.habits)."
+   },
+   {
+    "id": "npc-faelen-withercross.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "a hermit's clearing by a spring, a low bark-roofed hermitage whose door is covered in scratched marks, an old bearded hermit in a sack-cloth robe on the step",
+    "pose": "sitting on a log facing the hermit, one hand raised with two fingers up, putting a riddle to him",
+    "expression": "sly, the scowl nearly gone",
+    "framing": "half figure, both men and the scratched door",
+    "lighting": "dappled afternoon light",
+    "constraints": [
+     "scratched hermitage door",
+     "the old hermit listening",
+     "two fingers raised"
+    ],
+    "negative": [
+     "dice",
+     "coins",
+     "board game"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He trades riddles with the old hermit at Cold Spring every Restday (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-faelen-withercross.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "the woodland path at evening, a young woman in a grey temple healer's habit a few paces ahead holding up a small book",
+    "pose": "standing still with the staff planted, jaw set, looking past her at the trees",
+    "expression": "furious and holding it in",
+    "framing": "waist up, the sister partly in frame",
+    "lighting": "low amber evening light",
+    "constraints": [
+     "staff planted",
+     "temple healer with a book",
+     "jaw set"
+    ],
+    "negative": [
+     "shouting",
+     "striking her"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Sister Tryphena walks the circuit with him and calls his remedies superstition (history.facts local, hooks)."
+   },
+   {
+    "id": "npc-faelen-withercross.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "the main charcoal camp at dusk, a very old white-haired collier sitting by a smoking clamp, an ironmaster's agent's cart in the background",
+    "pose": "sitting beside the old man on a log, close, saying nothing, the pack at his feet",
+    "expression": "quiet and tired",
+    "framing": "both seated men, full figure",
+    "lighting": "red clamp glow and dusk",
+    "constraints": [
+     "old deaf collier",
+     "clamp smoke",
+     "pack at his feet"
+    ],
+    "negative": [
+     "argument",
+     "fire out of control"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "On his days off the circuit he sits with his deaf father at the main camp (personality.kin, family_note)."
+   },
+   {
+    "id": "npc-faelen-withercross.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A hooded oilskin cape over the smoke-darkened leather jerkin and the pack, a sheepskin jerkin showing at the collar, the hood up and dripping, heavy hobnailed boots.",
+    "environment": "a forest track in winter rain, bare trees, mud and puddles",
+    "pose": "walking head down into the rain with the staff",
+    "expression": "dogged and miserable",
+    "framing": "full figure walking",
+    "lighting": "grey rain light",
+    "constraints": [
+     "oilskin cape and hood",
+     "pack under the cape",
+     "mud on the boots"
+    ],
+    "negative": [
+     "umbrella",
+     "horse"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "From the Lamp Vigil to Thaw Day he walks the circuit in a hooded oilskin cape and a sheepskin jerkin (wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-faelen-withercross.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long sleeveless jerkin of smoke-darkened brown leather over a coarse undyed wool shirt with the sleeves pushed up, patched grey breeches, thick wool leggings bound with thongs and heavy hobnailed boots; a broad belt with a sheathed knife, a leather case and three stoppered horns; a heavy canvas pack on his back with a rolled blanket strapped on top, and an ash staff.",
+    "environment": "a woodcutter's one-room hut lit by the fire, the woodcutter's family pressed against the wall, a man on a pallet with a bandaged ankle",
+    "pose": "kneeling at the pallet binding a poultice onto the bitten ankle, not looking up, while the family watches",
+    "expression": "absolutely steady",
+    "framing": "half figure kneeling, the man on the pallet and the family in frame",
+    "lighting": "firelight",
+    "constraints": [
+     "poultice being bound",
+     "family watching",
+     "lancet case open beside him"
+    ],
+    "negative": [
+     "open wound",
+     "blood",
+     "glowing hands"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He has treated adder bites in the woodcutters' huts for twenty-two years (history.facts public, abilities.skills)."
+   }
+  ]
+ },
+ "source": "batch7",
+ "unit": "u00713"
+}

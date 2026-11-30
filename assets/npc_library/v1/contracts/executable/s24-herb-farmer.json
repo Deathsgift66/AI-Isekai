@@ -1,0 +1,73 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s24-herb-farmer",
+   "source_digest": "61d8256153333cc09101d606ed73487d8f39fb36f3d24f536730c03a53fa2502",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:12:21+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 36: 6 people 'Herb Farmer'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201375' is a plain range, now compiled as hard bracket apparent_age between [22, 75] for every holder; it is narrower than the floor, which is kept and does not replace it. Row 'Target four women across ages' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_women>=4 [gender in [\"female\", \"woman\"]].",
+    "canonical_species_and_world_features": "Favoured species (human; wood_elf; halfling; high_elf; gnome; beastkin) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 24 agriculture: actual land rights, crops/livestock, water, tools, season, labour and markets; tenancy vs ownership vs employment; engine owns harvests and animals. Row specifics: Target four women across ages; actual cultivated herbs, uses and stock; distinct from wild gatherers, merchants and clinicians. No automatic remedies.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer. Row limits: No automatic remedies.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "f89bbe29b884575af89622b9db9ab9a5e2ebd1f56d62fc800bc953e16dc3453f",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

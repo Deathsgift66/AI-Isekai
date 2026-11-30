@@ -1,0 +1,64 @@
+{
+ "character_id": "npc-saelvan-pruett",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:07:09+00:00",
+ "content_hash": "6b3da6e4bcfadec9e14d8d2b676fcbf043cd6682e6750783ced67500f7f3788f",
+ "contracts": {
+  "s20-tavern-performer": "457f14b8908547649803c1468bcac6f0164b0167e7f24467911d2220f4c07c1b"
+ },
+ "findings": [
+  {
+   "id": "song-collecting",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Song-collecting hobby repeats Qamsira's."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-tavern-performer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Lute and voice at the Seven Wands, Ashby Lock: two sets, six to ten coppers a night, repertoire of traded songs.",
+   "source_standard_evidence": "Travelling half-elf bard (motif 5); no bard magic; flirtation optional and consent-first.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "accepted_repetitions": [
+  {
+   "warning": "hobby:collecting songs",
+   "reason": "Song-trading is the natural hobby of a travelling tavern performer and is tied to his repertoire and hook."
+  }
+ ]
+}

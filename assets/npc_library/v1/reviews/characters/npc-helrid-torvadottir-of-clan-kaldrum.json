@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-helrid-torvadottir-of-clan-kaldrum",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-5",
+ "timestamp": "2026-11-26T16:25:00+00:00",
+ "content_hash": "72e130e0b8061296627f603b998a503488125942f1d482b7d3128ad9305286dd",
+ "contracts": {
+  "s32-trade-envoy": "a2bc78a35582db827fb5efc82bdab1f2db6821ddd1baa146f40fe36ce7c8033a"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-5, whole profile read after fix round 1, diffed 7d4665af..13781e13): canonical weekdays only; every hook backed by an explicit history.facts entry; no fabricated past; festivals from rules/place.json; ages and counts checked; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 priority and canon label honest; no trace of the replaced wording in any field; replacement names namechecked CLEAR and unique in NPC/."
+  },
+  {
+   "id": "fix-round-1-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-1 defects fixed: facts[4] now private (u00806 secret cap); 'Brodd' replaced by Huddart in every field (namecheck CLEAR, in claimed_names, no trace of Brodd); slot 06 moved to the Market-morning iron stalls backed by schedule.leisure, everyday jerkin matches wardrobe.everyday."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s32-trade-envoy": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Envoy of the Vardruum smiths' council to Merrovar for twenty-two years; the bar-iron walk-out four years ago; ordered to sign the road treaty at the Reaping Fair (facts[0-2]).",
+   "source_standard_evidence": "Written bounds, envoy's oath and the Ledger's mine-price rule as limits (abilities.limits); no diplomatic immunity or automatic authority. Dwarf guild envoy motif.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

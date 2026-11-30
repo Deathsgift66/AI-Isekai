@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-saigane-doru",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:51:30+00:00",
+ "content_hash": "35fd9119b352585051def6eeb948f0723765b7fb0aa978822bbe963695820770",
+ "contracts": {
+  "s40-fallen-hero": "7b0a34e24a061c6e167ca7aa60a98ce2e0504db85e201db63e59ee58749320f5"
+ },
+ "findings": [
+  {
+   "id": "kotone",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Shield-brother 'Kotone' is a common real-world given name (and usually a woman's); naming 9. Fixed: shield-brother renamed Nadoshi Gemu."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-fallen-hero": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Oni sell-sword who held the Ostrag pass nine days for the Margrave of Velle, was paid off and pushed out; now a drunk debt collector on the Pellbridge wharves.",
+   "source_standard_evidence": "Motif 4 'bitter veteran': actual deed, discard and decline documented in facts; timeline (21 + 20 years; pass 14 years ago) consistent; PG-13 for scars only, never suggestive.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 4
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

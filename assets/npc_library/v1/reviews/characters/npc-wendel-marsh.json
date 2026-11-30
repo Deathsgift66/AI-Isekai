@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-wendel-marsh",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:56:13+00:00",
+ "content_hash": "515597bcfeae15acdc8219de52a2db8cc1f68016127e18fa0cfee29bd9366641",
+ "contracts": {
+  "s20-tavern-waiter-waitress": "80c6310beb7021e1e197e2c850355271d5de71204be9d466a7d068d1823592da"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-tavern-waiter-waitress": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Waiter at the Four Coachmen, sixth tavern in ten years, covering the barman's casks (facts[0-1]).",
+   "source_standard_evidence": "Man apparent 34 (male_servers, older_servers); practical male waiter motif.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

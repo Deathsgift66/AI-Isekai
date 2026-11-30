@@ -1,0 +1,589 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-kasimira-sobrany",
+ "status": "complete",
+ "identity": {
+  "full_name": "Kasimira Sobrany",
+  "preferred_name": "Kasimira",
+  "titles": [],
+  "pronunciation": "ka-si-MEER-a so-BRA-nee",
+  "aliases": [
+   "the Beak (behind her back)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 39,
+  "life_stage": "adult",
+  "species": "human",
+  "culture": "east march town, keeper of its sickness register",
+  "origin": "born in the march city of Brodsk; in Vlastin for two years",
+  "social_class": "middling; a salaried officer of the town council with a room of her own",
+  "class_band": "middling",
+  "occupation": "plague doctor: keeper of the Vlastin sickness register, who walks the wards every morning and records every illness reported",
+  "roles": [
+   "s15-plague-doctor"
+  ],
+  "engine_role": "scribe",
+  "faction": "the town council of Vlastin",
+  "languages": [
+   "Common",
+   "march speech",
+   "reads and writes both in a small exact hand, and the physicians' book-tongue"
+  ],
+  "tier": "named",
+  "orientation": "attracted to no one",
+  "entity_class": "humanoid",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "the five wards of the march town of Vlastin, and her room over the council's weigh-house where the register is kept",
+   "availability": "walking the wards from first light until noon every day but Restday; at the weigh-house room writing up the register in the afternoon; before the council when it will hear her",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 39,
+  "attractiveness": "plain",
+  "height_cm": 171,
+  "build": "thin, upright and narrow, with long bony hands and a stiff, quick walk",
+  "body_build": "lean",
+  "proportions": "long-necked, narrow-shouldered, long fingers",
+  "skin": "pale and dry, chapped at the knuckles from washing in vinegar, a wine-coloured birthmark on the left side of her neck",
+  "skin_tone": "very_fair",
+  "hair": {
+   "color": "black with a few early white threads",
+   "length": "to the waist when loose",
+   "texture": "straight and heavy",
+   "style": "pinned in a tight flat knot at the nape under a dark linen coif"
+  },
+  "eyes": {
+   "color": "grey",
+   "shape": "narrow and cool under heavy lids, rarely blinking"
+  },
+  "face": {
+   "structure": "long and narrow with prominent cheekbones",
+   "brows": "thin black brows, very straight",
+   "nose": "long and thin with a sharp tip",
+   "lips": "thin and colourless, nearly always closed",
+   "jaw": "narrow and firm"
+  },
+  "facial_hair": "none",
+  "grooming": "washes her face and hands in vinegar water after every round; nothing out of place, ever",
+  "species_features": "none beyond ordinary human features",
+  "marks": [
+   "a wine-coloured birthmark on the left side of her neck, mostly hidden by her collar",
+   "vinegar-chapped knuckles"
+  ],
+  "posture": "very upright, hands clasped behind her back, head slightly forward as if listening at a door",
+  "accessories": [
+   "a beaked leather mask with glass eyepieces, its beak stuffed with cloves",
+   "a satchel with the sickness register",
+   "a long pointer of ash wood for lifting curtains and latches"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "grey",
+   "build": "lean",
+   "mark": "birthmark"
+  },
+  "master": "A thin, upright human woman of thirty-nine, 171 cm, long-necked and narrow, with long bony hands and a stiff quick walk. Straight heavy black hair with a few early white threads, pinned in a tight flat knot under a dark linen coif. Narrow cool grey eyes sit under heavy lids and thin, ruler-straight black brows; her face is long and narrow, the cheekbones high and hard, the nose long, thin and sharp-tipped, the lips thin, closed and colourless. Pale dry skin, vinegar-chapped knuckles, and a wine-coloured birthmark on the left of her neck above the collar. She wears an ankle-length black oiled linen coat buttoned to the throat, black gloves, a broad black hat, and carries a beaked leather mask with glass eyepieces."
+ },
+ "wardrobe": {
+  "everyday": "A dark grey wool gown with a high plain collar, a dark linen coif, a black wool shawl, and low black shoes.",
+  "work": "An ankle-length coat of black oiled linen buttoned to the throat, black leather gloves, a broad-brimmed black hat, a dark grey wool gown beneath, a leather satchel holding the sickness register, and a long beaked leather mask with round glass eyepieces, its beak stuffed with cloves.",
+  "travel": "the oiled coat and hat with stout boots and the satchel",
+  "formal": "a black wool gown with a narrow white collar and the council's pewter badge of office, for appearing before the council",
+  "combat": null,
+  "seasonal": "a fur-lined hood under the hat and a second shawl in winter, when there is less to record",
+  "palette": "black, dark grey, white",
+  "materials": "oiled linen, wool, leather",
+  "quality": "plain, good and scrupulously clean",
+  "customs": "in the march towns a sickness-keeper wears black so that people see her coming and can close the door if they wish",
+  "upkeep": "re-oils the coat every month; airs the mask over a pan of burning juniper every night"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -2,
+   "assertiveness": 1,
+   "honesty": 2,
+   "caution": 1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "knowledge set down in order: every case, every ward, every well",
+   "the safety of the town, whether it likes her or not",
+   "her own exactness"
+  ],
+  "fears": [
+   "another fever summer and the register ignored",
+   "being dismissed before the pattern is proved"
+  ],
+  "goals": {
+   "short": [
+    "have the Drozny well closed before the summer",
+    "keep her post at the council's renewal at Thaw"
+   ],
+   "long": [
+    "three summers of register to prove what the water does",
+    "a register in every march town"
+   ]
+  },
+  "motivation": "She believes that if enough cases are written down in order, the cause of a sickness will show itself, and she means to be the one who wrote them.",
+  "principles": [
+   "a case is a case, whoever's house it is in",
+   "write it down the same day",
+   "no opinion without a count"
+  ],
+  "strengths": [
+   "tireless, exact and incorruptible record-keeping",
+   "sees patterns in numbers that others miss",
+   "unmoved by threats or flattery"
+  ],
+  "weaknesses": [
+   "cold to the sick and their families",
+   "cannot explain herself in a way that persuades anyone",
+   "holds to her clove mask without evidence"
+  ],
+  "habits": [
+   "asks which well you drink from",
+   "chalks a small mark on the doorpost of every house she has recorded",
+   "counts the register's columns twice before she sleeps"
+  ],
+  "humor": "almost none; very occasionally a dry remark that nobody realises was a joke",
+  "temperament": "cold, exact and unhurried; unloved in Vlastin and unbothered by it",
+  "social": "avoided in the street, obeyed at sickbeds, tolerated by the council; speaks to the chapel sexton, who also counts the dead",
+  "authority": "formal and immovable with councillors; respects the office, not the man",
+  "strangers": "asks where they have come from and which well they drink from",
+  "kin": "writes to her mother and brother in Brodsk on the first of every month; the letters are short",
+  "threatened": "grows more formal and opens the register",
+  "embarrassed": "puts on the mask",
+  "fortune": "buys paper and ink and saves the rest",
+  "public_face": "The Beak: the cold woman in black who walks the Vlastin wards every morning writing down who is sick, and whom nobody invites in.",
+  "private_self": "A woman who loves the register the way other people love a garden, and is quietly afraid that she cares more for the pattern than for the people in it.",
+  "contradiction": "She will not believe anything that is not written down and counted, and she has worn the clove mask every morning for two years without once recording whether it keeps her well.",
+  "engine": {
+   "values": [
+    "knowledge",
+    "safety",
+    "order"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "asks which well you drink from"
+  },
+  "temperament_tags": [
+   "cold",
+   "professional"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "calm",
+    "text": "cool, exact and untroubled by being disliked"
+   },
+   "ambition": {
+    "tag": "knowledge",
+    "text": "three summers of register that prove what the water does"
+   },
+   "immediate_concern": "whether the council will close the Drozny well before the summer",
+   "long_term_concern": "losing the post before the pattern is proved",
+   "everyday_flaw": {
+    "tag": "tactless",
+    "text": "asks a grieving household which well they use before she asks who has died"
+   },
+   "significant_flaw": {
+    "tag": "condescending",
+    "text": "treats everyone who disagrees with the register as a fool, councillors included"
+   },
+   "fear_tags": [
+    "failure",
+    "illness"
+   ],
+   "value_tags": [
+    "knowledge",
+    "order",
+    "honesty"
+   ],
+   "possession": "the Vlastin sickness register itself, two years in four bound books, which she carries in her satchel and sleeps beside",
+   "food": {
+    "favourite": "a cold boiled egg with coarse salt, eaten standing at her window",
+    "disliked": "street-stall food of every kind, because she knows where the stalls draw their water"
+   },
+   "hobby": "growing pinks in pots on her window ledge and recording the day each one opens",
+   "opinion": "Vlastin does not have a sickness. It has a well.",
+   "triggers": [
+    {
+     "tag": "being_lied_to",
+     "text": "a household giving a false cause to keep its name out of the register"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a councillor trying to strike an entry"
+    }
+   ],
+   "boundaries": "no entry is ever changed after it is written; she does not enter a house without knocking twice; she does not eat in other people's houses",
+   "life_outside": "her window of pinks, a monthly letter to Brodsk, a walk on the town wall at dusk, conversations with the sexton about the burial roll"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "keeping an exact sickness register",
+   "reading physicians' case books",
+   "recognising the common fevers and fluxes by their course",
+   "drawing ward plans with every well marked"
+  ],
+  "limits": [
+   "no physician's licence and no cures; she records, she does not treat",
+   "no knowledge of what actually carries a sickness, only of where it falls",
+   "no way to make anyone listen"
+  ]
+ },
+ "history": {
+  "biography": "Kasimira was born in the march city of Brodsk, the daughter of a weigh-house clerk. At twenty-two she became clerk to the physician Vacek, copying his case books, and stayed twelve years, until he retired; she then kept the sickness roll of a Brodsk almshouse for three years. Two years ago, after a fever summer killed one person in twenty in Vlastin, its council hired her to keep a register of every sickness reported in its five wards. She walks them every morning in an oiled coat and a beaked mask stuffed with cloves, which she believes keeps the foul air from her. Her register for last summer shows the flux falling where one well's water is drunk. The well-owners deny it, and the town calls her the Beak.",
+  "facts": [
+   {
+    "text": "Keeper of the Vlastin sickness register for two years, hired by the town council at eight silver a month; her hire is renewed each year at Thaw.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Her register shows that thirty-one of last summer's forty-four cases of flux in Vlastin were in households that draw from the Drozny well, below the tanyards.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Kasimira has asked the council to close the Drozny well before the summer; Bozhek Tomarek, who owns it and sells its water by the bucket, says the water is sound and the register is a clerk's fancy.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Councillor Ledvik Pravarek's household had the flux last summer and asked her to enter it as a chill; she refused, and he now argues in council against renewing her hire at Thaw.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Has worn the clove-stuffed mask every morning for two years and has never recorded whether it keeps her well.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "the Beak: cold, exact, unwelcome, and usually right about who will be sick next",
+  "resources": "her council wage, the register, a room over the weigh-house, the sexton's burial roll",
+  "problems": [
+   "the Drozny well and its owner",
+   "Councillor Pravarek and the renewal at Thaw"
+  ]
+ },
+ "speech": {
+  "formality": "formal and exact",
+  "vocabulary": "registers, counts, wards and physicians' words",
+  "sentence_len": "medium",
+  "tempo": "slow and even",
+  "directness": "flat and direct",
+  "politeness": "correct and cold",
+  "humor": "deadpan, rare and unnoticed",
+  "accent": "the clipped city march accent of Brodsk, which marks her as a stranger in Vlastin",
+  "gestures": [
+   "opens the register before answering",
+   "taps a column with one gloved finger"
+  ],
+  "jargon": [
+   "the flux",
+   "a case",
+   "the ward",
+   "the register",
+   "foul air",
+   "the course of it"
+  ],
+  "angry": "slower and more formal, every word exact",
+  "frightened": "recites figures",
+  "excited": "speaks a little faster about a column of figures",
+  "shifts": {
+   "authority": "formal and immovable",
+   "friends": "dry, with the sexton",
+   "family": "brief and dutiful",
+   "strangers": "cool and inquisitive"
+  },
+  "samples": [
+   "Which well do you drink from? No, not your neighbour. You. Thank you. And how many in the house have the flux? Since when?",
+   "Thirty-one of forty-four, Councillor. You may close the Drozny well, or you may read me the same figure next summer. I shall have it written either way.",
+   "I will not write 'a chill', Master Pravarek. It was the flux. I saw it. It is written."
+  ],
+  "style": "formal"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried and has never wished to marry. Her widowed mother lives in Brodsk with Kasimira's younger brother, a weigh-house clerk like their father, and his family; she writes to them on the first of every month.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Bozhek Tomarek",
+    "relation": "adversary",
+    "note": "owns the Drozny well and sells its water"
+   },
+   {
+    "id": null,
+    "name": "Ledvik Pravarek",
+    "relation": "adversary",
+    "note": "town councillor; wants her hire ended at Thaw"
+   },
+   {
+    "id": null,
+    "name": "the Vlastin sexton",
+    "relation": "the nearest thing to a friend",
+    "note": "keeps the burial roll and compares figures with her"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none; she has never courted and does not mean to",
+   "when_attracted": "has not been, and would not know what to do with it",
+   "expectations": "none",
+   "openness": "closed",
+   "boundaries": "not interested in courtship or marriage; says so once, plainly",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "notes it and moves on"
+  }
+ },
+ "schedule": {
+  "work": "the ward round from first light to noon every day but Restday; writing up the register at the weigh-house room in the afternoon; the council when it will hear her",
+  "leisure": "the pinks on her window ledge; a walk on the town wall at dusk; the monthly letter",
+  "rest": "a narrow bed in the room over the weigh-house, the register beside her"
+ },
+ "hooks": [
+  "Kasimira has asked the Vlastin council to close the Drozny well before the summer, because thirty-one of last summer's forty-four flux cases drew from it, and its owner Bozhek Tomarek says the water is sound.",
+  "Councillor Ledvik Pravarek asked Kasimira to record his household's flux as a chill, she refused, and he now argues against renewing her hire at Thaw."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a sickness-keeper in black with a beaked mask; no sickness or death is shown in any view.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-kasimira-sobrany.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "An ankle-length coat of black oiled linen buttoned to the throat, black leather gloves, a broad-brimmed black hat, a dark grey wool gown beneath, a leather satchel holding the sickness register, and a long beaked leather mask with round glass eyepieces, its beak stuffed with cloves.",
+    "environment": "a narrow lane of a march town at first light, timbered houses, a stone well-head with a bucket, small chalk marks on doorposts",
+    "pose": "standing in the lane with the beaked mask held in one gloved hand at her side, face bare, the register satchel at her hip",
+    "expression": "cool and appraising, lips closed",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "grey dawn light",
+    "constraints": [
+     "black hair in a tight knot under a dark coif",
+     "grey eyes",
+     "birthmark on the left of the neck",
+     "beaked mask held, not worn"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-kasimira-sobrany.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "An ankle-length coat of black oiled linen buttoned to the throat, black leather gloves, a broad-brimmed black hat, a dark grey wool gown beneath, a leather satchel holding the sickness register, and a long beaked leather mask with round glass eyepieces, its beak stuffed with cloves.",
+    "environment": "a cottage doorway in a poor ward, a worried woman holding the door half open",
+    "pose": "standing on the step in the beaked mask with the register open on one arm, writing with the other hand",
+    "expression": "unreadable behind the mask, head tilted to listen",
+    "framing": "full figure",
+    "lighting": "morning light",
+    "constraints": [
+     "beaked mask worn",
+     "register open",
+     "householder unnamed"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Walking the wards and recording each case (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A dark grey wool gown with a high plain collar, a dark linen coif, a black wool shawl and low black shoes.",
+    "environment": "a small room over a weigh-house, a table with four bound registers, an ink-pot, a window",
+    "pose": "writing up the day's cases in a bound register, one finger running down a column",
+    "expression": "absorbed and precise",
+    "framing": "waist up",
+    "lighting": "afternoon window light",
+    "constraints": [
+     "four bound registers",
+     "ink-pot"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her indoor gown for an afternoon at her desk (wardrobe.everyday).",
+    "life_basis": "Writing up the register in the afternoon (schedule.work, living.possession)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A dark grey wool gown with a high plain collar, a dark linen coif and a black wool shawl.",
+    "environment": "a narrow window ledge crowded with clay pots of pink flowers, a small notebook beside them",
+    "pose": "bending to look at a newly opened pink, pencil poised over the notebook",
+    "expression": "quietly pleased, almost soft",
+    "framing": "head and shoulders",
+    "lighting": "morning sun on the ledge",
+    "constraints": [
+     "clay pots of pinks",
+     "notebook"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her indoor gown at home, without the oiled coat.",
+    "life_basis": "Growing pinks and recording the day each opens (living.hobby)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "An ankle-length coat of black oiled linen buttoned to the throat, black leather gloves, a broad-brimmed black hat, a dark grey wool gown beneath, a leather satchel holding the sickness register, and a long beaked leather mask with round glass eyepieces, its beak stuffed with cloves.",
+    "environment": "a stone well-head in a yard below tanneries, a bucket on a chain, steam from the tanning vats behind",
+    "pose": "standing over the Drozny well looking down into it, the mask pushed up onto her hat",
+    "expression": "grim and certain",
+    "framing": "head and shoulders",
+    "lighting": "overcast morning",
+    "constraints": [
+     "stone well-head",
+     "tannery behind"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her belief that the Drozny well causes the summer flux (history.facts)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A black wool gown with a narrow white collar and the council's pewter badge of office.",
+    "environment": "the Vlastin council chamber, a long table of councillors, one standing and pointing at her",
+    "pose": "standing alone before the table holding the open register up toward them",
+    "expression": "cold and immovable",
+    "framing": "full figure",
+    "lighting": "lamp and window light",
+    "constraints": [
+     "councillors unnamed",
+     "open register held up"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her formal gown and badge for the council (wardrobe.formal).",
+    "life_basis": "Asking the council to close the well, and Councillor Pravarek's opposition (history.facts)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark grey wool gown with a high plain collar, a black wool shawl, coif, low black shoes.",
+    "environment": "the town wall walk at dusk, roofs and chimneys below, a single figure of an old sexton beside her",
+    "pose": "walking along the wall beside the sexton, comparing two small books",
+    "expression": "dry and almost companionable",
+    "framing": "full figure",
+    "lighting": "blue dusk",
+    "constraints": [
+     "sexton unnamed",
+     "two small books"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her plain gown for an evening walk, the mask and coat left at home (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-kasimira-sobrany.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "An ankle-length coat of black oiled linen buttoned to the throat, black leather gloves, a broad-brimmed black hat, a dark grey wool gown beneath, a leather satchel holding the sickness register, and a long beaked leather mask with round glass eyepieces, its beak stuffed with cloves.",
+    "environment": "a march town lane in the summer heat, every third door with a chalk mark, the well-head at the end",
+    "pose": "standing at the head of the lane in the mask, register under her arm, looking down the line of marked doors",
+    "expression": "grim and vindicated",
+    "framing": "full figure, wide view",
+    "lighting": "hazy summer morning",
+    "constraints": [
+     "chalk marks on many doorposts",
+     "beaked mask worn"
+    ],
+    "negative": [
+     "plague sores",
+     "corpses",
+     "a sword",
+     "a cheerful smile",
+     "loose hair"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her habit of chalking every recorded house and her conviction about the well (personality.habits, history.facts)."
+   }
+  ]
+ },
+ "source": "batch4",
+ "unit": "u00407"
+}

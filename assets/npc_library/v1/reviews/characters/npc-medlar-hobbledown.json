@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-medlar-hobbledown",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:49:28+00:00",
+ "content_hash": "01cc6f80c920d5060724951ce284488c84a0fd7c8221237e5062fa938982d024",
+ "contracts": {
+  "s37-halfling-farmer": "5d9effdb4965074b844ff808a95a1787aab9960f859f42caf27bd60fa89dee76"
+ },
+ "findings": [
+  {
+   "id": "closeout-verified",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Second hook (moot vote on the boundary trees) backed by a new fact."
+  },
+  {
+   "id": "npc27-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only, no stand-ins, coins or real-world feasts; every hook detail is stated in a history.facts entry; validate 0 errors, 0 warnings, so no repetition needs accepting."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in shirt, waistcoat, straw hat, bare feet."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-halfling-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Freeholding orchard keeper: forty old trees, grafting, cider, the vale market and moot.",
+   "source_standard_evidence": "Adult halfling man, apparent 52; orchard keeper motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99,
+ "grade": "outstanding"
+}

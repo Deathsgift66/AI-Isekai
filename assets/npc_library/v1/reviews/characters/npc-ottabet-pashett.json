@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-ottabet-pashett",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b8-3",
+ "timestamp": "2026-11-26T15:41:50+00:00",
+ "content_hash": "0909aeaed7a5a2b23b605da069d559a6e93fc1fdcc512084ab74ada4c84cd1d1",
+ "contracts": {
+  "s39-demon-contract-broker": "c24a13e03cf405b461fabb3b6e76855b5a567df84d122b4cea120141a0c2314f"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b8-3 scored review, whole profile read: canonical weekdays/months only; every hook backed by an explicit history.facts entry carrying its numbers, deadlines, durations and concealments; no fabricated past; coins copper/silver/gold; feasts from rules/place.json; ages and durations summed against biography, facts, samples and hooks; slot 05 clothing equals slot 01; adult terms only; signature scene priority and canon label checked; validate --unit 0 errors 0 warnings; premise flags touching this id adjudicated; side names scanned for one-edit clashes across all 800; batch 1-7 lessons and saturated devices checked."
+  },
+  {
+   "id": "b8-3-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise flag vs npc-wilbern-brannish (0.189): both demonkin oath witnesses (shared motif) but different devices (a memory witness facing a bribery challenge and her own first lapse vs a sealed roll and a refused client). Accepted."
+  },
+  {
+   "id": "b8-3-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Author question ruled: u00812 has three people with a secret fact (Ottabet, Beltra, Bornar) in a unit of twelve: AUTHORING's 'at most two in a unit of eight' is a 25% ratio and 3/12 = 25% complies; each secret is a different kind and none is a capped device (sealed letter, hidden debt, forged papers, guilty death)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-contract-broker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Sworn oath witness on the Dravemouth roll for twenty-six years; recites oaths without writing (facts[0], facts[2]).",
+   "source_standard_evidence": "Motif 5 oath witness: the statute that a demonkin witness cannot be bought; Rowsell's challenge (facts[1], facts[5]).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

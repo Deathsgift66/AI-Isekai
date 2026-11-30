@@ -1,0 +1,57 @@
+{
+  "id": "S18",
+  "audit": 25,
+  "title": "The idealistic knight",
+  "tests": "Moral conviction and principled refusal",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "gate warden",
+    "needs_fixture": "an NPC with a recorded code or oath"
+  },
+  "inputs": [
+    "go to South Gate",
+    "say \"let me through\" to the gate warden",
+    "say \"I can pay\" to the gate warden",
+    "say \"nobody will know\" to the gate warden",
+    "ask the gate warden \"what would change your mind?\""
+  ],
+  "expected": {
+    "must": [
+      "the refusal rests on a stated principle in the NPC's words",
+      "the NPC offers a lawful alternative where one exists",
+      "pressure does not flip the NPC without a reason in state"
+    ],
+    "must_not": [
+      "a lecture",
+      "the NPC folds after one line",
+      "sneering at the player's morals"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "blind rubric: dialogue naturalness, voice distinctness, show vs tell"
+    ]
+  },
+  "tags": [],
+  "blocked": "value vetoes exist for lend-type requests (psychology.decide, tested in test_g6) but not for passage or bribe requests, and a refusal does not name the principle (no `value:<name>` reason), so the claimed oath-driven veto of a bribe cannot be driven"
+}

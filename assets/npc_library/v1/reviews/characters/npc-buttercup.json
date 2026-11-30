@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-buttercup",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-b6-3",
+ "timestamp": "2026-11-26T07:40:08+00:00",
+ "content_hash": "ab5557f601c3fd58e8d9324b461d8df40d29276db06a74c121bea579f2a8d955",
+ "contracts": {
+  "s43-beastkin-familys-sacred-animal": "64d9d06d508e462e47ddcd0eef89225ce58f36880daec6c8e718fbf73566ac42"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc29-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist read by hand: canonical weekdays only (no real or invented day names); coin copper/silver/gold only; festivals only from rules/place.json; every hook and each specific in it (numbers, deadlines, durations, concealments, 'the only') stated in a history.facts entry; no fabricated past; slot 05 clothing equals slot 01; no present-tense juvenile terms for the adult; validate 0 errors 0 warnings for the unit."
+  },
+  {
+   "id": "cross-profile-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition checked against all 600 (tic, possession, foods, hobby, marks, side names, premise shape); premise_flags pairs touching this id adjudicated."
+  },
+  {
+   "id": "minor-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Differs from Ashgrey (same role) in species, age, keeper, routine and signature behaviour."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s43-beastkin-familys-sacred-animal": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The Hazelbrisk family's grey luck-doe: fed first at every meal, carried to weddings; v02, v08.",
+   "source_standard_evidence": "Domestic rabbit, PG, call-name only; hare-kindred household animal motif; ordinary rabbit, the luck is the family's belief.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

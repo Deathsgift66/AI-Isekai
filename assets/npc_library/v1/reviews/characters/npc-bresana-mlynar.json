@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-bresana-mlynar",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b5-3",
+ "timestamp": "2026-11-26T04:12:44+00:00",
+ "content_hash": "f07f31fcac21ca01444ea4fff5e1209e3ce8f0effdcb21679afabb2089a8a9b7",
+ "contracts": {
+  "s29-cryptographer": "63519a559ab9920c26456d1ac4ea9d744156215fed3a6768481648f6cfbbe1e2"
+ },
+ "findings": [
+  {
+   "id": "b5-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-3 scored NPC-28 review: whole profile read; NPC-27 canonical weekdays only, every hook restated by a history fact (quantities, deadlines, concealments), no fabricated past; NPC-29 copper/silver/gold and registered feasts only; NPC-30 slot 05 clothing equals slot 01 with no wardrobe_change_reason, scene consistent with the primary's hair and accessories, no present-tense juvenile term for an adult, concealments backed by facts, slot 08 follows the priority order with an honest canon label; batch-brief Lessons 1-4 checked; premise flags and cross-batch devices read; validate 0 errors 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s29-cryptographer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cipher master of the Kamenec chancery twelve years since breaking the Sovinek cipher in one night (facts[0]).",
+   "source_standard_evidence": "Motif 'accomplished female cryptographer'; breaks ciphers only from many letters and time (abilities.limits).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-bedwyn-cadwallach",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:57:48+00:00",
+ "content_hash": "1d7755d8d34aa16cf2a351d2e3781da7592cab8bef8280740ee292e5c25bcd4c",
+ "contracts": {
+  "s36-forest-hermit": "76825633269829b8a2507e14a04654d8ee496347b5fa68deaf932e8f56fa5dc6"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-forest-hermit": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Hermit and log-hive beekeeper in the upland forest twenty-one years (facts[0], skills).",
+   "source_standard_evidence": "Man apparent 61; eccentric forest resident motif (former schoolmaster).",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

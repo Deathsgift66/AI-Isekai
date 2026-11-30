@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-draumi-brokkadottir-of-clan-hammerling",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:33:59+00:00",
+ "content_hash": "5495b5fa0b5681b04f0585fc6045eb6b50e657755613cd362f8e53db477ac2c4",
+ "contracts": {
+  "s37-dwarven-master-artisan": "a0c4ef378737f826baa476de9648570814db68d3e13be3f87545dfafddd5bf99",
+  "s42-bearded-dwarven-master-craftswoman": "29383e8bc7d1761fe8ee6334c7f436a6de21b9385d885e0f82d41e376a3907d6"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Age arithmetic: arrived at 120 + a year's assay + forty years = 161 against age 160 (rounding; -1 continuity, not a contradiction). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-dwarven-master-artisan": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master toolmaker of the Lockmere Smiths' Guild for forty years (fact 0); bearded master craftswoman wearing her beard to guild meetings (fact 1); copied clan mark (facts 2-4).",
+   "source_standard_evidence": "Dwarf woman apparent 55 (counts toward src_women); full braided beard as dwarf women grow one. Motif 'master toolmaker' (index 4).",
+   "motif_indices": [
+    4
+   ]
+  },
+  "s42-bearded-dwarven-master-craftswoman": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master toolmaker of the Lockmere Smiths' Guild for forty years (fact 0); bearded master craftswoman wearing her beard to guild meetings (fact 1); copied clan mark (facts 2-4).",
+   "source_standard_evidence": "Dwarf woman apparent 55 (counts toward src_women); full braided beard as dwarf women grow one. Motif 'master toolsmith' (index 2).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

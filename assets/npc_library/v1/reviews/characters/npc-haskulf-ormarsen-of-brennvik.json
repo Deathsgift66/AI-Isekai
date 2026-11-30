@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-haskulf-ormarsen-of-brennvik",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:48:48+00:00",
+ "content_hash": "5e2c575e277159566766e5a131aebf6599ee9048678e7bc66133e4d5694df48e",
+ "contracts": {
+  "s08-former-king-retired-monarch": "44dddece95204cb68f0a964569f547b0ee70e6c678e8c3d46231d654036ed507"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 30+37=67, 67+9=76, Solvrid dead 19 years: holds."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Skardal (his place) vs Skardi (side name in npc-dorgun-bralsson-of-clan-brekkur): fix routed to Dorgun's file."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-former-king-retired-monarch": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reigned 37 years, gave the crown to Yrvild nine years ago at 67 after the tenant law failed twice (facts[0]); no office, still obeyed by habit.",
+   "source_standard_evidence": "Weary reformist predecessor motif: the failed tenant law, refusal of the Skardal delegation, the boathouse; widowed as planned, Solvrid a family_note line only.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

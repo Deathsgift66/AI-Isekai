@@ -1,0 +1,112 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s35-teenager-who-wants-to-become-an-adventurer",
+   "source_digest": "e4c23b3405e61118d59bb074b63a37b8777811d5c11d572f4502e3839d4f0143",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:31:22+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      13,
+      17
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [
+    {
+     "id": "balanced_women",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "balanced_men",
+     "minimum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s35-teenager-who-wants-to-become-an-adventurer: 12 people, requires none; standard: \"Two variants per motif; balanced genders; future ambitions only, no active adventurer rank or dangerous quests.\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Category 35 every profile a minor: actual age 0-17, life_stage child/adolescent, rating PG. Mandatory: age between (0, 17); apparent_age between (13, 17); life_stage in ('child', 'adolescent'); rating eq PG. Quotas: balanced_women >= 5 [gender in ('female', 'woman')]; balanced_men >= 5 [gender in ('male', 'man')]. Row cohort '13\u201317 minors' is the hard minor bracket. 'Balanced genders' = at least 40% each, rounded, of 12 (NPC-18): checked.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; beastkin; dwarf; halfling; orc; high_elf) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [2, 2, 2, 2, 2, 2] (sum 12 <= qty 12); every slot is a motif slot, so each motif gets exactly its own representative(s). Multiplicity matches the source's per-motif variant count.",
+    "occupation_or_overlay_and_relationships": "Minor civilian role: needs an actual named guardian and reciprocal family/guardian links (section 33 overlays reused, no duplicates); vocational motifs are supervised learning only; people unit.",
+    "naming_visuals_and_safety": "PG only for profile and all eight image slots; no orientation field, romance, attractiveness classification or adult variants (NPC-11); ordinary modest clothing; original names per species conventions.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no active adventurer rank or dangerous quests) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "5100d81da5844cb1dc600013d18d9ab495347ac8b992502f446b495497d4bd30",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

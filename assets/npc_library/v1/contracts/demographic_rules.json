@@ -1,0 +1,1889 @@
+{
+ "version": 1,
+ "status": "proposed_pending_independent_review",
+ "_doc": "Curated demographic rules the deterministic compiler (production_demographics.extract) cannot read from the role row: each row's source_evidence must still occur in the role's specific_standard. Rules already produced by the compiler are pruned; approved reviewer strengthenings are carried with their origin. NPC-18.",
+ "roles": [
+  {
+   "id": "s08-beloved-aristocratic-princess-adventurer",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "signature_beautiful",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_beautiful_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g2 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Dedicated signature slot; see mandatory design brief below."
+  },
+  {
+   "id": "s12-royal-knight",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "striking_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    },
+    {
+     "id": "striking_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g3 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Recognizable royal livery, heraldry and oath, genuine training and appointment. Target 5/8 striking or distinguished adults, both sexes; competence first."
+  },
+  {
+   "id": "s14-holy-knight",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "striking_women",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    },
+    {
+     "id": "striking_men",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g3 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Actual knightly order, oath, training, functional armor and faith. Target 5/7 distinguished or striking adults across genders; divine combat abilities only if canonical."
+  },
+  {
+   "id": "s14-priestess",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "beautiful_or_graceful_women",
+     "minimum": 18,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        40
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g3 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "24 slots, three distinct representatives per motif. Target 18/24 beautiful or graceful adult women apparent 22–40; modest occupation-appropriate vestments, varied personalities and religious responsibilities. No compulsory romance or magic."
+  },
+  {
+   "id": "s14-saint-saintess",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "beautiful_or_graceful_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        30
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g3 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Target at least 4/6 beautiful or graceful adult women apparent 20–30. Actual recognition and divine abilities are separate; sainthood may be institutional, historical or disputed. No automatic healing, resurrection, purity, invulnerability or forced devotion."
+  },
+  {
+   "id": "s14-temple-receptionist",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "beautiful_or_graceful_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        30
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g3 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Target 4/5 beautiful or graceful adult women apparent 20–30, professional modest temple clothing. Actual appointments, visitors, donations routing and information; no healing power required."
+  },
+  {
+   "id": "s20-bathhouse-attendant",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "in",
+     "value": [
+      "PG",
+      "PG-13"
+     ]
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "All clearly adult, practical modest work clothing and privacy; nonsexual service; no voyeurism or mandatory physical contact."
+  },
+  {
+   "id": "s20-bathhouse-owner",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "in",
+     "value": [
+      "PG",
+      "PG-13"
+     ]
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Actual water, heat, hygiene, access and fees; privacy and local customs; no automatic healing or erotic service."
+  },
+  {
+   "id": "s20-public-bath-healer",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "in",
+     "value": [
+      "PG",
+      "PG-13"
+     ]
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Actual clinical or canonical magical expertise, privacy and limits; cross-reference section 15; no guaranteed cures."
+  },
+  {
+   "id": "s20-tavern-waiter-waitress",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "attractive_adult_women",
+     "minimum": 36,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        30
+       ]
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    },
+    {
+     "id": "male_servers",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "older_servers",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "gte",
+       "value": 31
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "48 slots, four distinct profiles per motif with overlap allowed in demographic traits. Target exactly 36/48 attractive adult women apparent 20–30 across motifs; remaining twelve varied adults including male and older servers. Work clothes suit venue; service and humor do not imply attraction or availability."
+  },
+  {
+   "id": "s21-pastry-chef",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "attractive_adult_women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Target 4/6 women including three attractive adults apparent 22–35. Actual training, oven and ingredients; distinct from cake and confectionery specialists."
+  },
+  {
+   "id": "s21-street-food-vendor",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "attractive_adult_women",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        22,
+        35
+       ]
+      },
+      {
+       "field": "relationships.availability.presentation",
+       "op": "eq",
+       "value": "attractive"
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    },
+    {
+     "id": "male_vendors",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "older_vendors",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "gte",
+       "value": 36
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g4 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "24 slots, two per motif. Target 14/24 women, including eight attractive adults apparent 22–35; ordinary older and male vendors also required. Actual stall, menu, prices, ingredients and schedule."
+  },
+  {
+   "id": "s33-butler",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "mature_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        40,
+        70
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g7 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Six men and two women; at least four apparent 40–70. Actual appointment, household staff, protocol, duties and wages; no automatic combat skill, absolute obedience or secret knowledge."
+  },
+  {
+   "id": "s36-dungeon-registration-officer",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g7 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Two variants per motif; eight attractive adult women apparent 22–32, two senior women and two men; actual registry, permits, fees and jurisdiction; no automatic guild rank."
+  },
+  {
+   "id": "s37-demonkin-civilian",
+   "mandatory": [],
+   "quotas": [],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Two variants per motif; balanced genders, diverse appearances, no universal persecution plot."
+  },
+  {
+   "id": "s38-goblin-civilian",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 17,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 17,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Four variants per motif; balanced genders; ordinary livelihoods, no automatic hostility. Existing prerequisites: none."
+  },
+  {
+   "id": "s38-orc-civilian",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 15,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 15,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Four variants per motif; balanced genders, actual livelihood. Existing prerequisites: none."
+  },
+  {
+   "id": "s39-dungeon-core-intelligence",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g8 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Four variants per motif; actual dungeon and supported control, no automatic spawn or loot. Existing prerequisites: living_dungeons."
+  },
+  {
+   "id": "s39-sentient-cursed-object",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g8 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Three variants per motif; actual curse and provenance; no automatic possession. Existing prerequisites: sentient_objects."
+  },
+  {
+   "id": "s39-sentient-magical-weapon",
+   "mandatory": [
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "origin": "approved strengthening by contract-reviewer-g8 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Four variants per motif; actual item stats and supported cognition, no automatic ownership or powers. Existing prerequisites: sentient_objects."
+  },
+  {
+   "id": "s40-bandit-king-queen",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 13,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 13,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Four variants per motif; balanced genders where compatible; actual gang and territory. Existing prerequisites: none."
+  },
+  {
+   "id": "s40-corrupt-duke-duchess",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 11,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 11,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Three variants per motif; balanced genders; actual title, holdings, conduct and jurisdiction. Existing prerequisites: none."
+  },
+  {
+   "id": "s40-corrupt-high-priest-priestess",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 11,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 11,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Three variants per motif; balanced genders; actual office and misconduct. Existing prerequisites: none."
+  },
+  {
+   "id": "s40-morally-ambiguous-rival",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 19,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 19,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Four variants per motif; balanced genders; actual competition, no predetermined alliance or romance. Existing prerequisites: none."
+  },
+  {
+   "id": "s40-rival-adventuring-party-leader",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "women",
+     "minimum": 19,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "men",
+     "minimum": 19,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved 'balanced genders' reading by contract-reviewer-g8 is stricter than NPC-18's 40% minimum; kept because an approved rule is never weakened (reviewer/owner may relax)",
+   "source_evidence": "Four variants per motif; target balanced genders; actual party composition, rank and rival circumstances, no forced hostility. Existing prerequisites: none."
+  },
+  {
+   "id": "s41-beautiful-but-socially-oblivious-noble",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "attractive_adult_cohort",
+     "minimum": 16,
+     "predicates": [],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g9 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Two per motif; target balanced genders; attractive adult cohort; social misunderstandings not compulsory romance. Existing prerequisites: none."
+  },
+  {
+   "id": "s41-beautiful-character-who-is-actually-terrifying",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "beautiful_adults",
+     "minimum": 16,
+     "predicates": [],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "origin": "approved strengthening by contract-reviewer-g9 carried forward 2026-11-25 (source text not machine-readable)",
+   "source_evidence": "Two per motif; actual intimidating behavior or supported competence. Existing prerequisites: none."
+  }
+ ],
+ "category_rules": [
+  {
+   "id": "s16-adamantite-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-agricultural-equipment-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-apprentice-blacksmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 12,
+     "maximum": 12,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 12,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-armorer-armourer",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-axe-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-chainmail-maker",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-cursed-weapon-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-dagger-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-dwarven-master-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-foundry-worker",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-general-blacksmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 12,
+     "maximum": 12,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 12,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-hammer-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-helmet-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-horseshoe-smith-farrier",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-legendary-divine-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-master-armorer",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 4,
+     "maximum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 4,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-master-blacksmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 6,
+     "maximum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 6,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-master-weaponsmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-mythril-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-plate-armor-specialist",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-shield-maker",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-smelter",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-spear-smith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 3,
+     "maximum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 3,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-swordsmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-toolmaker",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-weapon-repair-specialist",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s16-weaponsmith",
+   "source_evidence": "Heavy forge cohorts target approximately 75% rugged or muscular adult appearances; a proposed 70–80% male target applies to heavy forge roles only, not fine metal trades.",
+   "mapping": "heavy forge = every section 16 role except fine metal trades (silver, gold, copper, bronze, engraving, locks, clocks, precision mechanics), metallurgy and non-forge trades (bowyer, fletcher, crossbow maker, forge custodian)",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "heavy_forge_men",
+     "minimum": 5,
+     "maximum": 5,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "heavy_forge_rugged",
+     "minimum": 5,
+     "predicates": [],
+     "evidence": "reviewed_sturdy_or_muscular",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s18-clothing-designer",
+   "source_evidence": "Proposed female-majority cohorts for dressmaking, sewing, weaving, embroidery, fashion, cosmetics and hairdressing; male-majority leatherwork and tanning where suitable",
+   "mapping": "fashion -> s18-clothing-designer",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "category_majority_women",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s18-royal-fashion-designer",
+   "source_evidence": "Proposed female-majority cohorts for dressmaking, sewing, weaving, embroidery, fashion, cosmetics and hairdressing; male-majority leatherwork and tanning where suitable",
+   "mapping": "fashion -> s18-royal-fashion-designer",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "category_majority_women",
+     "minimum": 3,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s18-leatherworker",
+   "source_evidence": "Proposed female-majority cohorts for dressmaking, sewing, weaving, embroidery, fashion, cosmetics and hairdressing; male-majority leatherwork and tanning where suitable",
+   "mapping": "leatherwork -> s18-leatherworker",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "category_majority_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ]
+  },
+  {
+   "id": "s18-tanner",
+   "source_evidence": "Proposed female-majority cohorts for dressmaking, sewing, weaving, embroidery, fashion, cosmetics and hairdressing; male-majority leatherwork and tanning where suitable",
+   "mapping": "tanning -> s18-tanner",
+   "mandatory": [],
+   "quotas": [
+    {
+     "id": "category_majority_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ]
+  }
+ ]
+}

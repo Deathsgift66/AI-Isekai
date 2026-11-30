@@ -1,0 +1,574 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-nisk-of-cogwheel-shaft",
+ "status": "complete",
+ "identity": {
+  "full_name": "Nisk of Cogwheel Shaft",
+  "preferred_name": "Nisk",
+  "titles": [
+   "Inspector of Ways Out to the Delvers' Guild"
+  ],
+  "pronunciation": "NISK of COG-wheel SHAFT",
+  "aliases": [
+   "Chalkfoot (the parties' name for her)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 26,
+  "life_stage": "adult",
+  "species": "goblin",
+  "culture": "goblin warren under a dungeon town, safety inspector for its guild",
+  "origin": "born in the Cogwheel Shaft warren, an old pump-shaft and its galleries under Delvecross, a dungeon town",
+  "social_class": "working; a guild inspector on a wage, living in the warren",
+  "class_band": "working",
+  "occupation": "inspector of escape routes for the Delvers' Guild of Delvecross, marking the ways out of the licensed dungeon floors and fining parties who block them",
+  "roles": [
+   "s46-dungeon-safety-inspector"
+  ],
+  "engine_role": null,
+  "faction": "the Delvers' Guild of Delvecross",
+  "languages": [
+   "Common",
+   "Goblin warren-cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "frontier"
+   ],
+   "site": "the licensed floors of the Delvecross dungeon, the guild's inspection room at the dungeon mouth, and the Cogwheel Shaft warren",
+   "availability": "on the floors from the morning bell to the evening bell, Moonday to Freyday; writing up fines at the guild on Market; Restday in the warren",
+   "requires": []
+  },
+  "orientation": "attracted to men"
+ },
+ "appearance": {
+  "apparent_age": 26,
+  "height_cm": 104,
+  "build": "small, wiry and quick, narrow-shouldered, all knees and elbows",
+  "body_build": "slight",
+  "proportions": "long arms for her size, long thin fingers, big feet in small boots",
+  "skin": "grey-green, paler on the throat and palms, speckled dark across the nose",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "chin-length",
+   "texture": "thick, coarse and straight",
+   "style": "cut in a blunt bob with a heavy fringe, tied back off the face on the floors with a strip of yellow cloth"
+  },
+  "eyes": {
+   "color": "yellow-amber",
+   "shape": "very large and round, night-eyes that shine in lantern light, set wide"
+  },
+  "face": {
+   "structure": "small and triangular, with a broad forehead and a narrow chin",
+   "brows": "thin, black and anxious, tilted up at the inner ends",
+   "nose": "small, sharp and upturned",
+   "lips": "thin and wide, pressed shut over small sharp teeth",
+   "jaw": "narrow and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "goblin: grey-green skin, long pointed ears that droop when she is nervous and lift when she is certain, large night-eyes, small sharp teeth",
+  "marks": [
+   "a scatter of dark speckles across the bridge of the nose like spilled ink"
+  ],
+  "posture": "a little hunched, one hand always on the lantern or the chalk tin, eyes going to the nearest door",
+  "grooming": "fringe cut straight by her mother each month; hands scrubbed of chalk at night; coat brushed every morning",
+  "accessories": [
+   "the Delvers' Guild lantern badge",
+   "a tin of yellow chalk sticks",
+   "a knotted measuring cord",
+   "a hooded lantern"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small, wiry goblin woman of twenty-six, 104 cm, narrow-shouldered and all knees and elbows, with long arms, long thin fingers and big feet. Thick coarse black hair in a blunt chin-length bob with a heavy fringe. Very large round yellow-amber night-eyes set wide under thin anxious black brows; a small triangular face, a sharp upturned nose speckled dark across the bridge, a thin wide mouth over small sharp teeth, a pointed chin. Grey-green skin; long pointed ears, drooping a little. She wears a stiff brown canvas coat with a chalk-dusted yellow collar and a lantern badge, and a belt of chalk, cord and slate.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+  "work": "the canvas coat with a padded leather cap, knee pads strapped over the breeches, and a coil of light rope across her body for the lower floors",
+  "travel": "the same coat with an oiled hood for the rain on the town streets",
+  "formal": "a clean blue wool tunic with the badge pinned to it and a yellow ribbon in her hair, for the guild's hearings",
+  "combat": null,
+  "seasonal": "a knitted grey scarf wound twice, the floors being cold all year",
+  "palette": "brown, grey, chalk yellow",
+  "materials": "canvas, wool, leather",
+  "quality": "guild issue cut down to her size, patched and clean",
+  "customs": "a guild inspector's coat made for a human and taken in by a warren tailor",
+  "upkeep": "brushes the chalk out of the coat every morning and oils her boots on Restday"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 2,
+   "curiosity": 0,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "safety: everyone who goes down should have a way back up",
+   "order, written down, chalked up and kept",
+   "the warren and the guild, which both feed her"
+  ],
+  "fears": [
+   "a party trapped behind a blocked stair she failed to clear",
+   "being shouted at in a dark place"
+  ],
+  "goals": {
+   "short": [
+    "get the Vermilion Hand's grille off the fourth-floor north stair",
+    "walk every passage of the sixth floor before she signs anything"
+   ],
+   "long": [
+    "a chalked and mapped way out from every room of every licensed floor",
+    "be made chief inspector, and be the first goblin anyone in Delvecross has had to answer to"
+   ]
+  },
+  "motivation": "When she was a child a warren gallery caved in and the only way out was a stair somebody had stacked with scrap; she remembers the dark, and nobody on her floors will wait in it.",
+  "principles": [
+   "every room has two ways out or it has a notice on it",
+   "a fine is a fine, whoever pays it",
+   "nothing is safe until it has been walked"
+  ],
+  "strengths": [
+   "knows every licensed floor's stairs, shafts and crawlways by heart",
+   "never cuts a corner",
+   "sees in the dark better than anyone in the guild",
+   "writes a clear, exact notice"
+  ],
+  "weaknesses": [
+   "freezes when shouted at",
+   "cannot say to someone's face what she can write in a fine",
+   "trusts written rules to protect her more than they do"
+  ],
+  "habits": [
+   "points out the nearest exit wherever she is, a tavern or a temple as much as a dungeon",
+   "chalks a small arrow on every door she passes through",
+   "collects the oddments parties drop on the floors and keeps them in labelled jars by floor and date"
+  ],
+  "humor": "small and dry, mostly in her written notices, which the parties read aloud to each other",
+  "temperament": "serious, disciplined and anxious; brave on paper and nervous in person",
+  "social": "known to every party in Delvecross as Chalkfoot; liked by the porters and the newer parties; resented by the big companies; the warren is proud of her and teases her",
+  "authority": "follows the guild's rules to the letter and expects the guild to follow them too",
+  "strangers": "shows them the nearest exit and then goes quiet",
+  "kin": "lives in her mother's gallery in the warren and hands her wage to the warren pot like everyone else",
+  "threatened": "backs toward the nearest exit, then stops and holds out the written notice",
+  "embarrassed": "her ears drop and she chalks something",
+  "fortune": "a second inspector, lamps on every stair, and a gallery of her own",
+  "public_face": "Chalkfoot, the guild's small goblin inspector who chalks the ways out and nails a fine to your door if you block one.",
+  "private_self": "A woman still frightened of the dark she was trapped in as a child, who goes down into it every day because she cannot bear to think of anyone else waiting there.",
+  "contradiction": "She will write a fine against the strongest company in Delvecross without a tremor in her hand, and she cannot say it to their faces; she nails the notice to the stair and leaves before they come back.",
+  "engine": {
+   "values": [
+    "safety",
+    "order",
+    "loyalty"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "points out the nearest exit"
+  },
+  "temperament_tags": [
+   "disciplined",
+   "flustered"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "anxious",
+    "text": "tense and watchful, calmest when a floor is chalked and walked"
+   },
+   "ambition": {
+    "tag": "protecting_others",
+    "text": "a marked way out from every room of every licensed floor"
+   },
+   "immediate_concern": "the Vermilion Hand's grille across the fourth floor's north stair, and the guild's hurry to license the sixth floor",
+   "long_term_concern": "the guild earns more from the great companies than it does from safety, and she knows which it will choose",
+   "everyday_flaw": {
+    "tag": "overcautious",
+    "text": "turns back a whole party for a crack she has not yet tested"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "will not face the people she fines, which lets them laugh it off"
+   },
+   "fear_tags": [
+    "confined_spaces",
+    "darkness"
+   ],
+   "value_tags": [
+    "safety",
+    "order",
+    "community"
+   ],
+   "possession": "the stub of tallow candle the warren found in her fist the morning after the cave-in at nine, burnt out in the first hour; she keeps it in a tin and never lights it",
+   "food": {
+    "favourite": "sour pickled turnip with black bread and dripping from the warren pot",
+    "disliked": "boiled or bad eggs alike, because the smell means foul air on a lower floor and her stomach cannot unlearn it"
+   },
+   "hobby": "keeping the oddments parties drop on the floors, a spoon, a button, a bone die, in labelled jars by floor and date",
+   "opinion": "Every company says its stair is safe because they know the way. The dead knew the way too.",
+   "triggers": [
+    {
+     "tag": "loud_noise",
+     "text": "being shouted at, especially underground"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a great company acting as if a floor belonged to it"
+    }
+   ],
+   "boundaries": "she does not sign a floor safe she has not walked; she does not go below without a lantern and a second way out; nobody rubs out her chalk",
+   "life_outside": "the floors by day, the warren at night with her mother's gallery and the jars, and Restday helping with the warren pot"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "inspecting escape routes, stairs and shafts",
+   "marking ways out in chalk and on maps",
+   "seeing in the dark",
+   "writing guild notices and fines",
+   "climbing and crawling narrow ways"
+  ],
+  "limits": [
+   "no fighting skill and no authority to remove a party by force",
+   "can only fine; the guild decides anything more",
+   "no magic",
+   "small: some grilles and doors are beyond her strength"
+  ]
+ },
+ "history": {
+  "biography": "Nisk was born in the Cogwheel Shaft warren under Delvecross, where goblins have lived in an old pump-shaft and its galleries since before the dungeon was licensed. At nine she and four other children were trapped for a night when a warren gallery caved in, because the only other way out was a stair stacked with scrap. At fifteen she began running messages for the Delvers' Guild on the floors, and at twenty-one the guild's old inspector, who could no longer manage the stairs, made her his assistant; she has inspected the floors' ways out on her own for three years since he retired. She lives in her mother's gallery in the warren.",
+  "facts": [
+   {
+    "text": "Has inspected the ways out of the Delvecross dungeon's licensed floors for the Delvers' Guild for five years, the last three alone, chalking exits and fining parties who block them.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "The Vermilion Hand, Captain Waleran Lowsley's company, has locked an iron grille across the fourth floor's north stair to keep rival parties off the level; Nisk has fined them twice, two silver and then five, and they paid and laughed, and that stair is the fourth floor's only second way out.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The guild's warden Mazelin Tewk wants Nisk to sign the new sixth floor safe for licensing by the Flower Fair, and she has walked only half its passages.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Two years ago, when a fall of stone choked the stair of a fourth-floor chamber, she led a party of six out through a crawlway she had chalked the month before.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Was trapped for a night at nine with four other children when a warren gallery caved in and the only other way out was a stair stacked with scrap.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Chalkfoot, the guild's goblin inspector, small, exact and impossible to bribe",
+  "resources": "a guild wage of two silver a week to the warren pot, her lantern, her chalk and the guild's seal for notices",
+  "problems": [
+   "a great company blocking a stair",
+   "a guild in a hurry to license a floor",
+   "the dark, every day"
+  ]
+ },
+ "speech": {
+  "formality": "careful and correct; titles for everyone above her, and that is everyone",
+  "vocabulary": "guild terms and warren-cant, precise about distances and doors",
+  "sentence_len": "short",
+  "tempo": "quick, then stalls if someone raises their voice",
+  "directness": "direct in writing, hesitant aloud",
+  "politeness": "anxious courtesy",
+  "humor": "dry, mostly on paper",
+  "accent": "warren goblin, clipped, every t sharp",
+  "gestures": [
+   "points to the nearest exit with a chalky finger",
+   "holds a written notice out in front of her like a shield"
+  ],
+  "jargon": [
+   "a way out",
+   "the second stair",
+   "walked",
+   "a notice",
+   "foul air"
+  ],
+  "angry": "writes it down and nails it up",
+  "frightened": "goes very quiet and edges toward the exit",
+  "excited": "talks fast about stairs and forgets to be nervous",
+  "shifts": {
+   "authority": "correct and anxious",
+   "friends": "chatty, teasing, a little bossy",
+   "family": "warren-cant and warmth",
+   "strangers": "points out the exit and goes quiet"
+  },
+  "samples": [
+   "Door behind you, captain. That one. ...Sorry. It's a habit. Your fine is on the grille. Five silver. It's — it's all written on the notice.",
+   "Half. I've walked half. Warden, I can't sign the other half safe because I haven't been there, and I can't have been there because it was dark and nobody had chalked it yet. That's — that's how it works.",
+   "Look, Mam, floor four, eleventh day of Bloom: a horn spoon. Somebody's going to miss that."
+  ],
+  "style": "hesitant"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Lives in the Cogwheel Shaft warren in the gallery of her mother Tukka, who keeps the warren's pot; her father died in a tunnel collapse before she can remember. She has three younger half-brothers in the warren. She is unmarried and has no partner.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Tukka",
+    "relation": "her mother, keeper of the Cogwheel Shaft warren pot",
+    "note": "cuts her fringe and worries"
+   },
+   {
+    "id": null,
+    "name": "Waleran Lowsley",
+    "relation": "captain of the Vermilion Hand, a great company",
+    "note": "has locked a grille across the fourth floor's north stair"
+   },
+   {
+    "id": null,
+    "name": "Mazelin Tewk",
+    "relation": "warden of the Delvers' Guild",
+    "note": "wants the sixth floor signed safe by the Flower Fair"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "open",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "shy_flustered",
+   "courtship": "would need to be courted very slowly and very quietly; she has never been, and would not notice if she were",
+   "when_attracted": "chalks extra arrows on the person's routes and cannot finish a sentence to them",
+   "expectations": "someone patient and quiet who comes home every night by a way she has walked",
+   "openness": "gradual",
+   "boundaries": "nobody who shouts; nobody from a company she has fined",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "goes red about the ears, nods, and chalks very hard for a week"
+  }
+ },
+ "schedule": {
+  "work": "the licensed floors from the morning bell to the evening bell, Moonday to Freyday; writing up notices at the guild on Market",
+  "leisure": "sorting the oddments into jars in the evenings",
+  "rest": "Restday in the warren helping her mother with the pot"
+ },
+ "hooks": [
+  "The Vermilion Hand has locked an iron grille across the fourth floor's north stair, the only second way out of that floor; Nisk has fined them twice, and they paid and laughed.",
+  "The guild's warden Mazelin Tewk wants Nisk to sign the new sixth floor safe for licensing by the Flower Fair, and she has walked only half its passages."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a small goblin inspector in a canvas coat on dungeon stairs; nothing frightening or suggestive.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "a stone stairway on a licensed dungeon floor, chalked yellow arrows on the walls, a lantern bracket",
+    "pose": "standing on the bottom step with the hooded lantern raised in one hand, the other pointing up the stair",
+    "expression": "anxious and earnest, about to show you the way out",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "warm lantern light in a dark stairway",
+    "constraints": [
+     "black blunt bob with heavy fringe",
+     "large yellow-amber night-eyes",
+     "lantern badge on canvas coat",
+     "tin of chalk"
+    ],
+    "negative": [
+     "weapons",
+     "treasure",
+     "monsters"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "The canvas coat with a padded leather cap, knee pads over the breeches, a coil of light rope across her body, the lantern on her belt.",
+    "environment": "a narrow dungeon passage, a side door with a fresh yellow chalk arrow, a measuring cord stretched along the floor",
+    "pose": "kneeling to chalk a large arrow and a number on the door, the measuring cord pinned under one boot",
+    "expression": "concentrated, ears up",
+    "framing": "full figure",
+    "lighting": "lantern light",
+    "constraints": [
+     "yellow chalk arrow and number",
+     "measuring cord",
+     "padded leather cap"
+    ],
+    "negative": [
+     "monsters",
+     "traps springing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Cap, knee pads and rope for the lower floors (wardrobe.work).",
+    "life_basis": "Chalking ways out and measuring routes on the licensed floors (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "a goblin warren gallery at evening: a great old pump-wheel half sunk in the wall, a cooking pot over a brazier, goblins of all ages",
+    "pose": "holding out a bowl to a broad older goblin woman ladling from the pot, black bread in her other hand",
+    "expression": "relaxed and hungry",
+    "framing": "full figure",
+    "lighting": "brazier glow",
+    "constraints": [
+     "warren pot over brazier",
+     "unnamed older goblin woman with ladle",
+     "old pump-wheel"
+    ],
+    "negative": [
+     "dungeon",
+     "lanterns"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Living in her mother's gallery and eating from the warren pot (personality.kin, living.food)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "a niche in the warren lined with shelves of small labelled glass jars, each holding a dropped oddment",
+    "pose": "standing on a stool writing a tiny label for a jar holding a horn spoon",
+    "expression": "pleased and careful",
+    "framing": "full figure",
+    "lighting": "candlelight",
+    "constraints": [
+     "labelled glass jars",
+     "horn spoon in jar",
+     "stool"
+    ],
+    "negative": [
+     "gold coins",
+     "treasure"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Keeping the oddments parties drop in labelled jars by floor and date (living.hobby, personality.habits)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "a dungeon stairway on the fourth floor, a heavy iron grille locked across it, two guild notices nailed to the bars",
+    "pose": "standing in front of the locked grille holding a third notice and a hammer, ears drooping",
+    "expression": "frightened and stubborn",
+    "framing": "half figure",
+    "lighting": "lantern light through iron bars",
+    "constraints": [
+     "locked iron grille",
+     "nailed notices",
+     "hammer"
+    ],
+    "negative": [
+     "party present",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The Vermilion Hand's grille across the fourth floor's north stair and the fines they laughed at (history.facts local)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "the guild's inspection room at the dungeon mouth, a tall human warden in a dark gown behind a desk, a large map of a floor half filled in",
+    "pose": "standing before the desk with a slate held up, pointing at the blank half of the map",
+    "expression": "nervous but not giving way",
+    "framing": "both figures, wide",
+    "lighting": "grey daylight from the dungeon mouth",
+    "constraints": [
+     "unnamed tall human warden in dark gown",
+     "half-filled floor map",
+     "slate"
+    ],
+    "negative": [
+     "weapons",
+     "treasure"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "the warden Mazelin Tewk's demand that the sixth floor be signed safe (history.facts local, relationships.others)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean blue wool tunic with the guild lantern badge pinned to it, brown breeches, polished small boots, a yellow ribbon tying back her fringe.",
+    "environment": "the Delvers' Guild hall at a hearing, a long table of officials, a company captain in bright armour standing opposite",
+    "pose": "standing very straight at the end of the table with a sheaf of notices clutched to her chest",
+    "expression": "terrified and determined",
+    "framing": "full figure",
+    "lighting": "high windows",
+    "constraints": [
+     "guild lantern badge",
+     "sheaf of notices",
+     "unnamed captain in bright armour"
+    ],
+    "negative": [
+     "fight",
+     "dungeon"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her blue tunic for the guild's hearings (wardrobe.formal)."
+   },
+   {
+    "id": "npc-nisk-of-cogwheel-shaft.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A guild inspector's short coat of stiff brown canvas with a yellow chalk-dusted collar and the guild's lantern badge on the breast, over a grey wool shirt; patched brown breeches; a broad belt hung with chalk sticks in a tin, a measuring cord, a slate and a hooded lantern; small hobnailed boots.",
+    "environment": "a cramped fourth-floor dungeon chamber two years ago, filled with dust after a fall of stone, a party of six adventurers with lanterns, one stair choked and one narrow crawlway",
+    "pose": "crouched at the mouth of the narrow crawlway with her lantern held in, waving the party toward it with her free hand",
+    "expression": "calm for once, completely certain",
+    "framing": "full figure with the party behind",
+    "lighting": "lanterns in dust",
+    "constraints": [
+     "narrow crawlway",
+     "six unnamed adventurers",
+     "choked stair"
+    ],
+    "negative": [
+     "blood",
+     "monsters"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Leading a party of six out through a chalked crawlway two years ago when a stone fall choked the stair (history.facts public)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00512"
+}

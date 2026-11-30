@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-shiranome-odaku",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b8-4",
+ "timestamp": "2026-11-26T16:28:48+00:00",
+ "content_hash": "d4955e6d7a9e5adfce0d78385e312d95cb0fa6e6fa7ea26df51fc4a8307b7485",
+ "contracts": {
+  "s08-former-king-retired-monarch": "44dddece95204cb68f0a964569f547b0ee70e6c678e8c3d46231d654036ed507",
+  "s33-grandfather": "6193e0ef7f9c73f48815136d013e89591b82d61726402103a4616d0b17e635df"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-4, whole profile read after fix round 1, compared with git 7d4665af..13781e13): canonical weekdays only; every hook backed by explicit history.facts with each number, deadline and concealment stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; ages, dates and counts checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for an adult; slot 08 follows the priority order with an honest canon label; batch 1-7 lessons and saturated devices checked by reading; new side names unique in the library; validate clean for the unit."
+  },
+  {
+   "id": "fix1-secret-cap",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: facts[4] reclassified secret->private and both life_basis citations updated; unit u00801 secret cap respected."
+  },
+  {
+   "id": "fix1-child-secrecy",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fixed: speech.samples[0] now 'We will tell your mother when we have something to tell'; no adult instructs the child to keep a secret from her parent. Principle and fact keep the passage private, which the earlier reviewer allowed."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s08-former-king-retired-monarch": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Reigned thirty-one years, abdicated nine years ago at sixty-five to his daughter; bound by his abdication oath (no council seat, no seal); keeps the archive tower (facts[0-2]).",
+   "source_standard_evidence": "Benevolent abdicated king with a costly flaw of agreeableness (the lost eastern market, facts[1]); retains respect without power; abdicated benevolent king motif.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-grandfather": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Grandfather of Tamuro and Yunoha with reciprocal grandchild links in hh-shiranome-palace; explores the passage with Yunoha (facts[4]).",
+   "source_standard_evidence": "Scholarly grandfather: archive keeper and historian who shares curiosity with the children; scholarly grandfather motif.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-eulea-of-the-lagoonmouth",
+ "status": "approved",
+ "author": "author-G",
+ "reviewer": "reviewer-b7-3",
+ "timestamp": "2026-11-26T11:40:27+00:00",
+ "content_hash": "f4156e2da4e3ed4b3bd2182008643ad556a804361a3133f99741b9cadd19b054",
+ "contracts": {
+  "s37-merfolk-merchant": "486061f7673b96dd3c82fd5454438870b64a3664d577d3cba7b06449af67deda"
+ },
+ "findings": [
+  {
+   "id": "b7-3-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-3, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for an adult; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-3-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Open, attractive adult: credible romance candidate, playful but not forward toward the player. Cross-library repetition read against batches 1-7 (hobbies, foods, possessions, tics, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s37-merfolk-merchant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Trades singers' promises (song-debts) from the Bracklehaven sea-gate steps for fifteen years; actual goods and coastal access (facts 0-4).",
+   "source_standard_evidence": "Merfolk woman age 60, apparent 35, legs on land, daily immersion limit; Deep Mother faith is canonical. Motif 'song-debt trader' (index 5).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 5,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

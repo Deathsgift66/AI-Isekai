@@ -1,0 +1,13 @@
+[project]
+name = "isekai"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = ["zstandard", "cryptography", "jsonschema", "anthropic", "pyyaml"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["runtime/tests"]
+pythonpath = ["."]
+markers = ["strict_commit: keep the production commit rule (no bare commit without a guard and an approval); see runtime/tests/conftest.py"]

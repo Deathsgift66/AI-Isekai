@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s13-royal-inquisitor",
+   "source_digest": "0173020965ad7cf30069ccf455d8875eb7a30cb50375150a553bac06f17ad3cd",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:15:05+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      35,
+      70
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Royal Inquisitor: 5 people, source line 42; specific standard binds the occupation as described; draft carries qty, 5 motifs and source digest.",
+    "demographics_and_maturity": "Section 13 context: all templates adults; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '35\u201370' is a plain range: compiled as hard bracket apparent_age between 35/70 for every holder (NPC-18/19), matches the column; 20+ floor kept. No numeric demographic target in the source row; no quota compiled, none invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; high_elf; drakekin; dwarf; half_elf': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "5 motifs, each needs a distinct representative; draft minimum 1 per motif (sum 5 <= qty 5).",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Royal Inquisitor', unit people, no pair relationship types. Source: \"Only where canonical office exists, distinguish royal from religious authority and defined investigative scope. No automatic cruelty, torture, infallibility or omniscient knowledge.\" Needs actual jurisdiction, employer, assignment, shift and knowledge boundaries; allegation distinct from offense.",
+    "naming_visuals_and_safety": "Section 13: engine-owned justice, no omniscient guards, no actionable coercion/stalking/torture/evasion methods, detainee dignity, no universal attractiveness quota; original names, no duplication of section 12 military NPCs. Role-specific: No automatic cruelty, torture, infallibility or omniscient knowledge.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"Only where canonical office exists, distinguish royal from religious authority and defined investigative scope.\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "829c8e4afb109bebd596b776482b8579137778cca1d8ac0589a6c7495f26c390",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

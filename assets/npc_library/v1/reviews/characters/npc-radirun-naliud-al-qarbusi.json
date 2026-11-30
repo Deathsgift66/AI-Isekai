@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-radirun-naliud-al-qarbusi",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:33:24+00:00",
+ "content_hash": "4f7695a719c66868403caeca7de3a5de1dbb0199067b8727543dedf935fdca53",
+ "contracts": {
+  "s40-corrupt-guild-master": "3a1d35f7cc90e0401472c42ab905a0ea6568cf82b9f7b9eb05f626ac704512e1"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-brannick",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-brannick-stowe (family-held guild): nepotism is the motif itself; Radirun's warm, sincere patriarch and the Qarbus-bed tender written for his cousins, with his daughter refusing to enter the award, share no hook or device. Accepted."
+  },
+  {
+   "id": "slot08-age",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slot 08 shows the stair laid at thirty-two in his current clothing; the guild badge was worn by members then as now. Noted, small deduction in continuity."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-corrupt-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Stonemasons' Guild of Ashqara who has filled eleven of fourteen paid offices with kin and wrote a temple tender only his cousins' yard can meet (facts[0],[1],[2]).",
+   "source_standard_evidence": "Nepotistic administrator: actual guild, court and misconduct (the tender terms), opposed by a rival yard, his own daughter the recorder and the journeymen's petition (facts[3],[4],[5]).",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

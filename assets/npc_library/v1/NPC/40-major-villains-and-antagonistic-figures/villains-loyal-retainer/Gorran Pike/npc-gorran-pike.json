@@ -1,0 +1,566 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-gorran-pike",
+ "status": "complete",
+ "identity": {
+  "full_name": "Gorran Pike",
+  "preferred_name": "Gorran",
+  "titles": [],
+  "pronunciation": "GOR-an PIKE",
+  "aliases": [
+   "Pike",
+   "Ashlock's shadow (on the wharf)"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 33,
+  "life_stage": "adult",
+  "species": "half_orc",
+  "culture": "orc mother, raised in a river-kingdom town",
+  "origin": "Tamsford, a river-kingdom wool town",
+  "social_class": "working; a paid bodyguard who lives in his master's house",
+  "class_band": "working",
+  "occupation": "bodyguard to the merchant Corvin Ashlock",
+  "roles": [
+   "s40-villains-loyal-retainer"
+  ],
+  "engine_role": "attendant",
+  "faction": "the household of Corvin Ashlock, wool merchant of Tamsford",
+  "languages": [
+   "Common",
+   "steppe Orcish (his mother's, spoken badly)"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "city"
+   ],
+   "site": "the Ashlock house and wool exchange on Tamsford's Fleece Street",
+   "availability": "wherever Corvin Ashlock is, from breakfast to the locking of the house; free on Ashlock's temple mornings",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 33,
+  "height_cm": 192,
+  "build": "very broad through the shoulders and back, thick neck, heavy arms, a fighter's thickened knuckles",
+  "body_build": "muscular",
+  "proportions": "long trunk, deep chest, big hands, a slight forward hunch from years of standing behind a shorter man",
+  "skin": "greyish olive, coarse, darker at the knuckles and elbows",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short on the sides, longer on top",
+   "texture": "coarse and straight",
+   "style": "tied back in a short stub of a tail at the crown"
+  },
+  "eyes": {
+   "color": "dark brown",
+   "shape": "small and deep-set under a heavy brow ridge"
+  },
+  "face": {
+   "structure": "broad and blunt, a heavy brow ridge, flat cheeks",
+   "brows": "thick and black, nearly straight",
+   "nose": "wide and flat, broken more than once",
+   "lips": "thick, the lower lip pushed out by two small tusks",
+   "jaw": "heavy and square"
+  },
+  "facial_hair": "clean-shaven, shaved each morning",
+  "species_features": "two small lower tusks a thumbnail long, a heavy jaw and brow, greyish olive skin, ears slightly pointed at the tips",
+  "marks": [
+   "a pale scar from the left eyebrow into the hairline",
+   "the left tusk chipped at the tip"
+  ],
+  "posture": "stands a pace behind and to the left of whoever he guards, weight on both feet, hands loose",
+  "grooming": "shaved and clean every morning; nails cut short; boots always blacked",
+  "accessories": [
+   "a short iron-bound cudgel",
+   "a long knife in a plain sheath",
+   "a tiny sewn leather book on a thong around his neck, under the shirt"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "brown",
+   "build": "heavy",
+   "mark": "scar"
+  },
+  "master": "A huge, broad-shouldered half-orc man of thirty-three, 192 cm, with a thick neck, a deep chest and heavy arms. Coarse straight black hair cut short at the sides and tied in a short tail at the crown. Small, deep-set dark brown eyes under a heavy brow ridge and thick straight brows; a broad blunt face with a wide flat nose broken more than once, thick lips pushed out by two small lower tusks, the left one chipped, and a heavy square jaw. Coarse greyish olive skin, a pale scar from the left eyebrow into the hairline, ears slightly pointed. He wears a long loose dark brown leather coat over a quilted grey jerkin, a cudgel and long knife at a broad belt.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A faded blue linen shirt with the sleeves rolled, a leather vest, brown wool trousers, worn boots and no weapon but a small eating knife.",
+  "work": "A dark brown leather coat cut long and loose over a quilted grey jerkin, black wool trousers tucked into heavy boots, a broad belt carrying a short cudgel and a long knife in a plain sheath, and fingerless leather gloves.",
+  "travel": "the leather coat with an oiled hood, and a pack he carries for Ashlock as well as his own",
+  "formal": "a black wool coat Ashlock had made for him so he would not shame the house at guild dinners, a white shirt that strains at the shoulders",
+  "combat": "the work coat over a mail shirt when Ashlock travels the wool roads",
+  "seasonal": "a heavy sheepskin over the coat in winter; never goes coatless on duty, whatever the heat",
+  "palette": "brown, grey, black",
+  "materials": "leather, quilted linen, wool",
+  "quality": "good and plain, paid for by the house",
+  "customs": "takes his boots off at the door of his mother's people when he visits them, as she taught him",
+  "upkeep": "blacks his boots and oils the coat every night"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 0,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": -1,
+   "temper": -1,
+   "pride": 0,
+   "sociability": -2
+  },
+  "values": [
+   "loyalty to the man who took him off the street",
+   "mercy where it costs him nothing he owes Ashlock",
+   "doing the job exactly as it is given, in good order"
+  ],
+  "fears": [
+   "going back to the street with nothing, as he was at twelve",
+   "the day Ashlock asks him for something that goes on the list and does not take no"
+  ],
+  "goals": {
+   "short": [
+    "keep Ashlock safe through the wool auctions, when the cheated growers are in town",
+    "save enough for his mother's roof"
+   ],
+   "long": [
+    "leave Ashlock's service owing him nothing",
+    "buy a small holding near his mother's people and keep goats"
+   ]
+  },
+  "motivation": "He owes Corvin Ashlock his life and will pay it in full; he also owes himself a line he will not cross, and he keeps both accounts.",
+  "principles": [
+   "guard the man, not his business",
+   "no children, no women, no one already on the ground",
+   "say no once, quietly, and do not argue"
+  ],
+  "strengths": [
+   "calm and patient under threat",
+   "very strong and very careful with it",
+   "notices everything in a room"
+  ],
+  "weaknesses": [
+   "will not speak up about what he sees",
+   "cannot imagine a life not given to him by someone else",
+   "gives no one the chance to know him"
+  ],
+  "habits": [
+   "counts the doors of every room he enters",
+   "eats standing, with his back to a wall",
+   "touches the little book under his shirt when he has said no to something"
+  ],
+  "humor": "almost never shown; a single word now and then that makes the kitchen maids laugh",
+  "temperament": "stoic, watchful and slow to speak; steady rather than gentle",
+  "social": "respected by the other servants, kept at a distance by everyone else; plays knucklebones with the stable boy",
+  "authority": "obeys Ashlock in everything that does not go on the list; polite and wary with the watch",
+  "strangers": "watches their hands first and their faces second",
+  "kin": "visits his mother's people outside town twice a year and sends her money for her roof",
+  "threatened": "steps in front of Ashlock and goes very still, and only then very fast",
+  "embarrassed": "looks at the floor and waits for it to pass",
+  "fortune": "half to his mother, half into a purse sewn into his mattress",
+  "public_face": "Ashlock's huge, silent shadow: always a pace behind the merchant, never drunk, never off duty, never a word more than needed.",
+  "private_self": "A man who stopped respecting his master's business years ago, still loves the man who fed him at twelve, and keeps a written list of seven things he has refused to do.",
+  "contradiction": "He tells himself he only guards the man and not the business, yet every grower Ashlock cheats looks at the two of them together, and his strength is the reason they do not argue.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "mercy",
+    "order"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "answers in one word"
+  },
+  "temperament_tags": [
+   "stoic",
+   "serious"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "alert and quiet, at work and away from it"
+   },
+   "ambition": {
+    "tag": "repaying_a_debt",
+    "text": "to finish paying what he owes Ashlock and leave with clean hands and his master's goodwill"
+   },
+   "immediate_concern": "the wool auctions bring the hill growers Ashlock underpaid into Tamsford, and some of them have been drinking together",
+   "long_term_concern": "Ashlock is getting old and his nephew, who would inherit, wants Gorran to do things that would go on the list",
+   "everyday_flaw": {
+    "tag": "secretive",
+    "text": "tells nobody anything about himself, even when it would help"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "refuses an order quietly but never tells anyone what Ashlock is doing, and so lets it go on"
+   },
+   "fear_tags": [
+    "poverty",
+    "betrayal"
+   ],
+   "value_tags": [
+    "loyalty",
+    "discipline",
+    "compassion"
+   ],
+   "possession": "a tiny sewn leather book on a thong, in which he has written seven refusals in large careful letters",
+   "food": {
+    "favourite": "his mother's goat stew with barley and wild garlic",
+    "disliked": "the sweet spiced wine at Ashlock's guild dinners"
+   },
+   "hobby": "plays knucklebones with the stable boy in the yard, and loses on purpose less often than the boy thinks",
+   "opinion": "The town watch is paid by the men it ought to be watching, and everybody knows it.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "any threat to a child, whoever's"
+    },
+    {
+     "tag": "condescension",
+     "text": "being spoken to as if he were a dog or a wall"
+    }
+   ],
+   "boundaries": "never strikes first, never touches anyone who is down, will not discuss Ashlock's affairs or his own",
+   "life_outside": "visits to his mother's people twice a year, knucklebones with the stable boy, mending tack in the yard, and long silent walks on the river path on Ashlock's temple mornings"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "bodyguarding and close protection",
+   "unarmed fighting and the cudgel",
+   "reading a room for trouble",
+   "slow careful letters"
+  ],
+  "limits": [
+   "no authority of his own",
+   "no skill with figures or the wool trade",
+   "a half-orc in a human town is blamed first in any fight"
+  ]
+ },
+ "history": {
+  "biography": "Gorran was born in Tamsford to Ushra, an orc woman from the steppe clans who had come down to work the wool, and a human carter named Fenn Pike who left before Gorran could walk. His mother went back to her people when he was ten; he stayed, ran with a gang of river boys, and at twelve was caught trying to cut the purse of Corvin Ashlock. Ashlock had him fed instead of hanged, put him to work in the yard and, when he grew, made him his guard. For fifteen years Gorran has walked a pace behind Ashlock. He learned his letters from Ashlock's clerk, carried Ashlock out of a burning warehouse, and slowly came to understand that the wool fortune rests on cheating hill growers at the scales and buying out anyone who protests. He has never said so. He has said no seven times, and each time Ashlock, who is fond of him, let it go. He has written each refusal in a little book he keeps under his shirt.",
+  "facts": [
+   {
+    "text": "In Corvin Ashlock's service for twenty-one years and his bodyguard for the last fifteen; Ashlock took him off the street at twelve.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Hill growers who say Ashlock cheats them at the scales come into Tamsford for the wool auctions, and some blame his bodyguard as much as Ashlock.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Is said on the wharf to have once refused Ashlock's order to break a grower's hands, and kept his place.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Ashlock's nephew and heir, Lewyn Ashlock, has asked him to do work he has already refused once.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Keeps a small leather book in which he has written seven things he refused to do for Ashlock.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "Ashlock's shadow; frightening to look at, never known to start a fight",
+  "resources": "a room in Ashlock's house, good weapons, a purse sewn into his mattress, the respect of the household servants",
+  "problems": [
+   "angry hill growers in town for the auctions",
+   "Ashlock's nephew",
+   "his mother's leaking roof"
+  ]
+ },
+ "speech": {
+  "formality": "plain; calls Ashlock 'master' and everyone else nothing at all",
+  "vocabulary": "few words, ordinary ones",
+  "sentence_len": "short",
+  "tempo": "slow, after a pause",
+  "directness": "direct when he speaks at all",
+  "politeness": "civil and low-voiced",
+  "humor": "a single dry word",
+  "accent": "Tamsford wharf speech, flat and dropped aitches",
+  "gestures": [
+   "touches the book under his shirt",
+   "steps half a pace forward"
+  ],
+  "jargon": [
+   "the scales",
+   "the auction",
+   "the yard"
+  ],
+  "angry": "goes quieter and closer",
+  "frightened": "nobody has seen it",
+  "excited": "says three words instead of one",
+  "shifts": {
+   "authority": "a nod and 'master'",
+   "friends": "almost chatty with the stable boy",
+   "family": "tries his mother's Orcish and gets laughed at",
+   "strangers": "a look, then one word"
+  },
+  "samples": [
+   "No. Not that one, master. Someone else.",
+   "Back up. Further. Good. Now say it from there.",
+   "Your throw, Nye. Don't cheat. I see you."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "His mother Ushra lives with her steppe clan in a camp two days from Tamsford; he visits twice a year and sends money. His father, a human carter named Fenn Pike, left before he could walk and is unknown to him. He has no siblings, no wife and no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Corvin Ashlock",
+    "relation": "employer and benefactor",
+    "note": "wool merchant of Tamsford; took him in at twelve"
+   },
+   {
+    "id": null,
+    "name": "Ushra",
+    "relation": "mother",
+    "note": "orc woman of the steppe clans, living with her people"
+   },
+   {
+    "id": null,
+    "name": "Nye Tolley",
+    "relation": "friend",
+    "note": "Ashlock's stable boy, his knucklebones partner"
+   },
+   {
+    "id": null,
+    "name": "Lewyn Ashlock",
+    "relation": "employer's nephew and heir",
+    "note": "wants Gorran for harder work"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "if ever, very slowly: carrying things, standing near, saying almost nothing for months",
+   "when_attracted": "becomes protective and even quieter, and looks away when looked at",
+   "expectations": "someone who does not flinch at him and does not ask about Ashlock",
+   "openness": "guarded",
+   "boundaries": "nothing while he is in Ashlock's service; he has nothing of his own to offer",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "nods once and keeps his distance after"
+  }
+ },
+ "schedule": {
+  "work": "with Ashlock from breakfast to the locking of the house, at the exchange, the auctions and the guild dinners",
+  "leisure": "knucklebones in the yard; walks on the river path on Ashlock's temple mornings",
+  "rest": "a small room over Ashlock's stables"
+ },
+ "hooks": [
+  "The wool auctions bring underpaid hill growers into Tamsford, and some of them blame Ashlock's bodyguard as much as Ashlock.",
+  "Corvin Ashlock's nephew and heir wants Gorran for work he has already refused once."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: working bodyguard's dress and ordinary scenes; weapons are carried, not used, and he is not a showy personality.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-gorran-pike.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A dark brown leather coat cut long and loose over a quilted grey jerkin, black wool trousers tucked into heavy boots, a broad belt carrying a short cudgel and a long knife in a plain sheath, and fingerless leather gloves.",
+    "environment": "Fleece Street in Tamsford outside the wool exchange, bales on carts, merchants in gowns passing",
+    "pose": "standing a pace behind an unseen employer, hands loose at his sides",
+    "expression": "watchful, unreadable",
+    "framing": "head to mid-thigh, three-quarter view",
+    "lighting": "overcast daylight",
+    "constraints": [
+     "small lower tusks, left one chipped",
+     "scar from left eyebrow into hairline",
+     "cudgel and long knife at the belt"
+    ],
+    "negative": [
+     "drawn weapons",
+     "blood",
+     "armour plate"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-gorran-pike.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A dark brown leather coat cut long and loose over a quilted grey jerkin, black wool trousers tucked into heavy boots, a broad belt carrying a short cudgel and a long knife in a plain sheath, and fingerless leather gloves.",
+    "environment": "the wool exchange floor during an auction, buyers shouting bids, an older merchant in a fur-trimmed gown in the foreground",
+    "pose": "standing behind the merchant's shoulder, eyes on a knot of hill growers at the side",
+    "expression": "alert, very still",
+    "framing": "waist up, crowd around",
+    "lighting": "high windows, dusty light",
+    "constraints": [
+     "the merchant partly in frame, back to camera",
+     "same coat"
+    ],
+    "negative": [
+     "fight"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His duty guarding Corvin Ashlock at the wool auctions (identity.occupation, living.immediate_concern)."
+   },
+   {
+    "id": "npc-gorran-pike.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt with the sleeves rolled, a leather vest, brown wool trousers, worn boots and no weapon but a small eating knife.",
+    "environment": "Ashlock's kitchen at dawn, a cook at the hearth, bread and a bowl of porridge on the side",
+    "pose": "eating standing with his back against the wall, bowl in hand",
+    "expression": "calm, half awake",
+    "framing": "waist up",
+    "lighting": "early firelight",
+    "constraints": [
+     "back to the wall"
+    ],
+    "negative": [
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Before duty he eats in his shirt and vest (wardrobe.everyday).",
+    "life_basis": "His habit of eating standing with his back to a wall (personality.habits)."
+   },
+   {
+    "id": "npc-gorran-pike.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt with the sleeves rolled, a leather vest, brown wool trousers, worn boots and no weapon but a small eating knife.",
+    "environment": "the stable yard, a barrel used as a table, a boy of about twelve crouched opposite",
+    "pose": "crouched over the barrel tossing knucklebones",
+    "expression": "the nearest he comes to a grin, one tusk showing",
+    "framing": "full figure, the boy partly in frame",
+    "lighting": "warm late-afternoon light",
+    "constraints": [
+     "a handful of sheep knucklebones",
+     "an ordinary stable boy"
+    ],
+    "negative": [
+     "gambling coins"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Off duty in the yard in his shirt and vest (wardrobe.everyday).",
+    "life_basis": "His knucklebones games with the stable boy (living.hobby, social)."
+   },
+   {
+    "id": "npc-gorran-pike.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A dark brown leather coat cut long and loose over a quilted grey jerkin, black wool trousers tucked into heavy boots, a broad belt carrying a short cudgel and a long knife in a plain sheath, and fingerless leather gloves.",
+    "environment": "his small room over the stables at night, just in from duty, a candle, a narrow bed",
+    "pose": "sitting on a stool still in his long coat, writing in the tiny leather book with a stub of pencil",
+    "expression": "heavy, troubled, jaw tight",
+    "framing": "head and shoulders",
+    "lighting": "single candle",
+    "constraints": [
+     "tiny leather book",
+     "large careful letters",
+     "long brown leather coat",
+     "chipped left tusk"
+    ],
+    "negative": [
+     "tears",
+     "drawn weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His private list of refusals (history.facts private, living.possession)."
+   },
+   {
+    "id": "npc-gorran-pike.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A faded blue linen shirt with the sleeves rolled, a leather vest, brown wool trousers, worn boots and no weapon but a small eating knife.",
+    "environment": "a steppe orc camp of felt tents on rolling grass, goats, an older orc woman by a cookfire",
+    "pose": "sitting cross-legged at the fire with his boots off beside him, holding a bowl of stew",
+    "expression": "quiet contentment",
+    "framing": "full figure, the woman partly in frame",
+    "lighting": "golden evening light",
+    "constraints": [
+     "boots off",
+     "ordinary camp"
+    ],
+    "negative": [
+     "war camp",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Visiting his mother he leaves the work coat and weapons behind and takes his boots off, as she taught him (wardrobe.customs).",
+    "life_basis": "His twice-yearly visits to his mother's people and her goat stew (personality.kin, living.food)."
+   },
+   {
+    "id": "npc-gorran-pike.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A black wool coat tailored by Ashlock's tailor, too tight at the shoulders, a white shirt with a plain collar, black trousers and blacked boots; no weapons visible.",
+    "environment": "a guild dinner hall, long tables with silver and candles, merchants and their wives",
+    "pose": "standing against the wall behind a seated merchant, hands clasped in front",
+    "expression": "uncomfortable, still watchful",
+    "framing": "full figure",
+    "lighting": "warm candlelight",
+    "constraints": [
+     "same face and tusks",
+     "coat straining at the shoulders"
+    ],
+    "negative": [
+     "armour"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Ashlock has him wear a tailored black coat at guild dinners so he does not shame the house (wardrobe.formal)."
+   },
+   {
+    "id": "npc-gorran-pike.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A dark brown leather coat cut long and loose over a quilted grey jerkin, black wool trousers tucked into heavy boots, a broad belt carrying a short cudgel and a long knife in a plain sheath, and fingerless leather gloves.",
+    "environment": "a cramped warehouse office, a frightened hill grower backed against a wall, a younger man in a fine doublet pointing at the grower",
+    "pose": "standing between them with his hands open and down, shaking his head once",
+    "expression": "calm and immovable",
+    "framing": "waist up, both other figures partly in frame",
+    "lighting": "dim lamplight",
+    "constraints": [
+     "no violence",
+     "his hands empty"
+    ],
+    "negative": [
+     "blood",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His principle of refusing certain orders and Ashlock's nephew wanting harder work (personality.principles, living.long_term_concern)."
+   }
+  ]
+ },
+ "source": "batch1",
+ "unit": "u00112"
+}

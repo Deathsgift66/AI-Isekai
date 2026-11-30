@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-aulie-of-the-cockle-tideway",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:32:51+00:00",
+ "content_hash": "887eac3223152521e67723f77845b28e0240a0179adca63c65b8ddc29598db6a",
+ "contracts": {
+  "s46-monster-ecology-researcher": "82d123a022103477528a3dd0de3e37c5e2d7bcfd87621873e67e20cef986f697"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: nine years of counts consistent; hooks backed."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 alone carries little stake; -1 hooks."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-monster-ecology-researcher": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Has counted the river serpent runs on the Dalby estuary for the Glimmerford academy for nine years (facts[0], facts[3]).",
+   "source_standard_evidence": "Migration researcher with data the fishing towns will not read; stipend at risk; non-lethal method stated in boundaries.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

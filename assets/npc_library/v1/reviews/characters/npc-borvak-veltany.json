@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-borvak-veltany",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:46:13+00:00",
+ "content_hash": "5567b25f5f59d2afc6bb8364f5658294675970efba87005a6ee8fb04e70804c2",
+ "contracts": {
+  "s10-court-astrologer": "3baa8f80ca28bd8439dbe481cb91a2401f9b47800c35291e905ac7fb710ff8da"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Temple collectors coming for a starborn child echoes the saturated 'starborn collected by a temple' device (here refused); cricket-keeping hobby repeats npc-zevrish-oskanth (-2 originality; accepted, both handled differently)."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 in everyday court robe, negative 'starched collar' guards the old outfit."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s10-court-astrologer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Court astrologer at Kestermere for eight years under the king's warrant (facts[0]); sky-book in 'seen' and 'said' columns; the treaty reading (facts[1]).",
+   "source_standard_evidence": "Starborn man 44 (bracket 30-75); starborn celestial interpreter motif: distinguishes observation from belief and refuses an unseen omen, as the standard asks.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

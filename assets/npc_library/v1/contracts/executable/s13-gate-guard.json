@@ -1,0 +1,60 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s13-gate-guard",
+   "source_digest": "69efb0ec468dafb79ef8924798f07134e9a9f5e48164a40101ca5f434cfb44b2",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r3",
+   "reviewed_at": "2026-11-25T16:13:38+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      55
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Gate Guard: 48 people, source line 21; specific standard binds the occupation as described; draft carries qty, 12 motifs and source digest.",
+    "demographics_and_maturity": "Section 13 context: all templates adults; actual age >= max(18, adult_at), apparent >=20. Draft keeps age_policy adult with apparent_age gte 20. Apparent-age column '20\u201355' is a plain range: compiled as hard bracket apparent_age between 20/55 for every holder (NPC-18/19), matches the column; 20+ floor kept. No numeric demographic target in the source row; no quota compiled, none invented.",
+    "canonical_species_and_world_features": "Species guidance 'human; dwarf; drakekin; beastkin; half_elf; orc; halfling; high_elf': all canonical in rules/species.json; preferred, not exclusive. Requires tags: none.",
+    "motif_minimums_and_distinctness": "12 motifs, each needs a distinct representative; draft minimum 4 per motif (sum 48 <= qty 48). Matches the source multiplicity statement.",
+    "occupation_or_overlay_and_relationships": "Primary occupational role 'Gate Guard', unit people, no pair relationship types. Source: \"48 slots, four original variations per motif. Entry rules, actual gate, shift, documents, tolls only where lawful, and observed facts. No automatic recognition of hidden crimes or identities.\" Needs actual jurisdiction, employer, assignment, shift and knowledge boundaries; allegation distinct from offense.",
+    "naming_visuals_and_safety": "Section 13: engine-owned justice, no omniscient guards, no actionable coercion/stalking/torture/evasion methods, detainee dignity, no universal attractiveness quota; original names, no duplication of section 12 military NPCs. Role-specific: No automatic recognition of hidden crimes or identities.",
+    "conditional_requirements_and_exclusions": "Not a conditional_mode role. Conditional clause \"Entry rules, actual gate, shift, documents, tolls only where lawful, and observed facts.\" is a world-support/applicability limit checked at character review, not a predicate."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "829c8e4afb109bebd596b776482b8579137778cca1d8ac0589a6c7495f26c390",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

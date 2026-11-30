@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-grondi-brudsdottir-of-clan-skarrund",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:56:20+00:00",
+ "content_hash": "4ed7eaf5ed7ff86f05eb905c58c2be2d409378bc9602ab588e2d3cb0d608cdc0",
+ "contracts": {
+  "s36-expedition-cook": "afc72b80391d8d155494e4b17cc30c550155aa77c2867ee5692ee4c7748bcecd"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-1 defects fixed: she has signed on, and biography, contradiction, facts[2], hook 1 and slot 07 (hypothetical: signed but the party has not left, she has threatened to withdraw) now agree; the 'sings badly' habit is replaced by pot-scrapings, unique in the library."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Barley Thistlewick (0.225) adjudicated: both cooks, but Barley's oven quota and wish to go out vs Grondi's day-reckoning and false clan salt; not a duplication. 'Skinny Lad' is her teasing nickname for an adult party member in dialogue, not a description of her; accepted."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-expedition-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Forty years cooking for ruin-country expeditions out of Oxhallow, day-reckoning of rations right on all but two (facts[0], facts[1], facts[2]); v02.",
+   "source_standard_evidence": "Adult dwarf woman (110, apparent 45), provisioning expert motif; PG.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

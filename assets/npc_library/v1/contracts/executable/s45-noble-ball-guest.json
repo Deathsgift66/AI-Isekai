@@ -1,0 +1,119 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s45-noble-ball-guest",
+   "source_digest": "1d9a39f851b259ea6958abf8c8d163927849df8d34523f5c053b468a6fd87099",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:32:01+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_attractive_women_apparent_20_35",
+     "minimum": 8,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      },
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        20,
+        35
+       ]
+      }
+     ],
+     "evidence": "reviewed_attractive_presentation",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "balanced_women",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "balanced_men",
+     "minimum": 10,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Noble Ball Guest: 24 people. Source: 'Three per motif; target balanced genders, at least eight attractive adult women apparent 20\u201335; actual invitation and titles; reuse category 08\u201310 and 41 profiles'. Re-review of the recompiled contract: changes apparent-age bracket (column or row), row-level demographic quotas (NPC-18) checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column '20\u201375' is a plain range, now a hard bracket appearance.apparent_age between 20/75 (NPC-18/19), with the gte 20 adult floor. Quotas: src_attractive_women_apparent_20_35 >= 8 [identity.gender in female/woman; appearance.apparent_age between 20/35] evidence reviewed_attractive_presentation; balanced_women >= 10 [identity.gender in female/woman]; balanced_men >= 10 [identity.gender in male/man].",
+    "canonical_species_and_world_features": "No species column; canonical adult species appropriate to community, honoring rarity (category rule). Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "8 motifs, minimums [3, 3, 3, 3, 3, 3, 3, 3] (sum 24 of 24) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role with actual qualifications, resources and authority; may overlay compatible identities from earlier categories.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "ebff58eedae6913840b61b0da5db9aa2c5e03c14519a0624b689373243ab5f76",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2994 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "event.schema.json",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "seq",
+    "turn",
+    "t_start",
+    "t_end",
+    "kind",
+    "participants",
+    "changes",
+    "visibility",
+    "rules_version",
+    "recorded_at"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^EVT-[0-9]{6}$"
+    },
+    "seq": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "turn": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "t_start": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "t_end": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "kind": {
+      "enum": [
+        "move",
+        "transfer",
+        "consume",
+        "damage",
+        "heal",
+        "learn",
+        "tell",
+        "relate",
+        "promise",
+        "fulfil",
+        "break_promise",
+        "create_entity",
+        "author",
+        "develop",
+        "status_change",
+        "thread_update",
+        "schedule",
+        "cancel_schedule",
+        "roll",
+        "time_pass",
+        "correction",
+        "complication",
+        "utterance",
+        "discover",
+        "claim",
+        "schedule_fire",
+        "adapt",
+        "economy",
+        "rumor",
+        "progress",
+        "condition",
+        "tenancy",
+        "keepsake",
+        "sentence",
+        "agenda",
+        "advance",
+        "life",
+        "succession",
+        "language",
+        "faction",
+        "attempt",
+        "estate_close",
+        "estate",
+        "origin",
+        "ability",
+        "weakness",
+        "make",
+        "alter",
+        "turn_superseded"
+      ]
+    },
+    "location_id": {
+      "$ref": "#/$defs/entity_id"
+    },
+    "participants": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "role"
+        ],
+        "properties": {
+          "id": {
+            "$ref": "#/$defs/entity_id"
+          },
+          "role": {
+            "enum": [
+              "actor",
+              "target",
+              "witness",
+              "mentioned"
+            ]
+          }
+        }
+      }
+    },
+    "changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "entity",
+          "path",
+          "op",
+          "before",
+          "after"
+        ],
+        "properties": {
+          "entity": {
+            "$ref": "#/$defs/entity_id"
+          },
+          "path": {
+            "type": "string",
+            "pattern": "^[a-z_][a-z0-9_]*(\\.[A-Za-z0-9_-]+)*$"
+          },
+          "op": {
+            "enum": [
+              "set",
+              "add",
+              "remove",
+              "inc"
+            ]
+          },
+          "before": {},
+          "after": {}
+        }
+      }
+    },
+    "causes": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/code"
+      }
+    },
+    "salience": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 5
+    },
+    "anchor": {
+      "type": "string",
+      "maxLength": 40
+    },
+    "visibility": {
+      "enum": [
+        "public",
+        "local",
+        "private",
+        "secret"
+      ]
+    },
+    "summary": {
+      "type": "string",
+      "maxLength": 160
+    },
+    "payload": {
+      "type": "object"
+    },
+    "rules_version": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{12}$"
+    },
+    "semantics": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "recorded_at": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9]{2}:[0-9]{2}:[0-9]{2}(\\.[0-9]+)?(Z|[+-][0-9]{2}:[0-9]{2})$"
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "move"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_move"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "transfer"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_transfer"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "consume"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_consume"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "damage"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_health"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "heal"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_health"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "learn"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_learn"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "tell"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_tell"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "relate"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_relate"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "promise"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_promise"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "fulfil"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_item_ref"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "break_promise"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_item_ref"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "create_entity"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_create_entity"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "author"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_author"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "develop"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_author"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "status_change"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_status_change"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "thread_update"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_thread_update"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "schedule"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_schedule"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "cancel_schedule"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_cancel_schedule"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "roll"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_roll"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "time_pass"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_time_pass"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "correction"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_correction"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "complication"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_complication"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "utterance"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_utterance"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "discover"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_discover"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "claim"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_claim"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "schedule_fire"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_schedule_fire"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "adapt"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_adapt"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "economy"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_economy"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "rumor"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_rumor"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "progress"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_progress"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "condition"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_condition"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "tenancy"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_tenancy"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "keepsake"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_keepsake"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "make"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_keepsake"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "alter"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_alter"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "sentence"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_sentence"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "agenda"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_agenda"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "advance"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_advance"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "life"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_life"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "succession"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_succession"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "language"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_language"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "faction"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_faction"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "attempt"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_attempt"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "estate_close"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_estate_close"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "estate"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_estate"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "origin"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_origin"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "ability"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_ability"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "weakness"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_weakness"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "turn_superseded"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "payload"
+        ],
+        "properties": {
+          "payload": {
+            "$ref": "#/$defs/p_turn_superseded"
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "entity_id": {
+      "type": "string",
+      "pattern": "^[A-Z]+-[0-9]{6}$"
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^§[0-9a-hj-km-np-tv-z]{5}$"
+    },
+    "claim_id": {
+      "type": "string",
+      "pattern": "^CLM-[0-9]{6}$"
+    },
+    "open_item_id": {
+      "type": "string",
+      "pattern": "^OI-[0-9]{6}$"
+    },
+    "schedule_id": {
+      "type": "string",
+      "pattern": "^SCH-[0-9]{6}$"
+    },
+    "axis": {
+      "enum": [
+        "affection",
+        "trust",
+        "respect",
+        "fear",
+        "resentment"
+      ]
+    },
+    "p_move": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "from",
+        "to",
+        "mode"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "from": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "to": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "mode": {
+          "enum": [
+            "walk",
+            "ride",
+            "cart",
+            "boat",
+            "carried",
+            "teleport"
+          ]
+        }
+      }
+    },
+    "p_transfer": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "qty",
+        "from",
+        "to"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "item"
+          ]
+        },
+        {
+          "required": [
+            "itype"
+          ]
+        }
+      ],
+      "properties": {
+        "item": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "itype": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "qty": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "from": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "to": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "covert": {
+          "type": "boolean"
+        },
+        "for": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "maxLength": 40
+        },
+        "method": {
+          "description": "How the receiver (`to`) came by it (provenance, P2). Optional and never read by the projector; an event without it reads as unknown.",
+          "type": "string",
+          "enum": [
+            "purchase",
+            "sale",
+            "gift",
+            "loan",
+            "loan_return",
+            "theft",
+            "find",
+            "craft",
+            "wage",
+            "rent",
+            "fine",
+            "care",
+            "inheritance",
+            "repayment",
+            "recovery",
+            "stash",
+            "bribe",
+            "unknown"
+          ]
+        }
+      }
+    },
+    "p_consume": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "itype",
+        "qty"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "itype": {
+          "type": "string",
+          "pattern": "^(?:[a-z_]+|ITM-[0-9]{6})$"
+        },
+        "qty": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "p_health": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "amount"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "amount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "source": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "p_learn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "claim_id",
+        "route"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "claim_id": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "route": {
+          "enum": [
+            "witnessed",
+            "told_by",
+            "inferred",
+            "read",
+            "rumor",
+            "innate"
+          ]
+        },
+        "source_event": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "inferred_from": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/code"
+          }
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
+      }
+    },
+    "p_tell": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speaker",
+        "listener",
+        "claim_id",
+        "stance_asserted"
+      ],
+      "properties": {
+        "speaker": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "listener": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "claim_id": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "stance_asserted": {
+          "enum": [
+            "true",
+            "false",
+            "unsure"
+          ]
+        },
+        "verbatim": {
+          "type": "string",
+          "maxLength": 400
+        }
+      }
+    },
+    "p_relate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "a",
+        "b",
+        "axis",
+        "delta",
+        "reason_code"
+      ],
+      "properties": {
+        "a": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "b": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "axis": {
+          "$ref": "#/$defs/axis"
+        },
+        "delta": {
+          "type": "integer",
+          "minimum": -3,
+          "maximum": 3,
+          "not": {
+            "const": 0
+          }
+        },
+        "reason_code": {
+          "$ref": "#/$defs/code"
+        }
+      }
+    },
+    "p_promise": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "holder",
+        "counterparty",
+        "wording"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/open_item_id"
+        },
+        "holder": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "counterparty": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "wording": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "due_t": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trigger": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    },
+    "p_item_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id"
+      ],
+      "properties": {
+        "item_id": {
+          "$ref": "#/$defs/open_item_id"
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    },
+    "p_create_entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity"
+      ],
+      "properties": {
+        "entity": {
+          "type": "object",
+          "required": [
+            "id",
+            "type",
+            "name"
+          ],
+          "properties": {
+            "id": {
+              "$ref": "#/$defs/entity_id"
+            },
+            "type": {
+              "enum": [
+                "pc",
+                "npc",
+                "loc",
+                "item",
+                "faction",
+                "thread",
+                "group",
+                "creature"
+              ]
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          }
+        }
+      }
+    },
+    "p_author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "section"
+      ],
+      "oneOf": [
+        {
+          "required": [
+            "text"
+          ]
+        },
+        {
+          "required": [
+            "patch"
+          ]
+        }
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "section": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "text": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "patch": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "retcon": {
+          "type": "boolean"
+        }
+      }
+    },
+    "p_status_change": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "from",
+        "to"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "from": {
+          "type": "string"
+        },
+        "to": {
+          "enum": [
+            "alive",
+            "dead",
+            "missing",
+            "captive",
+            "departed",
+            "destroyed",
+            "active",
+            "closed"
+          ]
+        }
+      }
+    },
+    "p_thread_update": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "thread",
+        "stage"
+      ],
+      "properties": {
+        "thread": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "stage": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    },
+    "p_schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "due_t",
+        "effects"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/schedule_id"
+        },
+        "due_t": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "prereq": {
+          "type": "string"
+        },
+        "cancel_if": {
+          "type": "string"
+        },
+        "effects": {
+          "type": "array",
+          "minItems": 1
+        },
+        "interruptible": {
+          "type": "boolean"
+        },
+        "visibility": {
+          "enum": [
+            "public",
+            "local",
+            "private",
+            "secret"
+          ]
+        }
+      }
+    },
+    "p_cancel_schedule": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/schedule_id"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 160
+        }
+      }
+    },
+    "p_roll": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "check",
+        "difficulty",
+        "mods",
+        "dice",
+        "band",
+        "seed"
+      ],
+      "properties": {
+        "check": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "difficulty": {
+          "enum": [
+            "easy",
+            "standard",
+            "hard",
+            "extreme"
+          ]
+        },
+        "mods": {
+          "type": "array",
+          "maxItems": 4,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "src_code",
+              "value"
+            ],
+            "properties": {
+              "src_code": {
+                "$ref": "#/$defs/code"
+              },
+              "value": {
+                "type": "integer",
+                "minimum": -2,
+                "maximum": 2
+              }
+            }
+          }
+        },
+        "dice": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 20
+          }
+        },
+        "band": {
+          "enum": [
+            "success",
+            "partial",
+            "failure"
+          ]
+        },
+        "seed": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16,64}$"
+        }
+      }
+    },
+    "p_time_pass": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "reason": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "p_correction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_code",
+        "field",
+        "from",
+        "to",
+        "reason"
+      ],
+      "properties": {
+        "target_code": {
+          "$ref": "#/$defs/code"
+        },
+        "field": {
+          "enum": [
+            "value",
+            "valid_from",
+            "valid_to"
+          ]
+        },
+        "from": {},
+        "to": {},
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        }
+      }
+    },
+    "p_complication": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "schedule_id",
+        "due_t",
+        "trigger",
+        "sketch",
+        "source_roll_code"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/open_item_id"
+        },
+        "schedule_id": {
+          "$ref": "#/$defs/schedule_id"
+        },
+        "due_t": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trigger": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "sketch": {
+          "type": "string",
+          "maxLength": 240
+        },
+        "source_roll_code": {
+          "$ref": "#/$defs/code"
+        }
+      }
+    },
+    "p_utterance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "speaker",
+        "listener",
+        "act",
+        "text"
+      ],
+      "properties": {
+        "speaker": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "listener": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "act": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "topic": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "text": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 600
+        },
+        "introduce": {
+          "type": "boolean"
+        },
+        "claims": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/claim_id"
+          }
+        }
+      }
+    },
+    "p_discover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "itype",
+        "qty",
+        "at"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "itype": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "qty": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "at": {
+          "$ref": "#/$defs/entity_id"
+        }
+      }
+    },
+    "p_claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "statement",
+        "truth",
+        "sensitivity"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "truth": {
+          "enum": [
+            "true",
+            "false",
+            "unknown"
+          ]
+        },
+        "sensitivity": {
+          "enum": [
+            "public",
+            "local",
+            "private",
+            "secret"
+          ]
+        },
+        "about": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "derived_from": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "reveal": {
+          "type": "object"
+        },
+        "origin": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "place",
+            "t"
+          ],
+          "properties": {
+            "place": {
+              "$ref": "#/$defs/entity_id"
+            },
+            "t": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "deed": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "maxLength": 30
+        },
+        "by": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "exposes": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "of": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "source_seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parts": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "actor": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "target": {
+              "type": "string",
+              "maxLength": 80
+            },
+            "place": {
+              "type": "string",
+              "maxLength": 80
+            }
+          }
+        },
+        "credibility": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        },
+        "custom": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "maxLength": 40
+        },
+        "area": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "maxLength": 20
+        },
+        "event": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "ids": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/entity_id"
+          }
+        }
+      }
+    },
+    "p_schedule_fire": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id"
+      ],
+      "properties": {
+        "id": {
+          "$ref": "#/$defs/schedule_id"
+        }
+      }
+    },
+    "p_adapt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "on"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "habit": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "trait": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "on": {
+          "type": "boolean"
+        }
+      }
+    },
+    "p_economy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "reason"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 80
+        }
+      }
+    },
+    "p_rumor": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "claim_id",
+        "place",
+        "hops"
+      ],
+      "properties": {
+        "claim_id": {
+          "$ref": "#/$defs/claim_id"
+        },
+        "place": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "hops": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "p_progress": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "skill",
+        "delta",
+        "source"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "skill": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "delta": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "source": {
+          "enum": [
+            "practice",
+            "taught"
+          ]
+        },
+        "teacher": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        }
+      }
+    },
+    "p_condition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "cid",
+        "status",
+        "kind",
+        "site"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "cid": {
+          "type": "string",
+          "pattern": "^c[0-9]+$"
+        },
+        "status": {
+          "enum": [
+            "active",
+            "healed",
+            "scar"
+          ]
+        },
+        "kind": {
+          "type": "string",
+          "maxLength": 30
+        },
+        "site": {
+          "type": "string",
+          "maxLength": 20
+        },
+        "why": {
+          "enum": [
+            "damage",
+            "treated",
+            "rested",
+            "healed",
+            "scarred"
+          ]
+        },
+        "by": {
+          "$ref": "#/$defs/entity_id"
+        }
+      }
+    },
+    "p_tenancy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "loc",
+        "landlord",
+        "status",
+        "paid_until",
+        "rent"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "loc": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "landlord": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "status": {
+          "enum": [
+            "rented",
+            "lapsed",
+            "ended"
+          ]
+        },
+        "paid_until": {
+          "type": "integer"
+        },
+        "rent": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "p_keepsake": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "item"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "item": {
+          "$ref": "#/$defs/entity_id"
+        }
+      }
+    },
+    "p_alter": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item",
+        "by",
+        "op"
+      ],
+      "properties": {
+        "item": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "by": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "op": {
+          "enum": [
+            "state",
+            "take",
+            "put",
+            "own"
+          ]
+        }
+      }
+    },
+    "p_sentence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "case",
+        "step",
+        "town"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "case": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "town": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "step": {
+          "enum": [
+            "warned",
+            "fined",
+            "jailed",
+            "banished",
+            "dropped",
+            "bribed"
+          ]
+        },
+        "until": {
+          "type": "integer"
+        }
+      }
+    },
+    "p_agenda": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "agenda",
+        "step"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "target": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "agenda": {
+          "enum": [
+            "save_for",
+            "court",
+            "feud",
+            "mend",
+            "open_stall",
+            "none"
+          ]
+        },
+        "step": {
+          "enum": [
+            "start",
+            "progress",
+            "complete",
+            "abandon"
+          ]
+        }
+      }
+    },
+    "p_advance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "town",
+        "to_day"
+      ],
+      "properties": {
+        "town": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "from_day": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "to_day": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "p_life": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "step"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "target": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "step": {
+          "enum": [
+            "onset",
+            "treated",
+            "worse",
+            "bedridden",
+            "recovered",
+            "dying",
+            "wish",
+            "death",
+            "birth",
+            "grown",
+            "graduated",
+            "took_trade"
+          ]
+        }
+      }
+    },
+    "p_succession": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dead",
+        "heir",
+        "basis"
+      ],
+      "properties": {
+        "dead": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "heir": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "basis": {
+          "enum": [
+            "partner",
+            "child",
+            "apprentice"
+          ]
+        }
+      }
+    },
+    "p_language": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entity",
+        "lang",
+        "route"
+      ],
+      "properties": {
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "lang": {
+          "type": "string",
+          "pattern": "^[a-z_]+$",
+          "maxLength": 20
+        },
+        "route": {
+          "enum": [
+            "practice",
+            "immersion",
+            "lesson",
+            "exposure",
+            "custom"
+          ]
+        }
+      }
+    },
+    "p_faction": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "faction",
+        "step"
+      ],
+      "properties": {
+        "faction": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "step": {
+          "enum": [
+            "plan_start",
+            "plan_step",
+            "plan_done",
+            "profit",
+            "influence",
+            "office",
+            "law",
+            "warn",
+            "bar",
+            "invite",
+            "exposed",
+            "standing",
+            "join",
+            "expel",
+            "leave",
+            "amends",
+            "dues",
+            "lineage"
+          ]
+        }
+      }
+    },
+    "p_attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verb",
+        "target",
+        "outcome"
+      ],
+      "properties": {
+        "verb": {
+          "type": "string",
+          "maxLength": 24
+        },
+        "target": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "outcome": {
+          "enum": [
+            "success",
+            "partial",
+            "failure"
+          ]
+        },
+        "covert": {
+          "type": "boolean"
+        }
+      }
+    },
+    "p_estate_close": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "item_id",
+        "dead",
+        "outcome"
+      ],
+      "properties": {
+        "item_id": {
+          "$ref": "#/$defs/open_item_id"
+        },
+        "dead": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "outcome": {
+          "enum": [
+            "settled",
+            "unpaid",
+            "passed",
+            "void",
+            "unfulfillable",
+            "unclaimed"
+          ]
+        },
+        "paid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unpaid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "to": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "new_item": {
+          "$ref": "#/$defs/open_item_id"
+        }
+      }
+    },
+    "p_estate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dead",
+        "paid",
+        "unpaid",
+        "passed",
+        "items",
+        "fines"
+      ],
+      "properties": {
+        "dead": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "executor": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "paid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unpaid": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "passed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "unclaimed": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "items": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/open_item_id"
+          }
+        },
+        "fines": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entity_id"
+          }
+        }
+      }
+    },
+    "p_origin": {
+      "type": "object",
+      "required": [
+        "step",
+        "entity"
+      ],
+      "properties": {
+        "step": {
+          "enum": [
+            "contract",
+            "affinity",
+            "catalogue",
+            "offer",
+            "withdraw",
+            "disclose",
+            "bind_class",
+            "decline",
+            "opportunity"
+          ]
+        },
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "origin_kind": {
+          "enum": [
+            "truck",
+            "goddess",
+            "hero"
+          ]
+        },
+        "title_id": {
+          "type": "string",
+          "maxLength": 40
+        },
+        "patron": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "element": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "draw": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "key",
+            "index"
+          ],
+          "properties": {
+            "key": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "index": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "classes": {
+          "type": "array",
+          "maxItems": 12,
+          "items": {
+            "type": "object"
+          }
+        },
+        "opportunity": {
+          "type": "string",
+          "pattern": "^OPP-[A-Za-z0-9_-]+$"
+        },
+        "opportunity_id": {
+          "type": "string",
+          "pattern": "^OPP-[A-Za-z0-9_-]+$"
+        },
+        "source": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "reason": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "offer_id": {
+          "type": "string",
+          "pattern": "^OFR-[A-Za-z0-9_-]+$"
+        },
+        "offer_kind": {
+          "enum": [
+            "class",
+            "decline"
+          ]
+        },
+        "class_id": {
+          "type": "string",
+          "pattern": "^CLS-[A-Za-z0-9_-]+$"
+        },
+        "disclosure_id": {
+          "type": "string",
+          "pattern": "^DSC-[A-Za-z0-9_-]+$"
+        },
+        "weakness": {
+          "type": [
+            "object",
+            "null"
+          ]
+        },
+        "terms": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 1000
+        },
+        "auth": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "accept_turn",
+            "confirm_turn"
+          ],
+          "properties": {
+            "accept_turn": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "confirm_turn": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        }
+      },
+      "additionalProperties": false,
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "contract"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "origin_kind"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "affinity"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "element",
+              "draw"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "catalogue"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "classes"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "offer"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "offer_id",
+              "offer_kind"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "withdraw"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "offer_id"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "disclose"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "disclosure_id",
+              "offer_id",
+              "weakness",
+              "terms"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "bind_class"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "offer_id",
+              "class_id",
+              "disclosure_id",
+              "auth"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "decline"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "offer_id",
+              "disclosure_id",
+              "auth"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "opportunity"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "opportunity_id",
+              "source"
+            ]
+          }
+        }
+      ]
+    },
+    "p_ability": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "step",
+        "entity",
+        "source"
+      ],
+      "properties": {
+        "step": {
+          "enum": [
+            "grant",
+            "practice"
+          ]
+        },
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "ability": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "discipline": {
+          "type": "string",
+          "pattern": "^[a-z_]+$"
+        },
+        "delta": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "source": {
+          "enum": [
+            "practice",
+            "taught"
+          ]
+        },
+        "teacher": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "rank": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 10
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "grant"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "ability",
+              "teacher"
+            ]
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "step": {
+                "const": "practice"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "discipline",
+              "delta"
+            ]
+          }
+        }
+      ]
+    },
+    "p_weakness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "step",
+        "entity",
+        "weakness_id",
+        "draw",
+        "beat",
+        "variant"
+      ],
+      "properties": {
+        "step": {
+          "enum": [
+            "fire"
+          ]
+        },
+        "entity": {
+          "$ref": "#/$defs/entity_id"
+        },
+        "weakness_id": {
+          "type": "string",
+          "pattern": "^WK-[0-9a-f]{8}$"
+        },
+        "draw": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 999
+        },
+        "beat": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "variant": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "trigger": {
+          "type": "string",
+          "maxLength": 40
+        }
+      }
+    },
+    "p_turn_superseded": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "turn",
+        "first_seq",
+        "last_seq",
+        "event_ids",
+        "request_id",
+        "reason",
+        "explanation",
+        "replacement_request_id"
+      ],
+      "properties": {
+        "turn": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "first_seq": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "last_seq": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "event_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EVT-[0-9]{6}$"
+          }
+        },
+        "request_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reason": {
+          "enum": [
+            "player_reinterpretation"
+          ]
+        },
+        "explanation": {
+          "type": "string",
+          "maxLength": 600
+        },
+        "replacement_request_id": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

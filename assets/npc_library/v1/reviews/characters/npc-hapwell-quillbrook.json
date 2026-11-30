@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-hapwell-quillbrook",
+ "status": "approved",
+ "author": "author-D",
+ "reviewer": "reviewer-b6-6",
+ "timestamp": "2026-11-26T08:56:44+00:00",
+ "content_hash": "fa8abb0bd1ca5dce45812bcabc50188eaa5f41cf7107e40a9e8f8c23e3bad038",
+ "contracts": {
+  "s40-secret-villain-living-as-a-civilian": "b8ddee7847a5455326dfee78631afe4a1a0c5ae62ded203b9c860101cc0c13a6"
+ },
+ "findings": [
+  {
+   "id": "b6-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist read by hand (reviewer-b6-6, re-review after fixes): canonical weekdays only; every hook and each specific in it (numbers, deadlines, concealments) stated in a history fact; no fabricated past; coins copper/silver/gold only; feasts only from rules/place.json; slot 05 clothing identical to slot 01; no present-tense juvenile term for the adult; no real-world terms; batch_brief lessons honoured; validate 0 errors 0 warnings; mannerism checker clean for this id."
+  },
+  {
+   "id": "b6-6-earlier-defects",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-2 defects fixed in substance: the guild-humiliation revenge motive (Bormund Krafsson, Nebin Hedgerill) is gone; motive is the thrill of opening locks, born of boredom two years ago; goals, ambition (mastery), triggers, fears and sample 3 swept; the guildhall hook now follows from the Nine-Ward lock; facts[0] states the seven years as Aldgrave's journeyman (25+7 = 32, licensed fifteen years ago at 32, 47 now)."
+  },
+  {
+   "id": "b6-6-cross-profile",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cross-profile repetition read against all 600 (tic, habits, possession, foods, hobby, side names, premise shape) and premise screen pairs touching this id adjudicated. Lucan Vey (0.223), Nisk, Dravena Kotrek, Kasim Tellaru, Nazem Oubair adjudicated: lock and money roles only; no thrill-burglar or innocent-tinker device elsewhere."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-secret-villain-living-as-a-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bramblebury's trusted clock mender who planned and carried out seven burglaries and lets a tinker stand trial for them (facts[1], facts[2], facts[3]); v02, v05.",
+   "source_standard_evidence": "Adult halfling man, quiet artisan cover motif; non-violent; PG.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 14,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

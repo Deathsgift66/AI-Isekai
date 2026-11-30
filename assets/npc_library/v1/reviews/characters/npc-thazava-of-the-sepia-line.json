@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-thazava-of-the-sepia-line",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b7-2",
+ "timestamp": "2026-11-26T11:39:31+00:00",
+ "content_hash": "243667b282a2c96afa14d58b75f4c48e68e6e5a42c960164b9f1ebde02619bf6",
+ "contracts": {
+  "s31-forger": "0fbd3cb0bedeade0a1f49c8b2b2cb25438e0badb98287326d21f3b247dc36e74"
+ },
+ "findings": [
+  {
+   "id": "b7-2-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-b7-2, read in full): canonical weekdays only; every hook specific (numbers, deadlines, concealments, promises) stated in a history fact, no fabricated past; coins copper/silver/gold; feasts only from rules/place.json; slot 05 clothing equals slot 01 with matching hair/accessories and constraints inside the framing; no present-tense juvenile term for the adult; at most two secret facts; timeline sums checked; slot 08 follows the priority order and its canon label is honest; validate --unit 0 errors (only the two cohort warnings for roles outside this profile)."
+  },
+  {
+   "id": "b7-2-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Two secret facts (limit). Snelgrove's wedding scroll eighteen years ago falls at 23, before her mastership at 26 (an apprentice may letter; -1 continuity). Cross-library repetition read against batches 1-7 (tics, possessions, foods, hobbies, side and place names via namecheck): no unresolved overlap."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-forger": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master calligrapher put aside by the charter hall, forging papers for seven years (facts 0,2); former calligrapher signing forgeries with a curl (fact 3).",
+   "source_standard_evidence": "Adult drakekin woman apparent 41; Line oath and legion descent are species canon (naming_standards), not a shared device with Vaurzek. Motif 'former calligrapher' (index 5).",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

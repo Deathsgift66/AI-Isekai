@@ -1,0 +1,46 @@
+{
+ "character_id": "npc-mirithra-of-house-calendrae",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:58:32+00:00",
+ "content_hash": "74ec9e0eb74a7e95feca6d54108807361582b8e8c35b04136c1da0f6f5b8b5f2",
+ "contracts": {
+  "s02-healers-guild-master": "c4137ce7928f0068700e25e63d95b1192069148c2ac796997d959bd7eae2fbe6"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  }
+ ],
+ "evidence": [
+  "reviewed_compassionate"
+ ],
+ "role_evidence": {
+  "s02-healers-guild-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Master of the Aldermouth Healers' Guild for twenty-two years; founded the free dispensary eighteen years ago and works in it twice a week.",
+   "source_standard_evidence": "Motif 1 'refined elven healing scholar'; src_compassionate_women: compassion in value_tags, mercy to the sick poor in values.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

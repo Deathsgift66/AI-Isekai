@@ -1,0 +1,561 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-brynlas-penmorrog",
+ "status": "complete",
+ "identity": {
+  "full_name": "Brynlas Penmorrog",
+  "preferred_name": "Brynlas",
+  "titles": [
+   "Keeper of Caer Dhinas"
+  ],
+  "pronunciation": "BRIN-las pen-MOR-rog",
+  "aliases": [
+   "Brynlas the Keeper",
+   "Old Gatehouse"
+  ],
+  "gender": "male",
+  "pronoun": "he",
+  "age": 63,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "culture": "west, moor steading, hereditary keeper of a ruined hill fort",
+  "origin": "the Penmorrog steading under Caer Dhinas, in the lordship of Llanveddog on the western moors",
+  "social_class": "poor hill farmer holding a small hereditary keepership",
+  "class_band": "poor",
+  "occupation": "hereditary keeper of the ruined hill fort of Caer Dhinas, clearing its ditches, keeping its walls and turning away treasure diggers for the lord of Llanveddog",
+  "roles": [
+   "s36-ancient-ruins-caretaker"
+  ],
+  "engine_role": null,
+  "faction": "tenant and keeper of the lord of Llanveddog",
+  "languages": [
+   "the west hill speech",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "hamlet",
+    "wilderness"
+   ],
+   "site": "Caer Dhinas, a ruined hill fort on the moor above the Penmorrog steading, Llanveddog",
+   "availability": "at the fort most days from dawn, at the steading with his sheep in the evening; asleep in the old gatehouse since last autumn",
+   "requires": []
+  },
+  "orientation": "attracted to women",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 63,
+  "height_cm": 173,
+  "build": "lean, wiry and a little stooped, all sinew from hill work",
+  "body_build": "lean",
+  "proportions": "long arms, big knuckled hands, narrow shoulders",
+  "skin": "weathered and ruddy, deeply lined by moor wind",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "grey",
+   "length": "short",
+   "texture": "thin and straight",
+   "style": "cropped with sheep shears, flattened by the cap"
+  },
+  "eyes": {
+   "color": "pale blue",
+   "shape": "deep-set and narrowed against the wind, slow to meet a stranger's"
+  },
+  "face": {
+   "structure": "long and gaunt, with hollow cheeks and a long upper lip",
+   "brows": "sparse grey brows",
+   "nose": "thin and hooked",
+   "lips": "thin, usually closed",
+   "jaw": "long and bony"
+  },
+  "facial_hair": "a short grey beard trimmed with the same shears",
+  "species_features": "human",
+  "marks": [
+   "a missing upper eye-tooth, lost to a kick from a ewe",
+   "old bramble scratches on the backs of both hands"
+  ],
+  "posture": "stands a little stooped, hands loosely at his sides, quite still",
+  "grooming": "clean and rough; trims hair and beard himself once a month",
+  "accessories": [
+   "a billhook in a worn leather sheath",
+   "a horn lantern",
+   "a hazel staff worn smooth at the grip"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "blue",
+   "build": "lean",
+   "mark": "tooth"
+  },
+  "master": "A lean, wiry, slightly stooped man of the western moors in his early sixties, 173 cm, with sloping shoulders, long reaching arms and hands knotted at every joint. Thin straight grey hair cropped short with sheep shears under a flat grey wool cap, and a short grey beard trimmed the same way. Deep-set pale blue eyes narrowed against the wind under sparse grey brows. A long gaunt face, hollow cheeks, a long upper lip, a thin hooked nose, thin closed lips, a bony jaw and a gap where an upper eye-tooth was. Weathered ruddy skin. He wears a long belted coat of undyed brown frieze, leather leggings, hobnailed boots and a billhook at his belt.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+  "work": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+  "travel": "the same coat with a sheepskin over the shoulders and a hazel staff",
+  "formal": "a black wool coat of his father's with horn buttons, too wide in the shoulders, worn to the lord's manor and to funerals",
+  "combat": null,
+  "seasonal": "a hooded sheepskin cloak and wool mittens through the winter on the rampart",
+  "palette": "undyed brown, grey, black for best",
+  "materials": "frieze wool, leather, moleskin, sheepskin",
+  "quality": "coarse, heavy and patched many times",
+  "customs": "the keeper's billhook carried at all times on the fort, as every Penmorrog keeper carried it",
+  "upkeep": "patches everything himself by the fire"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": 2,
+   "curiosity": -1,
+   "temper": -1,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "the keeper's charge, held loyally by seven of his family",
+   "the fort kept whole and the ground unbroken, as the charge's law has it",
+   "his sister's family at Brithdir, the only kin he has left"
+  ],
+  "fears": [
+   "being the Penmorrog who let the fort be dug up",
+   "what might be behind the sealed slab"
+  ],
+  "goals": {
+   "short": [
+    "persuade the lord of Llanveddog at the Reaping Fair not to sell digging rights at Caer Dhinas",
+    "keep night diggers off the gatehouse until then"
+   ],
+   "long": [
+    "set the family's charge down on parchment and have the lord's steward witness it, so whoever keeps the fort after him, Penmorrog or not, knows what was promised",
+    "see the fort written into the lord's rolls as never to be dug"
+   ]
+  },
+  "motivation": "He promised his father he would keep the fort as it was kept for him, and he does not know how to be anything but its keeper.",
+  "principles": [
+   "a keeper keeps; he does not open",
+   "touch the old stones with respect",
+   "say little and do the work"
+  ],
+  "strengths": [
+   "knows every stone, ditch and rabbit hole of the fort",
+   "patient and unshakeable in bad weather",
+   "honest to the lord and to strangers alike"
+  ],
+  "weaknesses": [
+   "cannot argue his case in words when it matters",
+   "distrusts anyone who wants to know what is underground",
+   "would rather suffer quietly than ask for help"
+  ],
+  "habits": [
+   "touches the lintel before he goes through a door",
+   "walks the full round of the ramparts at dusk every day",
+   "sets his shoulder against each gatehouse prop every morning to feel whether it has shifted"
+  ],
+  "humor": "very rare, very dry, mostly about adventurers",
+  "temperament": "quiet, reserved and steady; slow to anger and slow to forgive",
+  "social": "keeps to himself; nods to neighbours, visits his sister on Restday, speaks to the steward only when he must",
+  "authority": "loyal and respectful to the lord, wary of the steward",
+  "strangers": "stands in the gateway and waits for them to explain themselves",
+  "kin": "fond of his sister and her children, though none of them has ever asked about the fort",
+  "threatened": "grips the billhook and says nothing, which is usually enough",
+  "embarrassed": "touches the lintel of the nearest door and goes through it",
+  "fortune": "would buy the fort outright from the lord so no one could sell it",
+  "public_face": "The silent old keeper of Caer Dhinas, who chases treasure diggers off the moor and talks to nobody.",
+  "private_self": "A lonely man who is more afraid of the sealed slab than of the diggers, and who has kept the fort so long that he cannot tell his family's duty from his own wish not to know.",
+  "contradiction": "He says a keeper's duty is only to keep the fort as it is, yet he has slept beside the sealed slab every night since autumn, listening, because he cannot stop wondering what is under it.",
+  "engine": {
+   "values": [
+    "loyalty",
+    "order",
+    "family"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "suspicious",
+   "tic": "touches the lintel before he goes through a door"
+  },
+  "temperament_tags": [
+   "quiet",
+   "stoic"
+  ],
+  "humor_style": "dry",
+  "living": {
+   "baseline_mood": {
+    "tag": "guarded",
+    "text": "quiet, watchful and tired since autumn"
+   },
+   "ambition": {
+    "tag": "tradition",
+    "text": "to hand the fort on whole, as it was handed to him"
+   },
+   "immediate_concern": "the steward's plan to sell digging rights at Caer Dhinas for two hundred silver, to be decided at the Reaping Fair, and the night diggers",
+   "long_term_concern": "who will keep the fort after him, and whether anything should be",
+   "everyday_flaw": {
+    "tag": "secretive",
+    "text": "tells the steward as little as he can, even when more would help him"
+   },
+   "significant_flaw": {
+    "tag": "stubborn",
+    "text": "will wear himself out alone rather than ask the lord or his neighbours for help"
+   },
+   "fear_tags": [
+    "failure",
+    "darkness"
+   ],
+   "value_tags": [
+    "tradition",
+    "loyalty",
+    "duty"
+   ],
+   "possession": "the narrow-bladed turf spade the Brithdir smith made for him the year he took the charge, with which he has relaid every slumped stretch of rampart for twenty-three years and turfed over the slab doorway last autumn",
+   "food": {
+    "favourite": "bilberries with sheep's curd in late summer, picked on the rampart",
+    "disliked": "sea fish of any kind; the moor is a long way from the sea and he has never trusted it"
+   },
+   "hobby": "playing a three-string moor fiddle by the fire in the evenings, old tunes his father taught him",
+   "opinion": "Every man who digs for gold in a hill fort is digging up somebody's grandmother.",
+   "triggers": [
+    {
+     "tag": "authority_overreach",
+     "text": "the steward treating the fort as his to sell"
+    },
+    {
+     "tag": "craft_disrespected",
+     "text": "anyone kicking or climbing the old walls"
+    }
+   ],
+   "boundaries": "nobody digs, camps or lights a fire inside the walls; nobody touches the gatehouse slab",
+   "life_outside": "his forty sheep, the fiddle, and supper with his sister's family at Brithdir on Restday"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "clearing ditches and bracken, and resetting fallen facing stones in drystone",
+   "reading the old earthworks and spotting fresh digging",
+   "hill shepherding",
+   "walking the moor in any weather and by night"
+  ],
+  "limits": [
+   "no authority except the lord's charge; cannot stop the lord selling",
+   "no knowledge of what lies under the fort or how old works were built",
+   "reads Common slowly and writes only his name"
+  ]
+ },
+ "history": {
+  "biography": "Brynlas was born sixty-three years ago at the Penmorrog steading under Caer Dhinas, a ruined hill fort on the moor in the lordship of Llanveddog, and is the seventh of his family to keep it. The keepership was given to a Penmorrog by a lord of Llanveddog long ago with a charge the family still says by heart: keep the walls whole and the ground unbroken. He walked the ramparts with his father as a boy and took the charge at forty, when his father's legs failed. The lord's steward, Cadogan, pays him twelve silver a year to clear the ditches, keep the gatehouse propped and turn away treasure diggers, and he runs forty sheep on the steading. He never married; his sister married into the Brithdir steading over the hill. Last autumn rain slumped the ditch under the old gatehouse and opened a stone slab doorway; a company of four adventurers camping in the fort found it, and Brynlas found them prising at it by night, sent them off and turfed it over. Their leader, Tudfor, went to the steward, and the steward now wants to sell digging rights to Tudfor's company for two hundred silver; the lord will decide at the Reaping Fair. Diggers have come at night twice since, and Brynlas has slept in the gatehouse every night since the find.",
+  "facts": [
+   {
+    "text": "Seventh of the Penmorrog family to keep Caer Dhinas for the lord of Llanveddog; paid twelve silver a year by the steward, Cadogan, to clear the ditches, keep the gatehouse and turn away treasure diggers.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last autumn rain opened a sealed stone slab doorway under the old gatehouse; Brynlas found four adventurers prising at it by night, sent them off and turfed it over.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Cadogan wants to sell digging rights at Caer Dhinas to Tudfor's adventuring company for two hundred silver; the lord of Llanveddog will decide at the Reaping Fair.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Diggers have come to the gatehouse at night twice since the find, and Brynlas has slept in the gatehouse every night since, alone with a lantern and his billhook.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "silent, honest and immovable; the man who chases diggers off Caer Dhinas",
+  "resources": "twelve silver a year, forty sheep, the steading cottage, the billhook, the turf spade and the lord's old charge",
+  "problems": [
+   "the sale of digging rights",
+   "the night diggers",
+   "no one to share the watch"
+  ]
+ },
+ "speech": {
+  "formality": "plain and slow",
+  "vocabulary": "stone, ditch, sheep and weather words; little else",
+  "sentence_len": "short",
+  "tempo": "slow, with long silences",
+  "directness": "direct when he speaks at all",
+  "politeness": "quietly courteous",
+  "humor": "dry",
+  "accent": "soft western hill speech, Common spoken carefully as a second tongue",
+  "gestures": [
+   "touches the lintel or gatepost before he answers",
+   "points with the billhook handle, never the blade"
+  ],
+  "jargon": [
+   "rampart",
+   "ditch",
+   "facing stone",
+   "the charge",
+   "the gatehouse"
+  ],
+  "angry": "goes completely silent and stands in the gateway",
+  "frightened": "grips the billhook and stays very still",
+  "excited": "says three sentences in a row",
+  "shifts": {
+   "authority": "respectful and short",
+   "friends": "a few quiet words",
+   "family": "gentle and almost talkative",
+   "strangers": "silent until they explain themselves"
+  },
+  "samples": [
+   "Walls are older than the lord's house. Keep off them.",
+   "Steward says two hundred silver. My father said keep the ground unbroken. I'll tell the lord what my father said.",
+   "You'll be wanting the road. Down past the sheep. Don't light anything."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Never married; no children. His parents are both dead. His elder sister married into the Brithdir steading over the hill and carries its name; he eats with her family on Restday. Her children have Brithdir land to farm, and no one has been named to keep the fort after him. He lives alone at the Penmorrog steading.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Cadogan",
+    "relation": "the lord of Llanveddog's steward",
+    "note": "pays his keeper's fee and wants to sell digging rights"
+   },
+   {
+    "id": null,
+    "name": "Tudfor",
+    "relation": "leader of a company of four adventurers",
+    "note": "found the slab and wants the digging rights"
+   },
+   {
+    "id": null,
+    "name": "the lord of Llanveddog",
+    "relation": "his lord",
+    "note": "will decide on the digging rights at the Reaping Fair"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would court, if he ever did, by mending someone's wall for a year and saying almost nothing",
+   "when_attracted": "finds reasons to pass that person's gate and says good day",
+   "expectations": "someone who can bear quiet and the moor in winter",
+   "openness": "closed",
+   "boundaries": "not looking; has lived alone too long and says so if asked, which nobody does",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "nods and touches his cap"
+  }
+ },
+ "schedule": {
+  "work": "the fort from dawn: ditches, bracken, walls; the steading and sheep in the evening; the rampart round at dusk",
+  "leisure": "the fiddle by the fire; Restday supper at Brithdir",
+  "rest": "the old gatehouse every night since last autumn, otherwise the steading cottage"
+ },
+ "hooks": [
+  "The steward Cadogan wants to sell digging rights at Caer Dhinas to Tudfor's adventuring company for two hundred silver, and the lord of Llanveddog will decide at the Reaping Fair.",
+  "Diggers have come to the gatehouse at night twice since the sealed slab was found, and Brynlas has slept there alone every night since."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a hill farmer in working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-brynlas-penmorrog.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "the ruined gatehouse of a hill fort on open moorland, tumbled drystone ramparts, bracken, a grey sky",
+    "pose": "standing in the gateway, one hand resting on the worn stone lintel above, the other at his side",
+    "expression": "quiet and watchful",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "flat grey moorland light",
+    "constraints": [
+     "flat grey cap",
+     "billhook at belt",
+     "missing eye-tooth not prominent"
+    ],
+    "negative": [
+     "castle",
+     "armour",
+     "treasure"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "a deep grassy ditch below the fort's rampart, bracken and brambles, a pile of cut fronds",
+    "pose": "slashing bracken with the billhook, sleeves pushed up",
+    "expression": "steady, absorbed effort",
+    "framing": "full figure in the ditch",
+    "lighting": "pale morning sun",
+    "constraints": [
+     "billhook",
+     "bracken"
+    ],
+    "negative": [
+     "digging into the ground",
+     "shovels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His duty clearing the fort's ditches (history.facts public, abilities.skills)."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "the low doorway of his steading cottage at dawn, sheep in the fold beyond, mist on the moor",
+    "pose": "ducking out of the door with a hand touching the lintel as he passes",
+    "expression": "sleepy and private",
+    "framing": "full figure",
+    "lighting": "misty dawn",
+    "constraints": [
+     "hand on the lintel",
+     "sheep fold behind"
+    ],
+    "negative": [
+     "village",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His habit of touching the lintel before he goes through a door, and his morning round (personality.habits)."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "the steading cottage at night, a peat fire, a three-legged stool",
+    "pose": "sitting on the stool playing a small three-string fiddle held against his chest",
+    "expression": "eyes closed, softened",
+    "framing": "waist up",
+    "lighting": "warm peat-fire glow",
+    "constraints": [
+     "three-string fiddle",
+     "peat fire"
+    ],
+    "negative": [
+     "tavern",
+     "audience"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His hobby of playing his father's old tunes on the moor fiddle (living.hobby)."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "inside the ruined gatehouse at night, a horn lantern on the ground beside a turfed-over slab",
+    "pose": "sitting against the wall with his coat pulled round him, staring at the turfed slab",
+    "expression": "weary, uneasy vigilance",
+    "framing": "full figure seated",
+    "lighting": "a single horn lantern",
+    "constraints": [
+     "turf over a stone slab",
+     "lantern"
+    ],
+    "negative": [
+     "ghosts",
+     "glowing light from the slab"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "He has slept in the gatehouse beside the sealed slab every night since the find (history.facts local, contradiction)."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "the autumn sheep sale at a moorland village, pens of sheep, farmers in coats and caps",
+    "pose": "leaning on a pen rail beside his ewes while a buyer looks them over",
+    "expression": "reserved and patient",
+    "framing": "full figure with pens and farmers",
+    "lighting": "overcast autumn daylight",
+    "constraints": [
+     "ordinary farmers, no named people",
+     "sheep pens"
+    ],
+    "negative": [
+     "festival dancing",
+     "coins piled"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His forty sheep and dealings with the neighbouring steadings (living.life_outside, abilities.skills)."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A hooded sheepskin cloak over the long brown frieze coat, wool mittens, the flat grey cap under the hood, leather leggings and hobnailed boots, the billhook at his belt and a horn lantern in hand.",
+    "environment": "the fort's rampart in winter snow at dusk, drifts against the old stones",
+    "pose": "walking the rampart round with the lantern held out, head bowed against the wind",
+    "expression": "grim, steady endurance",
+    "framing": "full figure",
+    "lighting": "blue snow dusk and lantern glow",
+    "constraints": [
+     "snow on the rampart",
+     "horn lantern"
+    ],
+    "negative": [
+     "fire",
+     "crowd"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "His dusk round of the ramparts every day in all weather (personality.habits, schedule.work).",
+    "wardrobe_change_reason": "He wears the hooded sheepskin cloak and mittens (wardrobe.seasonal) on the rampart in winter."
+   },
+   {
+    "id": "npc-brynlas-penmorrog.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A long coat of undyed brown frieze wool belted with a leather strap, a grey wool shirt, leather leggings over moleskin breeches, heavy hobnailed boots, a flat grey wool cap, and a billhook in a worn leather sheath at his belt.",
+    "environment": "the gatehouse ditch at night last autumn, a slumped bank exposing a stone slab doorway, four adventurers with crowbars and a lantern",
+    "pose": "standing over them at the lip of the ditch with the billhook held low and a lantern raised",
+    "expression": "hard, silent command",
+    "framing": "full figure from inside the ditch, looking up",
+    "lighting": "lantern light and moonlight",
+    "constraints": [
+     "four ordinary adventurers, no named faces",
+     "stone slab in the ditch"
+    ],
+    "negative": [
+     "fighting",
+     "bloodshed"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "A defining established moment: the night he found the adventurers prising at the slab and sent them off (history.facts local)."
+   }
+  ]
+ },
+ "source": "authored",
+ "unit": "u00508"
+}

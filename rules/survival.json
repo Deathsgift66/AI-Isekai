@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "_doc": "Phase 47, survival in Realism (docs/systems/47_survival.md). Runs only when rules/difficulty.json gives the campaign the `survival` flag. Not a replay rule: project.apply never reads this file. Each turn the survival step reads it to write the PC's `survival` record (an `author` section) and the ordinary events of eating, sleeping, harm and rescue; replay re-applies those events as they were written. Loads are hours-equivalent: one hour awake on a normal day adds 1 to each clock.",
+ "hunger": {
+  "_doc": "One fed clock for food and drink (thirst is folded in: in a settlement water is free and drunk without asking; on the road the faster road rate stands for it).",
+  "stages": [["well-fed", 0], ["peckish", 8], ["hungry", 30], ["starving", 72]],
+  "rate": {"awake": 1.0, "sleep": 0.5, "road": 1.5},
+  "labour_hours": 3, "fight_hours": 2,
+  "penalty": {"hungry": -1, "starving": -2},
+  "edible": {"bread": "bread"},
+  "meal_for": ["meal"],
+  "harm_every_hours": 24,
+  "heal_delay_hours": 24,
+  "words": {"well-fed": "fed", "peckish": "peckish", "hungry": "hungry", "starving": "starving"},
+  "cue": {"peckish": "a little hungry", "hungry": "hungry: an empty stomach, a little light-headed", "starving": "starving: weak, shaky, a hollow ache"}
+ },
+ "fatigue": {
+  "stages": [["rested", 0], ["tired", 18], ["exhausted", 32]],
+  "rate": {"awake": 1.0, "road": 1.5},
+  "labour_hours": 2, "fight_hours": 2,
+  "penalty": {"tired": -1, "exhausted": -2},
+  "min_sleep_hours": 5,
+  "nap_factor": 2.0,
+  "residual": {"full": 0, "partial": 6, "poor": 10},
+  "exposure_extra": 6,
+  "forced_after_hours": 40,
+  "forced_chance": {"_doc": "The chance, per hour awake past forced_after_hours, that sleep takes the PC: base, plus growth for each hour past the limit, at most max; a turn compounds it over its hours.", "base": 0.04, "growth": 0.01, "max": 0.5},
+  "forced_minutes": 360,
+  "words": {"rested": "rested", "tired": "tired", "exhausted": "exhausted"},
+  "cue": {"tired": "tired: heavy limbs, slow to think", "exhausted": "exhausted: stumbling, eyes closing on their own"}
+ },
+ "penalty_floor": -2,
+ "long_wait_hours": 12,
+ "forage_settlements": ["village", "waypoint"],
+ "season_days": 20,
+ "sleep_words": "\\b(?:sleep|sleeps|slept|nap|doze|bed\\s+down|turn\\s+in|lie\\s+down|camp)\\b",
+ "sleep_until": ["dawn", "morning"],
+ "night_hours": [20, 5],
+ "outdoor_kinds": ["market", "gate", "square", "alley", "well", "graveyard", "docks", "city", "town", "village", "waypoint"],
+ "lodging_kind": "inn",
+ "keeper_role": "innkeeper",
+ "keeper_min_trust": 0,
+ "exposure_weather": ["rain", "drizzle", "thunderstorm", "snow", "sleet", "blizzard"],
+ "exposure_cold_c": 4,
+ "forced": {
+  "robbed_tags": ["crime", "shadow", "crowd", "trade"],
+  "robbed_max": 5,
+  "robbed_chance": 0.5,
+  "watch_tags": ["watch"]
+ },
+ "collapse": {
+  "at_hp": 1,
+  "minutes": 720,
+  "cost_copper": 8,
+  "due_days": 14,
+  "rescuer_roles": ["innkeeper", "chapel keeper", "water carrier", "stallholder", "sexton", "night watchman", "gate warden"]
+ },
+ "road": {
+  "stage_hours": 10,
+  "stretch_minutes": 180,
+  "camp_minutes": 600,
+  "inn_room_copper": 4,
+  "forage": {"plains": 0.2, "hills": 0.2, "forest": 0.3, "marsh": 0.15, "mountain": 0.1},
+  "fire_good": "torch",
+  "events": [
+   {"id": "weather_delay", "weight": 3, "when_weather": ["rain", "thunderstorm", "snow", "sleet", "blizzard", "drizzle"], "delay_minutes": 240, "text": "foul weather slows the road; the day's walk ends short"},
+   {"id": "toll", "weight": 2, "copper": 2, "text": "a toll at a bridge: 2 copper to cross"},
+   {"id": "lame_foot", "weight": 2, "delay_minutes": 180, "fatigue": 4, "text": "a turned ankle; you limp the last miles"},
+   {"id": "lost_item", "weight": 1, "text": "something slips out of your pack on the road and is gone"},
+   {"id": "travellers", "weight": 3, "text": "travellers share the road and their fire for a night, and news of the way ahead"},
+   {"id": "ford", "weight": 2, "terrain": ["marsh", "plains", "forest", "hills"], "delay_minutes": 300, "text": "a ford washed out by high water; the way round costs hours"},
+   {"id": "wolves", "weight": 2, "terrain": ["forest", "hills", "mountain"], "fatigue": 4, "text": "wolves howling near the camp keep you from sleep"}
+  ],
+  "event_chance": 0.35
+ },
+ "peoples": {
+  "_doc": "Read from the PC's recorded creation traits (character.recorded) when present; a campaign without one uses none of this.",
+  "no_food": ["deathless_frame"],
+  "travel_factor": {"short_stride": 1.2, "land_legs": 1.2},
+  "cold_proof": ["ember_blood", "mountain_born"],
+  "cold_sensitive": ["cold_blood"],
+  "forage_bonus": {"green_hand": 0.25, "scavenger": 0.25}
+ },
+ "texts": {
+  "hunger": {"peckish": "You are getting peckish.", "hungry": "You are hungry now: it will tell on what you do until you eat.", "starving": "You are starving. You are weakening, and without food you will collapse.", "well-fed": "You have eaten and feel it."},
+  "fatigue": {"tired": "You are tired: a night's sleep would set you right.", "exhausted": "You are exhausted. Sleep will take you soon whether you choose it or not.", "rested": "You feel rested."}
+ }
+}

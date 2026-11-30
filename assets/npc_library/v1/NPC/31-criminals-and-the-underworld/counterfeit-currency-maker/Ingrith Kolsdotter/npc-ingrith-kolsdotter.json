@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-ingrith-kolsdotter",
+ "status": "complete",
+ "identity": {
+  "full_name": "Ingrith Kolsdotter",
+  "preferred_name": "Ingrith",
+  "titles": [],
+  "pronunciation": "ING-rith KOLS-dot-ter",
+  "aliases": [
+   "the northern woman (the cooper's neighbours)",
+   "Mother Kolsdotter (the gang, behind her back)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 50,
+  "life_stage": "middle_aged",
+  "species": "human",
+  "culture": "north, fjord town, former mint worker turned counterfeiter in a river city",
+  "origin": "born at Hjalmvik, a northern fjord town with a jarl's mint; eight years in Skellhaven, the estuary port where the great river meets the sea",
+  "social_class": "poor; a former mint striker living by piecework and by what the gang pays",
+  "class_band": "poor",
+  "occupation": "strikes false silver for Lorcan Bysshe's gang in a cellar under a cooper's shop in Skellhaven; by day mends pewter for the quay taverns",
+  "roles": [
+   "s31-counterfeit-currency-maker"
+  ],
+  "engine_role": null,
+  "faction": "Lorcan Bysshe's gang, Skellhaven",
+  "languages": [
+   "Common",
+   "northern speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "port",
+    "city"
+   ],
+   "site": "a single room above a net loft on Rope Walk in Skellhaven, the back yard of the quay taverns where she mends pewter, and the cellar under Feake the cooper's shop",
+   "availability": "mending pewter in the tavern yards by day; in the cellar on the nights Bysshe sends word; in her room the rest of the time",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 50,
+  "height_cm": 166,
+  "build": "sturdy and square, thick-armed, a little stooped at the shoulders from years at a bench",
+  "body_build": "sturdy",
+  "proportions": "short-necked and broad-handed, with heavy forearms",
+  "skin": "pale northern skin gone ruddy and creased at the cheeks, with a scatter of tiny burn pocks on the backs of her hands",
+  "skin_tone": "ruddy",
+  "hair": {
+   "color": "ash-grey, once flaxen",
+   "length": "long, to the waist",
+   "texture": "thick and straight",
+   "style": "in one braid pinned up under a linen coif"
+  },
+  "eyes": {
+   "color": "pale green",
+   "shape": "deep-set and narrow, with heavy lids and crow's-feet"
+  },
+  "face": {
+   "structure": "broad and flat-cheeked, with a square chin",
+   "brows": "pale and straight, nearly invisible",
+   "nose": "short and wide",
+   "lips": "thin, the corners turned down",
+   "jaw": "square and heavy"
+  },
+  "facial_hair": "none",
+  "species_features": "human",
+  "marks": [
+   "a small notch worn in the edges of her two front teeth from a lifetime of biting coins",
+   "tiny burn pocks on the backs of both hands"
+  ],
+  "posture": "sits and stands with her shoulders rounded and her hands folded in her apron, as if keeping them warm",
+  "grooming": "clean and plain; hands always smelling of pewter and lye",
+  "accessories": [
+   "an unstamped silver disc on a cord under her shift",
+   "a linen coif"
+  ],
+  "look": {
+   "hair": "grey",
+   "eyes": "green",
+   "build": "heavy",
+   "mark": "tooth"
+  },
+  "master": "A sturdy, square northern woman of fifty, 166 cm, plain and thick-armed, standing with rounded shoulders and her broad hands folded in a scorched leather apron. Ash-grey hair, once flaxen, in one long braid pinned up under a plain linen coif. A broad flat-cheeked face with a square chin and heavy jaw, a short wide nose, nearly invisible pale brows, and deep-set narrow pale green eyes under heavy lids. Pale skin gone ruddy and creased at the cheeks; thin lips turned down at the corners over front teeth with a small worn notch. Tiny burn pocks on the backs of her hands. She wears a stained grey wool kirtle with pinned-up sleeves and a brown knitted shawl.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+  "work": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+  "travel": "she has not travelled since she came south; then, a grey hooded cloak over the kirtle and a bundle on her back",
+  "formal": "A dark blue wool overdress over a white linen shift, the bodice edge worked with a narrow band of red and white northern knot embroidery, a silver-grey wool shawl, her hair in one braid wound round her head, and the unstamped silver disc on its cord outside her dress.",
+  "combat": "none",
+  "seasonal": "in winter two shawls and a pair of fingerless sealskin mittens from home, worn to rags",
+  "palette": "grey, brown, scorched leather, a little dark blue",
+  "materials": "wool, linen, leather, knitted yarn",
+  "quality": "old and patched; bought second-hand or brought from the north",
+  "customs": "northern women of Hjalmvik wear the knot embroidery at feasts and funerals; she keeps one good dress for the day she is buried",
+  "upkeep": "washes the coif every Restday and patches the apron with offcuts of leather from the cooper"
+ },
+ "personality": {
+  "traits": {
+   "warmth": -1,
+   "assertiveness": -1,
+   "honesty": -1,
+   "caution": 1,
+   "curiosity": 0,
+   "temper": 0,
+   "pride": 1,
+   "sociability": -2
+  },
+  "values": [
+   "pride in a true coin, even a false one",
+   "her own safety, which she has mostly given up on",
+   "freedom from owing anyone, which she has lost"
+  ],
+  "fears": [
+   "the rope, which she expects",
+   "dying in the south among strangers"
+  ],
+  "goals": {
+   "short": [
+    "strike to Bysshe's weight before the month is out, or find a reason not to",
+    "answer Sverre's letter about the Hjalmvik mint"
+   ],
+   "long": [
+    "go home to Hjalmvik before she dies",
+    "never strike a coin she would be ashamed of"
+   ]
+  },
+  "motivation": "She wants to stop being afraid, and the only two ways she can see are going home or being caught.",
+  "principles": [
+   "a coin is struck right or not at all",
+   "never let the young ones in the gang near the cellar",
+   "pay her rent before she eats"
+  ],
+  "strengths": [
+   "twenty years' skill as a mint striker; knows silver by weight, ring and bite",
+   "patient, steady hands",
+   "keeps her mouth shut"
+  ],
+  "weaknesses": [
+   "expects the worst and so does nothing to stop it",
+   "proud of her craft in a way that will hang her",
+   "has let the gang decide her life for four years"
+  ],
+  "habits": [
+   "hums the Hjalmvik mint's striking count under her breath when she works, then stops when she notices",
+   "sets her two shoes side by side at the door every night",
+   "keeps her rent in a cloth tied inside her coif"
+  ],
+  "humor": "black and very dry; jokes about her own hanging",
+  "temperament": "cynical, slow-spoken and withdrawn; tired rather than bitter, and bitter when pushed",
+  "social": "known on Rope Walk as the northern woman who mends pewter; talks to almost no one; the cooper's wife brings her soup",
+  "authority": "keeps her eyes down and her answers short; has learned not to argue with Bysshe",
+  "strangers": "answers a question with a question and watches their purse",
+  "kin": "writes to Sverre twice a year and has not seen her brother since the mint closed",
+  "threatened": "goes still and grey and says 'well, then'",
+  "embarrassed": "pulls her shawl tighter and changes the subject to pewter",
+  "fortune": "has none; the gang pays her in silver she will not spend in the same street twice",
+  "public_face": "A plain, sour northern woman who mends tavern pewter on Rope Walk and keeps to herself.",
+  "private_self": "A master striker of a closed northern mint who strikes false silver in a cellar, expects to hang for it, and half hopes the heavy coins will bring it to an end.",
+  "contradiction": "She tells herself she cuts the false silver too good out of pride in the craft, and she knows a heavy coin is the kind a careful changer notices.",
+  "engine": {
+   "values": [
+    "pride",
+    "safety",
+    "freedom"
+   ],
+   "fears": [
+    "being found out",
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "bitter",
+   "tic": "bites coins without thinking"
+  },
+  "temperament_tags": [
+   "cynical",
+   "reserved"
+  ],
+  "humor_style": "dark",
+  "living": {
+   "baseline_mood": {
+    "tag": "melancholy",
+    "text": "flat, tired and resigned, with sudden dry flashes"
+   },
+   "ambition": {
+    "tag": "escape_past",
+    "text": "to go home to Hjalmvik and strike honest silver again before she dies"
+   },
+   "immediate_concern": "Bysshe has weighed her silver, found it heavy, and wants it struck to his weight before the month is out",
+   "long_term_concern": "the rope, which she has expected since the first night in the cellar",
+   "everyday_flaw": {
+    "tag": "cynical",
+    "text": "assumes every kindness has a price and every plan will fail"
+   },
+   "significant_flaw": {
+    "tag": "indecisive",
+    "text": "lets the worst happen rather than choose between two frightening things"
+   },
+   "fear_tags": [
+    "imprisonment",
+    "dying_alone"
+   ],
+   "value_tags": [
+    "craftsmanship",
+    "independence",
+    "honour"
+   ],
+   "possession": "an unstamped silver disc, the last blank of the Hjalmvik mint, which the mint-master let each striker keep when it closed",
+   "food": {
+    "favourite": "thick yellow pea soup with salt pork, the north way, left to cook all night in a hay box",
+    "disliked": "the cinnamon buns and spiced cakes of the river people, which taste to her like a sweet shop's floor"
+   },
+   "hobby": "collecting worn coins of dead kings and closed mints from the quay market and reading their stamps with a lens",
+   "opinion": "A mint is only a cellar with a jarl's permission.",
+   "triggers": [
+    {
+     "tag": "craft_disrespected",
+     "text": "anyone calling a badly struck coin 'good enough'"
+    },
+    {
+     "tag": "the_past_raised",
+     "text": "the Hjalmvik mint spoken of as if it were nothing"
+    }
+   ],
+   "boundaries": "never teaches anyone what she does; never lets the gang's younger members into the cellar; will not spend the gang's silver in her own street",
+   "life_outside": "pewter mending in the tavern yards, her tin of old coins, soup from the cooper's wife, and two letters a year to Sverre"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "judging silver by weight, ring and bite",
+   "striking coin, learned at the Hjalmvik mint",
+   "mending and recasting pewter",
+   "reading coin stamps and mint marks of many kingdoms",
+   "northern figures and accounts"
+  ],
+  "limits": [
+   "owns nothing of the cellar's tools or metal; the gang supplies and takes everything",
+   "reads slowly and writes plainly",
+   "no friends or protection outside the gang",
+   "cannot leave Skellhaven without Bysshe knowing"
+  ]
+ },
+ "history": {
+  "biography": "Ingrith is the daughter of Kol, a striker at the jarl's mint at Hjalmvik, a northern fjord town where the mint was the biggest building after the jarl's hall. She swept the mint floor at fourteen, was taken on as a striker at twenty-two, and struck the jarl's silver for twenty years. She married Sverre, one of the mint's assayers, at twenty-six; they had no children. Eight years ago the jarl moved his coinage to his new capital and closed the Hjalmvik mint, and every striker was let go with a last blank of silver. Sverre stayed to fish; Ingrith would not, and came south to Skellhaven at forty-two looking for work at a mint that would not take a northern woman. They divorced by letter a year later, without anger. She mended pewter for the quay taverns, poorly paid, until Lorcan Bysshe heard what she had been in the north. For four years she has struck false silver for his gang in a cellar under Feake the cooper's shop. She has never cut a coin light. This season her silver has been coming out heavier than the true strike, and Bysshe has noticed. In the spring a letter came from Sverre saying the jarl may reopen the Hjalmvik mint.",
+  "facts": [
+   {
+    "text": "Struck silver at the jarl's mint at Hjalmvik for twenty years until it closed eight years ago; came south to Skellhaven and mends pewter for the quay taverns.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Divorced by letter from Sverre, a former assayer of the Hjalmvik mint, who still lives there; they write twice a year.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Sverre has written that the jarl may reopen the Hjalmvik mint next spring and asked whether she would come home to strike for it.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "The money-changers on the Skellhaven fish quay have begun weighing and setting aside new-struck silver that comes out heavy.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "For four years she has struck false silver for Lorcan Bysshe's gang in a cellar under Feake the cooper's shop; this season she has cut it heavier than the true strike, Bysshe has noticed, and he has told her to strike to his weight before the month is out.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the sour northern woman on Rope Walk who mends pewter and keeps to herself",
+  "resources": "a single rented room above a net loft; pewter-mending tools; a tin of old coins; a little gang silver she is afraid to spend",
+  "problems": [
+   "a gang leader who wants lighter coin",
+   "changers on the quay weighing the heavy silver",
+   "a letter offering her a way home"
+  ]
+ },
+ "speech": {
+  "formality": "plain and blunt, a little old-fashioned",
+  "vocabulary": "metal and mint words, northern oaths, very few words of anything",
+  "sentence_len": "short",
+  "tempo": "slow, with long silences",
+  "directness": "blunt when she speaks at all",
+  "politeness": "curt",
+  "humor": "black",
+  "accent": "heavy northern, with rolled r's and long flat vowels",
+  "gestures": [
+   "bites a coin and looks at the mark her teeth left",
+   "pulls the shawl tight across her chest"
+  ],
+  "jargon": [
+   "the blank",
+   "a true strike",
+   "the ring",
+   "light coin",
+   "the count"
+  ],
+  "angry": "says less and less until she says nothing",
+  "frightened": "her northern accent thickens and she starts humming the striking count",
+  "excited": "almost never; when it happens, she talks about the old mint",
+  "shifts": {
+   "authority": "eyes down, answers short",
+   "friends": "dry jokes and silences",
+   "family": "warmer in her letters than she ever is aloud",
+   "strangers": "curt and wary"
+  },
+  "samples": [
+   "Your tankard's split at the handle seam. Two copper and it'll hold till you're dead. Which won't be long, the way you drink.",
+   "It rings true because it is true, Master Bysshe. I don't know how to strike a thing badly. You'll have to find someone stupider.",
+   "The Hjalmvik mint. Twenty years. And now look at me, biting tavern coppers to see if they're honest."
+  ],
+  "style": "terse"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Daughter of Kol, a mint striker at Hjalmvik, and his wife, both dead of old age; a younger brother fishes out of Hjalmvik and she has not seen him since the mint closed. Divorced by letter seven years ago from Sverre, a former mint assayer who still lives at Hjalmvik; they had no children and still write twice a year. She lives alone.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Sverre",
+    "relation": "former husband",
+    "note": "a former assayer of the Hjalmvik mint; has written that it may reopen"
+   },
+   {
+    "id": null,
+    "name": "Lorcan Bysshe",
+    "relation": "gang leader",
+    "note": "pays her to strike false silver and has told her to strike to his weight before the month is out"
+   },
+   {
+    "id": null,
+    "name": "Feake",
+    "relation": "cooper and landlord of the cellar",
+    "note": "keeps the shop above the cellar; his wife brings her soup"
+   }
+  ],
+  "availability": {
+   "status": "divorced",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "would not court anyone now; she is not looking and says she is too old and too likely to hang",
+   "when_attracted": "would mend the person's pewter for nothing and say something rude about it",
+   "expectations": "nothing; once, a quiet northern man who knew metal",
+   "openness": "closed",
+   "boundaries": "nobody in the gang; nobody in Skellhaven, which she thinks of as a place she is passing through",
+   "jealousy": "none",
+   "marriage_interest": "opposed",
+   "rejection": "says 'well, then', and means it"
+  }
+ },
+ "schedule": {
+  "work": "pewter mending in the quay tavern yards from mid-morning; the cellar on the nights Bysshe sends word, from midnight to before dawn",
+  "leisure": "her tin of old coins and a lens by the window; pea soup on cold evenings; letters to Sverre twice a year",
+  "rest": "her rented room above the net loft on Rope Walk"
+ },
+ "hooks": [
+  "Ingrith has struck false silver for Lorcan Bysshe's gang for four years and has cut it heavier than the true strike this season; Bysshe has noticed and told her to strike to his weight before the month is out.",
+  "The money-changers on the Skellhaven fish quay have begun weighing and setting aside new-struck silver that comes out heavy.",
+  "Sverre has written that the jarl may reopen the Hjalmvik mint next spring and asked whether Ingrith would come home to strike for it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a working woman in plain clothes; no methods, weapons or violence shown.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-ingrith-kolsdotter.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the back yard of a Skellhaven quay tavern, stacked barrels and a pewter jug on an upturned tub, the masts of the estuary beyond the wall",
+    "pose": "standing with rounded shoulders and her hands folded in her apron, facing the viewer",
+    "expression": "flat and wary, mouth turned down",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "grey overcast harbour light",
+    "constraints": [
+     "ash-grey braid under a linen coif",
+     "worn notch in the front teeth",
+     "burn pocks on the hands"
+    ],
+    "negative": [
+     "golden hair",
+     "jewellery",
+     "fine clothes"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the tavern yard, a small charcoal brazier, a ladle of molten pewter and a split tankard clamped on a bench",
+    "pose": "pouring a thin line of pewter into the seam of the tankard with a long ladle",
+    "expression": "steady and absorbed, lips pressed thin",
+    "framing": "waist up at the bench",
+    "lighting": "brazier glow under grey daylight",
+    "constraints": [
+     "pewter tankards and plates",
+     "charcoal brazier"
+    ],
+    "negative": [
+     "coins",
+     "silver",
+     "dies or presses"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She mends pewter for the quay taverns by day (identity.occupation, schedule.work)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "her rented room above the net loft at evening, a narrow bed, nets hanging through a hatch, a pot on a small hearth",
+    "pose": "sitting on a stool with a bowl of yellow pea soup on her knee, eating slowly",
+    "expression": "tired and quiet",
+    "framing": "full figure on the stool",
+    "lighting": "low hearth light and a dark window",
+    "constraints": [
+     "bowl of thick yellow pea soup",
+     "her two shoes side by side at the door"
+    ],
+    "negative": [
+     "company",
+     "wine"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her favourite pea soup and her habit of setting her shoes side by side at the door (living.food, personality.habits)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the same room by the window in daylight, a dented tin box of old worn coins open on the sill",
+    "pose": "holding an old coin up to a hand lens, reading its stamp, other coins laid out by kingdom on a cloth",
+    "expression": "absorbed, almost content",
+    "framing": "waist up at the window",
+    "lighting": "clear afternoon light through small panes",
+    "constraints": [
+     "worn coins of many kingdoms laid on a cloth",
+     "a hand lens"
+    ],
+    "negative": [
+     "new bright coins",
+     "piles of money"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Collecting worn coins of dead kings and closed mints (living.hobby)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the narrow stair down to a cellar door at night, a single tallow candle on a step",
+    "pose": "sitting on the stair with a coin between her teeth, staring at nothing",
+    "expression": "resigned and afraid, face grey and still",
+    "framing": "full figure on the stair",
+    "lighting": "one guttering tallow candle",
+    "constraints": [
+     "a coin held between her teeth",
+     "linen coif"
+    ],
+    "negative": [
+     "tools",
+     "dies",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Bysshe's deadline and her expectation of the rope (history.facts secret, living.long_term_concern, personality.engine.tic)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the cooper's shop on Rope Walk, half-made barrels and hoops, a woman in an apron handing her a covered bowl over the counter",
+    "pose": "taking the bowl in both hands with a short nod",
+    "expression": "awkward and grudging, touched despite herself",
+    "framing": "waist up across the counter",
+    "lighting": "warm afternoon light through the shop door",
+    "constraints": [
+     "barrel hoops and staves",
+     "covered bowl of soup"
+    ],
+    "negative": [
+     "coins changing hands",
+     "cellar"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The cooper's wife bringing her soup; her few connections on Rope Walk (personality.social, relationships.others)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A dark blue wool overdress over a white linen shift, the bodice edge worked with a narrow band of red and white northern knot embroidery, a silver-grey wool shawl, her hair in one braid wound round her head, and the unstamped silver disc on its cord outside her dress.",
+    "environment": "the stone quay of Skellhaven at dusk, a northern cargo ship unloading timber, sailors speaking her language",
+    "pose": "standing at the edge of the quay in her good northern dress, a folded letter in one hand, looking at the ship",
+    "expression": "longing and guarded",
+    "framing": "head to knees",
+    "lighting": "low gold dusk light over the estuary",
+    "constraints": [
+     "braid wound round her head",
+     "unstamped silver disc on its cord",
+     "knot embroidery at the bodice"
+    ],
+    "negative": [
+     "crown",
+     "jewellery beyond the disc"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She puts on her one good northern dress to meet the northern ships when a letter from Sverre comes (wardrobe.customs, history.facts private)."
+   },
+   {
+    "id": "npc-ingrith-kolsdotter.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A stained grey wool kirtle with the sleeves pinned up above the elbow, a scorched leather apron, a brown knitted shawl crossed over her chest and tied behind, a plain linen coif over her hair, thick grey stockings and wooden-soled shoes.",
+    "environment": "the striking hall of the Hjalmvik mint eight years ago, long benches, northern strikers in leather aprons, a mint-master handing out last blanks",
+    "pose": "standing in a line of strikers, holding an unstamped silver disc in her open palm and looking at it",
+    "expression": "stunned and proud, holding back tears",
+    "framing": "waist up in the line",
+    "lighting": "cold northern daylight through tall windows",
+    "constraints": [
+     "unstamped silver disc in her palm",
+     "other strikers in leather aprons"
+    ],
+    "negative": [
+     "counterfeit",
+     "piles of gold"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The day the Hjalmvik mint closed and every striker was given a last blank, which she still wears (history.biography, living.possession)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

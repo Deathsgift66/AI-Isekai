@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-smallest-of-the-reedmarsh",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:27:17+00:00",
+ "content_hash": "0783d6e631a412415e6d5868e48b06d104fbeb35577f4ecac7ac78a03ff1ac32",
+ "contracts": {
+  "s36-wilderness-scout": "a9823e2754867ec6f231e1d3bff34eeacfd12411eb3528c5c399770d202b95dc"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only (Moonday, Midweek, Freyday, Market, Restday as used); every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; every earlier defect (reviewer-b6-4/5/6) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles in NPC/."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b6-6 defect fixed: the blinking gesture is replaced by a throat-scale pulse ('the pale scales of her throat pulse twice before she answers'), consistent with unblinking eyes in appearance, species_features, master and strangers; slot 01 expression now 'amber eyes unblinking, the pale throat scales pulsing'. No blink residue; throat-pulse unique in the library."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s36-wilderness-scout": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Fen guide for surveyors and expeditions out of Duckmere (facts[0]); deed-name earned leading fowlers through a night flood (facts[4]).",
+   "source_standard_evidence": "Wetland scout: marked sinkhole, the doctor's denial, the unpaid fee and the Drainers' offer backed by facts[1]-[3]; counts toward src_women.",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

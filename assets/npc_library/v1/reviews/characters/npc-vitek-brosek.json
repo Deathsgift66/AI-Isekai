@@ -1,0 +1,44 @@
+{
+ "character_id": "npc-vitek-brosek",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "b2-reviewer-1",
+ "timestamp": "2026-11-25T20:56:57+00:00",
+ "content_hash": "9f2dd1fe93d2410fcf50f11d1ed73d3f0b12f1a0fe3ec84cd150f1738015ea80",
+ "contracts": {
+  "s03-ranger": "6b5124427753bd6b337d3a6d488f55fecce8e878c562952409b54e5aba50e81f"
+ },
+ "findings": [
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checked across profile, hooks, schedule, dialogue and image prompts: canonical weekdays only; every hook specific (quantities, deadlines, concealments, promises) stated in a history fact; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json (canon lore terms checked against rules/species.json). Timeline sums checked. Library links reciprocal."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s03-ranger": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bounty ranger between the Svinna and the Dvorna for twenty years; fords, tracking, boar spear and bow; reeve's wolf bounty.",
+   "source_standard_evidence": "Motif 1 'human frontier ranger'; mixed_men (male); divorced status matches the reservation.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

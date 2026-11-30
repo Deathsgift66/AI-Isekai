@@ -1,0 +1,21 @@
+{
+  "_about": "/review (alias /reinterpret), docs/systems/65_review.md. Billing and presentation only: nothing here is read by replay.",
+  "version": 1,
+  "commands": ["review", "reinterpret"],
+  "free_every_turns": 50,
+  "explanation_max_chars": 600,
+  "speech_verbs": ["say", "says", "ask", "tell", "shout", "whisper", "reply", "answer", "call", "cry", "mutter", "yell", "murmur", "add", "explain", "declare", "announce", "greet"],
+  "text": {
+    "how": "To redo your last turn as you meant it, type /review followed by the deed or words you meant, for example: /review I punch the knight, or /review I say \"Good morning\". Nothing was changed or charged.",
+    "nothing": "There is no turn of yours to redo yet. Nothing was changed or charged.",
+    "not_head": "Only your most recent turn can be redone, and only while nothing has happened since; your last turn can no longer be redone. Nothing was changed or charged.",
+    "twice": "That turn is already a reinterpretation, and a turn can be redone only once. Nothing was changed or charged.",
+    "same": "That is what happened. Your last turn stands as it was; nothing was charged.",
+    "no_turns": "Redoing a turn costs one turn of your plan when no free reinterpretation is left, and this month's turns are used up. Nothing was changed.",
+    "not_done": " Your last turn stands as it was; nothing was redone or charged.",
+    "ask": "To redo your last turn this way: ",
+    "redone": "Your last turn is redone as you meant it: {line}",
+    "left": "Free reinterpretations left: {n}.",
+    "paid": "This reinterpretation used one turn of your plan."
+  }
+}

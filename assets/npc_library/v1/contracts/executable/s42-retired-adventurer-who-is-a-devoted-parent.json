@@ -1,0 +1,102 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s42-retired-adventurer-who-is-a-devoted-parent",
+   "source_digest": "f21fdab70639d2639d5c95cd4a724cf19afaf8b4b44df29637237665e99181b2",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:25:55+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "gendered_motif_women",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    },
+    {
+     "id": "gendered_motif_men",
+     "minimum": 2,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Retired Adventurer Who Is a Devoted Parent: 12 people. Source: 'Two per motif; actual reciprocal family links and ordinary parenting; minors use section 35'. Re-review of the recompiled contract: changes apparent-age bracket (column or row), people-unit reciprocal link checked against the row; all prior approved rules retained or strengthened. Strengthened here: gendered_motif_women >= 2 from gendered motif(s) 'retired swordswoman parent' at their motif minimums (gendered titles preserve role meaning); gendered_motif_men >= 2 from gendered motif(s) 'retired warrior father' at their motif minimums (gendered titles preserve role meaning).",
+    "demographics_and_maturity": "Apparent-age column '25\u201375' is a plain range, now a hard bracket appearance.apparent_age between 25/75 (NPC-18/19), with the gte 20 adult floor. Quotas: gendered_motif_women >= 2 [identity.gender in female/woman]; gendered_motif_men >= 2 [identity.gender in male/man].",
+    "canonical_species_and_world_features": "Species mapping 'human; dwarf; half_elf; beastkin; orc; halfling' is favoured guidance, not a hard rule; actual canonical species/kindred required. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [2, 2, 2, 2, 2, 2] (sum 12 of 12) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties. People-unit reciprocal link now required per the row's 'actual reciprocal' wording.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_women >= 2 from gendered motif(s) 'retired swordswoman parent' at their motif minimums (gendered titles preserve role meaning)."
+    },
+    {
+     "id": "r9-strengthen-2",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: gendered_motif_men >= 2 from gendered motif(s) 'retired warrior father' at their motif minimums (gendered titles preserve role meaning)."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "8c95d80750f4bcbdd2ca7192a826228ad42aa2f7e383f278c5c424a094fe3fb1",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

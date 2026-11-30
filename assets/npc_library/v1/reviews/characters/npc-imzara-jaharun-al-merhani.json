@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-imzara-jaharun-al-merhani",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b3-1",
+ "timestamp": "2026-11-25T22:54:42+00:00",
+ "content_hash": "fb09042cc8d2a26d34022ff74ee4926aa6d566c41a2e481742cc96f639d01268",
+ "contracts": {
+  "s09-noble-younger-daughter": "413993818d0201c986f0e31f099cb42d5e1c34db6b5f47365f66ee11e1651078"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc29-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b3-1: canonical weekdays only (Moonday..Restday, no stand-ins) across profile, schedule, dialogue, hooks and image prompts; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, suspicions and promises; no fabricated past; coins copper/silver/gold only; festivals only from rules/place.json; months from rules/calendar.json; no metric units outside the appearance.master height convention; ages and durations summed; batch 1 and batch 2 lessons checked; side and place names checked against all 300 profiles; validate for the unit 0 errors, 0 warnings."
+  },
+  {
+   "id": "b3-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Tic 'corrects dates under her breath' sits close to the saturated under-the-breath tic (-1 originality; accepted, not counting)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s09-noble-younger-daughter": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "The baron's daughter, minor (15, adolescent, PG), lessons with the household tutor and estate accounts; her forty-page feud history (facts[1]).",
+   "source_standard_evidence": "Bookish younger sister motif under the minor younger-daughter convention: guardians are both parents (family links reciprocal), PG in every field, no orientation, availability or romance; family likeness by the Merhani nose and hazel eyes.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 99
+}

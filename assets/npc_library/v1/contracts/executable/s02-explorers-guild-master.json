@@ -1,0 +1,48 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s02-explorers-guild-master",
+   "source_digest": "779f66a5364fd584efba1aa983d804035adb55e6bc56120379e5d3783dd7d662",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:09:58+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 24: Explorers' Guild Master, 5 people. Standard: \"Maps, journals, expeditions, logistics and risk; flight or other traversal only if supported by canonical abilities.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 02: all staff and guild leaders adults; apparent-age column '30\u201365' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 65] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'human; half_elf; wood_elf; dwarf; wingfolk' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('flight or other traversal only if supported by canonical abilities') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "5 motifs (Human weathered expedition leader; half-elf cultural explorer; wood elf wilderness pathfinder; dwarf subterranean surveyor; wingfolk aerial route surveyor) each minimum 1; sum 5 <= qty 5, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role; guild leaders need institutional authority and a reason for position (gate 2); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 02 inherits section 01 naming/visual rules; professional clothing fits duties, no franchise copying; clandestine trades stay fictional with no real-world procedure",
+    "conditional_requirements_and_exclusions": "Row states no explicit exclusion beyond category rules. Conditional wording flagged (conditional_language, world_or_feature_support) is capability-dependent prose, not a source-defined alternative branch; no conditional_mode needed (only s11-town-council-member and s33-maid have one)"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0737fab66fc34526b9d3efd02603f6ee314096a462c5617eb45ef67d60b49328",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

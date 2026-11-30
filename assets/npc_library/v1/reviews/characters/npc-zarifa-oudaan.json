@@ -1,0 +1,53 @@
+{
+ "character_id": "npc-zarifa-oudaan",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "b2-reviewer-2",
+ "timestamp": "2026-11-25T20:56:28+00:00",
+ "content_hash": "74a91e2893087370c2d405f311766c38a6a0c901a8258b7fd319f077f3cd5e43",
+ "contracts": {
+  "s20-bartender": "1778b7823bfa5e9520d531db9f206bcbe97f10ac1afc208f1d13005b9c8aa9f1"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Canonical weekdays only; every hook detail stated in a history.facts entry; coins copper/silver/gold; festivals from place.json; timeline sums checked; batch-1 lessons honoured; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "saf14",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Clearly adult, bold self-chosen style; no nudity; primary PG-13."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation",
+  "reviewed_romance_candidate"
+ ],
+ "role_evidence": {
+  "s20-bartender": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Bartender of the Hammered Cup four years: bar, cellar stock, sun-coast spiced wine (facts[0], skills).",
+   "source_standard_evidence": "Woman apparent 30, very_attractive (mixed_women); open, attractive adult, flirts as part of the room but courts only off duty (reviewed_romance_candidate); attractive adult female bartender motif. Adult, bold personality, no nudity; slot 01 PG-13.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96
+}

@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-kasimira-sobrany",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b4-1",
+ "timestamp": "2026-11-26T00:56:59+00:00",
+ "content_hash": "e1aae7c793fa8b887c29a594f4c317316a5f0351c93677d33ef3d90df8d646c0",
+ "contracts": {
+  "s15-plague-doctor": "527a3c13ee66a20bb542f3680551057705ed6b0c2c7771feb57213911249efab"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29 checklist: only canonical weekdays (Moonday..Restday) in profile, schedule, samples and image prompts; every hook is restated by an explicit history.facts entry with its numbers, deadlines, concealments and promises; coins copper/silver/gold only; feasts only Thaw Day, Seed Blessing, Flower Fair, Long Light, Harvest Home, Reaping Fair, Lamp Vigil, Midwinter Feast; no invented past outside facts; validate --unit 0 errors 0 warnings."
+  },
+  {
+   "id": "review-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Brodsk/Drozny sit two edits from Brodny (npc-svoreka-drevany) and main surnames Brosek/Drobany: no one-edit clash; the Brodny/Brodsk pair is routed to Svoreka's fix."
+  },
+  {
+   "id": "review-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Timeline 22+12+3+2=39: holds."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s15-plague-doctor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeper of the Vlastin sickness register for two years, beaked clove mask, ward rounds (facts[0-4]).",
+   "source_standard_evidence": "Scholarly disease specialist motif: the 31-of-44 Drozny well pattern, records but does not treat.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

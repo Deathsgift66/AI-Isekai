@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-barnet-lowry",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T18:57:12+00:00",
+ "content_hash": "5cb12470c0970a780d8e86a6e92202ff54896b71cd01309fe4e75b8c44b76702",
+ "contracts": {
+  "s20-village-drunk": "628d16fdc5df09bf884ad2c7a1733f6ad9b923e16234f9bb38ca43702db22cf2"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Michaelmas replaced by the canonical Reaping Fair; landlord renamed."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-village-drunk": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Dismissed mill foreman who drinks at the end of the Wheel and Hopper from noon, borrows rather than begs, takes odd jobs; owes about a silver and a half.",
+   "source_standard_evidence": "Boastful former worker (motif 1); dependency shown with consequences and agency, never violent, no encouragement.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

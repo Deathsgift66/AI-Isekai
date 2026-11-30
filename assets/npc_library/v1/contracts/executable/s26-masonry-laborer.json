@@ -1,0 +1,82 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s26-masonry-laborer",
+   "source_digest": "2a80f2c57db339c0f9124694a9bcd77244063c2f61ef75a6ae6888905d5ae512",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r5",
+   "reviewed_at": "2026-11-25T16:20:37+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      22,
+      65
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_men",
+     "minimum": 4,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_physically_capable_or_weathered",
+     "minimum": 4,
+     "predicates": [],
+     "evidence": "reviewed_physically_capable_or_weathered",
+     "adult_only": true,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 26: 6 people 'Masonry Laborer'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Category: all templates adult; age_policy adult and mandatory apparent_age gte 20 (NPC-19 floor). Column '22\u201365' is a plain range, now compiled as hard bracket apparent_age between [22, 65] for every holder; it is narrower than the floor, which is kept and does not replace it. Row 'Target four men and four physically capable adults. Distinguish labor from skilled masonry and master craft' compiled as hard minimums (NPC-18 'Target'/'at least' = minimum, never a cap): src_men>=4 [gender in [\"male\", \"man\"]]; src_physically_capable_or_weathered>=4 [] ev=reviewed_physically_capable_or_weathered adult. 'Physically capable adults' now executable via NPC-21 token reviewed_physically_capable_or_weathered (body_build or weathered skin/marks), replacing my earlier review-only note.",
+    "canonical_species_and_world_features": "Favoured species (human; dwarf; orc; beastkin; giantkin; halfling) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate. 'Where supported' motifs depend on world-pack support and need an equivalent canonical substitute otherwise.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 26 construction: actual appointment/contract, scope, materials, workforce, site, budget; owner vs designer vs contractor vs labourer; engine owns progress and disasters. Row specifics: Target four men and four physically capable adults. Distinguish labor from skilled masonry and master craft; actual worksite, crew and wages.",
+    "naming_visuals_and_safety": "Original species-specific names per NAMING_CONVENTIONS; eight image slots, ratings PG or PG-13; attractiveness classification only on adults and verified by reviewer.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "86550ac25b0305187f867a8beef42a754a20a4a19b555a681af9ace43601ede7",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

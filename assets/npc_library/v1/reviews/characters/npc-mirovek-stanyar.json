@@ -1,0 +1,56 @@
+{
+ "character_id": "npc-mirovek-stanyar",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:06:30+00:00",
+ "content_hash": "4d7dac4f0edd45ac0fece683f05c6bfbc29081f4d4e4e10a2b0d016220350ef0",
+ "contracts": {
+  "s21-street-food-vendor": "f5d1cbb8fbdd8f156a91afd0926070ccb8aa8e9c5b2e2449363691c0460c7065"
+ },
+ "findings": [
+  {
+   "id": "cross-repetition",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Draughts with an old official (Hamon also plays draughts with an old knacker) and an unpaid tab motif recur across the batch."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (Moonday..Restday); every hook backed by a history.facts entry with its specifics; no fabricated past."
+  },
+  {
+   "id": "closeout",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Close-out: earlier findings fixed by the writer and verified; no open findings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-street-food-vendor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Buckwheat dumplings under the Grain Gate arch of Zvolany, six for two coppers, curd and onion fried in lard; flour monthly, curd from a dairy woman, lard from the march butcher.",
+   "source_standard_evidence": "Apparent 62; elderly family-recipe vendor (motif 1), male and older quotas; plain, widowed, not idealised.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98
+}

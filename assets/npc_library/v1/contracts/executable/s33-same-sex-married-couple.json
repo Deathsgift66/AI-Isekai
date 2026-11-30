@@ -1,0 +1,107 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s33-same-sex-married-couple",
+   "source_digest": "ac661b9342de4208f821b78abe39a003395af11d8dfe23079f8ba0b10e681595",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r7",
+   "reviewed_at": "2026-11-25T16:27:42+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "relationships.availability.status",
+     "op": "eq",
+     "value": "married"
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      20,
+      80
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "src_women",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "src_men",
+     "minimum": 6,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [
+    [
+     "spouse",
+     "spouse"
+    ]
+   ],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s33-same-sex-married-couple: 6 pairs, requires none; standard: \"Six adult pairs, balanced three female and three male pairs as a planning target. Actual marriage recognized by relevant world context or established community tradition, reciprocal relationship, independent interests; n...\" Draft keeps id, qty, unit and prerequisites; the qualitative duties are character-review items.",
+    "demographics_and_maturity": "Section 33 adult templates actual >= max(18, species adult_at) with NPC-19 floor apparent >= 20; explicit minor cohorts PG, actual < 18. Mandatory: apparent_age gte 20; status eq married; apparent_age between (20, 80). Quotas: src_women >= 6 [gender in ('female', 'woman')]; src_men >= 6 [gender in ('male', 'man')]. Column '20\u201380 adults' is a plain range, so it is a hard bracket for every holder (NPC-18), checked: 20-80. 'Target' counts are hard minimums (NPC-18), not maxima.",
+    "canonical_species_and_world_features": "Species guidance (human; half_elf; high_elf; dwarf; halfling; beastkin) are canonical rules/species.json ids and cultural motifs, not restrictions, so no species predicate is correct. No world-feature prerequisite.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 <= qty 6); every slot is a motif slot, so each motif gets exactly its own representative(s).",
+    "occupation_or_overlay_and_relationships": "Pair role: two distinct reciprocal members; relationship_types [['spouse', 'spouse']] match the source (RELATIONSHIP_STANDARDS.md, valid_pair). valid_pair rejects members of different genders.",
+    "naming_visuals_and_safety": "Original names following the culture's family-name convention (NPC-07/09, no shared universal surname); adult visuals per AUTHORING.md; no automatic affection, obedience, romance or servitude.",
+    "conditional_requirements_and_exclusions": "No conditional mode. Source exclusions (no automatic discrimination or stereotypes) are character-review checks, not predicates."
+   },
+   "findings": [
+    {
+     "severity": "note",
+     "text": "Re-review after compiler repairs (b2577af): changes apparent-age bracket (column or row); marital status; row-level demographic quotas (NPC-18) verified against the source row; correct."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "6357b423bb2ee9e771dc6c5932b50516d7bd8bbdca5eea2254b47e3008ce3048",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0",
+    "relationship_standards": "22f4cdbd056eb07ce3899c90b80acd53fccbd1575c65a7ab1518042021a5c2e2"
+   }
+  }
+ ]
+}

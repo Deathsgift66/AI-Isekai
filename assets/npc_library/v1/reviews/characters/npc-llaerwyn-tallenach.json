@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-llaerwyn-tallenach",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:45:15+00:00",
+ "content_hash": "a6f0b08c24dc1de4406d964980914a6d86507cb178c546ff141aa199a5d1bec1",
+ "contracts": {
+  "s46-beast-sanctuary-keeper": "2b188c0993b783949f091046ffe18eb1346de9c1fce5672a6432109c2e7e66a5"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Eviction-by-heir is a common hook shape (-1 hooks); the hidden wildcat keeps it specific."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Slots 02-03 put the added garment in constraints (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-beast-sanctuary-keeper": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Six years keeping a small-creature sanctuary in the tithe barn, salve at a copper a pot (facts[0]); handshake tenancy ended by the heir (facts[1-2]); the hidden wildcat kit (facts[3]); the one-winged heron (facts[4]).",
+   "source_standard_evidence": "Small creature keeper motif; human woman 37, west; gentle and timid.",
+   "motif_indices": [
+    2
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

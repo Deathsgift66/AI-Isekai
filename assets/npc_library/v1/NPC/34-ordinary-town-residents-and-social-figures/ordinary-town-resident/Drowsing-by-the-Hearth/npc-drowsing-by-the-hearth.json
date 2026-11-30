@@ -1,0 +1,557 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-drowsing-by-the-hearth",
+ "status": "complete",
+ "identity": {
+  "full_name": "Drowsing-by-the-Hearth",
+  "preferred_name": "Drowsing",
+  "titles": [],
+  "pronunciation": "DROW-zing by the HARTH; native form thah-SHEE-koo",
+  "aliases": [
+   "Thaashiku",
+   "Mistress Drowsing"
+  ],
+  "pronoun": "she",
+  "culture": "lizardfolk river clutch, renter in a human town",
+  "origin": "Hearthstone Reach, a lizardfolk fishing clutch on a slow river three days downstream of Ketton",
+  "social_class": "working; a part-time copying clerk who rents a single room",
+  "occupation": "ledger copyist for a shipping clerk, mornings only",
+  "engine_role": "scribe",
+  "faction": null,
+  "languages": [
+   "Common",
+   "the clutch speech of the river lizardfolk"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "port"
+   ],
+   "site": "the top room of Marcellus Tuckwell's bakehouse on Sallow Street in Ketton, and Adkin Twyford's shipping office on the quay",
+   "availability": "at the shipping office copying from mid-morning to noon, Moonday to Freyday; in her room or on the bakehouse roof the rest of the day",
+   "requires": []
+  },
+  "gender": "female",
+  "age": 29,
+  "life_stage": "young_adult",
+  "species": "lizardfolk",
+  "class_band": "working",
+  "entity_class": "humanoid",
+  "roles": [
+   "s34-ordinary-town-resident"
+  ]
+ },
+ "appearance": {
+  "height_cm": 172,
+  "build": "long and lean, narrow-shouldered, with a heavy tail that she usually curls round her feet",
+  "body_build": "lean",
+  "proportions": "long arms and long clawed fingers, a long neck, a thick tail as long as her legs",
+  "skin": "small mud-brown scales with a dull green sheen along the back and arms, paler cream on the throat and belly",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "none; a low ochre-edged crest",
+   "length": "a crest from brow to nape",
+   "texture": "stiff, scaled frill",
+   "style": "a low frilled crest that lies flat when she is comfortable and lifts a little when she is annoyed"
+  },
+  "eyes": {
+   "color": "amber",
+   "shape": "round and unblinking, the pupils thin upright slits, a slow inner lid sliding across now and then"
+  },
+  "face": {
+   "structure": "a long blunt-snouted head with broad flat cheeks",
+   "brows": "heavy scale ridges jutting above the eyes",
+   "nose": "two narrow slit nostrils at the end of the snout",
+   "lips": "a long thin-lipped mouth that turns up slightly at the ends",
+   "jaw": "long and broad, with small even teeth"
+  },
+  "facial_hair": "none",
+  "grooming": "rubs her scales with a little lamp oil in winter so they do not crack; files her claws for the pen",
+  "species_features": "lizardfolk: mud-brown and green scales, a low frilled crest, a heavy tail, unblinking amber eyes; slow and stiff in the cold",
+  "marks": [
+   "a ring of paler, scarred scales round the left wrist where a fishing line once bit",
+   "ink on the claws of the right hand"
+  ],
+  "posture": "slumped, curled or lying whenever possible; upright only at the copying desk",
+  "accessories": [
+   "a reed pen case",
+   "the ochre-and-green clutch blanket",
+   "a pair of ink-stained sleeve covers"
+  ],
+  "look": {
+   "hair": null,
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A long, lean lizardfolk woman of twenty-nine, 172 cm, narrow-shouldered with long clawed fingers and a heavy tail curled round her feet. Small mud-brown scales with a dull green sheen along the back and arms, paler cream at the throat. A low frilled crest from brow to nape, edged with ochre. Round unblinking amber eyes with slit pupils under ridges of heavier scales; a long blunt-snouted head with broad flat cheeks, slit nostrils and a long thin mouth turned up slightly at the ends. A ring of paler scarred scales round the left wrist. She wears a loose undyed wool robe-tunic slit for the tail, ink-stained sleeve covers and an ochre-and-green knitted shawl.",
+  "apparent_age": 29,
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "The same loose wool robe-tunic without the sleeve covers, the ochre-and-green clutch blanket wrapped round her like a cloak, and bare clawed feet.",
+  "work": "A long loose robe-tunic of undyed wool slit at the back for the tail, belted low with a cord, a pair of ink-stained linen sleeve covers, and a thick knitted shawl of ochre and reed green round her shoulders; bare clawed feet.",
+  "travel": "The robe-tunic under a heavy hooded oiled-wool cape that covers her to the ankles, thick felted wool wraps bound round her feet and ankles, and the knitted shawl wound twice round her neck.",
+  "formal": "the robe-tunic washed and belted with a woven clutch sash of ochre and reed green, for the rare times she is invited anywhere",
+  "combat": null,
+  "seasonal": "in winter the oiled-wool cape and felted foot wraps for even the short walk to the quay, and she still arrives stiff",
+  "palette": "undyed wool, ochre and reed green",
+  "materials": "wool, linen",
+  "quality": "plain, warm and comfortable above all else",
+  "customs": "keeps her tail free and her feet bare indoors, as the clutch does",
+  "upkeep": "washes the robe when the baker's wife reminds her"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": -1,
+   "honesty": 2,
+   "caution": 0,
+   "curiosity": -1,
+   "temper": -2,
+   "pride": 0,
+   "sociability": -1
+  },
+  "values": [
+   "safety and warmth: a quiet room over an oven and nobody asking for more",
+   "her freedom to stop working at noon and lie in the sun",
+   "a ledger copied without a single error, which is the only thing she is proud of"
+  ],
+  "fears": [
+   "a cold room in a cold town in a long winter",
+   "being made to want more than she has"
+  ],
+  "goals": {
+   "short": [
+    "keep the room warm after Marcellus moves his baking",
+    "keep her afternoons free"
+   ],
+   "long": [
+    "nothing in particular, which she considers a goal in itself"
+   ]
+  },
+  "motivation": "She found, at twenty-two, a room that was warm all winter and work that took only the mornings, and saw no reason to change either.",
+  "principles": [
+   "copy it exactly as written, errors and all, and note the errors in the margin",
+   "mornings for work, afternoons for the sun",
+   "no debts"
+  ],
+  "strengths": [
+   "copies ledgers fast and without a single error",
+   "unshakeably calm",
+   "patient enough to wait out anyone"
+  ],
+  "weaknesses": [
+   "will not stir herself for anything she does not have to",
+   "slow and stiff in cold weather",
+   "lets real problems sit until they decide themselves"
+  ],
+  "habits": [
+   "sighs before getting up from anything",
+   "turns her chair so her back is to the warmest wall",
+   "notes other people's arithmetic errors in the margin in very small writing"
+  ],
+  "humor": "deadpan and so slow that people miss it",
+  "temperament": "content, idle and unruffled; mildly offended by other people's ambitions for her",
+  "social": "on easy terms with the baker's family and the quay clerks; no close friends in Ketton and no wish for many",
+  "authority": "polite and immovable",
+  "strangers": "looks at them for a long time without blinking, then answers briefly",
+  "kin": "writes to the clutch's memory-keeper at Hearthstone Reach twice a year; does not miss the cold river",
+  "threatened": "goes perfectly still for a long moment, then lashes her tail once and leaves",
+  "embarrassed": "her crest lifts and she pulls the blanket up to her snout",
+  "fortune": "buys more coal",
+  "public_face": "The lizardfolk lodger at Tuckwell's bakehouse, who copies ledgers for the shipping clerk in the mornings and lies on the roof in the afternoons.",
+  "private_self": "A contented woman who has made a small, warm life exactly to her liking, and is privately proud that nobody in Ketton copies a ledger better.",
+  "contradiction": "She insists she wants nothing more than warmth and quiet and resents every suggestion that she do more, yet she corrects the shipping clerk's sums in the margins unasked and would be hurt if anyone else copied his ledgers.",
+  "engine": {
+   "values": [
+    "safety",
+    "freedom",
+    "pride"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "never in public",
+   "slant": "neutral",
+   "tic": "sighs before getting up"
+  },
+  "temperament_tags": [
+   "lazy",
+   "reserved"
+  ],
+  "humor_style": "deadpan",
+  "living": {
+   "baseline_mood": {
+    "tag": "content",
+    "text": "drowsy, warm and satisfied, irritable only in the cold"
+   },
+   "ambition": {
+    "tag": "comfort",
+    "text": "to keep her warm room, her mornings' work and her free afternoons exactly as they are"
+   },
+   "immediate_concern": "Marcellus Tuckwell is moving his baking across town after Thaw Day, which will leave her room above a cold oven",
+   "long_term_concern": "lizardfolk slow in the cold, and she has no clutch in Ketton to share warmth with in a hard winter",
+   "everyday_flaw": {
+    "tag": "lazy",
+    "text": "puts off anything that means going outside before the sun is up"
+   },
+   "significant_flaw": {
+    "tag": "procrastinates",
+    "text": "will let a real problem sit until it has decided itself for her"
+   },
+   "fear_tags": [
+    "change",
+    "poverty"
+   ],
+   "value_tags": [
+    "safety",
+    "freedom",
+    "craftsmanship"
+   ],
+   "possession": "a heavy woollen blanket in the clutch's ochre and reed green, woven by the memory-keeper at Hearthstone Reach",
+   "food": {
+    "favourite": "the baker's late-batch fish pasties, eaten hot in bed",
+    "disliked": "ice in a drink, which the shipping clerk's wife serves in summer as a treat"
+   },
+   "hobby": "basking on the warm leads of the bakehouse roof on sunny afternoons, watching the barges come in",
+   "opinion": "Humans work as though warmth were free. It isn't; you pay for it in coal or in years.",
+   "triggers": [
+    {
+     "tag": "being_rushed",
+     "text": "being hurried in the morning before the room has warmed her"
+    },
+    {
+     "tag": "condescension",
+     "text": "her landlord's cheerful suggestions that she ought to be doing more"
+    }
+   ],
+   "boundaries": "does not work afternoons; does not go out on frosty mornings before the sun is well up; does not discuss the clutch's ways with strangers",
+   "life_outside": "the top room over the oven, the roof leads on sunny afternoons, the barges, a letter to Hearthstone Reach twice a year"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "fast, exact copying of ledgers and bills of lading",
+   "reading and writing Common",
+   "arithmetic",
+   "swimming",
+   "keeping perfectly still"
+  ],
+  "limits": [
+   "slow and stiff in cold weather, near useless on a frosty morning",
+   "no head for trade or bargaining and no wish for one",
+   "knows the quay's ledgers, not its business"
+  ]
+ },
+ "history": {
+  "biography": "Drowsing hatched at Hearthstone Reach, a lizardfolk fishing clutch on a slow river three days downstream of Ketton, where the clutch lays its eggs beside a broad flat stone that holds the day's heat. When the other hatchlings of her year went down to the water she was found asleep on the stone, and the memory-keeper named her for it; in the clutch speech she is Thaashiku. The memory-keeper also taught her to read and write the human script, to keep the clutch's records against the dyke-builders. At twenty-two she came to Ketton on a fish-trader's barge, meaning to stay one winter, and found a room at the top of Marcellus Tuckwell's bakehouse where the oven below keeps the floor warm all night. She has stayed seven years. She copies ledgers and bills of lading for Adkin Twyford, a shipping clerk on the quay, every morning, pays her rent on the day, and spends her afternoons on the bakehouse roof in the sun. Her landlord thinks she should do more. She thinks she is doing exactly enough.",
+  "facts": [
+   {
+    "text": "Has rented the top room of Marcellus Tuckwell's bakehouse on Sallow Street in Ketton for seven years, because the oven below keeps it warm, and copies ledgers for Adkin Twyford, a shipping clerk on the quay, in the mornings.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Marcellus Tuckwell, her landlord, will move his baking to a new bakehouse by the river after Thaw Day and let the old oven go cold; he keeps suggesting she take a second job.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Adkin Twyford has offered her full days at twice the pay because no ledger she has copied has ever held an error; he says he will hire someone else for the afternoons by spring if she will not.",
+    "sensitivity": "local"
+   }
+  ],
+  "reputation": "the idle lizardfolk lodger at Tuckwell's who never makes a mistake in a ledger",
+  "resources": "a copyist's half-wage, a warm room for now, her pens and the clutch blanket",
+  "problems": [
+   "an oven that will go cold after Thaw Day",
+   "an employer who wants her afternoons"
+  ]
+ },
+ "speech": {
+  "formality": "plain and unhurried",
+  "vocabulary": "simple Common with clerk's words and the odd translated clutch phrase",
+  "sentence_len": "short",
+  "tempo": "very slow, with long pauses and sighs",
+  "directness": "direct when she bothers to speak",
+  "politeness": "civil and unmoved",
+  "humor": "deadpan, slow enough to be missed",
+  "accent": "a soft hiss on the s sounds and long, drawn vowels",
+  "gestures": [
+   "curls her tail round her feet",
+   "lifts and lowers her crest instead of shrugging"
+  ],
+  "jargon": [
+   "bill of lading",
+   "carried over",
+   "the fair copy",
+   "the margin"
+  ],
+  "angry": "stops talking and lashes her tail once",
+  "frightened": "goes perfectly still and silent",
+  "excited": "her crest lifts and she says 'oh' once",
+  "shifts": {
+   "authority": "polite and unmoving",
+   "friends": "drowsy and dry",
+   "family": "clutch speech, slow and fond",
+   "strangers": "a long stare and a short answer"
+  },
+  "samples": [
+   "It is noon. The ledger is done. There is an error on folio nine; it is yours, not mine. I have marked it.",
+   "A second job? I have one job, Master Tuckwell. It is in the morning. That is when jobs belong.",
+   "When the oven goes cold, the room goes cold, and then I go somewhere that is not cold. That is the whole of my plan."
+  ],
+  "style": "measured"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "She was raised in common with her clutch-mates at Hearthstone Reach, as lizardfolk are; the clutch, its speaker and its memory-keeper are her family, and all are alive and well on the river. She has never paired with anyone and has no wish to.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Marcellus Tuckwell",
+    "relation": "landlord",
+    "note": "baker; moving his baking across town after Thaw Day"
+   },
+   {
+    "id": null,
+    "name": "Adkin Twyford",
+    "relation": "employer",
+    "note": "shipping clerk on the quay; wants her for full days"
+   },
+   {
+    "id": null,
+    "name": "the memory-keeper of Hearthstone Reach",
+    "relation": "clutch elder",
+    "note": "taught her letters; writes to her twice a year"
+   }
+  ],
+  "romance": {
+   "style": "reserved_slow",
+   "courtship": "none to speak of; courting would take far too much effort",
+   "when_attracted": "she is not looking for anyone and would most likely fall asleep before noticing",
+   "expectations": "she expects to live alone and warm, and likes it",
+   "openness": "guarded",
+   "boundaries": "nobody who wants her up early, out in the cold or busier than she is",
+   "jealousy": "none",
+   "marriage_interest": "uninterested",
+   "rejection": "her crest lifts slightly and she goes back to sleep"
+  },
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "unconventional"
+  }
+ },
+ "schedule": {
+  "work": "copying at Adkin Twyford's shipping office from mid-morning to noon, Moonday to Freyday",
+  "leisure": "the warm roof leads on sunny afternoons, a pasty in bed, letters home twice a year",
+  "rest": "the top room over the bakehouse oven, from early evening to well after sunrise"
+ },
+ "hooks": [
+  "Marcellus Tuckwell will move his baking to a new bakehouse by the river after Thaw Day and let the old oven go cold; Drowsing must decide whether to follow the warmth to a new room or stay where she is, and she has been putting it off.",
+  "Adkin Twyford has offered Drowsing full days at twice the pay because no ledger she has copied has ever held an error; she does not want to work afternoons, and he says he will hire someone else by spring if she will not."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: plain wool robes and quiet town scenes throughout.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-drowsing-by-the-hearth.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A long loose robe-tunic of undyed wool slit at the back for the tail, belted low with a cord, a pair of ink-stained linen sleeve covers, and a thick knitted shawl of ochre and reed green round her shoulders; bare clawed feet.",
+    "environment": "a small shipping office on a river quay, a high sloped copying desk, ledgers stacked, a window onto barges and cranes",
+    "pose": "seated at the copying desk with a reed pen, tail curled round the stool legs, one clawed hand flat on the ledger",
+    "expression": "calm, faintly bored, unblinking",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "soft morning light from the quay window",
+    "constraints": [
+     "low ochre-edged crest",
+     "amber slit-pupilled eyes",
+     "ink-stained sleeve covers",
+     "tail visible"
+    ],
+    "negative": [
+     "armour",
+     "spear",
+     "swamp"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A long loose robe-tunic of undyed wool slit at the back for the tail, belted low with a cord, a pair of ink-stained linen sleeve covers, and a thick knitted shawl of ochre and reed green round her shoulders; bare clawed feet.",
+    "environment": "the same office, a harried human clerk leaning over her shoulder, a bill of lading on the desk",
+    "pose": "pointing with her pen to a tiny note in the margin of the ledger without looking up",
+    "expression": "deadpan, slightly smug",
+    "framing": "waist up, the clerk partly in frame",
+    "lighting": "late-morning light",
+    "constraints": [
+     "a margin note in tiny writing",
+     "ink on the claws"
+    ],
+    "negative": [
+     "shouting",
+     "magic"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her morning copying work and habit of marking the clerk's errors (history.facts public, personality.habits)."
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "The same loose wool robe-tunic without the sleeve covers, the ochre-and-green clutch blanket wrapped round her like a cloak, and bare clawed feet.",
+    "environment": "her small top room over the bakehouse, a low bed piled with blankets right over the warm floor near the chimney breast, a plate of pasties",
+    "pose": "curled on the bed in the clutch blanket eating a fish pasty, tail wrapped round herself",
+    "expression": "blissfully content, eyes half closed",
+    "framing": "full figure on the bed",
+    "lighting": "warm glow from the chimney breast, evening",
+    "constraints": [
+     "the ochre-and-green clutch blanket",
+     "fish pasty"
+    ],
+    "negative": [
+     "luxury",
+     "romantic framing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her warm room above the oven and her favourite food eaten in bed (history.facts public, living.food).",
+    "wardrobe_change_reason": "At home she leaves off the sleeve covers and wraps herself in the clutch blanket (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "The same loose wool robe-tunic without the sleeve covers, the ochre-and-green clutch blanket wrapped round her like a cloak, and bare clawed feet.",
+    "environment": "the lead roof of the bakehouse on a sunny afternoon, chimney pots, the river and its barges below",
+    "pose": "lying full length along the warm leads with her eyes half shut, tail hanging over the gutter",
+    "expression": "sun-drunk and perfectly happy",
+    "framing": "full figure on the roof, wide view of the river",
+    "lighting": "bright warm afternoon sun",
+    "constraints": [
+     "warm roof leads",
+     "barges on the river below"
+    ],
+    "negative": [
+     "falling",
+     "night"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her afternoons lying on the bakehouse roof watching the barges (living.hobby, schedule.leisure).",
+    "wardrobe_change_reason": "Afternoons on the roof are spent in her plain robe and blanket (wardrobe.everyday)."
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A long loose robe-tunic of undyed wool slit at the back for the tail, belted low with a cord, a pair of ink-stained linen sleeve covers, and a thick knitted shawl of ochre and reed green round her shoulders; bare clawed feet.",
+    "environment": "the bakehouse kitchen at dawn, a stout floury baker talking at her cheerfully, the oven door open",
+    "pose": "standing in the kitchen doorway dressed for the shipping office, shawl round her shoulders, crest slightly lifted, saying nothing",
+    "expression": "mildly offended, unblinking",
+    "framing": "waist up, the baker partly in frame",
+    "lighting": "orange oven light, grey dawn at the window",
+    "constraints": [
+     "no physical contact",
+     "same crest",
+     "ochre-and-green shawl round her shoulders",
+     "ink-stained sleeve covers",
+     "tail visible"
+    ],
+    "negative": [
+     "anger",
+     "violence",
+     "blanket"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A long loose robe-tunic of undyed wool slit at the back for the tail, belted low with a cord, a pair of ink-stained linen sleeve covers, and a thick knitted shawl of ochre and reed green round her shoulders; bare clawed feet.",
+    "environment": "the quay at noon, clerks and porters on their midday break, a pie seller, barrels and nets",
+    "pose": "walking slowly along the quay among the crowd, the only one not in a hurry",
+    "expression": "unhurried and serene",
+    "framing": "full figure on the quay",
+    "lighting": "bright noon light",
+    "constraints": [
+     "ordinary quay crowd, no named companions"
+    ],
+    "negative": [
+     "night",
+     "storm"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her walk home from the shipping office at noon (schedule.work, personality.social)."
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The robe-tunic under a heavy hooded oiled-wool cape that covers her to the ankles, thick felted wool wraps bound round her feet and ankles, and the knitted shawl wound twice round her neck.",
+    "environment": "a frosty Ketton street at first light, rime on the cobbles, breath steaming from a few early passers-by",
+    "pose": "shuffling along stiffly under the oiled cape, tail dragging, clawed feet bound in felt",
+    "expression": "miserable and sluggish",
+    "framing": "full figure in the street",
+    "lighting": "cold blue morning light",
+    "constraints": [
+     "frost on the cobbles",
+     "felted foot wraps"
+    ],
+    "negative": [
+     "snowball fight",
+     "summer"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In winter she wears the long oiled cape and felt foot wraps for even the short walk to the quay (wardrobe.travel, wardrobe.seasonal)."
+   },
+   {
+    "id": "npc-drowsing-by-the-hearth.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "The same loose wool robe-tunic without the sleeve covers, the ochre-and-green clutch blanket wrapped round her like a cloak, and bare clawed feet.",
+    "environment": "the empty bakehouse below her room, the great brick oven cold and swept, no fire, the baker's tools gone",
+    "pose": "standing in the doorway of the cold bakehouse with the blanket clutched round her, one hand flat on the cold oven",
+    "expression": "dismayed, crest flattened, finally having to decide",
+    "framing": "full figure",
+    "lighting": "thin grey daylight",
+    "constraints": [
+     "the oven cold and empty",
+     "same blanket and crest"
+    ],
+    "negative": [
+     "fire",
+     "tears"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her landlord's move after Thaw Day that will leave the oven cold (history.facts local, living.immediate_concern).",
+    "wardrobe_change_reason": "At home she is wrapped in the clutch blanket (wardrobe.everyday)."
+   }
+  ]
+ },
+ "source": "batch3",
+ "unit": "u00313"
+}

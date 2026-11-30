@@ -1,0 +1,47 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s11-road-commissioner",
+   "source_digest": "e8eac1650c1a17d70c1e40630bf8382c0aa5cb31a0ab4fd888f69dc6df1b898d",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r2",
+   "reviewed_at": "2026-11-25T16:23:51+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      65
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row s11-road-commissioner (4 people): \"Road condition, maintenance crews, budgets and seasonal priorities; distinguish from engineering design and construction. Only where office exists.\" Compiled rules re-checked against this wording after the recompile (changes: apparent-age bracket (column or row)); occupational duties and exclusions remain semantic checks at character review. Feasible per contract-status (min 0, capacity 4).",
+    "demographics_and_maturity": "Category 11: all adults, apparent >=18 and adult visuals >=20 (NPC-19 floor met); no universal beauty quota; clerk demographic is a stated preference only. Plain range '30\u201365' compiled as hard bracket (30, 65); meets the NPC-19 adult floor of 20.",
+    "canonical_species_and_world_features": "Favored species human, dwarf, halfling, drakekin \u2014 all canonical in rules/species.json; preferences with substitution allowed, so no species predicate is compiled. requires=[] (no world-capability or pack gate). World-conditional clause 'Only where office exists' is a world, institution or engine-support condition checked at character review and campaign activation (NPC-13), not a contract rule; authorable as library content.",
+    "motif_minimums_and_distinctness": "4 motifs, each a distinct representative; motif_minimums [1, 1, 1, 1] (sum 4 <= qty 4).",
+    "occupation_or_overlay_and_relationships": "Occupational primary (section kind occupational), unit people; reporting lines and delegation are occupational evidence, no pair relationship type.",
+    "naming_visuals_and_safety": "Category 11: original names, appearances and histories, no franchise copying; practical professional attire, no universal beauty quota; adult visual rules.",
+    "conditional_requirements_and_exclusions": "No compiled conditional modes. Source flags ['conditional_language'] are world/feature activation or narrative conditions, not alternative contract branches; nothing to resolve."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "9d948252f85e1ed5203ff3cc49d5d06555b3fc5fd50e874b5314accb8956fa1e",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

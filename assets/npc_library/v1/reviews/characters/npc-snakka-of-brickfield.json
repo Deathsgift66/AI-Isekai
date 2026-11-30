@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-snakka-of-brickfield",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:57:21+00:00",
+ "content_hash": "07b944ad79e40e66da1c6691e90c6caa228c59144c07dabe13e073de75e7bdea",
+ "contracts": {
+  "s38-goblin-warrior": "b3c58611f499aa66fe7c412b3313c5bd7dd062ae57bfa47767d156507e75f163"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 1 rewritten (arrow through Payne Bramwell's sleeve, silence bargain, unknown night crossings) and backed by facts[2], [4]-[6]; goals, concern, sample 3 and slot 05 swept; no Gotch-style stolen-stock device left. Bowstring-waxing replaced by 'spits on each arrowhead', unique."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-warrior": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Best archer of the Brickfield warren; leads its paid night watch on Bramwell's kilns (facts[0],[1]); v02, v08.",
+   "source_standard_evidence": "Archer motif 4; goblin woman, apparent 27; peaceful hired-watch affiliation; no guaranteed combat outcome (arrow into the ground, never the dog).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

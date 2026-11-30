@@ -1,0 +1,70 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s22-shopkeepers-younger-child",
+   "source_digest": "2876ccc48042e03a4098f2fc1db2abb8d066c2ff66048bdef95f1f6a1e845705",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-g5",
+   "reviewed_at": "2026-11-25T15:04:53+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.age",
+     "op": "between",
+     "value": [
+      0,
+      17
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      8,
+      17
+     ]
+    },
+    {
+     "field": "identity.life_stage",
+     "op": "in",
+     "value": [
+      "child",
+      "adolescent"
+     ]
+    },
+    {
+     "field": "rating",
+     "op": "eq",
+     "value": "PG"
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 50: 6 people 'Shopkeeper's Younger Child'; draft keeps exact id, qty, unit and requires [].",
+    "demographics_and_maturity": "Row '8\u201317 minor only', PG only, guardians, no adult duties/targets/romance; draft mandatory identity.age 0\u201317, apparent 8\u201317, life_stage child/adolescent, rating PG, age_policy minor (household_minor also bars orientation and non-PG variants).",
+    "canonical_species_and_world_features": "Favoured species (human; halfling; dwarf; half_elf; beastkin; high_elf) are all canonical in rules/species.json and nonexclusive per category ('cultural motifs, never automatic abilities'); no species predicate. requires=[]; no pack or feature gate.",
+    "motif_minimums_and_distinctness": "6 motifs, minimums [1, 1, 1, 1, 1, 1] (sum 6 of 6); row asks for distinct identities; one representative each, any remaining slots as independent variations. Category: every semicolon-separated motif needs distinct coverage, recorded via review motif_indices.",
+    "occupation_or_overlay_and_relationships": "Occupational primary role, unit people, no pair relationship types. Section 22 retail: real shop/stall, stock, suppliers, prices and financial limits; trade distinct from manufacture, magic, healing and combat; engine owns transactions. Row specifics: Six explicitly minor profiles, PG only in all fields and images, ordinary modest clothing, guardians and age-appropriate schooling or hobbies. No adult duties, adult appearance targets or romantic or sexual hooks. Family links must be actual reciprocal household relationships (NPC-09), checked at household review.",
+    "naming_visuals_and_safety": "Species-specific original names; PG only in all fields and all eight image slots, ordinary modest clothing, no attractiveness classification, romance or adult variants (NPC-11). Row limits: No adult duties, adult appearance targets or romantic or sexual hooks.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 no conditional alternatives in the row or compiler; row exclusions (no automatic wealth/powers/authority etc.) are character-review checks."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "aba9e8bffb1ca662dfeaaf29edba4dfba96fbc9d27112dc72d05fb766c9e4d56",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

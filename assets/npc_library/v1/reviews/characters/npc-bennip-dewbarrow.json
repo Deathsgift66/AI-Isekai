@@ -1,0 +1,62 @@
+{
+ "character_id": "npc-bennip-dewbarrow",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "scored-reviewer-1",
+ "timestamp": "2026-11-25T19:01:57+00:00",
+ "content_hash": "f52f228b8dcddad1b39a5d8c9d5369e45538eae55188f4b24bd620c8414d5f43",
+ "contracts": {
+  "s21-cheese-maker": "005b50f7794408559649b534eec71315016b0aebef08c5915fea76cee62e1dcb"
+ },
+ "findings": [
+  {
+   "id": "fixed",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hook 2 now backed by fact 3 (hall-moot elders raised the missed contracts)."
+  },
+  {
+   "id": "bees",
+   "severity": "warning",
+   "resolved": true,
+   "note": "New bee-skep hobby overlaps Dragomek's straw skeps and Tansy's hives; ordinary rural interest, personalities distinct; noted, not blocking."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or accepted as non-blocking notes."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s21-cheese-maker": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Hollin bloom soft-rind rounds from six cows and a dozen goats at Lowmeadow, ripened four to six weeks in the bank cellar; six coppers at the dairy, eight at Corrow market; factor's order of six dozen.",
+   "source_standard_evidence": "Beastkin regional dairy specialist (motif 5); species-appropriate diet and canonical ingredients.",
+   "motif_indices": [
+    5
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

@@ -1,0 +1,60 @@
+{
+ "character_id": "npc-duumo-of-brunthaugh",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:44:22+00:00",
+ "content_hash": "6055f965174412af7ac0f2ed3d7ca5a38e085996305a290a004ebc808b158d6e",
+ "contracts": {
+  "s25-charcoal-burner": "c1bf773d2e54a11426cfd52de72c386fdca5b21f6b844940d0461c1989d9cbd8",
+  "s33-adult-son": "cfaf1c5eac6d41aa9100dac0f62d7508bf423d6a75d2a36466cbc1d513d7bfa9"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Over-promising stock (forty sacks from twenty-five) is also npc-hjarnulf-stigsen's sixty hogsheads from oak for forty and npc-saemor-of-the-elmbrake's (batch 6) sixty gallons from forty; Duumo's carries a real cost (cutting the next coppice block early) and is kept; Hjarnulf is asked to replace his (-1 originality)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s25-charcoal-burner": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Keeps the Wenlake smithies in charcoal eighteen years on a fourteen-year coppice round (facts[0]); forty sacks promised from twenty-five (facts[4]).",
+   "source_standard_evidence": "Weathered rural charcoal artisan motif; giantkin man 44; clamp craft accurate.",
+   "motif_indices": [
+    0
+   ]
+  },
+  "s33-adult-son": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Adult son of Tuurmar and Oaline, reciprocal links; does the heavy work every Restday; bought the lime with his mother's two silver (facts[2-3]).",
+   "source_standard_evidence": "Adult son supporting parents motif; lives in the woods, belongs to the stead.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-moppet-wheatridge",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b6-8",
+ "timestamp": "2026-11-26T09:30:21+00:00",
+ "content_hash": "868f2bec41138484ecaec7d0f25e558c283983a76fa812e8db90dde5c87d4506",
+ "contracts": {
+  "s45-village-games-organizer": "2b37af79a68c4e1c53d4464417833dd8e2757479587609c1fe889cfa844e121e"
+ },
+ "findings": [
+  {
+   "id": "b6-8-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-8): canonical weekdays only; every hook backed by an explicit history fact with specifics; no fabricated past; slot 05 clothing identical to slot 01; no present-tense juvenile terms for adults; slot 08 label honest and priority respected; earlier defects (reviewer-b6-4/6, reviewer-b6-8) re-checked for residue in every field including visuals; replacements grepped across all 600 profiles."
+  },
+  {
+   "id": "b6-8-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Cobnut bought-marrow thread and out-of-ten scoring gone everywhere. reviewer-b6-8 findings fixed: the wand is plain and worn smooth (accessories, master, possession, slots 01 and 08), with no ribbon-per-prize tally, so it no longer copies Thorvi Eldsen's notched staff; habit now 'walks every entry twice, once each way, before she speaks' (unique); weakness now 'gives her verdict before she has heard the grower out', grounded in her judging. Remaining ribbons are hat and prize ribbons only. Accepted: voice-loss hook vs Kizza of Hidebrook's cracking voice (a background limit there); Maggra Crombie's 'shouts down whoever is arguing before she has heard them' is a different behaviour in a different role; stilt-walking shared with Snakka of Brickfield (2, within cap)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s45-village-games-organizer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Organiser and judge of the Clodmoor vale harvest contests for twenty-four years (occupation, facts[0]-[1]).",
+   "source_standard_evidence": "Agricultural contest organizer: Furzeby rival contests and the failing voice backed by facts[2]-[4].",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

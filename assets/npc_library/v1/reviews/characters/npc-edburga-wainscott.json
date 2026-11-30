@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-edburga-wainscott",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b6-4",
+ "timestamp": "2026-11-26T08:58:34+00:00",
+ "content_hash": "3829d0160db5ec45583572ecda7f81817378562b98bbb1871d6ab9ada4c597ab",
+ "contracts": {
+  "s39-demon-civilian": "d919dd56d6b38bbbc62dbca35faf009166e67e9f91abf35f2ffcb49c7d9b59a7"
+ },
+ "findings": [
+  {
+   "id": "b6-4-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/30 checklist (reviewer-b6-4): canonical weekdays only (Moonday..Restday); every hook backed by an explicit history fact with specifics; no fabricated past; coins copper/silver/gold; slot 05 clothing identical to slot 01 and consistent with hair/accessories; no present-tense juvenile terms for adults; slot 08 label honest; earlier defects re-checked for residue in every field including visuals; cross-library repetition read against all 600; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "b6-4-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Boundary stones replaced by the chained tenter-field gate lifted off its pins and the Freyday trespass charge that would forfeit the lease (facts[4],[5]); goals, problems, sample 3, others[1], slot 08 swept; device unique in library. Slot 02 now uses wardrobe.work with a reason. Slot 08 is an established routine where fifty years at the vats exists (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s39-demon-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Retired after fifty years at the Teaselrow fulling vats; widow on a guild pension holding a three-life lease (facts[0],[1]); v02.",
+   "source_standard_evidence": "Retired-worker motif 7; demonkin woman, apparent 68; ordinary life, no automatic evil; under-sense only a prickle.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

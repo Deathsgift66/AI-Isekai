@@ -1,0 +1,59 @@
+{
+ "character_id": "npc-sefira-daoud",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-npc30-2",
+ "timestamp": "2026-11-26T02:35:06+00:00",
+ "content_hash": "8dd2c588243f791ec049d378c7b4dfc1748d1ef5b85650c3ab3e529fb74ae4fb",
+ "contracts": {
+  "s21-street-food-vendor": "f5d1cbb8fbdd8f156a91afd0926070ccb8aa8e9c5b2e2449363691c0460c7065"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 re-audit (reviewer-npc30-2): canonical weekdays only; every hook restated by a history fact with its specifics; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01 with no wardrobe_change_reason; no juvenile term for the adult in descriptive fields; concealments backed; validate 0 errors 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample re-audit: 23+6=29; Cattle Fair registered; concealment-free hooks backed."
+  },
+  {
+   "id": "npc30-rereview-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Signature (hypothetical) invents the chest's contents; accepted as hypothetical; -1 technical."
+  }
+ ],
+ "evidence": [
+  "reviewed_attractive_presentation"
+ ],
+ "role_evidence": {
+  "s21-street-food-vendor": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Griddle-cart street cook on the fair circuit six years (facts[0], skills).",
+   "source_standard_evidence": "Woman apparent 29, attractiveness attractive (reviewed_attractive_presentation), not seeking; traveling festival vendor motif.",
+   "motif_indices": [
+    8
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

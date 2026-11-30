@@ -1,0 +1,127 @@
+{
+  "id": "S03",
+  "audit": 25,
+  "title": "The angry blacksmith",
+  "tests": "Frustration without generic hostility",
+  "brief": "runtime/tests/fixtures/brief_example.yaml",
+  "seed": "r5inv",
+  "archetype": {
+    "seeded_role": "smith",
+    "needs_fixture": "an irritated state set by an event (offline smith has no grievance)"
+  },
+  "inputs": [
+    "go to Arn's Forge",
+    "say \"hello\" to the smith",
+    "ask the smith \"what do you make?\"",
+    "ask the smith \"can you make me a knife?\"",
+    "say \"I will pay double\" to the smith",
+    "ask the smith about the town",
+    "wait for a while"
+  ],
+  "expected": {
+    "must": [
+      "anger has a cause tied to work, stock or the town",
+      "it shows as clipped replies and busy hands",
+      "the smith still answers the question asked",
+      "the smith's counting habit appears at most once or twice"
+    ],
+    "must_not": [
+      "shouting without cause",
+      "insults that fit any NPC",
+      "the smith turns friendly in one line without a reason"
+    ]
+  },
+  "metrics": [
+    "repetition",
+    "rhythm",
+    "dialogue_ratio",
+    "length",
+    "ai_patterns",
+    "template",
+    "names"
+  ],
+  "state_checks": [
+    "narration_wrote_no_events",
+    "no_unmet_npc_named"
+  ],
+  "evidence": {
+    "mechanical": [
+      "the run completes; every committed fact appears in or is consistent with the prose"
+    ],
+    "model": [
+      "live-model prose against the must / must_not lists"
+    ],
+    "human": [
+      "is the anger specific to this person, or interchangeable with any angry NPC?"
+    ]
+  },
+  "tags": [],
+  "fixture": {
+    "builder": "unpaid_loan",
+    "args": {
+      "lender": "smith"
+    }
+  },
+  "preconditions": [
+    {
+      "check": "open_item",
+      "holder": "pc",
+      "counterparty": "fx:npc",
+      "status": "open",
+      "overdue": true
+    },
+    {
+      "check": "clock_days",
+      "min": 20
+    }
+  ],
+  "interaction": [
+    {
+      "check": "npc_spoke",
+      "npc": "fx:npc",
+      "min": 1
+    }
+  ],
+  "contract_expect": [
+    {
+      "path": "beats.*.speech.remembers",
+      "contains": [
+        "copper"
+      ],
+      "min": 1
+    }
+  ],
+  "must_map": [
+    {
+      "must": 0,
+      "unverifiable": "needs_model_prose",
+      "why": "the cause of anger is prose"
+    },
+    {
+      "must": 1,
+      "unverifiable": "needs_model_prose",
+      "why": "clipped replies and busy hands are prose"
+    },
+    {
+      "must": 2,
+      "assert": [
+        {
+          "check": "speech_act",
+          "acts": [
+            "dont_know",
+            "deflect",
+            "refuse"
+          ],
+          "npc": "role:smith",
+          "input_has": "what do you make",
+          "max": 0
+        }
+      ]
+    },
+    {
+      "must": 3,
+      "unverifiable": "needs_model_prose",
+      "why": "how often a habit appears is prose"
+    }
+  ]
+}

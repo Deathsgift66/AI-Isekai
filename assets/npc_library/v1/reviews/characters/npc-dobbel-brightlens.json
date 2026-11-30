@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-dobbel-brightlens",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b8-2",
+ "timestamp": "2026-11-26T15:36:03+00:00",
+ "content_hash": "6de61c11ffabbc229ac0c7346c4991d75cc86a35b63f56b5d19e1a2ba3853d65",
+ "contracts": {
+  "s31-pickpocket": "6bd057ca2a3738a49b53f1a9dfb99c9cee8ab942db6fda6e41f6eedff5da2836"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-npc30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29/30 checklist (reviewer-b8-2, read in full): canonical weekdays only; every hook backed by an explicit history.facts entry with each number, deadline, concealment and promise stated there; no fabricated past; coins copper/silver/gold; festivals from rules/place.json; every age, date and count checked against every mention; slot 05 clothing equals slot 01 and the scene fits; no present-tense juvenile terms for the adult; slot 08 follows the priority order with an honest canon label backed by a fact; batch 1-7 lessons honoured; names namechecked; validate 0 errors, 0 warnings for the unit."
+  },
+  {
+   "id": "premise-bilaad",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Adjudicated against npc-bilaad-kalbun (ruined spice seller turned pickpocket): both follow the motif 'struggling former merchant'; Bilaad's engine is targeted revenge and a stolen letter, Dobbel's is a maker's rule, a blackmailer and an innocent boy punished. Hooks and devices differ. Accepted."
+  },
+  {
+   "id": "side-name-haddry",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Haddry is one letter from Gaddry (npc-kezizhan-of-the-smokestair-line); unrelated side surnames in different cities. Accepted."
+  },
+  {
+   "id": "age-sum",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Came at forty, twenty-five years on the Glass Row, fire four years ago: 69-70 depending on when the pitch was rented; within tolerance, small continuity deduction."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s31-pickpocket": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Former Glass Row spectacle seller who has picked purses in the Ostervane market for three years since the warden's finding blamed his glass for the fire (facts[0],[1],[2]).",
+   "source_standard_evidence": "Struggling former merchant, clearly adult, no technique shown: a former customer's blackmail for a key and a boy in the stocks for his theft are documented consequences (facts[3],[4]).",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 9,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

@@ -1,0 +1,50 @@
+{
+ "character_id": "npc-eyvor-tolfsdotter",
+ "status": "approved",
+ "author": "author-E",
+ "reviewer": "reviewer-b4-4",
+ "timestamp": "2026-11-26T01:29:05+00:00",
+ "content_hash": "b28c6e61e8f20101e91a2f3ea5c687ab9cf99336a8298ac8385f49151f6d7792",
+ "contracts": {
+  "s28-harbor-master": "cd1a7f540cab63f7179b2f695022f32b0a76b9dec451875ad341a7e8d7ce1d70"
+ },
+ "findings": [
+  {
+   "id": "npc27-npc28-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/28/29 checklist (fix round 2 re-review): canonical weekdays only; every hook detail stated in a history.facts entry, no fabricated past; coins copper/silver/gold only, no invented coin names; named feasts only from rules/place.json; timeline sums checked; batch 1-3 saturated lists checked against the fix edits; new names cleared with namecheck.py and a two-edit sound-alike scan; validate shows no error or warning naming this character."
+  },
+  {
+   "id": "fix2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Favourite now a cardamom waffle with sweet brown cheese (unique; no eel); coat is her father's cut-down pilot coat. Fix rounds 1-2 defects (fix1 and reviewer-b4-4_scored_fixes.json) verified fixed in substance; no new defect introduced."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s28-harbor-master": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Harbour-master of Kaldhamn: berths, fees, channel marks, collisions (occupation, facts).",
+   "source_standard_evidence": "Actual harbour authority, fees and limits; harbour master motif.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 97
+}

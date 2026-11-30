@@ -1,0 +1,88 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s02-mages-guild-master",
+   "source_digest": "e4238ae694c2457347be58d3575b532897fbf418e3002e4ad7d3dcd04245cd32",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:10:58+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      40,
+      70
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "female_leader",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "female",
+        "woman"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    },
+    {
+     "id": "male_leader",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "identity.gender",
+       "op": "in",
+       "value": [
+        "male",
+        "man"
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": false,
+     "minor_only": false,
+     "maximum": null
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 21: Mages' Guild Master, 8 people. Standard: \"Recognizable magical authority, signature focus and distinct philosophy; at least one female and one male leader; not all elderly men. Only canonical schools and power levels; no automatic world-breaking abilities.\". Draft carries female_leader >=1 and male_leader >=1 for 'at least one female and one male leader'; 'not all elderly men' is additionally a cohort review item. Executable quotas after review: female_leader>=1; male_leader>=1.",
+    "demographics_and_maturity": "Section 02: all staff and guild leaders adults; apparent-age column '40\u201370' is a plain range, compiled as hard bracket appearance.apparent_age between [40, 70] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'high_elf; human; gnome; dwarf; wood_elf; dark_elf; demonkin; half_elf' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate; capability conditions ('Only canonical schools and power levels') are per-character review items, not features to enable",
+    "motif_minimums_and_distinctness": "8 motifs (Ancient high elf archmage; human battle-mage commander; eccentric gnome magical theorist; dwarf rune-master; wood elf nature-magic elder; dark elf ward/illusion scholar; demonkin academy leader; politically adept half-elf magical administrator) each minimum 1; sum 8 <= qty 8, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role; guild leaders need institutional authority and a reason for position (gate 2); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 02 inherits section 01 naming/visual rules; professional clothing fits duties, no franchise copying; clandestine trades stay fictional with no real-world procedure",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'not all elderly men'; 'no automatic world-breaking abilities' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0737fab66fc34526b9d3efd02603f6ee314096a462c5617eb45ef67d60b49328",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

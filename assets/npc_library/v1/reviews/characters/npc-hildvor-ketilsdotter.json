@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-hildvor-ketilsdotter",
+ "status": "approved",
+ "author": "author-F",
+ "reviewer": "reviewer-b5-6",
+ "timestamp": "2026-11-26T05:24:19+00:00",
+ "content_hash": "a0ded5162cbcdc653f50f817a8743facbdd3c2b275ef14cbc599efe316e1657c",
+ "contracts": {
+  "s46-arctic-settlement-leader": "ef229ce2f0af2a72e6657c4eb86bb050da5436392274e8361d3c303ebae284f4"
+ },
+ "findings": [
+  {
+   "id": "b5-6-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b5-6 scored NPC-28 re-review after fixes: whole profile read; earlier defects verified fixed in substance and swept from every field; new habits/possessions/foods grepped against all 500; NPC-27 canonical weekdays only, every hook restated by a history fact with its specifics, no fabricated past; NPC-29 coin and registered feasts only; NPC-30 slot 05 clothing equals slot 01, framing contains pose and constraints, no present-tense juvenile term for an adult, slot 08 priority and canon label honest; validate 0 errors 0 warnings. Fixed: v05 framing now 'waist up', containing the hand on the keys and the belted coat; spindle whorl, ivory belt and angelica remain unique."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s46-arctic-settlement-leader": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Headwoman of Hraunvik and keeper of its common storehouse for nine years; two hundred people, sea frozen five months (facts[0]).",
+   "source_standard_evidence": "Motif 3 'coastal cold-region steward': actual supply constraints (overdue Hrossa, half rations, whalers' mouths), shelter and fuel; no cold immunity (frostbitten fingertips).",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 98,
+ "grade": "outstanding"
+}

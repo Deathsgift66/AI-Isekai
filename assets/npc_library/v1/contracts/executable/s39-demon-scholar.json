@@ -1,0 +1,64 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s39-demon-scholar",
+   "source_digest": "237298058119b5507b396d4c111df1a4c74abd33366e63f0159759b4b2c4adbe",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r8",
+   "reviewed_at": "2026-11-25T16:23:37+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "demonkin",
+      "kind:demon",
+      "kind:succubus",
+      "kind:incubus"
+     ]
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Row line 84: 12 people, 'Two variants per motif; supported knowledge. Existing prerequisites: none.' Draft preserves id, qty, unit and requires. Every demographic clause of the standard is now compiled from the row (checked against the wording).",
+    "demographics_and_maturity": "Section 39 adult-only; adult age policy (actual >= max(18, adult_at)); apparent_age >= 20 floor (NPC-19) plus hard bracket 25\u201375 from the plain age column '25\u201375' (owner preservation directive; human-equivalent visual target, matches column exactly). Other mandatory: none. Quotas: none; attractive quotas carry reviewed_attractive_presentation and are joint with gender and bracket.",
+    "canonical_species_and_world_features": "Guidance 'demonkin or enabled demon definition'; compiled species in ('demonkin', 'kind:demon', 'kind:succubus', 'kind:incubus'). Gates preserved; gates alone do not define entities (section rule).",
+    "motif_minimums_and_distinctness": "6 distinct motifs, minimums [2, 2, 2, 2, 2, 2] (sum 12 of 12). Source 'N variants per motif' matches the minimums.",
+    "occupation_or_overlay_and_relationships": "Occupational people role (section kind occupational); no pair relationship types needed. Overlays may reuse compatible identities from related categories; authority, stock or rank must be instantiated facts.",
+    "naming_visuals_and_safety": "Original names; fae use-names keep true names out of public identity; no copied fictional identity. Ratings follow AUTHORING.md (PG or PG-13); nonhumanoid forms PG via entity rules; eight NPC-10 image slots.",
+    "conditional_requirements_and_exclusions": "No conditional_mode applies (only s11/s33 roles are conditional). Exclusions (no automatic powers, hostility, outcomes) are qualitative and checked at character review."
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "5b80d0a0570006351c79e0dc4a85818a8454971bd732b1c89a8fe116ba672b68",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

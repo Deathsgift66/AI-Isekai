@@ -1,0 +1,576 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-skitta-of-gutterhall",
+ "status": "complete",
+ "identity": {
+  "full_name": "Skitta of Gutterhall",
+  "preferred_name": "Skitta",
+  "titles": [],
+  "pronunciation": "SKIT-ta of GUT-ter-hall",
+  "aliases": [
+   "Patches",
+   "the paper goblin"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 24,
+  "life_stage": "young_adult",
+  "species": "goblin",
+  "culture": "goblin warren under a city market",
+  "origin": "born in Gutterhall, the goblin warren in the old drains under the corn market of Cauldwick",
+  "social_class": "destitute; a warren goblin living on paper-likeness coppers and stolen purses",
+  "class_band": "destitute",
+  "occupation": "pickpocket in the market and festival crowds of Cauldwick, who cuts paper likenesses for coppers",
+  "roles": [
+   "s31-pickpocket"
+  ],
+  "engine_role": "beggar",
+  "faction": "the Gutterhall warren",
+  "languages": [
+   "Common",
+   "warren cant"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city"
+   ],
+   "site": "the corn market of Cauldwick and the Gutterhall warren in the old drains beneath it",
+   "availability": "in the market crowds on Market days and every festival; by night in the warren or on the market roofs",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 24,
+  "height_cm": 112,
+  "build": "small, wiry and quick, with long nimble fingers",
+  "body_build": "slight",
+  "proportions": "long arms and long-fingered hands for her size, big feet, a long neck",
+  "skin": "yellow-green, darker green across the nose and cheeks in a spatter of freckles",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "black",
+   "length": "short",
+   "texture": "coarse and stiff",
+   "style": "cropped short with a tuft left long at the front and tied with a red thread"
+  },
+  "eyes": {
+   "color": "hazel",
+   "shape": "very large and round, the goblin night-eyes, quick and never still"
+  },
+  "face": {
+   "structure": "small and triangular with sharp cheekbones",
+   "brows": "thin and black, high and arched as if always surprised",
+   "nose": "long, thin and pointed",
+   "lips": "wide, a grin full of small sharp teeth",
+   "jaw": "narrow with a pointed chin"
+  },
+  "facial_hair": "none",
+  "species_features": "goblin: yellow-green skin, long pointed ears that swing when she turns her head, sharp small teeth, large night-eyes",
+  "marks": [
+   "a spatter of darker green freckles across her nose and cheeks",
+   "a hard callus on her right thumb and forefinger from the scissor rings"
+  ],
+  "posture": "never still: rocking on her heels, turning her head, hands always busy",
+  "grooming": "scrubs her face at the warren cistern each morning and re-ties the tuft with red thread",
+  "accessories": [
+   "small snub-nosed scissors on a string at her sash",
+   "a red thread tying her tuft",
+   "a tin whistle on a cord"
+  ],
+  "look": {
+   "hair": "dark",
+   "eyes": "hazel",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A small, wiry goblin woman of twenty-four, 112 cm, with long arms, long nimble fingers, big feet and a long neck. Coarse stiff black hair cropped short with one tuft left long at the front and tied with red thread. Very large, round, quick hazel night-eyes under thin high black brows; a small triangular face with sharp cheekbones, a long thin pointed nose, a wide grin of small sharp teeth and a pointed chin. Long pointed ears. Yellow-green skin with a spatter of darker green freckles across her nose and cheeks. She wears a too-big patchwork coat of red, ochre and blue felt, a grey shift, striped leggings, a yellow sash with small scissors hanging on a string, and goes barefoot.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+  "work": "the same patchwork coat; in a festival crowd she turns it inside out to the plain grey lining",
+  "travel": "none; she has never been more than a day from Cauldwick",
+  "formal": "a clean red neckerchief for warren suppers",
+  "combat": null,
+  "seasonal": "rag wrappings on her feet in hard frost and a second coat of sacking",
+  "palette": "red, ochre, blue, grey, yellow",
+  "materials": "felt scraps, wool, sacking",
+  "quality": "salvaged and patched",
+  "customs": "warren scrap-dress, everything from what the big folk throw away",
+  "upkeep": "sews a new patch on the coat whenever one wears through"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 0,
+   "honesty": -2,
+   "caution": 1,
+   "curiosity": 2,
+   "temper": -1,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "the warren: Gutterhall is her family and its pot comes first",
+   "never being cornered, never being owned, free to work alone",
+   "coin, enough of it to put in the pot and keep the warren fed"
+  ],
+  "fears": [
+   "being caught and branded, and the warren paying for it",
+   "the two newcomers getting caught because of her"
+  ],
+  "goals": {
+   "short": [
+    "refuse Grukket without being thrown out of Gutterhall",
+    "get rid of Euston Ravendish's ring without it coming back to the warren"
+   ],
+   "long": [
+    "cut likenesses in the market for coppers again and earn the warren's share honestly",
+    "be the one goblin in Cauldwick the watch never catches"
+   ]
+  },
+  "motivation": "The likenesses drew the crowd and the crowd's purses fed the warren; she would rather go back to the first half and cannot afford to.",
+  "principles": [
+   "never from children",
+   "never from anyone who looks as poor as a goblin",
+   "nobody in the warren goes hungry while she has a copper"
+  ],
+  "strengths": [
+   "very quick hands and quicker eyes",
+   "cuts a likeness quick enough to draw a crowd in moments",
+   "sees in the dark",
+   "keeps her head when things go wrong"
+  ],
+  "weaknesses": [
+   "lies without thinking, to everyone outside the warren",
+   "too curious to leave a fat purse alone",
+   "will not say no to the warren's boss to his face"
+  ],
+  "habits": [
+   "looks at every face side-on with one eye shut, as if she were cutting it",
+   "turns her coat inside out before she goes into a crowd",
+   "puts the first copper of every day in the warren pot before she eats"
+  ],
+  "humor": "quick, sly and silly; loves a pratfall",
+  "temperament": "sly, cheerful and curious; slippery with big folk, generous inside the warren",
+  "social": "liked in Gutterhall and by the market's stallholders who remember her likenesses; known by sight to the market constables, who have never caught her",
+  "authority": "polite, harmless and gone",
+  "strangers": "cuts their likeness first, sizes them up second",
+  "kin": "the warren is her kin; she has no other",
+  "threatened": "flings a fistful of paper scraps in their face and runs",
+  "embarrassed": "cuts a silly likeness of herself so the laugh goes somewhere else",
+  "fortune": "puts most in the warren pot and spends the rest on hot fried bread for everyone",
+  "public_face": "Patches, the cheerful goblin who cuts your face out of black paper in the corn market and never asks for much.",
+  "private_self": "A thief who keeps strict rules about whom she robs, loves her warren, and does not want to teach the trade to anyone she cares about.",
+  "contradiction": "She steals from the market crowds to feed the warren, yet she wants to keep the warren's newcomers out of thieving, because she knows exactly what it does to a goblin.",
+  "engine": {
+   "values": [
+    "family",
+    "freedom",
+    "profit"
+   ],
+   "fears": [
+    "being found out"
+   ],
+   "shows_emotion": "only to family",
+   "slant": "suspicious",
+   "tic": "squints at faces side-on, one eye shut"
+  },
+  "temperament_tags": [
+   "sly",
+   "cheerful"
+  ],
+  "humor_style": "slapstick",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "bright and busy on the surface, watchful underneath"
+   },
+   "ambition": {
+    "tag": "belonging",
+    "text": "to keep Gutterhall fed and keep its newcomers clean of the trade"
+   },
+   "immediate_concern": "Grukket wants her to take Krotch and Pigget into the Reaping Fair crowds, and Euston Ravendish's guild ring is still under her pallet",
+   "long_term_concern": "pickpockets who are caught in Cauldwick are branded on the hand, and a branded goblin brings the watch down on the whole warren",
+   "everyday_flaw": {
+    "tag": "liar",
+    "text": "lies to every big-folk question, even about the weather"
+   },
+   "significant_flaw": {
+    "tag": "people_pleaser",
+    "text": "cannot refuse the warren's boss to his face, whatever she means to do afterwards"
+   },
+   "fear_tags": [
+    "imprisonment",
+    "harm_to_children"
+   ],
+   "value_tags": [
+    "community",
+    "freedom",
+    "loyalty"
+   ],
+   "possession": "a pair of small snub-nosed scissors she found broken in the drains at nine and ground sharp herself on the cistern step",
+   "food": {
+    "favourite": "fried bread soaked in dripping from the last stall to close in the corn market, shared out in the warren",
+    "disliked": "festival sweetmeats, which she says the big folk sell at three times what they are worth"
+   },
+   "hobby": "lamp-watching: sitting up on the market roofs at night to follow the lamplighters round the city",
+   "opinion": "The big folk hang a thief and pay a grain merchant; the merchant takes more.",
+   "triggers": [
+    {
+     "tag": "accused_of_theft",
+     "text": "being accused of a theft she did not do, especially from a child"
+    },
+    {
+     "tag": "being_lied_to",
+     "text": "anyone in the warren lying to her"
+    }
+   ],
+   "boundaries": "nothing from children or the poor; nobody in the warren is to be pushed into the trade; she will not inform, ever",
+   "life_outside": "the corn market, the warren's shared pot, the market roofs at night and cutting likenesses of the warren's elders on wet evenings"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "cutting a face in profile from black paper in the time it takes to count twenty",
+   "drawing and holding a market crowd",
+   "moving quickly and quietly",
+   "seeing well in the dark",
+   "climbing"
+  ],
+  "limits": [
+   "cannot read",
+   "goblins are watched and blamed in every market; she cannot blend in a crowd of big folk",
+   "small and not strong; no fighting",
+   "no magic"
+  ]
+ },
+ "history": {
+  "biography": "Skitta was born in Gutterhall, the goblin warren in the old drains under the corn market of Cauldwick, and grew up in its noise and its shared pot. At nine she found a broken pair of scissors in the drains, ground them sharp on the cistern step and taught herself to cut faces in profile from the black wrapping paper the drapers' warehouses throw out; from then on she cut likenesses for a copper on the corn market steps, and the coppers went into the pot. At nineteen, with a crowd leaning in to watch her scissors, she understood how much more was in their purses than in her hat, and she began to take it. For five years she has worked the market and festival crowds, never from children or the visibly poor. Grukket, who has run Gutterhall for three years, wants more coin from the trade and has told her to train two newcomers to the warren, Krotch and Pigget. At the last Flower Fair she took a purse that held a gold seal-ring of the drapers' guild; its owner, Master Euston Ravendish, has posted a reward, and the warren's fence will not touch it.",
+  "facts": [
+   {
+    "text": "Found a broken pair of scissors in the drains at nine, taught herself to cut faces in profile from the drapers' thrown-out black paper, and has cut likenesses for a copper on the Cauldwick corn market steps since; she still does on quiet Market days.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Has picked pockets in the Cauldwick market and festival crowds for five years and has never taken from a child or anyone who looked poor.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Grukket, boss of Gutterhall, has told her to take the newcomers Krotch and Pigget into the Reaping Fair crowds and teach them the trade, and she has not refused him to his face.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "At the last Flower Fair she took a purse holding the gold seal-ring of Master Euston Ravendish of the drapers' guild; he has posted a reward of two silver for it, Snotch the fence will not touch it, and she still has it under her pallet.",
+    "sensitivity": "private"
+   },
+   {
+    "text": "Master Euston Ravendish of the drapers' guild has posted a reward of two silver for a gold seal-ring lost at the Flower Fair.",
+    "sensitivity": "public"
+   }
+  ],
+  "reputation": "Patches, the cheerful paper goblin of the corn market; the constables suspect her and have never caught her",
+  "resources": "a few copper, her scissors, a pallet in Gutterhall, a gold ring she cannot sell",
+  "problems": [
+   "Grukket's order",
+   "the drapers' ring",
+   "a market watch that knows her face"
+  ]
+ },
+ "speech": {
+  "formality": "cheeky and familiar; 'big master', 'big missus' to anyone over four feet",
+  "vocabulary": "market Common and warren cant",
+  "sentence_len": "short",
+  "tempo": "quick and bouncing",
+  "directness": "sly; tells the truth only in the warren",
+  "politeness": "sweet to big folk, rude in the warren, which is affection",
+  "humor": "slapstick and sly",
+  "accent": "warren Common, clipped, the t's spat",
+  "gestures": [
+   "snips the air with two fingers",
+   "tilts her head so her ears swing"
+  ],
+  "jargon": [
+   "the pot",
+   "a fat one",
+   "big folk",
+   "the drop"
+  ],
+  "angry": "very still, and the scissors stop",
+  "frightened": "snips at nothing and talks nonsense",
+  "excited": "hops on the spot",
+  "shifts": {
+   "authority": "sweet, helpless and quick to leave",
+   "friends": "rude, warm and teasing",
+   "family": "the warren gets the truth",
+   "strangers": "a show and a once-over"
+  },
+  "samples": [
+   "Sit still, big master, chin up. Count twenty. There: your nose, your hat, your fine chin. One copper and it's yours to keep.",
+   "Grukket says teach them. I'll teach them, all right. I'll teach them to cut. Krotch can do a nose already. Pigget's hopeless. Lovely, but hopeless.",
+   "No, missus, I never saw any purse. Look, empty hands. Well, scissors. They're not a purse."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Raised in common by the Gutterhall warren, as goblins are; she knows which warren mother bore her, a cheerful old goblin who keeps the warren's cookpot, and counts the whole warren as her kin. Never paired, no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Grukket of Gutterhall",
+    "relation": "boss of the Gutterhall warren",
+    "note": "wants her to teach the newcomers the trade"
+   },
+   {
+    "id": null,
+    "name": "Krotch of Gutterhall",
+    "relation": "newcomer to the warren",
+    "note": "quick and keen; she has been teaching him to cut likenesses instead"
+   },
+   {
+    "id": null,
+    "name": "Pigget of Gutterhall",
+    "relation": "newcomer to the warren",
+    "note": "clumsy and cheerful; would be caught in a day"
+   },
+   {
+    "id": null,
+    "name": "Snotch of Gutterhall",
+    "relation": "the warren's fence",
+    "note": "will not touch the drapers' ring"
+   },
+   {
+    "id": null,
+    "name": "Master Euston Ravendish",
+    "relation": "a master of the Cauldwick drapers' guild",
+    "note": "has posted a reward for his seal-ring"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "unconventional"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "none at present; warren goblins pair when they like and she is too busy",
+   "when_attracted": "cuts his likeness and gives it to him, then steals his hat as a joke and gives it back",
+   "expectations": "a goblin who stays in the warren and shares the pot",
+   "openness": "guarded",
+   "boundaries": "nobody from outside the warren; nobody who asks her to stop working alone",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "shrugs, laughs and cuts something"
+  }
+ },
+ "schedule": {
+  "work": "the corn market crowds on Market days and at every festival",
+  "leisure": "cutting likenesses of the warren's elders on wet evenings; the market roofs at night",
+  "rest": "her pallet in Gutterhall through the mornings after a festival"
+ },
+ "hooks": [
+  "Grukket, boss of Gutterhall, has told Skitta to take the newcomers Krotch and Pigget into the Reaping Fair crowds and teach them the trade.",
+  "Master Euston Ravendish has posted a reward of two silver for his gold seal-ring, lost at the Flower Fair, and Skitta still has it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin paper-cutter and pickpocket in patched scrap clothes; no theft is shown in detail.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-skitta-of-gutterhall.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "the corn market of Cauldwick: a pillared market hall open at the sides, sacks of grain, stallholders, a grating in the cobbles leading down to the drains",
+    "pose": "sitting on an upturned crate snipping a profile out of black paper, grinning up at the viewer",
+    "expression": "sly, delighted, eyes already elsewhere",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "bright morning light under the market roof",
+    "constraints": [
+     "patchwork coat of red ochre and blue felt",
+     "black tuft tied with red thread",
+     "freckles across nose",
+     "long goblin ears"
+    ],
+    "negative": [
+     "weapons",
+     "shoes",
+     "adult big-folk proportions"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "the corn market on a busy Market day, a crowd of big folk gathered round a small goblin with scissors, merchants and farmers",
+    "pose": "holding a just-cut black paper profile up beside the face of the farmer it shows while the crowd laughs",
+    "expression": "show-off glee, tongue between her teeth",
+    "framing": "full figure with the crowd",
+    "lighting": "midday light",
+    "constraints": [
+     "unnamed crowd",
+     "black paper profile"
+    ],
+    "negative": [
+     "theft shown",
+     "violence"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Cutting likenesses for coppers on the corn market steps (history.facts public, schedule.work)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "the Gutterhall warren: an old brick drain vault lit with lamps, goblins round a big cookpot, washing on lines, scrap stacked everywhere",
+    "pose": "dropping a copper into the big cookpot's tin with a flourish, a crust in her other hand",
+    "expression": "content and at home",
+    "framing": "full figure among warren goblins",
+    "lighting": "warm lamplight in a brick vault",
+    "constraints": [
+     "unnamed goblins",
+     "big cookpot",
+     "tin for coins"
+    ],
+    "negative": [
+     "daylight",
+     "big folk"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Putting the first copper in the warren pot each day (personality.habits)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "the slate roofs of the corn market at night, chimneys, the city spread out with lamplighters' lamps moving along the streets below",
+    "pose": "crouched on a roof ridge with her arms round her knees, watching the lamps",
+    "expression": "peaceful wonder",
+    "framing": "full figure",
+    "lighting": "moonlight and the small glow of street lamps",
+    "constraints": [
+     "roof ridge",
+     "distant lamplighters"
+    ],
+    "negative": [
+     "crowd",
+     "theft"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Climbing the market roofs at night to watch the lamplighters (living.hobby)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "her corner of the warren by a single candle, a straw pallet lifted at one edge",
+    "pose": "kneeling by the pallet holding a gold seal-ring up to the candle, her scissors still for once",
+    "expression": "worried, ears flat",
+    "framing": "half figure",
+    "lighting": "single candle",
+    "constraints": [
+     "gold seal-ring",
+     "straw pallet"
+    ],
+    "negative": [
+     "crowd",
+     "laughing"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The drapers' seal-ring she cannot sell (history.facts private, hooks)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "a side vault of the warren in the evening, two young adult goblins, one quick and thin, one round and clumsy, with scraps of black paper",
+    "pose": "guiding the thin one's scissors round a paper nose, laughing as the round one snips his own sleeve",
+    "expression": "warm, teasing affection",
+    "framing": "full figures",
+    "lighting": "lamplight",
+    "constraints": [
+     "two unnamed young adult goblins",
+     "scissors and black paper"
+    ],
+    "negative": [
+     "purses",
+     "theft lesson"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Teaching the newcomers to cut likenesses instead of to steal (relationships.others, living.life_outside)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "The patchwork coat turned inside out to its plain grey lining, the yellow sash hidden underneath, a grey rag tied over her tuft.",
+    "environment": "the Reaping Fair in the Cauldwick streets, a crowd of big folk round stalls and a fiddler, bunting overhead",
+    "pose": "slipping between the legs of the crowd, small and grey, eyes busy",
+    "expression": "watchful and intent",
+    "framing": "full figure low in the crowd",
+    "lighting": "bright festival sunlight",
+    "constraints": [
+     "inside-out grey coat",
+     "unnamed festival crowd",
+     "bunting"
+    ],
+    "negative": [
+     "theft shown",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She turns her coat to its plain lining before she goes into a festival crowd (wardrobe.work, personality.habits)."
+   },
+   {
+    "id": "npc-skitta-of-gutterhall.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A short patchwork coat sewn from a dozen scraps of red, ochre and blue felt, too big in the sleeves and rolled at the cuffs, over a grey wool shift, striped woollen leggings, bare goblin feet, a sash of faded yellow cloth knotted at the hip with a pair of small snub-nosed scissors hanging from it on a string.",
+    "environment": "a big brick vault of the warren, a heavy-set older goblin boss seated on a crate throne of scrap, other goblins watching",
+    "pose": "standing in front of the boss with her chin up, holding out a black paper likeness of him instead of a purse",
+    "expression": "frightened and defiant at once",
+    "framing": "full figures",
+    "lighting": "lamplight and shadow",
+    "constraints": [
+     "unnamed heavy-set goblin boss on a scrap throne",
+     "paper likeness offered"
+    ],
+    "negative": [
+     "violence",
+     "weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Grukket's order to train the newcomers (history.facts private, hooks)."
+   }
+  ]
+ },
+ "source": "production",
+ "unit": "u00412"
+}

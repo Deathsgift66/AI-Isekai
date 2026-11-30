@@ -1,0 +1,45 @@
+{
+ "character_id": "npc-kranbo-of-weirhole",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-b6-1",
+ "timestamp": "2026-11-26T07:36:50+00:00",
+ "content_hash": "55ca87ea6c7afbd360e1432a6c989170c3faf68f6543e1423546be6d74ca417e",
+ "contracts": {
+  "s38-goblin-civilian": "54d5bc08066dca34c76c4881d3bc715d90efceaa6f0ba1c64300da328f59b048"
+ },
+ "findings": [
+  {
+   "id": "b6-scored-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Independent scored review (reviewer-b6-1), whole profile read. NPC-27/29: canonical weekdays only; every hook restated by history.facts with its quantities, deadlines and concealments; copper/silver/gold only; feasts from rules/place.json only; no fabricated past. NPC-30: slot 05 clothing equals slot 01, no juvenile present-tense term for an adult, signature scene follows the priority order and its canon label is honest. Cross-library grep of tic, habits, foods, possession and hobby; premise flags adjudicated. validate --unit: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s38-goblin-civilian": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Clears Lindop's mill weir every morning for the warren's flour since fourteen (facts[0]); reads the warren's letters (facts[1]).",
+   "source_standard_evidence": "Quiet reader motif: chapbooks, the unshown forty-page story and the Purbright card (facts[2]-[3]); the grating threat backed by facts[4].",
+   "motif_indices": [
+    6
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 9,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 95,
+ "grade": "excellent"
+}

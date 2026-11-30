@@ -1,0 +1,49 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s02-hunters-guild-master",
+   "source_digest": "49c54433c3a9615e0a8bee52c7790fdf91168dc375a5f32cf52a5adb48c723c8",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r1",
+   "reviewed_at": "2026-11-25T16:10:52+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      30,
+      60
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Line 23: Hunters' Guild Master, 6 people. Standard: \"Habitat-specific equipment, tracking knowledge, conservation or harvest rules and guild contracts; distinguish lawful hunting from adventuring and indiscriminate killing.\". Row gives qualitative duties and exclusions and no role-level numeric quota. Executable quotas after review: none.",
+    "demographics_and_maturity": "Section 02: all staff and guild leaders adults; apparent-age column '30\u201360' is a plain range, compiled as hard bracket appearance.apparent_age between [30, 60] for every holder (NPC-18 column rule); lower bound >=20 so the NPC-19 floor is implied, upper bound kept as the source states.",
+    "canonical_species_and_world_features": "Favored species 'wood_elf; human; beastkin; orc; dwarf; lizardfolk' are all canonical ids in rules/species.json and are favored options, not quotas; species named inside a motif bind that motif's representative (checked via motif mapping). requires []: no world feature gate",
+    "motif_minimums_and_distinctness": "6 motifs (Wood elf master archer and forest warden; human professional game hunter; wolf or cat beastkin tracker; orc big-game veteran; dwarf mountain hunter; lizardfolk wetland hunter) each minimum 1; sum 6 <= qty 6, leaving 0 free slots for credible variation",
+    "occupation_or_overlay_and_relationships": "Occupational primary role; guild leaders need institutional authority and a reason for position (gate 2); no relationship_types (not a pair-unit role)",
+    "naming_visuals_and_safety": "Section 02 inherits section 01 naming/visual rules; professional clothing fits duties, no franchise copying; clandestine trades stay fictional with no real-world procedure",
+    "conditional_requirements_and_exclusions": "Exclusions in row: 'distinguish lawful hunting from adventuring and indiscriminate killing' are qualitative character-review checks, not typed predicates. Not a conditional role; no conditional_mode"
+   },
+   "findings": [],
+   "inherited_standards": {
+    "category_context": "0737fab66fc34526b9d3efd02603f6ee314096a462c5617eb45ef67d60b49328",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

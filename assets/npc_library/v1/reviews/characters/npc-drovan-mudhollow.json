@@ -1,0 +1,69 @@
+{
+ "character_id": "npc-drovan-mudhollow",
+ "status": "approved",
+ "author": "author-B",
+ "reviewer": "reviewer-npc30-4",
+ "timestamp": "2026-11-26T02:47:34+00:00",
+ "content_hash": "be8cdbe28efc39c4f3474ace87e23c53a66cc9cd63d06c678a06f49a1280f379",
+ "contracts": {
+  "s22-peddler": "45970ba9ece5decca0aae9eb39d0684475297391cbeb0ab7b45f8f78d53f76e1"
+ },
+ "findings": [
+  {
+   "id": "units",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Mixes kilograms and miles; prefer one register."
+  },
+  {
+   "id": "badly-pattern",
+   "severity": "warning",
+   "resolved": true,
+   "note": "'Sings badly' is one of several hobbies done 'badly' across the batch."
+  },
+  {
+   "id": "npc27-29",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-4 re-score: canonical weekdays, festivals from rules/place.json, copper/silver/gold only; every hook specific is in a history fact; no fabricated past."
+  },
+  {
+   "id": "cleanup",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Final cleanup confirmed; earlier findings resolved or kept only as resolved notes."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 re-review (reviewer-npc30-4): every prior NPC-30 finding fixed in substance; v05 wardrobe_change_reason removed; expanded v05 prompt read in full (clothing identical to v01, setting/pose/constraints/negatives consistent with the primary's clothing, hair and accessories); no juvenile current terms; validate 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s22-peddler": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Thornmarch round of eleven hamlets in twenty-four days on foot with an ash pack frame: needles, thread, salt, wicks, flints, ribbons, almanac sheets; credit from the Greyford wholesaler.",
+   "source_standard_evidence": "Beastkin frontier seller (motif 4); carrying capacity and route actual, no caravan or shop.",
+   "motif_indices": [
+    4
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 4,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

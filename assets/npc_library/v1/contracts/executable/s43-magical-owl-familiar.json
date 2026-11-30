@@ -1,0 +1,53 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s43-magical-owl-familiar",
+   "source_digest": "d8831828b567abd635433b902838332884014a94ee3a776d54138eb1846c6948",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-rf",
+   "reviewed_at": "2026-11-25T16:52:21+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "identity.species",
+     "op": "in",
+     "value": [
+      "kind:owl"
+     ]
+    }
+   ],
+   "quotas": [],
+   "relationship_types": [],
+   "motif_minimums": [
+    4,
+    4,
+    4,
+    4,
+    4
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Magical Owl Familiar: 20 people. Source: 'Four per motif; flight, perception and magic only where supported'. Re-review of the recompiled contract: changes PG-only, species checked against the row; all prior approved rules retained or strengthened.",
+    "demographics_and_maturity": "Apparent-age column 'supported maturity' has no numeric bracket (compiler note); maturity per supported kind, reviewer-checked. Mandatory: identity.species in kind:owl. No numeric demographic target in row or category; no quota invented.",
+    "canonical_species_and_world_features": "Species column 'enabled owl familiar definition' compiled as mandatory identity.species in kind:owl; each kind/pack carries its own gate in packs.json and the role keeps requires ['familiars']; unsupported definitions block generation. [RF] species predicate(s): identity.species in kind:owl; requires familiars.",
+    "motif_minimums_and_distinctness": "5 motifs, minimums [4, 4, 4, 4, 4] (sum 20 of 20) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Companion catalogue role; actual care/owner/bond, institution or household links required, no automatic taming, loyalty or recruitment.",
+    "naming_visuals_and_safety": "Original names per species convention. NPC-26: section 43 no longer blanket PG; the former mandatory rating eq PG is removed by owner ruling. every allowed kind (kind:owl) is beast/construct-class or pg_only in packs.json, so production_entities.pg_only forces PG on the character and every variant. No romance or sexualization of animal, juvenile, doll or ambiguous forms.",
+    "conditional_requirements_and_exclusions": "No conditional modes; conditional wording (conditional_language, world_or_feature_support) concerns world support or applicability, enforced by gates and per-character review."
+   },
+   "findings": [
+    {
+     "id": "rf-npc26",
+     "severity": "note",
+     "text": "rating eq PG removed per owner ruling NPC-26 (not a compiler weakening). every allowed kind (kind:owl) is beast/construct-class or pg_only in packs.json, so production_entities.pg_only forces PG on the character and every variant."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "1160699a328a99ca3074894d3bb0bdf539e9576d844b15eef846c18d2996ca39",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

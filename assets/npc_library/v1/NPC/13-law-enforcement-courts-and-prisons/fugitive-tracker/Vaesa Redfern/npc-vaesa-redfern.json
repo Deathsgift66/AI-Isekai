@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-vaesa-redfern",
+ "status": "complete",
+ "identity": {
+  "full_name": "Vaesa Redfern",
+  "preferred_name": "Vaesa",
+  "titles": [],
+  "pronunciation": "VAY-sa RED-fern",
+  "aliases": [
+   "Ears (the Wrenhallow turnkeys)",
+   "Vaesa Redfern of the Fox-kindred (formal)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 32,
+  "life_stage": "adult",
+  "species": "beastkin",
+  "kindred": "fox beastkin",
+  "culture": "fox-kindred family of a river city, fugitive tracker for the assize court",
+  "origin": "born in the fox-kindred lanes behind the lamp-makers' quarter of Wrenhallow, a river city with an assize court",
+  "social_class": "working; paid by the head under a warrant-bearer's licence",
+  "class_band": "working",
+  "occupation": "fugitive tracker for the Wrenhallow assize: finds bail-jumpers, absconded debtors and runaway felons on warrants and brings them to the under-sheriff, by scent and by knowing the taverns",
+  "roles": [
+   "s13-fugitive-tracker"
+  ],
+  "engine_role": null,
+  "faction": "licensed to the under-sheriff of the Wrenhallow assize",
+  "languages": [
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "city",
+    "road"
+   ],
+   "site": "the under-sheriff's office in the Wrenhallow assize yard, the riverside taverns and lodging houses, and the roads and barge landings out of the city",
+   "availability": "in the assize yard most mornings for new warrants; out on a trail for days at a time; in the Tanners' Arms most evenings when she is in town",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 32,
+  "height_cm": 163,
+  "build": "lean and light, quick on her feet, with long legs and narrow shoulders",
+  "body_build": "lean",
+  "proportions": "long-legged and narrow-hipped, with small quick hands and short dark claws",
+  "skin": "lightly tanned skin from the road, with a dusting of russet down along the jaw toward her ears",
+  "skin_tone": "light",
+  "hair": {
+   "color": "russet red, darker at the roots",
+   "length": "to the shoulder blades",
+   "texture": "thick and a little coarse",
+   "style": "pulled back into one loose tail tied with cord, short strands framing her face"
+  },
+  "eyes": {
+   "color": "amber, reflecting light at night",
+   "shape": "long and tilted at the outer corners, with heavy lower lashes"
+  },
+  "face": {
+   "structure": "narrow and pointed, a long jaw and a small sharp chin",
+   "brows": "fine and russet, slanted up",
+   "nose": "narrow and long, always moving a little when she breathes in",
+   "lips": "thin, with a one-sided smile",
+   "jaw": "long and fine"
+  },
+  "facial_hair": "none",
+  "species_features": "fox beastkin: tall pointed russet ears tipped with black on top of her head, a full russet brush tail with a white tip, amber eyes that shine at night, short dark claws",
+  "marks": [
+   "a thumbnail-sized bald patch in the fur of her tail, two fingers above the white tip, from a mastiff's teeth",
+   "a thin pale scar across the back of her left hand from a fence nail"
+  ],
+  "posture": "weight on one hip and her head cocked, ears turning independently toward every sound",
+  "grooming": "tail brushed every morning, hair tied back, clothes clean enough but road-worn",
+  "accessories": [
+   "a brass warrant-bearer's token of the Wrenhallow assize on a cord",
+   "a waxed leather pouch at her belt"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "amber",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A lean, light fox-kindred woman of thirty-two, 163 cm, long-legged, standing with her weight on one hip and her head cocked. Tall pointed russet ears tipped with black rise from thick russet-red hair pulled back in a loose tail; a full fox-red brush tail, white at the tip, hangs at her side. A narrow pointed face with a long jaw, a small sharp chin, fine slanted brows and long amber eyes tilted at the corners; a narrow nose and a thin one-sided smile. Lightly tanned skin with russet down along the jaw, short dark claws, a pale scar on the back of the left hand. She wears a short russet jerkin, brown breeches, soft greased boots and a brass token on a cord.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+  "work": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+  "travel": "the work clothes with a heavier hooded oilskin cape slit for her tail, a bedroll and a waterskin; she travels light and on foot",
+  "formal": "A clean undyed linen shirt under a sleeveless russet-orange wool bodice laced at the front, a full brown skirt hemmed short for walking, the same soft boots, and a green ribbon tied at the base of her tail, as fox-kindred women wear it at the kindred-hall.",
+  "combat": "no armour; a knife and a cudgel, and a pair of iron hand-locks in her pouch for the people she brings in",
+  "seasonal": "in winter a sheepskin vest under the jerkin and a knitted wool sleeve she pulls over her tail",
+  "palette": "russet, brown, faded green, brass",
+  "materials": "wool, linen, oiled wool, greased leather",
+  "quality": "plain working clothes bought second-hand and altered for the tail by her mother",
+  "customs": "fox-kindred women tie a ribbon at the base of the tail for the kindred-hall and on Collarbreak Night; she does it for her mother's sake",
+  "upkeep": "greases her boots every evening she is in town; her mother mends the tail slits"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": 1,
+   "honesty": -1,
+   "caution": -2,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 1
+  },
+  "values": [
+   "freedom, her own above all, and that of the people she decides to let go",
+   "profit: the head-money and the barge share it will buy",
+   "loyalty to her mother and to anyone who has kept her secrets"
+  ],
+  "fears": [
+   "being collared, in any sense: a master, a debt, a cell",
+   "losing her licence and having to work for the Quarmby brothers"
+  ],
+  "goals": {
+   "short": [
+    "decide what to do about the warrant for Jocosa Rimmell, worth three gold to whoever brings her in",
+    "get her licence renewed at the Lamp Vigil sitting despite the two complaints against her"
+   ],
+   "long": [
+    "save enough to buy a share in a barge and have somewhere to be that is not a road",
+    "never be the one who is hunted"
+   ]
+  },
+  "motivation": "She loves the chase more than the bounty and likes to be the one who decides how it ends.",
+  "principles": [
+   "a warrant is a job, not a judgement",
+   "never bring in anyone whose crime is being poor and frightened, if she can help it",
+   "never tell a mark's family where they are"
+  ],
+  "strengths": [
+   "a fox-kindred nose that can hold a trail through a market crowd",
+   "knows every tavern keeper, ferryman and lodging-house widow on the river",
+   "patient on a trail, fast at the end of it"
+  ],
+  "weaknesses": [
+   "takes risks for the fun of it",
+   "lies easily and enjoys it",
+   "lets small fish go when it amuses her and then has to explain it"
+  ],
+  "habits": [
+   "keeps a scrap of cloth from each fugitive's bed in her waxed pouch until the case is closed, then burns it",
+   "eats standing up",
+   "taps a claw on a tavern table in the rhythm of whatever she is thinking"
+  ],
+  "humor": "teasing and quick; enjoys making people guess whether she is lying",
+  "temperament": "sly, cheerful and restless, quick to laugh and quicker to move",
+  "social": "friendly with half the taverns on the river and trusted by none of them; close to her mother and her ferrets",
+  "authority": "polite to the under-sheriff because he pays her; mocks him behind his back",
+  "strangers": "sniffs the air near them, grins and asks where they came in from",
+  "kin": "lodges with her mother in the fox-kindred lanes when she is in town and brings her tea from wherever she has been",
+  "threatened": "steps back with a grin, ears flat, and looks for the door she already knew was there",
+  "embarrassed": "her ears go back and she makes a joke at somebody else's expense",
+  "fortune": "spends bounty money fast on good boots, food and her mother's rent; saves in a clay jar for the barge share",
+  "public_face": "The fox-kindred tracker with the brass token who can find anyone on the river and laughs while she does it.",
+  "private_self": "A woman who chose to hunt because she could not bear to be hunted, and who decides for herself, case by case, who goes back to the assize.",
+  "contradiction": "She tells everyone that a warrant is only a job and she brings in whoever she is paid for, and she has quietly let go every runaway she decided was more wronged than wrong.",
+  "engine": {
+   "values": [
+    "freedom",
+    "profit",
+    "loyalty"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "tilts her head at sounds you missed"
+  },
+  "temperament_tags": [
+   "sly",
+   "cheerful"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "cheerful and twitchy in town, happiest on a trail"
+   },
+   "ambition": {
+    "tag": "freedom",
+    "text": "a share in a river barge and a life that is not paid by the head"
+   },
+   "immediate_concern": "the warrant for Jocosa Rimmell, a woman she once let go and knows exactly where to find",
+   "long_term_concern": "that the under-sheriff will not renew her licence after two complaints that she let debtors slip",
+   "everyday_flaw": {
+    "tag": "liar",
+    "text": "lies for the pleasure of it, about where she has been, what she ate and who she saw"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "takes the dangerous way across a weir or a roof because it is more fun, and lets people go on a whim"
+   },
+   "fear_tags": [
+    "imprisonment",
+    "poverty"
+   ],
+   "value_tags": [
+    "freedom",
+    "independence",
+    "fairness"
+   ],
+   "possession": "her brass warrant-bearer's token of the Wrenhallow assize, stamped with the under-sheriff's mark, which lets her into gaols and lodging houses",
+   "food": {
+    "favourite": "a hot lamb-and-caper pie from the stall outside the assize gaol, eaten standing up",
+    "disliked": "anything dusted with ground pepper, which sets her sneezing and blinds her nose for an hour"
+   },
+   "hobby": "rabbiting with a pair of her own ferrets on the town common on Restday mornings",
+   "opinion": "Half the debtors in Wrenhallow gaol owe less than the cost of keeping them there.",
+   "triggers": [
+    {
+     "tag": "unwanted_touch",
+     "text": "anyone grabbing her tail or ears"
+    },
+    {
+     "tag": "authority_overreach",
+     "text": "a master who calls an apprentice his property"
+    }
+   ],
+   "boundaries": "does not hunt children or anyone under a master's collar; never tells a fugitive's family where they are; does not go into a fight she cannot leave",
+   "life_outside": "her ferrets, the Tanners' Arms, her mother's kitchen in the fox-kindred lanes, and the barge landings, where she watches the boats she cannot yet afford"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "following a scent trail through streets, fields and crowds",
+   "reading lodging-house registers, barge tallies and tavern gossip",
+   "moving quietly over roofs and through yards",
+   "talking a frightened person into walking with her",
+   "rabbiting with ferrets"
+  ],
+  "limits": [
+   "a warrant-bearer may detain and deliver, not arrest on her own word or punish",
+   "her nose fails in rain, river water and strong smoke",
+   "no authority outside the Wrenhallow assize's district without a sheriff's endorsement",
+   "cannot read beyond names and numbers"
+  ]
+ },
+ "history": {
+  "biography": "Vaesa is the elder child of Sefris Redfern, who trims and mends lamps for the Wrenhallow lamp-makers, and a fox-kindred road-mender who still works the city roads; the Redferns took their family name at the Collarbreak from the fern-dye their grandmothers were made to boil. She ran errands for the assize turnkeys as a girl because she could find anyone, and at twenty-two the under-sheriff gave her a warrant-bearer's licence, paid by the head: two silver for a debtor, more for a felon. In ten years she has brought in more than three hundred people. Six years ago Master Dagworth, a dyer, paid her to bring back an absconded apprentice, Jocosa Rimmell, a girl of sixteen with welts on her arms; Vaesa found her in a barge stable, put her on a wool barge upriver to Brackenshaw and told Dagworth the trail died in the river. Dagworth is now a warden of the dyers' guild and has sworn a warrant that Jocosa stole twelve silver when she ran; the under-sheriff, Arkell, has given it to Vaesa with a bounty of three gold. Two creditors have complained this year that she let their debtors slip, and her licence is up for renewal at the Lamp Vigil sitting. She has never married.",
+  "facts": [
+   {
+    "text": "Holds a warrant-bearer's licence from the under-sheriff of the Wrenhallow assize, paid by the head: two silver for a debtor and more for a felon; she has held it ten years.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Under-sheriff Arkell has given her a warrant, sworn by Master Dagworth, warden of the dyers' guild, for Jocosa Rimmell, who is said to have stolen twelve silver when she ran from her apprenticeship six years ago; the bounty is three gold.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Two creditors have complained this year that she let their debtors slip, and her licence is up for renewal at the Lamp Vigil sitting.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The Quarmby brothers, trackers with hounds, have offered the under-sheriff to take her warrants at a lower rate.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Six years ago Dagworth paid her to bring Jocosa Rimmell back; she found her, put her on a wool barge upriver to Brackenshaw and told him the trail died in the river. She has told no one and knows where Jocosa lives.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the best nose on the river, and not entirely to be trusted",
+  "resources": "bounty money that comes and goes; her mother's spare room; two ferrets; a clay jar of savings toward a barge share",
+  "problems": [
+   "a warrant for a woman she let go",
+   "two complaints against her licence",
+   "rivals with hounds"
+  ]
+ },
+ "speech": {
+  "formality": "casual and slangy; river cant mixed with kindred words",
+  "vocabulary": "trail, scent and tavern words; river slang; the names of every landing",
+  "sentence_len": "short",
+  "tempo": "quick, with sudden stops to listen",
+  "directness": "sly and indirect, then suddenly blunt",
+  "politeness": "cheerfully rude",
+  "humor": "teasing",
+  "accent": "the Wrenhallow river lanes, with the clipped fox-kindred vowels",
+  "gestures": [
+   "ears swivel toward a sound while she keeps talking",
+   "flicks the tip of her tail when she is lying"
+  ],
+  "jargon": [
+   "a mark",
+   "the head-money",
+   "gone to water",
+   "a cold trail",
+   "the token"
+  ],
+  "angry": "goes quiet and smiling, ears flat back",
+  "frightened": "talks faster and makes worse jokes",
+  "excited": "laughs out loud and starts walking before she has finished the sentence",
+  "shifts": {
+   "authority": "breezy and just respectful enough",
+   "friends": "teasing and loud",
+   "family": "softer, fussy over her mother",
+   "strangers": "curious, grinning, testing"
+  },
+  "samples": [
+   "Hear that? Cart on the Ferry Lane, three barrels, one loose. Your man went that way an hour back; he stinks of tallow.",
+   "Two silver for a debtor, Master Arkell, and he owes eleven copper. You'll forgive me if I took my time.",
+   "No, the ferrets don't bite. Well, that one does. Hold still and he'll get bored of you."
+  ],
+  "style": "playful"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Elder child of Sefris Redfern, a lamp-trimmer, and her husband, a road-mender; both are alive and live in the fox-kindred lanes of Wrenhallow, where Vaesa lodges between trails. Her younger brother crews a grain barge on the river. She has never married and has no children.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Sefris Redfern",
+    "relation": "mother",
+    "note": "a lamp-trimmer; Vaesa lodges with her in town"
+   },
+   {
+    "id": null,
+    "name": "Arkell",
+    "relation": "employer",
+    "note": "holds her licence and gives her warrants"
+   },
+   {
+    "id": null,
+    "name": "Master Dagworth",
+    "relation": "client",
+    "note": "a dyer, now warden of the dyers' guild; swore the warrant for Jocosa Rimmell"
+   },
+   {
+    "id": null,
+    "name": "Jocosa Rimmell",
+    "relation": "fugitive",
+    "note": "the subject of the three-gold warrant"
+   },
+   {
+    "id": null,
+    "name": "the Quarmby brothers",
+    "relation": "rivals",
+    "note": "trackers with hounds who want her warrants"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "would tease someone for months and pretend it meant nothing; she is not looking and enjoys not looking",
+   "when_attracted": "turns up where the person drinks and teases them harder than anyone else",
+   "expectations": "someone who would not mind her being gone a week at a time and would not ask where",
+   "openness": "guarded",
+   "boundaries": "nobody she has ever brought in or been paid to find; nobody who wants her off the road",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "laughs, says she was only joking, and was not"
+  }
+ },
+ "schedule": {
+  "work": "the assize yard for warrants in the morning; the trail for as long as it takes; deliveries to the under-sheriff at any hour",
+  "leisure": "rabbiting with her ferrets on Restday mornings; evenings at the Tanners' Arms; tea with her mother",
+  "rest": "her mother's spare room in the fox-kindred lanes, or a barn or a barge on the road"
+ },
+ "hooks": [
+  "Under-sheriff Arkell has given Vaesa a three-gold warrant for Jocosa Rimmell, said to have stolen twelve silver from Master Dagworth when she ran from her apprenticeship six years ago.",
+  "Six years ago Vaesa put Jocosa Rimmell on a wool barge to Brackenshaw and told Dagworth the trail died in the river; she has told no one and knows where Jocosa lives.",
+  "Two creditors have complained that Vaesa let their debtors slip, her licence is up for renewal at the Lamp Vigil sitting, and the Quarmby brothers have offered to take her warrants at a lower rate."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a working tracker in road clothes; arrests are shown without violence.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-vaesa-redfern.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "the cobbled assize yard of Wrenhallow in the morning, a notice board of warrants on the wall behind her",
+    "pose": "standing with her weight on one hip, head cocked, one ear turned toward something outside the frame",
+    "expression": "sly and amused, a one-sided smile",
+    "framing": "head to knees, three-quarter view",
+    "lighting": "bright morning light slanting across the yard",
+    "constraints": [
+     "russet ears tipped black",
+     "white-tipped brush tail",
+     "brass token on a cord"
+    ],
+    "negative": [
+     "wolf ears",
+     "armour",
+     "bow and arrows"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-vaesa-redfern.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "a crowded riverside market lane in Wrenhallow, stalls of fish and rope, people pushing past",
+    "pose": "crouched at the edge of the lane, nose lifted, one hand on the cobbles, tail low and still",
+    "expression": "intent and absorbed, eyes half closed",
+    "framing": "full figure in the lane",
+    "lighting": "flat noon light with the smell-haze of a market",
+    "constraints": [
+     "ears turned forward",
+     "waxed pouch at the belt"
+    ],
+    "negative": [
+     "hounds",
+     "drawn weapons"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "She follows fugitives by scent through the city for the assize (identity.occupation, abilities.skills)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "the stall outside the Wrenhallow assize gaol at midday, a pie-seller with a brazier",
+    "pose": "standing and eating a hot lamb-and-caper pie from her hand, chatting with a turnkey",
+    "expression": "cheerful, mid-joke",
+    "framing": "waist up at the stall",
+    "lighting": "warm brazier glow and daylight",
+    "constraints": [
+     "pie in her hand",
+     "turnkey in a leather jerkin with keys"
+    ],
+    "negative": [
+     "sitting at a table",
+     "wine"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her favourite pie, eaten standing, and her friendship with the turnkeys (living.food, personality.habits, identity.aliases)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "the town common outside Wrenhallow on an early Restday morning, rabbit burrows in the turf and purse nets laid over the holes",
+    "pose": "kneeling by a burrow with a ferret in both hands, about to let it go",
+    "expression": "bright and eager, ears pricked",
+    "framing": "full figure kneeling",
+    "lighting": "low gold early sunlight and mist",
+    "constraints": [
+     "one ferret in her hands, a second in a basket",
+     "purse nets over the burrows"
+    ],
+    "negative": [
+     "dogs",
+     "guns",
+     "dead animals in view"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Rabbiting with her ferrets on Restday mornings (living.hobby, schedule.leisure)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "the under-sheriff's office, a warrant with a red wax seal held out to her across a table",
+    "pose": "standing very still with the warrant in her hand, ears drawn back",
+    "expression": "caught off guard, her grin gone thin and careful",
+    "framing": "waist up across the table",
+    "lighting": "grey window light",
+    "constraints": [
+     "red seal on the warrant",
+     "brass token at her throat"
+    ],
+    "negative": [
+     "tears",
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The three-gold warrant for Jocosa Rimmell, the woman she once let go (history.facts local and secret, living.immediate_concern)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "the taproom of the Tanners' Arms in the evening, bargemen and tanners at the tables",
+    "pose": "sitting on the edge of a table among a group of drinkers, tapping a claw on the wood, telling a story",
+    "expression": "laughing, eyes bright",
+    "framing": "waist up among the drinkers",
+    "lighting": "warm firelight and tallow candles",
+    "constraints": [
+     "only working people in plain clothes",
+     "a cup in her hand"
+    ],
+    "negative": [
+     "brawl",
+     "gambling dice"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her evenings at the Tanners' Arms among the river folk she gets her news from (schedule.leisure, personality.social)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A clean undyed linen shirt under a sleeveless russet-orange wool bodice laced at the front, a full brown skirt hemmed short for walking, the same soft boots, and a green ribbon tied at the base of her tail, as fox-kindred women wear it at the kindred-hall.",
+    "environment": "the fox-kindred hall of Wrenhallow on Collarbreak Night, lanterns hung from the rafters, fox-kindred families at long tables",
+    "pose": "standing beside her mother at a table, a green ribbon at the base of her tail, holding a lantern",
+    "expression": "softer and a little solemn",
+    "framing": "head to knees",
+    "lighting": "warm lantern light",
+    "constraints": [
+     "green ribbon tied at the base of her tail",
+     "russet ears"
+    ],
+    "negative": [
+     "masks",
+     "costumes of animals"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "She ties a ribbon at her tail and wears her good bodice and skirt at the kindred-hall on Collarbreak Night, for her mother's sake (wardrobe.customs, wardrobe.formal)."
+   },
+   {
+    "id": "npc-vaesa-redfern.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short russet wool jerkin over a faded green linen shirt, close-fitting brown breeches, soft calf-high boots greased for wet ground, a belt with a knife, a coil of light cord and a waxed pouch; a brass warrant-bearer's token on a cord round her neck, and a hooded oiled-wool capelet cut at the back for her tail.",
+    "environment": "a barge stable on the Wrenhallow river at night six years ago, a wool barge moored at the landing, a frightened young apprentice with welted arms climbing aboard",
+    "pose": "standing on the landing holding the barge rope, looking back up the dark lane",
+    "expression": "watchful and decided, a faint grin",
+    "framing": "full figure on the landing",
+    "lighting": "a single lantern on the barge and moonlight on the water",
+    "constraints": [
+     "wool bales on the barge",
+     "lantern on the barge"
+    ],
+    "negative": [
+     "chains",
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The night she let Jocosa Rimmell go upriver to Brackenshaw instead of bringing her back (history.facts secret, personality.contradiction)."
+   }
+  ]
+ },
+ "source": "batch5",
+ "unit": "u00509"
+}

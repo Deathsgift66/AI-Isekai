@@ -1,0 +1,63 @@
+{
+ "character_id": "npc-gorran-pike",
+ "status": "approved",
+ "author": "author-H",
+ "reviewer": "reviewer-npc30-6",
+ "timestamp": "2026-11-26T02:47:28+00:00",
+ "content_hash": "a013c72101d318652d2c036927ba0661c8c447631a504a9a1888d0e2a8a34a3c",
+ "contracts": {
+  "s40-villains-loyal-retainer": "0eb483657314c5e162267265c7d5e6fb3dea9dcc2ebd34fd227da8b1a86f46e6"
+ },
+ "findings": [
+  {
+   "id": "twenty-years",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Fact 1 'bodyguard for twenty years' at 33 makes him a guard at 13, while the biography has him working the yard first and made guard 'when he grew' (historical 9). Fixed: fact 1 now gives twenty-one years in service, bodyguard for the last fifteen."
+  },
+  {
+   "id": "surname-hale",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Surname Hale also appears in npc-hessa-kemp (naming 9). Fixed: employer renamed Corvin Ashlock."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27 checked: weekday words only canonical (or none) across profile, schedule, dialogue, hooks and image prompts; every hook backed by a history.facts entry carrying its specifics; no fabricated past."
+  },
+  {
+   "id": "npc30-round2-rereview",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Round-2 NPC-30 re-review by reviewer-npc30-6: all prior findings checked in substance; slot 05 clothing equals slot 01, no wardrobe_change_reason, expanded v05 prompt read for contradictions (environment, pose, constraints, framing fit the primary's clothing, hair and accessories); adult terms in present descriptions; validate 0 errors/0 warnings. Stale wardrobe_change_reason removed; v05 still in his long coat after duty."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s40-villains-loyal-retainer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Half-orc bodyguard to the Tamsford wool merchant Corvin Hale, who took him off the street at twelve; keeps a sewn book of seven refusals.",
+   "source_standard_evidence": "Motif 7 'reluctant but loyal protector': loyalty to the man, not the business, shown through concrete refusals and a nephew-heir pressure point; no scripted reactions; PG.",
+   "motif_indices": [
+    7
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 14,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

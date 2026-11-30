@@ -1,0 +1,66 @@
+{
+ "character_id": "npc-tuurmar-of-brunthaugh",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-b7-1",
+ "timestamp": "2026-11-26T11:43:29+00:00",
+ "content_hash": "d467ada239f594cf09b4503027a0a38b1526e93736c87227d065445cc7295d2f",
+ "contracts": {
+  "s37-giantkin-farmer": "59c981bf4d08dd70640d7f06b1f72f8fc01a6765e8a8bff88c3e90692c30c8ca",
+  "s33-married-couple-established-partnership": "7fc77f794d9e4e857680bd8efc6270f160b2acd0e0c1a165900cefd9870f8564"
+ },
+ "findings": [
+  {
+   "id": "npc27-30-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-1 NPC-27/28/29/30 checklist: whole profile read; canonical weekdays only (Moonday..Restday), no stand-ins; every hook backed by an explicit history.facts entry carrying its numbers, durations, deadlines, concealments and promises; no fabricated past event; coins copper/silver/gold only; festivals only from rules/place.json; ages and durations summed; slot 05 clothing equals slot 01 with matching hair and accessories; adult terminology; signature scene follows the priority order with an honest canon label; validate for the unit 0 errors (only the two cohort humour warnings, which are not this profile's); batch 1-6 lessons checked; premise screen and cross-batch repetition adjudicated."
+  },
+  {
+   "id": "b7-1-note-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Premise screen with npc-muara-of-hoarbarrow (batch 2, same role, 0.16): unworked upper terraces appear in both, but the cause (knees vs a lame ox) and the stake (common-grazing custom vs a mill toll) differ (-1 originality)."
+  },
+  {
+   "id": "b7-1-note-2",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Hrumvald/Hrumdal shared syllable (see Bodmar) (-1 naming). Slot 02 adds a leather apron in constraints while clothing equals slot 01 (-1 technical)."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s37-giantkin-farmer": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Built and mended the nine Brunthaugh terrace walls fifty years (facts[0]); Lintel-bearer (facts[1]); Hrumvald's bulging wall (facts[2]); unsown terraces and the grazing custom (facts[4-5]).",
+   "source_standard_evidence": "Terrace farmer motif; giantkin man 74; dry-stone walling and terraces, not brute strength.",
+   "motif_indices": [
+    3
+   ]
+  },
+  "s33-married-couple-established-partnership": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Married fifty years to Oaline, reciprocal spouse links, both married/unavailable, hh-brunthaugh-stead; she runs the flock, he the walls; the lime quarrel runs through both files.",
+   "source_standard_evidence": "Older established partners motif (11); two independent elders with their own work.",
+   "motif_indices": [
+    11
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 9,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 10,
+  "story_hook_quality_and_factual_grounding": 10,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 97,
+ "grade": "excellent"
+}

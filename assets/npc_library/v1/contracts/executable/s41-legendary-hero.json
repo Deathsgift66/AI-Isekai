@@ -1,0 +1,83 @@
+{
+ "version": 1,
+ "roles": [
+  {
+   "id": "s41-legendary-hero",
+   "source_digest": "f4603a1aded5fb3efa02fdd43f6c225273a4aa0da03eebaaa63063668287eb61",
+   "status": "approved",
+   "author": "contract-compiler",
+   "reviewer": "contract-reviewer-r9",
+   "reviewed_at": "2026-11-25T16:16:43+00:00",
+   "conditional_mode": "",
+   "conditional_evidence": "",
+   "mandatory": [
+    {
+     "field": "appearance.apparent_age",
+     "op": "gte",
+     "value": 20
+    },
+    {
+     "field": "appearance.apparent_age",
+     "op": "between",
+     "value": [
+      25,
+      75
+     ]
+    }
+   ],
+   "quotas": [
+    {
+     "id": "elderly_motif",
+     "minimum": 1,
+     "predicates": [
+      {
+       "field": "appearance.apparent_age",
+       "op": "between",
+       "value": [
+        55,
+        75
+       ]
+      }
+     ],
+     "evidence": "",
+     "adult_only": true,
+     "minor_only": false
+    }
+   ],
+   "relationship_types": [],
+   "motif_minimums": [
+    1,
+    1,
+    1,
+    1
+   ],
+   "source_rule_evidence": {
+    "category_and_role_requirements": "Legendary Hero: 4 people. Source: 'Actual documented achievements'. Re-review of the recompiled contract: changes apparent-age bracket (column or row) checked against the row; all prior approved rules retained or strengthened. Strengthened here: elderly_motif >= 1 apparent 55\u201375 for motif 'elderly champion' (NPC-19: elders stay visibly elderly).",
+    "demographics_and_maturity": "Apparent-age column '25\u201375' is a plain range, now a hard bracket appearance.apparent_age between 25/75 (NPC-18/19), with the gte 20 adult floor. Quotas: elderly_motif >= 1 [appearance.apparent_age between 55/75].",
+    "canonical_species_and_world_features": "Species mapping 'general adult species' is favoured guidance, not a hard rule; actual canonical species/kindred required. Ungated, but unsupported capabilities named in the standard still block literal generation.",
+    "motif_minimums_and_distinctness": "4 motifs, minimums [1, 1, 1, 1] (sum 4 of 4) per the row's per-motif wording / distinct coverage; reserves vary independently.",
+    "occupation_or_overlay_and_relationships": "Archetype overlay after an occupational primary role (individual_errors enforces primary kind); actual relationships only, no invented player ties. Supplement: specialty title is a secondary overlay that never replaces the occupation; title and power independent of rank.",
+    "naming_visuals_and_safety": "Original names per species convention; eight NPC-10 slots. Ratings PG or PG-13 per AUTHORING.",
+    "conditional_requirements_and_exclusions": "n/a \u2014 source defines no alternative modes; exclusions in the standard are reviewer-checked prose."
+   },
+   "findings": [
+    {
+     "id": "r9-strengthen-1",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Strengthening added: elderly_motif >= 1 apparent 55\u201375 for motif 'elderly champion' (NPC-19: elders stay visibly elderly)."
+    },
+    {
+     "id": "g9-2",
+     "severity": "warning",
+     "resolved": true,
+     "note": "Carried from prior review: Supplement lists different representative motifs (some species-specific); main section 41 row motifs win under precedence, supplement guidance kept as authoring advice only."
+    }
+   ],
+   "inherited_standards": {
+    "category_context": "3e318216229046df1fc45b6364deeb5a8620bef18122c6ce22796cd9bf8d4177",
+    "master_standards": "ecd4d93ece063d7056555236dd77cddec609681fe6283b79a3f033770cb87dc0"
+   }
+  }
+ ]
+}

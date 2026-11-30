@@ -1,0 +1,545 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-nolsa-brightrow",
+ "status": "complete",
+ "identity": {
+  "full_name": "Nolsa Brightrow",
+  "preferred_name": "Nolsa",
+  "titles": [],
+  "pronunciation": "NOL-sa BRITE-roe",
+  "aliases": [],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 22,
+  "life_stage": "young_adult",
+  "species": "beastkin",
+  "kindred": "cat beastkin",
+  "culture": "cat-kindred, river market town",
+  "origin": "the lightermen's row by the staithe at Dimmock Staithe",
+  "social_class": "poor; a shop assistant on a weekly wage, living in her parents' house",
+  "class_band": "poor",
+  "occupation": "general store counter assistant",
+  "roles": [
+   "s22-general-store-assistant"
+  ],
+  "engine_role": "attendant",
+  "faction": "none",
+  "languages": [
+   "Common",
+   "Kindred-speech"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town"
+   ],
+   "site": "Prout's general store on Bridge End, Dimmock Staithe",
+   "availability": "behind Prout's counter from opening to the evening bell, Moonday to Market; home at the lightermen's row on Restday",
+   "requires": []
+  },
+  "orientation": "attracted to men",
+  "entity_class": "humanoid"
+ },
+ "appearance": {
+  "apparent_age": 22,
+  "height_cm": 158,
+  "build": "slight and supple, narrow-shouldered, with a habit of leaning on whatever is nearest",
+  "body_build": "slender",
+  "proportions": "long neck, narrow hands with quick fingers, a long tail she keeps out of the way of the stock",
+  "skin": "light olive, a few faint freckles on the nose",
+  "skin_tone": "olive",
+  "hair": {
+   "color": "tabby brown, streaked darker",
+   "length": "shoulder-length",
+   "texture": "soft and thick",
+   "style": "tied back loosely under a kerchief, wisps escaping round her ears"
+  },
+  "eyes": {
+   "color": "green",
+   "shape": "large and tilted, with slit pupils that widen in dim light"
+  },
+  "face": {
+   "structure": "heart-shaped, wide cheekbones, a small pointed chin",
+   "brows": "soft and brown, often raised",
+   "nose": "short, lightly freckled",
+   "lips": "wide and always about to talk",
+   "jaw": "small and pointed"
+  },
+  "facial_hair": "none",
+  "species_features": "cat beastkin: tall pointed tabby-brown furred ears, a long ringed tabby tail, slit-pupilled green eyes",
+  "marks": [
+   "faint freckles across the nose",
+   "a kink near the tip of her tail from a door slammed on it as a child"
+  ],
+  "posture": "leans on the counter on both elbows, tail flicking, head on one side",
+  "grooming": "tidy enough for the shop; dye under her fingernails that never quite scrubs out",
+  "accessories": [
+   "a twist of linen holding twelve dyed thread samples, kept in her apron pocket",
+   "a blue kerchief"
+  ],
+  "look": {
+   "hair": "brown",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "freckles"
+  },
+  "master": "A slight, supple cat beastkin woman, 158 cm, narrow-shouldered with a long neck and quick narrow hands. Light olive skin with faint freckles across a short nose. Soft thick shoulder-length tabby-brown hair streaked darker, tied back loosely under a blue kerchief, wisps escaping round tall pointed tabby-brown furred ears. Large tilted green eyes with slit pupils, soft raised brown brows, a heart-shaped face with wide cheekbones, a wide mouth about to talk, a small pointed chin. A long ringed tabby tail with a kink near the tip. Faint dye stains under her fingernails. She wears a faded russet wool kirtle, sleeves pushed up, and a long canvas shop apron.",
+  "attractiveness": "average"
+ },
+ "wardrobe": {
+  "everyday": "A faded russet wool kirtle, a short brown shawl crossed over the chest, the blue kerchief and worn clogs.",
+  "work": "A faded russet wool kirtle with the sleeves pushed up, a long canvas shop apron with a pocket full of string and chalk, a blue kerchief tied over her hair behind her ears, and worn clogs.",
+  "travel": "she has not been further than the next town; a brown wool cloak with a slit for the tail",
+  "formal": "Her one good gown, dark blue linen she dyed herself with woad, a little uneven at the hem, and a ribbon of weld-yellow at the waist.",
+  "combat": "none",
+  "seasonal": "a knitted shawl and wool stockings in winter",
+  "palette": "russet, brown, blue, and whatever colour she has just dyed",
+  "materials": "wool, linen, canvas",
+  "quality": "cheap and patched, with home-dyed touches",
+  "customs": "cat-kindred girls in Dimmock wear a ribbon on the tail at the Flower Fair",
+  "upkeep": "re-dyes her faded things herself, with mixed results"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 1,
+   "assertiveness": -1,
+   "honesty": 1,
+   "caution": -1,
+   "curiosity": 2,
+   "temper": 0,
+   "pride": 0,
+   "sociability": 2
+  },
+  "values": [
+   "her family and the coin she brings home to them",
+   "a trade of her own, colour and cloth, that is not counting candles",
+   "knowing everybody's news before they've finished telling it"
+  ],
+  "fears": [
+   "being thought ungrateful by Master Prout, who took her on",
+   "being stuck at the counter for the rest of her life"
+  ],
+  "goals": {
+   "short": [
+    "ask Prout to release her for the dyer's trial fortnight before the first Moonday of Greening",
+    "get through the next stock count without a shortfall"
+   ],
+   "long": [
+    "be taken on as a dyer's apprentice",
+    "one day mix a colour that has her name on it"
+   ]
+  },
+  "motivation": "She wants to spend her days making colours instead of counting other people's, and she is afraid of hurting the man who gave her a job.",
+  "principles": [
+   "never let a customer leave without a word",
+   "never steal from Prout, not even a ribbon end",
+   "family gets the wages first"
+  ],
+  "strengths": [
+   "remembers every customer, their family and their troubles",
+   "good with children and nervous customers",
+   "a natural eye for colour"
+  ],
+  "weaknesses": [
+   "chats instead of working and loses count of stock",
+   "puts off anything unpleasant, including asking Prout",
+   "naps in the back room when the shop is quiet"
+  ],
+  "habits": [
+   "asks every customer how someone in their family is",
+   "curls her tail round the stool leg when she sits",
+   "holds any cloth up to the light to look at its colour"
+  ],
+  "humor": "gentle teasing and gossip, never cruel",
+  "temperament": "idle, chatty and good-natured; does the least work she can get away with and the most talking",
+  "social": "knows half of Dimmock by name; her friends are the other shopwomen on Bridge End and the dyer's daughters",
+  "authority": "polite and nervous with Prout and the market reeve",
+  "strangers": "friendly questions about where they're from",
+  "kin": "devoted to her noisy family and hands over most of her wage",
+  "threatened": "flattens her ears and goes quiet, then talks too fast",
+  "embarrassed": "her tail fluffs and she laughs too loudly",
+  "fortune": "pays for a dyer's apprenticeship herself",
+  "public_face": "The chatty cat-kindred young woman at Prout's who knows everyone's news and is always about to tell you.",
+  "private_self": "A young woman who lies awake working out how to tell her employer she wants to leave, and who has rehearsed the speech forty times.",
+  "contradiction": "She talks to everyone in Dimmock about everything all day, and cannot bring herself to say one sentence to her employer about what she actually wants.",
+  "engine": {
+   "values": [
+    "family",
+    "freedom",
+    "knowledge"
+   ],
+   "fears": [
+    "poverty"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "hopeful",
+   "tic": "asks after your family"
+  },
+  "temperament_tags": [
+   "idle",
+   "bubbly"
+  ],
+  "humor_style": "gentle",
+  "living": {
+   "baseline_mood": {
+    "tag": "cheerful",
+    "text": "sunny and talkative, with a knot of worry underneath about Prout"
+   },
+   "ambition": {
+    "tag": "independence",
+    "text": "a dyer's apprenticeship and a trade of her own"
+   },
+   "immediate_concern": "the dyer Coba Tasker has offered her a trial fortnight from the first Moonday of Greening, and she has not asked Prout to release her",
+   "long_term_concern": "whether she will still be behind Prout's counter at forty",
+   "everyday_flaw": {
+    "tag": "lazy",
+    "text": "chats or naps instead of counting stock, and the counts come up short"
+   },
+   "significant_flaw": {
+    "tag": "conflict_avoidant",
+    "text": "puts off every hard conversation until it is decided for her"
+   },
+   "fear_tags": [
+    "rejection",
+    "being_ordinary"
+   ],
+   "value_tags": [
+    "family",
+    "community",
+    "beauty"
+   ],
+   "possession": "a twist of linen holding twelve dyed thread samples, each a colour she mixed herself",
+   "food": {
+    "favourite": "stewed damsons with cream, at her mother's table on Restday",
+    "disliked": "turnip in any form"
+   },
+   "hobby": "boiling up onion skins, walnut hulls and weld in her mother's copper to dye rags, and pinning the swatches above her bed",
+   "opinion": "Nobody in Dimmock wears a proper red, because nobody here knows how to make one.",
+   "triggers": [
+    {
+     "tag": "accused_of_theft",
+     "text": "Prout looking at her when the stock count is short"
+    },
+    {
+     "tag": "being_rushed",
+     "text": "a customer snapping at her to hurry up"
+    }
+   ],
+   "boundaries": "will not take anything from the shop; will not be shouted at in front of customers",
+   "life_outside": "her family's crowded house on the lightermen's row, her dye-rags, the dyer's daughters, and the Flower Fair"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "counter service and weighing goods",
+   "remembering customers and their orders",
+   "home dyeing with plants",
+   "minding small children while their parents shop"
+  ],
+  "limits": [
+   "poor at stock counts and accounts",
+   "can buy nothing for the shop without Prout's word",
+   "reads slowly"
+  ]
+ },
+ "history": {
+  "biography": "Nolsa was born on the lightermen's row by the staithe at Dimmock Staithe, the eldest of six children of a cat-kindred lighterman and a washerwoman; the family name Brightrow was chosen at the Collarbreak by her grandmother for the first row of houses the freed kindred built. She has stood behind the counter at Prout's general store on Bridge End for five years, since she was seventeen, for two silver and six copper a week and her dinner, weighing flour, cutting cord and selling candles, nails and soap. Haskell Prout took her on when no other shop on Bridge End would hire a cat-kindred girl, and she has never forgotten it. Customers like her and stay to talk; the stock counts suffer. Last month Prout found the tallow candles short by forty on his count and said he blamed her chatting, not her honesty, but the next short count will come out of her wages. In the meantime the dyer Coba Tasker, who has watched Nolsa hold cloth to the light for years, has offered her a trial fortnight at the dye-works from the first Moonday of Greening, if Prout will release her. She has not asked him.",
+  "facts": [
+   {
+    "text": "Has served the counter at Prout's general store on Bridge End, Dimmock Staithe, for five years, for two silver and six copper a week and her dinner.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Last month Haskell Prout found the tallow candles short by forty on his count; he blames her chatting rather than theft, but says the next short count will come out of her wages.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "The dyer Coba Tasker has offered her a trial fortnight at the dye-works from the first Moonday of Greening if Prout will release her; Nolsa has not asked Prout.",
+    "sensitivity": "private"
+   }
+  ],
+  "reputation": "friendly, chatty and a bit idle; good for trade and bad for the stock count",
+  "resources": "a weekly wage that mostly goes home, her dye-rags and thread samples",
+  "problems": [
+   "the dyer's offer and the conversation she will not have",
+   "short stock counts",
+   "money"
+  ]
+ },
+ "speech": {
+  "formality": "familiar with everyone",
+  "vocabulary": "town gossip, shop goods, colour words she has collected",
+  "sentence_len": "medium",
+  "tempo": "fast",
+  "directness": "chatty and indirect",
+  "politeness": "warm",
+  "humor": "gentle teasing",
+  "accent": "river-town Common with a soft cat-kindred purr in the r's",
+  "gestures": [
+   "holds cloth up to the light",
+   "flicks her tail when she is interested"
+  ],
+  "jargon": [
+   "weld-yellow",
+   "woad",
+   "mordant",
+   "a fair weight"
+  ],
+  "angry": "goes quiet, which everyone notices",
+  "frightened": "talks even faster",
+  "excited": "her ears go straight up and she forgets to finish sentences",
+  "shifts": {
+   "authority": "polite and nervous, much shorter sentences",
+   "friends": "a flood of news",
+   "family": "loud and bossy, the eldest",
+   "strangers": "curious and friendly"
+  },
+  "samples": [
+   "Morning, Mistress Hatherley, and how's your husband's leg, is he up yet? Two pound of flour, was it, and the soap, I'll put the soap in, you always forget the soap.",
+   "Look at that, though. In the light. That's not brown at all, that's nearly purple, whoever dyed this was clever.",
+   "Master Prout, I wanted to ask ... no, it's nothing, it'll keep. The candles are counted. Nearly."
+  ],
+  "style": "rambling"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Unmarried, living in her parents' crowded house on the lightermen's row: her father Tavik, a cat-kindred lighterman, her mother Essa, a washerwoman, and five younger brothers and sisters. Most of her wage goes into the family pot.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Haskell Prout",
+    "relation": "employer",
+    "note": "owner of Prout's general store; took her on when others would not"
+   },
+   {
+    "id": null,
+    "name": "Coba Tasker",
+    "relation": "would-be mistress",
+    "note": "dyer who has offered her a trial fortnight"
+   },
+   {
+    "id": null,
+    "name": "Tavik and Essa Brightrow",
+    "relation": "parents",
+    "note": "lighterman and washerwoman on the lightermen's row"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "playful_teasing",
+   "courtship": "would tease a young man at the counter for weeks and tell every friend she had before telling him anything",
+   "when_attracted": "gives him the best of the gossip and extra string for free",
+   "expectations": "someone who laughs, talks back and does not mind her five brothers and sisters",
+   "openness": "open",
+   "boundaries": "will not court anyone who looks down on cat-kindred; not before she has a trade",
+   "jealousy": "low",
+   "marriage_interest": "undecided",
+   "rejection": "laughs it off, sulks for one evening and tells everyone the next day"
+  }
+ },
+ "schedule": {
+  "work": "Prout's counter from opening to the evening bell, Moonday to Market",
+  "leisure": "dyeing rags in her mother's copper on Restday; the dyer's daughters at the dye-works wall in the evenings",
+  "rest": "a shared bed with two sisters in the loft of her parents' house"
+ },
+ "hooks": [
+  "The dyer Coba Tasker has offered her a trial fortnight from the first Moonday of Greening, and she has not asked Prout to release her.",
+  "Prout says the next short stock count will come out of her wages."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a shop assistant in ordinary working clothes; nothing suggestive anywhere.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-nolsa-brightrow.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle with the sleeves pushed up, a long canvas shop apron with a pocket full of string and chalk, a blue kerchief tied over her hair behind her ears, and worn clogs.",
+    "environment": "Prout's general store on Bridge End, shelves of candles, soap and sacks of flour, a scale on the counter",
+    "pose": "leaning on the counter on both elbows, tail curled round the stool leg",
+    "expression": "bright, curious, mid-sentence",
+    "framing": "head to knee, three-quarter view",
+    "lighting": "daylight from the shop door",
+    "constraints": [
+     "tabby-brown ears and tail with a kink at the tip",
+     "green slit-pupilled eyes",
+     "blue kerchief",
+     "dye under the fingernails"
+    ],
+    "negative": [
+     "armour",
+     "weapons",
+     "fancy gown"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-nolsa-brightrow.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle with the sleeves pushed up, a long canvas shop apron with a pocket full of string and chalk, a blue kerchief tied over her hair behind her ears, and worn clogs.",
+    "environment": "the shop counter, an older woman customer with a basket",
+    "pose": "weighing flour on the brass scale while chattering to the customer",
+    "expression": "animated, ears forward",
+    "framing": "waist up, two figures",
+    "lighting": "daylight",
+    "constraints": [
+     "the customer unnamed",
+     "a real scale"
+    ],
+    "negative": [
+     "theft",
+     "coins scattered"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Counter service and her chatting with customers (abilities.skills, personality.habits)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle, a short brown shawl crossed over the chest, the blue kerchief and worn clogs.",
+    "environment": "the crowded main room of her family's house on the lightermen's row, small brothers and sisters at a table",
+    "pose": "dishing out stew to a row of younger siblings",
+    "expression": "bossy and fond, ears forward",
+    "framing": "waist up, several figures",
+    "lighting": "evening firelight",
+    "constraints": [
+     "siblings unnamed, children fully dressed and playing"
+    ],
+    "negative": [
+     "poverty squalor"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "At home after work, apron off, in her everyday shawl.",
+    "life_basis": "Her family on the lightermen's row (relationships.family_note)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle, a short brown shawl crossed over the chest, the blue kerchief and worn clogs. An old sacking apron tied over it.",
+    "environment": "her mother's washhouse, a steaming copper, onion skins and walnut hulls, dyed rags drying on a line",
+    "pose": "lifting a rag from the copper on a stick and holding it to the light",
+    "expression": "delighted wonder",
+    "framing": "full figure",
+    "lighting": "steam and Restday daylight",
+    "constraints": [
+     "rags in orange and brown"
+    ],
+    "negative": [
+     "magic",
+     "bright unnatural colours"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Old clothes and a sacking apron for dyeing on Restday.",
+    "life_basis": "Dyeing rags in her mother's copper (living.hobby)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle with the sleeves pushed up, a long canvas shop apron with a pocket full of string and chalk, a blue kerchief tied over her hair behind her ears, and worn clogs.",
+    "environment": "the back room of the shop, shelves of tallow candles, a tally slate",
+    "pose": "sitting on an upturned crate staring at the slate, tail wrapped round her feet",
+    "expression": "worried and small, ears down",
+    "framing": "full figure",
+    "lighting": "dim back-room light",
+    "constraints": [
+     "no other people"
+    ],
+    "negative": [
+     "tears",
+     "punishment"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The short candle count and Prout's warning (history.facts local)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A faded russet wool kirtle, a short brown shawl crossed over the chest, the blue kerchief and worn clogs.",
+    "environment": "the wall outside the dye-works by the river, coloured cloths drying on poles, two young women",
+    "pose": "sitting on the wall swinging her clogs, talking with the dyer's daughters",
+    "expression": "laughing, ears straight up",
+    "framing": "full figure, three figures",
+    "lighting": "late afternoon",
+    "constraints": [
+     "the daughters unnamed"
+    ],
+    "negative": [
+     "adults drinking"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "After work, apron off, in her everyday shawl.",
+    "life_basis": "Evenings with the dyer's daughters (schedule.leisure)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "Her one good gown of dark blue linen she dyed herself with woad, a little uneven at the hem, a weld-yellow ribbon at the waist and another tied on her tail.",
+    "environment": "the lanes of Dimmock at the Flower Fair, garlands and cut flowers",
+    "pose": "twirling to show off the gown to a friend, tail ribbon flying",
+    "expression": "proud of her own colours",
+    "framing": "full figure",
+    "lighting": "bright summer morning",
+    "constraints": [
+     "ribbon on the tail"
+    ],
+    "negative": [
+     "noble finery",
+     "jewels"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "Her one good gown and a tail ribbon for the Flower Fair (wardrobe.customs).",
+    "life_basis": "Her home-dyed good gown and the cat-kindred tail ribbon at the Flower Fair (wardrobe.formal, wardrobe.customs)."
+   },
+   {
+    "id": "npc-nolsa-brightrow.v08",
+    "slot": "signature_scene",
+    "canon": "hypothetical",
+    "clothing": "A faded russet wool kirtle with the sleeves pushed up, a long canvas shop apron with a pocket full of string and chalk, a blue kerchief tied over her hair behind her ears, and worn clogs.",
+    "environment": "the shop counter at closing time, the owner counting coins",
+    "pose": "standing very straight with her apron twisted in both hands, about to speak",
+    "expression": "nervous resolve, ears trembling",
+    "framing": "waist up, two figures",
+    "lighting": "evening lamplight",
+    "constraints": [
+     "the owner unnamed and seen side-on"
+    ],
+    "negative": [
+     "shouting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The conversation with Prout she keeps putting off (history.facts private, hooks)."
+   }
+  ]
+ },
+ "source": "batch2",
+ "unit": "u00207"
+}

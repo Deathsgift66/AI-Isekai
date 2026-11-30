@@ -1,0 +1,57 @@
+{
+ "character_id": "npc-gilda-shearwater",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-npc30-8",
+ "timestamp": "2026-11-26T04:53:43+00:00",
+ "content_hash": "067cd2167a715aaf982f02579e6e403684f083bdcdd6266497a36230dc5e3127",
+ "contracts": {
+  "s20-tavern-cook": "d79918c54a7e03c1600d206723e0131fb1e0a19746f5fccbe7009604310c6042"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: stable boys are other people (rule 3 passes); slot 08 helper constrained to an adult; timeline holds."
+  },
+  {
+   "id": "npc30-framing-refresh",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Framing refresh (reviewer-npc30-8): only change is v05 framing 'head and shoulders' -> 'half figure'; expanded v05 prompt now shows everything the pose and must-keep constraints need; v05 clothing is an exact copy of v01; validate 0 errors, 0 warnings; rubric scores carried over unchanged."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-tavern-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Cook at the Wheel and Bucket nineteen years: mutton and barley pottage three coppers, pease pudding and bacon, market-day roast, Freyday onion pie; buys on Tyrday; scullion and potboy.",
+   "source_standard_evidence": "Motherly female cook (motif 1); real menu and kitchen, no magical effects.",
+   "motif_indices": [
+    1
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 3,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

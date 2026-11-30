@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "dependants": {
+    "pet": "creature",
+    "cat": "creature",
+    "dog": "creature",
+    "horse": "creature",
+    "bird": "creature",
+    "goat": "creature",
+    "brother": "kin",
+    "sister": "kin",
+    "son": "kin",
+    "daughter": "kin",
+    "wife": "kin",
+    "husband": "kin",
+    "mother": "kin",
+    "father": "kin",
+    "child": "kin"
+  },
+  "species_words": [
+    "cat",
+    "dog",
+    "horse",
+    "bird",
+    "goat",
+    "hound",
+    "mare",
+    "pony",
+    "crow",
+    "raven"
+  ],
+  "kin_pronoun": {
+    "brother": "he",
+    "son": "he",
+    "husband": "he",
+    "father": "he",
+    "sister": "she",
+    "daughter": "she",
+    "wife": "she",
+    "mother": "she"
+  },
+  "owner_affection": 3,
+  "creature_daily_mortality": 0.0015,
+  "news_days": 45,
+  "interactions_shown": 6,
+  "said_shown": 3,
+  "loss_statement": "{owner}'s {species} {name} died",
+  "sources": {
+    "witnessed": "you saw it",
+    "told_by": "told by {who}",
+    "rumor": "heard as talk",
+    "inferred": "you suspect it",
+    "read": "you read it",
+    "innate": "you have always known it"
+  },
+  "faction_heads": {
+    "company": [
+      "company",
+      "companies",
+      "traders",
+      "merchants",
+      "merchant house"
+    ],
+    "guild": [
+      "guild",
+      "guilds",
+      "guildsmen",
+      "guildhall"
+    ],
+    "order": [
+      "order",
+      "brotherhood",
+      "sisterhood"
+    ],
+    "house": [
+      "house",
+      "family",
+      "clan"
+    ],
+    "watch": [
+      "watch",
+      "guard",
+      "guards"
+    ],
+    "church": [
+      "church",
+      "temple",
+      "faith",
+      "priests"
+    ],
+    "band": [
+      "band",
+      "gang",
+      "crew"
+    ],
+    "council": [
+      "council",
+      "councillors"
+    ],
+    "league": [
+      "league",
+      "alliance"
+    ]
+  },
+  "alias_stopwords": [
+    "the",
+    "and",
+    "of",
+    "for",
+    "with",
+    "every",
+    "pays",
+    "keep",
+    "their",
+    "they",
+    "from",
+    "into",
+    "stop",
+    "goes",
+    "town",
+    "sold",
+    "sealed",
+    "that",
+    "this",
+    "will",
+    "have"
+  ],
+  "kin": {
+    "_doc": "R7 D10b: a relative mentioned in narration is presentation only (an unpinned `[detail]` line); it becomes a persistent person only by an explicit canonical establishment: the player asks about the relation or the family (`asked`), the player meets them (`met`), or a world event makes them (`world`). Code then creates the person with kin_of/relation, an age (born_day, consistent with the owner's), a location and a recorded history (`established`). A narrated relative that contradicts canon kin (a different named person for a relation already held, one who is dead, a parent no canon parent can be, a name of someone else) is rejected by validation (continuity.check_details -> codex.kin_conflict) and is never created. Age gaps are in years, hand-set defaults deferred to live/human evaluation.",
+    "establish": [
+      "asked",
+      "met",
+      "world"
+    ],
+    "gap_years": {
+      "parent": [
+        18,
+        35
+      ],
+      "child": [
+        18,
+        32
+      ],
+      "sibling": [
+        1,
+        8
+      ]
+    },
+    "max_age": 85,
+    "groups": {
+      "mother": "parent",
+      "father": "parent",
+      "son": "child",
+      "daughter": "child",
+      "child": "child",
+      "brother": "sibling",
+      "sister": "sibling",
+      "wife": "spouse",
+      "husband": "spouse"
+    }
+  }
+}

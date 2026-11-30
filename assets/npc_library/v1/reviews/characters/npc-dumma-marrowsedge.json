@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-dumma-marrowsedge",
+ "status": "approved",
+ "author": "author-A",
+ "reviewer": "reviewer-b7-4",
+ "timestamp": "2026-11-26T12:41:35+00:00",
+ "content_hash": "92e0236d1b5cb280691b702d943b07f919252389a61fda8e89c42f7907416f05",
+ "contracts": {
+  "s20-tavern-cook": "d79918c54a7e03c1600d206723e0131fb1e0a19746f5fccbe7009604310c6042"
+ },
+ "findings": [
+  {
+   "id": "fix-round-1",
+   "severity": "warning",
+   "resolved": true,
+   "note": "reviewer-b7-4 verified the round-1 defects fixed in substance: Kibworth->Axlecombe->Dunnerby (CLEAR, no -combe sound-alike, unique); Trudgett ultimatum replaced by the old cook's daughter's week at the hearth (facts[1], hooks, concern, others, v06); no trace of replaced wording."
+  },
+  {
+   "id": "npc27",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checked by reading: canonical weekdays only; coin copper/silver/gold; registered feasts; every hook backed by an explicit history fact with its specifics and concealments; no fabricated past; slot 05 clothing copies slot 01; no current juvenile term for an adult; signature scene label honest. validate: 0 errors, 0 warnings."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-tavern-cook": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "cook at the Spokeshave, a carters' tavern on the edge of Dunnerby market town; Dumma Marrowsedge has cooked at the Spokeshave, a carters' tavern on the edge of Dunnerby, for twelve years, and the regulars want the same mutton stew they have eaten for twenty years.",
+   "source_standard_evidence": "Motif 0 'hearty halfling cook' matches the plan and the profile; reserved quotas met; NPC-27/29/30 checked by reading.",
+   "motif_indices": [
+    0
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 9,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 4
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

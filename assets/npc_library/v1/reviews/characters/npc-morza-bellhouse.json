@@ -1,0 +1,51 @@
+{
+ "character_id": "npc-morza-bellhouse",
+ "status": "approved",
+ "author": "author-C",
+ "reviewer": "reviewer-npc30-1",
+ "timestamp": "2026-11-26T02:33:13+00:00",
+ "content_hash": "6e30c279aa7f5c68fe637b6c01288f7c8dee01e63bcf916ce7de08ac33cba0b7",
+ "contracts": {
+  "s20-stable-attendant": "caac33a83785cb4ed186cb8f7837aae3766424eb51f6a72b5bb6baa05053b63b"
+ },
+ "findings": [
+  {
+   "id": "npc30-rereview-checklist",
+   "severity": "warning",
+   "resolved": true,
+   "note": "NPC-27/29/30 checklist (reviewer-npc30-1): canonical weekdays only; every hook specific stated in a history fact, concealments included; coins copper/silver/gold; feasts from rules/place.json; slot 05 clothing equals slot 01; no juvenile term for the adult in the present; timeline sums checked; premise candidates naming this character adjudicated acceptable; validate 0 errors, 0 warnings."
+  },
+  {
+   "id": "npc30-rereview-notes",
+   "severity": "warning",
+   "resolved": true,
+   "note": "Sample audit: 13 + 11 + 3 = 27 holds. Hook 1 (keeps a notebook on every horse) is a trait more than a hook with stakes; the lame-grey conflict lives only in immediate_concern."
+  }
+ ],
+ "evidence": [],
+ "role_evidence": {
+  "s20-stable-attendant": {
+   "status": "approved",
+   "occupational_or_overlay_evidence": "Head groom over thirty stalls and the north-road coach changes at the Running Hart; horse notebook; farrier schedule; lame grey leader.",
+   "source_standard_evidence": "Capable female groom (motif 3); animal welfare central; no guaranteed taming.",
+   "motif_indices": [
+    3
+   ]
+  }
+ },
+ "scores": {
+  "role_and_trope": 15,
+  "naming_and_species": 10,
+  "appearance_and_demographics": 10,
+  "personality_depth_and_consistency": 15,
+  "historical_accuracy_and_continuity": 10,
+  "household_and_relationships": 9,
+  "story_hook_quality_and_factual_grounding": 8,
+  "dialogue": 5,
+  "routines_ambitions_and_independent_life": 5,
+  "originality_and_diversity": 4,
+  "technical_completeness": 5
+ },
+ "score_total": 96,
+ "grade": "excellent"
+}

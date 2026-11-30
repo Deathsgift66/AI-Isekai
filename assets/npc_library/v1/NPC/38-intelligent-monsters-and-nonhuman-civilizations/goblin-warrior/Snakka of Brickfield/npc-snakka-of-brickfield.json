@@ -1,0 +1,568 @@
+{
+ "schema": 1,
+ "revision": 1,
+ "id": "npc-snakka-of-brickfield",
+ "status": "complete",
+ "identity": {
+  "full_name": "Snakka of Brickfield",
+  "preferred_name": "Snakka",
+  "titles": [],
+  "pronunciation": "SNAK-kah of BRICK-field",
+  "aliases": [
+   "Dog-Teaser (the brickworks hands)"
+  ],
+  "gender": "female",
+  "pronoun": "she",
+  "age": 27,
+  "life_stage": "adult",
+  "species": "goblin",
+  "culture": "goblin warren in a brickworks clay pit",
+  "origin": "born in the Brickfield warren in the worked-out clay pits of Master Bramwell's brickworks outside Fallowbridge",
+  "social_class": "poor; the warren's best archer, paid in the warren's share of the brickmaster's night-watch wage",
+  "class_band": "poor",
+  "entity_class": "humanoid",
+  "occupation": "archer and pit-keeper of the Brickfield warren: keeps the pits clear of rats, foxes and bullies, and leads the warren's night watch on the brickmaster's kilns",
+  "roles": [
+   "s38-goblin-warrior"
+  ],
+  "engine_role": "night watchman",
+  "faction": null,
+  "languages": [
+   "goblin warren-cant",
+   "Common"
+  ],
+  "tier": "named",
+  "placement": {
+   "settlements": [
+    "town",
+    "village"
+   ],
+   "site": "the worked-out clay pits and the kiln yard of Bramwell's brickworks outside Fallowbridge",
+   "availability": "on the kiln yard watch from dusk until dawn; asleep in the pits in the morning; shooting rats along the pit walls in the afternoon",
+   "requires": []
+  }
+ },
+ "appearance": {
+  "apparent_age": 27,
+  "height_cm": 106,
+  "build": "small, hard and wiry, with a broad back and a thick drawing arm",
+  "body_build": "athletic",
+  "proportions": "short legs, long arms, the right shoulder heavier than the left from the bow",
+  "skin": "grey-yellow with a greenish cast, nearly always streaked with red clay dust",
+  "skin_tone": "species_specific",
+  "hair": {
+   "color": "rusty red",
+   "length": "short",
+   "texture": "coarse and spiky",
+   "style": "hacked short with a knife so it stays out of the bowstring"
+  },
+  "eyes": {
+   "color": "yellow-green",
+   "shape": "big narrowed night-eyes, always measuring a distance"
+  },
+  "face": {
+   "structure": "small and sharp with a jutting chin and high cheekbones",
+   "brows": "rusty and thick, split on the left by a scar",
+   "nose": "short and snubbed",
+   "lips": "a wide mouth, often set in a grin that shows her teeth",
+   "jaw": "pointed, a full set of small sharp teeth"
+  },
+  "facial_hair": "none",
+  "grooming": "washes the clay off in the pit pond at dawn, mostly",
+  "species_features": "goblin: grey-yellow skin, long pointed ears, big night-eyes, small sharp teeth",
+  "marks": [
+   "a pale scar splitting the left eyebrow from a fox she cornered",
+   "a hard callused groove across the first three fingers of her right hand from the bowstring"
+  ],
+  "posture": "weight on the balls of her feet, chin up, as if she were about to go through a door first",
+  "accessories": [
+   "a short horn-and-ash bow",
+   "a quiver of grey goose-fletched arrows",
+   "a leather bracer on the left forearm"
+  ],
+  "look": {
+   "hair": "red",
+   "eyes": "green",
+   "build": "lean",
+   "mark": "scar"
+  },
+  "master": "A small, hard, wiry goblin woman of twenty-seven, 106 cm, broad in the back, her right shoulder heavier than her left from the bow. Grey-yellow skin with a greenish cast, streaked with red clay dust. A small sharp face with high cheekbones, a jutting chin, a short snubbed nose and a wide grin showing small sharp teeth. Big narrowed yellow-green night-eyes under thick rusty brows, the left brow split by a pale scar. Rusty red hair hacked short and spiky, long pointed ears. She wears a sleeveless side-laced leather jerkin over a rust-red tunic, thong-bound leggings and bare clay-caked feet, a leather bracer on her left forearm, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+  "attractiveness": "plain"
+ },
+ "wardrobe": {
+  "everyday": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+  "work": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+  "travel": "the jerkin and tunic under a short hooded cape of oiled canvas, the bow unstrung in a cover",
+  "formal": "a clean rust-red tunic with a belt of brass-studded harness leather, bought from a Fallowbridge rag stall, for warren feasts",
+  "combat": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+  "seasonal": "a rabbit-fur hood and wrapped feet on winter nights by the kilns, though she stands close to the kiln mouths for warmth",
+  "palette": "rust red, leather brown, clay",
+  "materials": "leather, wool, horn, ash",
+  "quality": "rough and practical",
+  "customs": "the Brickfield archers wear red so they can be seen by their own at night against the kiln glow",
+  "upkeep": "waxes the bowstring every dusk; leaves the clay on her clothes"
+ },
+ "personality": {
+  "traits": {
+   "warmth": 0,
+   "assertiveness": 2,
+   "honesty": 1,
+   "caution": -2,
+   "curiosity": 0,
+   "temper": 1,
+   "pride": 2,
+   "sociability": 1
+  },
+  "values": [
+   "her name as the best shot in Brickfield",
+   "the warren and its young ones, which nobody touches",
+   "the freedom to go where she likes in the pits and out of them"
+  ],
+  "fears": [
+   "being seen to fail at the kilns",
+   "a shot that goes wrong and hits a goblin"
+  ],
+  "goals": {
+   "short": [
+    "find out where Payne Bramwell goes on his night crossings before his silence costs her more than the watch report",
+    "keep Tibbs's mastiff out of the pits"
+   ],
+   "long": [
+    "a proper bow of yew, and a name that reaches beyond Fallowbridge"
+   ]
+  },
+  "motivation": "She wants to be the one who stands in the gap, and to be seen standing there.",
+  "principles": [
+   "shoot the ground before you shoot the beast",
+   "nobody touches a Brickfield young one",
+   "never back down from a dog"
+  ],
+  "strengths": [
+   "the best archer in Brickfield, deadly on rats at thirty paces",
+   "utterly fearless",
+   "sees in the dark and moves silently among the stacks"
+  ],
+  "weaknesses": [
+   "takes every risky shot",
+   "picks fights with animals and people twice her size",
+   "cannot bear to be laughed at"
+  ],
+  "habits": [
+   "draws an arrow whenever she is startled and then puts it back as if she meant to",
+   "spits on each arrowhead before she nocks it",
+   "walks the tops of the brick stacks instead of the paths between them"
+  ],
+  "humor": "boasts, dares and practical jokes on the kiln crews",
+  "temperament": "reckless, bold and proud, quick to fight and quick to laugh",
+  "social": "the warren's young ones follow her everywhere; the kiln crews like her and bet on her shooting; the carters hate her",
+  "authority": "respects the warren head and the brickmaster in that order and tells both what she thinks",
+  "strangers": "squares up, then grins",
+  "kin": "goblins mark no kin but the warren; she would put herself between any goblin of Brickfield and a cart",
+  "threatened": "has an arrow on the string before she has thought",
+  "embarrassed": "laughs loudly and dares someone to do something stupid",
+  "fortune": "would buy a yew bow and a feast for the warren",
+  "public_face": "The red-clad goblin archer on the brick stacks who shoots rats in the dark and squares up to carters' dogs.",
+  "private_self": "A woman who is not afraid of dogs or carters but is afraid that one day a shot will go wide in the dark.",
+  "contradiction": "She tells the warren young ones never to pick a fight with anything bigger than they are, and she has never once taken her own advice.",
+  "engine": {
+   "values": [
+    "pride",
+    "loyalty",
+    "freedom"
+   ],
+   "fears": [
+    "losing standing"
+   ],
+   "shows_emotion": "to anyone, loudly",
+   "slant": "neutral",
+   "tic": "draws an arrow when startled, then puts it back"
+  },
+  "temperament_tags": [
+   "reckless",
+   "brash"
+  ],
+  "humor_style": "teasing",
+  "living": {
+   "baseline_mood": {
+    "tag": "restless",
+    "text": "cocky, restless and ready for trouble"
+   },
+   "ambition": {
+    "tag": "fame",
+    "text": "to be the archer every goblin warren between here and the river has heard of"
+   },
+   "immediate_concern": "Payne Bramwell crossing the kiln yard by night on the strength of her silence, and what happens to the warren's wage if his father ever hears about the arrow",
+   "long_term_concern": "that the brickworks will cut new pits and fill in the old ones the warren lives in",
+   "everyday_flaw": {
+    "tag": "boastful",
+    "text": "tells every kiln hand how many rats she shot last night"
+   },
+   "significant_flaw": {
+    "tag": "reckless",
+    "text": "takes shots and fights no sensible archer would, and drags the warren into her quarrels"
+   },
+   "fear_tags": [
+    "public_humiliation",
+    "losing_skill",
+    "harm_to_children"
+   ],
+   "value_tags": [
+    "courage",
+    "community",
+    "freedom"
+   ],
+   "possession": "a short horn-and-ash bow from a Fallowbridge bowyer, paid for with three months of rat bounties",
+   "food": {
+    "favourite": "a woodpigeon plucked, split and roasted on a stick over a kiln vent",
+    "disliked": "the kiln crews' black rye bread, which she says is fired harder than the bricks"
+   },
+   "hobby": "stilt-walking on old kiln poles across the clay pits, a warren game she has never lost",
+   "opinion": "A dog is only as bad as the man who will not keep it in.",
+   "triggers": [
+    {
+     "tag": "children_in_danger",
+     "text": "a dog or a carter going for the warren young ones"
+    },
+    {
+     "tag": "condescension",
+     "text": "being laughed at for her size"
+    }
+   ],
+   "boundaries": "will not shoot at a person unless they have a blade out; will not leave the kiln watch before dawn; will not be patted on the head",
+   "life_outside": "stilt games in the pits, the young ones who trail after her, betting with the kiln crews, roasting pigeons on the kiln vents"
+  }
+ },
+ "abilities": {
+  "skills": [
+   "archery with a short bow, in the dark",
+   "rat- and fox-catching",
+   "moving silently among brick stacks and kilns",
+   "stilt-walking"
+  ],
+  "limits": [
+   "a short bow: no use beyond fifty paces",
+   "small: a grown man or a mastiff can knock her down",
+   "reads no more than her name"
+  ]
+ },
+ "history": {
+  "biography": "Snakka was born in the Brickfield warren, which lives in the worked-out clay pits behind Master Bramwell's brickworks outside Fallowbridge, and was shooting rats off the pit walls with a sling before she was ten. At seventeen she bought her short horn-and-ash bow with three months of rat bounties and has been the warren's best shot ever since: the pits are clear of rats and foxes, and the town youths who used to come out to throw stones at goblins have learned not to. Two years ago the brickmaster hired the warren to watch his kilns and stacks at night for two silver a week, docking a week's pay for any stack lost, and Snakka leads the watch. One night in Greening she loosed at a shape between the far stacks and put an arrow through the sleeve of Payne Bramwell, the brickmaster's son; he has kept it from his father, and she has kept his night crossings out of the watch report. And the carter Tibbs's mastiff, Growler, keeps coming into the pits after the young ones; Snakka has twice put an arrow into the ground between its feet.",
+  "facts": [
+   {
+    "text": "The best archer of the Brickfield warren, which lives in the worked-out clay pits of Bramwell's brickworks outside Fallowbridge.",
+    "sensitivity": "public"
+   },
+   {
+    "text": "Master Bramwell has paid the warren two silver a week for two years to watch his kilns and stacks at night, and docks a week's pay for any stack lost; Snakka leads the watch.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "One night in Greening Snakka loosed at a shape moving between the far stacks and put an arrow through the coat sleeve of Payne Bramwell, the brickmaster's son, without touching his arm.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Has twice put an arrow into the ground between the feet of the carter Tibbs's mastiff, Growler, and told Tibbs the next one goes in the dog; Tibbs has said he will go to the magistrate if she touches it.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Master Bramwell has told the warren that if any of its watch looses an arrow at a person, the warren loses the night watch and its two silver a week.",
+    "sensitivity": "local"
+   },
+   {
+    "text": "Payne Bramwell has kept the arrow from his father on one condition: that Snakka lets him cross the kiln yard at night and leaves him out of the watch report. He has crossed it four times since, and she does not know where he goes.",
+    "sensitivity": "secret"
+   },
+   {
+    "text": "Snakka has told no one in the warren, not even Gozz, about the arrow or the bargain.",
+    "sensitivity": "secret"
+   }
+  ],
+  "reputation": "the goblin archer at the brickworks; do not let your dog into the pits",
+  "resources": "her bow and arrows, a share of the watch wage, rat bounties",
+  "problems": [
+   "Payne Bramwell and the arrow through his sleeve",
+   "Tibbs and his mastiff"
+  ]
+ },
+ "speech": {
+  "formality": "informal and cocky",
+  "vocabulary": "warren-cant, archery and brickworks words, a lot of dares",
+  "sentence_len": "short",
+  "tempo": "quick",
+  "directness": "very direct",
+  "politeness": "rude to the big and kind to the small",
+  "humor": "boasts and dares",
+  "accent": "sharp goblin cant with the kiln crews' swearing",
+  "gestures": [
+   "taps the fletching of an arrow over her shoulder",
+   "jerks her chin at whoever she is talking about"
+  ],
+  "jargon": [
+   "a green stack (unfired)",
+   "the far stacks",
+   "a clean shot",
+   "draw and hold"
+  ],
+  "angry": "goes very quiet and very smiling",
+  "frightened": "laughs too loud and nocks an arrow",
+  "excited": "bounces on the stacks and dares everyone",
+  "shifts": {
+   "authority": "blunt",
+   "friends": "teasing and boastful",
+   "family": "protective and bossy",
+   "strangers": "squaring up"
+  },
+  "samples": [
+   "Ha! Oh, it is you. No, I was not going to shoot you. That one was going back in the quiver anyway.",
+   "Tell Tibbs I hit what I aim at. Twice I aimed at the ground. He can ask the dog how close.",
+   "He says nothing to his father, I write nothing in the watch book. Four nights now he has walked past my stack. Where to, I don't ask. Yet."
+  ],
+  "style": "blunt"
+ },
+ "relationships": {
+  "household": null,
+  "family_note": "Raised in common by the Brickfield warren, as goblins are, and marks no kin but the warren. Single; she has had a few short flings with goblins of other warrens and is not looking for anything.",
+  "family": [],
+  "others": [
+   {
+    "id": null,
+    "name": "Master Bramwell",
+    "relation": "brickmaster",
+    "note": "pays the warren for the night watch"
+   },
+   {
+    "id": null,
+    "name": "Gozz",
+    "relation": "head of the Brickfield warren",
+    "note": "does not know about the arrow or the bargain"
+   },
+   {
+    "id": null,
+    "name": "Tibbs",
+    "relation": "carter",
+    "note": "owner of the mastiff Growler, threatening the magistrate"
+   },
+   {
+    "id": null,
+    "name": "Payne Bramwell",
+    "relation": "the brickmaster's son",
+    "note": "she put an arrow through his sleeve in the dark; he keeps it from his father while she lets him cross the yard at night"
+   }
+  ],
+  "availability": {
+   "status": "single",
+   "interest": "not_seeking",
+   "presentation": "ordinary"
+  },
+  "romance": {
+   "style": "confident_direct",
+   "courtship": "says plainly what she wants, when she wants anything, and takes no for an answer",
+   "when_attracted": "shows off her shooting and asks straight out",
+   "expectations": "nothing that ties her down; at present she is not looking at all",
+   "openness": "open",
+   "boundaries": "not seeking now; says so plainly and expects to be believed",
+   "jealousy": "low",
+   "marriage_interest": "uninterested",
+   "rejection": "shrugs, grins and shoots something"
+  }
+ },
+ "schedule": {
+  "work": "the kiln yard watch from dusk until dawn, walking the stack tops; rat-shooting along the pit walls in the afternoon",
+  "leisure": "stilt games with the young ones in the late afternoon; betting with the kiln crews",
+  "rest": "asleep in a dug niche in the pit wall from dawn until noon"
+ },
+ "hooks": [
+  "Snakka put an arrow through the sleeve of Payne Bramwell, the brickmaster's son, when she loosed at a shape by the far stacks one night in Greening; his father's rule is that a watch that shoots at a person loses the warren its two silver a week, and Payne keeps quiet only so long as she lets him cross the kiln yard at night unreported, which he has done four times, she does not know where to.",
+  "Snakka has twice put an arrow between the feet of the carter Tibbs's mastiff and told him the next one goes in the dog; Tibbs says he will go to the magistrate if she touches it."
+ ],
+ "rating": "PG",
+ "rating_note": "PG: a goblin archer in a working jerkin; no blood or violence shown.",
+ "visuals": {
+  "style": "default",
+  "variants": [
+   {
+    "id": "npc-snakka-of-brickfield.v01",
+    "slot": "master_portrait",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the top of a tall stack of red fired bricks in a brickworks yard at dusk, beehive kilns glowing behind, clay pits beyond",
+    "pose": "standing on the brick stack with her weight on the balls of her feet, the bow held low in her left hand, right hand at the fletching over her shoulder",
+    "expression": "cocky grin, eyes narrowed",
+    "framing": "head to mid-thigh, three-quarter view, low angle",
+    "lighting": "orange kiln glow against a violet dusk sky",
+    "constraints": [
+     "rusty red spiky hair",
+     "scar splitting the left eyebrow",
+     "yellow-green night-eyes",
+     "leather bracer on the left forearm"
+    ],
+    "negative": [
+     "arrow aimed at the viewer",
+     "blood",
+     "jewellery"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v02",
+    "slot": "occupation",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the kiln yard at night, rows of brick stacks, the cart track leading off into the dark",
+    "pose": "crouched on a stack top with an arrow nocked but the bow lowered, watching the cart track",
+    "expression": "intent and still",
+    "framing": "full figure, crouched",
+    "lighting": "dim kiln glow and moonlight",
+    "constraints": [
+     "no target in frame",
+     "bow lowered"
+    ],
+    "negative": [
+     "blood",
+     "bodies"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Leading the night watch on the brickmaster's kilns and stacks (history.facts local, schedule.work)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v03",
+    "slot": "daily_life",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the pit pond in the worked-out clay pit at dawn, red clay banks, reeds",
+    "pose": "squatting at the pond edge scrubbing red clay off her arms",
+    "expression": "yawning, sleepy after the watch",
+    "framing": "full figure, squatting",
+    "lighting": "pale dawn light",
+    "constraints": [
+     "bow and quiver set down on the bank beside her"
+    ],
+    "negative": [
+     "bathing undressed"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Washing the clay off at dawn after the watch (appearance.grooming, schedule.rest)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v04",
+    "slot": "personal_hobby",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the floor of a clay pit, goblin young ones watching from the bank, old kiln poles lashed into stilts",
+    "pose": "striding across the pit on tall stilts made of kiln poles, arms out, laughing down at the young ones",
+    "expression": "triumphant, whooping at them",
+    "framing": "full figure on stilts",
+    "lighting": "afternoon sun",
+    "constraints": [
+     "young ones small, clearly children, ordinary clothes"
+    ],
+    "negative": [
+     "falls",
+     "injury"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Her stilt-walking game in the pits (living.hobby)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v05",
+    "slot": "emotional",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the top of a brick stack at night, the far stacks dark below, a lantern-less kiln yard and the cart track beyond",
+    "pose": "sitting hunched on the stack top with the bow across her knees, turning a recovered arrow in her fingers, a torn thread of brown wool caught on its head",
+    "expression": "shaken, the cocky grin gone, lips pressed together",
+    "framing": "full figure, seated on the stack",
+    "lighting": "night, faint moonlight",
+    "constraints": [
+     "the wool thread on the arrowhead visible",
+     "same clothes, bracer and quiver as the primary"
+    ],
+    "negative": [
+     "bodies",
+     "blood"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "The arrow she put through Payne Bramwell's sleeve in the dark and her fear of a shot gone wrong (history.facts secret, personality.fears)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v06",
+    "slot": "social_environmental",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "a kiln mouth at night, three human kiln hands in leather aprons sitting on bricks round it, coins on an upturned brick",
+    "pose": "sitting on an upturned brick among the kiln hands, slapping her knee and laughing at a wager",
+    "expression": "loud and delighted",
+    "framing": "full figure, kiln hands partly in frame",
+    "lighting": "orange kiln light",
+    "constraints": [
+     "kiln hands ordinary and unnamed"
+    ],
+    "negative": [
+     "drunkenness",
+     "fighting"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Betting with the kiln crews on her shooting (personality.social, living.life_outside)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v07",
+    "slot": "alternative_appearance",
+    "canon": "established",
+    "clothing": "A hooded cape of oiled canvas over the leather jerkin and rust-red tunic, thong-bound leggings, bare feet, the bow unstrung in its cover across her back.",
+    "environment": "the muddy lane into Fallowbridge in rain, cottages and a cart passing",
+    "pose": "walking briskly along the lane with the hood up and the unstrung bow across her back, eyeing the cart",
+    "expression": "wary and cocky, chin up",
+    "framing": "full figure",
+    "lighting": "grey rainy daylight",
+    "constraints": [
+     "bow unstrung and covered"
+    ],
+    "negative": [
+     "weapons drawn"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "wardrobe_change_reason": "In rain or going into town she wears the oiled canvas cape with the bow unstrung in its cover (wardrobe.travel).",
+    "life_basis": "Her trips into Fallowbridge, where she bought the bow (living.possession)."
+   },
+   {
+    "id": "npc-snakka-of-brickfield.v08",
+    "slot": "signature_scene",
+    "canon": "established",
+    "clothing": "A short sleeveless leather jerkin laced at the side over a rust-red wool tunic, brown wool leggings bound with thongs from ankle to knee, bare clay-caked feet, a quiver of grey-fletched arrows on her back and a short horn-and-ash bow in her hand.",
+    "environment": "the edge of the clay pits, a huge brindled mastiff standing stiff-legged at the pit rim, two goblin young ones scrambling up a stack behind her, an arrow quivering in the ground at the dog's front feet",
+    "pose": "standing between the dog and the young ones with a second arrow drawn and held, bow aimed at the ground",
+    "expression": "fierce, grinning, utterly unafraid",
+    "framing": "full figure, dog and young ones in frame",
+    "lighting": "late afternoon sun",
+    "constraints": [
+     "the arrow in the ground, not in the dog",
+     "young ones clearly children, unhurt"
+    ],
+    "negative": [
+     "blood",
+     "wounded animal"
+    ],
+    "rating": "PG",
+    "status": "not_generated",
+    "asset": null,
+    "life_basis": "Putting an arrow between the feet of Tibbs's mastiff Growler (history.facts local), an established event."
+   }
+  ]
+ },
+ "source": "batch6",
+ "unit": "u00608"
+}

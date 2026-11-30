@@ -172,7 +172,7 @@ class FailingProvider:
 # ---------- Anthropic provider ----------
 
 class AnthropicProvider:
-    """Claude Messages API. Not exercised by the offline test suite (no key in CI); see docs/systems/01_narration.md.
+    """Anthropic Messages API. Not exercised by the offline test suite (no key in CI); see docs/systems/01_narration.md.
 
     Thinking: Haiku 5.5 runs with thinking disabled (allowed at effort <= high), Sonnet 5.5 with
     `between_tools` (its thinking-off mode), Opus 5.5 cannot disable thinking and runs at low effort.

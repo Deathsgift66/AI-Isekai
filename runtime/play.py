@@ -1,7 +1,7 @@
 """Command-line play.
 
     python3 -m runtime.play --new runtime/tests/fixtures/brief_example.yaml --seed demo --db /tmp/camp.db --offline
-    python3 -m runtime.play --db /tmp/camp.db            # resume; uses the Claude API unless --offline
+    python3 -m runtime.play --db /tmp/camp.db            # resume; uses the live model API unless --offline
 
 `--offline` uses the scripted narrator (no API key, no cost). Without it, ANTHROPIC_API_KEY or an
 `ant auth login` profile must be available.

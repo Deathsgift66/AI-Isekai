@@ -89,6 +89,7 @@ def _lex_pool():
     func = (set(AS.PREP) | set(AS.DET) | set(AS.CONJ) | set(AS.MODALS) | set(AS.AUXV) | set(AS.SUBJ_PRON) | set(AS.WH) | set(AS.NEG)
             | set(AS.ADVERBS) | set(AS.TIME_ADV) | set(AS.PARTICLES))
     measures = set(IP.IR.get("objects", {}).get("measures", []))
+    slang = set(IP.IR.get("action_form", {}).get("contractions", {}))   # "kinda", "gimme": spoken forms, never a thing held
     quantity = {"bit", "piece", "pieces", "rest", "bunch", "load", "share", "portion", "lot", "lots", "pair", "dozen", "score", "handful",
                 "remainder", "balance", "change", "extra", "more", "half", "quarter", "third", "tenth", "fraction", "number", "amount",
                 "sum", "round", "tip", "purse", "pouch", "bag", "sack", "coin", "coins", "money", "wage", "wages", "fee", "toll", "tithe"}
@@ -97,7 +98,7 @@ def _lex_pool():
         if not re.fullmatch(r"[a-z]{4,9}", w):
             continue
         if (AS._verb(w) is None and not AS._isadv(w) and w not in func and not w.endswith(("ing", "ed", "ly", "s")) and w not in measures
-                and w not in quantity and not IP._NUMWORD.match(w)
+                and w not in quantity and w not in slang and not IP._NUMWORD.match(w)
                 and not [i for i in getattr(AS.amount(w), "items", ()) if i.value is not None]
                 and w not in IP._MEASURES and w not in IP._ANAPHORS and w not in IP._NUMBERS and w not in IP._MONEY_NOUNS and w not in IP._COIN_UNITS):
             nouns.append(w)

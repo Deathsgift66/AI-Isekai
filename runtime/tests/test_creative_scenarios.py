@@ -63,7 +63,7 @@ def test_b_materials_to_thing_to_sale(monkeypatch):
     buyer, snare = at_market_with_a_snare(g)
     assert ents(g)[snare]["owner"] == g.pc and "rope" not in {k for k, q in ents(g)[g.pc]["inventory"].items() if q}
     before = (coin(g), coin(g, buyer))
-    evs, text = play(g, "I sell the snare to the stallholder.")
+    evs, text = play(g, 'I ask the stallholder, "Will you buy my snare?"')   # the question form: an offer (a plain "I sell" sells at the bid, 2026-12-02)
     assert not [e for e in evs if e["kind"] in ("transfer", "alter", "roll", "promise")]     # a proposal is words (MA-003)
     assert (coin(g), coin(g, buyer)) == before and holders(g, snare) == [g.pc] and "copper" in text
     evs, text = play(g, "yes")
@@ -76,7 +76,7 @@ def test_b_materials_to_thing_to_sale(monkeypatch):
     evs, _ = play(g, "yes")                                                              # the offer is spent
     assert not [e for e in evs if e["kind"] in ("transfer", "alter")] and coin(g) == before[0] + price
     assert PSY.decide(g.world(), buyer, "buy", snare).choice == "decline"                # nobody agrees to buy what is not in hand
-    evs, _ = play(g, "I sell the snare to the stallholder.")                            # and it is no longer the PC's to sell
+    evs, _ = play(g, 'I ask the stallholder, "Will you buy my snare?"')   # and it is no longer the PC's to sell
     play(g, "yes")
     assert coin(g) == before[0] + price and holders(g, snare) == [buyer]
     assert project.records(project.replay(g.store.events())) == project.records(g.state)
@@ -86,12 +86,12 @@ def test_b_no_yes_no_sale_and_a_yes_to_someone_else_is_not_a_yes(monkeypatch):
     g = game()
     buyer, snare = at_market_with_a_snare(g)
     c0 = coin(g)
-    play(g, "I sell the snare to the stallholder.")
+    play(g, 'I ask the stallholder, "Will you buy my snare?"')   # an offer (2026-12-02: the question form)
     play(g, "No, I will keep it.")
     assert holders(g, snare) == [g.pc] and coin(g) == c0
     play(g, "yes")                                                                       # the refusal cancelled it
     assert holders(g, snare) == [g.pc] and coin(g) == c0
-    play(g, "I sell the snare to the stallholder.")
+    play(g, 'I ask the stallholder, "Will you buy my snare?"')
     go(g, "inn")
     g.play("yes")                                                                        # said to another person, elsewhere
     assert holders(g, snare) == [g.pc] and coin(g) == c0

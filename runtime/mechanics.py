@@ -80,9 +80,10 @@ def second_person(text: str) -> str:
     low = s[0].lower() + s[1:]
     for pat, rep in _PRON:
         low = re.sub(pat, rep, low, flags=re.I)
-    if not low.startswith("you"):
-        low = "you " + low
+    if not low.startswith("you") and not re.match(r"^[^,;:]{1,80}[,;:]\s*you\b", low):
+        low = "you " + low                                # a fronted reason keeps its place ("Because you feel sick, you call out")
     low = re.sub(r"^you (\w+)", lambda m: "you " + _third_to_second(m.group(1)), low)
+    low = re.sub(r"\byou (just |once )?was\b", r"you \1were", low)   # "where I was" -> "where you were"
     return low[0].upper() + low[1:] + "."
 
 
@@ -181,7 +182,10 @@ class World:
         return self.state["entities"][eid]
 
     def here(self) -> dict:
-        return self.ent(self.ent(self.pc)["loc"])
+        """The ACTIVE place: the road scene while a journey is open (survival.road_scene, set by turn.world as `road`),
+        else the PC's canonical location."""
+        road = getattr(self, "road", None)
+        return road if road else self.ent(self.ent(self.pc)["loc"])
 
     def present(self, loc: str | None = None) -> list[dict]:
         loc = loc or self.ent(self.pc)["loc"]
@@ -193,6 +197,11 @@ class World:
         return npc in self.state.get("names_known", {}).get(self.pc, ())
 
     def places(self) -> list[dict]:
+        road = getattr(self, "road", None)
+        if road:                                         # on the road: the two ends of the journey and the map's settlements,
+            ends = [self.ent(x) | {"id": x} for x in (road["dest"], road["origin"]) if x in self.state["entities"]]
+            return ends + [self.ent(s["id"]) | {"id": s["id"]} for s in self.region["settlements"]
+                           if s["id"] not in (road["dest"], road["origin"])]   # never a street or shop of the town left behind
         here = self.ent(self.pc)["loc"]
         try:
             settle = R.settlement_of(self.region, here)
@@ -266,7 +275,7 @@ def resolve(w: World, it: Intent, provider=None, reading=None) -> Outcome:
     if it.verb == "talk":
         return _talk(w, it, reading)
     fn = {"look": _look, "move": _move, "wait": _wait, "inventory": _inventory, "give": _give, "buy": _buy,
-          "store": _stash, "retrieve": _stash, "gesture": _gesture}.get(it.verb)
+          "store": _stash, "retrieve": _stash, "gesture": _gesture, "drop": _set_down, "pickup": _set_down}.get(it.verb)
     out = fn(w, it) if fn else _attempt(w, it, provider)
     if it.verb in ("give", "buy"):
         _echo_follows_transfer(w, it, out)
@@ -319,6 +328,22 @@ def _echo_follows_transfer(w: World, it: Intent, out: Outcome) -> None:
 def _gesture(w: World, it: Intent) -> Outcome:
     """A nod, a smile, a bow: the PC's own action, shown as written. No check, no dice, no practice credit (CRED-07)."""
     npc = w.ent(it.targets[0]) if it.targets else None
+    if it.manner.startswith("clock:until:"):           # "how long until dark?": minutes to the part named, from the calendar
+        word = it.manner.split(":", 2)[2]
+        part = {"dark": "night", "nightfall": "night", "dusk": "evening", "sunset": "evening", "sunrise": "dawn", "daybreak": "dawn",
+                "noon": "midday"}.get(word, word)
+        starts = {name: at for at, name in cal.CAL["day_parts"]} | {"midnight": 1440}
+        mins = (starts.get(part, 0) - w.now % 1440) % 1440
+        if mins == 0 or cal.date(w.now)["part"] == part:
+            say = f"It is {cal.date(w.now)['part']} already."
+        else:
+            h, m_ = divmod(mins, 60)
+            half = 20 <= m_ < 45
+            h += 1 if m_ >= 45 else 0
+            span = "less than an hour" if h == 0 else f"about {h}{' and a half' if half else ''} hour{'s' if h != 1 or half else ''}"
+            say = f"{cap(span)} until {word}, by the sky: it is {cal.date(w.now)['part']} now."
+        b = Beat("b1", "observe", f"the PC judges how long until {word}: {mins} minutes; nothing else happens", say, anchors=[word])
+        return Outcome("gesture", [], [b], "b1", "", lane="reflex")
     if it.manner == "clock":                           # the time asked: read from the clock, nothing spent (2026-11)
         d = cal.date(w.now)
         sky = _sky(w, w.here()["id"], w.now)
@@ -375,6 +400,15 @@ def _look(w: World, it: Intent) -> Outcome:
             (f": {'; '.join(seen)}." if seen else " is busy with the ordinary business of the place.")
         b = Beat("b1", "observe", fact, plain, anchors=[short_ref(npc, w.met(npc["id"])), npc.get("pronoun", "")])
         return Outcome("look", [], [b], "b1", second_person(it.text), lane="reflex")
+    from . import survival as SURV
+    if SURV.is_road(here):                               # the road scene: what is out here, never the town left behind
+        read = SURV.road_read(w, it.text)
+        if read is not None:                             # "I read my book": only what the PC carries can be read out here
+            ok = not read[0].startswith("the PC has nothing")   # a reading that is not made is not told as made
+            return Outcome("look", [], [Beat("b1", "observe" if ok else "refusal", read[0], read[1], anchors=[])], "b1",
+                           second_person(it.text) if ok else "", success=ok, lane="reflex")
+        fact, plain = SURV.road_look(w, here)
+        return Outcome("look", [], [Beat("b1", "observe", fact, plain, anchors=[])], "b1", second_person(it.text), lane="reflex")
     thing = _fixture_looked_at(w, here, it)
     if thing is not None:
         b = Beat("b1", "observe", f"the PC looks at {thing[0]}; only what is there", thing[1], anchors=thing[2])
@@ -521,6 +555,11 @@ def look_description(w: World, loc: dict, first: bool = False, people: list[tupl
     fixtures = [f.split(": ", 1)[-1] for f in PL.fixtures(w.seed, w.region, w.state, here_id)]
     if fixtures:
         s.append(f"You can see {_and_list(fixtures)}.")
+    lying = [f"{n} {k.replace('_', ' ')}" if n > 1 else k.replace("_", " ") for k, n in sorted((ent.get("inventory") or {}).items()) if n] + \
+        [e["name"] for e in w.state["entities"].values() if e.get("type") == "item" and e.get("loc") == here_id and e.get("owner") == w.pc
+         and not e.get("fixed_to")]
+    if lying:                                          # set down here (2026-12-02): still where it was left
+        s.append(f"On the ground: {_and_list(lying)}.")
     amb = PL.ambient_lines(w.seed, w.region, w.state, here_id, w.now, weather)
     if amb:
         s.append(cap("; ".join(amb)) + ".")
@@ -613,7 +652,8 @@ def _wait(w: World, it: Intent) -> Outcome:
     w0, w1 = cal.weather(w.seed, d0["day"])["state"], cal.weather(w.seed, d1["day"])["state"]
     change = f"time passes to {d1['part']} ({cal.fmt(later)})" + (f"; weather turns {w1}" if w1 != w0 else "")
     turned = cal.CAL.get("weather_turned", {}).get(w1, w1)    # "turned snowy", never "turned snow"
-    plain = w.template("wait", part=d1["part"]) + (f" The weather has turned {turned}." if w1 != w0 else "")
+    same = d0["day"] == d1["day"] and d0["part"] == d1["part"]   # a short wait inside one part of the day never says "{part} comes"
+    plain = w.template("wait_same" if same else "wait", part=d1["part"]) + (f" The weather has turned {turned}." if w1 != w0 else "")
     from . import survival as SURV
     awake = bool(SURV.AWAKE_RE.search(it.text or ""))     # "staying awake on watch": survival must not read it as a doze
     events = [ev("time_pass", {"reason": "the PC waits, awake" if awake else "the PC waits"}, minutes=minutes, participants=[(w.pc, "actor")],
@@ -710,11 +750,12 @@ def _move(w: World, it: Intent) -> Outcome:
     met, met_fact = [], None
     if a != b_:                                          # a surprise on the road (rules/encounters.json): it stops the journey at the
         from . import encounters as ENC                  # road into the town (the town's own place), with the people really there
-        kind = ENC.draw(w, a, b_)
+        from . import composer as COMP                  # rules/composer.json `enabled` (off by default): off, the road is drawn exactly as before
+        kind = COMP.pick(w, a, b_) if COMP.enabled() else ENC.draw(w, a, b_)
         if kind is not None:
             dest_id, dest = b_, w.ent(b_)
             first = w.first_visit(dest_id) if getattr(w, "first_visit", None) else w.visited_town(dest_id) is None
-            met, met_fact = ENC.scene(w, kind, a, b_, minutes)
+            met, met_fact = (COMP.scene if COMP.enabled() else ENC.scene)(w, kind, a, b_, minutes)
     events = [ev("move", {"entity": w.pc, "from": here_id, "to": dest_id, "mode": mode}, minutes=minutes,
                  changes=[(w.pc, "loc", "set", here_id, dest_id)], participants=[(w.pc, "actor")],
                  summary=f"{pc['name']} goes to {dest['name']}"[:160], loc=dest_id, salience=2 if first else 1)] + met
@@ -921,6 +962,51 @@ def _give(w: World, it: Intent) -> Outcome:
     return Outcome("give", events, beats, "b1", second_person(it.text), minutes=1, novelty={"state_changes": 1})
 
 
+def _set_down(w: World, it: Intent) -> Outcome:
+    """Drop or pick up (owner 2026-12-02). Counted goods move between the PC's pack and the place's own inventory (a
+    transfer, method put_down / pick_up: custody, never an acquisition); a thing of the PC's own is set down or taken up
+    where they stand (alter put / take). What lies here stays until someone picks it up."""
+    down = it.verb == "drop"
+    here = (w.here() or {}).get("id") or w.ent(w.pc)["loc"]   # on a journey, the roadside camp, never the town left behind
+    ents = w.state["entities"]
+    if here not in ents:                                  # on the move with no camp yet: there is nowhere goods would stay
+        b = Beat("b1", "refusal", "the PC is on the move; nothing is set down or picked up",
+                 "You are on the move; there is nowhere to set anything down." if down else "Nothing lies here.")
+        return Outcome(it.verb, [], [b], "b1", second_person(it.text), success=False, lane="reflex")
+    key = it.itype
+    label = ents[key]["name"] if key and key.startswith("ITM-") and key in ents else (key or "").replace("_", " ")
+    if key and key.startswith("ITM-"):
+        item = ents.get(key) or {}
+        held = (w.ent(w.pc).get("inventory") or {}).get(key) == 1
+        if (down and not held) or (not down and (item.get("loc") != here or held)):
+            b = Beat("b1", "refusal", f"{label} is not {'in the pack' if down else 'here'}; nothing changes", "It isn't there.")
+            return Outcome(it.verb, [], [b], "b1", second_person(it.text), success=False, lane="reflex")
+        from . import effects as FX
+        e = FX.set_down(w.pc, key, here, down, label)
+    else:
+        src, dst = (w.pc, here) if down else (here, w.pc)
+        have = (ents[src].get("inventory") or {}).get(key) or 0
+        if not key or not have:
+            b = Beat("b1", "refusal", f"no {label or 'such thing'} {'in the pack' if down else 'lies here'}; nothing changes",
+                     f"You have no {label}." if down else f"There is no {label} here.")
+            return Outcome(it.verb, [], [b], "b1", second_person(it.text), success=False, lane="reflex")
+        qty = max(1, min(it.qty or 1, have))
+        if not down:
+            from . import consistency as CON
+            from . import peoples as PEOP
+            if not CON.can_carry(w.ent(w.pc).get("inventory", {}), key, qty, limit=PEOP.carry_limit(w.state, w.pc, getattr(w, "difficulty", None))):
+                b = Beat("b1", "refusal", f"the PC cannot carry {label} as well; it stays where it lies", "You cannot carry that as well.")
+                return Outcome(it.verb, [], [b], "b1", second_person(it.text), success=False, lane="reflex")
+        from . import effects as FX
+        e = FX.set_down_goods(w.state, w.pc, key, qty, here, down, label)
+        label = f"{qty} {label}" if qty > 1 else label
+    the = "" if label[:1].isdigit() or re.match(r"(?i)(?:a|an|the|some)\s", label) else "the "
+    b = Beat("b1", "change", f"the PC {'sets down' if down else 'picks up'} {label} here",
+             f"{cap(the + label)} lies here now, where anyone could take it." if down else f"You have {the}{label} again.",
+             anchors=[label.split()[-1]])
+    return Outcome(it.verb, [e], [b], "b1", second_person(it.text), minutes=1, lane="reflex")
+
+
 def _stash(w: World, it: Intent) -> Outcome:
     """Store in or take from the PC's stash at home (phase 36): only at home, only what is there."""
     from . import home as HOME
@@ -986,6 +1072,8 @@ def _talk(w: World, it: Intent, reading=None) -> Outcome:
     name = display_name(target, w.met(tid))
     loc = w.ent(w.pc)["loc"]
     events = []
+    from . import who as WHO                          # a whisper is heard by the listener alone (who-recognition, 2026-12-02)
+    hush = "private" if WHO.hushed(getattr(w, "typed", None) or it.text) else "local"
     if it.speech:
         pc = w.ent(w.pc)
         names = {pc["name"], pc.get("short") or pc["name"].split()[0]}
@@ -995,12 +1083,12 @@ def _talk(w: World, it: Intent, reading=None) -> Outcome:
         if intro:
             payload["introduce"] = True
         events.append(ev("utterance", payload, minutes=1, participants=[(w.pc, "actor"), (tid, "target")],
-                         summary=f"PC speaks to {target['name']}"[:160], loc=loc))
+                         summary=f"PC speaks to {target['name']}"[:160], loc=loc, visibility=hush))
     elif it.text.strip() and _spoken(words, target):  # unquoted ("ask the innkeeper about rumours"): still the player's turn in the history,
         payload = {"speaker": w.pc, "listener": tid, "act": IP.canon_act(reading), "topic": (plan.topic_id or plan.topic)[:80],
                    "text": _spoken(words, target)[:600]}       # as the words meant, never the command frame (RV5-05)
         events.append(ev("utterance", payload, minutes=1, participants=[(w.pc, "actor"), (tid, "target")],
-                         summary=f"PC speaks to {target['name']}"[:160], loc=loc))
+                         summary=f"PC speaks to {target['name']}"[:160], loc=loc, visibility=hush))
     else:
         events.append(ev("time_pass", {"reason": "conversation"}, minutes=1, participants=[(w.pc, "actor"), (tid, "target")],
                          summary=f"PC speaks with {target['name']}"[:160], loc=loc))
@@ -1009,7 +1097,10 @@ def _talk(w: World, it: Intent, reading=None) -> Outcome:
     r = LANG.rank(w.ent(w.pc), lang)
     if r < 3 and not LANG.understands_request(IP.p_act(reading) if it.speech else "statement", r):
         plan.act, plan.say, plan.claims, plan.events, plan.decision, plan.offer = "not_understood", "does not follow the PC's words", [], [], None, None
-    events += plan.events + (plan.pc_told if plan.act != "not_understood" else [])   # the reply's events; what the PC told (MA-020)
+    told_by_pc = plan.pc_told if plan.act != "not_understood" else []
+    if hush == "private":                              # what the PC told in a whisper: the listener alone learns it
+        told_by_pc = [dict(e, visibility="private") if e.get("visibility") in ("local", "public") else e for e in told_by_pc]
+    events += plan.events + told_by_pc                 # the reply's events; what the PC told (MA-020)
     told = []
     for cid in plan.claims if r >= 2 else []:
         told.append(ev("tell", {"speaker": tid, "listener": w.pc, "claim_id": cid, "stance_asserted": "true"}, minutes=0,

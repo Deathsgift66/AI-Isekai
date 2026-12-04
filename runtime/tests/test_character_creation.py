@@ -23,7 +23,9 @@ SEED = "cc46"
 # stock (remedy 10) and the reason codes of four relates that cite that create event; and the log is the same with phase 46's reads off.
 # Re-recorded 2026-11-23 for baking (GP-01: flour is a stock good the stallholder sells), accepted only because, against the log at
 # 6b7b098, the one difference is NPC-000002's seeded stock (flour 8) and the reason codes that cite byte offsets after it.
-BEFORE = "269ddf1dcf8700029c35d495f575afe963f3f68dc4a6e71d7b8ad6f7852db6d5"
+# Re-recorded 2026-12-02 for role pronouns fixed at creation (owner direction), accepted only because with who.fixed_pronoun
+# returning the drawn pronoun the log hash is the previous value exactly (269ddf1d...); only seeded NPCs' stored pronouns differ.
+BEFORE = "18878e5cd4ed1ac523cf1441fd106d846ef0c241e1651bc7cfe8d2095c46c8f4"
 BELIEF = "Noted as your character's own belief; in this world it has to be earned."
 
 

@@ -35,7 +35,7 @@ def authorised(events: list[dict], pc: str, verb: str, speech: str | None, allow
             out.append(f"{e['id']}: a promise in the PC's name")
         elif k == "move" and p.get("entity") == pc and p.get("mode") != "carried" and verb not in ("move", "attempt") and "move" not in allowed_kinds:
             out.append(f"{e['id']}: PC moved without the player moving")
-        elif k == "transfer" and p.get("from") == pc and verb not in ("give", "buy", "attempt", "store", "retrieve") \
+        elif k == "transfer" and p.get("from") == pc and verb not in ("give", "buy", "attempt", "store", "retrieve", "drop") \
                 and "transfer" not in allowed_kinds:
             out.append(f"{e['id']}: PC gave something without the player giving")
     return out
@@ -137,17 +137,86 @@ def risky_family(text: str) -> str | None:
     return f["name"] if f and f["name"] in AG["confirm_families"] else None
 
 
-def is_confirmation(text: str) -> bool:
-    """Only a bare yes confirms ("yes", "yes!", "do it."); "yes but no" or "do it later" is something else."""
-    t, hit = text.strip().lower(), False
-    while t:                                             # only confirm phrases, in any order: "yes, do it", "yes!"
-        m = CONFIRM_RE.match(t)
-        if not m and hit:
-            m = re.match(r"(?:sir|madam|ma'am|my\s+lord|my\s+lady|my\s+friend|friend|mate|boss|thanks|thank\s+you|then|please|indeed)\b", t)      # a courtesy after a yes ("yes sir", "sure thing, friend")
+RC = AG["reply_classes"]
+_SARCASM = re.compile(RC["sarcasm"], re.I)
+_UNSURE_PHRASES = re.compile(RC["unsure_phrases"], re.I)
+_UNSURE, _NEG, _NEG_FILL, _COND = (frozenset(RC[k]) for k in ("unsure_words", "negative_words", "negative_filler", "condition_words"))
+_WORD = re.compile(r"[a-z]+(?:'[a-z]+)?")
+_COURTESY = re.compile(r"(?:sir|madam|ma'am|my\s+lord|my\s+lady|my\s+friend|friend|mate|boss|thanks|thank\s+you|then|please|indeed)\b")
+
+
+def _norm(text: str) -> str:
+    """Lower case, straight apostrophes, no emoji modifiers; a thumbs-up reads as "yes", a thumbs-down as "no"."""
+    t = re.sub("[‍️\U0001F3FB-\U0001F3FF]", "", (text or "").lower().replace("’", "'").replace("‘", "'"))
+    for e in RC["emoji_yes"]:
+        t = t.replace(e, " yes ")
+    for e in RC["emoji_no"]:
+        t = t.replace(e, " no ")
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def _yes_head(t: str) -> tuple[bool, str]:
+    """Confirm phrases from the start of `t`, in any order ("yes, do it", "sure thing, friend"): whether any matched, and what is left."""
+    hit = False
+    t = re.sub(r"^[\s,.!;]+", "", t)
+    while t:
+        m = CONFIRM_RE.match(t) or (hit and _COURTESY.match(t))
         if not m:
-            return False
+            break
         hit, t = True, re.sub(r"^[\s,.!;]+", "", t[m.end():])
-    return hit
+    return hit, t
+
+
+def _echo(rest: str, pending: dict | None) -> bool:
+    """What follows a yes only restates the question's own deed ("of course I swing", "yes I attack"): "i" + one verb of the
+    pending text, of its family's own verbs, or a bare commitment ("i will", "i mean it"). Nothing new, nothing extra."""
+    m = re.fullmatch(r"i\s+([a-z]+)(?:\s+(?:it|him|her|them|now|then|hard))?[\s.!]*", rest)
+    if not m:
+        return False
+    v = m.group(1)
+    if v in RC["echo_commit_verbs"]:
+        return True
+    if not isinstance(pending, dict):
+        return False
+    if v in RC["echo_family_verbs"].get(pending.get("family") or "", ()):
+        return True
+    return len(v) >= 4 and any(w[:4] == v[:4] for w in _WORD.findall(_norm(pending.get("text") or "")) if len(w) >= 4)
+
+
+def classify_reply(text: str, pending: dict | None = None) -> str:
+    """How a player's own words answer a pending confirmation, from a closed vocabulary (rules/agency.json reply_classes):
+    "yes" (the only class that authorises), "no", "unsure" (a hedge or a hesitant yes), "conditional" (a yes or an if with
+    something added: new content, read afresh) or "other" (a different line entirely). Ambiguity never authorises."""
+    t = _norm(text)
+    words = _WORD.findall(t)
+    if not words:
+        return "other"
+    if _SARCASM.search(t):                               # "yeah right": a no in a yes's clothes
+        return "no"
+    if _UNSURE_PHRASES.search(t) and not any(w in ("no", "nope", "nah") for w in words) \
+            and all(w in _UNSURE or w in _NEG_FILL or w in _NEG for w in _WORD.findall(_UNSURE_PHRASES.sub(" ", t))):
+        return "unsure"                                  # a hedge alone, not a hedge with a deed in the line ("not sure about the rest, I buy bread")
+    hit, rest = _yes_head(t)
+    rest = rest.strip(" ?!.,;")
+    if any(w in _NEG for w in words):                    # a negation anywhere: never a yes
+        if all(w in _NEG or w in _NEG_FILL for w in words):
+            return "no"
+        return "conditional" if hit or any(w in _COND for w in words[:3]) else "other"
+    if all(w in _UNSURE or w in _NEG_FILL for w in words) and any(w in _UNSURE for w in words):
+        return "unsure"                                  # "hmm", "maybe", "ok i guess"
+    if hit and (not rest or _echo(rest, pending)) and "?" not in t:
+        return "yes"
+    if hit and not rest:                                 # "yes?": a hesitant yes
+        return "unsure"
+    if hit or any(w in _COND for w in words[:3]):
+        return "conditional"
+    return "other"
+
+
+def is_confirmation(text: str, pending: dict | None = None) -> bool:
+    """Only a clear affirmative confirms, in the player's own words ("yes", "sure, go for it", "yeah do it", "absolutely", "👍");
+    "yes but no", "do it later", "yeah right", "yes?" or "I guess" is something else. The vocabulary is rules/agency.json."""
+    return classify_reply(text, pending) == "yes"
 
 
 # ---------- MA-004: the referee model is an untrusted proposer ----------

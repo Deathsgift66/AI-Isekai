@@ -1,0 +1,337 @@
+{
+ "_doc": "Held-out who-recognition set, written without seeing the implementation. Same scene and field semantics as cases.json.",
+ "cases": [
+  {
+   "id": "h_01",
+   "line": "attack Mathe Asbury",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_02",
+   "line": "punch mathe asbury in the face",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_03",
+   "line": "shove dea",
+   "target": "noble"
+  },
+  {
+   "id": "h_04",
+   "line": "kick dea komere",
+   "target": "noble"
+  },
+  {
+   "id": "h_05",
+   "line": "stab the noble",
+   "target": "noble"
+  },
+  {
+   "id": "h_06",
+   "line": "slap the widow",
+   "target": "widow"
+  },
+  {
+   "id": "h_07",
+   "line": "tackle the apprentice",
+   "target": "apprentice"
+  },
+  {
+   "id": "h_08",
+   "line": "grab the keepr",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_09",
+   "line": "shove the inn keeper lol",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_10",
+   "line": "punch the guard",
+   "target": "guard*"
+  },
+  {
+   "id": "h_11",
+   "line": "kick the guards",
+   "target": "guards"
+  },
+  {
+   "id": "h_12",
+   "line": "attack all the guards and then run",
+   "target": "guards"
+  },
+  {
+   "id": "h_13",
+   "prelude": [
+    "talk to the noble"
+   ],
+   "line": "hit him",
+   "target": "noble"
+  },
+  {
+   "id": "h_14",
+   "prelude": [
+    "talk to the widow"
+   ],
+   "line": "kiss her",
+   "target": "widow"
+  },
+  {
+   "id": "h_15",
+   "prelude": [
+    "talk to the innkeeper"
+   ],
+   "line": "grab them",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_16",
+   "prelude": [
+    "talk to the apprentice"
+   ],
+   "line": "trip him then run",
+   "target": "apprentice"
+  },
+  {
+   "id": "h_17",
+   "line": "steal the noble's purse",
+   "target": "noble"
+  },
+  {
+   "id": "h_18",
+   "line": "cut the widow's necklace off",
+   "target": "widow"
+  },
+  {
+   "id": "h_19",
+   "line": "grab mathe's apron",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_20",
+   "line": "bite the apprentices ear",
+   "target": "apprentice"
+  },
+  {
+   "id": "h_21",
+   "line": "punch the noble in the nose",
+   "target": "noble"
+  },
+  {
+   "id": "h_22",
+   "line": "stomp on the widows foot",
+   "target": "widow"
+  },
+  {
+   "id": "h_23",
+   "line": "pinch myself",
+   "target": "PC"
+  },
+  {
+   "id": "h_24",
+   "line": "slap me",
+   "target": "PC"
+  },
+  {
+   "id": "h_25",
+   "line": "shout at everyone to get out",
+   "addressee": "room"
+  },
+  {
+   "id": "h_26",
+   "line": "hey y'all listen up",
+   "addressee": "room"
+  },
+  {
+   "id": "h_27",
+   "line": "\"Everybody, drinks are on me!\"",
+   "addressee": "room"
+  },
+  {
+   "id": "h_28",
+   "line": "say hi to the widow",
+   "addressee": "widow"
+  },
+  {
+   "id": "h_29",
+   "line": "tell the noble i know his secret",
+   "addressee": "noble"
+  },
+  {
+   "id": "h_30",
+   "line": "ask mathe for a room",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "h_31",
+   "line": "whisper to the apprentice come closer",
+   "addressee": "apprentice"
+  },
+  {
+   "id": "h_32",
+   "line": "yell at the guards to back off",
+   "addressee": "guards"
+  },
+  {
+   "id": "h_33",
+   "line": "thank the keeper",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "h_34",
+   "line": "greet dea komere warmly",
+   "addressee": "noble"
+  },
+  {
+   "id": "h_35",
+   "line": "\"Dea, mind if I sit?\"",
+   "addressee": "noble"
+  },
+  {
+   "id": "h_36",
+   "line": "\"Mathe Asbury, a round for the room please\"",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "h_37",
+   "prelude": [
+    "talk to the widow"
+   ],
+   "line": "\"where can i find work\"",
+   "addressee": "widow"
+  },
+  {
+   "id": "h_38",
+   "prelude": [
+    "talk to the noble"
+   ],
+   "line": "what's the news",
+   "addressee": "noble"
+  },
+  {
+   "id": "h_39",
+   "prelude": [
+    "talk to the innkeeper"
+   ],
+   "line": "\"do you know the road north?\"",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "h_40",
+   "prelude": [
+    "talk to the apprentice"
+   ],
+   "line": "ask what he is doing here",
+   "addressee": "apprentice"
+  },
+  {
+   "id": "h_41",
+   "prelude": [
+    "talk to the innkeeper"
+   ],
+   "line": "tell them thanks",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "h_42",
+   "line": "tell the innkeeper the widow stole my coin",
+   "addressee": "innkeeper",
+   "mentioned": "widow"
+  },
+  {
+   "id": "h_43",
+   "line": "ask the apprentice about dea komere",
+   "addressee": "apprentice",
+   "mentioned": "noble"
+  },
+  {
+   "id": "h_44",
+   "line": "whisper to the widow that mathe waters the ale",
+   "addressee": "widow",
+   "mentioned": "innkeeper"
+  },
+  {
+   "id": "h_45",
+   "line": "i say to the noble \"the guards look nervous\"",
+   "addressee": "noble",
+   "mentioned": "guards"
+  },
+  {
+   "id": "h_46",
+   "line": "\"the apprentice seems shifty,\" i mutter to mathe",
+   "addressee": "innkeeper",
+   "mentioned": "apprentice"
+  },
+  {
+   "id": "h_47",
+   "line": "The innkeeper glares at me",
+   "actor": "other"
+  },
+  {
+   "id": "h_48",
+   "line": "the noble sneers and spits on the floor",
+   "actor": "other"
+  },
+  {
+   "id": "h_49",
+   "line": "the apprentice trips and spills ale on me",
+   "actor": "other"
+  },
+  {
+   "id": "h_50",
+   "line": "one of the guards laughs at me",
+   "actor": "other"
+  },
+  {
+   "id": "h_51",
+   "line": "dea komere bows to me",
+   "actor": "other"
+  },
+  {
+   "id": "h_52",
+   "line": "attack the scribe",
+   "none": true
+  },
+  {
+   "id": "h_53",
+   "line": "punch doli mernford",
+   "none": true
+  },
+  {
+   "id": "h_54",
+   "line": "kick the baker",
+   "none": true
+  },
+  {
+   "id": "h_55",
+   "line": "hit the smith",
+   "none": true
+  },
+  {
+   "id": "h_56",
+   "line": "grab the drover by the coat",
+   "none": true
+  },
+  {
+   "id": "h_57",
+   "line": "give the apprentice a silver coin",
+   "target": "apprentice"
+  },
+  {
+   "id": "h_58",
+   "line": "pay the innkeeper 5 gold for the ale",
+   "target": "innkeeper"
+  },
+  {
+   "id": "h_59",
+   "line": "hand the widow my handkerchief",
+   "target": "widow"
+  },
+  {
+   "id": "h_60",
+   "line": "toss the noble a coin",
+   "target": "noble"
+  }
+ ]
+}

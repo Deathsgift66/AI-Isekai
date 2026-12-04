@@ -640,5 +640,5 @@ def opening_card(game) -> str:
         lines.append(f"You left behind: {anchors['left_behind']}.")
     if anchors.get("want"):
         lines.append(f"What you want here: {anchors['want']}.")
-    lines += ["", "Say what you do in your own words. /codex shows what you know."]
+    lines += ["", "Say what you do in your own words. /help shows ideas and commands; /codex shows what you know; /confirm none stops \"are you sure?\" questions."]
     return "\n".join(lines) + "\n"

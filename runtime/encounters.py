@@ -10,6 +10,8 @@ import json
 import random
 from pathlib import Path
 
+from . import who as WHO
+
 EN = json.loads((Path(__file__).resolve().parents[1] / "rules" / "encounters.json").read_text())
 
 
@@ -45,7 +47,7 @@ def _person(w, rng, ids, role: str, spec: dict, town: str, at: int) -> dict:
     key = getattr(w, "culture", None) or "harrow"
     cult = NM.CULTURES[key] if key in NM.CULTURES else NM.derive_culture(w.seed, key)
     name = NM.NameBook(cult, f"{w.seed}:encounter:{nid}").person((w.ent(town) or {}).get("name", "road")).split()[0]   # the world's own names
-    n = {"id": nid, "type": "npc", "name": name, "short": name, "pronoun": rng.choice(["she", "he", "they"]), "tier": "extra",
+    n = {"id": nid, "type": "npc", "name": name, "short": name, "pronoun": WHO.fixed_pronoun(role, rng.choice(["she", "he", "they"])), "tier": "extra",
          "role": role, "loc": town, "home_loc": town, "status": "alive", "hp": rng.randint(*spec["hp"]),
          "routine": {"day": town, "night": town}, "met_on_road": at,
          "voice": {"fingerprint": {"sentence_len": rng.choice(["short", "medium"]), "tic": "", "whitelist": [], "sociolect_rate": 0.0}},

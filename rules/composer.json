@@ -1,0 +1,21 @@
+{
+  "_note": "Event composer, slice 1 (owner direction: events grown from world state, varied and spontaneous; quiet stretches are real). Off by default: with enabled=false the road draws from rules/encounters.json exactly as before. The projector never reads this file (not in project.REPLAY_RULES). Offline and deterministic: a grounded plan is composed only when its ingredient exists in canon, has a real source, and is not forbidden.",
+  "enabled": false,
+  "kind_scale": {"bandits": 1.0, "stranded_merchant": 1.0, "injured_traveller": 1.0, "peddler": 1.0, "pilgrims": 1.0, "wolves": 1.0},
+  "plans": {
+    "stranded": {"weight": 3.0, "motif": "need",
+                 "people": {"role": "traveller", "count": [1, 1], "hp": [4, 7], "copper": [3, 12]},
+                 "fact": "on the road into {town}, a traveller sits at the roadside, out of {item} and going no further without it; a {source} would have some"},
+    "rumour_made_flesh": {"weight": 2.0, "motif": "rumour",
+                 "people": {"role": "traveller", "count": [1, 1], "hp": [5, 8], "copper": [2, 9]},
+                 "fact": "on the road into {town}, a traveller falls into step with you and, plainly knowing who you are, brings up what is said of you in {town}: {claim}"},
+    "want_meets_pc": {"weight": 2.5, "motif": "need",
+                 "people": {"role": "messenger", "count": [1, 1], "hp": [5, 8], "copper": [1, 4]},
+                 "fact": "on the road into {town}, a messenger hurries up and says the {role} in {town} is short of {item} and would pay well for it"}
+  },
+  "motif_of": {"bandits": "danger", "wolves": "danger", "stranded_merchant": "trade", "peddler": "trade", "injured_traveller": "need", "pilgrims": "company"},
+  "history": {"motif_window_turns": 40, "cooldown_turns": 30},
+  "repetition": {"motif_penalty": 0.6, "run_penalty": 0.4, "window_events": 6, "plan_cap": 3},
+  "quiet": {"max_quiet": 0.6, "ramp_scenes": 8, "never_seen_since": 99},
+  "max_ingredients": 4
+}

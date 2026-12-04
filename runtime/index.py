@@ -88,7 +88,7 @@ TABLES = ["atom", "competitor", "entity", "alias", "descriptor", "edge", "relati
 # What a rebuild derives, as a version stamped in the index (meta `ix_version`): bump it whenever the DDL or a row builder
 # changes, so an index written by older code (a table it never filled, rows built another way) is rebuilt on open instead
 # of trusted (PER-05). 2: memory_class (Round 7) and move (PER-04) are filled for every event. 3: provenance (P2).
-IX_VERSION = 4                                           # 4: provenance rows carry the place and the actor (P0-3)
+IX_VERSION = 5                                           # 4: provenance rows carry the place and the actor (P0-3); 5: fts body notes in one sorted order
 # Meta keys that say which derivation and which store an index belongs to (`ix_version`, and `anchor`: the chain hash of
 # the turn holding the indexed seq, memory.MemoryService). Provenance, not derived rows: `checksums` leaves them out, so a
 # live index and a rebuild that has no store to bind to still compare equal.
@@ -144,7 +144,8 @@ def _descriptors(e: dict) -> list[tuple]:
 
 def _fts_rows(e: dict, prose: dict) -> tuple[tuple, tuple]:
     aliases = " ".join(a for a, *_ in _aliases(e))
-    body = " ".join(str(v) for v in prose.values()) + " " + " ".join(t for _, t in _descriptors(e))
+    body = " ".join(str(prose[k]) for k in sorted(prose, key=str)) + " " + " ".join(t for _, t in _descriptors(e))   # one order
+    # whatever order the notes were made in: the incremental index and a rebuild must hold the same text (found cycling games)
     return (e["id"], e["name"], aliases, e.get("role", "") or "", body.strip()), (e["id"], e["name"] + " " + aliases)
 
 

@@ -121,6 +121,7 @@ def test_a_bare_mass_object_is_asked_and_yes_does_it():
     ("I bake bread." was the example until baking became a craft from the recipe book, owner ruling 2026-11-23: it is a
     deed with its own needs, flour and an oven; see test_soak_findings.test_baking_is_a_craft_with_flour_and_an_oven.)"""
     g = talked("ag1-bake")
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
     seq0 = g.state["seq"]
     r = g.play("I weave cloth.")
     assert r.kind == "clarify", r.text

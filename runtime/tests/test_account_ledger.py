@@ -540,10 +540,28 @@ def test_crash_between_commit_and_settle_charges_once(tmp_path, monkeypatch):
     assert sum(r["tokens"] for r in acct2.export()) == meter(g2.store)["tokens"] > 0     # tokens claimed once, too
 
 
-def test_a_commit_the_account_never_saw_is_billed_by_reconciliation(tmp_path):
+class _CampaignClock:
+    """The campaign store's time.time() read from the account's controlled clock, so a request started "now" falls in the
+    account's billing month whatever the real date is (the test failed on the first day of a real month, 2026-12-01)."""
+
+    def __init__(self, clock: Clock):
+        self.clock = clock
+
+    def __getattr__(self, name):
+        import time as _time
+        return getattr(_time, name)
+
+    def time(self) -> float:
+        return self.clock.t.timestamp()
+
+
+def test_a_commit_the_account_never_saw_is_billed_by_reconciliation(tmp_path, monkeypatch):
     """No lost charge: a campaign commit whose settlement never happened (a zombie writer, a missed hook) is found by
     the scan of committed campaign requests and billed exactly once."""
-    acct = account(tmp_path)
+    clock = Clock()
+    monkeypatch.setattr(ST, "time", _CampaignClock(clock))   # one controlled clock for the account and the campaign
+    monkeypatch.setattr(ACC, "time", _CampaignClock(clock))
+    acct = account(tmp_path, clock=clock)
     g = campaign("zmb")
     cid = acct.attach(g)
     g.play(AI_TURN, "req-unseen")                                       # straight to the engine, no account wrapper

@@ -133,13 +133,30 @@ def culture(name_or_spec: str | dict) -> dict:
 TRADES = ["Smith", "Cooper", "Fletcher", "Miller", "Weaver", "Tanner", "Carter", "Mason", "Fisher", "Baker"]
 
 
+# A given name is matched in text as a word (memory, name masking, address): one that is also a common small word of
+# English ("The Malham", "Dad Unton", found cycling games) turns every "the" or "dad" into that person.
+NOT_A_NAME = frozenset("""the and but not nor for yet you your his her him its our they them this that then than there
+    who what when where why how all any are was were has had have can may might must will shall did does done one two
+    off out per via yes now new old own sir mam mum mom dad pop papa mama son kin man men boy lad lass gal guy bro sis
+    wife aunt uncle nan gran lord lady king dame sire god gods hey hello hi bye see say said ask yes nay aye""".split())
+
+
+def _not_a_word(w: str) -> str:
+    """A name that is a common word, changed without drawing again (the shared stream, and every name after this one in
+    the world, stay exactly as they were): "The" -> "Thea", "Dad" -> "Dada"."""
+    for tail in ("a", "o", "is", "an", "el"):
+        if (w + tail).lower() not in NOT_A_NAME:
+            return w + tail
+    return w + "ael"
+
+
 def given_name(rng: random.Random, culture: dict) -> str:
     lo, hi = culture["given_syllables"]
     for _ in range(20):
         w = word(rng, culture, rng.randint(lo, hi))
         if 3 <= len(w) <= 10:
-            return w
-    return w
+            return _not_a_word(w) if w.lower() in NOT_A_NAME else w
+    return _not_a_word(w) if w.lower() in NOT_A_NAME else w
 
 
 def surname(rng: random.Random, culture: dict, parent_given: str | None = None) -> str:
@@ -163,7 +180,15 @@ def place_name(rng: random.Random, culture: dict) -> str:
 # ---------- collision detection ----------
 
 def levenshtein(a: str, b: str, cap: int = 2) -> int:
-    """Edit distance, early-exiting with cap+1 once the distance must exceed `cap`."""
+    """Edit distance, or cap+1 for any distance over `cap`."""
+    try:
+        from rapidfuzz.distance import Levenshtein
+    except ImportError:
+        return _levenshtein_py(a, b, cap)
+    return Levenshtein.distance(a, b, score_cutoff=cap)
+
+
+def _levenshtein_py(a: str, b: str, cap: int = 2) -> int:
     if abs(len(a) - len(b)) > cap:
         return cap + 1
     prev = list(range(len(b) + 1))
@@ -174,7 +199,7 @@ def levenshtein(a: str, b: str, cap: int = 2) -> int:
         if min(cur) > cap:
             return cap + 1
         prev = cur
-    return prev[-1]
+    return min(prev[-1], cap + 1)
 
 
 def _deletions(s: str, depth: int = 2) -> set[str]:

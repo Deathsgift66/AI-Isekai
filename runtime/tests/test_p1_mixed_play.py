@@ -37,7 +37,34 @@ a midwife with remedies, ...) trade through the days on the town's tick. No row'
 State hashes (all 180 rows) were regenerated on 2026-11-26 for the P0 performance fix (project.apply copies a person's
 row on first touch instead of every row per event): project.py is replay code, so rules_version changed (4653d758e2d8 to
 c06ddb9291bc) and every event row in the state carries it. Accepted only because with that one string set back, every
-row's state hash equals the base, and its result kind, event kinds, events hash and shown text are unchanged."""
+row's state hash equals the base, and its result kind, event kinds, events hash and shown text are unchanged.
+
+Twelve rows' text was updated on 2026-11-30 for the short-wait wording (rules/variety.json `wait_same`: a wait that stays
+in one part of the day no longer says "Morning comes."); kinds, events and state hashes unchanged.
+
+Three rows (row 15, "I give the stallholder 1 copper.") were updated on 2026-11-30 for the gift reply (rules/realiser.json
+`acknowledge_gift`: a gift is thanked, not met with "I see."): the utterance event's text and the shown text changed; event
+kinds, act, every other payload field and every state hash are unchanged.
+
+Three rows (row 24, "I go to the docks.") had their text updated on 2026-11-30: a move to a place that does not exist no longer
+echoes "You go to the docks." before "You know of no such place from here."; nothing else changed.
+
+Rows 42 and 44 (a caught pickpocket and the purchase after it) had their text updated on 2026-12-01: a bystander who sees
+the PC caught stealing now reacts in the scene (a narration beat only), and the next row's ambient line shifted with it;
+kinds, events and state hashes are unchanged.
+
+Rows 8, 14 and 56 of p1-mix-a were updated on 2026-12-01: an opener ("One thing:") lowered the pronoun in "I've" to
+"i've"; the only difference in the utterance event and the shown text is that capital I (voice.lower_start).
+
+State hashes were regenerated on 2026-12-02 for role pronouns fixed at creation (owner direction: a widow is "she", a
+fisherman "he"; the draw is still made, so the random stream is unchanged). Accepted only because with who.fixed_pronoun
+returning the drawn pronoun every row of all three seeds equals the previous base exactly, and with it on every row's
+result kind, event kinds, events hash and shown text are unchanged; only the stored pronoun in the state differs.
+
+State hashes (all 180 rows) were regenerated on 2026-12-04 for goods set down at a roadside camp (project.py accepts the
+PC's open roadside location as where they stand): project.py is replay code, so rules_version changed (c06ddb9291bc to
+53bee9f50d0d). Accepted only because with that one string set back, every row of all three seeds equals the base exactly,
+and with it every row's result kind, event kinds, events hash and shown text are unchanged."""
 import hashlib
 import json
 from pathlib import Path

@@ -135,8 +135,12 @@ def test_townsfolk_met_later_are_given_a_people_in_the_same_turn():
 
 
 def _force(monkeypatch, role, sp):
-    real = PEOP.draw
+    real, real_grown = PEOP.draw, PEOP.grown_draw
     monkeypatch.setattr(PEOP, "draw", lambda seed, npc_id, r, port, counts: (sp, None) if r == role else real(seed, npc_id, r, port, counts))
+    # the forced people stands even where the grown redraw would replace it (the redraw keeps a working adult grown by their
+    # people; these tests need the forced people itself, whatever the role's age)
+    monkeypatch.setattr(PEOP, "grown_draw", lambda seed, npc_id, r, port, counts, age: (sp, None) if r == role
+                        else real_grown(seed, npc_id, r, port, counts, age))
 
 
 def test_a_hidden_kind_is_never_shown_to_the_narrator_or_in_the_codex(monkeypatch):

@@ -1,0 +1,496 @@
+{
+ "summary": {
+  "model": "Phi-4-mini-instruct-Q4_K_M",
+  "style": "talker",
+  "turns": 15,
+  "paths": {
+   "event_fallback": 9,
+   "model": 3,
+   "sentence_dropped": 1,
+   "auto_fixed": 1,
+   "texture_dropped": 1
+  },
+  "block_kinds": {
+   "multiple_stops": 2,
+   "pc_action_unrequested": 6,
+   "beat_missing": 4,
+   "deed_unsupported": 2,
+   "meta_leak": 3,
+   "stop_not_last": 5,
+   "claim_unsupported": 1,
+   "pc_emotion": 1,
+   "unknown_beat": 1
+  },
+  "errors": 0,
+  "leak_turns": 3,
+  "calls": 29,
+  "failed_calls": 6,
+  "by_purpose": {
+   "narration": 17,
+   "repair": 5,
+   "regenerate": 7
+  },
+  "narr_mean_s": 20.1,
+  "narr_out_tok_mean": 88.8,
+  "narr_max_tokens_stops": 0,
+  "turn_mean_s": 42.9,
+  "slop": {
+   "words": 167,
+   "slop_words_per_1k": 0.0,
+   "slop_trigrams_per_1k": 0.0,
+   "not_but_per_1k": 0.0,
+   "top_words": [],
+   "top_trigrams": []
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "line": "go to Titon Market",
+   "path": "event_fallback",
+   "blocks": [
+    "multiple_stops",
+    "pc_action_unrequested"
+   ],
+   "err": null,
+   "secs": 123.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 25.8,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1559,
+     "out": 134
+    },
+    {
+     "purpose": "repair",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "repair",
+     "s": 18.35,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1609,
+     "out": 102
+    },
+    {
+     "purpose": "regenerate",
+     "s": 19.09,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1590,
+     "out": 102
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Market.\n\nReaching Titon Market in the morning in fog, you find flat grey light with no shadows in it. Your eye goes to a tally board scratched with old prices. The stallholder is straightening a tray of wares nearby."
+  },
+  {
+   "i": 1,
+   "line": "say \"Good to meet you.\" to the apprentice",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 20.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 20.13,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1608,
+     "out": 89
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the apprentice, \"Good to meet you.\" The apprentice's greeting cuts through the morning stillness, a brief tap of the counter as she speaks.\n\nThe apprentice, Norndal, nods to you with a quick, efficient greeting. \"Norndal. Can't stop. The sweeping won't wait.\"\n\nHer fingertips tap the counter twice, a brief moment before she returns to her sweeping."
+  },
+  {
+   "i": 2,
+   "line": "go to The Hollow Lamp",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "deed_unsupported",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 56.3,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 27.57,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1628,
+     "out": 124
+    },
+    {
+     "purpose": "regenerate",
+     "s": 28.61,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1731,
+     "out": 161
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You go to The Hollow Lamp.\n\nThe Hollow Lamp, familiar now. Close by, the innkeeper is wiping down the counter."
+  },
+  {
+   "i": 3,
+   "line": "go to Titon Docks",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "deed_unsupported",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 60.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "The narrator could not be reached, so nothing happened: your action was not taken, no time passed and nothing was used from your allowance. Send it again to retry; looking around, waiting and checking your things work without the narrator."
+  },
+  {
+   "i": 4,
+   "line": "ask the midwife \"where do you go when you are tired of it?\"",
+   "path": "sentence_dropped",
+   "blocks": [
+    "claim_unsupported"
+   ],
+   "err": null,
+   "secs": 60.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 15.63,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1656,
+     "out": 51
+    },
+    {
+     "purpose": "repair",
+     "s": 29.04,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1782,
+     "out": 156
+    },
+    {
+     "purpose": "regenerate",
+     "s": 15.18,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1735,
+     "out": 83
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the midwife, \"Where do you go when you are tired of it?\" The air smells of stew and spilled ale from the kitchen, mingling with the scent of freshly cut herbs.\n\nA small pot of stew bubbles gently on the hearth behind the counter."
+  },
+  {
+   "i": 5,
+   "line": "go to Titon Square",
+   "path": "event_fallback",
+   "blocks": [
+    "pc_action_unrequested"
+   ],
+   "err": null,
+   "secs": 67.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 15.78,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1796,
+     "out": 89
+    },
+    {
+     "purpose": "repair",
+     "s": 2.5,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1879,
+     "out": 6
+    },
+    {
+     "purpose": "regenerate",
+     "s": 19.25,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1832,
+     "out": 111
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nA colourless, even light, and Titon Square comes into view in fog. Nearby, cobbles laid in rings. You see the crier ringing a hand bell."
+  },
+  {
+   "i": 6,
+   "line": "say \"I lost something I cannot get back.\" to the bodyguard",
+   "path": "event_fallback",
+   "blocks": [
+    "pc_action_unrequested"
+   ],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": false,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 7,
+   "line": "ask the bodyguard \"what happened here last week?\"",
+   "path": "event_fallback",
+   "blocks": [
+    "pc_action_unrequested"
+   ],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": false,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 8,
+   "line": "ask the crier \"have you seen anything strange lately?\"",
+   "path": "auto_fixed",
+   "blocks": [],
+   "err": null,
+   "secs": 18.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 18.65,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1758,
+     "out": 78
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the crier, \"Have you seen anything strange lately?\"\n\n\"Bless you for asking. A proclamation, you know how it goes.\" He sighs. \"Has heard nothing about that.\" \"The speaker's last words: end on their line, nothing narrated after it ([stop]).\""
+  },
+  {
+   "i": 9,
+   "line": "go to River Gate",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 20.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 19.9,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1689,
+     "out": 83
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to River Gate.\n\nThe fog is a flat grey blanket, heavy and unbroken. A single, low, hollow sound carries across the distance.\n\nThe chill bites at your skin, a constant reminder of the morning's chill.\n\nA heavy bar propped against the wall creaks as the gate warden checks a cart at the gate."
+  },
+  {
+   "i": 10,
+   "line": "say \"Tell me something nobody else would.\" to the gate warden",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 44.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 14.36,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1643,
+     "out": 84
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the gate warden, \"Tell me something nobody else would.\"\n\nYou approach the gate warden, who taps the counter twice, a bored shuffle following.\n\nThe chill bites at your skin.\n\n\"Aye. The gate. That's the whole of it.\" A pause, with nobody prompting you.\n\nYou stand there, waiting for your turn."
+  },
+  {
+   "i": 11,
+   "line": "go to Titon Square",
+   "path": "event_fallback",
+   "blocks": [
+    "pc_action_unrequested",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 69.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 28.54,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1743,
+     "out": 121
+    },
+    {
+     "purpose": "repair",
+     "s": 14.56,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1830,
+     "out": 78
+    },
+    {
+     "purpose": "regenerate",
+     "s": 26.14,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1795,
+     "out": 150
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nTiton Square, familiar now. Not far off, the crier is rehearsing the day's news under their breath."
+  },
+  {
+   "i": 12,
+   "line": "ask the merchant about strangers",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "multiple_stops",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 39.9,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 13.9,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1737,
+     "out": 62
+    },
+    {
+     "purpose": "regenerate",
+     "s": 25.84,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1777,
+     "out": 147
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You ask the merchant about strangers.\n\n\"That I recall: The crier said to you: 'Oh, now, one thing: i've heard nothing about that, lad.'\""
+  },
+  {
+   "i": 13,
+   "line": "ask the crier about work",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 23.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 23.58,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1791,
+     "out": 89
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the crier about work.\n\nThe crier's voice carries over the morning bustle, casual and dismissive. \"Bless you for asking. A proclamation, you know how it goes. I've heard nothing about that; keeps to his own work and hears little.\"\n\nHe shrugs, returning to his notice board."
+  },
+  {
+   "i": 14,
+   "line": "say \"Is there anything you are afraid of?\" to the merchant",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "pc_action_unrequested",
+    "pc_emotion",
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 39.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 17.77,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1778,
+     "out": 62
+    },
+    {
+     "purpose": "regenerate",
+     "s": 21.5,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1846,
+     "out": 118
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the merchant, \"Is there anything you are afraid of?\"\n\n\"I have heard nothing about that, friend.\""
+  }
+ ]
+}

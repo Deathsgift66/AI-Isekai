@@ -412,8 +412,9 @@ def _read(raw: str, names) -> Delivery:
         if r is None:
             continue
         feats["dialect_or_shorthand"] = feats.get("dialect_or_shorthand", 0) + 1
-        if r == "":
-            t.kind, t.canonical = "filler", ""
+        if r == "" or (k and first and nxt is None and (SL.entry(low) or {}).get("kind") == "shorthand"
+                       and not re.search(r"[A-Za-z0-9]", raw[t.end:])):
+            t.kind, t.canonical = "filler", ""          # "I sharpen my knife. tbh": a shorthand standing alone after the line is a tag, no sentence of it
             continue
         t.canonical = r[:1].upper() + r[1:] if t.raw[:1].isupper() and first else r
     # a filler takes its commas with it ("I, um, give" -> "I give"; "uh, I give" -> "I give"; "him — uh, I mean" -> "him — I mean")

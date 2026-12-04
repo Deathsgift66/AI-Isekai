@@ -127,6 +127,7 @@ def f_framework(sessions: list[dict]) -> dict | None:
 
 def run(seeds, styles, turns_override: int | None, save_dir: Path | None) -> dict:
     from benchmarks.quality import session as SS
+    from benchmarks.quality import slop as SL
     sessions = []
     for style in styles:
         for seed in seeds:
@@ -136,12 +137,13 @@ def run(seeds, styles, turns_override: int | None, save_dir: Path | None) -> dic
                 save_dir.mkdir(parents=True, exist_ok=True)
                 (save_dir / f"{style}.{seed}.json").write_text(json.dumps(sess, sort_keys=True))
             sessions.append({"seed": seed, "style": style, "turns": sess["turns"], "pc": sess["pc"], "entities": sess["entities"],
-                             "metrics": MX.compute(sess)})
+                             "metrics": MX.compute(sess), "slop": SL.slop(sess)})
     by_style = {st: aggregate([s for s in sessions if s["style"] == st]) for st in styles}
     overall = aggregate(sessions)
     return {"label": LABEL, "metrics_version": MX.METRICS_VERSION, "commit": commit_id(), "seeds": list(seeds), "styles": list(styles),
             "turns": {st: (turns_override or TURNS[st]) for st in styles}, "overall": overall, "by_style": by_style,
             "f_framework": f_framework(sessions),
+            "slop_words_per_1k": [s["slop"]["slop_words_per_1k"] for s in sessions],
             "sessions": [{k: v for k, v in s.items() if k not in ("turns", "entities", "pc")} for s in sessions]}
 
 

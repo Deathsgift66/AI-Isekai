@@ -108,7 +108,15 @@
       "laid": ["lie", "rest", "lower", "lay", "put", "bury", "sleep"],
       "corpse": ["corpse", "remains", "carcass", "cadaver"],
       "handle": ["carry", "bear", "drag", "pull", "haul", "lay", "wrap", "lower", "cart", "find", "burn", "bury", "fish"],
-      "violent": ["beat", "kick", "club", "whip", "flog", "trample", "batter", "stab", "burn", "crush", "stone"]
+      "violent": ["beat", "kick", "club", "whip", "flog", "trample", "batter", "stab", "burn", "crush", "stone"],
+      "signs": {
+        "_doc": "Death told without the word (priority 4): the signs of a body, in four groups. A person bound to a sentence that gives an explicit stopped breath or pulse, or two different groups (stillness, vacant eyes, cold body), is dead; a sleeping, snoring or drunk person (`alive`) is not, nor is stillness or a glassy stare alone.",
+        "still": ["lies still", "lay still", "lies motionless", "lay motionless", "lies unmoving", "lies limp", "motionless", "unmoving", "does not stir", "doesn't stir"],
+        "vacant": ["glassy-eyed", "glassy eyes", "unseeing eyes", "sightless", "sightlessly", "stares at nothing", "staring at nothing", "stare at nothing", "unblinking eyes", "vacant eyes", "empty eyes", "eyes are empty", "eyes wide and empty"],
+        "cold": ["gone cold", "grown cold", "cold to the touch", "waxen", "cold and pale", "pale and cold", "cold and stiff", "stiff and cold", "gone grey", "gone gray"],
+        "breath": ["not breathing", "no longer breathing", "no breath", "no pulse", "no heartbeat", "does not breathe", "doesn't breathe", "chest does not rise", "chest doesn't rise", "chest is still", "chest still", "chest lies still", "breath gone", "breath has gone", "breath has stopped", "no longer breathes", "chest no longer rises", "chest does not move", "chest not rising"],
+        "alive": ["snore", "snores", "snoring", "asleep", "sleep", "sleeps", "sleeping", "dozes", "dozing", "drunk", "drunkenly", "breathes", "stirs", "mutters", "murmurs", "pretending", "pretends", "feigning", "feigns", "faking", "fakes", "playing", "tiredness", "weariness"]
+      }
     },
     "injury": {
       "_doc": "Injury predicates by lemma and rank (1 bruise, 2 wound, 3 grave), bound to a body part's owner or to a person (continuity._injury_hits). A damage verb followed by a particle ('breaks into a smile', 'cuts in', 'snaps at') is phrasal, not damage.",
@@ -125,6 +133,10 @@
       "covering": ["blood", "gore", "red"]
     },
     "possession": ["your purse", "you have", "you carry", "you hold", "in your purse", "on you", "you've got", "you still have"],
+    "coin_verbs": ["slap", "slaps", "slapped", "slam", "slams", "drop", "drops", "dropped", "toss", "tosses", "tossed", "flip", "flips", "flipped", "fling", "flings", "press", "presses", "slide", "slides", "push", "pushes", "hand", "hands", "give", "gives", "gave", "pay", "pays", "paid", "spend", "spends", "owe", "owes", "charge", "charges", "cost", "costs", "count", "counts", "place", "places", "set", "sets", "lay", "lays", "put", "puts", "pass", "passes", "offer", "offers", "take", "takes", "pocket", "pockets", "palm", "palms", "demand", "demands", "ask", "asks", "want", "wants", "wager", "bet", "bribe", "tip", "tips", "buy", "buys", "sell", "sells", "sold", "bought"],
+    "coin_seen_verbs": ["gleam", "gleams", "glint", "glints", "glitter", "glitters", "shine", "shines", "lie", "lies", "lay", "sit", "sits", "rest", "rests", "winks", "glimmer", "glimmers", "sparkle", "sparkles", "shimmer", "shimmers", "catches", "caught", "buried", "half-buried", "stuck", "embedded"],
+    "coin_purse_words": ["belt", "purse", "pocket", "pouch", "pat", "pats", "jingle", "jingles"],
+    "coin_scenery":"A single coin named with an article (value one) and no verb of money moving in the sentence is an object seen or lying about ('a silver coin gleams in a puddle'): a sight, not a sum. A sum that is exactly what the purse holds is the purse described, not earned money.",
     "history_doc": "A spoken line that tells history (a past-time anchor) and names a title, a death, a war or a disaster that nothing the speaker knows supports is testimony with no basis (speech_unfounded).",
     "history_anchor": "\\b(?:the (?:year|winter|summer|spring|autumn|day|night|season|time)s? (?:that |when |of |before |after |the )|(?:\\w+ )?(?:years?|winters?|summers?|seasons?|generations?|springs?|autumns?) (?:back|ago|since|before)|ago\\b|back when|in the days of|long ago|last (?:spring|winter|summer|autumn|year|month|week|season)\\b|when i was (?:a |young|little))",
     "history_markers": ["king", "queen", "duke", "duchess", "lord", "lady", "baron", "baroness", "count", "countess", "earl", "prince", "princess", "emperor", "empress", "mayor", "reeve", "bishop", "captain", "general", "warlord", "chieftain", "steward", "regent",

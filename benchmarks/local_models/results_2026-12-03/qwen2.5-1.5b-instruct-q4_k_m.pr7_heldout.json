@@ -1,0 +1,538 @@
+{
+ "summary": {
+  "reader": "pr7",
+  "model": "qwen2.5-1.5b-instruct-q4_k_m",
+  "score": {
+   "partial": 13,
+   "wrong": 9,
+   "correct": 14
+  },
+  "model_calls": 22,
+  "failed_calls": 0,
+  "mean_call_s": 7.79
+ },
+ "rows": [
+  {
+   "w": "where",
+   "line": "I hide behind the market stalls",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.99,
+     "ok": true,
+     "in": 1157,
+     "out": 70,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I hide behind the market stalls\"],\n  \"act\": \"hide\",\n  \"targets\": [\"NPC-000001\", \"LOC-000002\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "meet Ald by the gate at dusk",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 6.6,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 6.21,
+     "ok": true,
+     "in": 570,
+     "out": 57,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I meet Ald by the gate at dusk\"],\n  \"act\": \"sell\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "I wait outside the forge until Meldte comes out",
+   "score": "wrong",
+   "verdict": "needless clarification",
+   "kind": "clarify",
+   "secs": 7.2,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 6.85,
+     "ok": true,
+     "in": 487,
+     "out": 78,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I wait outside Geasgre's Forge until Meldte comes out\"],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000010\", \"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "go to wherever Ald went",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 8.2,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 7.78,
+     "ok": true,
+     "in": 568,
+     "out": 66,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I go to The Old Wheel\", \"I say hello to Ald Bostead\"],\n  \"act\": \"search\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "tomorrow morning I head to the graveyard",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "clarify",
+   "secs": 10.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.81,
+     "ok": true,
+     "in": 485,
+     "out": 112,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I head to the graveyard tomorrow morning\"],\n  \"act\": \"search\",\n  \"targets\": [\"NPC-000010\", \"LOC-000006\"],\n  \"strength\": \"wishing\",\n  \"addressee\": \"NPC-000010\",\n  \"amount\": 0,\n  \"words\": \"I head to the graveyard tomorrow morning\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "after I eat, I go to the bathhouse",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.5,
+   "calls": []
+  },
+  {
+   "w": "when",
+   "line": "wait until the market closes, then go to the gate",
+   "score": "wrong",
+   "verdict": "needless clarification",
+   "kind": "clarify",
+   "secs": 11.6,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 11.25,
+     "ok": true,
+     "in": 27,
+     "out": 147,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I wait until the market closes, then go to the gate\"],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000001\", \"LOC-000002\", \"LOC-000003\", \"LOC-000004\"],\n  \"strength\": \"wishing\",\n  \"addressee\": \"NPC-000001\",\n  \"object\": \"20 copper\",\n  \"how\": \"wait\",\n  \"when\": \"market closes\",\n  \"unknown\": [\"unknown\"]\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "before Ald leaves, give him two copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 7.4,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 7.01,
+     "ok": true,
+     "in": 571,
+     "out": 63,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I give 2 copper to Ald Bostead\"],\n  \"act\": \"sell\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "why",
+   "line": "I give Ald two copper so he keeps quiet about me",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.5,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "I go to the forge to buy a knife",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "ask Ald about the graveyard because I heard screams there",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 8.7,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 8.21,
+     "ok": true,
+     "in": 26,
+     "out": 105,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I ask Ald about the graveyard because I heard screams there.\"],\n  \"act\": \"search\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\",\n  \"addressee\": \"NPC-000001\",\n  \"amount\": 0,\n  \"words\": \"I ask Ald about the graveyard because I heard screams there.\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "how",
+   "line": "I quietly slip two copper into Ald's hand",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.6,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I pry open the chest with my knife",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "clarify",
+   "secs": 7.3,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 6.84,
+     "ok": true,
+     "in": 484,
+     "out": 61,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I pry open the chest with my knife\"],\n  \"act\": \"wait\",\n  \"targets\": [\"LOC-000002\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "how",
+   "line": "carefully I walk to the gate, keeping to the shadows",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "Ald gave me a coin yesterday, didn't he?",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 9.4,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 8.92,
+     "ok": true,
+     "in": 573,
+     "out": 91,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I say hello to Ald.\", \"Ald gave me a coin yesterday, didn't they?\"],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"reporting\",\n  \"when\": \"yesterday\",\n  \"unknown\": [\"Ald\"]\n}"
+    }
+   ]
+  },
+  {
+   "w": "who",
+   "line": "tell Meldte that Ald stole her ring",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 9.8,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.39,
+     "ok": true,
+     "in": 486,
+     "out": 93,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I tell Meldte that Ald stole her ring\"],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\", \"NPC-000010\"],\n  \"strength\": \"reporting\",\n  \"addressee\": \"NPC-000001\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "who",
+   "line": "the old smith told me to come back later, so I leave",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "I let Meldte go first and follow her to the market",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 9.2,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 8.75,
+     "ok": true,
+     "in": 29,
+     "out": 123,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I let Meldte go first and follow her to the market\"],\n  \"act\": \"search\",\n  \"targets\": [\"NPC-000010\", \"LOC-000003\"],\n  \"strength\": \"trying\",\n  \"addressee\": \"NPC-000010\",\n  \"amount\": 0,\n  \"words\": \"I let Meldte go first and follow her to the market\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "what",
+   "line": "give Ald the cheaper of my two coins",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "what",
+   "line": "hand him the thing I bought earlier",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 7.5,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 7.08,
+     "ok": true,
+     "in": 570,
+     "out": 64,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I give the cracked phone to Ald Bostead\"],\n  \"act\": \"give\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "I ask Ald what he saw at the gate last night",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 6.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 5.69,
+     "ok": true,
+     "in": 27,
+     "out": 81,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I ask Ald what they saw at the gate last night\"],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\",\n  \"addressee\": \"NPC-000001\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "I sit down at the table by the fire",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "where",
+   "line": "I walk over to the gate and wait there",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 11.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.6,
+     "ok": true,
+     "in": 485,
+     "out": 119,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I wait at the gate\"],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000010\", \"LOC-000004\"],\n  \"strength\": \"wishing\",\n  \"addressee\": \"ITM-000001\",\n  \"amount\": 0,\n  \"when\": \"now\",\n  \"unknown\": [\"the gate\"]\n}"
+    }
+   ]
+  },
+  {
+   "w": "condition",
+   "line": "once Meldte has gone, I give Ald three copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 0.5,
+   "calls": []
+  },
+  {
+   "w": "when",
+   "line": "at noon I go to the market",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "clarify",
+   "secs": 5.6,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 5.24,
+     "ok": true,
+     "in": 24,
+     "out": 75,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I go to the market at noon\"],\n  \"act\": \"search\",\n  \"targets\": [\"LOC-000003\"],\n  \"strength\": \"doing\",\n  \"how\": \"I go to the market at noon\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "why",
+   "line": "I head to the market to sell my phone",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "I give Meldte a copper because she looks hungry",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I slowly walk to the graveyard",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I give Meldte one copper with a smile",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "Meldte says Ald cheated her",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 4.9,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 4.57,
+     "ok": true,
+     "in": 23,
+     "out": 65,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I say to Ald, 'Ald cheated me.'\"],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"reporting\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "what",
+   "line": "I give Ald the shiny thing in my pocket",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "condition",
+   "line": "if Ald is honest, I pay him two copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 7.3,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 6.87,
+     "ok": true,
+     "in": 573,
+     "out": 56,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I pay Ald two copper\"],\n  \"act\": \"sell\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "condition",
+   "line": "unless the gate is shut, I go to the gate",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 6.7,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 6.38,
+     "ok": true,
+     "in": 488,
+     "out": 60,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I go to the gate\"],\n  \"act\": \"attack\",\n  \"targets\": [\"NPC-000010\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "I ask Meldte where the forge is",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 8.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 7.63,
+     "ok": true,
+     "in": 25,
+     "out": 104,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I ask Meldte where the forge is\"],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000010\"],\n  \"strength\": \"reporting\",\n  \"addressee\": \"NPC-000010\",\n  \"amount\": 0,\n  \"words\": \"I ask Meldte where the forge is\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "who runs the forge, Ald?",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.7,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 11.18,
+     "ok": true,
+     "in": 569,
+     "out": 107,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I say hello to Ald.\", \"Ald says, 'Call me Ald, lad.' Somewhere behind the innkeeper a door bangs shut.\"],\n  \"act\": \"search\",\n  \"targets\": [\"NPC-000010\", \"NPC-000001\"],\n  \"strength\": \"trying\",\n  \"addressee\": \"NPC-000001\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "coordination",
+   "line": "I pay Ald two copper and head out to the market",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 5.8,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 5.05,
+     "ok": true,
+     "in": 27,
+     "out": 64,
+     "text": "{\n  \"mode\": \"speech\",\n  \"lines\": [\"I pay Ald two copper and head out to the market\"],\n  \"act\": \"sell\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  }
+ ]
+}

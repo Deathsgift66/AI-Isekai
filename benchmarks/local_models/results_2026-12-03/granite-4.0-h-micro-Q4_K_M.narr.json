@@ -1,0 +1,453 @@
+{
+ "summary": {
+  "model": "granite-4.0-h-micro-Q4_K_M",
+  "style": "talker",
+  "turns": 15,
+  "paths": {
+   "shipped_with_style_findings": 2,
+   "model": 6,
+   "event_fallback": 2,
+   "regenerated": 4,
+   "sentence_dropped": 1
+  },
+  "block_kinds": {
+   "stop_not_last": 6,
+   "unknown_beat": 5,
+   "speech_in_silent_beat": 3
+  },
+  "errors": 0,
+  "leak_turns": 0,
+  "calls": 20,
+  "failed_calls": 0,
+  "by_purpose": {
+   "narration": 13,
+   "regenerate": 6,
+   "repair": 1
+  },
+  "narr_mean_s": 17.2,
+  "narr_out_tok_mean": 111.8,
+  "narr_max_tokens_stops": 0,
+  "turn_mean_s": 24.7,
+  "slop": {
+   "words": 701,
+   "slop_words_per_1k": 17.12,
+   "slop_trigrams_per_1k": 0.0,
+   "not_but_per_1k": 0.0,
+   "top_words": [
+    [
+     "acrid",
+     2
+    ],
+    [
+     "mingling",
+     2
+    ],
+    [
+     "tousled",
+     2
+    ],
+    [
+     "bustling",
+     1
+    ],
+    [
+     "imperceptible",
+     1
+    ],
+    [
+     "narrowing",
+     1
+    ],
+    [
+     "swirling",
+     1
+    ],
+    [
+     "tremor",
+     1
+    ],
+    [
+     "wavering",
+     1
+    ]
+   ],
+   "top_trigrams": []
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "line": "go to Titon Market",
+   "path": "shipped_with_style_findings",
+   "blocks": [],
+   "err": null,
+   "secs": 26.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 26.47,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1579,
+     "out": 123
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Market.\n\nReaching Titon Market in the morning in fog, you find flat grey light with no shadows in it. Your eye goes to a tally board scratched with old prices. The stallholder is straightening a tray of wares nearby.\n\nThe fog hangs heavy in the air, a thin veil between you and the world.\n\nThe air is cool and damp, carrying the scent of straw and the faintest hint of metal from the blacksmith's shop down the lane.\n\nYou stand there, taking in the scene."
+  },
+  {
+   "i": 1,
+   "line": "say \"Good to meet you.\" to the apprentice",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 13.6,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 13.52,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1640,
+     "out": 94
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the apprentice, \"Good to meet you.\"\n\nThe apprentice turns their head slightly, eyes narrowing as they process your greeting. The scent of freshly ground grain fills the air, mingling with the musty smell of the stall boards beneath your feet.\n\nThe apprentice's voice is sharp, like the edge of a newly honed blade.\n\nThey respond without hesitation, their attention never wavering from the task at hand.\n\n(The name given is Norndal.)"
+  },
+  {
+   "i": 2,
+   "line": "go to The Hollow Lamp",
+   "path": "event_fallback",
+   "blocks": [
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 40.1,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 20.47,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1644,
+     "out": 144
+    },
+    {
+     "purpose": "regenerate",
+     "s": 19.54,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1671,
+     "out": 146
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to The Hollow Lamp.\n\nThe Hollow Lamp, familiar now. Close by, the innkeeper is wiping down the counter."
+  },
+  {
+   "i": 3,
+   "line": "go to Titon Docks",
+   "path": "regenerated",
+   "blocks": [
+    "speech_in_silent_beat",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 39.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 15.67,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1614,
+     "out": 104
+    },
+    {
+     "purpose": "regenerate",
+     "s": 23.58,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1653,
+     "out": 194
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Docks.\n\nYou reach Titon Docks in the morning, in fog. The air is cool, a thin veil of moisture hanging heavy. The colourless light of dawn barely breaks through the mist. A stone quay stretches out before you, its surface roughened by years of waves. Iron rings hang from the quay, waiting for ropes to secure the boats. At the far end, a ferryman is coiling rope, his grey hair catching the faint light.\n\nThe fog rolls and breaks, each gust sending a whisper of cool air past your face.\n\nThe air smells of salt, tar, and the faint scent of fish from the boats. You can hear the dista"
+  },
+  {
+   "i": 4,
+   "line": "ask the ferryman \"where do you go when you are tired of it?\"",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 13.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 13.09,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1646,
+     "out": 90
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the ferryman, \"Where do you go when you are tired of it?\"\n\nThe ferryman notices you standing on the quay and nods towards the boats bobbing in the foggy water.\n\nThe salty sea breeze stings your cheeks, mixing with the acrid tang of tar and fish rot.\n\nThe ferryman\u2019s grey hair is tousled by the wind as they focus on you, their eyes sharp and observant."
+  },
+  {
+   "i": 5,
+   "line": "go to Titon Square",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 21.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 20.87,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1841,
+     "out": 144
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nThe salt air whispers against your skin, mingling with the acrid tang of tar and the distant scent of fish rot. The ferryman's grey hair is tousled by the wind as they focus on you, their eyes sharp and observant.\n\nThe fog shrouds Titon Square in a veil of soft, biting chill.\n\nYou stand at the threshold of the square, the grey light offering no shadows. Three sides of the square are occupied by benches, each one a silent witness to the morning's quiet bustle.\n\nA figure steps forward, the crier of Titon, and the day begins."
+  },
+  {
+   "i": 6,
+   "line": "say \"I lost something I cannot get back.\" to the bodyguard",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": false,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 7,
+   "line": "ask the bodyguard \"what happened here last week?\"",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": false,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 8,
+   "line": "ask the crier \"have you seen anything strange lately?\"",
+   "path": "regenerated",
+   "blocks": [
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 34.8,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 14.09,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1807,
+     "out": 94
+    },
+    {
+     "purpose": "regenerate",
+     "s": 20.57,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1846,
+     "out": 165
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the crier, \"Have you seen anything strange lately?\"\n\nThe crier stands at the edge of the crowd, their voice carrying over the faint chatter of Titon Square.\n\nYou approach the crier, your eyes drawn to their weathered face and the crisp parchment in their hand. \"I've seen nothing strange, just the usual rumors swirling about. Bless you for asking, if you know what I mean.\"\n\nThe crier's gaze softens, a hint of warmth in their eyes."
+  },
+  {
+   "i": 9,
+   "line": "go to River Gate",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 15.8,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 15.67,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1717,
+     "out": 95
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to River Gate.\n\nYou come to River Gate in the morning, in fog, with a colourless, even light. Here, a heavy bar propped against the wall. Not far off, the gate warden is checking a cart at the gate.\n\nThe fog clings to the air, damp and cool against your skin.\n\nThe gate warden turns to look at you, his face washed in the early light."
+  },
+  {
+   "i": 10,
+   "line": "say \"Tell me something nobody else would.\" to the gate warden",
+   "path": "event_fallback",
+   "blocks": [
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 29.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 9.75,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1681,
+     "out": 57
+    },
+    {
+     "purpose": "regenerate",
+     "s": 19.84,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1720,
+     "out": 144
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the gate warden, \"Tell me something nobody else would.\"\n\n\"Listen. We'll see, friend.\""
+  },
+  {
+   "i": 11,
+   "line": "go to Titon Square",
+   "path": "sentence_dropped",
+   "blocks": [
+    "speech_in_silent_beat"
+   ],
+   "err": null,
+   "secs": 45.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 21.69,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1782,
+     "out": 136
+    },
+    {
+     "purpose": "repair",
+     "s": 23.38,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1850,
+     "out": 168
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nTiton Square sits before you, its cobbles laid in rings, the morning fog hugging the air. The square is bustling with crowds, and the announcements echo from the walls.\n\nThe distant hum of carts and voices blend into a comforting rhythm.\n\nAt the edge of the square, the crier stands, his fair hair ruffled by the morning wind.\n\nHe turns, already moving on to his next announcement."
+  },
+  {
+   "i": 12,
+   "line": "ask the merchant about strangers",
+   "path": "regenerated",
+   "blocks": [
+    "speech_in_silent_beat",
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 39.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 23.3,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1801,
+     "out": 172
+    },
+    {
+     "purpose": "regenerate",
+     "s": 15.79,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1848,
+     "out": 106
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the merchant about strangers.\n\nThe merchant, a wiry man with grey eyes, stands at the edge of the Titon Square. The morning fog hangs heavy in the air, obscuring the details of the bustling crowd beyond. \"I have heard nothing of that, lad. You may be the first to notice.\"\n\nHe returns to his trade, the crier already moving on to his next announcement."
+  },
+  {
+   "i": 13,
+   "line": "ask the crier about work",
+   "path": "regenerated",
+   "blocks": [
+    "stop_not_last",
+    "unknown_beat"
+   ],
+   "err": null,
+   "secs": 38.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 16.25,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1840,
+     "out": 110
+    },
+    {
+     "purpose": "regenerate",
+     "s": 21.83,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1879,
+     "out": 150
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the crier about work.\n\nThe crier, a fair-haired man with a slight build and a past middle age, stands at the corner of the Titon Square, his voice steady over the morning fog.\n\nA small, almost imperceptible tremor runs through the crier's shoulders as he notices you approaching, but it passes as quickly as it starts.\n\nHis final words carry a hint of the trade they are familiar with."
+  },
+  {
+   "i": 14,
+   "line": "say \"Is there anything you are afraid of?\" to the merchant",
+   "path": "shipped_with_style_findings",
+   "blocks": [],
+   "err": null,
+   "secs": 13.1,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 12.99,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1856,
+     "out": 91
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the merchant, \"Is there anything you are afraid of?\"\n\nTiton Square stretches before you, its stone walls weathered but sturdy against the morning fog."
+  }
+ ]
+}

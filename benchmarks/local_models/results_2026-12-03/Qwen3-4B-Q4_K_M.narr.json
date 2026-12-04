@@ -1,0 +1,455 @@
+{
+ "summary": {
+  "model": "Qwen3-4B-Q4_K_M",
+  "style": "talker",
+  "turns": 15,
+  "paths": {
+   "None": 1,
+   "sentence_dropped": 2,
+   "texture_dropped": 7,
+   "model": 1,
+   "shipped_with_style_findings": 2,
+   "auto_fixed": 1,
+   "event_fallback": 1
+  },
+  "block_kinds": {
+   "claim_unsupported": 2
+  },
+  "errors": 0,
+  "leak_turns": 0,
+  "calls": 30,
+  "failed_calls": 13,
+  "by_purpose": {
+   "narration": 26,
+   "repair": 3,
+   "regenerate": 1
+  },
+  "narr_mean_s": 26.1,
+  "narr_out_tok_mean": 135.0,
+  "narr_max_tokens_stops": 1,
+  "turn_mean_s": 55.2,
+  "slop": {
+   "words": 87,
+   "slop_words_per_1k": 0.0,
+   "slop_trigrams_per_1k": 0.0,
+   "not_but_per_1k": 0.0,
+   "top_words": [],
+   "top_trigrams": []
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "line": "go to Titon Market",
+   "path": "None",
+   "blocks": [],
+   "err": null,
+   "secs": 60.3,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "The narrator could not be reached, so nothing happened: your action was not taken, no time passed and nothing was used from your allowance. Send it again to retry; looking around, waiting and checking your things work without the narrator."
+  },
+  {
+   "i": 1,
+   "line": "say \"Good to meet you.\" to the midwife",
+   "path": "sentence_dropped",
+   "blocks": [
+    "claim_unsupported"
+   ],
+   "err": null,
+   "secs": 55.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 27.81,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1750,
+     "out": 101
+    },
+    {
+     "purpose": "repair",
+     "s": 27.13,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1972,
+     "out": 135
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the midwife, \"Good to meet you.\"\n\n\"I'm Dirn, and you're welcome here, friend.\""
+  },
+  {
+   "i": 2,
+   "line": "go to Titon Square",
+   "path": "sentence_dropped",
+   "blocks": [
+    "claim_unsupported"
+   ],
+   "err": null,
+   "secs": 60.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "The narrator could not be reached, so nothing happened: your action was not taken, no time passed and nothing was used from your allowance. Send it again to retry; looking around, waiting and checking your things work without the narrator."
+  },
+  {
+   "i": 3,
+   "line": "ask the midwife about the old days",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 56.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 25.86,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1694,
+     "out": 157
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the midwife about the old days.\n\nThe air inside the inn is thick with the scent of simmering stew and spilled ale, a warmth that clings to the fabric of the room. \"Ah, well, come now, sit a while. There's always herbs.\"\n\nDirn leans forward, a cradle resting in their lap, and adjusts the cloth on their lap with a steady hand."
+  },
+  {
+   "i": 4,
+   "line": "go to Titon Docks",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 51.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 21.27,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1623,
+     "out": 128
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Docks.\n\nThe docks come into view through the fog, a stone quay with iron rings and ropes coiled on every bollard. The ferryman stands nearby, coiling rope with a steady hand, their grey hair catching the faint light.\n\nThe air smells of salt, tar, and fish, the dampness of the morning clinging to the stone.\n\nThe ferryman looks up, eyes sharp with recognition, and pauses in their work."
+  },
+  {
+   "i": 5,
+   "line": "say \"I lost something I cannot get back.\" to the ferryman",
+   "path": "model",
+   "blocks": [],
+   "err": null,
+   "secs": 26.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 26.44,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1665,
+     "out": 124
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the ferryman, \"I lost something I cannot get back.\"\n\nThe ferryman's hands still hang at their sides, the weight of the morning's work in their grip, but their eyes flick to the photograph in your hand, sharp with curiosity. \"Aye. The pole. That's the whole of it.\"\n\nThe masts swaying against the sky make a low, constant rhythm, like the tide beyond the dock.\n\nThe ferryman turns back to their work, the fog still clinging to the stone and the salt of the sea."
+  },
+  {
+   "i": 6,
+   "line": "ask the ferryman \"what happened here last week?\"",
+   "path": "shipped_with_style_findings",
+   "blocks": [],
+   "err": null,
+   "secs": 47.6,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 28.37,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1728,
+     "out": 126
+    },
+    {
+     "purpose": "repair",
+     "s": 19.14,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1835,
+     "out": 103
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the ferryman, \"What happened here last week?\"\n\nThe masts swaying against the sky make a low, constant rhythm, like the tide beyond the dock. The ferryman turns back to their work, the fog still clinging to the stone and the salt of the sea. \"I mind it. You go to Titon Docks.\"\n\nThe ferryman finishes the last swing of their axe, the sound of wood splitting clear and sharp."
+  },
+  {
+   "i": 7,
+   "line": "ask the ferryman \"have you seen anything strange lately?\"",
+   "path": "auto_fixed",
+   "blocks": [],
+   "err": null,
+   "secs": 52.6,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 22.48,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1713,
+     "out": 126
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the ferryman, \"Have you seen anything strange lately?\"\n\nThe ferryman's hands, calloused and thick, rest on the hilt of their axe. The fog clings to their grey hair like a second skin. \"Aye. The pole. That's the whole of it.\"\n\nThe ferryman counts the masts swaying against the sky, their voice even, their eyes fixed on the far bank."
+  },
+  {
+   "i": 8,
+   "line": "go to River Gate",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 56.8,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 26.67,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1770,
+     "out": 160
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to River Gate.\n\nThe way brings you to River Gate in the morning, in fog: flat grey light with no shadows in it. Nearby, a heavy bar propped against the wall. Close by, the gate warden is checking a cart at the gate.\n\nThe bar is painted in a deep, unyielding grey, its surface etched with the wear of countless carts and the touch of many hands.\n\nThe gate warden lifts their gaze, eyes sharp and focused, as they glance toward the cart they are inspecting."
+  },
+  {
+   "i": 9,
+   "line": "say \"Tell me something nobody else would.\" to the gate warden",
+   "path": "event_fallback",
+   "blocks": [],
+   "err": null,
+   "secs": 83.1,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 25.66,
+     "ok": true,
+     "stop": "max_tokens",
+     "in": 1793,
+     "out": 148
+    },
+    {
+     "purpose": "regenerate",
+     "s": 27.34,
+     "ok": true,
+     "stop": "max_tokens",
+     "in": 1846,
+     "out": 148
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the gate warden, \"Tell me something nobody else would.\"\n\n\"So. We'll see, friend.\""
+  },
+  {
+   "i": 10,
+   "line": "go to The Hollow Lamp",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 57.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 27.36,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1726,
+     "out": 144
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to The Hollow Lamp.\n\nThe inn is a narrow place with a settle by the fire, its hollow worn into the wood. The air smells of stew and spilled ale, thick with the dampness of morning fog.\n\nA low table with one short leg stands in the center, surrounded by the faint sound of cups clinking and the murmur of conversation.\n\nThe innkeeper watches from the doorway, their auburn hair damp with steam, a birthmark at the temple glinting in the firelight."
+  },
+  {
+   "i": 11,
+   "line": "ask the innkeeper about strangers",
+   "path": "shipped_with_style_findings",
+   "blocks": [],
+   "err": null,
+   "secs": 50.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 27.82,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1827,
+     "out": 118
+    },
+    {
+     "purpose": "repair",
+     "s": 22.26,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1940,
+     "out": 119
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the innkeeper about strangers.\n\nThe smell of stew and spilled ale clings to the air, thick with the dampness of the fog outside. \"That I recall: Dirn said to you: 'I'm Dirn, and you're welcome here, friend.'\"\n\nThe innkeeper turns away, their auburn hair damp with steam, a birthmark at the temple glinting in the firelight."
+  },
+  {
+   "i": 12,
+   "line": "ask the innkeeper about work",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 56.9,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 26.75,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1921,
+     "out": 148
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the innkeeper about work.\n\nThe smell of stew and spilled ale clings to the air, thick with the dampness of the fog outside. \"You do ask. I could say the cellar, and who'd check?\"\n\nThe innkeeper wipes their hands on an apron, measuring strangers against their own standing."
+  },
+  {
+   "i": 13,
+   "line": "say \"Is there anything you are afraid of?\" to the innkeeper",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 55.9,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 25.75,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1886,
+     "out": 138
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the innkeeper, \"Is there anything you are afraid of?\"\n\nThe innkeeper's hands move with a practiced rhythm, wiping the apron against the counter as if smoothing out the weight of an unspoken truth. \"I could say the cellar, and who'd check?\"\n\nThe innkeeper's gaze drifts to the window, where a fogged pane reveals nothing but the faint outline of the village beyond."
+  },
+  {
+   "i": 14,
+   "line": "say \"I mean no trouble.\" to the innkeeper",
+   "path": "texture_dropped",
+   "blocks": [],
+   "err": null,
+   "secs": 57.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 30.03,
+     "ok": false,
+     "err": "connection: TimeoutError"
+    },
+    {
+     "purpose": "narration",
+     "s": 27.32,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1907,
+     "out": 137
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the innkeeper, \"I mean no trouble.\"\n\nThe innkeeper's voice is a thread of gravel and humor, threading through the low talk and the knock of cups on wood. \"You do ask. I could say the cellar, and who'd check?\"\n\nThe fog outside presses against the window, thick and silent.\n\nThe innkeeper's hands still move, wiping the apron with the same practiced rhythm."
+  }
+ ]
+}

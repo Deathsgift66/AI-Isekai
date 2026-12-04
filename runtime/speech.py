@@ -523,6 +523,20 @@ def _stems(text: str) -> set[str]:
 
 _CUES = [({stem(x) for x in c["words"]}, c) for c in MA["cues"]]
 _CUE_WORDS = {s for ws, _ in _CUES for s in ws}
+def _afraid_of_pc(w, npc_id: str) -> bool:
+    """The NPC fears the PC now, from what they themself perceived (affect episodes are written only for perceivers)."""
+    felt = sum(f[1] for f in AFF.felt(w.state, npc_id, w.now, w.pc) if f[0] in ("fear", "unease") and f[2] == w.pc)
+    return felt >= AFF.AF["nudge_at"]                    # the design's one bar for a feeling that changes behaviour (fear and unease
+                                                         # toward the PC together: a killing or a beating seen, not one shove)
+
+
+FEELING_RE = re.compile(r"(?i)\b(?:i\s+(?:really\s+)?miss\s+(?:my|home|everyone|them)|i(?:\s+(?:feel|am)|['’]m)\s+(?:so\s+|really\s+|very\s+)?"
+                        r"(?:lonely|alone|sad|lost|scared|homesick|miserable|hopeless)|i\s+(?:just\s+)?want\s+to\s+go\s+home|i\s+cry)\b")
+QUESTION_MARK_RE = re.compile(r"\?\s*$")
+WHERE_TO_DO_RE = re.compile(r"\b(?:where|somewhere|anywhere|someplace)\b.{0,30}\b(?:bake|cook|brew|make|work|craft|forge|"
+                            r"sew|weave|practi[cs]e|train|learn|set up|open)\b", re.I)   # a place to do a thing, never a price
+_GENERIC_CONTENT = {"people", "person", "folk", "folks", "everyone", "everybody", "anyone", "anybody", "someone", "somebody",
+                    "thing", "things", "here", "there", "town", "place", "today", "usually", "like", "likes", "kind", "sort"}
 _PHRASAL = {k: v for k, v in MA.get("phrasal", {}).items() if not k.startswith("_")}
 _PHRASAL_RE = re.compile(r"\b(" + "|".join(re.escape(k) for k in sorted(_PHRASAL, key=len, reverse=True)) + r")\b", re.I)
 
@@ -1837,6 +1851,7 @@ def free_answer(w, npc: dict, said: str, tops: list[dict], conv_seqs: set, coerc
     recap = any(t["kind"] == "subject" and t["id"] in ("subj:recap_first", "subj:recap_last") for t in tops)
     a = ask_of(w, npc_id, said, [t for t in tops if t["kind"] != "subject"])
     p = a.p
+    p.content = p.content - _GENERIC_CONTENT              # "what do people here like to eat?" is not about a tale with "people" in it
     if recap:
         last = max([h.get("t", 0) for h in history or []] or [None], key=lambda x: -1 if x is None else x)
         pool = _free_pool(w, npc_id, [], [])
@@ -2527,6 +2542,12 @@ def plan(w, npc_id: str, player_text: str, speech: str | None, turn: int, histor
         act, say = "doubt", f"knows that is not true: {caught}"
     elif rep and (rep[0] in ("misread", "drop") or (rep[0] == "restart" and not rep[1])):
         act, say = "acknowledge", WR["repair_say"][rep[0]]
+    elif p_act not in ("apology", "farewell", "condolence", "question", "ask_where", "ask_price", "ask_name", "ask_memory") \
+            and not (qf.question if qf is not None else False) and _afraid_of_pc(w, npc_id):   # questions keep their own path,
+                                                          # which already weighs fear in what is told (RV6-04, the memory routes)
+        ex = VO.expression(npc, w, "fear", public=public, masked=masked, threat=True)   # they saw what the PC did: the timid
+        act, say = ex["act"], ex["say"]                   # placate or go quiet, the brave hold their ground (HUM-11's reading)
+        leave_reason = "hostility" if act == "leave" else ""
     elif p_act == "insult":
         hot = WR["heat"].get(str(min(3, WILL.heat(w, history, p_act))))     # CNV-11: an argument escalates
         ex = VO.expression(npc, w, "anger", public=public, masked=masked)     # HUM-11: temper and pride shape the rebuke
@@ -2680,6 +2701,9 @@ def plan(w, npc_id: str, player_text: str, speech: str | None, turn: int, histor
             act, say, plan_events = "offer_terms", f"offers terms: {d.say}; a yes from the PC agrees to them, and nothing is agreed until then", []
             slots = {"for": act, **_terms_slots(w, npc, kind, d)}
             offer = _offer(w, npc_id, turn, f"decide:{kind}", kind=kind, item=d.item, qty=d.qty, sitting=sitting)
+    elif FEELING_RE.search(said) and stn.tone != "hostile" and not QUESTION_MARK_RE.search(said):
+        act, say = "comfort", "offers the PC, who is low, a few kind words"   # "I miss my mom": a kind word, not "another time"
+        slots = {"for": act}
     elif p_act in PRAGMATIC_ACTS:                         # MA-022: a joke, a tease, a warning, news or an invitation is answered as
         act, say = pragmatic_reply(w, npc, p_act, focus, stn, history)   # what it is, before any topic its words name
         slots = {"for": act, "kind": _PRAG_KIND.get(say, "")}   # the reply's typed variant, for the realiser
@@ -2743,6 +2767,9 @@ def plan(w, npc_id: str, player_text: str, speech: str | None, turn: int, histor
             act, say = "answer", f"knows the PC as {pc_.get('short') or pc_['name']}"
         else:
             act, say = "answer", "has not been told the PC's name"
+        slots = {"for": act}
+    elif WHERE_TO_DO_RE.search(said) and not (p_act == "ask_price" or HOW_MUCH_RE.search(said) or REFER_RE.search(said)):
+        act, say = "dont_know", "knows of no place for that offhand"   # "somewhere I could bake bread?": a place, never a price
         slots = {"for": act}
     elif REFER_RE.search(said):                           # "who should I talk to about work?": someone they know, or no one
         act, say, slots = _referral(w, npc, allowed, said)
@@ -3027,7 +3054,7 @@ def plan(w, npc_id: str, player_text: str, speech: str | None, turn: int, histor
     plain = {                                             # reported speech: it carries what canon records (VAL-07)
         "introduce": f"{Name} gives their name: {npc['name']}.",
         "reveal": f"{Name} tells you that {say[len('admits: '):]}" if say.startswith("admits: ") else say,
-        "answer": f"{Name} {say}." if say.startswith(tuple(f for f, _ in _MEM_FORMS)) else f"{Name} tells you {say}.",
+        "answer": f"{Name} {say}." if say.startswith((*(f for f, _ in _MEM_FORMS), "says ")) else f"{Name} tells you {say}.",
         "dont_know": f"{Name} does not know.",
     }.get(act, f"{Name} tells you that {told}." if told else f"{Name} answers briefly.")
     if debt_plain:                                        # the template fallback says what the creditor raised
@@ -3720,7 +3747,7 @@ def indirect(words: str) -> str:
         k += 1
     s = "".join(out).strip()
     s = re.sub(r"^(?:you|You)(?=\s)", "you", s)
-    return s[:1].lower() + s[1:] if s[:1].isupper() and not re.match(r"^[A-Z][a-z]+ [A-Z]", s) and s.split()[0] not in ("I", "I'm", "I've") \
+    return s[:1].lower() + s[1:] if s[:1].isupper() and not re.match(r"^[A-Z][a-z]+ [A-Z]", s) and s.split()[0].replace("\u2019", "'") not in ("I", "I'm", "I've", "I'd", "I'll") \
         and not (s.split()[0][:1].isupper() and s.split()[0].lower() not in ("you", "your", "the", "a", "an", "there", "it", "my", "between")) else s
 
 

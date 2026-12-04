@@ -521,7 +521,29 @@ def death_claims(sentence: str, people: People) -> list[tuple[str, str, str]]:
             handled = any(P.lemmas(x) & _HANDLE for x in toks[max(0, i - 6):i] + passive)
             if t in _CORPSE or handled:                     # "his corpse"; a body carried, found or buried is one too
                 add(_owner(toks, i, people), i, i + 1)
+    signs = _death_signs(toks)                              # "lies still behind her table, glassy-eyed": the signs of a body, no death word
+    if signs:
+        k, e = signs
+        who = _first_person(toks, len(toks), people)
+        add(who, k, e)
     return out
+
+
+_SG = DC["signs"]
+_SIGN_GROUPS = {g: _seqs(_SG[g]) for g in ("still", "vacant", "cold", "breath")}
+_SIGN_ALIVE = set(_SG["alive"])
+
+
+def _death_signs(toks: list[str]) -> tuple[int, int] | None:
+    """(start, end) of the signs of a body in a sentence: an explicit stopped breath or pulse, or two different groups among
+    stillness, vacant eyes and a cold body. Nothing when the sentence says the person sleeps, snores, is drunk or pretends."""
+    if _SIGN_ALIVE & set(toks):
+        return None
+    hits = {g: _find(toks, sq) for g, sq in _SIGN_GROUPS.items()}
+    hits = {g: h[0] for g, h in hits.items() if h}
+    if "breath" in hits or len(hits) >= 2:
+        return min(s for s, _ in hits.values()), max(e for _, e in hits.values())
+    return None
 
 
 def _object_of(toks: list[str], j: int, people: People):
@@ -705,6 +727,8 @@ def injury_claims(text: str, refs, pc: str, allowed: dict, speaker: str | None =
 
 # ----- sums of money -----
 _POSSESS = [tuple(tokens(p)) for p in CL["possession"]]
+_COIN_VERBS = set(CL["coin_verbs"])
+_COIN_SEEN, _COIN_PURSE = set(CL["coin_seen_verbs"]), set(CL["coin_purse_words"])
 
 
 def money_claims(sentence: str, allowed_amounts: set[int] | None, inventory: dict) -> list[tuple[str, str]]:
@@ -725,6 +749,11 @@ def money_claims(sentence: str, allowed_amounts: set[int] | None, inventory: dic
             if a["value"] != inventory.get(a["coin"], 0):
                 out.append(("wrong_amount", a["text"]))
             continue
+        if a["coin"] in ("copper", "silver", "gold") and a["value"] and a["value"] == inventory.get(a["coin"], 0) and set(toks) & _COIN_PURSE and not set(toks) & _COIN_VERBS:
+            continue                                       # exactly what the purse holds: the purse described, not money earned
+        if a["value"] == 1 and re.match(r"(?:a|an|one)\b", a["text"], re.I) and not set(toks) & _COIN_VERBS and (
+                set(toks) & _COIN_SEEN or re.search(r"\boff\s+(?:the|your|its)\s+(?:price|cost|bill|fee)\b", sentence, re.I)):    # "knocks a copper off the price"
+            continue                                       # "a silver coin gleams in a puddle": a thing seen, no money moves
         if allowed_amounts is not None and a["value"] not in allowed_amounts:
             out.append(("unearned_goods", a["text"]))
     return out

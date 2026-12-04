@@ -975,7 +975,9 @@ def _h_alter(state, ev):
             raise ProjectError("change_scope", f"alter ({op}) may not set {c['entity']}.{c['path']} to {after!r}")
     if op in ("take", "put"):
         here = ents[by].get("loc")
-        if moved is None or _change(ev, by, held) is None or moved[0 if op == "take" else 1] != here or here is None:
+        places = {here} | {k for k, e in ents.items() if e.get("kind") == "roadside" and e.get("traveller") == by
+                           and e.get("status") == "active"}   # on a journey, the open roadside camp (survival.open_camp) is where they stand
+        if moved is None or _change(ev, by, held) is None or moved[0 if op == "take" else 1] not in places or here is None:
             raise ProjectError("payload_change_mismatch", f"alter {op} moves the thing between the place and the bearer's pack")
         if op == "take" and item.get("fixed_to"):
             raise ProjectError("invariant", f"{p['item']} is fixed in place")

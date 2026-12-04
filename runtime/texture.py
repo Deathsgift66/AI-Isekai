@@ -44,9 +44,12 @@ def facts(state: dict, region: dict, town: str, now: int) -> dict:
     s = R.settlement_of(region, town)
     people = sorted({e.get("role", "") for e in state["entities"].values() if e.get("type") == "npc" and e.get("status", "alive") == "alive"
                      and _settlement(region, e.get("home_loc") or e.get("loc") or "") == town} - {""})
+    from . import knowledge as KN
     talk = state.get("place_claims", {}).get(town, {})
+    held = KN.restricted(state)                           # priority 3: never a clue or the truth of an unsolved mystery
     news = sorted(state["claims"][c]["statement"] for c in talk
-                  if state["claims"].get(c, {}).get("truth") == "true" and state["claims"][c].get("sensitivity") in ("public", "local"))[-5:]
+                  if state["claims"].get(c, {}).get("truth") == "true" and state["claims"][c].get("sensitivity") in ("public", "local")
+                  and c not in held)[-5:]
     return {"town": s["name"], "kind": s.get("kind", "town"), "sites": sorted(x["name"] for x in s.get("sites", [])),
             "trades": people, "season": cal.date(now).get("season", ""), "news": news}
 

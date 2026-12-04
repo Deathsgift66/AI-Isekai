@@ -13,6 +13,7 @@ import re
 from pathlib import Path
 from dataclasses import asdict, dataclass, field
 
+from . import knowledge as KN
 from . import llm
 from . import prose as P
 from . import presentation as PRES
@@ -42,7 +43,8 @@ PRESENTATION_INPUTS = ("rules/narration.json", "rules/variety.json", "rules/paci
                        "rules/scenecraft.json", "runtime/scenecraft.py",    # phase 50: scene craft (presentation only)
                        "runtime/delivery.py", "runtime/tone.py",            # phase 64: delivery features and the speaker reading
                        "runtime/slang.py", "runtime/slang_lexicon.json",    # phase 64: slang, shorthand and dialect senses
-                       "runtime/claims.py")                                 # narration spec v2 phase 1: the claim gate
+                       "runtime/claims.py",                                 # narration spec v2 phase 1: the claim gate
+                       "runtime/knowledge.py")                              # priority 3: the prompt gate (what a viewer may be shown)
 _PV: dict = {}
 
 
@@ -395,7 +397,70 @@ TAIL_LABEL = ("previous_scene_tail is earlier narration, given for continuity of
               "nothing in it is a fact of this scene unless the contract's beats state it.\n")
 
 
+def screen_contract(c: NarrationContract) -> int:
+    """The prompt gate (priority 3): leave out of everything the narrator is shown each piece that carries a claim the PC
+    does not hold, and, in a speaker's plan, one that speaker does not hold either. Runs on the contract itself (so the
+    template floor, the validators and the stored contract read the same screened text) and is idempotent. Returns the
+    number of pieces left out; a contract without gate data (one stored before the gate) is left as it was."""
+    g = (c.knowledge or {}).get("gate")
+    if not g:
+        return 0
+    names = c.knowledge.get("names", [])
+    pc = KN.Gate(g, names, ["pc"])
+    n = 0
+    for key in ("remembered", "context", "return_diff", "ambient"):
+        val, k = pc.screen(list(getattr(c, key) or []))
+        setattr(c, key, val)
+        n += k
+    for key in ("location", "tail"):
+        if pc.blocks(getattr(c, key)):
+            setattr(c, key, "")
+            n += 1
+    refs, k = pc.screen(c.refs)
+    c.refs, n = refs, n + k
+    det = (c.continuity or {}).get("details")
+    if isinstance(det, dict):
+        c.continuity["details"], k = pc.screen(det)
+        n += k
+    beats = []
+    for b in c.beats:
+        sp = b.get("speaker") or (b.get("speech") or {}).get("speaker")
+        own = KN.Gate(g, names, [sp]) if sp else pc       # what is said aloud: the speaker must hold it (they tell the PC)
+        spoken = b.get("speech") is not None and "plain" in b   # a speech beat's template line is the planned line, said aloud
+        nb, k = pc.screen({x: v for x, v in b.items() if x != "speech" and not (spoken and x == "plain")})   # the beat itself:
+        n += k                                                                                            # the PC's side
+        if spoken:
+            y, k = own.screen(b["plain"], "plain")
+            nb["plain"], n = (KN.REPLACE["plain"] if y is None else y), n + k
+        if b.get("speech") is not None:
+            both = KN.Gate(g, names, ["pc", sp]) if sp else pc   # the rest of the plan (memories, wants, mood): both must
+            plan = dict(b["speech"])
+            said = {x: plan.pop(x) for x in ("say", "plain", "recent") if x in plan}
+            plan, k = both.screen(plan)
+            n += k
+            for x, v in said.items():
+                if x == "recent":                        # the PC's own words in it are the player's: never screened
+                    kept, k = own.screen([ln for ln in (v or []) if not str(ln).startswith("you:")])
+                    plan[x] = [ln for ln in (v or []) if str(ln).startswith("you:") or ln in kept]
+                else:
+                    y, k = own.screen(v, x)
+                    plan[x] = KN.REPLACE.get(x, "") if y is None else y
+                n += k
+            nb["speech"] = plan
+        beats.append(nb)
+    c.beats = beats
+    hist = {}
+    for npc, lines in (c.speech_history or {}).items():   # their own lines to the PC: said aloud, so theirs to have said
+        hist[npc], k = KN.Gate(g, names, [npc]).screen(list(lines))
+        n += k
+    c.speech_history = hist
+    if n:
+        c.knowledge["screened"] = c.knowledge.get("screened", 0) + n
+    return n
+
+
 def build_request(c: NarrationContract, purpose: str = "narration", extra: str = "") -> llm.ModelRequest:
+    screen_contract(c)                                     # priority 3: nothing the PC (or a speaker) does not hold is shown
     # P1-1c (provenance plan, failure E): the narrator's own earlier prose rides back labelled as style, never as evidence
     head = ((TAIL_LABEL if c.tail else "")
             + f"<previous_scene_tail>{angle_safe(c.tail)}</previous_scene_tail>\n"
@@ -409,7 +474,7 @@ def build_request(c: NarrationContract, purpose: str = "narration", extra: str =
         system=[llm.Block(STATIC_SYSTEM, cache="1h"), llm.Block(campaign_block(c), cache="5m"), llm.Block(scene_block(c), cache="5m")],
         messages=[{"role": "user", "content": user}], max_tokens=max(c.max_tokens, round(c.max_tokens * PRES.length_mult(c.style))),
         stop_sequences=[STOP],
-        metadata={"lane": c.lane, "trimmed": trimmed,
+        metadata={"lane": c.lane, "trimmed": trimmed, "screened": (c.knowledge or {}).get("screened", 0),
                   "code_only": {b["id"]: _code_only(b) for b in c.beats}})
 
 
@@ -574,6 +639,10 @@ def _validate(c: NarrationContract, segs: list[P.Segment]) -> list[P.Finding]:
                             parts=k.get("parts", ()), injury=k.get("injury"), pc=k.get("pc", ""),
                             allowed_amounts=CT.beat_amounts(_plan_text(c.beats)) or None, given=grounding(c), body=k.get("body"))
         f += CT.check_testimony(segs, c.beats, refs=c.refs, pc=k.get("pc", ""), injury=k.get("injury"), grounding=grounding(c))
+        from . import integrity as INTEG                  # priority 4: who is here, hour, light, season, goods held, how people stand to the PC,
+        iv = k.get("integrity")                           # the contract's own part, weather and parts of day are the one source of truth
+        iv = dict(iv, **{x: k[x] for x in ("part", "weather", "parts") if x in k}) if iv else iv
+        f += INTEG.check(segs, iv, grounding=grounding(c))      # the turn's outcome band, the place's established look
         if k.get("unmet"):
             intro = {x for b in c.beats for sp in [b.get("speech") or {}] if sp.get("introduce")
                      for x in (sp.get("name"), *(n for n, eid in k.get("unmet_ids", {}).items() if eid == sp.get("speaker"))) if x}
@@ -1001,7 +1070,7 @@ def drop_flagged(c: NarrationContract, segs: list[P.Segment], findings: list[P.F
     return out, f2 + [P.Finding("sentence_dropped", "auto", None, ", ".join(sorted({f.kind for f in blocks})))]
 
 
-REPAIR_LIES = ("wrong_time_of_day", "wrong_weather")
+REPAIR_LIES = ("wrong_time_of_day", "wrong_weather", "wrong_season", "mark_contradiction")   # priority 4: a wrong season or a recoloured fixture is a shown falsehood too
 
 
 def _drop_repair_lies(c: NarrationContract, segs: list[P.Segment], findings: list[P.Finding]):

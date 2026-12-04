@@ -817,6 +817,16 @@ def weights(role: str, port: bool, counts: dict) -> dict:
     return out
 
 
+def _grown_at(sp: str) -> int:
+    """The age this people counts its own grown (the same reading as safety.people_adult_at, by people id)."""
+    from . import safety as SAFE
+    try:
+        filed = int(((SPECIES.get(sp) or {}).get("lifespan") or {}).get("adult_at") or SAFE.ADULT_AT_DEFAULT)
+    except (TypeError, ValueError):
+        filed = SAFE.ADULT_AT_DEFAULT
+    return max(filed, SAFE.ADULT_AT_FLOOR.get(sp, SAFE.ADULT_AT_DEFAULT))
+
+
 def draw(seed, npc_id: str, role: str, port: bool, counts: dict) -> tuple[str, str | None]:
     """An NPC's people: a pure function of `<seed>:species:<id>` over the town table scaled by how well the role fits."""
     rng = random.Random(f"{seed}:species:{npc_id}")
@@ -832,6 +842,22 @@ def draw(seed, npc_id: str, role: str, port: bool, counts: dict) -> tuple[str, s
     kin = None
     if SPECIES[pick].get("kindreds"):
         kin = rng.choice(sorted(SPECIES[pick]["kindreds"]))
+    return pick, kin
+
+
+def grown_draw(seed, npc_id: str, role: str, port: bool, counts: dict, age: int) -> tuple[str, str | None]:
+    """A people for a grown NPC (canon age `age`, 18 or more) that counts them grown: drawn from the peoples whose own
+    adult age they have reached, on their own stream (49_safety "Open, for the owner of peoples.py": a working adult is
+    never a child by their own people). Used only when the ordinary draw gave a people that would not."""
+    rng = random.Random(f"{seed}:species-grown:{npc_id}")
+    ok = {sid: w for sid, w in weights(role, port, counts).items() if _grown_at(sid) <= age}
+    pick, x = "human", rng.random() * sum(ok.values())
+    for sid, w in sorted(ok.items()):
+        if x < w:
+            pick = sid
+            break
+        x -= w
+    kin = rng.choice(sorted(SPECIES[pick]["kindreds"])) if SPECIES[pick].get("kindreds") else None
     return pick, kin
 
 
@@ -889,7 +915,12 @@ def npc_events(state: dict, region: dict, seed, npc_ids, make) -> tuple[dict, li
         if e.get("role") == "child" and parent and species_of(state, parent["id"]):
             sp, kin = species_of(state, parent["id"]), (npc_record(state, parent["id"]) or {}).get("kindred")
         else:
-            sp, kin = draw(seed, eid, e.get("role") or "", port, settlement_counts(state, region, sid))
+            from . import safety as SAFE
+            counts = settlement_counts(state, region, sid)
+            sp, kin = draw(seed, eid, e.get("role") or "", port, counts)
+            age = SAFE.age_of(state, seed, eid)
+            if age is not None and age >= SAFE.ROMANCE_FLOOR and _grown_at(sp) > age:   # a grown NPC is grown by their people
+                sp, kin = grown_draw(seed, eid, e.get("role") or "", port, counts, age)
         state, ev = make(state, "author", {"entity": eid, "section": NPC["section"], "text": record_text(sp, kin)},
                          f"{NPC['summary']}: {apparent_name(sp)}")
         out.append(ev)

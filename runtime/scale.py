@@ -12,6 +12,7 @@ import json
 import random
 from pathlib import Path
 
+from . import who as WHO
 from . import names as NM
 from .seed import ROLE_BY_SITE, TICS
 
@@ -45,7 +46,7 @@ def populate(state: dict, settlement: dict, seed, culture_key: str = "harrow") -
     today = cal.day(state.get("clock", 0))
     for site, role in plan:
         full = book.person(settlement["name"])
-        npc = {"id": f"NPC-{n:06d}", "type": "npc", "name": full, "short": full.split()[0], "pronoun": rng.choice(["she", "he", "they"]),
+        npc = {"id": f"NPC-{n:06d}", "type": "npc", "name": full, "short": full.split()[0], "pronoun": WHO.fixed_pronoun(role, rng.choice(["she", "he", "they"])),
                "tier": "extra", "role": role, "loc": site["id"], "home_loc": site["id"], "status": "alive", "hp": rng.randint(5, 10),
                "routine": {"day": site["id"], "night": site["id"]},
                "voice": {"fingerprint": {"sentence_len": rng.choice(["short", "medium", "long"]), "tic": rng.choice(TICS),
@@ -85,7 +86,7 @@ def newcomer(state: dict, settlement: dict, seed, nid: str, d: int, trade: str |
     role = trade or rng.choice(cfg["newcomer_roles"])
     site = site or (rng.choice(settlement["sites"])["id"] if settlement["sites"] else settlement["id"])   # a waypoint has no sites
     years = rng.randint(*cfg["newcomer_age"])
-    npc = {"id": nid, "type": "npc", "name": full, "short": full.split()[0], "pronoun": rng.choice(["she", "he", "they"]),
+    npc = {"id": nid, "type": "npc", "name": full, "short": full.split()[0], "pronoun": WHO.fixed_pronoun(role, rng.choice(["she", "he", "they"])),
            "tier": "extra", "role": role, "loc": site, "home_loc": site, "status": "alive", "hp": rng.randint(5, 10),
            "routine": {"day": site, "night": site}, "arrived_day": d,
            "born_day": d - years * cal.DAYS_PER_YEAR - rng.randrange(cal.DAYS_PER_YEAR),

@@ -53,7 +53,7 @@ Hard rules derived from it:
 | --- | --- | --- | --- | --- |
 | 1 | Intake: request id, payload hash, base head | `store` | no | Duplicate id returns the stored result; different payload under the same id is rejected |
 | 2 | Commands: `/ooc /pace /renarrate /correct /chronicle /recap` and the rest of the table in section 4a | `turn.command` | no | No game time, no turn charge |
-| 3 | Intent compile: free text to typed `Intent` | `intent` | rules first; model fallback (phase 10) | `Intent` or `Clarify` |
+| 3 | Intent compile: free text to typed `Intent` | `intent`, `interpret` | rules first; the gated model reader (`interpret.AssistedReader`, purpose `interpret`, rules/interpret_model.json) only when `model_gate` finds the rule reading unsettled; its proposal is recorded once per request id and adopted only as code renders and re-reads it, else the rule reading stands | `Intent` or `Clarify` |
 | 4 | Scheduler and off-screen settle up to the intent's time estimate | `autonomy`, `offscreen` | no | Fired events, interrupts |
 | 5 | Resolve the attempt | `mechanics` (code) or `referee` (model, phase 3+) | only for open-ended attempts | `Outcome`: proposed events, beats, stop point, involuntary consequences |
 | 6 | NPC responses for present NPCs | `affect`, `psychology`, `social`, `speech` planning | no (decision), model only for wording | Speech acts, NPC actions as events |

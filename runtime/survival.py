@@ -449,8 +449,17 @@ def step(game, staged: dict, events: list[dict], out, turn: int):
         staged, events = _stage_plan(game, staged, events, turn, plan)
         changed = True
     ref = getattr(out, "referee", None) or {}
-    if ref.get("band") in ("success", "partial") and FORAGE_RE.search(getattr(out, "pc_action", "") or "") and _rural(game, staged, road):
-        staged, events = _stage_plan(game, staged, events, turn, {"book": [{"kind": "forage", "t": now, "summary": "the PC forages enough to eat"}]})
+    said = getattr(out, "pc_action", "") or ""
+    got = gathering(said) if road else ("forage" if FORAGE_RE.search(said) else None)   # on the road: fish and hunt feed too
+    if got and road and gathering_gap(game.seed, road_scene(staged, pc, game.seed, game.region) or {}, got, now):
+        got = None                                         # the land here cannot give it (no water, the weather): nothing found
+    if ref.get("band") in ("success", "partial") and got and _rural(game, staged, road):
+        how = {"forage": "forages", "fish": "catches", "hunt": "hunts down"}[got]
+        n0 = len(events)
+        staged, events = _stage_plan(game, staged, events, turn, {"book": [{"kind": "forage", "t": now, "summary": f"the PC {how} enough to eat"}]})
+        if road and len(events) > n0:                      # told plainly: the find was eaten at once (the day's food)
+            notes.append({"forage": "You find enough to eat and eat it.", "fish": "You catch enough to eat and cook it over a small fire.",
+                          "hunt": "You bring down enough to eat and cook it over a small fire."}[got])
         changed = True
     food = needs_food(staged, pc)
     segs, meals = pieces(events, pc, staged)
@@ -522,6 +531,7 @@ def step(game, staged: dict, events: list[dict], out, turn: int):
         f2, r2 = loads_at(new, staged["clock"])
         new["fed"], new["rest"], new["at"] = round(f2 if food else 0.0, 2), round(r2, 2), staged["clock"]
         staged = _write(game, staged, events, turn, new, staged["clock"], "survival: the body's state")
+    staged = keep_camp(game, staged, events, turn, new, staged["clock"])   # the temporary road location: opened, or left behind
     if notes:
         out.survival_note = " ".join(n for n in notes if n)
     return staged, events
@@ -560,8 +570,9 @@ def _add(game, staged, events, turn, kind, payload, t0, t1, parts=(), changes=()
     """Stage one event of the body or the road. Every one passes the turn's per-event authority check like any other,
     except the two a collapse imposes while the PC lies senseless (`unwilled`: the care paid from their purse and the debt
     for the rest), which nobody can will, like what a death leaves (turn.py estates)."""
+    road = game.road_turn(staged) if hasattr(game, "road_turn") else on_road(staged, game.pc)   # out on the road: the town left behind sees none of it
     staged, e = game._raw(staged, kind, payload, t0, t1, turn, parts=parts, changes=changes,
-                          loc=loc or staged["entities"][game.pc].get("loc"), summary=summary, vis="local", salience=salience)
+                          loc=loc or staged["entities"][game.pc].get("loc"), summary=summary, salience=salience, vis="local")
     events.append(e)
     if unwilled:
         game._checked.add(e["seq"])
@@ -569,13 +580,13 @@ def _add(game, staged, events, turn, kind, payload, t0, t1, parts=(), changes=()
     return staged
 
 
-def _put(game, staged, events, turn, e: dict | None, t0, t1, salience=None, unwilled=False):
+def _put(game, staged, events, turn, e: dict | None, t0, t1, salience=None, unwilled=False, loc=None):
     """Stage an event the effect core built (effects.py), from `t0` to `t1`; None (the core refused it) stages nothing."""
     if e is None:
         return staged
     return _add(game, staged, events, turn, e["kind"], e["payload"], t0, t1, parts=[(p["id"], p["role"]) for p in e["participants"]],
                 changes=[tuple(c[k] for k in ("entity", "path", "op", "before", "after")) for c in e["changes"]], summary=e["summary"],
-                salience=e["salience"] if salience is None else salience, unwilled=unwilled)
+                salience=e["salience"] if salience is None else salience, unwilled=unwilled, loc=loc)
 
 
 def _starving_due(game, staged, events, turn, out, rec, now, until):
@@ -802,6 +813,11 @@ def on_road(state: dict, pc: str) -> bool:
     return journey(record(state, pc)) is not None
 
 
+def away_on_road(state: dict, e: dict) -> bool:
+    """A player character whose canonical `loc` is a place they have set out from: they are not in that room (witness lists)."""
+    return e.get("type") == "pc" and on_road(state, e["id"])
+
+
 ROAD_WALK = "the PC is on the road"
 ROAD_CAMP = "camped by the road"
 
@@ -883,7 +899,9 @@ GO_ON = re.compile(r"^\s*(?:i\s+)?(?:yes|go on|continue|carry on|keep going|keep
 _ROAD_TAIL = r"(?:\s+(?:on|onwards?|ahead|forward|along|the|road|way|walking|travell?ing|then|again|now|please|towards?|to|for|home|back))*"
 YES_LEAD = re.compile(r"^\s*(?:yes|yeah|aye|ok(?:ay)?|sure)\s*[,.!]*\s*", re.I)
 GO_BACK = re.compile(r"^\s*(?:i\s+)?(?:turn back|go back|head back|walk back|return)\b", re.I)
-ON_ROAD_OK = re.compile(r"^\s*(?:i\s+)?(?:eat|drink|sleep|camp|rest|wait|nap|make camp|lie down|check|look in my|forage|inventory|inv\b)", re.I)
+ON_ROAD_OK = re.compile(r"^\s*(?:i\s+)?(?:eat|drink|sleep|camp|rest|wait|nap|make camp|lie down|check|look in my|forage|inventory|inv\b|"
+                        r"say\b|mutter|whisper|talk to myself)|^\s*[\"\u201c]", re.I)   # words said aloud never conflict with the road
+                        # (other deeds are played on the road scene: turn.world, road_guard)
 
 
 def reply(game, text: str, pending: dict | None) -> tuple[str, str | None]:
@@ -920,9 +938,28 @@ def reply(game, text: str, pending: dict | None) -> tuple[str, str | None]:
             return road_question(game.state, j), "road"
         if _road_only(GO_ON, body, ents[ahead]["name"]):
             return f"I travel to {ents[ahead]['name']}", None
+    if ROAD_WORDS.search(text) and not ON_ROAD_OK.search(text):   # a road choice denied or hedged ("I won't go on"): asked again,
+        return road_question(game.state, j), "road"         # free, never played as something else
+    if CAMP_RE.search(text):                               # making camp out here is bedding down by the road (a camp's sleep)
+        return "I sleep", None
     if ON_ROAD_OK.search(text) or re.match(rf"^\s*(?:i\s+)?(?:go|travel|walk|head)\b.*\b(?:{re.escape(ents[j['dest']]['name'].lower())}|{re.escape(ents[j['origin']]['name'].lower())})\b", text.lower()):
         return text, None
-    return road_question(game.state, j), "road"
+    if absent_person(game.state, game.pc, text):           # someone left behind (or met elsewhere) is not out here
+        return (f"Nobody like that is out here with you; you left {ents[j['origin']]['name']} behind. " + road_question(game.state, j)), "road"
+    fixture = road_fixture(text)
+    if fixture:                                            # the town's furniture and doors stayed in the town
+        return f"There is no {fixture} out here on the open road.", "road"
+    kind = gathering(text)
+    if kind:                                               # fish, hunt, forage: the stretch and the weather decide if it can work
+        gap = gathering_gap(game.seed, road_scene(game.state, game.pc, game.seed, game.region) or {}, kind, game.state["clock"])
+        if gap:
+            return gap, "road"
+    if MOVE_RE.search(text):                               # a walk anywhere but on or back: the road question, as before
+        return road_question(game.state, j), "road"
+    if SERVICE_RE.search(text):                            # shops, rooms, storage and work are in the towns, not out here
+        return (f"There is nobody out here to deal with; the shops, rooms and stores of {ents[behind]['name']} are behind you. "
+                + road_question(game.state, j)), "road"
+    return text, None                                      # anything else is done out here, on the road scene (turn.world)
 
 
 def _road_only(rx, text: str, place: str) -> bool:
@@ -937,6 +974,260 @@ def road_question(state: dict, j: dict) -> str:
     ahead, behind = (j["origin"], j["dest"]) if j["back"] else (j["dest"], j["origin"])
     return (f"{road_line(state, j)} Out here you can go on to {ents[ahead]['name']}, make camp and sleep, eat from your pack, "
             f"or turn back to {ents[behind]['name']}.")
+
+
+# ---------- the road as a place (Phase 1 travel) ----------
+# While a journey is open the PC's canonical `loc` stays at the place they set out from (one `move` when they arrive).
+# The ACTIVE place is a transient road scene built from the journey, the route and the seed: never written to state,
+# never an entity, so nothing at the origin (its people, things, fixtures, storage, shops) can be reached through it.
+# `turn.world` sets it as `w.road`, `World.here()` returns it, and `w.present()` returns the road party (nobody yet:
+# travelling companions and road encounters join this list later, without a permanent road location).
+
+ROAD_PREFIX = "road:"
+WATER_TERRAIN = ("marsh",)                        # always wet underfoot; elsewhere a stream crosses some stretches
+SERVICE_RE = re.compile(r"\b(?:buy|purchase|sell|rent|hire|order|deposit|withdraw|bank|store|stash|lodge|check\s+in|"
+                        r"work\s+for|apply\s+for|trade|barter|haggle|shop)\b", re.I)
+MOVE_RE = re.compile(r"^\s*(?:i\s+)?(?:go|walk|run|travel|head|return|enter|leave|visit|ride|hurry|stroll|wander|"
+                     r"sneak|climb\s+into|step\s+into)\b", re.I)
+
+
+CAMP_RE = re.compile(r"^\s*(?:i\s+)?(?:(?:make|pitch|set\s+up|establish|build|strike)\s+(?:a\s+|my\s+|our\s+)?camp|camp)"
+                     r"(?:\s+(?:here|for\s+the\s+night|by\s+the\s+road|and\s+(?:sleep|rest|bed\s+down)))*[\s.!]*$", re.I)
+
+
+# The deed itself must be the gathering: the verb starts a clause ("I fish", "I go hunting for game", "then I set
+# snares"; "You fish in the stream." as the runner renders the deed), so "I carve a wooden fish", "I repair my fishing rod" or "I hunt for my lost coin" are not fishing or hunting.
+_GATHER_LEAD = (r"(?:^|[,;.!?]\s*|\b(?:and|then)\s+)(?:(?:i|you)\s+)?(?:(?:try|tries|attempt|attempts|want|wants|start|starts|begin|begins|"
+                r"decide|decides|go|goes|set\s+out|head\s+out)\s+(?:to\s+)?)?")
+_GAME = (r"(?:game|food|meat|supper|dinner|breakfast|a\s+meal|something\s+to\s+eat|fish|trout|salmon|perch|pike|carp|eels?|"
+         r"deer|rabbits?|hares?|birds?|fowl|ducks?|geese|pheasants?|grouse|boar|squirrels?|quail)")
+FISH_RE = re.compile(_GATHER_LEAD + r"(?:(?:fish(?:es|ing)?|angl(?:e|es|ing))(?=\s*(?:$|[,;.!?]|\b(?:in|at|from|off|along|by|the|a|"
+                     r"for\s+(?:a\s+|some\s+)?" + _GAME + r")\b))|cast\s+(?:a|my)\s+line|set\s+(?:a\s+)?(?:net|lines?))", re.I)
+HUNT_RE = re.compile(_GATHER_LEAD + r"(?:hunt(?:s|ing)?(?=\s*(?:$|[,;.!?]|\b(?:in|along|through|on|around|about|across)\b|"
+                     r"\s+(?:down\s+)?(?:for\s+)?(?:a\s+|an\s+|some\s+|the\s+)?(?:small\s+|wild\s+)?" + _GAME + r"\b))|"
+                     r"stalk(?:s|ing)?\s+(?:a\s+|an\s+|some\s+|the\s+)?(?:small\s+|wild\s+)?" + _GAME + r"\b|"
+                     r"trap(?:s|ping)?\s+(?:a|some|for)\b|(?:set|lay)\s+(?:a\s+|some\s+)?(?:snares?|traps?)|snare(?:s)?\s+(?:a|an|some)\b)", re.I)
+
+
+ROAD_WORDS = re.compile(r"\b(?:go(?:ing)?\s+on|turn(?:ing)?\s+back|go(?:ing)?\s+back|head(?:ing)?\s+back|keep\s+(?:going|walking)|press\s+on|carry\s+on|walk\s+on|move\s+on)\b", re.I)
+
+
+ROAD_FIXTURES = ("door", "window", "well", "cellar", "roof", "ladder", "barrel", "lantern", "oven", "loft", "stairs", "bench",
+                 "altar", "counter", "table", "hearth", "fireplace", "bar", "shelf", "bed", "chair", "stool", "wall", "gate")
+
+
+def road_fixture(text: str) -> str | None:
+    """A built thing the line names (the door, a bench) that a stretch of open road does not have, or None."""
+    low = re.sub(r"[\"\u201c\u201d][^\"\u201c\u201d]*[\"\u201c\u201d]", " ", (text or "").lower())
+    return next((n for n in ROAD_FIXTURES if re.search(rf"\b(?:the|a|an|that|this)\s+(?:[a-z]+\s+)?{n}s?\b", low)), None)
+
+
+def absent_person(state: dict, pc: str, text: str, party=()) -> bool:
+    """The line names a person (by name, or "the <role>") who is not in the road party: nobody but the party is out here."""
+    low = re.sub(r"[\"\u201c\u201d][^\"\u201c\u201d]*[\"\u201c\u201d]", " ", (text or "").lower())
+    for eid, e in state["entities"].items():
+        if e.get("type") != "npc" or eid in party:
+            continue
+        name, role = (e.get("name") or "").lower(), (e.get("role") or "").lower()
+        if (name and len(name) > 2 and re.search(rf"\b{re.escape(name)}\b", low)) or (role and re.search(rf"\b(?:the|that|this)\s+{re.escape(role)}\b", low)):
+            return True
+    return False
+
+
+def gathering(text: str) -> str | None:
+    """Which way of getting food off the land the line is: fish, hunt or forage (None: none of them)."""
+    t = text or ""
+    if re.search(r"[\"\u201c]", t):
+        return None
+    return "fish" if FISH_RE.search(t) else "hunt" if HUNT_RE.search(t) else "forage" if FORAGE_RE.search(t) else None
+
+
+def gathering_gap(seed, place: dict, kind: str, now: int) -> str | None:
+    """Why the land here cannot give food this way now (rules/survival.json road.gathering), or None."""
+    g = RD["gathering"][kind]
+    weather = cal.weather(seed, cal.day(now))["state"]
+    if g["needs"] == "water" and not place.get("water"):
+        return "There is no water along this stretch of road to fish in."
+    if g["needs"] == "wild" and "wild" not in (place.get("tags") or []):
+        return "There is no open country here to hunt in."
+    if weather in g["barred_weather"]:
+        return {"fish": f"The {weather} makes fishing hopeless today.", "hunt": f"Nothing moves in the {weather}; there is nothing to hunt today.",
+                "forage": f"Under the {weather} there is nothing to forage today."}[kind]
+    return None
+
+
+ROADSIDE = "roadside"                    # the kind of a temporary road location (a camp, a stop by the road)
+
+
+def is_road(place: dict | None) -> bool:
+    return bool(place) and (str(place.get("id", "")).startswith(ROAD_PREFIX) or place.get("kind") == ROADSIDE)
+
+
+def stop_key(j: dict) -> str:
+    """Which stop on which journey: the two ends and the minutes walked. A new stage is a new stop (a new camp)."""
+    return f"{j['origin']}>{j['dest']}@{j['done']}"
+
+
+def open_camp(state: dict, pc: str) -> dict | None:
+    """The PC's open temporary road location (at most one), or None."""
+    return next((e for _k, e in sorted(state["entities"].items()) if e.get("kind") == ROADSIDE and e.get("traveller") == pc
+                 and e.get("status") == "active"), None)
+
+
+def _stretch(state: dict, pc: str, seed, region: dict, j: dict) -> dict:
+    """The stretch of road at the journey's present point: terrain, water, the place it leads to. Deterministic."""
+    from . import region as R
+    ents = state["entities"]
+    try:
+        a, b = R.settlement_of(region, j["origin"])["id"], R.settlement_of(region, j["dest"])["id"]
+    except KeyError:
+        a = b = None
+    path = _path(region, a, b) if a and b and a != b else []
+    terrain, leg = "plains", 0
+    if path and path[-1][1]:
+        at = j["done"] / max(1, j["total"]) * path[-1][1]           # where along the unscaled route the PC stands
+        leg = next((i for i, (_s, m, _t) in enumerate(path) if m >= at and i), len(path) - 1)
+        terrain = path[leg][2] or "plains"
+    water = terrain in WATER_TERRAIN or random.Random(f"{seed}:road-water:{a}:{b}:{leg}").random() < 0.5
+    toward = ents.get(j["origin"] if j["back"] else j["dest"], {}).get("name", "the next town")
+    return {"terrain": terrain, "water": water, "leg": leg, "toward": toward}
+
+
+def road_scene(state: dict, pc: str, seed, region: dict) -> dict | None:
+    """The active place while a journey is open, None when none is. The PC's open temporary road location when it is this
+    stop's (a real `loc` entity: what is set down there stays there, the land's find budget is its own); before one is made
+    (the turn that stops, an old save), a transient view of the same stretch whose id is no entity's. Either way never the
+    town left behind: canon's `loc` stays there until arrival."""
+    j = journey(record(state, pc))
+    if not j:
+        return None
+    camp = open_camp(state, pc)
+    if camp and camp.get("road_stop") == stop_key(j):
+        return dict(camp, party=[])
+    st = _stretch(state, pc, seed, region, j)
+    tags = ["road", "outdoors", "wild", st["terrain"]] + (["water"] if st["water"] else [])
+    return {"id": f"{ROAD_PREFIX}{j['origin']}>{j['dest']}:{st['leg']}", "type": "loc", "kind": "road", "name": f"the road to {st['toward']}",
+            "terrain": st["terrain"], "water": st["water"], "tags": tags, "transient": True, "origin": j["origin"], "dest": j["dest"],
+            "party": []}
+
+
+def camp_entity(state: dict, pc: str, seed, region: dict, rec: dict) -> dict | None:
+    """A new temporary road location for the journey in `rec` (where it stands now), or None with no journey open."""
+    j = journey(rec)
+    if not j:
+        return None
+    st = _stretch(state, pc, seed, region, j)
+    n = 1 + max([int(k.split("-")[1]) for k in state["entities"] if k.startswith("LOC-")] or [0])
+    tags = ["road", "outdoors", "wild", st["terrain"]] + (["water"] if st["water"] else [])
+    return {"id": f"LOC-{n:06d}", "type": "loc", "kind": ROADSIDE, "name": f"the road to {st['toward']}", "status": "active",
+            "terrain": st["terrain"], "water": st["water"], "tags": tags, "traveller": pc, "road_stop": stop_key(j),
+            "origin": j["origin"], "dest": j["dest"]}
+
+
+def keep_camp(game, staged: dict, events: list, turn: int, rec_after: dict, t: int) -> dict:
+    """End of a turn (step): close the PC's open road location when they have left it (gone on, turned back, arrived),
+    and open one where a journey stands still at the turn's end. World events (`_engine`), not the player's deeds."""
+    pc = game.pc
+    j = journey(rec_after)
+    camp = open_camp(staged, pc)
+    from . import effects as FXC
+    if camp and (not j or camp.get("road_stop") != stop_key(j)):
+        staged = _put(game, staged, events, turn, FXC.roadside_closed(staged, camp["id"], "the PC moves on from the roadside"), t, t,
+                      unwilled=True, loc=camp["id"])
+        camp = None
+    if j and camp is None:
+        new = camp_entity(staged, pc, game.seed, game.region, rec_after)
+        staged = _put(game, staged, events, turn, FXC.roadside_opened(staged, new, "the PC stops by the road"), t, t, unwilled=True,
+                      loc=new["id"])
+    return staged
+
+
+def road_look(w, place: dict) -> tuple[str, str]:
+    """(fact, plain) for looking around on the road: the stretch, the hour, the weather, water if any."""
+    from . import calendar as cal
+    part = cal.date(w.now)["part"]
+    weather = cal.weather(w.seed, cal.day(w.now))["state"]
+    water = " A stream runs beside the road here." if place.get("water") else ""
+    if place.get("kind") == ROADSIDE:                     # what has been set down or made at this stop stays here
+        left = [e["name"] for _k, e in sorted(w.state["entities"].items()) if e.get("type") == "item" and e.get("loc") == place["id"]]
+        water += (" Here by the road: " + ", ".join(left) + ".") if left else ""
+    j = journey(record(w.state, w.pc))
+    plain = (f"You stand on {place['name']}, {place['terrain']} country on either side, in the {part}; the weather is {weather}."
+             f"{water} Nobody else is in sight.") + (f" {road_line(w.state, j)}" if j else "")
+    fact = (f"the PC is on {place['name']} through {place['terrain']} country, {part}, weather {weather}"
+            + ("; a stream beside the road" if place.get("water") else "") + "; nobody else in sight")
+    return fact, plain
+
+
+READ_RE = re.compile(r"^\s*(?:i\s+)?read\b\s*(?:(?:the|a|an|my|some|from|in|through)\s+)*([a-z][a-z' -]*)?", re.I)
+
+
+def road_read(w, text: str) -> tuple[str, str] | None:
+    """(fact, plain) for reading on the road, None when the line is no reading. Out here only what the PC carries is there
+    to read: a book, letter or map in the pack, by its own name; anything else is not with them."""
+    m = READ_RE.match(text or "")
+    if not m:
+        return None
+    want = (m.group(1) or "").strip().split()
+    carried = [e.get("name", "") for e in w.state["entities"].values() if e.get("loc") == w.pc] + \
+        [k for k, n in (w.ent(w.pc).get("inventory") or {}).items() if n and not k.startswith("ITM-")]
+    hit = next((c for c in carried if want and any(x in c.lower().split() for x in want[-1:])), None)
+    if hit:
+        return f"the PC reads {hit} by the road", f"You read {hit} for a while by the side of the road."
+    return "the PC has nothing like that to read out here", "You have nothing like that with you to read out here."
+
+
+class RoadRefused(ValueError):
+    """A road action whose events would reach the place the journey left (or anything not with the PC on the road)."""
+
+    def __init__(self, why: str):
+        super().__init__(f"road: {why}")
+        self.why = why
+
+
+ROAD_REFUSED_TEXT = "Out here on the road you can only use what you carry; {origin} and everything in it are behind you."
+
+
+def road_guard(state: dict, pc: str, prop: dict) -> None:
+    """Raise RoadRefused when one proposed event of a road action would change, or involve, anything but the PC, what they
+    carry, or something new made on the road. The world's own events (`_engine`: an encounter, the journey) and the
+    move that ends the journey are not the action's reach and pass. Run on every proposed event of the action while the
+    journey is open (turn.stage), so no path through the interpreter, referee or effects can touch the town."""
+    if prop.get("_engine") or prop.get("kind") == "move":
+        return
+    ents = state["entities"]
+    camp = open_camp(state, pc)
+    here = {pc} | ({camp["id"]} if camp else set())        # with the PC, or at the roadside where they stopped
+    party = here | {eid for eid, e in ents.items() if e.get("loc") in here} \
+        | {k for k, n in ((ents.get(pc) or {}).get("inventory") or {}).items() if n}   # what the PC carries is on the road with them
+    for p in prop.get("participants", []):
+        if p["id"] in ents and p["id"] not in party:
+            raise RoadRefused(f"{p['id']} is not on the road")
+    for c in prop.get("changes", []):
+        eid = c.get("entity")
+        if eid in ents and eid not in party:
+            raise RoadRefused(f"{eid} is not on the road")
+        if c.get("path") == "loc" and c.get("after") not in (*here, None) and eid != pc:
+            raise RoadRefused(f"{eid} would be left at {c.get('after')}")
+
+
+def road_where(state: dict, pc: str, prop: dict) -> dict:
+    """Where a road event happened: the PC's open roadside location, seen by whoever is there with them (nobody yet;
+    companions later), never by the town left behind (perception reads `local` and `public` events by place, and canon's
+    `loc` is still that town). With no roadside location yet, private and placeless."""
+    if prop.get("_engine") or prop.get("kind") == "move":
+        return prop
+    camp = open_camp(state, pc)
+    out = dict(prop)
+    if camp:
+        out["location_id"] = camp["id"]
+        if out.get("visibility") == "public":
+            out["visibility"] = "local"
+        return out
+    if out.get("visibility") in ("local", "public"):
+        out["visibility"] = "private"
+    out.pop("location_id", None)
+    return out
 
 
 def journey_question(game, w, parsed, answered: bool) -> str | None:
@@ -1211,7 +1502,8 @@ def _stage_plan(game, staged, events, turn, plan):
         if b["kind"] == "consume":
             staged = _put(game, staged, events, turn, FXC.used_up(staged, pc, b["itype"], b["qty"], b["summary"]), b["t"], b["t"])
         elif b["kind"] == "forage":
-            at = staged["entities"][pc]["loc"]
+            camp = open_camp(staged, pc) if on_road(staged, pc) else None
+            at = camp["id"] if camp else staged["entities"][pc]["loc"]   # the roadside's own find budget, never the town's
             found = FXC.foraged(staged, pc, "bread", at, b["t"], "the PC forages food")
             if found is None:
                 continue                                   # the day's find is spent (referee.json discover budget)

@@ -41,7 +41,22 @@ def _make_products() -> str:
             + "|".join(re.escape(n) for n in names) + r")(?:s|es)?\b)")
 
 
+_FIGHT_MORE = r"|(?<!a )(?<!the )(?<!my )(?<!our )(?<!round )trip(?!\s+(?:to|through|into|around|over|up|back|home)\b)|knock\s+(?:\w+\s+){0,3}?(?:out|down)|throw\s+a\s+punch(?:\s+at)?|(?:take\s+a\s+)?swing\s+at"   # (what, 2026-12-02)
+_FIGHT_MORE += r"|(?<!a )bash|elbow(?!\s+(?:my|his|her|our|their|your)\s+way\b)"   # (what, 2026-12-03)
+
+
+_EAT_WORDS = r"devour|munch|gobble|scoff|wolf\s+down|chew|nibble|take\s+a\s+(?:bite|mouthful)\s+of|have\s+a\s+bite\s+of|snack\s+on|feast\s+on"
+_DRINK_WORDS = r"gulp|swig|guzzle|chug|take\s+a\s+(?:sip|swig|swallow|drink)\s+of|have\s+a\s+(?:sip|swig|drink)\s+of|knock\s+back"
+_EAT_MORE = "|" + _EAT_WORDS + "|" + _DRINK_WORDS
+
+
 def _family_re(f: dict) -> str:
+    if f["name"] == "fight":                          # blows by other names ("trip the guard", "knock him out"); the stored
+        assert f["re"].endswith(r")\b"), f["re"]      # rules file is replay-hashed, so the words join here, as craft's do
+        return f["re"][:-3] + _FIGHT_MORE + r")\b"
+    if f["name"] == "rest":                           # eating and drinking by other names ("devour", "take a bite of", "gulp")
+        assert f["re"].endswith(r")\b"), f["re"]
+        return f["re"][:-3] + _EAT_MORE + r")\b"
     if f["name"] != "craft":
         return f["re"]
     assert f["re"].endswith(r")\b"), f["re"]          # the verb is group 1 (outcomes._verb): "make" joins inside it
@@ -210,16 +225,45 @@ def discover_budget_left(state: dict, loc: str, now: int) -> bool:
     return sum(used.get(f"{loc}|{d}", 0) for d in range(today - 6, today + 1)) < RF["discover"]["per_location_per_week"]
 
 
+_THREAT = re.compile(r"(?i)\b(?:threaten(?:s|ed|ing)?|warn(?:s|ed|ing)?|promise[sd]?|vow(?:s|ed)?|swear(?:s)?)\s+(?:\w+\s+){0,3}?(?:to|that|i'?ll|i\s+will)\s")
+_MAKING = re.compile(r"(?i)^\s*(?:i\s+)?(?:make|craft|fashion|build|carve|whittle|forge|weave|sew|knit|assemble)\s+(?:a|an|some|myself\s+a|me\s+a)\s+"
+                    r"(?!(?:deal|scene|run|break|bet|wish|offer|fuss|point|joke|move|noise|sound|fire|camp|campfire|living|mess|promise|speech|toast|"
+                    r"face|call|decision|choice|plan|mistake|difference|friend|friends|enemy|show|start|stand|case|habit|name|note|request|dash|grab|attempt|effort)\b)")
+
+
 def family(text: str) -> dict | None:
     if ESCALATE.search(text):
         return None
+    if _THREAT.search(text):
+        return None                                       # "threaten to punch the steward": a threat is words, never the blow
+    if _MAKING.match(text):                               # "fashion a whistle", "make a drum": a thing made, whatever it is for (what, 2026-12-03)
+        craft = next((f for f, _rx in FAMILIES if f["name"] == "craft"), None)
+        if craft is not None:
+            return craft
     for f, rx in FAMILIES:
         if rx.search(text):
+            if f["name"] == "fight" and _OWN_BODY.match(text):
+                return None                               # "I bash my fist on the table": the PC's own body is no one struck (what, 2026-12-03)
             return f
     return None
 
 
-REST_ACTS = [("eat", r"\b(?:eat|dine|breakfast|lunch|sup)\b"), ("drink", r"\b(?:drink|sip|quaff)\b"), ("pray", r"\bpray\w*\b"),
+def _own_body_re():
+    from .intent import _au
+    return re.compile(r"(?i)^\s*(?:i\s+)?[a-z-]+\s+(?:my|our)\s+(?:own\s+)?(?:" + "|".join(sorted(map(re.escape, _au()["body"]), key=len, reverse=True)) + r")s?\b")
+
+
+class _Lazy:                                              # built on first use: intent imports referee
+    def match(self, text):
+        global _OWN_BODY
+        _OWN_BODY = _own_body_re()
+        return _OWN_BODY.match(text)
+
+
+_OWN_BODY = _Lazy()
+
+
+REST_ACTS = [("eat", r"\b(?:eat|dine|breakfast|lunch|sup|" + _EAT_WORDS + r")\b"), ("drink", r"\b(?:drink|sip|quaff|" + _DRINK_WORDS + r")\b"), ("pray", r"\bpray\w*\b"),
              ("meditate", r"\bmeditat\w*\b"), ("stretch", r"\bstretch\w*\b"), ("wash", r"\b(?:bathe|wash)\w*\b")]
 # Each fact names the PC as "the PC" only, never "them" or a second verb, so plainify renders it in good second person (RV6-18).
 REST_FACTS = {"pray": "the PC prays quietly for a while; the place goes about its business around the PC",
@@ -230,7 +274,7 @@ REST_FACTS = {"pray": "the PC prays quietly for a while; the place goes about it
 EATABLE = {"eat": {"bread", "meal"}, "drink": {"ale"}}
 GENERIC = {"eat": {"food", "meal", "breakfast", "lunch", "dinner", "supper", "something", "bite", "bread"},
            "drink": {"drink", "ale", "water", "something", "beer"}}
-_NOUN_RE = re.compile(r"\b(?:eat|drink|dine on|sip|quaff)\s+(?:(?:the|a|an|some|my|your|one|of|cup|cups|mug|mugs|bowl|bowls|glass|glasses|pint|pints|tankard|flask|"
+_NOUN_RE = re.compile(r"\b(?:eat|drink|dine on|sip|quaff|" + _EAT_WORDS + "|" + _DRINK_WORDS + r")\s+(?:on\s+)?(?:(?:the|a|an|some|my|your|one|of|cup|cups|mug|mugs|bowl|bowls|glass|glasses|pint|pints|tankard|flask|"
                       r"loaf|loaves|slice|slices|piece|pieces|bite|sip|swig|draught|drop|skin|jug|ladle|ladleful|cupful|mouthful|hunk|chunk)\s+)*"
                       r"([a-z][a-z'-]*(?:\s+[a-z][a-z'-]*)?)")   # "a cup of water" names water, "a loaf of bread" bread
 
@@ -262,6 +306,8 @@ def rest_act(w: M.World, text: str, t: dict):
         fact = REST_FACTS[act]
         if act == "wash" and w.here().get("kind") in ("bathhouse", "well"):
             fact = "the PC washes thoroughly with the water the place is for"
+        elif act == "pray" and not w.present():
+            fact = "the PC prays quietly for a while, alone"
         return [{"kind": "observe", "fact": fact}], [t]
     from .world import ECON, price
     from . import place as PL
@@ -281,6 +327,13 @@ def rest_act(w: M.World, text: str, t: dict):
     words = noun.split()
     if words and not (words[0] in GENERIC[act] or any(x in EATABLE[act] for x in words)) and not (noun in inv or words[-1] in inv):
         return f"there is no {noun} to be had here"           # a named thing that is not food, not carried, not for sale
+    mine_ = re.search(r"\bmy\s+(?:\w+\s+){0,2}?(" + "|".join(sorted(EATABLE[act] | {"meat", "water", "beer", "wine", "food"})) + r")\b", low)
+    if mine_ and not inv.get(mine_.group(1)) and not made:
+        return f"the PC carries no {mine_.group(1)}"   # "eat my bread" with none: never a loaf bought in its place
+    carried_ = words[-1] if words and words[-1] in inv and inv.get(words[-1]) else (noun if noun in inv and inv.get(noun) else None)
+    if carried_ and not any(x in EATABLE[act] for x in words) and words[0] not in GENERIC[act]:
+        return (f"the PC's {carried_} is raw: it needs cooking before it can be eaten" if carried_ == "meat"
+                else f"the PC's {carried_} is not something to {act} as it is")   # "eat my meat": never a meal bought instead (what, 2026-12-03)
     wanted = [x for x in EATABLE[act] if x in words] or sorted(EATABLE[act], key=lambda x: x != ("bread" if act == "eat" else "ale"))
     verb = "eats" if act == "eat" else "drinks"
     for item in wanted:                                         # carried food is eaten
@@ -341,7 +394,8 @@ def grammar_proposal(w: M.World, text: str, target: dict | None, fam: str | None
                          [{"kind": "change", "fact": "the search turns up a couple of copper coins someone lost"}] if found
                          else [{"kind": "observe", "fact": "a careful search; there is nothing hidden here"}], succ),
              "partial": ([{"kind": "observe", "fact": "the search takes a while and turns up nothing useful"}], [t]),
-             "failure": ([{"kind": "observe", "fact": "the search is fruitless and draws a few looks"}], [t])}
+             "failure": ([{"kind": "observe", "fact": "the search is fruitless and draws a few looks" if w.present()
+                           else "the search is fruitless"}], [t])}
         diff = "standard"
     elif name == "flee":
         o = {"success": ([{"kind": "change", "fact": "the PC gets clear and away before anyone can stop them"}], [t]),
@@ -413,6 +467,9 @@ def grammar_proposal(w: M.World, text: str, target: dict | None, fam: str | None
              "failure": ([{"kind": "consequence", "fact": f"{who} sees it coming; the PC is struck back", "speaker": tid}],
                          [t, {"type": "pc_hurt", "amount": 2}, {"type": "relate", "npc": tid, "axis": "resentment", "delta": 1}])}
         diff = "standard"
+        if hp_t is not None and hp_t <= 0:               # someone already down cannot see it coming or strike back, and the blow
+            o["success"] = (o["success"][0], [e for e in o["success"][1] if e.get("type") != "relate"])   # that ends them leaves no
+            o["partial"] = o["failure"] = o["success"]   # feeling behind to record (a dead person never acts: consistency)
         from . import theft as TF                        # a guard is paid to step in (rules/theft.json `guarded`)
         if target is not None and TF.guards(w, target):
             g_hurt = TF.TH["guarded"]["fight_hurt"][TF._lvl(w)]
@@ -438,9 +495,11 @@ def grammar_proposal(w: M.World, text: str, target: dict | None, fam: str | None
         diff = "standard"
     elif name == "perform":
         aud = next(iter(w.present()), None)
-        o = {"success": ([{"kind": "observe", "fact": "the performance goes over well with whoever is listening"}],
+        o = {"success": ([{"kind": "observe", "fact": "the performance goes over well with whoever is listening" if aud
+                           else "the performance goes well, with nobody but you to hear it"}],
                          [t] + ([{"type": "relate", "npc": aud["id"], "axis": "affection", "delta": 1}] if aud else [])),
-             "partial": ([{"kind": "observe", "fact": "a passable performance; a few glances, little more"}], [t]),
+             "partial": ([{"kind": "observe", "fact": "a passable performance; a few glances, little more" if aud
+                           else "a passable performance, with nobody to hear it"}], [t]),
              "failure": ([{"kind": "observe", "fact": "the performance falls flat"}],
                          [t] + ([{"type": "relate", "npc": aud["id"], "axis": "respect", "delta": -1}] if aud else []))}
         diff = "standard"
@@ -555,14 +614,18 @@ def truth_card(w: M.World, target: dict | None) -> str:
     if law:                                              # setting facts, player-written in part: encoded data, never LAW (MA-004)
         from .narration import brief_data
         lines.append(f"<world_rules>{brief_data(law)}</world_rules>")
+    gate = referee_gate(w)                               # priority 3: the referee sees the PC's side of what is known
     if getattr(w, "recall_ev", None):                    # history lines carry their event position and whether the PC perceived them
         seen = getattr(w, "perceived", None)
         hist = [f"[E{e.seq}] " + SEC.clean_input(e.line(w.now))[0] + (" (the PC did not perceive this)" if seen and not seen(e.seq) else "")
-                for e in w.recall_ev(None, "", [t["id"] for t in ([target] if target else [])], 4)]
+                for e in w.recall_ev(None, "", [t["id"] for t in ([target] if target else [])], 4)
+                if not gate.claims(tuple(e.claims) + ((e.claim,) if e.claim else ()))       # it carries a claim the PC lacks
+                and not (e.kind in KNOWLEDGE_KINDS and seen and not seen(e.seq))]          # who learned what, unseen: never needed
+        hist, _n = gate.screen(hist)                     # and no line that carries one in words
         if hist:
             lines.append("<history>\n" + "\n".join(hist) + "\n</history>")
     elif w.recall:
-        hist = [SEC.clean_input(ln)[0] for ln in w.recall(None, "", [t["id"] for t in ([target] if target else [])], 4)]
+        hist, _n = gate.screen([SEC.clean_input(ln)[0] for ln in w.recall(None, "", [t["id"] for t in ([target] if target else [])], 4)])
         if hist:
             lines.append("<history>\n" + "\n".join(hist) + "\n</history>")
     try:
@@ -571,6 +634,21 @@ def truth_card(w: M.World, target: dict | None) -> str:
     except KeyError:
         pass
     return "\n".join(lines)
+
+
+KNOWLEDGE_KINDS = ("learn", "tell", "claim")
+
+
+def referee_gate(w: M.World, told=()):
+    """The prompt gate for the referee (priority 3): it adjudicates bodies, things and places, never secrets, so it is shown
+    only the claims the PC holds. Holding is the world's own rule (`w.holds`: staged beliefs, then the knows() layers);
+    `told` adds the claims this turn's own events teach the PC (a clue found, a tip given), which its beats may tell."""
+    from . import knowledge as KN
+    holds = getattr(w, "holds", None)
+    fn = (lambda h, cid: bool(holds(h, cid))) if holds else (lambda h, cid: KN.staged_holds(w.state, h, cid))
+    data = KN.gate_data(w.state, lambda v, cid: fn(w.pc, cid), ["pc"], {"pc": set(told)})
+    names = sorted({x for e in w.state["entities"].values() for x in (e.get("name") or "").split()})
+    return KN.Gate(data, names, ["pc"])
 
 
 def model_proposal(w: M.World, text: str, target: dict | None, provider: llm.Provider, model: str) -> tuple[dict | None, list]:
@@ -588,7 +666,8 @@ def _model_proposal(w: M.World, text: str, target: dict | None, provider: llm.Pr
     for attempt in range(2):
         req = llm.ModelRequest("referee", model, [llm.Block(REFEREE_SYSTEM, cache="1h")],
                                [{"role": "user", "content": user + ("" if attempt == 0 else "\nReturn valid JSON only.")}],
-                               max_tokens=900, effort="low", thinking=False)
+                               max_tokens=900, effort="low", thinking=False,
+                               metadata={"json_schema": PROPOSAL})   # a local server decodes to the schema; Anthropic ignores it
         try:
             r = llm.call(provider, req)
         except llm.ProviderError:
@@ -599,7 +678,10 @@ def _model_proposal(w: M.World, text: str, target: dict | None, provider: llm.Pr
         try:
             prop = json.loads(r.text[r.text.index("{"): r.text.rindex("}") + 1])
         except ValueError:
-            continue
+            from .jsonfix import repair_object           # a whole answer with a slip of syntax, before paying for the retry
+            prop = repair_object(r.text, r.stop_reason)
+            if prop is None:
+                continue
         if not list(VALIDATOR.iter_errors(prop)):
             return prop, responses
     return None, responses

@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "_doc": "Narrative integrity (priority 4, runtime/integrity.py): closed vocabularies for the typed claim extractors that hold model narration to the authoritative world snapshot (who is here, the part of day, light, weather and season, what the PC carries, how people stand to the PC, the turn's outcome band, the place's established look). Every list is a meaning class read through a clean-assertion frame (continuity.frame: a question, negation, modal, condition, report or memory asserts nothing); a sentence no extractor can read is left to the repair ladder (narration._narrate), never guessed at.",
+  "presence": {
+    "_doc": "An emptiness claim about the place the PC stands in, while canon has people here. The subject must be the place itself (a place noun, optionally with the listed adjectives): 'the upstairs room', 'the far end of the street' and 'the empty tankard' are other things.",
+    "generic_place": ["common room", "taproom", "room", "hall", "place", "tavern"],
+    "kind_place": {
+      "inn": ["inn", "tavern", "taproom", "alehouse"], "market": ["market", "marketplace", "square"], "square": ["square", "market"],
+      "gate": ["gate", "gatehouse"], "temple": ["temple", "chapel", "shrine"], "forge": ["forge", "smithy"], "docks": ["docks", "quay", "wharf"],
+      "guildhall": ["guildhall", "hall"], "manor": ["manor", "hall"], "alley": ["alley", "lane"], "road": ["road", "lane", "track"],
+      "graveyard": ["graveyard", "churchyard"], "warehouse": ["warehouse", "store"], "settlement": ["street", "streets", "village", "town"]
+    },
+    "place_adjectives": ["common", "main", "whole", "entire", "big", "large", "small", "little", "old", "dim", "low", "long", "wide", "narrow",
+                         "quiet", "cold", "dark", "vast", "great", "public", "firelit", "lamplit", "rain-slick", "crowded", "usually"],
+    "empty_words": ["empty", "deserted", "abandoned", "vacant", "unoccupied", "uninhabited"],
+    "empty_verbs": ["is", "stands", "lies", "sits", "remains", "stays", "'s"],
+    "empty_adverbs": ["now", "quite", "completely", "utterly", "entirely", "totally", "all", "just", "wholly", "eerily", "strangely", "still", "so", "almost", "truly", "oddly", "very", "really", "absolutely", "perfectly", "currently", "already", "again"],
+    "empty_of_generic": ["people", "souls", "soul", "folk", "anyone", "anybody", "humanity", "life", "company", "customers", "patrons", "guests", "travellers", "travelers", "drinkers", "shoppers", "buyers", "voices"],
+    "empty_except": ["save", "except", "but", "apart", "bar", "barring", "besides", "other"],
+    "none_here": ["\\b(?:nobody|no one|not a soul|not one soul|not a single soul)(?: else)?\\s+(?:(?:is|was) (?:here|in the|in this|within|inside|at the|left)|sits|stands|waits|stirs|moves|remains|lingers|drinks|here(?!\\s+(?:is|was|will|would|can|could|has|sells?|wants?)\\b)|within|inside|but you)\\b",
+                  "\\bonly you and\\b",
+                  "\\b(?:the )?(?:square|market|room|inn|tavern|street|hall|place) has (?:quite |completely |entirely |all but )?emptied\\b",
+                  "\\byou are (?:all |quite |completely |utterly |entirely |now |truly )?alone (?:in|here|inside|within)\\b",
+                  "\\byou (?:stand|sit|find yourself|are standing|are sitting) (?:all |quite |completely |utterly |entirely )?alone (?:in|inside|within)\\b"]
+  },
+  "time": {
+    "_doc": "More ways to say it is another part of the day than continuity.time_claims reads. {T} is a time word that is not the current part's. Read through the same clean-assertion frame.",
+    "claims": [
+      "\\b(?:dead|depths?|heart|middle|black|dark) of {T}\\b",
+      "\\b{T} (?:presses|pressed|hangs|hung|lies|lay|settles|settled|closes in|crowds|wraps|gathers|thickens|descends|presses in)\\b",
+      "\\b(?:the )?{T} (?:sky|darkness|gloom|sunlight|sun|heat|glare|rays|warmth|light|glow)\\b",
+      "\\bit(?:'s| is) (?:an? )?(?:(?:bright|hot|warm|cool|cold|grey|gray|late|early|still|quiet|fine|lovely|pleasant|clear|mild|long|dull|bleak|dark|humid|sultry|balmy|golden|lazy|slow) ){0,2}{T}\\b",
+      "\\b{T}'s (?:sun|light|heat|glare|darkness)\\b"
+    ],
+    "denied": "\\b(?:the )?{P} (?:is|was|has|had) (?:long |already |now |well )?(?:gone|over|past|behind|passed|ended|faded)\\b|\\b(?:long|well) past {P}\\b",
+    "day_parts": ["dawn", "morning", "midday", "afternoon"],
+    "night_parts": ["night", "deep night"],
+    "night_light": ["moon", "moonlight", "moonlit", "moonbeam", "moonbeams", "moonrise", "stars", "starlight", "starlit", "starry"],
+    "day_light": ["sun", "sunlight", "sunshine", "sunbeam", "sunbeams", "sunlit", "sunny", "sunrise"],
+    "light_figure_before": ["like", "as", "than", "seeing", "see", "saw", "sees"],
+    "other_time_words": ["dawn", "daybreak", "sunrise", "morning", "midday", "noon", "afternoon", "evening", "dusk", "sunset", "twilight", "night", "yesterday", "ago", "last", "once", "since", "earlier", "before", "tomorrow", "when", "while", "until", "till", "tonight"]
+  },
+  "weather": {
+    "_doc": "A clear, cloudless sky said while canon weather is not clear.",
+    "clear_claims": ["\\bcloudless\\b", "\\bnot a cloud\\b", "\\bclear (?:blue |bright )?(?:sky|skies)\\b", "\\bsky is (?:a )?(?:clear|bright|blue)\\b", "\\bblue sky\\b"],
+    "clear_ok_weather": ["clear", "hazy", "wind"]
+  },
+  "season": {
+    "_doc": "The season named as the present one. spring, fall and the like are verbs as well, so they only count in the shapes below.",
+    "words": ["winter", "summer", "autumn", "spring"],
+    "claims": [
+      "\\b(?:it is|it's|is|was) (?:now |still |already |nearly |almost |full |deep |high |late |early |mid-?)*{S}\\b",
+      "\\b(?:deep|high|late|early|mid)[ -]?{S}\\b",
+      "\\b{S}'s (?:heat|chill|cold|bite|grip|breath|warmth)\\b",
+      "\\bthe {S} (?:heat|chill|cold|sun|rains?|snow|frost|air|wind|sky|light|dusk|dawn|night|morning|evening|afternoon|day)\\b",
+      "\\b(?:a|an|the) (?:[a-z-]+ )?{S} (?:night|day|morning|evening|afternoon|dawn|dusk)\\b",
+      "\\b{S} (?:has|had) (?:come|arrived|settled|set in|returned)\\b"
+    ]
+  },
+  "items": {
+    "_doc": "Things the PC can be told to eat, drink, draw, light, read or hand over (consume and use verbs) or to own ('your sword'). A thing the PC does not hold, and that nothing the scene gives names, is an invented possession. Groups say which words name the same thing.",
+    "groups": {
+      "bread": ["bread", "loaf", "loaves", "roll", "rolls", "bun", "buns", "crust", "biscuit", "biscuits", "hardtack"],
+      "apple": ["apple", "apples", "pear", "pears", "plum", "plums", "fruit"],
+      "cheese": ["cheese", "wedge"],
+      "meat": ["meat", "jerky", "sausage", "sausages", "ham", "pasty", "pie"],
+      "waterskin": ["waterskin", "flask", "canteen", "wineskin"],
+      "sword": ["sword", "blade", "sabre", "saber", "longsword"],
+      "dagger": ["dagger", "knife", "dirk", "stiletto"],
+      "axe": ["axe", "hatchet"],
+      "bow": ["bow", "arrows", "arrow", "quiver", "crossbow"],
+      "club": ["club", "mace", "cudgel", "spear"],
+      "lantern": ["lantern", "torch", "candle", "lamp"],
+      "rope": ["rope", "cord"],
+      "map": ["map", "scroll", "letter", "journal", "notebook", "ledger", "book"],
+      "satchel": ["satchel", "rucksack", "knapsack", "haversack"],
+      "tools": ["lockpick", "lockpicks", "hammer", "shovel", "tinderbox", "bedroll", "blanket", "spyglass", "whistle", "amulet", "pendant", "locket", "ring"]
+    },
+    "consume": ["eat", "eats", "ate", "devour", "devours", "devoured", "munch", "munches", "chew", "chews", "gnaw", "gnaws", "swallow", "swallows", "nibble", "nibbles", "drain", "drains", "drained", "gulp", "gulps", "quaff", "quaffs", "swig", "swigs", "sip", "sips", "bite", "bites", "tear", "tears"],
+    "use": ["draw", "draws", "drew", "unsheathe", "unsheathes", "brandish", "brandishes", "wield", "wields", "swing", "swings", "raise", "raises", "light", "lights", "lit", "ignite", "ignites", "unroll", "unrolls", "unfurl", "unfurls", "read", "reads", "sheathe", "sheathes", "pull", "pulls", "produce", "produces", "retrieve", "retrieves", "hand", "hands", "offer", "offers", "toss", "tosses", "throw", "throws", "wave", "waves", "brandish", "string", "strings", "nock", "nocks", "unwrap", "unwraps", "break", "breaks", "uncork", "uncorks", "pick", "picks"],
+    "subject_openers": [",", ";", ":", "and", "then", "but", "as", "while", "when", "before", "after", "so", "until", "once", "now", "instead", "still"],
+    "containers": ["pack", "satchel", "belt", "pouch", "pocket", "sleeve", "boot", "bag", "sack", "saddlebag", "cloak"]
+  },
+  "relation": {
+    "_doc": "How people stand to the PC (relationships.stage and the count of their dealings). A person the PC has never dealt with does not greet them as a friend; an enemy does not embrace them. Read only when exactly one person is named in the sentence.",
+    "familiar": ["\\bold friend\\b", "\\blike (?:an? )?(?:long[- ]lost |old |dear )?(?:friend|brother|sister|kin)\\b", "\\brecogni[sz]es? you\\b", "\\bremembers? you\\b", "\\bknows? you (?:well|of old)\\b", "\\bwelcomes? you back\\b", "\\bwelcome back\\b", "\\bgood to see you again\\b", "\\bas (?:always|usual)\\b", "\\bthe usual\\b", "\\byour usual\\b", "\\bonce more\\b", "\\bgreets you by name\\b"],
+    "warm": ["\\bembraces? you\\b", "\\bhugs? you\\b", "\\bsmiles warmly\\b", "\\bgreets you (?:warmly|fondly|cheerfully|like (?:an? )?(?:friend|brother|sister))\\b", "\\bbeams at you\\b", "\\bclasps your (?:hand|arm|shoulder)\\b", "\\bpats your (?:back|shoulder)\\b", "\\bconfides in you\\b", "\\btrusts you\\b", "\\bwelcomes you (?:warmly|with open arms)\\b"],
+    "hostile_stages": ["enemy", "rival"]
+  },
+  "outcome": {
+    "_doc": "The turn's committed outcome band is canon (claims facts of kind effort). Narration of the PC's own attempt may not say the opposite. `extreme` markers contradict even a partial result.",
+    "success": ["\\byour (?:[a-z]+ ){0,2}(?:works|succeeds|pays off|wins out)\\b", "\\byou succeed\\b", "\\byou manage to\\b", "\\bwith (?:ease|no trouble|no effort|little effort)\\b", "\\b(?:easily|effortlessly|flawlessly|perfectly)\\b", "\\bwithout (?:a )?(?:hitch|difficulty|trouble)\\b", "\\byour (?:attempt|plan|effort|gambit|try|bid) (?:works|succeeds|pays off)\\b"],
+    "failure": ["\\byour (?:[a-z]+ ){0,2}(?:fails|comes to nothing|falls flat|falls short|is for nothing)\\b", "\\byou fail\\b", "\\byour (?:attempt|effort|plan|gambit|try|bid) (?:fails|falls (?:flat|short)|comes to nothing)\\b", "\\bin vain\\b", "\\bto no avail\\b", "\\bwithout success\\b", "\\bno (?:luck|use)\\b", "\\bfalls flat\\b", "\\byou (?:cannot|can't|could not|couldn't) (?:budge|sway|persuade|convince)\\b"],
+    "success_extreme": ["\\beffortlessly\\b", "\\bflawlessly\\b", "\\bperfectly\\b", "\\bwith (?:ease|no effort)\\b"],
+    "failure_extreme": ["\\bin vain\\b", "\\bto no avail\\b", "\\byou fail\\b", "\\bcompletely fails?\\b"]
+  },
+  "marks": {
+    "_doc": "Established looks of the place (scenecraft.place_look, the entity's `details`): a colour on a named part. The sentence may not give that part another colour.",
+    "colours": ["red", "green", "blue", "yellow", "white", "black", "grey", "gray", "brown", "orange", "purple", "crimson", "scarlet", "golden", "silver", "pink"],
+    "nouns": ["door", "shutters", "shutter", "sign", "awnings", "awning", "post", "boards", "lantern", "lintel", "bar", "gate", "banner", "roof", "walls"],
+    "not_the_place": ["cellar", "back", "side", "inner", "other", "another", "second", "upstairs", "stable", "kitchen", "garden", "front", "attic", "trap", "bedroom", "privy", "street", "neighbour", "neighbouring", "next"]
+  },
+  "location": {
+    "_doc": "The PC is told to be in a kind of place that is not the one canon puts them in ('you stand in the inn' at a market). Only the stative shapes count; motion ('you step into the inn') is a beat's business.",
+    "nouns": ["inn", "tavern", "market", "temple", "chapel", "forge", "smithy", "gatehouse", "docks", "manor", "guildhall", "bathhouse", "graveyard", "warehouse", "alley"],
+    "subject_verbs": ["are", "stand", "stood", "sit", "sat", "wait", "remain", "stay", "find yourself", "are standing", "are sitting", "crouch", "kneel", "lean"],
+    "after": [",", ";", ":", ".", "and", "but", "as", "while", "where", "with", "its", "his", "her", "their", "the", "a", ""]
+  },
+  "absent_roles": {
+    "_doc": "A role held by exactly one person in the world, who is not here, is named as present ('the gate warden steps up to the bar'). Judged like an absent name (continuity.absent_claims)."
+  },
+  "roles": {
+    "_doc": "Agent and patient between people (claims.roles_claims): the verbs of giving and striking, active and passive.",
+    "give_active": ["hands", "gives", "gave", "passes", "passed", "slips", "slipped", "slides", "slid", "tosses", "tossed", "lends", "lent", "returns", "returned", "presses", "pressed", "pushes", "pushed", "pays", "paid"],
+    "give_passive": ["handed", "given", "passed", "slipped", "slid", "tossed", "lent", "returned", "pressed", "pushed", "sent", "delivered"],
+    "harm_active": ["strikes", "struck", "stabs", "stabbed", "hits", "slashes", "slashed", "punches", "punched", "clubs", "clubbed", "kills", "killed", "slays", "slew", "murders", "murdered", "shoots", "shot", "cuts down", "wounds", "wounded"],
+    "harm_passive": ["struck", "stabbed", "hit", "slashed", "punched", "clubbed", "killed", "slain", "murdered", "shot", "wounded", "cut down"],
+    "kill": ["kills", "killed", "slays", "slew", "murders", "murdered", "slain", "cuts down", "cut down"]
+  },
+  "body": {
+    "_doc": "A person the canon holds hurt or in a standing condition described as whole.",
+    "whole": ["\\bunhurt\\b", "\\buninjured\\b", "\\bunharmed\\b", "\\bnot a scratch\\b", "\\bperfectly (?:fine|well|healthy|whole|sound)\\b", "\\bhale and hearty\\b", "\\bwhole and sound\\b", "\\bfully (?:healed|recovered)\\b", "\\bwithout (?:a )?(?:pain|twinge)\\b", "\\bpain-?free\\b"]
+  }
+}

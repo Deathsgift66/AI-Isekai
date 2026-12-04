@@ -24,6 +24,9 @@ TICK = ("advance", "tell")
 # event summarised as a report right after `advance`. Any other report or tell is compared, as is every other field (all
 # 161 lines that differed, differed by that tick report alone).
 REPORT = "someone reports to the watch"
+# Owner-directed "when" work (2026-12-02): "a while" is half an hour, no longer the ten minutes of a bare wait (a blind
+# generator's reading of "rest a while" was 15 to 240 minutes). Only the minutes differ; everything else is compared.
+CLOCK_CHANGED = {"I rest a while.": 30}
 
 
 def _without_tick_report(kinds: list[str]) -> list[str]:
@@ -43,6 +46,8 @@ def test_lines_that_worked_on_the_base_are_unchanged(chunk, at):
                                              if not (e["summary"] == REPORT and i and evs[i - 1]["kind"] == "advance")],
                "moved": r["moved"], "inv": r["inv"], "rel": r["rel"], "clock": r["clock"]}
         want = dict(s, events=_without_tick_report(s["events"]))
+        if s["line"] in CLOCK_CHANGED:
+            want["clock"] = CLOCK_CHANGED[s["line"]]
         if any(p in PRELUDE_CHANGED for p in (s["prelude"] or [])):
             want["events"] = [e for e in want["events"] if e not in TICK]
             got["events"] = [e for e in got["events"] if e not in TICK]

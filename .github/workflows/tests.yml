@@ -1,5 +1,5 @@
 # Runs the whole runtime test suite on every pull request. No secrets and no model calls: every test uses the scripted
-# offline provider. Uses GitHub-hosted runner minutes (about 30 per run).
+# offline provider. Uses GitHub-hosted runner minutes (about 10 shards x 15-25 minutes per run).
 name: tests
 
 on:
@@ -13,9 +13,12 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
-  pytest:
+  # The suite is too long for one runner (it passed 75 minutes), so it runs as SHARDS parallel jobs. tools/ci_shards.py gives each
+  # runtime/tests file to exactly one shard, balanced by tools/test_timings.json; shard-check fails if a file would be assigned
+  # twice or not at all, or if pytest collects a test twice or one the script does not know about.
+  shard-check:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,8 +26,40 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install -r requirements.txt
-      - name: Run the suite
-        run: python3 -m pytest -q
+      - name: Every test file is in exactly one shard
+        run: python3 tools/ci_shards.py check --shards 10
+
+  pytest-shard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+    env:
+      ISEKAI_TEST_TIMEOUT: "300"       # per-test hang guard (default 120); a shared runner is slower than a developer machine
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Run shard ${{ matrix.shard }} of 10
+        run: python3 tools/ci_shards.py run ${{ matrix.shard }} --shards 10 -- -p no:cacheprovider --durations=15
+
+  # The one required check: keeps the name "pytest", passes only if the shard check and every shard passed.
+  pytest:
+    if: always()
+    needs: [shard-check, pytest-shard]
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: All shards passed
+        run: |
+          echo "shard-check: ${{ needs.shard-check.result }}"
+          echo "pytest-shard: ${{ needs.pytest-shard.result }}"
+          test "${{ needs.shard-check.result }}" = success && test "${{ needs.pytest-shard.result }}" = success
 
   npc-audit:
     runs-on: ubuntu-latest

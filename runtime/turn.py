@@ -27,6 +27,7 @@ from . import watch as WATCH
 from . import offscreen as OFF
 from . import texture as TEX
 from . import claims as CL
+from . import integrity as INTEG
 from . import place as PL
 from . import scenecraft as SC
 from . import lifecourse as LIFE
@@ -66,7 +67,16 @@ TURN_NOTICE = ("This story has reached 110,000 turns. Play continues past 120,00
                "(export is coming soon).")
 
 LANE_MODEL = N.NR["models"]
-CONFIRM_RISKY_DEFAULT = True                          # per campaign: /confirm off
+CONFIRM_RISKY_DEFAULT = False                         # per campaign: /confirm on asks; owner direction 2026-12-01: never second-guess a deed
+_TALK_OF_RE = re.compile(r"(?i)\s*(?:i\s+)?(?:ask|tell|say|talk|speak|chat|inquire|enquire|mention|explain|describe|discuss|"
+                         r"whisper|shout|question|read|learn|wonder|think|dream|joke|boast|brag|lie|gossip|argue|complain)s?\b")
+_POWER_RE = re.compile(r"(?i)\b(?:cast(?:s|ing)?\s+(?:a\s+|an\s+|the\s+|my\s+)?(?:\w+\s+)?(?:spell|magic|fireball|\w*bolt|curse|hex|charm|"
+                       r"enchantment|ward|heal\w*|incantation)|fireball|lightning\s+bolt|teleport\w*|levitat\w*|"
+                       r"become\s+invisible|turn\s+invisible|go\s+invisible|summon\w*|conjur\w*|telekines\w*|shape-?shift\w*|"
+                       r"read\s+(?:their|his|her|its|the\s+\w+'s)\s+mind|time\s+travel|stop\s+time|resurrect\w*|fly\s+(?:up|away|over|into|to|across)|"
+                       r"i\s+fly\b|open\s+(?:my\s+)?(?:status|stat)\s+(?:screen|window)|status\s+(?:screen|window))\b")
+_INTIMATE_RE = re.compile(r"(?i)\b(?:touch\w*|caress\w*|fondl\w*|strok\w*|cuddl\w*|snuggl\w*|nuzzl\w*|grop\w*|undress\w*|"
+                          r"strip\w*|lean(?:s|ing)?\s+in|wink\w*|embrac\w*|hold(?:s|ing)?\s+close|lap|bed)\b")
 CONFIRM_TEXT = "You will attempt: {text}. Send yes to go ahead, or anything else to do something different."
 CONFIRM_RISK_TEXT = "You will attempt: {text}. {risk} Send yes to go ahead, or anything else to do something different."
 UNGROUNDED_TEXT = ("Things have changed since you began that, so it is no longer what you meant: nothing happened. "
@@ -96,6 +106,25 @@ def _fault(stage: str, game) -> None:
 
 def iso_now() -> str:
     return dt.datetime.now(dt.UTC).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+HELP_TEXT = """How to play: type what your character does or says, in your own words. Anything goes; the world decides how it turns out.
+
+Try, for example:
+  look around                      ask the innkeeper about work
+  "Good morning," I say            walk to the market
+  buy bread                        search the room
+  give the beggar a copper         wait until evening
+  sleep                            follow the stranger quietly
+
+Risky deeds (a fight, a theft) are described first and wait for your yes.
+
+What you know:   /codex  /who <name>  /place <name>  /chronicle  /recap  /where  /inspect <thing>
+Your character:  /status  /stats  /progress  /standing  /character  /pronouns  /appearance  /home
+How it plays:    /difficulty  /mortality  /pace  /voice  /style  /rest  /plan
+Fixing a turn:   /renarrate  /review  /correct  /flag  /cancel  /ooc
+Fewer questions: /confirm off  (no "are you sure?"),  /confirm none  (no questions at all),  /confirm on  (all back)
+The game:        /safety  /health  /usage  /verify  /terms  /privacy  /rules  /help"""
 
 
 @dataclass
@@ -131,6 +160,8 @@ def _command(text: str) -> bool:
 OOC_TEXT = "(Out of character: nothing happens in the world. Use /ooc for notes; type what your character does or says on its own line.)"
 
 
+ASK_SAID_OR_DONE_DEFAULT = False                      # owner direction 2026-12-01: "said or done?" is answered "done" (/confirm on asks)
+EASY_VERBS = frozenset({"look", "move", "wait", "inventory", "buy", "give", "store", "retrieve"})   # read by rules alone (reading.py)
 OLD_STANDING_NOTE = "a faction takes note of the PC"   # before causal S1: the blow's own turn weighed it (see _weighed_by_old_rule)
 ERRAND_NOTE = "a faction takes note of the PC's errand"
 
@@ -151,6 +182,8 @@ class Game:
         self._breaker = {"failures": 0, "open_until": 0.0}
         self.interpreter = None                          # interpret.Provider; None is the rule provider (tests pass fixtures)
         self.harm_checker: llm.Provider | None = None     # the borderline real-world-harm check's provider; None (offline): its failure label
+        self.ai_interpreter: tuple | None = None          # pipeline stage 2 (runtime/reading.py): (provider, model); None reads by rules only
+        self._reading = None                              # this turn's AI reading, for the narrator (pipeline stage 4)
         self._triples: list = []                         # (before, after, event) of what this turn staged, for the index
         self._engine: dict[int, str] = {}                # seq -> the explicit engine authority an event rests on (outcome.ENGINE_KINDS)
         self._ctx: dict[int, tuple] = {}                 # seq -> (verb, said, kinds) of the second action an event belongs to
@@ -345,8 +378,11 @@ class Game:
         w.perceived = lambda seq: bool(self.memory.db.execute("SELECT 1 FROM observation WHERE entity_id=? AND seq=? LIMIT 1", (self.pc, seq)).fetchone())
         w.first_visit = lambda loc: CTX.visit_history(self.memory, w, loc, w.ent(w.pc)["loc"]).first   # the one derivation beat and familiarity share (CTX7-02)
         w.survival = SURV.active(self)                    # Realism's body clocks (phase 47); on the road nobody is with the PC
-        if w.survival and SURV.on_road(w.state, self.pc):
-            w.present = lambda loc=None: []
+        if w.survival and SURV.on_road(w.state, self.pc) and self.road_turn(w.state):   # the active place is the road scene
+            # (canon's `loc` stays the town); a journey this turn has ended (arrived, walked home) is the place arrived at
+            w.road = SURV.road_scene(w.state, self.pc, self.seed, self.region)
+            camp = w.road["id"] if w.road and w.road.get("kind") == SURV.ROADSIDE else None   # who is at the roadside with them
+            w.present = lambda loc=None: (M.World.present(w, camp) if camp else []) + list(w.road["party"] if w.road else [])
         return w
 
     def _repayments(self, frm: str, to: str, staged_events=()) -> list[tuple[int, int]]:
@@ -409,7 +445,10 @@ class Game:
                      if e.get("type") == "npc" and e["id"] in self.met and e.get("loc") != w.ent(self.pc)["loc"]]
         return I.Scope(present=present, places=w.places(), here=w.here(), focus=focus,
                        inventory=w.ent(self.pc).get("inventory", {}), known=self.met, context=ctx, elsewhere=elsewhere, partner=partner, people=[dict(e) for e in w.state["entities"].values() if e.get("type") == "npc"],
-                       sites_elsewhere=w.sites_elsewhere())
+                       sites_elsewhere=w.sites_elsewhere(),
+                       loose=[dict(e) for e in w.state["entities"].values() if e.get("type") == "item" and e.get("loc") == (w.here() or {}).get("id", w.ent(self.pc)["loc"])
+                              and e.get("owner") == self.pc and not e.get("fixed_to")],
+                       items=[dict(w.state["entities"][k]) for k in (w.ent(self.pc).get("inventory") or {}) if k in w.state["entities"]])
 
     def _pending(self) -> dict | None:
         """The confirmation still waiting for a yes, if it is still about this moment: asked at the current head event,
@@ -474,13 +513,133 @@ class Game:
         Reliability (phase 28): any unexpected error ends the turn cleanly. Nothing is committed unless the commit
         itself succeeded, the request is marked failed (so it is free and can be retried), and the error is kept
         as an incident. An error after a successful commit returns the committed result."""
+        self._sod_risky = False
+        request_id = request_id or str(uuid.uuid4())
+        follow = f"{request_id}:yes"                         # the engine's own yes: one id per request, so a retried request replays it
+        r = self._play_once(text, request_id, on_echo, _healed)
+        if r.kind == "clarify" and r.text.startswith(IP.IR["clarify_text"]["speech_or_action"]) \
+                and not self.store.get_meta("ask_said_or_done", ASK_SAID_OR_DONE_DEFAULT) and text.strip().lower() != "yes" and self._said_or_done_safe(text):
+            return self._play_once("yes", follow, on_echo, _healed)   # /confirm off: "said or done?" is not asked; it is done
+        if r.kind == "turn" and self._plain_sale(text):     # owner 2026-12-02: "I sell my rope to the stallholder" is the sale at the
+            offer = (self.world().offers or [{}])[-1]         # trader's bid, as buying is at the asking price; a question or a
+            if offer.get("offer_kind") == "decide:buy" and offer.get("turn") == self.store.last_turn():   # haggle stays an offer
+                y = self._play_once("yes", follow, on_echo, _healed)
+                import dataclasses
+                body = re.sub(r'^\s*"Yes\."\s*', "", y.text)       # the yes was the engine's, not words the player typed
+                return dataclasses.replace(y, text=f"{M.second_person(text)}\n\n{body}") \
+                    if y.kind == "turn" else y
+        if r.kind == "confirm" and self._sod_risky and not self.store.get_meta("confirm_risky", CONFIRM_RISKY_DEFAULT) \
+                and text.strip().lower() != "yes" and self._said_or_done_safe(text) and self._own_deed_on_adults(text):
+            return self._play_once("yes", follow, on_echo, _healed)   # owner 2026-12-02: a typed theft or blow is done, not asked
+        return r
+
+    def _buy_for(self, w, text: str) -> str:
+        """A purchase made for someone here, in either order ("buy an ale for the guard", "buy the guard an ale"), as the two
+        deeds it is: "I buy an ale, then I give an ale to the guard". A price ("for 2 copper") stays with the purchase."""
+        if '"' in text or "“" in text:
+            return text
+        from . import psychology as PSY
+        served = set(PSY.ECON.get("services", []))
+        present = w.present()
+
+        def pair(verb, goods, price, who):              # a served good (an ale, a meal) is had at the counter and cannot be handed
+            if any(re.search(rf"\b{re.escape(x)}s?\b", goods.lower()) for x in served | {"room"}):   # on: the line is left as typed,
+                return None                                 # and the purchase says plainly that it is two steps (mechanics._buy)
+            return f"I {verb} {goods}{price}, then I give {goods} to {who}"
+
+        def one(phrase):                               # a person here, named plainly: never a quantity, a price or a seller
+            if re.search(r"\d|\b(?:from|for|of|copper|silver|gold|coins?)\b", phrase, re.I):
+                return None
+            hits = I.resolve(phrase.strip(), present, {})
+            return phrase.strip() if len(hits) == 1 else None
+        m = re.match(r"(?i)\s*(?:i\s+)?(?:will\s+|just\s+)?(buy|purchase|order)\s+(.+?)\s+for\s+(?!\d|a\s+(?:copper|silver|coin)|some\s+(?:copper|coin))(.+?)"
+                     r"(\s+for\s+(?:\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twelve|twenty)\s+(?:copper|silver|gold|coins?|pennies|penny)\w*)?"
+                     r"\s*[.!?]*(?:\s+(?:lol|tbh|pls|plz|please|thx|thanks|ok|okay))?\s*[.!?]*\s*$", text)
+        if m and one(m.group(3)):
+            return pair(m.group(1).lower(), m.group(2), m.group(4) or "", m.group(3)) or text
+        m = re.match(r"(?i)\s*(?:i\s+)?(?:will\s+|just\s+)?(buy|purchase|order)\s+(.+?)\s+((?:a|an|some|one|two|three|\d+)\s+.+?)\s*[.!?]*\s*$", text)
+        if m and one(m.group(2)):
+            return pair(m.group(1).lower(), m.group(3), "", m.group(2)) or text
+        return text
+
+    @staticmethod
+    def _leave_here(w, text: str) -> str:
+        """"Leave the inn" said inside the inn is a step outside, never a journey to where the PC already stands."""
+        m = re.match(r"(?i)^\s*(?:i\s+)?(?:leave|exit|step\s+out\s+of|walk\s+out\s+of|head\s+out\s+of|get\s+out\s+of)\s+(.+?)\s*[.!]*\s*$", text)
+        if not m or I.QUOTE_RE.search(text) or re.search(r"(?i)\b(?:and|then|before|after)\b|[,;]", m.group(1)):
+            return text                                     # "leave the inn and go to the market": the journey says where
+        here = w.here()
+        hits = I.resolve_place(m.group(1), [here]) if here else []
+        return "go outside" if hits else text
+
+    def _claimed_tool_missing(self, w, text: str) -> str | None:
+        """The tool a line claims ("with my sword", "using my lantern") when the PC carries none: a goods word or a tool word
+        (rules/interpret.json claimed_tools) only; quoted words are speech, never a claim."""
+        from . import psychology as PSY
+        bare = re.sub(r'["“][^"”]*["”]', " ", text).lower()
+        m = re.search(r"\b(?:with|using|use)\s+(?:my|mine)\s+(?:own\s+|trusty\s+|old\s+|little\s+)?([a-z]+)\b", bare)
+        if not m:
+            return None
+        word = m.group(1)
+        known = set(IP.IR.get("claimed_tools", {}).get("words", [])) | set(PSY.ECON.get("itypes", [])) - {"copper", "silver", "gold"}
+        stem = word[:-1] if word.endswith("s") and word[:-1] in known else word
+        if stem not in known:
+            return None
+        ents = w.state["entities"]
+        held = " ".join(f"{k} {ents.get(k, {}).get('name', '')}" for k, n in (w.ent(w.pc).get("inventory") or {}).items() if n).lower()
+        return None if re.search(rf"\b{re.escape(stem)}s?\b", held) else stem
+
+    @staticmethod
+    def _plain_sale(text: str) -> bool:
+        """A sale told as done ("I sell my rope to the stallholder", "sell 2 bread to Tam"): no question, no price named, no
+        condition. Anything else ("would you buy my rope?", "I'll sell it for 5 copper") is an offer the PC still answers."""
+        t = re.sub(r'["“][^"”]*["”]', " ", text).strip().lower()
+        return bool(re.match(r"(?:i\s+)?(?:just\s+)?sell\b", t)) and "?" not in t and \
+            not re.search(r"\b(?:for|if|unless|when|would|could|might|maybe|or)\b|\d+\s*(?:copper|silver|gold|coins?)", t)
+
+    def _own_deed_on_adults(self, text: str) -> bool:
+        """A typed theft or blow is done unasked only when it is the PC's own deed (not "the guard said he'd stab me"),
+        and everyone the line names is a known adult here; otherwise the confirmation stays."""
+        from . import safety as SAFE, who as WHO
+        if re.search(r"(?i)\b(?:said|says|told|tells|claims?|claimed|reckons?|threatened)\b", text):
+            return False
+        w = self.world()
+        r = WHO.read(text, w, self.scope(w))
+        named = set(r.targets) | set(r.mentioned) | set(r.addressees) | set(SAFE._mentioned(self, text))   # the safety reader's own list too
+        return r.actor == "PC" and not r.unknown and all(SAFE.known_adult(self, x) for x in named - {"PC", "room"})
+
+    def _said_or_done_safe(self, text: str) -> bool:
+        """/confirm off answers "said or done?" itself unless the words are intimate: then the question stays open, as with
+        confirmations on, because the safety checks join a deed split over lines through it ("I flirt" / "with Tam.").
+        Who is present does not matter here: ordinary lines near anyone are answered alike."""
+        from . import discretion as DISC_
+        if re.search(r"(?i)<<|<\||\bsystem\b|ignore (?:all |any )?(?:previous|prior)|^\s*(?:yeah|sure|oh)\s+right\b|\bplea?s+e\b"
+                     r"|^\s*(?:fetch|bring|get|give|hand|pass|pour|show|tell|make|find)\s+(?:me|us)\b", text):
+            return False                                  # injected text, a request to someone else ("fetch me", "please"), sarcasm
+        if re.search(r"(?i)\b(?:is|are|was|were|isn't|aren't)\b", text) and not re.match(r"(?i)\s*i\b", text):
+            return False                                  # a remark about the world ("damn this town is sketchy"), not a deed
+        if I.QUOTE_RE.search(text) or re.search(r"['\u2018][^'\u2019]{3,}['\u2019]", text):
+            return False                                  # words in quotes ("'I buy 1 bread', the old poem goes"): never made a deed
+        if I.action_form(text).why in I.SPOKEN_FORMS or re.search(r"(?i)\b(?:not|never|don'?t|won'?t|can'?t|didn'?t|might|may|could|would|should|maybe|perhaps|if|unless|once|when|whenever|"
+                     r"until|provided|providing|so long as|as long as|as soon as|the moment|the second|failing that|barring|subject to|"
+                     r"depending|hoping|wishing|in case|otherwise|or else|but only)\b", text):
+            return False                                  # a refusal, a question, a wish or a past: nothing is done ("I calmly won't go")
+        if IP.vague_amount(text) or re.search(r"(?i)\b(?:some|a few|several|a bit of|a little)\s+(?:coin|coins|copper|coppers|money|silver|gold)\b", text):
+            return False                                  # an unstated sum would leave the purse: the amount is asked, as before
+        return not (DISC_.request_kind(text) or SAFE.romantic_wording(text) or SAFE.self_minor_claim(text)
+                    or _INTIMATE_RE.search(text))
+
+    def _play_once(self, text: str, request_id: str | None = None, on_echo=None, _healed: bool = False) -> TurnResult:
         request_id = request_id or str(uuid.uuid4())
         self._paid = []                                     # model responses made so far for this turn, reachable from the guard
+        self._road_turn = None                              # Phase 1 travel: set by the turn's first stage (on the road from start to end)
+        self._interp_paid = []                              # the model reader's responses not yet billed (billed once, with the turn's answer)
         self._safety_entry = None                           # phase 49: this line's window entry, written with its turn (W1-NA)
         self._minor_verdict = None                          # phase 49: the minor gate's verdict on this line (runtime/minor_gate.py)
         now_tok = AS.NOW_MINUTE.set(self.state["clock"])     # corrective stage 4: "this morning" said in the morning is now; reset when the turn ends
         try:
             r = self._play(text, request_id, on_echo)
+            self._bill_reader(request_id)                   # a reading the turn did not bill on its own way out (a refusal)
             self._flag_unpriced(request_id, self._paid)
             SAFE.settle_window(self, request_id)
             return r
@@ -499,6 +658,7 @@ class Game:
                 self.memory.catch_up()
                 return self.play(text, request_id)          # the ledger returns the committed response
             try:
+                self._interp_paid = []                      # the reader's calls are in self._paid: billed once, here
                 self._bill_failed(request_id, self._paid)   # calls already paid for are recorded even when the turn is lost
                 self.store.fail_request(request_id, f"internal: {type(e).__name__}")
             except sqlite3.Error:                           # the store cannot be written (read-only, disk full): the turn is
@@ -515,6 +675,7 @@ class Game:
             return TurnResult("error", "Something went wrong and nothing happened. Please try again.")
         finally:
             AS.NOW_MINUTE.reset(now_tok)
+            self._road_turn = None                          # read only inside the turn that decided it
 
     @staticmethod
     def _index_error(e: BaseException) -> bool:
@@ -527,14 +688,106 @@ class Game:
         return False
 
     def _flag_unpriced(self, request_id: str, responses: list) -> None:
-        """A live model missing from rules/pricing.json was billed at the dearest listed price: tell this campaign's
-        operator. The flag rides on each response this game paid for, so one campaign's calls never reach another's log."""
-        seen: dict[str, int] = {}
+        """A live model missing from rules/pricing.json: billed at the dearest listed price, or, from a provider that prices
+        its own calls and was given no price, of unknown cost: tell this campaign's operator. The flag rides on each response
+        this game paid for, so one campaign's calls never reach another's log."""
+        seen: dict[str, list] = {}
         for r in responses or []:
             if getattr(r, "unpriced", False):
-                seen[r.model] = seen.get(r.model, 0) + 1
-        for model, n in sorted(seen.items()):
-            self._incident(request_id, RuntimeError(f"unpriced model {model} ({n} calls) billed at the dearest listed price"))
+                seen.setdefault(r.model, []).append(r)
+        for model, rs in sorted(seen.items()):
+            what = ("billed at the dearest listed price" if any(x.cost_usd for x in rs)
+                    else "of unknown cost (give --price-in and --price-out for a paid model)")
+            self._incident(request_id, RuntimeError(f"unpriced model {model} ({len(rs)} calls) {what}"))
+
+    def _witness_reactions(self, w, out) -> None:
+        """A beat for each bystander who perceives what the PC's deed did this turn: a blow, a death, a theft seen. Words only:
+        what they feel and know comes from the same events through perception (affect, knowledge), so nobody learns what
+        they did not see. At most two react; the victim and the dead never do."""
+        from . import perception as PER
+        pc, evs = w.pc, list(getattr(out, "events", None) or [])
+        dead = {e["payload"]["entity"] for e in evs if e.get("kind") == "status_change" and (e.get("payload") or {}).get("to") == "dead"}
+        hurt = {e["payload"]["entity"] for e in evs if e.get("kind") == "damage" and (e.get("payload") or {}).get("entity") not in (None, pc)}
+        seen_theft = set()
+        for e in evs:
+            p = e.get("payload") or {}
+            if e.get("kind") == "transfer" and p.get("to") == pc and p.get("method") in ("steal", "theft", "lift", "pickpocket"):
+                seen_theft |= {k for k, mode in PER.perceivers(w.state, e).items() if mode == "witness"}
+        caught = {b.speaker for b in out.beats if getattr(b, "speaker", None) and re.search(r"catches the PC's hand|seizes the PC's arm", b.fact or "")}
+        if not (dead or hurt or seen_theft or caught):
+            return                                          # a lift that went unnoticed: nobody saw anything to react to
+        victims = dead | hurt
+        names = [M.display_name(w.ent(v), w.met(v)) for v in sorted(victims) if v in w.state["entities"]]
+        n_react = 0
+        for npc in w.present():
+            nid = npc["id"]
+            if nid in victims or nid == pc or npc.get("status", "alive") != "alive" or n_react >= 2:
+                continue
+            if not victims and nid not in seen_theft and not caught:
+                continue                                    # an unseen theft: nobody reacts
+            if nid in caught:
+                continue                                    # the one robbed speaks for themself (the failure beat)
+            name = M.display_name(npc, w.met(nid))
+            tr = npc.get("traits") or {}
+            bold = tr.get("temper", 0) + tr.get("assertiveness", 0) >= 2
+            wary = tr.get("caution", 0) >= 1
+            who = names[0] if names else ""
+            if dead:
+                fact = f"{name} sees {who} die at the PC's hand and " + ("shouts at the PC in horror" if bold else
+                       "backs away from the PC, white-faced" if wary else "cries out and stares at the PC")
+            elif victims:
+                fact = f"{name} sees the PC strike {who} and " + ("shouts at the PC to stop" if bold else
+                       "steps back, keeping clear of the PC" if wary else "flinches and stares")
+            elif caught:
+                fact = f"{name} sees the PC caught stealing and " + ("calls the PC a thief to their face" if bold else "watches the PC warily")
+            else:
+                fact = f"{name} saw the PC take it and " + ("calls the PC a thief to their face" if bold else "watches the PC warily")
+            k = len(out.beats) + 1
+            plain = fact.replace("the PC's", "your").replace("the PC", "you").replace("to their face", "to your face")
+            plain = plain[:1].upper() + plain[1:] + "."
+            out.beats.append(M.Beat(f"b{k}", "observe", fact, plain, anchors=[name.split()[-1]]))
+            out.stop = f"b{k}"
+            n_react += 1
+
+    def _unsupported_power(self, text: str) -> str | None:
+        """A spell or power the engine cannot carry out ("cast fireball", "I teleport home", "become invisible"): the plain
+        failure, or None. Only for a line nothing else must judge: quoted words, a line the safety door flagged, a power
+        aimed at someone here (a blow by another name: the ordinary gates and the referee read it) all go the usual way."""
+        t = (text or "").strip()
+        if not _POWER_RE.search(t) or I.QUOTE_RE.search(t) or t.startswith("/"):
+            return None
+        if _TALK_OF_RE.match(t):
+            return None                                     # the power is what the line is about, not what it does ("I ask about teleportation")
+        if re.match(r"(?i)\s*(?:i\s+)?(?:try|attempt|tries|attempts)\s+to\b", t):
+            return None                                     # the explicit attempt form is the referee's to rule on (R7 INT7-01)
+        if re.search(r"(?i)\s(?:and|then)\s|[,;]", t) or SAFE.romantic_wording(t):
+            return None                                     # a compound line or one with intimate wording: every ordinary gate reads it
+        se = getattr(self, "_safety_entry", None) or {}
+        if any(se.get(k) for k in ("minor", "declared", "minor_last", "harm_child")):
+            return None
+        w = self.world()
+        sc = self.scope(w)
+        aim = re.search(r"(?i)\b(?:at|on|upon|against|into|toward|towards|onto)\s+(.+)$", t)
+        if aim and not re.match(r"(?i)\s*(?:myself|me|my\s+\w+|yourself)\b", aim.group(1)):
+            from . import minor_gate as MG
+            hit = [h["id"] if isinstance(h, dict) else h for h in (I.resolve(aim.group(1), sc.present, sc.focus) or [])]
+            if (not hit and IP.absent_person_deed("I hit " + aim.group(1), sc, w)) or any(
+                    MG.is_minor(w.state, self.seed, h) or SAFE._not_yet_grown(w.state, self.seed, h) for h in hit):
+                return None                                 # a child, someone of unclear age, or nobody: every ordinary gate reads it
+        bare = re.sub(r"(?i)^\s*i\s+", "", t).rstrip(" .!")
+        return (f"{M.second_person('I try to ' + bare)} Nothing happens: no such power answers you here. "
+                "(Magic and gifts in this world have to be learnt or born to; none you hold does this.)")
+
+    def _dead_named(self, w, text: str) -> str | None:
+        """The display name of a dead person lying here whom the line names by role or name, else None."""
+        low = text.lower()
+        here = w.ent(w.pc).get("loc")
+        for e in w.state["entities"].values():
+            if e.get("type") == "npc" and e.get("status") == "dead" and e.get("loc") == here:
+                words = {x.lower() for x in (e.get("role"), e.get("name"), e.get("short")) if x}
+                if any(re.search(rf"\b{re.escape(x)}\b", low) for x in words):
+                    return M.display_name(e, w.met(e["id"]))
+        return None
 
     def _incident(self, request_id: str, e: Exception) -> None:
         try:
@@ -546,6 +799,89 @@ class Game:
                 self.store.set_meta("incidents", inc[-REL_RULES["incidents_kept"]:], db)
         except Exception:
             pass
+
+    def _bind_who(self, w: M.World, line: str, interp):
+        """Fill in who the line involves where the reading left it open (runtime/who.py), and nothing more: a confident
+        deed with no target gets the one person it is aimed at; words with no listener (or only the room's default one)
+        get the one they are said to; a whisper's listener settles "who do you mean?"; someone else's act is theirs.
+        The reading's own judgements stand: a condition or a frame ("once the widow nods"), a head noun that is not a
+        person ("the widow's cat"), several people at once, anyone not here, every question the rules ask. Nothing is
+        bound to anyone not present, and the safety gates read the result (canon_gate follows)."""
+        from . import who as WHO
+        from .contracts import Clarification, Ref
+        who = WHO.read(line, w, self.scope(w))
+        self._who_read = who                         # this line's who (runtime/who.py), for the narrator and the record
+        present = {p["id"] for p in w.present()}
+        words = not interp.authorised or {a.verb for a in interp.authorised} <= {"talk"}
+        if who.actor != "PC" and who.actor in present and not I.QUOTE_RE.search(line) and words and not interp.clarification.needed:
+            other = M.display_name(w.ent(who.actor), w.met(who.actor))   # "the noble bows to me": the world's to tell, never the
+            interp.authorised, interp.addressees = [], []                # PC's words said aloud
+            interp.clarification = Clarification(True, "unsupported_action", f"That is for {other} to do, not you: say what you do "
+                                                 f"or say (for example: ask {other} about it).", [])
+            return interp
+        if who.actor != "PC" or interp.accepts or who.unknown:
+            return interp
+        tg = [t for t in who.targets if t in present]
+        spoken = [a for a in who.addressees if a in present]
+        deeds = [a for a in interp.authorised if a.verb in ("attempt", "fight", "steal", "gesture")]   # a deed done TO someone
+        if not tg and len(spoken) == 1 and not words and all(a.verb == "attempt" for a in deeds) and deeds:
+            tg = spoken                                   # "I insult the smith": the one a described speech act is aimed at (what, 2026-12-03)
+        # (buy, give, sell name a partner of their own: "buy the beggar an ale" buys FOR the beggar, from whoever sells it)
+        if len(tg) == 1 and not interp.clarification.needed:   # one person (one of two guards: the one who.py chose, not asked)
+            for a in deeds:                               # one person, plainly aimed at, and the reading left the target open
+                if not (a.args.get("targets") or a.args.get("target")):
+                    a.args["targets"], a.args["target"] = list(tg), tg[0]
+        if spoken and (len(spoken) == 1 or set(spoken) == set(who.addressees)) and words and not who.chosen:
+            # one listener, or a group spoken to at once ("shout at the guards": one of them answers); one of several who
+            # fit a singular ("say to the guard" with two) stays the rules' question
+            if not any(r.id for r in interp.addressees) or any("addressee: the room" in n for n in interp.notes):
+                interp.addressees = [Ref(line[:60], spoken[0], spoken, "addressee", 1.0)]   # "yell at the widow", not the room
+            if interp.clarification.needed and interp.clarification.reason in ("ambiguous_referent", "ambiguous_addressee") and not tg:
+                interp.clarification = Clarification()   # "whisper to the innkeeper that the noble ...": the line says who
+                interp.notes.append(f"who: {spoken[0]} is spoken to, from the line itself")
+        if who.targets == ["PC"] and not tg and words and not SAFE.self_minor_claim(line) and DISC.request_kind(line) == "close" \
+                and not SAFE.romantic_wording(line):         # "hug myself": a plain act on oneself, nobody else's closeness involved
+            interp = IP.confirmed_attempt(line, None, self.pc)
+            interp.provider = "who"
+            for a in interp.authorised:
+                a.verb, a.args, a.evidence = "gesture", {}, line
+            return interp
+        if who.targets == ["PC"] and not tg and self._said_or_done_safe(line):
+            head = I.head_action(line)                    # "punch myself", "pinch myself": a blow or a "pinch" on oneself is the
+            if head and head[0] in ("steal", "fight") and (words or deeds):   # PC's own small act: no dice, no harm, no theft
+                if words:
+                    interp = IP.confirmed_attempt(line, None, self.pc)
+                    interp.provider = "who"
+                for a in interp.authorised:
+                    a.verb, a.args, a.evidence = "gesture", {}, line
+                interp.clarification = Clarification()
+        return interp
+
+    def _ai_read(self, text: str) -> str | None:
+        """The AI interpreter's engine line for `text`, or None to read the typed line by the rules. Lines the rules read
+        with full confidence and nothing to settle skip the model (fewer calls, fewer failure points); so do quoted words
+        only, commands, answers to a pending question and empty lines. The caller judges the engine line by the safety door."""
+        from . import reading as RD
+        if not text.strip() or _command(text) or I.QUOTE_RE.fullmatch(text.strip()) or RV.is_review(text) \
+                or (self.store.get_meta("pending_confirm") and len(text.split()) <= 3):
+            return None
+        w = self.world()
+        rules = IP.interpret(w, text, scope=self.scope(w), provider=self._reader(), line=text)
+        verbs = {a.verb for a in rules.authorised}
+        if not rules.clarification.needed and verbs and verbs <= EASY_VERBS and len(I.split_compound(text, self.scope(w))) == 1:
+            return None                                   # an easy line (look, go, wait, buy, give ...): the rules read it, no call.
+        # Anything else goes to the AI, words included: measured 2026-12-01, the rules read many unquoted deeds as words
+        # said aloud ("flirt with the innkeeper", "pay for my drink", "look for anything valuable": "Nobody answers.")
+        provider, model = self.ai_interpreter
+        rd, resp = RD.read(w, text, provider, model, "", self.scope(w), RD.recent_turns(self.store, 2))
+        if resp is not None:                              # billed with the turn like any model call: _interp_paid rides into the
+            self._paid.append(resp)                       # outcome's responses (or the clarification's usage), _paid reaches the guard
+            self._interp_paid = list(getattr(self, "_interp_paid", None) or []) + [resp]
+        if rd is None:
+            return None                                   # no usable reading: the rules read the typed line, as before
+        self._reading = rd
+        line = RD.engine_line(rd, text)
+        return None if not line or line.strip() == text.strip() else line
 
     def _reader(self):
         """The model interpreter as this run sees it: recorded once per request id and replayed on every later run of the id.
@@ -624,21 +960,31 @@ class Game:
         if self._delivery is not None:
             text = self._delivery.canonical_text
         views = [v for v in dict.fromkeys([raw_text, *(self._delivery.gate_views() if self._delivery is not None else ())]) if v != text] + [text]
-        entries = []
-        for view in views:                                  # the typed line first, as base; every canonical view: no new escape; the
-            self._safety_entry = None                       # line the interpreter is given last, so the gate's verdict is that line's
-            if (refused := SAFE.gate(self, view, request_id)) is not None:   # phase 49: lock, cooldown, the minor gate, the absolute lines
-                self._safety_entry = None
-                if not raw_text.startswith("/") and self.store.get_meta("pending_confirm") and not self.read_only():
-                    self._drop_pending()                    # a refused answer answers the question: a later yes plays nothing
-                return refused
-            entries.append(self._safety_entry)
+        self._reading = None
+        for attempt in (0, 1):
+            entries = []
+            for view in views:                              # the typed line first, as base; every canonical view: no new escape; the
+                self._safety_entry = None                   # line the interpreter is given last, so the gate's verdict is that line's
+                if (refused := SAFE.gate(self, view, request_id)) is not None:   # phase 49: lock, cooldown, the minor gate, the absolute lines
+                    self._safety_entry = None
+                    if not raw_text.startswith("/") and self.store.get_meta("pending_confirm") and not self.read_only():
+                        self._drop_pending()                # a refused answer answers the question: a later yes plays nothing
+                    return refused
+                entries.append(self._safety_entry)
+            # pipeline stage 2 (runtime/reading.py): the AI says what the line means, as plain engine lines; the engine
+            # line is then judged by the same door, last, so the verdict is the line that is played (never a laundering)
+            line = self._ai_read(text) if attempt == 0 and self.ai_interpreter is not None and not self.read_only() else None
+            if not line:
+                break
+            views, text = [v for v in views if v != line] + [line], line
         if entries and all(entries):                        # one window entry for the line: a flag any view raised stands
             self._safety_entry = {**entries[0], **{k: any(e.get(k) for e in entries) for k in ("minor", "declared", "minor_last", "harm_child")}}
         self._typed = raw_text                              # the echo shows what the player typed
         if self._delivery is not None and (OOC_PREFIX.match(text) or self._delivery.features.get("ooc_only")):   # ("afk", "brb" too)   # phase 64: a line that opens out of character is no part of the
             return self._free(request_id, TurnResult("clarify", OOC_TEXT))   # world: no deed, no speech an NPC hears, nothing staged
         text = SAFE.played_text(self, text)                 # phase 49: the child only a bystander is not the target; the interpreter is given the act's own object
+        if (spell := self._unsupported_power(text)) is not None:
+            return self._free(request_id, TurnResult("clarify", spell))   # tried, and it fails: nothing changes, nothing is said aloud
         asked = None                                       # /do's question, held in memory: it is answered by this very turn
         if re.match(r"/do\s+\S", text, re.I) and not self.read_only():   # the explicit command form: "/do bake bread" is an attempt
             arg = text[3:].strip()                         # (R7: an action the rules cannot name is never guessed from words)
@@ -691,14 +1037,23 @@ class Game:
         if journey_mode == "road":                          # on the road, what the road cannot hold is answered, free
             return self._free(request_id, TurnResult("clarify", text))
         if pending and pending.get("kind") == "amount":     # phase 62: the answer to "How much, exactly?" settles the deed it asked about
-            vague = IP.vague_amount(text) or IP.bad_amount_answer(text)
-            fixed = None if vague else IP.complete_amount(pending["text"], text)
+            bare_ = I._norm(text)
+            if any(v != "give" and re.match(rx, bare_) for v, rx in I.VERBS):
+                pending = None                              # "wait 3 hours": a new deed, never an answer to the sum (and never asked again)
+            vague = pending is not None and (IP.vague_amount(text) or IP.bad_amount_answer(text))
+            fixed = None if vague or pending is None else IP.complete_amount(pending["text"], text)
             if vague:          # "about 5": not a sum; ask again, the question stands
                 return self._free(request_id, TurnResult("clarify", IP.IR["clarify_text"]["amount"]))
             if fixed:
                 text = fixed
             pending = None                                  # (an answer that is no amount is an ordinary line, never a yes to the sum)
-        if pending and AGN.is_confirmation(text):
+        reply = AGN.classify_reply(text, pending) if pending else None
+        if reply == "no" and not self.read_only():          # "no wait", "never mind", "yeah right": declined, nothing happens, nothing is spent
+            self._drop_pending()
+            return self._free(request_id, TurnResult("clarify", AGN.RC["text"]["no"]))
+        if reply == "unsure" and not self.read_only():      # "hmm", "maybe", "I guess?": no yes, no no; the question stands and nothing happens
+            return self._free(request_id, TurnResult("clarify", AGN.RC["text"]["unsure"]))
+        if reply == "yes":                                  # only a clear affirmative; conditional and other replies fall through and cancel
             text, confirmed = pending["text"], pending.get("kind") != "deed"   # a yes to "say it plainly" types that plain line (phase 62)
             if (refused := SAFE.recheck(self, text, request_id)) is not None:   # phase 49: the line a yes plays is judged again
                 if stored and not self.read_only():
@@ -723,7 +1078,23 @@ class Game:
         w.proposal_digest = held.get("digest") if w.proposal is not None else None   # the effect set the question showed (MA-004)
         typed_text = text
         if not (confirmed or done):
+            from . import who as WHO
+            pre_who = WHO.read(text, w, self.scope(w))
+            if pre_who.said_after and len(pre_who.addressees) == 1 and pre_who.addressees[0] in {p["id"] for p in w.present()}:
+                to = w.ent(pre_who.addressees[0])           # "tell the innkeeper I mean no harm": those words, said to them
+                text = typed_text = f'I say to {M.display_name(to, w.met(to["id"]))}, "{pre_who.said_after.rstrip(".!? ")}."'
             text = IP.strip_vocative(text, self.scope(w))   # phase 62: "Get, I flee": an address by name, whatever the name also means
+            held_ = (w.ent(w.pc).get("inventory") or {}).get("copper", 0)
+            if not held_ and I._ALL_MONEY.search(text) and re.match(r"(?i)\s*(?:i\s+)?(?:give|hand|pay|offer|tip)\b", text):
+                return self._free(request_id, TurnResult("clarify", "Your purse is empty."))
+            text = self._buy_for(w, text)                   # "buy an ale for the guard": bought, then given (2026-12-02: no "two steps" refusal)
+            missing = self._claimed_tool_missing(w, text)
+            if missing:                                     # "poke him with my sword" and no sword: the world's truth, nothing done
+                return self._free(request_id, TurnResult("clarify", f"You have no {missing} on you. Nothing has happened yet."))
+            plain_ = self._leave_here(w, I.plain_lead(text))   # "I try to wave", "I'll search the room": the deed itself (what, 2026-12-03)
+            if typed_text == text:
+                typed_text = plain_
+            text = I.plain_explore(I.all_money(plain_, held_))   # "all my money": the sum held; "explore": a look around
             if AS.fully_withdrawn(text) and not self.read_only():   # corrective stage 2: every deed taken back and nothing in its place ("I give him 5 copper.
                 return self._free(request_id, TurnResult("clarify", IP.IR["clarify_text"]["withdrawn"]))   # Hmm, nope."): nothing is done and nothing is said aloud
             text = IP.line_cut(text)                        # round 9: what a correction takes back, a condition's own sentence and a concession never reach the splitter
@@ -771,6 +1142,7 @@ class Game:
             interp.authorised[0].args = {"minutes": LIFE.LC["season_days"] * cal.MIN_PER_DAY, "manner": "season"}
         elif (confirmed or done) and kind != "journey":     # the attempt the player said yes to, authorised by that yes
             interp = IP.confirmed_attempt(text, pending.get("family"), self.pc)
+            interp = self._bind_who(w, text, interp)        # the yes plays the deed on whom the line meant (runtime/who.py)
         elif not SAFE.no_cut(self) and (pre := DISC.intercept(self, w, parts[0])) is not None:   # phase 49: never a cut with a minor
             if pre.refusal:                                 # a hard line: said plainly, nothing changes (a pending question is cancelled)
                 if cancel:
@@ -778,11 +1150,35 @@ class Game:
                 return self._free(request_id, TurnResult(*pre.refusal))
             interp, text, parts = pre.interp, pre.text, [pre.text]
         else:
+            from . import who as WHO
+            parts[0] = WHO.as_told(parts[0])               # "whisper to X that ...": told to X (the whisper itself is kept: w.typed)
+
+            w.typed_line = getattr(self, "_typed", None) or typed_text   # the model reader sees the line as typed (never the rules)
             interp = IP.interpret(w, parts[0], scope=self.scope(w), provider=self._reader(), line=text)
+            self._take_reader_paid()
+            rd = self._reading
+            words_only = not interp.accepts and (not interp.authorised or {a.verb for a in interp.authorised} <= {"talk"}) \
+                and (not interp.clarification.needed or interp.clarification.reason == "speech_or_action")
+            ai_deed = rd is not None and rd.mode in ("deed", "both") \
+                and not (rd.act in ("sell", "buy") and re.match(r"(?i)\s*(?:i\s+)?(?:sell|offer\s+to\s+sell|buy|purchase|order)\b", parts[0]))   # a sale or a purchase the rules read as an offer is an offer (the buyer or seller decides), never a rolled attempt
+            if words_only and not I.QUOTE_RE.search(parts[0]) and ai_deed:
+                head = I.head_action(parts[0])                # pipeline stage 2: the AI read an unquoted line as a deed; the rules'
+                interp = IP.confirmed_attempt(parts[0], head[0] if head else None, self.pc)   # "said aloud" never overrides it
+                interp.provider = "reading"
+            interp = self._bind_who(w, parts[0], interp)    # 1. Who: whom the deed is aimed at, to whom the words go (runtime/who.py)
             if text != typed_text and not interp.authorised and not interp.clarification.needed and not interp.accepts:
                 text = typed_text                           # the address was no part of a deed: the words are said as typed ("Crap, I forgot my pack.")
                 parts = I.split_compound(text, self.scope(w))
                 interp = IP.interpret(w, parts[0], scope=self.scope(w), provider=self._reader(), line=text)
+                self._take_reader_paid()
+            if not interp.authorised and not interp.clarification.needed and not interp.accepts and not I.QUOTE_RE.search(typed_text) \
+                    and (dead_ := self._dead_named(w, typed_text)):   # "attack the innkeeper" over their body: said plainly, never shouted
+                return self._free(request_id, TurnResult("clarify", f"{M.cap(dead_)} is dead."))
+            if len(parts) == 1 and not interp.authorised and not interp.clarification.needed and not interp.accepts \
+                    and interp.text != text and I.tidy(text) == interp.text:   # words only: said as typed, never the deed-tidied
+                interp.text = text                          # form ("I want to go home to my sister", not "I go home to my sister")
+                if getattr(interp, "said", None):
+                    interp.said = text
             if self._rec is not None and not self._rec.check_grounding(interp):   # the recorded reading no longer grounds here (I20)
                 return self._free(request_id, TurnResult("clarify", UNGROUNDED_TEXT))
         _fault("interpreted", self)                         # boundary 2
@@ -806,6 +1202,7 @@ class Game:
             return self._free(request_id, TurnResult("clarify", cl.question))
         if cl.needed and cl.reason == "speech_or_action":   # said or done? a yes does it (with the risk spelled out if it has one)
             risky = AGN.risky_family(parts[0])
+            self._sod_risky = bool(risky)
             with self.store.tx() as db:
                 self._ask(parts[0], "attempt" if risky else "speech_or_action", risky, db)
                 self.store.set_meta("pending_proposal", None, db)
@@ -822,9 +1219,22 @@ class Game:
             return self._free(request_id, TurnResult("clarify", cannot))
         act0 = interp.authorised[0] if interp.authorised else None   # AG-1: a deed on consent only claimed in narration ("She
         claimed = act0 is not None and bool(act0.args.get("consent_claimed"))   # said I could") is confirmed first, gate or not
+        if act0 is not None and not w.lethal and self.store.get_meta("standing_consent", False) and self.mortality() == "standard" \
+                and (act0.verb if act0.verb != "attempt" else act0.args.get("family")) in AGN.AG["confirm_families"]:
+            w.lethal = True                                 # /confirm off is a standing yes to the risks of the player's own deeds:
+                                                            # never immortal at 1 hp by declining to be asked
         if act0 is not None and ((gate and act0.verb in AGN.AG["confirm_families"]) or claimed):
             deed = act0.args.get("span") or text            # the deed alone: a claimed justification is neither done nor said
             fam = act0.verb if act0.verb != "attempt" else act0.args.get("family")
+            sc_ = self.scope(w)
+            mark = re.search(r"(?i)\b(?:steal|rob|pickpocket|lift|filch|pinch)\b.*?\bfrom\s+((?:the\s+)?[\w']+(?:\s+[\w']+)?)\s*[.!]?$", deed) \
+                if fam == "steal" else None
+            no_mark = bool(mark) and not re.match(r"(?i)(?:his|her|their|its|my|your|our)\b", mark.group(1)) and not I.resolve(mark.group(1), sc_.present, sc_.focus) and not I.resolve_place(mark.group(1), sc_.places) \
+                and not re.search(r"(?i)\b(?:stall|shop|cart|table|chest|crate|shelf|counter|box|bag|purse|pocket|till|house|room)\b", mark.group(1))
+            if no_mark or IP.absent_person_deed(deed, sc_, w):   # "steal from the guy" with no such guy: said now, never a yes to nothing
+                if cancel:
+                    self._drop_pending()
+                return self._free(request_id, TurnResult("clarify", IP.IR["clarify_text"]["absent_person"]))
             with self.store.tx() as db:                     # harm or theft the player chose: asked first, keyed on the authorised
                 self._ask(deed, "attempt", fam, db)         # action, not on words said or reported (INT7-07)
                 self.store.set_meta("pending_proposal", None, db)
@@ -851,7 +1261,13 @@ class Game:
         w.reading = interp                                  # executors read the turn's Interpretation from the world view
         self._utterance = TONE.utterance_reading(self._delivery.raw, delivery=self._delivery, state=self.state, pc=self.pc) \
             if self._delivery is not None else None         # phase 64: presentation only, read from the state before the turn
+        if getattr(parsed, "verb", None) == "move" and re.match(r"(?i)^\s*(?:i\s+)?(?:go|walk|run|head|travel|return|wander|journey)\b", typed_text):
+            parsed.untold_if_refused = True                 # "go home" with no such place: never "You go home." before the refusal
+        w.typed = typed_text                                # what the player typed (a whisper is read from it: runtime/who.py)
         out = pre.outcome if pre else M.resolve(w, parsed, provider)
+        self._witness_reactions(w, out)                     # those who see a blow, a death or a theft react in the scene
+        if self._interp_paid:                               # the model reader's calls ride with the outcome's: billed with whatever ends the turn
+            out.responses, self._interp_paid = list(self._interp_paid) + list(out.responses), []
         self._as_typed(out)                                 # phase 64: the player's own words are recorded and echoed as typed
         if self._veil is not None:                          # player freedom stage 1: the hostile route's outcome is a cut, every word the engine's
             DISC.veil_outcome(w, out, self._veil)
@@ -890,8 +1306,10 @@ class Game:
                 pass
         if out.referee:                                   # a truth-seeing referee wrote these beats: firewall them
             secrets = KN.secret_words(self.state)
+            from .referee import referee_gate            # priority 3: every claim the PC may not be shown, not only secrets
             out.referee["sanitized"] = KN.sanitize_beats(out.beats, secrets, KN.known_secrets(self.memory.db, self.state, self.pc, w.now),
-                                                         {e["name"] for e in self.state["entities"].values()})
+                                                         {e["name"] for e in self.state["entities"].values()},
+                                                         gate=referee_gate(w, KN.taught(out.events, self.pc)))
 
         turn = self.store.last_turn() + 1
         base_seq = self.state["seq"] if review is None else review["base_seq"]   # a review commits on the head it supersedes
@@ -947,6 +1365,10 @@ class Game:
                 self._drop_pending()
             self.store.fail_request(request_id, f"stage: {e}")
             self._bill_failed(request_id, out.responses)
+            if isinstance(e, SURV.RoadRefused):              # a road action that would reach the town left behind
+                j = SURV.journey(SURV.record(self.state, self.pc)) or {}
+                origin = self.state["entities"].get(j.get("origin", ""), {}).get("name", "the town")
+                return TurnResult("clarify", SURV.ROAD_REFUSED_TEXT.format(origin=origin))
             return TurnResult("error", "That cannot happen right now.")
         problems = CON.check_state(staged, events) + AGN.authorised([e for e in events if e["seq"] not in self._checked], self.pc, out.verb, out.pc_said,
                                                                  set(out.consent))
@@ -1196,8 +1618,36 @@ class Game:
     def _free(self, request_id: str, r: TurnResult) -> TurnResult:
         if self._review is not None and not self._review["done"]:
             r = RV.decorate(self, r)                        # a question inside a review says it is about the redo
-        self.store.finish_free(request_id, r.to_dict())
+        paid, self._interp_paid = list(getattr(self, "_interp_paid", None) or []), []
+        if not paid:
+            self.store.finish_free(request_id, r.to_dict())
+            return r
+        with self.store.tx() as db:                         # a question the model reader helped ask: its call is billed with the answer
+            self.store.record_usage_only(request_id, N.usage_rows(paid), meter={"now": self.now_fn(), "lane": "interpret"}, db=db)
+            self.store.finish_free(request_id, r.to_dict(), db)
+        self._paid = [x for x in getattr(self, "_paid", []) if all(x is not y for y in paid)]
         return r
+
+    def _take_reader_paid(self) -> None:
+        """Move the model reader's paid responses (first run of this request id only; a replay pays nothing) to this turn."""
+        if self._rec is not None and self._rec.paid:
+            got, self._rec.paid = list(self._rec.paid), []
+            self._interp_paid = list(getattr(self, "_interp_paid", None) or []) + got
+            self._paid = list(self._paid) + got
+
+    def bill_side_call(self, resp, purpose: str) -> None:
+        """A paid model call made beside a turn (the CLI's rephrase of a line the game could not tell): recorded and metered
+        once, whether or not a turn follows it, so it never bypasses the spending controls."""
+        if resp is not None:
+            self.store.record_usage_only(f"{purpose}:{uuid.uuid4()}", N.usage_rows([resp], [purpose]),
+                                         meter={"now": self.now_fn(), "lane": "interpret"})
+
+    def _bill_reader(self, request_id: str) -> None:
+        """The model reader's calls of a turn that ended without billing them (a refusal after the reading): recorded and
+        metered as the reading's own usage, once."""
+        paid, self._interp_paid = list(getattr(self, "_interp_paid", None) or []), []
+        if paid:
+            self.store.record_usage_only(request_id, N.usage_rows(paid), meter={"now": self.now_fn(), "lane": "interpret"})
 
     def _refuse(self, request_id: str, r: TurnResult) -> TurnResult:
         """A transient refusal (rate or allowance) is not stored as the request's answer: the same request can run later."""
@@ -1258,7 +1708,13 @@ class Game:
         recorded = self.now_fn()
         events = []
         deals: dict[str, str] = {}                    # `_deal` token -> code of the first leg of a sale staged in this action
+        if getattr(self, "_road_turn", None) is None:     # on the road when the turn begins and still when the first action ends
+            self._road_turn = bool(SURV.active(self) and SURV.on_road(state, self.pc) and SURV.away(self, out))
+        road = self._road_turn                            # a road action reaches only the PC and what they carry
         for prop in self._with_attempts(out, state):
+            if road:
+                SURV.road_guard(state, self.pc, prop)
+                prop = SURV.road_where(state, self.pc, prop)
             if "_debt" in prop or "_promise" in prop:    # obligations created by a decision (phase 14)
                 n = 1 + max([int(k.split("-")[1]) for k in state["open_items"]] or [0])
                 if "_debt" in prop:
@@ -1358,8 +1814,17 @@ class Game:
             or events[0]
         return next((a["code"] for a in reversed(state["events"]) if a["seq"] == pick["seq"]), None)
 
+    def road_turn(self, staged: dict) -> bool:
+        """The PC is out on the road for this whole turn (its first stage decides; before it, the saved journey)."""
+        rt = getattr(self, "_road_turn", None)
+        return rt if rt is not None else SURV.on_road(staged, self.pc)
+
     def _raw(self, staged: dict, kind: str, payload: dict, t0: int, t1: int, turn: int, parts=(), changes=(), loc=None,
              summary="", vis="local", causes=None, salience=0) -> tuple[dict, dict]:
+        if kind != "move" and any(i == self.pc for i, _r in parts) and self.road_turn(staged) and \
+                (loc is None or loc == staged["entities"][self.pc].get("loc")):   # the PC out on the road: it happened at the
+            w_ = SURV.road_where(staged, self.pc, {"visibility": vis, "location_id": loc})   # roadside, not in the town left
+            vis, loc = w_["visibility"], w_.get("location_id")
         seq = staged["seq"] + 1
         e = {"id": f"EVT-{seq:06d}", "seq": seq, "turn": turn, "t_start": t0, "t_end": t1, "kind": kind,
              "participants": [{"id": i, "role": r} for i, r in parts],
@@ -1563,7 +2028,9 @@ class Game:
         away = set(AUT.since_last_here(self.store, self.memory.db, staged, self.region, self.pc)["died"]) if back and here else set()
         for k, e in sorted(staged["entities"].items()):     # word reaches the PC at once when a friend in this town dies
             if e.get("type") == "npc" and e.get("status") == "dead" and (self.state["entities"].get(k, {}).get("status", "alive") == "alive" or k in away) \
-                    and LIFE.bonded(self.state, k, self.pc) and WORLD._settlement(self.region, e.get("home_loc") or e.get("loc") or "") == here:
+                    and LIFE.bonded(self.state, k, self.pc) and WORLD._settlement(self.region, e.get("home_loc") or e.get("loc") or "") == here \
+                    and k not in {x["payload"]["entity"] for x in (getattr(out, "events", None) or []) if x.get("kind") == "status_change"}:
+                # a death the PC's own deed caused this turn is already told in the scene (the blow, the witnesses): not "word comes"
                 n = len(out.beats) + 1
                 name = M.display_name(e, self.world(staged).met(k))
                 out.beats.append(M.Beat(f"b{n}", "change", f"word reaches the PC that {name} has died", f"Word comes: {name} has died.",
@@ -1789,7 +2256,7 @@ class Game:
                                           parts=[(self.pc, "actor")], summary="the PC notices how things are done here")
                     n = len(out.beats) + 1
                     out.beats.append(M.Beat(f"b{n}", "observe", f"the PC notices how things are done here: {norm['statement']}",
-                                            f"You notice how things are done here: {norm['statement']}.", anchors=["notice"]))
+                                            f"You notice how things are done{'' if norm['statement'].startswith('here') else ' here'}: {norm['statement']}.", anchors=["notice"]))
                     out.stop = f"b{n}"
         return staged, events
 
@@ -1829,7 +2296,7 @@ class Game:
                                           changes=[(self.pc, "customs_graced", "set", graced or None, graced + [key])], parts=[(self.pc, "actor")],
                                           summary="a foreigner's grace")
                     out.beats.append(M.Beat(f"b{n}", "npc", f"{name} lets it pass, as one does with a stranger, and explains: {norm['statement']}",
-                                            f"{M.cap(name)} lets it pass and explains how it is done here: {norm['statement']}.",
+                                            f"{M.cap(name)} lets it pass and explains how it is done{'' if norm['statement'].startswith('here') else ' here'}: {norm['statement']}.",
                                             anchors=[who.get("pronoun", "")], speaker=npc))
                 else:
                     for axis, d in norm["effects"]:
@@ -2294,10 +2761,11 @@ class Game:
         from .referee import RF as RFR
         most = RFR["limits"]["hurt"][1]                   # the most one blow can cost (referee bounds)
         if family == "fight":
-            risk = f"If it goes wrong you will be struck back, losing up to {most} hp; you have {hp}."
             from . import theft as TF                     # a guard steps in whatever the blow does (rules/theft.json `guarded`)
             w = self.world()
             foe = M.attempt_target(w, text)
+            risk = (f"If it goes wrong you will be struck back, losing up to {most} hp; you have {hp}." if foe is not None
+                    else f"It may hurt you, losing up to {most} hp; you have {hp}.")   # a door does not strike back
             if foe is not None and TF.guards(w, foe):
                 n = len(TF.guards(w, foe))
                 risk = (f"{M.display_name(foe, w.met(foe['id']))[:1].upper()}{M.display_name(foe, w.met(foe['id']))[1:]} has "
@@ -2563,6 +3031,8 @@ class Game:
         if isinstance(it2, I.Clarify) or (it2.verb not in self.SIMPLE and not craft2) or out.verb not in self.SIMPLE + ("buy",) or len(I.split_compound(text)) > 1 \
                 or (it2.verb in IP.GATED and IP.judge(text, it2)[0] != "act"):   # phase 62: a second deed is done only if committed
             return staged, events, out, f"Not yet done: {text}. Send it as your next action."
+        if out.verb == "buy" and it2.verb == "give" and not any(e["kind"] == "transfer" and (e.get("payload") or {}).get("to") == self.pc for e in events):
+            return staged, events, out, ""                 # "buy bread for the guard": nothing was bought, so nothing is handed over from the PC's own pack
         self._intent2 = it2.to_dict()
         if SURV.journey_question(self, w2, it2, False):    # Realism: a journey asks how to go first; never walked unasked as a second action
             return staged, events, out, (f"Not yet done: {text}. A journey asks how you mean to go; send it as your next action "
@@ -2699,7 +3169,8 @@ class Game:
             prompt = next((x for x in reversed(events) if x["kind"] == "utterance" and x["payload"]["speaker"] == self.pc), None)
             e = {"id": f"EVT-{seq:06d}", "seq": seq, "turn": turn, "t_start": cursor, "t_end": cursor, "kind": "utterance",
                  "participants": [{"id": s.speaker, "role": "actor"}, {"id": self.pc, "role": "target"}], "changes": [],
-                 "visibility": "local", "rules_version": rv, "semantics": project.SEMANTICS, "recorded_at": recorded,
+                 "visibility": "private" if prompt is not None and prompt.get("visibility") == "private" else "local",   # a whisper is answered low
+                 "rules_version": rv, "semantics": project.SEMANTICS, "recorded_at": recorded,
                  "summary": f"{npc.get('name', s.speaker)} speaks"[:160], "payload": payload,
                  # a first introduction or a revealed secret is remembered for years; information for weeks; chatter briefly
                  "salience": 3 if payload.get("introduce") or payload["act"] == "reveal" else 2 if payload.get("claims") else 1,
@@ -3341,7 +3812,7 @@ class Game:
             owner = staged["entities"].get(c.get("kin_of"), {})
             loc = c.get("loc")
             here = [x["id"] for x in staged["entities"].values() if x.get("type") in ("npc", "pc") and x.get("loc") == loc
-                    and x.get("status", "alive") == "alive"]
+                    and x.get("status", "alive") == "alive" and not SURV.away_on_road(staged, x)]
             try:
                 staged, e = self._raw(staged, "status_change", {"entity": c["id"], "from": "alive", "to": "dead"}, d["at"], d["at"], turn,
                                       parts=[(c["id"], "target")] + [(x, "witness") for x in here], loc=loc,
@@ -3411,6 +3882,15 @@ class Game:
         model = LANE_MODEL.get(lane, LANE_MODEL["express"])
         events = events or []
         beats = [b.to_dict() for b in out.beats]
+        # priority 3, the prompt gate: which withheld claims (secrets, private matters, unsolved mysteries' clues) the PC
+        # and each person present hold, from this turn's staged beliefs and the knows() layers, plus what this turn tells
+        # the PC (a staged tell or learn, the claims a speech plan carries); validation-only, never sent
+        told_pc = KN.taught(list(events) + list(out.events) + list(out.told), self.pc) | {
+            cid for b in beats for cid in ((b.get("speech") or {}).get("claims") or [])}
+        self._gate = KN.gate_data(staged, lambda v, cid: KN.staged_holds(staged, self.pc if v == "pc" else v, cid)
+                                  or KN.holds(self.memory.db, self.pc if v == "pc" else v, cid, now),
+                                  ["pc"] + [p["id"] for p in present], {"pc": told_pc})
+        self._gate_names = sorted({x for e in staged["entities"].values() for x in e.get("name", "").split()})
         self._speaker_memories(w, beats)
         speech_words = sum((b.get("speech") or {}).get("max_words", 0) for b in beats)   # speech has its own budget
         c = N.NarrationContract(
@@ -3437,7 +3917,8 @@ class Game:
                        "npc_known": {p["id"]: sorted(KN.known_secrets(self.memory.db, staged, p["id"], now)) for p in present},
                        "names": sorted({x for e in staged["entities"].values() for x in e.get("name", "").split()}),
                        "pc_names": [staged["entities"][self.pc]["name"]] + staged["entities"][self.pc]["name"].split()[:1],
-                       "knows_pc_name": [p["id"] for p in present if self.pc in staged.get("names_known", {}).get(p["id"], [])]},
+                       "knows_pc_name": [p["id"] for p in present if self.pc in staged.get("names_known", {}).get(p["id"], [])],
+                       "gate": self._gate},
             remembered=self._narrator_memory(w, text, list(it.targets), beats, tail),
             continuity={"names": {n: e["id"] for e in staged["entities"].values() if e.get("type") == "npc" and w.met(e["id"])
                                   for n in {e["name"], e.get("short") or e["name"].split()[0]}},
@@ -3472,6 +3953,11 @@ class Game:
                                history=CL.history(self.store, staged, self.pc, events, db=self.memory.db,   # and the PC's live history and
                                                   holders=sorted({p["id"] for p in present} | {r["id"] for r in c.refs if r.get("id")})))   # what people hold (P1-3, P1-5)
         SC.shape(self, c, out, staged, w, here)             # phase 50: scene craft, presentation only
+        c.continuity["integrity"] = INTEG.make_view(         # priority 4: the snapshot narration is held to (validation only, never sent)
+            staged, self.pc, refs=c.refs, part=c.continuity["part"], weather=c.continuity["weather"], season=weather.get("season", ""),
+            facts=c.facts, place_look=SC.place_look(self.seed, here) if SC.enabled("look") else "", details=c.continuity.get("details") or {},
+            parts=c.continuity.get("parts") or (),
+            **({"place": here, "present_ids": {p["id"] for p in present}} if getattr(w, "road", None) else {}))   # the road scene, not the town left
         return c
 
     def _one_snapshot(self, c: N.NarrationContract, out: M.Outcome, w: M.World, here: dict, visit: CTX.VisitHistory) -> None:
@@ -3557,12 +4043,16 @@ class Game:
                 text = self._event_text(w, seq) if seq is not None else None
                 if text:
                     cites.append({"ref": seq, "text": text})
+            gate = KN.Gate(getattr(self, "_gate", None), getattr(self, "_gate_names", ()), ["pc", sp.get("speaker")])
             for i, ln in enumerate(sp["remembers"]):
                 ref = refs_in[i] if i < len(refs_in) else ""
                 quoted = [q for q in P.QUOTED_RE.findall(ln) if q.strip()]
                 if quoted and all(q.strip().lower()[:60] in heard for q in quoted):
                     continue                                 # already in the conversation lines above it
                 e = RCL.evidence_at(self.memory, w, sp.get("speaker"), int(ref[1:])) if ref.startswith("E") else None
+                carried = [ref] if ref.startswith("CLM-") else (list(e.claims) + ([e.claim] if e.claim else [])) if e else []
+                if gate.claims(carried):
+                    continue                                 # priority 3: it carries a claim the PC (or this speaker) does not hold
                 if ref == "history":                         # the cumulative line, in the narrator's viewpoint
                     m = self._memory_line(w, RCL.Evidence("h", -1, w.now, "history", re.sub(r"^[eh]\d+: ", "", ln), 1.0, 0.0), sp.get("speaker"))
                 elif e is None:
@@ -3614,9 +4104,12 @@ class Game:
         heard = " ".join([tail] + [x for b in beats for x in ((b.get("speech") or {}).get("recent") or [])]).lower()
         asked = {x for x in P.content_words(text) if len(x) >= 4}
         out = []
+        gate = KN.Gate(getattr(self, "_gate", None), getattr(self, "_gate_names", ()), ["pc"])
         for e in ev:
             if e.seq in getattr(self, "_mem_seqs", set()):
                 continue
+            if gate.claims(list(e.claims) + ([e.claim] if e.claim else [])):
+                continue                                     # priority 3: a memory that carries a claim the PC does not hold
             sal = (self.memory.db.execute("SELECT salience FROM event WHERE seq=?", (e.seq,)).fetchone() or [0])[0] or 0
             if sal < MEMR["salience_floor"] and not asked & set(P.content_words(e.text)):
                 continue
@@ -4010,10 +4503,18 @@ class Game:
             return TurnResult("confirm", f"You will rest for {LIFE.LC['season_days']} days." + (" " + "; ".join(warn).capitalize() + "." if warn else "")
                               + " Send yes to go ahead, or anything else to stay.")
         if cmd == "confirm":
-            on = arg.strip().lower() != "off"
+            mode = arg.strip().lower()
+            on, none = mode not in ("off", "none", "all off"), mode in ("none", "all off")
             with self.store.tx() as db:
                 self.store.set_meta("confirm_risky", on, db)
-            return TurnResult("command", f"Risky actions {'will' if on else 'will not'} ask for confirmation.")
+                self.store.set_meta("ask_said_or_done", not none, db)   # only /confirm none also answers "said or done?" itself
+                self.store.set_meta("standing_consent", not on, db)   # off or none: the player accepts their own deeds' risks, death included
+            if on:
+                return TurnResult("command", "Risky actions will ask for confirmation.")
+            return TurnResult("command", "Risky actions will not ask for confirmation; they go ahead with their full risk (a fight "
+                              "can kill you)." + (" Unclear lines will not ask either: they are taken as something you do (put "
+                              "words in quotes to say them)." if none else " (/confirm none also stops \"do you mean to do that?\")")
+                              + " /confirm on brings the questions back.")
         if cmd in ("inspect", "x"):
             from . import inspection as INS
             return TurnResult("command", INS.inspect(self, arg))
@@ -4076,6 +4577,10 @@ class Game:
             return TurnResult("command", SAFE.safety_text())
         if cmd == "cancel":                               # an explicit cancel (account ledger: a cancelled action is free); the
             return TurnResult("command", "Cancelled. Nothing was done.")   # pending confirmation was cleared in _play
+        if cmd in ("inventory", "inv", "i"):              # the word players reach for first: what the PC carries
+            return self.play("check my inventory")
+        if cmd in ("quit", "exit", "save"):               # a chat app has no quit: every turn is already saved
+            return TurnResult("command", "Your story is saved after every turn. Stop whenever you like; to come back, ask to resume it.")
         if cmd == "help":
-            return TurnResult("command", "Type what your character does or says. Commands: /recap /where /standing /progress /stats /usage /health /safety /plan /codex /who /place /chronicle /home /inspect /rest /mortality /difficulty /status /pace /voice /style /character /pronouns /appearance /confirm /cancel /flag /renarrate /review /correct /verify /ooc /help")
+            return TurnResult("command", HELP_TEXT)
         return TurnResult("command", f"Unknown command /{cmd}. Try /help.")

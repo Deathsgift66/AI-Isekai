@@ -325,7 +325,23 @@ def visits(game) -> dict:
     here = (st["entities"].get(game.pc) or {}).get("loc")
     if here and here in st["entities"] and here not in out:
         out[here] = {"last_t": st["clock"]}
+    start = _opening_place(game)                         # the place the campaign opened in stays known after the PC leaves it
+    if start and start in st["entities"] and start not in out:
+        out[start] = {"last_t": 0}
     return out
+
+
+def _opening_place(game) -> str | None:
+    """Where the PC stood when the campaign began: the `from` of the PC's first move (None before any move)."""
+    db = getattr(getattr(game, "store", None), "db", None)
+    if db is None:
+        return None
+    for (body,) in db.execute("SELECT body FROM event WHERE body LIKE '%\"move\"%' ORDER BY seq"):
+        ev = json.loads(body)
+        p = ev.get("payload") or {}
+        if ev.get("kind") == "move" and p.get("entity") == game.pc and p.get("from"):
+            return p["from"]
+    return None
 
 
 def person(game, eid: str) -> dict:

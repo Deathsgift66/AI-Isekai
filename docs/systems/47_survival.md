@@ -119,9 +119,9 @@ In Realism a move between settlements (today one turn, one `move` of 7-68 hours)
    hours), wolves (an exposed night). Every one is bounded: an unprepared traveller arrives hungry, tired and poorer, not dead.
 5. The journey stops at a stage end when the player chose stages, or when the PC is starving or exhausted. While a journey
    is open the PC is **on the road**: canon keeps their `loc` at the place they set out from until they arrive (one `move`, as
-   today) or turn back; nobody there is with them (`world.present` is empty), nobody comes or goes in their scene, and the
-   only answers are going on, camping and sleeping, eating from the pack, waiting, checking the pack, or turning back (walked
-   home over the distance covered). Anything else is answered with the road's situation, free.
+   today) or turn back; nobody there is with them (`world.present` is empty), nobody comes or goes in their scene. The PC
+   plays on a **road scene** (section 4a); going on, camping and turning back (walked home over the distance covered) are
+   the road's own answers.
 6. Arrival tells it truthfully: "Three days of walking, two nights out; one night you went to sleep hungry; 2 copper spent
    on the way." The narrator also gets each day (`the journey, told truthfully: ...`).
 
@@ -133,6 +133,55 @@ Example (seed `road47`, Relford, 27 hours of walking by way of Nimotham):
   /status: "Fed; you last ate yesterday afternoon. Rested."
 - Unprepared: "Three days of walking, two nights out; one night you went to sleep hungry; 2 copper spent on the way. You come
   to Relford." (You are getting peckish.) — the tests compare the fed loads of the two.
+
+## 4a. The road scene (travel, phase 1)
+
+**Persistent location vs active location.** Canon's `loc` stays at the place the journey began (one `move` on arrival).
+The *active* place is the road. Where the journey stands still at a turn's end (a stage's end, a forced stop), the turn's
+survival step opens a **temporary road location**: an ordinary `loc` entity of kind `roadside` (`create_entity`), named for
+the road ("the road to Relford"), with that stretch's terrain, whether a stream runs beside it, `road`/`outdoors`/`wild`
+tags, the traveller, the journey's ends and its stop (`origin>dest@minutes walked`). When the PC goes on, turns back or
+arrives, it is closed (`status_change` active to closed) and the next stop opens a new one: at most one is open per PC, and
+none outlives the journey as a live place. A closed one stays in canon with whatever was left there. Before the first stop
+is opened (the turn that sets out, an old save) the same stretch is shown as a transient view whose id is no entity's.
+`turn.world` sets the active place as `w.road`; `World.here()` returns it; `World.present()` is whoever is at the roadside
+location (nobody yet); `World.places()` lists only the journey's two ends and the map's settlements, never a street or shop
+of the town left behind. Old saves need no migration: they hold no roadside location until their next stop.
+
+**What can be done out there.** Ordinary deeds run through the normal interpreter, referee and effects against the road
+scene: look around (the road, the hour, the weather, water), rest, camp ("make camp" is a camp's sleep), eat and drink from
+the pack, cook and craft with carried tools and materials, sharpen and mend carried gear, practise a skill, read what is
+carried, sing, search, forage. **Fishing** needs water on this stretch and **hunting** open country (every stretch is);
+`rules/survival.json` `road.gathering` lists the weather that bars each (thunderstorm, blizzard; fog for hunting; snow for
+foraging). A success finds a day's food, eaten at once and told plainly.
+
+**What cannot, and is answered free.** Town services (buy, sell, rent, store, work for, trade), anyone not in the road party
+(by name or "the <role>"), a built thing the road does not have (a door, a bench, a well), a walk anywhere but on or back,
+and fishing or hunting the land here cannot give (no water, the weather).
+
+**The guarantee.** Two layers, so no path through the interpreter, referee or effects can reach the town:
+1. `turn.stage` runs `survival.road_guard` on every proposed event of the action while the journey is open: an event that
+   changes or involves anything but the PC, what they carry, or something new is refused whole (`RoadRefused`, told as
+   "Out here on the road you can only use what you carry; <town> and everything in it are behind you."). A thing set down is
+   never left in the town. The journey's own `move` and the world's `_engine` events (encounters) pass.
+2. Every event the PC takes part in while on the road happens at the roadside location (`survival.road_where`, from
+   `turn.stage` for the action and `turn._raw` for the world and body steps; private and placeless before one is open), so
+   perception (which reads `local`/`public` events by place) shows it only to whoever is at that roadside, never to the
+   town; and witness lists of town comings and goings skip a PC who is out on the road (`survival.away_on_road`). Which
+   turns count as on the road is decided once per turn (`Game.road_turn`: on the road when the turn begins and still when
+   its first action ends), so a turn that arrives is the town's from the arrival on.
+
+**Built for later, not built now.** A travelling companion or someone met on the road is an NPC whose `loc` is the open
+roadside location: they are then present, addressable, perceive what happens there and are in the guard's allowed set,
+with no new rule. Road combat is the ordinary fight path against them; magic is an ordinary deed at the roadside. None of
+these needs a permanent road location.
+
+Foraging, fishing and hunting draw on the roadside location's own daily find budget, never the town's.
+
+**Known limits.** Returning to an earlier (closed) roadside location is not built: journeys run between settlements, so a
+point part-way along a road cannot yet be a destination. Encounters still meet the PC on the road into the destination town
+(runtime/encounters.py), not at a roadside location. Setting a thing down is not an offline verb anywhere (in town either);
+when a referee does place one, it stays at the roadside. Reading has no time cost yet.
 
 ## 5. Peoples
 

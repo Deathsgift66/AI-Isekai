@@ -1,6 +1,6 @@
 # 12 Knowledge Separation
 
-Phase 12 · Status: **Implemented, Tested, Integrated (offline)** · Modules: `knowledge.py`, `knows.py`, `speech.py`, `mechanics.py` (PC introductions), `turn.py`, `narration.py` · Tests: `test_p12_knowledge.py` (6), plus M2 `knows` tests
+Phase 12 · Status: **Implemented, Tested, Integrated (offline)** · Modules: `knowledge.py`, `knows.py`, `speech.py`, `mechanics.py` (PC introductions), `turn.py`, `narration.py`, `referee.py` (prompt gate) · Tests: `test_p12_knowledge.py` (6), `test_knowledge_gate.py` (priority 3 corpus), plus M2 `knows` tests
 
 ## 1. Executive assessment
 
@@ -47,6 +47,41 @@ Leak detection positives and negatives; narration with an injected secret never 
 ## 16. Risks
 
 Paraphrased secrets ("she sold the guild's mark") evade word matching; a sampled semantic check is planned in phase 26. Inference ("you could guess from the ash on his sleeve") is not modelled as knowledge yet.
+
+## 16a. Priority 3 (2026-12-03): prevent first, detect second
+
+**Why paraphrases passed.** `leaks` asked for two or more of a secret's *exact* distinctive words (length >= 5, names stripped) with rarity weight >= 1.5. A paraphrase shares meaning, not tokens: "hocked a ring that belonged to somebody else" has none of `pawned`, `something`; after names are stripped many secrets keep only one rare word (S1 keeps `pawned`; `something` is everyday), so even "pawned something that was not his to pawn" scored 1.25. Short key words (`debt`, `owes`, `pawn`, `saw`) were below the length floor, and inflections (`reports`/`report`, `stole`/`stolen`) did not match. A check that reads output after generation can only ever be a second line.
+
+**Where canon reaches a model, and what guarded it before.** Every request is built in four places: `narration.build_request` (narrator, repair, regenerate), `referee._model_proposal` (`truth_card`), `texture.request` (live colour packs) and `harm_check` (the player's own words only). The narrator's contract is the only route for NPC speech: plans are voiced by the narrator, so a plan is read by a PC-viewpoint model.
+
+| Path | Viewer | Before | Now |
+| --- | --- | --- | --- |
+| Beats `fact`/`plain` (mechanics, referee beats) | PC | referee beats: `sanitize_beats`, secrets only, exact words | gate (PC), all withheld claims; referee beats also gated, a clue this turn's events teach is let through |
+| Speech plan `say`/`plain`/`recent` (`speech.plan`) | the speaker, said aloud | topic labels ("a private matter"), trust gates; no check of what the line carries | gate (speaker must hold it): another person's secret can never be voiced |
+| Speech plan `remembers`, `want`, `mood` (`turn._speaker_memories`) | PC and speaker | `recall._evidence:472` drops `secret`-visibility events the PC lacks; `private` events and local clue beliefs pass; `_clean_memories` regex | structural: a line whose event or belief carries a claim either lacks is dropped; then the text gate |
+| `remembered` (`turn._narrator_memory`) | PC | perceived events only | structural (carried claims) + gate |
+| `context`, `since_last_visit`, `ambient`, scene card (`location`, reference sheet `manner`/`stance`), `established_details`, `previous_scene_tail`, `speech_history` | PC (history: its speaker) | public/local claims only in `town_news`; nothing on free text | gate on every item |
+| Scenecraft bridge (`previously`, `_threads`) | PC | chronicle of perceived events; held clues only (`MYS._holds`) | unchanged (already PC-perceived; CLI text, not a model prompt) |
+| Pertinence ledger | PC | adds held items and wounds only | unchanged (adds no claims) |
+| Referee `truth_card` history (`referee.py`, `recall_ev(None)`) | truth-seeing | every candidate event, unperceived ones marked: e.g. "Nawe carries a secret (the PC did not perceive this)" | lines carrying a claim the PC lacks dropped by id; unperceived learn/tell/claim events dropped; text gate |
+| `texture.facts` news | town | public/local true talk | also never a mystery clue or truth |
+
+No sampled offline play (brief_example, ~20 turns of probing questions) put a secret statement verbatim into a request: the leaks were structural possibilities, not observed events. The referee card did carry the existence and holder of secrets.
+
+**The gate** (`knowledge.gate_data`, `knowledge.Gate`, `narration.screen_contract`, `referee.referee_gate`). One rule per turn: the *withheld* claims are secrets, private matters, and the clues and truth of an unsolved mystery (`knowledge.restricted`); a viewer holds one by a staged belief or any `knows()` layer below 4, or by being told it this turn (a staged tell or learn, a plan's `claims`). Pieces that name their claim are judged by id; free text by the claim's own words (concepts, see below; public talk's words weigh as everyday; every word of the claim, names included, also blocks). A blocked list item is dropped; a blocked `fact`/`say` is replaced by what is visible / "says nothing of substance on that". It runs on the contract itself, so the template floor, the validators and the stored contract read the same text; it is idempotent; `screened` is counted in the contract's validation-only knowledge and the request metadata. The player's own words (player_input, "you:" lines) are never screened.
+
+**The second line.** `leaks` now compares concepts: a light stem, then a generic word family (`rules/narration.json` `leak_concepts`: pawn/hock, steal/stole/thief/lifted, locket/pendant, debt/owe, report/inform, accent/vowel, drunk/drink, witness/saw, deadline/due ...). Short family words count; names are dropped as words, never as concepts; a text with every word of a secret (one rare) is a leak.
+
+**Measured** (`runtime/tests/test_knowledge_gate.py`, corpus `fixtures/knowledge_leak_corpus.json`, 88 cases):
+
+| | Before | After |
+| --- | --- | --- |
+| Prompt injection cases kept out (22 narrator, 2 referee; plus 3 injected real-game turns) | 0/24 (no assembly filter) | 24/24, and the 3 game turns; 13/13 controls (held, public, told this turn, lexical traps, one real-game tell) still reach the model |
+| Post-hoc recall, verbatim / paraphrase / indirect / implied / NPC boundary / unauthorised PC | 5/5, 0/10, 0/5, 1/5, 5/6, 2/5 (13/36) | 5/5, 4/10, 3/5, 1/5, 6/6, 4/5 (23/36) |
+| Post-hoc false positives (16 clean lines) | 2 | 1 (K09: public theft news equals the mystery's truth minus the culprit's name, which is stripped) |
+| 26-case review set (seen while choosing families: optimistic) | 1/10 leaks, 0/16 FP | 6/10, 0/16 |
+
+**Gaps.** Paraphrase, indirect and implied disclosure by the model are still mostly undetected after generation (13/36 leaks pass); prevention makes them unlikely (the model never sees what it would paraphrase) but not impossible for things it can infer from what it does see (a guarded manner, a `want` like "keep the talk away from their own affairs"). A memory answer that passes on a held clue ("tells what they saw: ...") stages no tell, so the PC is not recorded as holding what it was told; the gate lets the line through because the speaker holds it. Local non-clue talk is not gated (it travels by the place layer). Text gating of engine strings is word-based: an engine line that rewords a claim would pass, which is why the structural (id) filter is applied where provenance exists.
 
 ## 17-20. Roadmap, acceptance, status, recommendation
 

@@ -1,0 +1,497 @@
+{
+ "summary": {
+  "model": "qwen2.5-0.5b-instruct-q4_k_m",
+  "style": "talker",
+  "turns": 15,
+  "paths": {
+   "event_fallback": 15
+  },
+  "block_kinds": {
+   "beat_missing": 15,
+   "meta_leak": 8,
+   "stop_not_last": 15,
+   "pc_speech": 2,
+   "pc_will": 1,
+   "deed_unsupported": 1,
+   "multiple_stops": 1,
+   "pc_action_unrequested": 1,
+   "pc_emotion": 1
+  },
+  "errors": 0,
+  "leak_turns": 8,
+  "calls": 26,
+  "failed_calls": 0,
+  "by_purpose": {
+   "narration": 13,
+   "regenerate": 13
+  },
+  "narr_mean_s": 4.7,
+  "narr_out_tok_mean": 66.3,
+  "narr_max_tokens_stops": 1,
+  "turn_mean_s": 7.7,
+  "slop": null
+ },
+ "rows": [
+  {
+   "i": 0,
+   "line": "go to Titon Market",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 12.1,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 7.33,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1598,
+     "out": 65
+    },
+    {
+     "purpose": "regenerate",
+     "s": 4.47,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1678,
+     "out": 112
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You go to Titon Market.\n\nReaching Titon Market in the morning in fog, you find flat grey light with no shadows in it. Your eye goes to a tally board scratched with old prices. The stallholder is straightening a tray of wares nearby."
+  },
+  {
+   "i": 1,
+   "line": "say \"Good to meet you.\" to the apprentice",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "pc_speech",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 4.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 2.8,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1653,
+     "out": 26
+    },
+    {
+     "purpose": "regenerate",
+     "s": 1.49,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1737,
+     "out": 26
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the apprentice, \"Good to meet you.\"\n\n\"Name's Norndal.\""
+  },
+  {
+   "i": 2,
+   "line": "go to The Hollow Lamp",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "pc_speech",
+    "pc_will",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 5.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 3.11,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1649,
+     "out": 21
+    },
+    {
+     "purpose": "regenerate",
+     "s": 2.31,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1748,
+     "out": 50
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You go to The Hollow Lamp.\n\nThe Hollow Lamp, familiar now. Close by, the innkeeper is wiping down the counter."
+  },
+  {
+   "i": 3,
+   "line": "go to Titon Docks",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 6.4,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 5.11,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1615,
+     "out": 94
+    },
+    {
+     "purpose": "regenerate",
+     "s": 1.2,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1696,
+     "out": 22
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Docks.\n\nYou reach Titon Docks in the morning, in fog; a colourless, even light. Nearby, a stone quay with iron rings. The ferryman is coiling rope."
+  },
+  {
+   "i": 4,
+   "line": "ask the ferryman \"where do you go when you are tired of it?\"",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 5.0,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 3.64,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1617,
+     "out": 71
+    },
+    {
+     "purpose": "regenerate",
+     "s": 1.29,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1683,
+     "out": 29
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the ferryman, \"Where do you go when you are tired of it?\"\n\n\"Listen. Hard to say, no more to it. I'm only the ferryman here.\""
+  },
+  {
+   "i": 5,
+   "line": "go to Titon Square",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 6.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 3.91,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1819,
+     "out": 41
+    },
+    {
+     "purpose": "regenerate",
+     "s": 2.51,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1887,
+     "out": 58
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nFlat grey light with no shadows in it, and Titon Square comes into view in fog. Benches along three sides. You see the crier rehearsing the day's news under their breath."
+  },
+  {
+   "i": 6,
+   "line": "say \"I lost something I cannot get back.\" to the bodyguard",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": true,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 7,
+   "line": "ask the bodyguard \"what happened here last week?\"",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 0.0,
+   "calls": [],
+   "leak": true,
+   "screened": null,
+   "text": "Who do you mean? (the first bodyguard / the second bodyguard) Answer with one of those."
+  },
+  {
+   "i": 8,
+   "line": "ask the crier \"have you seen anything strange lately?\"",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 16.1,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 7.39,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1794,
+     "out": 151
+    },
+    {
+     "purpose": "regenerate",
+     "s": 8.6,
+     "ok": true,
+     "stop": "max_tokens",
+     "in": 1875,
+     "out": 186
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You ask the crier, \"Have you seen anything strange lately?\"\n\n\"Oh, now, one thing: i've heard nothing about that, lad.\""
+  },
+  {
+   "i": 9,
+   "line": "go to River Gate",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "deed_unsupported",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 17.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 4.94,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1712,
+     "out": 52
+    },
+    {
+     "purpose": "regenerate",
+     "s": 12.59,
+     "ok": true,
+     "stop": "max_tokens",
+     "in": 1815,
+     "out": 308
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to River Gate.\n\nYou come to River Gate in the morning, in fog, with a colourless, even light. Here, a heavy bar propped against the wall. Not far off, the gate warden is checking a cart at the gate. The gate warden seems preoccupied."
+  },
+  {
+   "i": 10,
+   "line": "say \"Tell me something nobody else would.\" to the gate warden",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 8.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 3.16,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1684,
+     "out": 49
+    },
+    {
+     "purpose": "regenerate",
+     "s": 4.88,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1750,
+     "out": 107
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You say to the gate warden, \"Tell me something nobody else would.\"\n\n\"Listen. We'll see, friend.\""
+  },
+  {
+   "i": 11,
+   "line": "go to Titon Square",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "multiple_stops",
+    "pc_action_unrequested",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 16.5,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 11.87,
+     "ok": true,
+     "stop": "max_tokens",
+     "in": 1796,
+     "out": 215
+    },
+    {
+     "purpose": "regenerate",
+     "s": 4.53,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1874,
+     "out": 106
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You go to Titon Square.\n\nTiton Square, familiar now. The crier is ringing a hand bell nearby."
+  },
+  {
+   "i": 12,
+   "line": "ask the merchant about strangers",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 5.7,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 2.36,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1808,
+     "out": 17
+    },
+    {
+     "purpose": "regenerate",
+     "s": 3.19,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1873,
+     "out": 72
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You ask the merchant about strangers.\n\n\"That I recall: The crier said to you: 'Oh, now, one thing: i've heard nothing about that, lad.'\""
+  },
+  {
+   "i": 13,
+   "line": "ask the crier about work",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "meta_leak",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 9.2,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 3.64,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1859,
+     "out": 48
+    },
+    {
+     "purpose": "regenerate",
+     "s": 5.47,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1938,
+     "out": 131
+    }
+   ],
+   "leak": true,
+   "screened": null,
+   "text": "You ask the crier about work.\n\n\"Bless you, I've no view on that, truly. I keep to my own work and I hear little.\""
+  },
+  {
+   "i": 14,
+   "line": "say \"Is there anything you are afraid of?\" to the merchant",
+   "path": "event_fallback",
+   "blocks": [
+    "beat_missing",
+    "pc_emotion",
+    "stop_not_last"
+   ],
+   "err": null,
+   "secs": 2.6,
+   "calls": [
+    {
+     "purpose": "narration",
+     "s": 1.9,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1860,
+     "out": 12
+    },
+    {
+     "purpose": "regenerate",
+     "s": 0.58,
+     "ok": true,
+     "stop": "stop_sequence",
+     "in": 1919,
+     "out": 9
+    }
+   ],
+   "leak": false,
+   "screened": null,
+   "text": "You say to the merchant, \"Is there anything you are afraid of?\"\n\n\"I have heard nothing about that, friend.\""
+  }
+ ]
+}

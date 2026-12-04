@@ -170,6 +170,7 @@ def test_unknown_first_person_verb_asks_and_yes_does_it():
     # D8 (owner decision) supersedes R7-F1 here: "I pick the lock and climb through" is a high-confidence action form and is
     # adjudicated at once (test_d8_natural_actions); "said or done?" is now asked of a medium-confidence form ("I kneel.")
     g = game("ask")
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
     seq0 = g.state["seq"]
     r = g.play("I kneel.")
     assert r.kind == "clarify" and "saying it" in r.text and g.state["seq"] == seq0   # nothing staged, nothing said for the PC
@@ -179,6 +180,7 @@ def test_unknown_first_person_verb_asks_and_yes_does_it():
     assert {x["authoriser"] for x in last_meta(g)["authority"] if x["kind"] == "roll"} == {"referee"}
     assert last_meta(g)["interpretation"]["authorised"][0]["basis"] == "confirmed"
     g2 = game("ask2")
+    g2.play("/confirm on")
     g2.play("I kneel.")
     seq1 = g2.state["seq"]
     g2.play('"Just thinking aloud."')                               # anything else: the pending action is dropped

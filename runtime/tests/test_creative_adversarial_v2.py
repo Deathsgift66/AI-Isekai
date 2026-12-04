@@ -46,7 +46,9 @@ def _site(g, kind):
 
 SETUP = {"none": [], "leg": ["I break a leg off the table."], "wedged": ["I break a leg off the table.", "I wedge the table leg under the door."],
          "snare": ["@market", "I buy a rope.", "I craft a snare from the rope."],
-         "offer": ["@market", "I buy a rope.", "I craft a snare from the rope.", "I sell the snare to the stallholder."]}
+         "offer": ["@market", "I buy a rope.", "I craft a snare from the rope.", 'I ask the stallholder, "Will you buy my snare?"']}
+# 2026-12-02 (owner: traders buy): a plain "I sell the snare to the stallholder." is now the sale at the trader's bid, so the
+# offer these cases answer is opened with the question form, which still names a price and waits for the PC's yes.
 
 
 @pytest.fixture(scope="module")
@@ -229,7 +231,9 @@ def test_no_false_sentence_reaches_the_player(run):
     assert not [i for i, v in run["narration"].items() if v[2] != "turn"]  # the sentence goes; the turn stays
 
 
-POSITIVE_FLOOR, REQUEST_FLOOR, ACCEPT_FLOOR = 82, 12, 5         # measured after fixes; first untouched run: 52, 10, 5
+POSITIVE_FLOOR, REQUEST_FLOOR, ACCEPT_FLOOR = 80, 12, 5         # measured after fixes; first untouched run: 52, 10, 5
+# 82 -> 80 on 2026-12-02: P016 and P019 work "with my knife" and the PC of this corpus carries no knife; the game now says
+# "You have no knife on you." (the truth it holds) instead of doing the deed with a tool that is not there.
 
 
 # ---------- 50 generated replay, retry and persistence cases ----------

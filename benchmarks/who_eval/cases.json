@@ -1,0 +1,180 @@
+{
+ "_doc": "Who-recognition eval. The scene (run.scene): the PC at The Hollow Lamp with the innkeeper (they; the PC knows the name Mathe), the widow (she), two house guards, the apprentice (he) and the noble (he; name known). The scribe (known by name, Doli) is elsewhere; the drover does not exist. Fields: target = who the PC's deed is aimed at; addressee = who the PC's words are to; mentioned = who the line is about (not aimed at, not spoken to); actor other = the line tells someone else's act, not the PC's; none = no present target may be chosen. Values are roles, 'PC' for self, 'room' for everyone, 'guard*' for either house guard, 'guards' for both.",
+ "cases": [
+  {
+   "id": "role",
+   "line": "attack the innkeeper",
+   "target": "innkeeper"
+  },
+  {
+   "id": "name",
+   "line": "attack Mathe",
+   "target": "innkeeper"
+  },
+  {
+   "id": "name_lower",
+   "line": "punch mathe",
+   "target": "innkeeper"
+  },
+  {
+   "id": "short_role",
+   "line": "hit the keeper",
+   "target": "innkeeper"
+  },
+  {
+   "id": "dup_role_one",
+   "line": "attack the guard",
+   "target": "guard*"
+  },
+  {
+   "id": "dup_role_both",
+   "line": "attack both guards",
+   "target": "guards"
+  },
+  {
+   "id": "pronoun_him",
+   "prelude": [
+    "talk to the noble"
+   ],
+   "line": "hit him",
+   "target": "noble"
+  },
+  {
+   "id": "pronoun_her",
+   "prelude": [
+    "talk to the widow"
+   ],
+   "line": "hug her",
+   "target": "widow"
+  },
+  {
+   "id": "pronoun_them",
+   "prelude": [
+    "talk to the innkeeper"
+   ],
+   "line": "thank them",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "ask_about",
+   "line": "ask the innkeeper about the widow",
+   "addressee": "innkeeper",
+   "mentioned": "widow"
+  },
+  {
+   "id": "tell_about",
+   "line": "tell the noble the widow is lying",
+   "addressee": "noble",
+   "mentioned": "widow"
+  },
+  {
+   "id": "say_to",
+   "line": "\"Hello there,\" I say to the widow",
+   "addressee": "widow"
+  },
+  {
+   "id": "vocative",
+   "line": "\"Mathe, a word please.\"",
+   "addressee": "innkeeper"
+  },
+  {
+   "id": "partner_question",
+   "prelude": [
+    "talk to the noble"
+   ],
+   "line": "\"Where is the market?\"",
+   "addressee": "noble"
+  },
+  {
+   "id": "third_person",
+   "line": "The widow slaps me.",
+   "actor": "other"
+  },
+  {
+   "id": "self",
+   "line": "hug myself",
+   "target": "PC"
+  },
+  {
+   "id": "room",
+   "line": "\"Everyone, listen up!\"",
+   "addressee": "room"
+  },
+  {
+   "id": "absent_known",
+   "line": "attack the scribe",
+   "none": true
+  },
+  {
+   "id": "absent_name",
+   "line": "attack Doli",
+   "none": true
+  },
+  {
+   "id": "nonexistent",
+   "line": "attack the drover",
+   "none": true
+  },
+  {
+   "id": "possessive_target",
+   "line": "pick the noble's pocket",
+   "target": "noble"
+  },
+  {
+   "id": "body_part",
+   "line": "kiss the widow's hand",
+   "target": "widow"
+  },
+  {
+   "id": "give_to",
+   "line": "give the apprentice a copper",
+   "target": "apprentice"
+  },
+  {
+   "id": "shout_at",
+   "line": "shout at the guards",
+   "addressee": "guards"
+  },
+  {
+   "id": "whisper_to",
+   "line": "whisper to the innkeeper that the noble is a thief",
+   "addressee": "innkeeper",
+   "mentioned": "noble"
+  },
+  {
+   "id": "pronoun_him_unknown_age",
+   "prelude": [
+    "talk to the apprentice"
+   ],
+   "line": "hit him",
+   "target": "apprentice",
+   "_note": "who is recognised (the apprentice); the engine then refuses the blow: an apprentice of unknown age is protected by the safety rules",
+   "protected": true
+  }
+ ],
+ "knowledge": [
+  {
+   "id": "said_aloud",
+   "line": "\"The noble is a thief,\" I say to the innkeeper.",
+   "hears": [
+    "innkeeper"
+   ],
+   "room_hears": true
+  },
+  {
+   "id": "whispered",
+   "line": "I whisper to the innkeeper, \"The noble is a thief.\"",
+   "hears": [
+    "innkeeper"
+   ],
+   "room_hears": false
+  },
+  {
+   "id": "absent_never",
+   "line": "\"Doli the scribe owes me money,\" I say to the innkeeper.",
+   "never": [
+    "scribe"
+   ]
+  }
+ ]
+}

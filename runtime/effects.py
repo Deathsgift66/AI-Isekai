@@ -1528,8 +1528,9 @@ def steps_out(state: dict, npc: str, to: str, why: str) -> list[dict]:
         return []                                        # in the cells: willing or not, they go nowhere
     e = state["entities"][npc]
     here = e["loc"]
+    from . import survival as SURV                      # a PC out on the road is not in the room they set out from
     left = sorted(x["id"] for x in state["entities"].values() if x.get("type") in ("npc", "pc") and x["id"] != npc
-                  and x.get("loc") == here and x.get("status", "alive") == "alive")
+                  and x.get("loc") == here and x.get("status", "alive") == "alive" and not SURV.away_on_road(state, x))
     return pulled_free(state, npc, here) + [
         M.ev("move", {"entity": npc, "from": here, "to": to, "mode": "walk"}, changes=[(npc, "loc", "set", here, to)],
              participants=[(npc, "actor")] + [(x, "witness") for x in left], summary=f"{e['name']} {why}"[:160], loc=here, salience=1)]
@@ -1676,6 +1677,23 @@ def met_on_road(state: dict, entity: dict, summary: str) -> dict:
     return M.ev("create_entity", {"entity": entity}, minutes=0, summary=summary, loc=entity["loc"], visibility="local")
 
 
+def roadside_opened(state: dict, entity: dict, summary: str) -> dict:
+    """A temporary road location made where a journey stands still (survival.keep_camp): a fresh `loc` id, kind roadside."""
+    if entity["id"] in state.get("entities", {}) or entity.get("type") != "loc" or entity.get("kind") != "roadside":
+        raise ValueError(f"not a new roadside location: {entity.get('id')}")
+    return M.ev("create_entity", {"entity": entity}, minutes=0, summary=summary, loc=entity["id"], visibility="local", salience=0)
+
+
+def roadside_closed(state: dict, loc_id: str, summary: str) -> dict | None:
+    """The PC has left a temporary road location: active to closed, one way; None when it is not an open one."""
+    _known(state, loc_id)
+    e = state["entities"][loc_id]
+    if e.get("kind") != "roadside" or e.get("status") != "active":
+        return None
+    return M.ev("status_change", {"entity": loc_id, "from": "active", "to": "closed"}, changes=[(loc_id, "status", "set", "active", "closed")],
+                summary=summary, visibility="local", salience=0, loc=loc_id)
+
+
 def moves_on(state: dict, eid: str, summary: str, witnesses=()) -> dict:
     """Someone met on the road goes on their way (runtime/encounters.py `linger_minutes`): alive to departed, one way."""
     _known(state, eid)
@@ -1793,3 +1811,21 @@ def care_paid(state: dict, frm: str, to: str, qty: int, summary: str) -> dict | 
                 participants=[(frm, "target"), (to, "actor")],
                 changes=[(frm, "inventory.copper", "set", have, have - qty), (to, "inventory.copper", "set", theirs, (theirs or 0) + qty)],
                 summary=summary, visibility="local", loc=state["entities"][frm].get("loc"))
+
+
+def set_down(pc: str, item: str, here: str, down: bool, label: str) -> dict:
+    """A thing of the PC's own set down where they stand, or taken up again (alter put / take; owner 2026-12-02)."""
+    changes = [(item, "loc", "set", None, here), (pc, f"inventory.{item}", "set", 1, None)] if down else \
+        [(item, "loc", "set", here, None), (pc, f"inventory.{item}", "set", None, 1)]
+    return M.ev("alter", {"item": item, "by": pc, "op": "put" if down else "take"}, minutes=1, changes=changes,
+                participants=[(pc, "actor")], summary=f"PC {'sets down' if down else 'picks up'} {label}"[:160], loc=here)
+
+
+def set_down_goods(state: dict, pc: str, itype: str, qty: int, here: str, down: bool, label: str) -> dict:
+    """Counted goods between the PC's pack and the place's own inventory (custody: put_down / pick_up, never an acquisition)."""
+    ents = state["entities"]
+    src, dst = (pc, here) if down else (here, pc)
+    have, theirs = (ents[src].get("inventory") or {}).get(itype) or 0, (ents[dst].get("inventory") or {}).get(itype)
+    return M.ev("transfer", {"itype": itype, "qty": qty, "from": src, "to": dst, "method": "put_down" if down else "pick_up"}, minutes=1,
+                changes=[(src, f"inventory.{itype}", "inc", have, have - qty), (dst, f"inventory.{itype}", "inc", theirs, (theirs or 0) + qty)],
+                participants=[(pc, "actor")], summary=f"PC {'sets down' if down else 'picks up'} {qty} {label}"[:160], loc=here)

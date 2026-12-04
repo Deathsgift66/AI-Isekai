@@ -36,7 +36,8 @@ def test_legitimate_double_letters_are_never_altered(word):
 
 
 def test_every_lexicon_word_with_a_double_letter_survives_canonicalisation():
-    words = sorted(w for w in I.lexicon() if w.isalpha() and any(a == b for a, b in zip(w, w[1:])))
+    words = sorted(w for w in I.lexicon() if w.isalpha() and any(a == b for a, b in zip(w, w[1:]))
+                   and w not in D._HESITATE)                # "umm" (rules/agency.json unsure_words) is a filler: dropped by design
     bad = [w for w in words if D.read_delivery(f"I see {w} here").canonical_text != f"I see {w} here"]
     assert len(words) > 1000 and not bad, bad[:20]
 

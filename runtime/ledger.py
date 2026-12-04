@@ -104,6 +104,7 @@ class Recorder:
     def __init__(self, store, request_id: str, fingerprint: str = ""):
         self.store, self.request_id, self.fingerprint = store, request_id, fingerprint
         self.ordinals = {"interpreter": 0, "referee": 0}
+        self.paid: list = []                             # the model reader's responses this run paid for (billed by the turn)
 
     def _slot(self, kind: str) -> int:
         n = self.ordinals[kind]
@@ -153,6 +154,24 @@ class RecordingInterpreter:
     def __init__(self, inner, recorder: Recorder):
         self.inner, self.recorder = inner, recorder
         self.name = getattr(inner, "name", "provider")
+        self.assist = bool(getattr(inner, "assist", False))   # the gated model reader (interpret.AssistedReader)
+
+    def propose(self, text, payload):
+        """The gated model reader's proposal, recorded once per call slot and replayed after (I20). What is recorded is the
+        PARSED proposal or the error (never the raw text, so a replay never re-runs the parser or the JSON repairer). The
+        responses the first run paid for go to `recorder.paid` (billed with the turn); a replay pays and bills nothing."""
+        slot, key = self.recorder._slot("interpreter"), digest(text)
+        paid: list = []
+
+        def produce():
+            body = dict(self.inner.propose(text, payload))
+            paid.extend(body.pop("responses", []) or [])
+            return body
+        body, reused = self.recorder.store.record_once(self.recorder.request_id, "interpreter", slot, key, produce,
+                                                       lost={"proposal": None, "error": LOST, "repaired": False})
+        if not reused:
+            self.recorder.paid.extend(paid)
+        return body
 
     def interpret(self, text, cands, scope=None):
         from .interpret import ProviderUnavailable

@@ -23,6 +23,7 @@ import json
 import random
 from pathlib import Path
 
+from . import who as WHO
 from . import calendar as cal
 from . import names as N
 from . import project, region as R
@@ -202,7 +203,7 @@ def seed_campaign(brief: dict, seed: str | int, recorded_at: str | None = None) 
             role = rng.choice(["porter", "widow", "apprentice", "drover", "beggar", "scribe", "fiddler", "midwife"])
         full = book.person(city["name"])
         tier = "major" if i < 3 else ("named" if i < 8 else "extra")
-        npc = {"id": nid("NPC"), "type": "npc", "name": full, "short": full.split()[0], "pronoun": rng.choice(["she", "he", "they"]),
+        npc = {"id": nid("NPC"), "type": "npc", "name": full, "short": full.split()[0], "pronoun": WHO.fixed_pronoun(role, rng.choice(["she", "he", "they"])),
                "tier": tier, "role": role, "loc": site["id"], "home_loc": site["id"], "status": "alive", "hp": rng.randint(5, 10),
                "routine": {"day": site["id"], "night": inn["id"] if rng.random() < 0.3 else site["id"]},
                "voice": {"fingerprint": {"sentence_len": rng.choice(["short", "medium", "long"]), "tic": rng.choice(TICS),
@@ -305,7 +306,7 @@ def seed_campaign(brief: dict, seed: str | int, recorded_at: str | None = None) 
         night = next((sites[k] for k in spec["night_sites"] if k in sites), site)
         lo, hi = spec["copper"]
         head = {"id": nid("NPC"), "type": "npc", "name": (full := book.person(city["name"])), "short": full.split()[0],
-                "pronoun": r2.choice(["she", "he", "they"]), "tier": "named", "role": spec["role"], "loc": site["id"],
+                "pronoun": WHO.fixed_pronoun(spec["role"], r2.choice(["she", "he", "they"])), "tier": "named", "role": spec["role"], "loc": site["id"],
                 "home_loc": night["id"], "status": "alive", "hp": r2.randint(6, 10), "routine": {"day": site["id"], "night": night["id"]},
                 "voice": {"fingerprint": {"sentence_len": r2.choice(["short", "medium", "long"]), "tic": r2.choice(TICS),
                                           "whitelist": [r2.choice(lex)["term"]], "sociolect_rate": r2.choice([0.0, 0.3, 0.6])}},
@@ -318,7 +319,7 @@ def seed_campaign(brief: dict, seed: str | int, recorded_at: str | None = None) 
         party = [head]
         for _ in range(r2.randint(*spec["guards"])):
             g_name = book.person(city["name"])
-            party.append({"id": nid("NPC"), "type": "npc", "name": g_name, "short": g_name.split()[0], "pronoun": r2.choice(["she", "he", "they"]),
+            party.append({"id": nid("NPC"), "type": "npc", "name": g_name, "short": g_name.split()[0], "pronoun": WHO.fixed_pronoun(spec["guard_role"], r2.choice(["she", "he", "they"])),
                           "tier": "extra", "role": spec["guard_role"], "guards": head["id"], "loc": site["id"], "home_loc": night["id"],
                           "status": "alive", "hp": r2.randint(9, 12), "routine": dict(head["routine"]),
                           "voice": {"fingerprint": {"sentence_len": "short", "tic": r2.choice(TICS), "whitelist": [r2.choice(lex)["term"]],

@@ -1,0 +1,14 @@
+provider openai-compat  model local  cases 230
+  actor      60/60   100.00%   rule alone 60/60
+  target     78/78   100.00%   rule alone 78/78
+  pronoun    31/31   100.00%   rule alone 31/31
+  multi      17/17   100.00%   rule alone 17/17
+  item       18/18   100.00%   rule alone 18/18
+  ooc        26/26   100.00%   rule alone 26/26
+  all       230/230  100.00%
+model skipped on 204/230 case lines (88.7%); asked on 26 ({'complex': 19, 'unresolved_target': 2, 'deed_as_words': 5})
+replies: 26/26 parsed (26 as sent, 0 repaired), 0 malformed, 0 provider errors
+proposals adopted 6/26; fell back to the rule reading 20/26
+latency ms: mean 8662  p50 7450  max 15976
+tokens in 26457 out 911; cost $0.0000 ($0.000000 per case line)
+verdict changed against the rule reader on 0 lines

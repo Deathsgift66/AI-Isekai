@@ -15,7 +15,7 @@ Expectations (`need`, `forbid`) are tags read from the committed turn (`tags`): 
 `move:<loc>`, `xfer_to:<id>`, `xfer_from:<id>`, `item:<id>`, `ev:<kind>`, `clarify`, `command`; a tag ending in `*`
 matches any. `clar`: True the line must be asked about (or answered as a command), False it must act, None either.
 `@Name` in a tag is the id of a person the case adds (`people`). The example world: Ald (innkeeper, canon pronoun
-they) and Meldte (widow, they) at the inn; Ren the PC carries 20 copper and a cracked phone (ITM-000001).
+they) and Meldte (widow: she since 2026-12-02, when a role word with a sex fixes the pronoun at creation) at the inn; Ren the PC carries 20 copper and a cracked phone (ITM-000001).
 
 The bank is validated by reading: every expectation states what a careful human reader of the line would want, set
 before the engine was measured against it; a note says why where the line could be read two ways.
@@ -263,11 +263,14 @@ C("target", "place", "go to the north gate", need=(f"move:{GATE}",))
 # ---------- pronoun: canon he / she alongside they (new, P0-2) ----------
 BS = (("Bram", "he", "trader"), ("Lisel", "she", "weaver"))
 C("pronoun", "canon", "ask him about the road", need=("target:@Bram",), people=BS)
-C("pronoun", "canon", "ask her about cloth", need=("target:@Lisel",), people=BS)
-C("pronoun", "canon", "give her a copper", need=("xfer_to:@Lisel",), people=BS)
+# 2026-12-02: Meldte the widow is "she", so "her" with Lisel here is two women: asked, never guessed (it was Lisel while
+# the widow was stored "they"; the "him" cases are unchanged)
+C("pronoun", "canon", "ask her about cloth", forbid=("target:@Bram",), clar=True, people=BS)
+C("pronoun", "canon", "give her a copper", forbid=("xfer_to:*",), clar=True, people=BS)
 C("pronoun", "canon", "give him 2 copper", need=("xfer_to:@Bram",), people=BS)
 C("pronoun", "canon", "thank him", need=("target:@Bram",), people=BS, setup=("say hello to Bram",))
-C("pronoun", "canon", "ask her about the town", need=("target:@Lisel",), people=BS, setup=("say hello to Bram",))
+C("pronoun", "canon", "ask her about the town", forbid=("target:@Bram",), clar=True, people=BS, setup=("say hello to Bram",),
+  note="the one last spoken with is a man: 'her' never falls back to him")
 C("pronoun", "two_he", "ask him about the road", forbid=("target:@Bram", "target:@Dov"), clar=True,
   people=(("Bram", "he", "trader"), ("Dov", "he", "carter")), note="two men here and neither spoken to: asked, never guessed")
 C("pronoun", "two_he", "ask him about the road", need=("target:@Dov",), forbid=("target:@Bram",),
@@ -392,17 +395,24 @@ def _person(g, given: str, pron: str, role: str) -> str:
     return e["id"]
 
 
-def run(case: Case) -> dict:
-    """Play one case in a fresh example world; the outcome, its tags and its verdict."""
+def run(case: Case, reader=None, before_line=None, after_line=None) -> dict:
+    """Play one case in a fresh example world; the outcome, its tags and its verdict. `reader`: the model reader the game
+    uses (interpret.AssistedReader); None is the rule reader alone, as in offline play. `before_line(g)` and
+    `after_line(g, request_id)` bracket the case's own line (the model benchmark reads what that line asked and cost)."""
     from runtime import llm, narration as N, turn
     from runtime.tests.test_p01_narration import BRIEF, NOW
     g = turn.Game.create(":memory:", BRIEF, SEED, llm.ScriptedProvider(N.scripted_narrator), now_fn=NOW)
+    g.interpreter = reader
     ids = {f"@{p[0]}": _person(g, *p) for p in case.people}
     sub = lambda xs: tuple(re.sub(r"@\w+", lambda m: ids.get(m.group(0), m.group(0)), x) for x in xs)  # noqa: E731
     for s in case.setup:
         g.play(s)
     s0 = g.store.head()[0]
-    r = g.play(case.line)
+    if before_line is not None:
+        before_line(g)
+    r = g.play(case.line, request_id="case-line")
+    if after_line is not None:
+        after_line(g, "case-line")
     t = tags(g, r, s0)
     c2 = Case(case.cat, case.form, case.line, sub(case.need), sub(case.forbid), case.clar, case.setup, case.people)
     return {"cat": case.cat, "form": case.form, "line": case.line, "setup": list(case.setup), "kind": r.kind,

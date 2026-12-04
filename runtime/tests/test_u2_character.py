@@ -93,8 +93,10 @@ def test_a_played_scene_follows_the_declared_pronouns():
     g = game()
     g.play("/pronouns she/her")
     g.play("/style pov third")
+    shared = any(e.get("pronoun") == "she" for e in g.world().present())   # another "she" here: the narrator names Ren instead
     body = unquoted(" ".join(g.play(t).text for t in ["look around", "walk to the well", "look around", "wait"]))
-    assert re.search(r"\bRen\b", body) and re.search(r"\b(she|her)\b", body, re.I)
+    # 2026-12-02: role pronouns are fixed at creation, so the inn's midwife is "she"; "She can see" would be ambiguous there
+    assert re.search(r"\bRen\b", body) and (shared or re.search(r"\b(she|her)\b", body, re.I))
     assert not re.search(r"\b(they|them|their|he|him|his)\b", body, re.I)
 
 

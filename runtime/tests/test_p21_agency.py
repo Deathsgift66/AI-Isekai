@@ -34,6 +34,7 @@ def test_authority_rejects_pc_events_the_player_did_not_will():
 
 def test_risky_action_asks_first_and_yes_executes():
     g = game()
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
     g.play("talk to the stallholder")
     seq = g.state["seq"]
     r = g.play("I punch the stallholder")
@@ -45,6 +46,7 @@ def test_risky_action_asks_first_and_yes_executes():
 
 def test_anything_else_cancels_and_is_played_instead():
     g = game()
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
     assert g.play("I steal a loaf").kind == "confirm"
     r = g.play("look around")
     assert r.kind == "turn" and g.store.get_meta("pending_confirm") is None

@@ -497,6 +497,10 @@ def _core(plan: dict, idi: dict, moment: str) -> tuple[str, str]:
             forms = [f"{item[:1].upper() + item[1:]} is {p} copper.", f"{p} copper for {item}.", f"{item[:1].upper() + item[1:]}? {p} copper."]
             return _own(forms, idi, "price", moment), "content"
         return _sentence(first_person(say)), "content"
+    gift = _re.match(r"acknowledges the (\d+) (.+)$", say) if act == "acknowledge" else None
+    if gift and A.get("acknowledge_gift"):               # something handed over: thanks, never a bare "I see."
+        thing = gift.group(2).replace("_", " ")
+        return _fill(pick(A["acknowledge_gift"]["_"], "acknowledge_gift"), {"thing": thing}, idi), "content"
     if act == "dont_know":
         body = first_person(say)
         if body.lower().startswith(("i do not remember", "i have heard nothing", "i do not know", "i have no view")):
@@ -636,11 +640,11 @@ def _dress(line: str, kind: str, plan: dict, idi: dict, moment: str) -> str:
         if habit == "trail" and line.endswith("."):
             line = line[:-1] + "..."
         elif habit == "count" and kind == "content":
-            line = "One thing: " + (line if line.startswith("I ") else line[:1].lower() + line[1:])
+            line = "One thing: " + lower_start(line)
         elif habit == "saying" and act in ("small_talk", "acknowledge") and not hostile:
             tail = _own(RZ["asides"]["saying"], idi, "saying", moment)
         elif habit == "we":
-            line = _re.sub(r"\bI'm\b", "we're", _re.sub(r"\bI've\b", "we've", _re.sub(r"\bI\b", "we", _re.sub(r"\bmy\b", "our", _re.sub(r"\bme\b", "us", _re.sub(r"\bmyself\b", "ourselves", line))))))
+            line = _re.sub(r"\bI'm\b", "we're", _re.sub(r"\bI've\b", "we've", _re.sub(r"\bI\b", "we", _re.sub(r"\bI am\b", "we are", _re.sub(r"\bI was\b", "we were", _re.sub(r"\bam I\b", "are we", _re.sub(r"\bmy\b", "our", _re.sub(r"\bme\b", "us", _re.sub(r"\bmyself\b", "ourselves", line)))))))))
             line = _re.sub(r"([.!?] )([a-z])", lambda m: m.group(1) + m.group(2).upper(), line[:1].upper() + line[1:])
     if not tail and idi.get("humour") in ("dry", "warm") and act in ("small_talk", "acknowledge", "answer") and not hostile \
             and _roll(idi, "aside", moment) < R["aside"]:
@@ -650,17 +654,27 @@ def _dress(line: str, kind: str, plan: dict, idi: dict, moment: str) -> str:
         fl = RZ["fillers"][reg]                            # a personal verbal habit: this speaker's own filler
         tail = fl[_h(idi["key"], "filler") % len(fl)]
     if tail:
-        m = _re.search(r"[.!?](?:\s|$)", line)
-        if m and line[m.start()] in ".!" and not line[:m.start()].endswith(("...", ",")):
-            line = f"{line[:m.start()]}, {tail}{line[m.start():]}"
+        m = _re.search(r"[.!?]+(?:\s|$)", line)          # a run of stops is one end: "know..." ends at its first dot, not its last
+        if m and line[m.start()] in ".!" and m.group(0).strip() in (".", "!") and not line[:m.start()].endswith(","):
+            line = f"{line[:m.start()]}, {tail}{line[m.start():]}"   # a line that trails off ("know...") takes no filler, as meant:
+                                                                     # never "would know.., as it were."
     if idi.get("initiative") == "asks" and act in ("small_talk", "greet", "answer") and pol == "open" \
             and not line.endswith("?") and _roll(idi, "ask", moment) < R["question_back"]:
         line = f"{line} {_own(RZ['questions_back'][reg], idi, 'askback', moment)}"
     if opener:
         lower = not opener.endswith(".") and (line.split()[:1] and line.split()[0].lower().strip(",") in _STARTERS
                                               or not _re.match(r"(?:I\b|I'|[A-Z][a-z]+ [A-Z])", line))
-        line = f"{opener} {line[:1].lower() + line[1:] if lower else line}"
+        line = f"{opener} {lower_start(line) if lower else line}"
     return line.strip()
+
+
+_I_FORM = _re.compile(r"I(?:\b|['\u2019](?:m|ve|d|ll|s)\b)")
+
+
+def lower_start(line: str) -> str:
+    """The line with its first letter lowered to follow an opener ("One thing: there's ..."), never the pronoun I in any
+    form ("I", "I've", "I'd", "I'll", "I'm": found cycling games as "One thing: i've no view on that")."""
+    return line if _I_FORM.match(line) else line[:1].lower() + line[1:]
 
 
 _STARTERS = {"that", "this", "the", "there", "it", "what", "who", "where", "when", "why", "how", "if", "but", "and", "so", "not", "no",

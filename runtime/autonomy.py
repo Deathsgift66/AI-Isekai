@@ -14,6 +14,7 @@ from pathlib import Path
 
 from . import calendar as cal
 from . import region as R
+from . import survival as SURV
 
 AU = json.loads((Path(__file__).resolve().parents[1] / "rules" / "autonomy.json").read_text())
 
@@ -69,7 +70,7 @@ def _walk_home(state: dict, region: dict, eid: str, npc: dict, here: str, home: 
         return None                                       # still on the road
     at = arrive if arrive > t0 else t1                    # settled lazily: an arrival overdue is recorded now, as routine moves are
     left = sorted(x["id"] for x in state["entities"].values() if x.get("type") in ("npc", "pc") and x["id"] != eid
-                  and x.get("loc") == npc["loc"] and x.get("status", "alive") == "alive")
+                  and x.get("loc") == npc["loc"] and x.get("status", "alive") == "alive" and not SURV.away_on_road(state, x))
     e = M.ev("move", {"entity": eid, "from": npc["loc"], "to": dest, "mode": "walk"},
              changes=[(eid, "loc", "set", npc["loc"], dest)], participants=[(eid, "actor")] + [(x, "witness") for x in left],
              summary=f"{npc['name']} walks home to {state['entities'].get(home, {}).get('name', 'their town')}"[:160], loc=dest, salience=0)
@@ -229,7 +230,7 @@ def settle(state: dict, region: dict, pc: str, t0: int, t1: int, seed, engaged=(
                 o["at"] = t1
             out += opened
             left = sorted(x["id"] for x in state["entities"].values() if x.get("type") in ("npc", "pc") and x["id"] != eid
-                          and x.get("loc") == npc["loc"] and x.get("status", "alive") == "alive")
+                          and x.get("loc") == npc["loc"] and x.get("status", "alive") == "alive" and not SURV.away_on_road(state, x))
             e = M.ev("move", {"entity": eid, "from": npc["loc"], "to": want, "mode": "walk"},
                      changes=[(eid, "loc", "set", npc["loc"], want)], participants=[(eid, "actor")] + [(x, "witness") for x in left],
                      summary=f"{npc['name']} goes about their day", loc=want, salience=0)

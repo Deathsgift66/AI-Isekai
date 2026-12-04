@@ -373,14 +373,16 @@ def test_lodging_lines_ask_the_host_and_roll_nothing(bases, tmp_path, monkeypatc
 
 # ---------- selling and the stash ----------
 
-def test_selling_goods_to_a_trader_is_asked_and_a_yes_sells(bases, tmp_path, monkeypatch):
+def test_selling_goods_to_a_trader_sells_at_the_traders_bid(bases, tmp_path, monkeypatch):
+    """2026-12-02 (owner: traders buy): a plain sale is made at the trader's bid, as buying is at the asking price; asked
+    ("will you buy ...?") it is still an offer that waits for a yes."""
     dice(monkeypatch, SUCCESS)
     g = scene(bases, tmp_path, "market")
     turn(g, "buy a torch")
     r, kinds, d = turn(g, "I sell a torch to the stallholder")
-    assert "transfer" not in kinds and "roll" not in kinds and r.text.startswith("You offer to sell"), (kinds, r.text)
-    r, kinds, d = turn(g, "yes")
-    assert any(e["kind"] == "transfer" and e["payload"].get("itype") == "torch" and e["payload"]["from"] == g.pc for e in d["events"]), r.text
+    assert "roll" not in kinds and r.text.startswith("You sell"), (kinds, r.text)
+    assert any(e["kind"] == "transfer" and e["payload"].get("itype") == "torch" and e["payload"]["from"] == g.pc
+               for e in g.store.events(1)), r.text
 
 
 @pytest.mark.parametrize("line,verb", [("stash my keepsake in the room", "store"), ("store it in the chest", "store"),

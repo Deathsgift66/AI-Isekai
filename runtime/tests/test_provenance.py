@@ -137,8 +137,7 @@ def test_selling_a_made_thing_links_the_goods_and_the_payment_through_causes():
     play(g, "I buy a rope.")
     play(g, "I craft a snare from the rope.")
     snare = next(k for k, q in g.state["entities"][g.pc]["inventory"].items() if q and g.state["entities"].get(k, {}).get("made_by") == g.pc)
-    play(g, "I sell the snare to the stallholder.")
-    evs = play(g, "yes")
+    evs = play(g, "I sell the snare to the stallholder.")   # 2026-12-02 (owner: traders buy): sold at the trader's bid, no yes needed
     give, pay = [e for e in evs if e["kind"] == "transfer"]
     assert give["payload"]["item"] == snare and pay["payload"]["itype"] == "copper"
     root = evs[0]

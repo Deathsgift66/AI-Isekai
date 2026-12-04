@@ -17,15 +17,28 @@ pip install -r requirements.txt
 python3 -m runtime.play --new runtime/tests/fixtures/brief_example.yaml --seed demo --db /tmp/camp.db --offline
 ```
 
+To have your own Claude or ChatGPT narrate for free (MCP server for Claude Desktop, or copy-and-paste `--relay` for any chat), see [docs/PLAY_WITH_YOUR_AI.md](docs/PLAY_WITH_YOUR_AI.md).
+
+Pay-per-use API narration (Claude, OpenAI, or free local models through Ollama or LM Studio) and online saves (PostgreSQL/Supabase, Turso/libSQL, S3) are covered in the same guide.
+
 To play with a live model narrator, set `ANTHROPIC_API_KEY` and drop `--offline`. Model calls cost money; all cost figures in the docs are estimates.
 
 ## Running the tests
 
 ```bash
-python3 -m pytest -q
+python3 -m pytest -q                                   # everything, one process (hours on one CPU)
+python3 tools/ci_shards.py all --shards 10 -j 4        # everything, 10 shards, 4 at a time (logs in .shard-logs/)
+python3 tools/ci_shards.py run 3 --shards 10           # one shard, as CI runs it
+python3 tools/ci_shards.py list 3 --shards 10          # the files of shard 3
+python3 tools/ci_shards.py check --shards 10           # every test file in exactly one shard, nothing collected twice
 ```
 
-Every test runs offline. The full suite takes around 30 to 45 minutes on one CPU.
+Every test runs offline. The suite is far too long for one CI runner, so CI runs it as 10 shards in parallel
+(`.github/workflows/tests.yml`; the `pytest` job aggregates them and is the single required check). Files are
+assigned deterministically, longest first, from the measured seconds in `tools/test_timings.json`; a new test file is
+picked up automatically (weighted as the median file). After large changes to the suite, refresh the weights with
+`python3 tools/profile_tests.py -j 4` (about an hour). `ISEKAI_SHARDS` sets the default shard count. A single test that
+hangs fails after `ISEKAI_TEST_TIMEOUT` seconds (default 120; CI uses 300; raise it on a loaded machine).
 
 ## Layout
 

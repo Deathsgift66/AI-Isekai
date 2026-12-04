@@ -238,6 +238,7 @@ def test_no_action_form_in_the_corpus_is_ever_said_in_canon():
 
 def test_a_medium_action_form_asks_once_and_yes_does_it():
     g = game("d8med")
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
     seq0 = g.state["seq"]
     r = g.play("I kneel.")
     assert r.kind == "clarify" and "saying it" in r.text and g.state["seq"] == seq0

@@ -71,7 +71,11 @@
    {"id": "ford", "weight": 2, "terrain": ["marsh", "plains", "forest", "hills"], "delay_minutes": 300, "text": "a ford washed out by high water; the way round costs hours"},
    {"id": "wolves", "weight": 2, "terrain": ["forest", "hills", "mountain"], "fatigue": 4, "text": "wolves howling near the camp keep you from sleep"}
   ],
-  "event_chance": 0.35
+  "event_chance": 0.35,
+  "gathering": {"_doc": "Phase 1 travel: food got off the land on the road. A success at the attempt finds a day's food when the stretch allows it: fishing needs water beside the road; hunting and foraging need open country (every road stretch is); the weather named bars it.",
+    "forage": {"needs": null, "barred_weather": ["blizzard", "snow"]},
+    "fish": {"needs": "water", "barred_weather": ["thunderstorm", "blizzard"]},
+    "hunt": {"needs": "wild", "barred_weather": ["thunderstorm", "blizzard", "fog"]}}
  },
  "peoples": {
   "_doc": "Read from the PC's recorded creation traits (character.recorded) when present; a campaign without one uses none of this.",

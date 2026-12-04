@@ -1,0 +1,538 @@
+{
+ "summary": {
+  "reader": "pr7",
+  "model": "granite-4.0-h-micro-Q4_K_M",
+  "score": {
+   "partial": 14,
+   "wrong": 9,
+   "correct": 13
+  },
+  "model_calls": 22,
+  "failed_calls": 0,
+  "mean_call_s": 11.25
+ },
+ "rows": [
+  {
+   "w": "where",
+   "line": "I hide behind the market stalls",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 20.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 19.06,
+     "ok": true,
+     "in": 1084,
+     "out": 55,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I hide behind the market stalls\"\n  ],\n  \"act\": \"steal\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "meet Ald by the gate at dusk",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 13.6,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 13.17,
+     "ok": true,
+     "in": 536,
+     "out": 53,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I go to the Old Wheel.\"\n  ],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "I wait outside the forge until Meldte comes out",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 13.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 12.66,
+     "ok": true,
+     "in": 441,
+     "out": 60,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I wait outside the forge for Meldte to come out\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000010\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "go to wherever Ald went",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 10.9,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.49,
+     "ok": true,
+     "in": 514,
+     "out": 52,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I go to the innkeeper\"\n  ],\n  \"act\": \"move\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "tomorrow morning I head to the graveyard",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 9.9,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.57,
+     "ok": true,
+     "in": 439,
+     "out": 53,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I go to the Neford Graveyard\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [],\n  \"strength\": \"wishing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "after I eat, I go to the bathhouse",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "when",
+   "line": "wait until the market closes, then go to the gate",
+   "score": "wrong",
+   "verdict": "needless clarification",
+   "kind": "clarify",
+   "secs": 13.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 12.78,
+     "ok": true,
+     "in": 442,
+     "out": 74,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I wait at The Old Wheel until the market closes\",\n    \"I go to Neford Gate\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000001\", \"LOC-000003\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "when",
+   "line": "before Ald leaves, give him two copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 14.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 13.63,
+     "ok": true,
+     "in": 517,
+     "out": 85,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I say to Ald Bostead, \\\"Hello, Ald. I wish to give you two copper for my troubles.\\\"\"\n  ],\n  \"act\": \"give\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\",\n  \"amount\": 2,\n  \"unknown\": [\"two copper\"]\n}"
+    }
+   ]
+  },
+  {
+   "w": "why",
+   "line": "I give Ald two copper so he keeps quiet about me",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "I go to the forge to buy a knife",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "ask Ald about the graveyard because I heard screams there",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 12.4,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 11.96,
+     "ok": true,
+     "in": 518,
+     "out": 70,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I say to Ald Bostead, \\\"I heard screams in the graveyard. What do you know about it?\\\"\"\n  ],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "how",
+   "line": "I quietly slip two copper into Ald's hand",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I pry open the chest with my knife",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "clarify",
+   "secs": 10.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.7,
+     "ok": true,
+     "in": 435,
+     "out": 59,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I try to pry open the chest with my knife\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "how",
+   "line": "carefully I walk to the gate, keeping to the shadows",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "Ald gave me a coin yesterday, didn't he?",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.5,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 11.07,
+     "ok": true,
+     "in": 516,
+     "out": 53,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I ask Ald if they gave you a coin yesterday.\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "who",
+   "line": "tell Meldte that Ald stole her ring",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 12.5,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 12.12,
+     "ok": true,
+     "in": 437,
+     "out": 67,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I say to the innkeeper, \\\"Tell Meldte that Ald stole her ring.\\\"\"\n  ],\n  \"act\": \"talk\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "who",
+   "line": "the old smith told me to come back later, so I leave",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "I let Meldte go first and follow her to the market",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 10.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.73,
+     "ok": true,
+     "in": 440,
+     "out": 53,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I follow Meldte to the market\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [],\n  \"strength\": \"wishing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "what",
+   "line": "give Ald the cheaper of my two coins",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "what",
+   "line": "hand him the thing I bought earlier",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 10.9,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.51,
+     "ok": true,
+     "in": 513,
+     "out": 55,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I hand the cracked phone to Ald.\"\n  ],\n  \"act\": \"give\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "I ask Ald what he saw at the gate last night",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.2,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.78,
+     "ok": true,
+     "in": 516,
+     "out": 59,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I ask Ald what he saw at the gate last night\"\n  ],\n  \"act\": \"steal\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "where",
+   "line": "I sit down at the table by the fire",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "where",
+   "line": "I walk over to the gate and wait there",
+   "score": "wrong",
+   "verdict": "wrong action",
+   "kind": "turn",
+   "secs": 9.8,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.47,
+     "ok": true,
+     "in": 436,
+     "out": 55,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I stand at the North Gate, waiting\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "condition",
+   "line": "once Meldte has gone, I give Ald three copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "when",
+   "line": "at noon I go to the market",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 9.8,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.42,
+     "ok": true,
+     "in": 435,
+     "out": 52,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I go to Neford Market\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [],\n  \"strength\": \"wishing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "why",
+   "line": "I head to the market to sell my phone",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "why",
+   "line": "I give Meldte a copper because she looks hungry",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I slowly walk to the graveyard",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "how",
+   "line": "I give Meldte one copper with a smile",
+   "score": "partial",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 0.3,
+   "calls": []
+  },
+  {
+   "w": "who",
+   "line": "Meldte says Ald cheated her",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.1,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.72,
+     "ok": true,
+     "in": 434,
+     "out": 62,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I say to the innkeeper, \\\"Ald cheated me.\\\"\"\n  ],\n  \"act\": \"move\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"wishing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "what",
+   "line": "I give Ald the shiny thing in my pocket",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 0.4,
+   "calls": []
+  },
+  {
+   "w": "condition",
+   "line": "if Ald is honest, I pay him two copper",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 10.4,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.95,
+     "ok": true,
+     "in": 516,
+     "out": 51,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I pay Ald two copper.\"\n  ],\n  \"act\": \"buy\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "condition",
+   "line": "unless the gate is shut, I go to the gate",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 9.0,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 8.68,
+     "ok": true,
+     "in": 439,
+     "out": 49,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I go to the North Gate\"\n  ],\n  \"act\": \"wait\",\n  \"targets\": [],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "I ask Meldte where the forge is",
+   "score": "wrong",
+   "verdict": "wrong referent",
+   "kind": "turn",
+   "secs": 10.3,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 9.93,
+     "ok": true,
+     "in": 436,
+     "out": 58,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I ask the innkeeper where the forge is\"\n  ],\n  \"act\": \"steal\",\n  \"targets\": [\"NPC-000010\"],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "question",
+   "line": "who runs the forge, Ald?",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.6,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 11.14,
+     "ok": true,
+     "in": 512,
+     "out": 53,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I ask Ald Bostead who runs the forge.\"\n  ],\n  \"act\": \"steal\",\n  \"targets\": [],\n  \"strength\": \"trying\"\n}"
+    }
+   ]
+  },
+  {
+   "w": "coordination",
+   "line": "I pay Ald two copper and head out to the market",
+   "score": "correct",
+   "verdict": "correct",
+   "kind": "turn",
+   "secs": 11.4,
+   "calls": [
+    {
+     "purpose": "interpret",
+     "s": 10.99,
+     "ok": true,
+     "in": 516,
+     "out": 67,
+     "text": "{\n  \"mode\": \"game\",\n  \"lines\": [\n    \"I pay Ald two copper.\",\n    \"I head out to the market\"\n  ],\n  \"act\": \"buy\",\n  \"targets\": [\"NPC-000001\"],\n  \"strength\": \"doing\",\n  \"amount\": 2\n}"
+    }
+   ]
+  }
+ ]
+}

@@ -133,7 +133,7 @@ Act classification (10 cases); introduction writes `names_known` and verbatim ut
 | --- | --- | --- |
 | Rule-based act classification misreads subtle speech | Unknowns fall to small talk, never to invented facts; phase 10 adds a model fallback for ambiguous input | Real |
 | Plans feel mechanical in live prose | The model words the plan in the character's voice; blind evaluation needed | Unknown |
-| Topic substring matching misses paraphrases of secrets | Two distinctive words required; phase 8 recall adds FTS matching | Real |
+| Topic substring matching misses paraphrases of secrets | Two words required, compared by word family (`leak_concepts`); the prompt gate keeps a secret the speaker or the PC lacks out of the plan and the narrator's prompt (12 section 16a); paraphrase detection after generation stays partial | Real, reduced |
 
 ## 17-18. Roadmap and acceptance
 

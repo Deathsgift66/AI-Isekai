@@ -60,8 +60,12 @@ def test_carried_bread_is_eaten_through_a_consume_and_nothing_is_free():
     g.play("I wait 12 hours")
     go(g, "market")
     s0 = g.state["seq"]
-    g.play("I eat bread")                                       # none carried: nothing eaten, nothing recorded as a meal
-    assert not events_of(g, s0, "consume") and rec(g)["fed_stage"] == "peckish"
+    coin = g.state["entities"][g.pc]["inventory"].get("copper", 0)
+    g.play("I eat bread")                                       # none carried: never a free meal. Owner direction 2026-12-01 (no
+    eaten = events_of(g, s0, "consume")                         # "said or done?"): at a stall it is bought and eaten, paid for
+    assert not eaten or g.state["entities"][g.pc]["inventory"].get("copper", 0) < coin
+    if eaten:                                                   # the rest of the test starts from a body not yet fed by this test
+        g = make("b47", "realism"); g.play("I wait 12 hours"); g.play("I wait 12 hours"); go(g, "market")
     g.play("I buy a loaf of bread")
     assert g.state["entities"][g.pc]["inventory"].get("bread") == 1 and rec(g)["fed_stage"] == "peckish"   # bought is not eaten
     s1 = g.state["seq"]

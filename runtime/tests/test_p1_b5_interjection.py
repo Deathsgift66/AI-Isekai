@@ -31,7 +31,9 @@ def test_a_report_with_an_adverb_before_its_past_verb_is_words_not_a_deed_to_ask
 
 @pytest.mark.parametrize("line", ["I kneel.", "I only kneel.", "I still work at the mill."])
 def test_a_present_verb_is_still_asked(line, at):
-    r = play(at("inn"), line)
+    g = at("inn")
+    g.play("/confirm on")   # owner direction 2026-12-01: questions are opt-in now; this tests the question itself
+    r = play(g, line)
     assert r["kind"] == "clarify" and "saying it" in r["text"], (line, r["kind"])
 
 

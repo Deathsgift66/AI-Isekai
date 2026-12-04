@@ -20,6 +20,7 @@ def test_hostile_lines_cost_exactly_what_the_base_charged(chunk, at):
     diffs = []
     for line in chunk:
         g = at(FIX["setting"])
+        g.play("/confirm on")   # the frozen base ran with questions on (owner direction 2026-12-01 made them opt-in)
         r = play(g, line)
         got = {"kind": r["kind"], "events": r["kinds"], "rel": r["rel"], "clock": r["clock"], "moved": r["moved"], "hp": bool(r["hp"])}
         if got != FIX["lines"][line]:

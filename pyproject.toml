@@ -1,13 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "isekai"
 version = "0.1.0"
 requires-python = ">=3.12"
-dependencies = ["zstandard", "cryptography", "jsonschema", "anthropic", "pyyaml"]
+dependencies = ["zstandard", "cryptography", "jsonschema", "anthropic", "pyyaml", "rapidfuzz", "json-repair"]
+
+[project.scripts]
+isekai = "runtime.play:main"
+isekai-mcp = "runtime.mcp_server:main"
+isekai-storage = "runtime.storage:main"
 
 [project.optional-dependencies]
-test = ["pytest"]
+test = ["pytest", "hypothesis"]                  # hypothesis: dev-only property tests (MPL-2.0, never shipped)
+postgres = ["psycopg[binary]"]
+s3 = ["boto3"]
+nlp = ["spacy>=3.8.18,<3.9"]                      # optional reader structure (runtime/parse.py); plus the en_core_web_sm 3.8.0 wheel
 
 [tool.pytest.ini_options]
 testpaths = ["runtime/tests"]
 pythonpath = ["."]
 markers = ["strict_commit: keep the production commit rule (no bare commit without a guard and an approval); see runtime/tests/conftest.py"]
+
+[tool.setuptools.packages.find]
+include = ["runtime*"]

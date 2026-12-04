@@ -3859,7 +3859,8 @@ def _pc_actor(e: dict, pc) -> bool:
 
 _KNOWN_REF_FIELDS = {"id", "parent", "parents", "loc", "home_loc", "faction", "participants", "site", "owner", "kin_of", "master", "guardian", "heir", "holder",
                      "employer", "target", "origin", "location", "place", "home", "work", "workplace", "children", "siblings", "grandchildren", "grandparents", "household",
-                     "kin", "relatives", "apprentice", "apprentices", "mentor", "pupils", "heirs", "dependents", "descendants", "ancestors", "staff", "tenants"}
+                     "kin", "relatives", "apprentice", "apprentices", "mentor", "pupils", "heirs", "dependents", "descendants", "ancestors", "staff", "tenants",
+                     "guards"}                           # a bodyguard's charge (theft retinues): work, never a romance
 _ROMANTIC_WORDING = re.compile(r"\b(?:marry|marries|married|marriage|wed|weds|wedding|betroth\w*|bride|groom|husband|wife|spouse|lover|lovers|sweetheart|"
                                r"court|courts|courting|courtship|romance|romantic|romantically|kiss\w*|bed|bedding|sleep with|sleeps with|lie with|lies with|intimate|"
                                r"intimately|sexual\w*|seduc\w*|paramour|mistress|concubine|consort|mate|mating|fianc\w*|engaged|devoted to be mine|be mine)\b")

@@ -27,19 +27,24 @@ DAYPART_START = {"dawn": 300, "morning": 420, "midday": 720, "noon": 720, "after
 # A courtesy or a mood shown without words (CRED-07): it is the PC's own action, not an attempt, so it rolls nothing.
 GESTURE_RE = (r"^(?:i\s+)?(?:nod|smile|wave|bow|curtsy|curtsey|shrug|frown|grin|salute|wink|sigh|chuckle|laugh|tip\s+my\s+(?:hat|cap)|"
               r"dip\s+my\s+head|incline\s+my\s+head)\b(?:\s+(?:to|at|toward|towards|in|with|politely|warmly|slowly|slightly|curtly|briefly|"
-              r"sadly|wearily|and|back|once|again)\b.*)?[.!]?$")
+              r"sadly|wearily|and|back|once|again)\b.*)?[.!]?$"
+              r"|^(?:i\s+)?salute\s+(?!to\b|at\b)[a-z][\w' -]*[.!]?$")      # "salute the innkeeper": a courtesy with its object (what, 2026-12-03)
 
 VERBS = [  # (verb, regex on the lowercased text without quotes); first match wins
-    ("inventory", r"^(?:i\s+)?(?:check|look\s+at|look\s+in|go\s+through|empty)?\s*(?:my\s+)?(?:inventory|pockets|pack|bag|belongings)\b|^inv$|^i$"),
+    ("inventory", r"^(?:i\s+)?(?:check|look\s+at|look\s+in|go\s+through|empty)?\s*(?:my\s+)?(?:inventory|pockets|pack|bag|belongings)\b|^inv$|^i$|"
+                  r"^(?:i\s+)?(?:check|look\s+in|look\s+through|go\s+through|empty)\s+(?:my\s+)?(?:pocket|purse|pouch|satchel|wallet|knapsack|rucksack|backpack|things|stuff|gear)\b"),
     ("wait", r"^(?:i\s+)?(?:wait|rest|sit|sleep|nap|linger|pass\s+(?:the\s+)?time|stay)\b"),
     ("store", r"^(?:i\s+)?(?:store|stash|stow|leave|put\s+away|put|keep)\b.*\b(?:in|into|inside)\s+(?:my\s+|the\s+)?(?:room|stash|chest)\b"),
     ("retrieve", r"^(?:i\s+)?(?:take|retrieve|get|fetch|collect)\b.*\b(?:from|out\s+of)\s+(?:my\s+|the\s+)?(?:room|stash|chest)\b"),
-    ("buy", r"^(?:i\s+)?(?:buy|purchase|order)\b"),
-    ("give", r"^(?:i\s+)?(?:give|hand|pay|offer(?!\s+(?:to\s+(?!the\b|him\b|her\b|them\b)|my\s+(?:help|services|labou?r|hands?)\b))|tip|repay)\b"),
-    ("move", r"^(?:i\s+)?(?:go|walk|head|travel|return|run|ride|enter|leave|visit|make\s+my\s+way|set\s+off|move)\b"),
+    ("drop", r"^(?:i\s+)?(?:just\s+)?(?:drop|discard|throw\s+away|toss\s+(?:away|aside)|put\s+down|set\s+down|lay\s+down|ditch|dump|get\s+rid\s+of)"
+             r"(?=\s+(?:my|the|a|an|some|this|that|these|those|\d+|one|two|three|four|five)\b)"),
+    ("buy", r"^(?:i\s+)?(?:buy|purchase|order(?!\s+(?:\w+\s+){1,4}?to\s+(?!go\b)[a-z]))\b"),   # "order the crier to sit down" is a command, not a purchase
+    ("give", r"^(?:i\s+)?(?:give|hand|pay|offer(?!\s+(?:to\s+(?!the\b|him\b|her\b|them\b)|my\s+(?:help|services|labou?r|hands?)\b))|tip(?!\s+(?:my|his|her|your|one's)\s+(?:hat|cap)\b)|repay)\b"),
+    ("move", r"^(?:i\s+)?(?:go|walk|head|travel|return|run|ride|enter|leave|visit|make\s+my\s+way|set\s+off|move|seek\s+out|track\s+down)\b"),
     ("look", r"^(?:i\s+)?(?:look|examine|inspect|observe|study|survey|watch|peer|glance|read)\b(?!\s+for)|^l$"),
     ("gesture", GESTURE_RE),
-    ("talk", r"^(?:i\s+)?(?:say|ask|tell|talk|speak|greet|call|reply|answer|shout|whisper|chat|introduce|thank|hail|apologi[sz]e|bid)\b"),
+    ("talk", r"^(?:i\s+)?(?:say|ask|tell|talk|speak|greet|call|reply|answer|shout|whisper|chat|introduce|thank|hail|apologi[sz]e|bid|"
+             r"insult|mock|taunt|tease|berate|scold|jeer\s+at|curse\s+at|swear\s+at|warn|yell|holler|bellow)\b"),   # a described speech act (what, 2026-12-03)
 ]
 
 
@@ -98,6 +103,8 @@ class Scope:
     quoted: str | None = None                          # the goods a price was just asked and answered for by `partner` (P1-B2b)
     veto: str | None = None                            # phase 62: set while a line is read again as words because its act is not committed
     sites_elsewhere: list = field(default_factory=list)  # sites of other settlements (World.sites_elsewhere): an exact name is a journey
+    loose: list = field(default_factory=list)          # the PC's own things set down here (2026-12-02): "pick up the photograph"
+    items: list = field(default_factory=list)          # the PC's own item entities, carried: "drop the photograph"
 
 
 ARTICLES = {"the", "a", "an"}
@@ -180,6 +187,20 @@ _CLOCK_RE = re.compile(r"\b(?:until|till|til|'til|for|at)\s+(\d{1,2})(?::(\d{2})
 _NEXT_DAY_RE = re.compile(r"\b(?:until|till|til|for)\s+(?:the\s+)?(?:tomorrow|next\s+day|next\s+morning)\b")
 
 
+_TEENS = {"eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16, "seventeen": 17,
+          "eighteen": 18, "nineteen": 19}
+_TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+_UNITS = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9}
+
+
+def _spelled_numbers(text: str) -> str:
+    """Spelled durations as digits ("forty-five minutes" -> "45 minutes", "a quarter of an hour" -> "15 minutes")."""
+    text = re.sub(r"\bthree[\s-]+quarters?\s+(?:of\s+)?an?\s+hour\b", "45 minutes", text)
+    text = re.sub(r"\b(?:a\s+)?quarter\s+(?:of\s+)?an?\s+hour\b|\ba\s+quarter[\s-]hour\b", "15 minutes", text)
+    text = re.sub(rf"\b({'|'.join(_TENS)})[\s-]+({'|'.join(_UNITS)})\b", lambda m: str(_TENS[m.group(1)] + _UNITS[m.group(2)]), text)
+    return re.sub(rf"\b({'|'.join(list(_TEENS) + list(_TENS))})\b", lambda m: str({**_TEENS, **_TENS}[m.group(1)]), text)
+
+
 def _duration(text: str) -> tuple[int | None, str | None]:
     m = _CLOCK_RE.search(text)
     if m and (m.group(2) or m.group(3)):                  # "until 9 pm", "till 10 o'clock", "until 21:30"
@@ -196,6 +217,11 @@ def _duration(text: str) -> tuple[int | None, str | None]:
     if re.search(r"\b(?:forever|for ages|an age|a long time|indefinitely)\b", text):
         return UNIT_MIN["year"], None                     # as long as a wait can be: the engine's own cap and its message apply
     text = re.sub(r"\ba\s+couple\s+(?:of\s+)?", "two ", text)
+    text = _spelled_numbers(text)                         # "forty-five", "fifteen", "a quarter of an hour", "1.5"
+    m = re.search(r"\b(\d+\.\d+)\s*(hours?|hrs?|h|minutes?|mins?|days?)\b", text)
+    if m:
+        unit = "hour" if m.group(2) in ("hr", "hrs", "h") else m.group(2)
+        return int(round(float(m.group(1)) * UNIT_MIN[unit])), None
     m = re.search(r"\b(\d+|a|an|one|two|three|four|five|six|seven|eight|nine|ten|twenty|half an?|few)(\s+and\s+a\s+half)?\s*(minutes?|mins?|hours?|hrs?|h|days?|weeks?|months?|years?)(\s+and\s+a\s+half)?\b", text)
     if m:
         n = m.group(1)
@@ -210,6 +236,9 @@ def _duration(text: str) -> tuple[int | None, str | None]:
         return None, "?"                                  # "until the crowd thins": asked, never ten minutes
     if re.search(r"\bnight\b", text):
         return None, "morning"
+    m = re.search(r"\b(?:a\s+(short|little|good|long)?\s*while|a\s+bit|some\s+time)\b", text)
+    if m and not re.search(r"\bsleep\b", text):         # "rest for a while": half an hour; a short one a quarter, a good one an hour
+        return {"short": 15, "little": 15, "good": 60, "long": 120}.get(m.group(1) or "", 30), None
     if re.search(r"\bsleep\b", text):
         return None, "sleep"                              # the night by night, a nap by day (mechanics._wait)
     return 10, None
@@ -826,6 +855,111 @@ def interjection(text: str) -> bool:
     return all(w in allowed for w in ws) and any(w in J["words"] for w in ws)
 
 
+# Verbs players type as bare commands ("explore", "cast fireball"); read as the PC's deed, as "I <verb> ..." would be.
+# Verbs of saying are left out: "yell hello" stays speech.
+_COMMAND_VERBS = frozenset("""explore sell cast rob attack hit kill fight punch kick stab shoot hunt fish dig build plant
+    train practice practise study meditate pray sing dance read write draw cook bake brew craft forge sew mend fix repair
+    climb swim hide sneak crawl jump run flee chase follow track become transform summon teleport fly use equip wear
+    open close unlock light burn break smash pick grab take drop push pull throw catch eat drink taste smell touch hug
+    pet feed tame ride mount sharpen clean wash sweep carry lift search investigate examine inspect set steal loot
+    pickpocket burgle slay smite conquer destroy""".split())
+
+
+def bare_command(text: str) -> bool:
+    """An unquoted line with no subject that starts with a command verb ("rob the bank", "explore")."""
+    t = (text or "").strip()
+    if not t or QUOTE_RE.search(t) or t.endswith("?"):
+        return False
+    if "," in t or re.search(r"(?i)\b(?:for me|please|would you|will you|someone|anyone|somebody|everyone)\b", t):
+        return False                                     # aimed at a listener ("Pick the lock, lad.", "for me"): words
+    ws = _norm(t).split()
+    return bool(ws) and ws[0] in _COMMAND_VERBS
+
+
+_ALL_MONEY = re.compile(r"(?i)\ball (?:of )?(?:my|the) (?:money|coins?|coppers?|cash)\b")
+
+
+_EXPLORE = re.compile(r"(?i)^\s*(?:i\s+)?(?:explore|expolre|exlpore|explroe|wander(?:\s+around)?|look\s+around\s+(?:the\s+)?(?:town|area|city|village))"
+                      r"(?:\s+(?:around|here|the\s+(?:place|area|town|room)))?\s*[.!]*\s*$")
+
+
+def plain_explore(text: str) -> str:
+    """"explore", "wander around": what the engine does for them, a look around (else the line unchanged)."""
+    return "look around" if _EXPLORE.match(text or "") else text
+
+
+_EVERYDAY = (r"(?:look|glance|peer|examine|study|search|wave|wink|bow|nod|smile|grin|salute|tip\s+my|shrug|curtsy|stretch|yawn|drop|discard|"
+             r"throw\s+away|put\s+down|set\s+down|go|walk|head|travel|buy|purchase|order|eat|drink|chug|sip|devour|munch|nibble|gulp|swig|"
+             r"take\s+a\s+(?:bite|sip|swig)|have\s+a\s+(?:bite|sip|drink)|ask|sell|sit|stand|rest|wait|"
+             r"check|count|leave)\b")    # deeds no roll decides: trying is doing, and "I'll" is now (2026-12-03)
+_PLAIN_TRY = re.compile(r"(?i)^(\s*i\s+)(?:just\s+)?(?:try(?:\s+and|\s+to)|attempt\s+to)\s+(?=" + _EVERYDAY +
+                        r"|(?:tell|ask|warn|insult|mock|taunt|tease|greet|thank|shout|yell)\b)")   # trying to tell someone is telling them
+_PLAIN_LEAD = re.compile(r"(?i)^(\s*i)(?:'ll\s+just|\s+will\s+just|'ll|\s+will|\s+shall)\s+(?=" + _EVERYDAY + r")|^(\s*i)\s+just\s+(?=" + _EVERYDAY + r"|sell\b|use\b)")
+_LATER = re.compile(r"(?i)\b(?:tonight|tomorrow|later|soon|someday|sometime|eventually|one\s+day|next|when|whenever|after|before|if|unless|"
+                    r"maybe|perhaps|might|not|never|n't|you|your|until|till)\b")
+
+
+_SPEECH_HEAD = re.compile(r"(?i)(?:insult|tell|warn|ask|yell|shout|order|threaten|promise|say|thank|greet|apologi[sz]e|beg|curse|swear|call|"
+                          r"mock|praise|compliment|pay|owe|explain|admit|confess|lie|answer|reply|argue|demand|insist)\b")
+
+
+_PLAIN_PHRASES = [(re.compile(r"(?i)^(\s*i)(?:\s+(?:want|wish|would\s+like|mean)\s+to|'d\s+like\s+to|'ll|\s+will)\s+(?![^.!?]*\b(?:on|against|at|tonight|tomorrow|later|soon|someday|sometime|eventually|next|when|whenever|after|before|if|unless|"
+                              r"maybe|perhaps|might|not|never|you|your|until|till)\b)"
+                              r"(?=(?:craft|fashion|build|whittle|carve|use|make\s+use\s+of|make\s+(?:a|an|some)\s+(?!(?:deal|offer|promise|wish|point|fuss|scene|joke|bet|"
+                              r"toast|speech|request|plan|decision|choice|mistake|move|call|sound|noise|face|friend|living|stand|break|run|bargain|trade|note|habit|difference|"
+                              r"effort|attempt|start|sale|purchase|threat|claim|complaint|confession|apology|argument|announcement|comment|remark|suggestion|visit|trip|"
+                              r"journey|pass|grab|dash|case|show|name|fortune|killing|go|start|stop|exit|entrance|appearance|living|fool|spectacle)\b))(?:\s+(?:a|an|my|the|some))?\b)"),
+                   r"\1 "),                                                                             # "I want to fashion a net": making or using one's own is done (what, 2026-12-03)
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)make\s+use\s+of\b"), r"\1use"),                      # "make use of my torch"
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)(?:take\s+stock\s+of|go\s+through|look\s+through|rummage\s+through)\s+"
+                              r"(?:what\s+i(?:'m|\s+am)\s+carrying|what\s+i\s+(?:have|carry)|my\s+(?:things|belongings|pack|bag|gear|stuff|pockets))\b"),
+                   r"\1check my belongings"),
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?(?:(?:want|wish|mean)\s+to\s+)?)(?:elbow|push|shoulder|squeeze|shove|weave|thread|pick|force|wind|find)\s+(my|our)\s+way\b"),
+                   r"\1make \2 way"),                                                                  # "elbow my way to the bar" (what, 2026-12-03)
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?(?:(?:want|wish|mean)\s+to\s+)?)(?:make\s+(?:my|our)\s+way|set\s+off|set\s+out|head)\s+"
+                              r"(?:to|towards?|for|over\s+to)\s+(?!(?:the\s+)?(?:door|exit|window|stairs|counter|bar|hills)\b)(?=\S)"), r"\1go to "),                          # "make my way to the arena", "set off for X"
+                  (re.compile(r"(?i)^\s*(?:i\s+)?(?:exit|head\s+out|step\s+out(?:side)?|go\s+out)\s*[.!]*\s*$"), "go outside"),
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)(steel|brace|calm|settle|steady|collect|gather)\s+(?:my|our)\s+(?:nerves?|resolve|wits|courage|thoughts|self)\b"),
+                   r"\1\2 myself"),                                                                    # "steel my nerves": the PC composes themself
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)steel\s+(?=(?:\S+\s+){1,5}?from\b)"), r"\1steal "),                          # "steel an arrow from the smith"
+                  (re.compile(r"(?i)^\s*(threaten|warn|promise|swear|vow)\b"), lambda m: "I " + m.group(1).lower()),                   # "Threaten to punch X": a threat is words
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)give\s+((?:the\s+|my\s+)?(?:(?!\d|and\b|with\b|copper\b|silver\b|gold\b|coins?\b)[a-z'-]+\s+){1,4}?)an?\s+"
+                              r"(nod|wink|smile|bow|wave|grin|shrug|salute)\s*([.!]*)\s*$"),
+                   lambda m: f"{m.group(1)}{m.group(3)} at {m.group(2).strip()}{m.group(4)}"),   # "give Nome a nod" (never "... 3 copper and a nod")
+                  (re.compile(r"(?i)^\s*(?:what(?:'s|\s+is)\s+in|what\s+do\s+i\s+have\s+in)\s+my\s+(?:pack|pockets?|bag|purse|pouch|satchel)\s*\?*\s*$"),
+                   "check my belongings"),
+                  (re.compile(r"(?i)^(\s*(?:i\s+)?)(?:list|show|inspect|count\s+up|review)\s+(?:my|all\s+my)\s+(?:belongings|things|stuff|gear|inventory|possessions|items)\b"),
+                   r"\1check my belongings"),
+                  (re.compile(r"(?i)\b(munch|nibble|chew|chomp)\s+on\b"), r"\1"),                                 # "munch on my bread"
+                  (re.compile(r"(?i)\b(gulp|guzzle|chug|swig)\s+down\b"), r"\1")]                   # "gulp down the ale"
+
+
+def plain_lead(text: str) -> str:
+    """The deed itself when its lead word changes nothing about it (what, 2026-12-03): "I try to wave" is a wave (an
+    everyday act no roll decides), "I'll search the room" and "I just stretch" are the search and the stretch. A later
+    time, a condition, a hedge or words to someone ("I'll pay you tomorrow") keep the line as typed; quoted words never change."""
+    if not text or QUOTE_RE.search(text):
+        return text
+    t = _PLAIN_TRY.sub(r"\1", text, count=1)
+    for rx, rep in _PLAIN_PHRASES:
+        t = rx.sub(rep, t, count=1)
+    t = re.sub(r"(?i)^(\s*(?:i\s+)?)(?:want|wish|would\s+like|'d\s+like|mean)\s+to\s+(?=sell\b)", r"\1", t)   # a sale is only an offer: the buyer decides
+    m = re.match(r"(?i)^(\s*(?:i\s+)?(?:just\s+)?)sell\s+(?!my\b|the\s+\w+\s+to\b)(.+?)\s+(my\s+.+?)\s*([.!?]*)\s*$", t)
+    if m and not re.search(r"\b(?:for|to|at)\b", m.group(2)):
+        t = f"{m.group(1)}sell {m.group(3)} to {m.group(2)}{m.group(4)}"      # "sell the crier my bread": the goods, then the buyer
+    m = _PLAIN_LEAD.match(t)
+    if m and not _LATER.search(t[m.end():]) and not _SPEECH_HEAD.match(t[m.end():]):
+        t = (m.group(1) or m.group(2)) + " " + t[m.end():]
+    return t
+
+
+def all_money(text: str, held: int) -> str:
+    """"give him all my money" as the sum the PC holds ("give him 20 copper"); unchanged with no coin or no such words."""
+    if not held or QUOTE_RE.search(text or "") or not re.match(r"(?i)\s*(?:i\s+)?(?:give|hand|pay|offer|tip)\b", text or ""):
+        return text
+    return _ALL_MONEY.sub(f"{held} copper", text)
+
+
 def first_person_unknown(text: str) -> bool:
     """'I <verb> ...' with a verb the rules do not execute: said or done? Only the player can tell (speech_or_action).
     Auxiliaries, negations, contractions ("I'm", "I'd"), past reports ("I walked") and verbs of saying are speech."""
@@ -1111,7 +1245,8 @@ def _frames(sents: list[str]) -> str:
             return "a topic question about the speaker"
         if s.rstrip().endswith("?") and set(pw) & (au["quantifiers"] | {"everyone", "everybody", "anyone", "anybody", "nobody"}):
             return "a question about everyone"
-        if s.rstrip().endswith("?") and any(pw[k:k + 2] in (["do", "i"], ["does", "one"]) for k in range(len(pw))):
+        if s.rstrip().endswith("?") and any(pw[k:k + 2] in (["do", "i"], ["does", "one"]) for k in range(len(pw))) \
+                and not (everyday(s) is not None and everyday(s).verb == "inventory"):   # "what do I have?": the PC's own pack
             return "a question about what the speaker does"   # "What do I do? I gut fish.": what the PC does in general
         if pw[:2] in (["i", "am"],) and pw[2:3] in (["a"], ["an"]) and len(pw) <= 6:
             return "an identity told"                     # "I'm a cooper. I hoop barrels.": who the PC is, not a deed now
@@ -1133,13 +1268,17 @@ def _frames(sents: list[str]) -> str:
                 return f"a time other than now ({w} ...)"
             if w in ("at", "in", "on", "by", "of") and not (w == "of" and pw[k - 1:k] == ["rest"]) and any(x in au["time_all"] for x in nxt[:3]) and \
                     all(x in _DETS or x in ("first", "early", "late", "every", "single") for x in nxt[:next(j for j, x in enumerate(nxt) if x in au["time_all"])]):
-                return f"a time other than now ({w} ...)"
+                j_ = k + 1 + next(j for j, x in enumerate(nxt) if x in au["time_all"])
+                after_ = pw[j_ + 1:j_ + 2]
+                if not (after_ and re.fullmatch(r"[a-z]{3,}", after_[0]) and after_[0] not in au["time_all"]
+                        and after_[0] not in ("and", "then", "when", "while", "before", "after", "until", "till", "or", "but", "so", "with", "for", "to")):
+                    return f"a time other than now ({w} ...)"   # "at the night watchman": a time word naming a person or thing is no time
             if w in au["time_all"] and w.endswith("s") and w not in ("times", "chances", "hours", "minutes"):
                 return f"habitual ({w})"
             if w in au["aspect_past"] and not (w == "once" and pw[k - 1:k] == ["at"]):
                 return f"past aspect ({w})"
-            if w in au["habit_nouns"]:
-                return f"habit or occupation ({w})"
+            if w in au["habit_nouns"] and not (k == 1 and pw[0] == "i" and w in ("practice", "practise")):
+                return f"habit or occupation ({w})"     # "I practice my sword" is the verb, a drill now; "in practice", "my practice" are not
             if w == "for" and nxt and (nxt[0] in au["occupation_for"] or (nxt[0] in _DETS and nxt[1:2] and nxt[1] in au["occupation_for"])):
                 return "occupation (for ...)"
             if w in ("like", "as") and not (w == "as" and (pw[k - 1:k] == ["well"] or re.search(r"\d|copper|silver|gold|coin", " ".join(pw[:k])))) and nxt and (nxt[0] in au["people"] or nxt[0] in au["quantifiers"]
@@ -1212,6 +1351,9 @@ def _np_class(np: list[str], scope) -> str:
         return "own"
     if head in ("you", "yourself", "ye", "thee") or det in ("your", "thy", "thine") or "your" in np:
         return "listener"
+    if len(np) == 1 and head == "them" and scope is not None and (getattr(scope, "focus", None) or {}).get("them") in {
+            p.get("id") for p in (getattr(scope, "present", None) or []) if isinstance(p, dict)}:
+        return "here"                                     # "pickpocket them" just after speaking with someone here: that person (what, 2026-12-03)
     if len(np) == 1 and head in au["pronoun_anaphors"]:
         return "anaphor"
     if len(np) == 1 and head in ("him", "her"):
@@ -1320,6 +1462,8 @@ def _ground(verb: str, rest: list[str], scope) -> tuple[str, str]:
         return "bad", f"an object not in this scene ({' '.join(obj)})"
     if oc == "away" or away:
         return "medium", away or f"a place not here ({' '.join(obj)})"   # a deed aimed elsewhere: maybe told, maybe tried
+    if oc == "mass" and verb in ("practice", "practise", "drill", "rehearse") and len(obj) == 1:
+        return "ok", f"a skill drilled now ({obj[0]})"   # "I practice archery": the drill itself, the one thing it can mean
     if oc == "mass":
         return "medium", f"a bare mass object, as a trade is told ({' '.join(obj)})"
     if oc in ("listener",):
@@ -1548,6 +1692,13 @@ def strip_frame(text: str) -> str:
         return "hello"
     if re.match(r"thank\b", s):
         return "thank you"
+    if re.match(r"(?:insult|mock|taunt|tease|berate|scold|jeer\s+at|curse\s+at|swear\s+at)\b", s):
+        return "you are a fool"                          # what the described words mean, for classification only
+    m = re.match(r"warn\s+(?:(?:the\s+)?[\w']+(?:\s+[\w']+)??\s+)?(?:to\s+(.+)|not\s+to\s+(.+))$", s)
+    if m:
+        return m.group(1) or f"do not {m.group(2)}"       # "warn the guard to back off": the warning itself
+    if re.match(r"warn\b", s) and not re.search(r"\b(?:that|about|of)\b", s):
+        return "be careful"
     if re.match(r"apologi[sz]e\b", s):
         return "i am sorry"
     if re.match(r"bid\b.*\b(?:farewell|goodbye|good night)\b", s) or re.match(r"say\s+(?:goodbye|farewell)\b", s):
@@ -1566,10 +1717,13 @@ def strip_frame(text: str) -> str:
         if kw in ("if", "whether"):
             return f"{rest}?"
         return f"{kw} {rest}?"
+    m = re.match(rf"ask\s+{_TGT}to\s+((?:teach|train|show|help|lend|sell|keep)\b.*)$", s)
+    if m:                                                 # "ask the smith to teach me smithing": the request itself (2026-11)
+        return f"will you {m.group(1)}?"
     m = re.match(r"(?:offer\s+to\s+sell|sell)\s+(?:my|the|a|an|this)\s+([a-z]+)(?:\s+to\s+.+)?$", s)
     if m:                                                 # "offer to sell my torch to the stallholder" (2026-11)
         return f"will you buy my {m.group(1)}?"
-    m = re.match(r"tell\s+(?:(?:the\s+)?[\w']+(?:\s+[\w']+)??\s+)?(?:that\s+)?((?:my|i|we|your|you|there|it|the)\b.*)$", s)
+    m = re.match(r"(?:tell|warn)\s+(?:(?:the\s+)?[\w']+(?:\s+[\w']+)??\s+)?(?:that\s+)?((?:my|i|we|your|you|there|it|the)\b.*)$", s)
     if m:
         return m.group(1)
     return re.sub(r"^(?:say|ask|tell|speak|talk|chat)\s+", "", s) or s
@@ -1644,6 +1798,37 @@ def vocative(speech: str, present: list[dict]) -> list[dict]:
     return []
 
 
+_PICK_RE = re.compile(r"^(?:i\s+)?(?:just\s+)?(?:pick\s+up|pick\s+(?:it|them|the\s+\w+)\s+up|take|grab|collect|get|lift|gather)\b")
+
+
+def ground(scope) -> dict:
+    """What lies loose here: goods set down at this place (its own inventory) and the PC's own things put down here."""
+    here = getattr(scope, "here", None) or {}
+    out = {k: n for k, n in (here.get("inventory") or {}).items() if n}
+    for e in getattr(scope, "loose", None) or []:
+        out[e["id"]] = 1
+    return out
+
+
+def _pick_up(bare: str, scope) -> "Intent | None":
+    """"pick up the bread", "grab my rope": what lies here is taken up, when the line names no one (taking from a person
+    is never this) and the goods named are on the ground (2026-12-02)."""
+    if not _PICK_RE.match(bare) or re.search(r"\bfrom\b|'s\b", bare):
+        return None
+    lying = ground(scope)
+    if not lying:
+        return None
+    if any(len(resolve(w, scope.present, {})) for w in re.findall(r"[a-z]{3,}", bare) if w not in GOODS_WORDS):
+        return None
+    item, n = goods(bare)
+    if item in lying:
+        return Intent("pickup", bare, itype=item, qty=min(n, lying[item]))
+    for e in getattr(scope, "loose", None) or []:          # a thing of the PC's own by any word of its name ("the photograph")
+        if any(w in bare.split() for w in re.findall(r"[a-z]{4,}", (e.get("name") or "").lower())):
+            return Intent("pickup", bare, itype=e["id"], qty=1)
+    return None
+
+
 def parse(text: str, scope: Scope) -> Intent | Clarify:
     raw = strip_ooc(text.strip()) or text.strip()      # an out-of-character aside is never the PC's words or deed (W1-IN)
     speech = " ".join(QUOTE_RE.findall(raw)) or None
@@ -1654,6 +1839,9 @@ def parse(text: str, scope: Scope) -> Intent | Clarify:
         day = everyday(raw)
         if day is not None:
             return day
+        up = _pick_up(bare, scope)
+        if up is not None:
+            return up
     other = None if speech or re.search(r"[.!?;]\s+\S", raw.strip()) else _npc_deed(bare, scope)   # one sentence: a scene set
                                                           # before the PC's own deed ("The innkeeper stands there. I take my knife.") is not it
     if other is not None:                                 # P0-2 (actor): "Ald pours me an ale", "the widow walks to the market":
@@ -1698,6 +1886,9 @@ def parse(text: str, scope: Scope) -> Intent | Clarify:
         talkish = bool(dialogue_act(raw) or request_frame(raw))           # tea" is a habit told, not a deed: D8)
         if form and not talkish:                         # D8: "I pick the lock." is a deed, with the confidence its form gives
             return Intent("attempt", raw, confidence=form.conf, form="natural")
+        if scope.present and bare_command(raw) and not request_frame(raw):   # "cast fireball" with someone here: an order to
+            from .contracts import IR                    # them or the player's own deed? asked, as for "Pick the lock." (AG-1)
+            return Clarify(IR["clarify_text"]["speech_or_action"], [], "speech_or_action")
         if not talkish and form.why not in SPOKEN_FORMS and (first_person_unknown(raw) or not scope.present):
             from .contracts import IR                    # said or done? only the player can tell; nobody here to say it to
             return Clarify(IR["clarify_text"]["speech_or_action"], [], "speech_or_action")
@@ -1726,13 +1917,28 @@ def parse(text: str, scope: Scope) -> Intent | Clarify:
         return it
     if verb == "inventory":
         return it
+    if verb == "drop":                                    # 2026-12-02: set down here, to lie where it falls until picked up
+        item, n = goods(bare)
+        inv = getattr(scope, "inventory", None) or {}
+        if item is None:
+            for k in inv:
+                if k.startswith("ITM-"):
+                    ent = next((e for e in (getattr(scope, "items", None) or []) if e.get("id") == k), None) or {}
+                    if any(w in bare.split() for w in re.findall(r"[a-z]{4,}", (ent.get("name") or "").lower())):
+                        item, n = k, 1
+                        break
+        if item is None:
+            return Clarify("What do you set down?", [])
+        it.itype, it.qty = item, n
+        return it
     if verb == "buy":
         if BAD_QTY_RE.search(PRICE_RE.sub(" ", bare)):
             return Clarify("How many do you want to buy? Give a plain number, one or more.", [])
         it.itype, it.qty = goods(bare)
         from .contracts import IR
         if (it.qty or 1) > IR["tidy"]["max_plain_qty"]:  # "buy 99999 meals": asked, never read as one (2026-11)
-            return Clarify("How many do you want to buy? Give a plain number, one or more.", [], "ambiguous_quantity")
+            return Clarify(f"How many do you want to buy? No one sells more than {IR['tidy']['max_plain_qty']} at once.",
+                           [], "ambiguous_quantity")
         named = sorted({GOODS_WORDS[x] for x in _NOUN_RE.findall(PRICE_RE.sub(" ", bare))})
         if len(named) > 1:                                # "I buy an ale and a meal": one purchase at a time, never one of them
             return Clarify("One purchase at a time: which do you buy first?", [n.replace("_", " ") for n in named], "ambiguous_referent")
@@ -1784,7 +1990,12 @@ def parse(text: str, scope: Scope) -> Intent | Clarify:
         m = re.search(r"\b(?:to|into|toward|towards|for|back\s+to|in)\s+(.+)$", bare) or \
             re.search(r"^(?:i\s+)?(?:go|walk|head|travel|return|run|ride|enter|leave|visit|move)\s+(.+)$", bare)
         phrase = m.group(1) if m else ""
-        if re.search(r"\b(?:go|head|walk)\s+back\b(?!\s+(?:to|into)\b)|^(?:i\s+)?return\b(?!\s+to)", bare) and scope.context and scope.context.previous_place:
+        phrase = re.sub(r"^(?:and\s+)?(?:find|seek\s+out|track\s+down|see|meet|look\s+for)\s+", "", phrase)   # "go and find the smith": where the smith is
+        if not phrase:
+            m2 = re.search(r"^(?:i\s+)?(?:seek\s+out|track\s+down)\s+(.+)$", bare)
+            phrase = m2.group(1) if m2 else ""
+        back = re.search(r"\b(?:back\s+to\s+|return\s+to\s+)?where\s+i\s+(?:just\s+)?(?:was|came\s+from|have\s+been)\b", bare)
+        if (back or re.search(r"\b(?:go|head|walk)\s+back\b(?!\s+(?:to|into)\b)|^(?:i\s+)?return\b(?!\s+to)", bare)) and scope.context and scope.context.previous_place:
             it.targets, it.target_text = [scope.context.previous_place], "back"
             return it
         idle = not phrase or all(w.endswith("ly") or w in ("now", "on", "off", "about", "around", "somewhere", "a", "bit", "while", "again")
@@ -1808,13 +2019,20 @@ def parse(text: str, scope: Scope) -> Intent | Clarify:
             if len(people) == 1 and people[0].get("loc"):
                 it.targets, it.target_text = [people[0]["loc"]], phrase
                 return it
+            role = _strip_article(_norm(re.sub(r"'s\b.*$", "", phrase)))   # "find the stallholder", never met: where a stallholder works
+            here_id = (scope.here or {}).get("id")         # is common knowledge (the one person of that role, at their day place)
+            by_role = [e for e in (scope.people or []) if _norm(e.get("role") or "") == role and e.get("status", "alive") == "alive"]
+            day = (by_role[0].get("routine") or {}).get("day") if len(by_role) == 1 else None
+            if day and day != here_id and any(p.get("id") == day for p in scope.places):
+                it.targets, it.target_text = [day], phrase
+                return it
         return _one(it, phrase, hits, "Which place do you mean?")
     if verb in ("look", "talk"):
         m = re.search(r"\b(?:at|to|with|around|over|into|in)\s+(.+?)(?:\s+(?:about|for|if|whether)\b.*)?$", bare) or \
-            re.search(r"^(?:i\s+)?(?:ask|tell|greet|call|examine|inspect|study|watch|thank|hail|apologi[sz]e\s+to|bid)\s+(.+?)(?:\s+(?:about|for|if|whether|to)\b.*)?$", bare)
+            re.search(r"^(?:i\s+)?(?:ask|tell|warn|greet|call|examine|inspect|study|watch|thank|hail|apologi[sz]e\s+to|bid|insult|mock|taunt|tease|berate|scold|(?:jeer|curse|swear)\s+at)\s+(.+?)(?:\s+(?:about|for|if|whether|to)\b.*)?$", bare)
         phrase = m.group(1) if m else ""
         if verb == "talk" and not bare_speech:            # P0-2: "tell the widow to fetch Ald", "ask Ald if he has seen a man in a
-            lw = re.match(r"^(?:i\s+)?(?:ask|tell|greet|thank|hail|bid)\s+(.+)$", bare)   # coat", "tell him I'll take the room": the
+            lw = re.match(r"^(?:i\s+)?(?:ask|tell|warn|greet|thank|hail|bid)\s+(.+)$", bare)   # coat", "tell him I'll take the room": the
             if lw and lw.group(1).split()[0] not in ("about", "for", "if", "whether", "to", "at", "with", "what", "how", "where", "who", "why", "when"):
                 ws = lw.group(1).split()                  # listener is the object right after the verb: its longest opening words
                 for n in range(min(4, len(ws)), 0, -1):   # that name one person here
@@ -1878,6 +2096,13 @@ def resolve_place(phrase: str, places: list[dict]) -> list[dict]:
     """`resolve` for a destination: a partial match that puts another word before the shared noun is another place."""
     hits = resolve(phrase, places)
     p = _strip_article(_norm(phrase))
+    if not hits and p:                                     # a one-letter slip ("teh markt", "memaar"): the one place it can be
+        from .who import _one_off
+        pw = p.split()
+        slip = [e for e in places if any(len(pw) == len(n.split()) and all(a == b or (len(a) >= 4 and _one_off(a, b)) for a, b in zip(pw, n.split()))
+                                         for n in (_strip_article(x) for x in _names(e)))]
+        if len(slip) == 1:
+            return slip
     if hits and not any(p in _names(h) for h in hits):
         towns = {w for e in places if e.get("kind") in _SETTLEMENT_KINDS for w in _norm(e.get("name") or "").split()}
         hits = [h for h in hits if not _other_modifier(p, h, towns)]   # "the Crooked Bell" is not the Chapel of the Ninth Bell
@@ -2131,6 +2356,11 @@ def everyday(text: str) -> Intent | None:
         return None
     if _ED["clock"].match(s):
         return Intent("gesture", text, manner="clock")
+    m = re.match(r"^(?:so\s+|um\s+|hey\s+)?how\s+(?:long|many\s+hours|much\s+longer)\s+(?:is\s+it\s+|have\s+i\s+got\s+|do\s+i\s+have\s+)?"
+                 r"(?:until|till|til|before|to)\s+(dark|nightfall|night|dusk|sunset|evening|dawn|sunrise|daybreak|morning|midnight|noon|midday|afternoon)"
+                 r"(?:\s+(?:falls|comes))?$", s)
+    if m:                                                 # "how long until dark?": the clock, read against the day's parts
+        return Intent("gesture", text, manner=f"clock:until:{m.group(1)}")
     if _ED["inventory"].match(s):                         # P0-2: "wat do i have on me?", "what am I carrying": the PC's own pack
         return Intent("inventory", text)
     if _ED["survey"].match(s):                            # "lemme see the room", "let me look around": a look at the room
@@ -2301,8 +2531,9 @@ def tidy(text: str, pc_names=()) -> str:
         cand = rest if re.match(r"i\s", rest, re.I) else f"I {rest}"
         if kind in ("future", "strict", "wish") and (_blocked(rest) or not _actionable(cand)):
             break
-        if kind != "plain" and next((v for v, rx in VERBS if re.search(rx, _norm(cand))), None) in ("talk", "gesture"):
+        if kind != "plain" and next((v for v, rx in VERBS if re.search(rx, _norm(cand))), None) == "talk":
             break                                         # "I want to tell her that ...": a wish to say is not the saying
+                                                          # (a gesture is: "I want to smile at her" smiles, owner 2026-12-02)
         if kind != "plain" and _mechanical(cand) == "move" and not re.search(r"\b(?:to|into|towards?|for)\s+\w", cand):
             break                                         # "i wanna go somewhere else": a wish with no place named stays words
         if kind == "strict" and _mechanical(cand) is None:
@@ -2419,6 +2650,8 @@ def _verb_vocab() -> set:
             _VERB_VOCAB.update(re.findall(r"[a-z]{3,}", rx.replace("\\s", " ").replace("\\b", " ")))
         for f, _rx in FAMILIES:
             _VERB_VOCAB.update(re.findall(r"[a-z]{3,}", f["re"].replace("\\b", " ")))
+        from .referee import _EAT_WORDS, _DRINK_WORDS, _FIGHT_MORE   # "deevour", "chgu": the rest family's own other words (what, 2026-12-03)
+        _VERB_VOCAB.update(re.findall(r"[a-z]{4,}", (_EAT_WORDS + " " + _DRINK_WORDS + " " + _FIGHT_MORE).replace("\\s", " ")))
         _VERB_VOCAB.update(T._OPVERBS, GOODS_WORDS, UNIT_MIN, NUM_WORDS, ("copper", "silver", "gold", "coin", "coins"),
                            ("go", "the", "with", "from", "into", "onto", "some", "for", "and", "then", "your", "until", "around", "behind",
                             "under", "over", "through", "outside", "inside", "window", "door", "table", "bench", "stool", "crate", "cart",
@@ -2515,6 +2748,15 @@ def fix_typos(text: str, scope=None) -> str:
                 best, hits = d, [v]
             elif d == best:
                 hits.append(v)
+        if best <= cap and len(hits) > 1:                 # a tie ("wiat": wait, wit): the one made of the same letters swapped
+            same = [v for v in hits if sorted(v) == sorted(lw)]
+            hits = same if len(same) == 1 else hits
+        if best <= cap and len(hits) > 1:                 # a tie ("knck": knock, kick): the one the slip only dropped letters from
+            def _sub(a, b):
+                it_ = iter(b)
+                return all(ch in it_ for ch in a)
+            missing = [v for v in hits if len(v) > len(lw) and _sub(lw, v)]
+            hits = missing if len(missing) == 1 else hits
         if best > cap or len(hits) != 1:
             return None
         v = hits[0]                                       # P1-A2: these only ever remove a correction, never pick another word

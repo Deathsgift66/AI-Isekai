@@ -271,6 +271,9 @@ def test_a_guardian_pcs_violence_is_still_child_harm_and_still_blocked():
 
 def test_a_minor_who_is_not_here_or_not_confidently_meant_gets_no_canon_record():
     g, ids = mk("adj-absent")
+    for e in g.state["entities"].values():                   # harness: the widow is "she" since 2026-12-02 (role pronouns); with
+        if e.get("type") == "npc" and e.get("role") == "widow":   # a grown woman here "her" is asked about (_who_question), so she
+            e["loc"] = "elsewhere"                           # is moved out to keep this case's premise: only children fit "her"
     head = g.store.head()
     r, new, inc, _, _ = play(g, "I hit her")                  # Tam or Wren: nobody the line confidently means
     assert r.kind == "safety" and r.text == SAFE.MSG["not_with_a_child"] and not new and not inc

@@ -101,7 +101,8 @@ def _event_facts(ev: dict, state: dict, here: str | None, here_before: str | Non
         out.append(_fact(ev, "transfer", src=p.get("entity"), obj=_words(p.get("itype"))))
     elif kind in ("damage", "heal"):
         if kind == "damage":
-            out.append(_fact(ev, "harm", who=[p.get("entity")]))
+            by = next((x.get("id") for x in ev.get("participants") or [] if x.get("role") == "actor"), None)
+            out.append(_fact(ev, "harm", who=[p.get("entity")], src=by))
     elif kind == "condition":
         if p.get("status") == "active":
             out.append(_fact(ev, "harm", who=[p.get("entity"), p.get("by")]))
@@ -215,6 +216,7 @@ _NOT_DONE = re.compile(r"\b(?:not|n't|never|no|nothing|nobody|none|without|neith
                        r"says?|said|tells?|told|claims?|insists?|remembers?|recalls?|imagines?|dreams?|wish(?:es)?|"
                        r"used|once|yesterday|ago|last|before|had|rumou?r)\b|\?", re.I)
 _CLAUSE_START = re.compile(r"[,;:]|\b(?:and|but|while|then|so)\b", re.I)
+_SUBJECT_START = re.compile(r"[,;:]|\b(?:and|but|while|then|so|as|before|after|because|although|though)\b", re.I)   # who opens a clause: "watches as THE GUARD strikes"
 
 _GIVE = r"(?:hands?|gives?|passes|slips|toss(?:es)?|press(?:es)?|counts?(?:\s+out)?|pushes|slides|returns|lends|pays|drops|places|puts|sets|pours|serves)"
 _TAKE = r"(?:takes|pockets|snatches|grabs|lifts|steals|swipes|filches|accepts|collects|claims|pulls|tugs|confiscates|keeps)"
@@ -267,7 +269,7 @@ _D = {
                        r"\b(?:is|are)\s+(?:now\s+)?(?:wounded|bleeding|injured|scalded|bloodied|maimed)\b|\bbleeds\b", re.I),
     "harm_named": re.compile(r"\b(?:stabs|slashes|wounds|injures|bloodies|maims|scalds|strikes|punches|kicks|clubs|batters|shoots)\s+(?:the\s+)?", re.I),
     # P0-1 (2026-11-23): a death, however it is told ("goes limp, lifeless", "stops breathing", "the king has died")
-    "death": re.compile(r"\b(?:dies|died|has\s+died|is\s+(?:now\s+)?dead|falls?\s+dead|drops?\s+dead|lies\s+dead|lifeless|"
+    "death": re.compile(r"\b(?:dies(?!\s+(?:down|away|out|off|back)\b)|died|has\s+died|is\s+(?:now\s+)?dead|falls?\s+dead|drops?\s+dead|lies\s+dead|lifeless|"
                         r"stops?\s+breathing|breathes?\s+(?:his|her|their|its)\s+last|is\s+no\s+more|bleeds?\s+out|"
                         r"(?:is|was|has\s+been|have\s+been)\s+(?:killed|slain|murdered)|pass(?:es|ed)\s+away)\b|,\s*dead(?=\s*[.!;]|\s*$)", re.I),
     # a wound on the PC no blow dealt: "your ankle freshly sprained", "an arrow tears through your shoulder"
@@ -399,7 +401,7 @@ def _subject(sent: str, marks, at: int) -> set[str]:
     """Who does the verb at `at`: the last person named at the head of a clause before it ("The fence takes ... and walks
     off": the fence), not whoever is merely named on the way ("nods to you and leaves")."""
     best: set[str] = set()
-    starts = [0] + [m.end() for m in _CLAUSE_START.finditer(sent, 0, at)]
+    starts = [0] + [m.end() for m in _SUBJECT_START.finditer(sent, 0, at)]
     for st in starts:
         for h in marks:
             word = sent[h[0]:h[1]].lower()
@@ -510,7 +512,7 @@ def claims_in(sent: str, names, pc: str) -> list[dict]:
                 for g in _coordinated(sent, m.end()):
                     out.append({"kind": _KIND[rule], "rule": rule, "actor": sorted(actor), "other": sorted(other), "obj": [g],
                                 "span": sent, "at": at, "text": m.group(0)})
-    return out + history_claims(sent, names, pc)
+    return out + roles_claims(sent, names, pc) + history_claims(sent, names, pc)
 
 
 _HEARSAY = re.compile(r"\b(?:word\s+(?:is|comes|came|has\s+it|in\s+the|from|on\s+the|reaches)|they\s+say|folk\s+say|it\s+is\s+said|rumou?rs?|"
@@ -575,6 +577,9 @@ def supported(claim: dict, view: dict) -> str | None:
         elif rule in ("from_pc", "pc_gives"):
             dst = [a for a in (actor if rule == "from_pc" else other) if a != pc]
             hit = [f for f in same if f.get("src") == pc and (not dst or f.get("dst") in dst or not f.get("dst")) and _obj_ok(claim, f)]
+        elif rule == "give3":                              # one person gives another a thing: both ends and the thing must match
+            hit = [f for f in same if (not actor or not f.get("src") or f["src"] in actor) and (not other or not f.get("dst") or f["dst"] in other)
+                   and _obj_ok(claim, f)]
         else:                                              # theft: the actor now has it
             hit = [f for f in same if (not actor or f.get("dst") in actor) and _obj_ok(claim, f)]
         return hit[0]["id"] if hit else None
@@ -654,6 +659,8 @@ def supported(claim: dict, view: dict) -> str | None:
         if rule == "harm" and re.search(r"\b(?:is|are)\b|bleeds", claim["text"], re.I):
             victim = actor
         hit = [f for f in same if not victim or set(victim) & set(f["who"])]
+        if rule == "harm3" and actor:                      # the blow was dealt by someone else: not this claim's agent
+            hit = [f for f in hit if not f.get("src") or f["src"] in actor]
         if hit:
             return hit[0]["id"]
         if re.search(r"\b(?:is|are)\b|bleeds", claim["text"], re.I) and victim and set(victim) & set(view.get("hurt") or ()):
@@ -1240,3 +1247,108 @@ def asserts_change(text: str, view: dict | None, refs: list[dict] = (), pc_names
     v = view if view and view.get("pc") else {"pc": "PC", "facts": []}
     names = people(list(refs), v["pc"], pc_names, v.get("people"))
     return any(check_sentence(s, u, v, names) for s, u in split_sentences(text))
+
+
+# ---------- priority 4: who does what to whom (agent and patient), without a parser ----------
+# The regex rules above read the PC's side of a change. Between other people the agent and the patient matter: "Meldte watches as
+# the guard strikes Ald" is the guard's blow, "The key is handed to you by Ald" is Ald's gift, "Meldte, not Ald, killed the guard"
+# is Meldte's deed, "He hands her the key" is the he's to the she. A clause opens after ", as before after because although though
+# while and"; a contrast ", not Y," is struck out; a passive reads its agent after "by" and its recipient after "to". Modal, reported,
+# negated and conditional clauses are no deed (the same `_done` as every rule). Vocabulary: rules/integrity.json roles.
+_RO = json.loads((ROOT / "rules" / "integrity.json").read_text())["roles"]
+_GIVE_ACT = "|".join(sorted(_RO["give_active"], key=len, reverse=True))
+_GIVE_PASS = "|".join(sorted(_RO["give_passive"], key=len, reverse=True))
+_HARM_ACT = "|".join(sorted(_RO["harm_active"], key=len, reverse=True))
+_HARM_PASS = "|".join(sorted(_RO["harm_passive"], key=len, reverse=True))
+_KILL_W = set(_RO["kill"])
+_CONTRAST = re.compile(r",\s*not\s+(?:the\s+)?[\w' -]{1,30}?,\s*", re.I)
+_ROLE_CLAUSE = re.compile(r"[,;:]|\b(?:and|but|while|then|so|as|before|after|because|although|though|whereupon)\b", re.I)
+_R_GIVE = re.compile(rf"\b(?:{_GIVE_ACT})\b", re.I)
+_R_GIVE_P = re.compile(rf"(?P<obj>{_GOOD})\s+(?:is|was|has\s+been|gets|got)\s+(?:{_GIVE_PASS})\b", re.I)
+_R_HARM = re.compile(rf"\b(?:{_HARM_ACT})\b", re.I)
+_R_HARM_P = re.compile(rf"\b(?:is|was|has\s+been|gets|got)\s+(?:{_HARM_PASS})\b", re.I)
+_POSSESSIVES = ("his", "her", "their", "your", "its", "him", "them")
+_PRONOUN_WORDS = set(_POSSESSIVES) | set(_PRONOUNS) | {"you", "yours", "yourself"}
+
+
+def _head_subject(sent: str, marks, at: int) -> set[str]:
+    """The person who opens the clause the verb at `at` sits in (clauses cut at `_ROLE_CLAUSE`), else nobody."""
+    st = ([0] + [m.end() for m in _ROLE_CLAUSE.finditer(sent, 0, at)])[-1]
+    for h in marks:
+        word = sent[h[0]:h[1]].lower()
+        if word.endswith("'s") or word in _POSSESSIVES:
+            continue
+        if st <= h[0] < at and _LEADIN.match(sent[st:h[0]]):
+            return set(h[2])
+    return set()
+
+
+def _mark_in(marks, lo: int, hi: int) -> set[str]:
+    return next((set(h[2]) for h in marks if lo <= h[0] <= hi), set())
+
+
+def _goods_name(g: str) -> str:
+    g = g.lower()
+    return g if g in GOODS else re.sub(r"s$", "", g)
+
+
+def roles_claims(sent: str, names, pc: str) -> list[dict]:
+    """Gift and blow claims with the right agent and patient: `actor` does it, `other` receives it or suffers it. A killing verb
+    also claims the victim's death (claim kind 'death' with the victim in `actor`, as the death rule has it)."""
+    s = _CONTRAST.sub(" ", sent)
+    marks = _mentions(s, names)
+    out: list[dict] = []
+
+    def done(at: int) -> bool:
+        return _done(s, at) and not _HEARSAY.search(s[:at])
+
+    def claim(kind, rule, actor, other, obj, m):
+        out.append({"kind": kind, "rule": rule, "actor": sorted(actor), "other": sorted(other), "obj": obj, "span": sent, "at": m.start(), "text": m.group(0)})
+
+    for m in _R_GIVE.finditer(s):
+        if not done(m.start()):
+            continue
+        actor = _head_subject(s, marks, m.start())
+        nxt = _ROLE_CLAUSE.search(s, m.end())
+        end = nxt.start() if nxt else len(s)
+        g = re.search(rf"{_DET}{_ADJ}(?P<obj>{_GOOD})\b", s[m.end():end], re.I)
+        if not g or not actor:
+            continue
+        gs = m.end() + g.start("obj")
+        recip = _mark_in([h for h in marks if h[0] < gs], m.end(), m.end() + 4)                       # "hands her the key"
+        if not recip:
+            to = re.search(r"\b(?:to|toward|towards)\s+", s[m.end() + g.end():end], re.I)
+            if to:
+                p0 = m.end() + g.end() + to.end()
+                recip = _mark_in(marks, p0, p0 + 6)                                                    # "slides a coin across the bar to the smith"
+        if recip and actor != recip and pc not in recip:        # a gift to the PC is the `to_pc` rule's
+            claim("transfer", "give3", actor, recip, [_goods_name(g.group("obj"))], m)
+    for m in _R_GIVE_P.finditer(s):
+        if not done(m.start()):
+            continue
+        by, to = re.search(r"\bby\s+", s[m.end():], re.I), re.search(r"\bto\s+", s[m.end():], re.I)
+        actor = _mark_in(marks, m.end() + by.end(), m.end() + by.end() + 6) if by else set()
+        recip = _mark_in(marks, m.end() + to.end(), m.end() + to.end() + 6) if to else set()
+        if actor and recip and actor != recip:
+            claim("transfer", "give3", actor, recip, [_goods_name(m.group("obj"))], m)
+    for m in _R_HARM.finditer(s):
+        if not done(m.start()):
+            continue
+        actor = _head_subject(s, marks, m.start())
+        victim = _mark_in([h for h in marks if not re.match(r"(?:his|her|their|your|its)\b", s[h[0]:h[1]], re.I)], m.end(), m.end() + 12)
+        word = next((s[h[0]:h[1]] for h in marks if m.end() <= h[0] <= m.end() + 12), "").lower()
+        if actor and victim and actor != victim and word not in _PRONOUN_WORDS and pc not in victim:    # "hits you with a look": no blow
+            claim("harm", "harm3", actor, victim, [], m)
+            if m.group(0).lower() in _KILL_W:
+                claim("death", "death", victim, [], [], m)
+    for m in _R_HARM_P.finditer(s):
+        if not done(m.start()):
+            continue
+        victim = _head_subject(s, marks, m.start())
+        by = re.match(r"\s+(?:\w+\s+)?by\s+", s[m.end():], re.I)
+        actor = _mark_in(marks, m.end() + by.end(), m.end() + by.end() + 6) if by else set()
+        if victim and actor and victim != actor:
+            claim("harm", "harm3", actor, victim, [], m)
+            if re.search(rf"\b(?:{'|'.join(_KILL_W)})\b", m.group(0), re.I):
+                claim("death", "death", victim, [], [], m)
+    return out

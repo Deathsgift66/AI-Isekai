@@ -124,7 +124,7 @@ Your character:  /status  /stats  /progress  /standing  /character  /pronouns  /
 How it plays:    /difficulty  /mortality  /pace  /voice  /style  /rest  /plan
 Fixing a turn:   /renarrate  /review  /correct  /flag  /cancel  /ooc
 Fewer questions: /confirm off  (no "are you sure?"),  /confirm none  (no questions at all),  /confirm on  (all back)
-The game:        /safety  /health  /usage  /verify  /terms  /privacy  /rules  /help"""
+The game:        /safety  /health  /usage  /verify  /terms  /privacy  /rules  /source  /help"""
 
 
 @dataclass

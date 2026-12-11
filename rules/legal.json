@@ -106,20 +106,28 @@
     "You must be {age} or older to play.",
     "Never allowed, in any setting: sexual content with minors or anyone of unclear age, sexual violence, deliberate harm to children, real-world harm instructions.",
     "Attempts are refused and recorded in a safety log kept apart from your story (the text sealed); they can pause or lock the campaign and may be reported to authorities.",
-    "Read the full documents at any time: /terms /privacy /rules /ai /legal (also docs/legal/ in the game files). All are drafts, not legal advice."
+    "Read the full documents at any time: /terms /privacy /rules /ai /legal (also docs/legal/ in the game files). All are drafts, not legal advice.",
+    "The game's software is free software under the GNU AGPL v3: you may use, study, change and share it under that licence whether or not you accept these documents, which cover the operator's services. /source shows where to get the source code."
   ],
+  "source": {
+    "_note": "AGPL-3.0 section 13 and the source offer for every way the game is reached (terminal, browser, MCP). ISEKAI_SOURCE_URL and ISEKAI_SOURCE_REF override url and ref; a build may carry SOURCE.json (commit, url, dirty) next to this file's game root. Presentation only.",
+    "license": "AGPL-3.0-only",
+    "license_name": "GNU Affero General Public License v3.0 only",
+    "url": "https://github.com/Deathsgift66/AI-Isekai",
+    "commands": ["source", "license", "licence"]
+  },
   "ask_accept": "Type \"I agree\" to accept the Terms of Service and the Privacy Policy, or anything else to leave: ",
   "ask_age": "Are you {age} or older? Type yes to confirm, or anything else to leave: ",
   "declined": "You did not accept. Nothing was created. You can read the documents in docs/legal/ and start again whenever you like.",
   "under_age": "This game is only for people aged {age} or older. Nothing was created.",
-  "non_interactive": "A new story needs you to accept the Terms of Service and the Privacy Policy and confirm you are {age} or older. Run it in a terminal, or pass --accept-terms (or put accept_terms: true and age_confirmed: true in the brief) if you have read and accept them. Nothing was created.",
+  "non_interactive": "A new story needs you to accept the Terms of Service and the Privacy Policy and confirm you are {age} or older. Run it in a terminal, or pass --accept-terms (or put accept_terms: true and age_confirmed: true in the brief) if you have read and accept them. Nothing was created. Your rights under the software licence (GNU AGPL v3, /source) do not depend on accepting.",
   "brief_partial": "The brief accepts the terms but does not confirm age (age_confirmed: true). Nothing was created.",
   "offline_unattended": "Notice: offline scripted run without acceptance of the Terms (local development only). Narration here is written by the game's templates, not an AI model. See /legal.",
   "session_ai_line": "AI notice: narration in this game is written by an AI system. /ai for details, /legal for the documents.",
   "reaccept_head": "Our documents have changed since you last accepted them. What changed:",
   "changes": [
     {"doc": "terms", "version": "2026.11.1", "summary": "First version of the Terms of Service."},
-    {"doc": "terms", "version": "2026.12.1", "summary": "Section 5: the game's source code is licensed under the GNU AGPL v3, and these terms do not limit that licence; the personal-use licence now covers the hosted service and its content."},
+    {"doc": "terms", "version": "2026.12.1", "summary": "Section 5: the game's source code is licensed under the GNU AGPL v3, and these terms do not limit that licence; the personal-use licence now covers the hosted service and its content; section 7's limits on automation and reverse engineering apply to the hosted service, not to the source code."},
     {"doc": "privacy", "version": "2026.11.1", "summary": "First version of the Privacy Policy."}
   ]
 }

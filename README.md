@@ -66,6 +66,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [DISCLAIMER.md](DISCLAIMER.md). Repor
 
 ## License
 
-Copyright © 2026 deathsgift66. Licensed under the GNU Affero General Public License v3.0 only (`AGPL-3.0-only`); see [LICENSE](LICENSE). If you run a modified version as a network service, the AGPL requires you to offer its source to its users. Commercial licences for uses the AGPL does not fit are available from the owner.
+Copyright © 2026 deathsgift66. Licensed under the GNU Affero General Public License v3.0 only (`AGPL-3.0-only`); see [LICENSE](LICENSE). If you run a modified version as a network service, the AGPL requires you to offer its source to its users. Commercial licences for uses the AGPL does not fit are available from the owner. To find the source of a copy you are running, type `/source` in the game.
 
-Releases up to and including `v0.1.0` and every commit before the licence change (last MIT commit: `943999f`, 2026-12-04) were published under the MIT License and remain available under it. Third-party components keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Releases up to and including `v0.1.0` and every commit before the licence change (last MIT commit on the public repository's `main`: `943999f19371131958fd8ad74bb4c096a5b9b2cc`, 2026-12-04; first AGPL commit there: `b6f4d14eed99fd4cd850f29fcd60213907af8d70`, 2026-12-11) were published under the MIT License and remain available under it. Third-party components keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

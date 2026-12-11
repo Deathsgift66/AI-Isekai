@@ -66,4 +66,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [DISCLAIMER.md](DISCLAIMER.md). Repor
 
 ## License
 
-[MIT](LICENSE) © deathsgift66
+Copyright © 2026 deathsgift66. Licensed under the GNU Affero General Public License v3.0 only (`AGPL-3.0-only`); see [LICENSE](LICENSE). If you run a modified version as a network service, the AGPL requires you to offer its source to its users. Commercial licences for uses the AGPL does not fit are available from the owner.
+
+Releases up to and including `v0.1.0` and every commit before the licence change (last MIT commit: `943999f`, 2026-12-04) were published under the MIT License and remain available under it. Third-party components keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

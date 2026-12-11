@@ -1,7 +1,7 @@
 # Disclaimer
 
 AI-Isekai is experimental software in early development. It is provided "as is", without warranty of
-any kind, as set out in the [MIT License](LICENSE).
+any kind, as set out in sections 15 and 16 of the [GNU Affero General Public License v3.0](LICENSE).
 
 - Features, data formats and save files may change or break without notice.
 - There is no guaranteed support, maintenance schedule or response time.

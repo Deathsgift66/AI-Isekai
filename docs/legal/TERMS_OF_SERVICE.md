@@ -49,7 +49,7 @@ The game's source code is free software licensed under the GNU Affero General Pu
 
 Subject to these terms, we give you a personal, limited, non-exclusive, non-transferable, revocable licence to use the hosted service, and the content we provide through it that is not part of that source code, for your own non-commercial entertainment. You may not resell access to your account or the hosted service, except where these terms or the law allow.
 
-The game's code, rules, world-building systems, templates, word lists, names, interface and documentation belong to the operator or its licensors. Nothing in these terms transfers them to you.
+The game's code, rules, world-building systems, templates, word lists, names, interface and documentation belong to the operator or its licensors. Nothing in these terms transfers them to you; the parts that are in the game's source code are licensed to everyone under the GNU AGPL v3, as this section says.
 
 ## 6. Your content and the story
 
@@ -95,7 +95,7 @@ When you use the game you must not:
 3. try to get around, disable, probe or "jailbreak" the game's safety systems or the AI model's safeguards, including by hiding requests inside fiction, other languages, code, role-play framing or claims about ages;
 4. use the game to produce material for use outside it that the [AI model provider's usage policy](https://www.anthropic.com/legal/aup) forbids, such as instructions for weapons, malware, fraud or harassment of real people;
 5. type real people's private or identifying information, or use the game to target, impersonate, sexualise or harass a real person;
-6. use bots, scripts or automation to play, scrape or extract the game, its narration or its data, or to overload the service, except through tools we provide;
+6. use bots, scripts or automation to play, scrape or extract the hosted service, its narration or its data, or to overload the service, except through tools we provide (this does not limit what you may do with the game's source code under its licence);
 7. reverse engineer the hosted service, break its security or access other players' data;
 8. resell, share or transfer access, or create accounts to evade a suspension or ban;
 9. upload or type content that infringes someone else's copyright or other rights (see the [Copyright and DMCA Policy](COPYRIGHT_DMCA_POLICY.md)).

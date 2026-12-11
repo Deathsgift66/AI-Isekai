@@ -63,7 +63,7 @@ TOOLS = [
          "required": ["accept_terms", "age_confirmed"]}},
     {"name": "act",
      "description": "The player's action or words, exactly as they typed them (also game commands such as /codex, /who, /place, "
-                    "/terms). Returns a packet: narrate it as the server instructions say.",
+                    "/terms, /source). Returns a packet: narrate it as the server instructions say.",
      "inputSchema": {"type": "object", "properties": {"text": _STR, "campaign": _STR}, "required": ["text"]}},
     {"name": "resume_game",
      "description": "Reopen a saved story and get a recap of where things stand. accept_terms is needed only if the server "

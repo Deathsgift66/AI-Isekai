@@ -10,7 +10,7 @@ is. The gate runs in runtime/play.py before anything else of a new story:
     consent = legal.gate(input_fn, print_fn, brief, args)    # None: declined or refused; nothing may be created
     legal.record(game, consent)                               # after Game.create; the offline unattended path records nothing
     legal.on_open(game, input_fn, print_fn, args)             # on resume: AI notice; re-acceptance if a document changed
-    legal.command(text)                                       # /terms /privacy /rules /ai /legal [doc] [page], or None
+    legal.command(text)                                       # /terms /privacy /rules /ai /legal [doc] [page], /source, or None
 
 `args` needs `accept_terms`, `offline` and optionally `interactive` (default: whether stdin is a terminal).
 
@@ -21,8 +21,10 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import re
 import sqlite3
+import subprocess
 import sys
 import time
 from pathlib import Path
@@ -103,8 +105,69 @@ def index() -> str:
     lines = ["Legal documents (" + DRAFT_NOTE + ")"]
     for d in documents("player"):
         lines.append(f"- {d['title']}: version {d['version']}, effective {d['effective']}. Read: /{d['command']}")
+    lines.append(f"- Source code and licence ({SRC['license']}): /source")
     lines.append("Add a page number to read on, for example /terms 2. Full texts: docs/legal/. Contact: contact@example.com")
     return "\n".join(lines)
+
+
+# ---------- source code (AGPL-3.0 section 13) ----------
+
+SRC = LG["source"]
+
+
+def _git_ref() -> str | None:
+    """The checked-out commit, with "+local changes" when the tree differs from it; None outside a git checkout."""
+    try:
+        run = lambda *a: subprocess.run(["git", "-C", str(ROOT), *a], capture_output=True, text=True, timeout=3)
+        head = run("rev-parse", "HEAD")
+        if head.returncode != 0:
+            return None
+        dirty = run("status", "--porcelain", "--untracked-files=no").stdout.strip()
+        return head.stdout.strip() + (" +local changes" if dirty else "")
+    except (OSError, subprocess.SubprocessError):
+        return None
+
+
+def release_version() -> str:
+    """The game's version: the installed package's, else pyproject.toml's, else "unknown"."""
+    try:
+        from importlib.metadata import version
+        return version("isekai")
+    except Exception:
+        pass
+    try:
+        import tomllib
+        return tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
+    except Exception:
+        return "unknown"
+
+
+def source_info() -> dict:
+    """Where the source of this exact program is: licence, repository URL and the commit it was built from.
+    Order: ISEKAI_SOURCE_URL / ISEKAI_SOURCE_REF (a hosted operator sets these to what it runs), SOURCE.json written by
+    packaging/build.py, the git checkout, else the release version."""
+    built = {}
+    try:
+        built = json.loads((ROOT / "SOURCE.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        pass
+    ref = os.environ.get("ISEKAI_SOURCE_REF") or (built.get("commit") and built["commit"] + (" +local changes" if built.get(
+        "dirty") else "")) or _git_ref() or f"release {release_version()}"
+    return {"license": SRC["license"], "license_name": SRC["license_name"],
+            "url": os.environ.get("ISEKAI_SOURCE_URL") or built.get("url") or SRC["url"], "ref": ref,
+            "version": release_version()}
+
+
+def source_text() -> str:
+    i = source_info()
+    return "\n".join([
+        f"Source code and licence: this game is free software under the {i['license_name']} ({i['license']}).",
+        f"Source code: {i['url']}",
+        f"This copy: version {i['version']}, built from {i['ref']}.",
+        "You may use, study, change and share it under that licence; if you offer a changed version to others over a",
+        "network, the licence asks you to offer them its source too. The licence text is LICENSE in the game files;",
+        "third-party notices are THIRD_PARTY_NOTICES.md and licenses/third_party/. The Terms and Privacy Policy cover",
+        "the operator's services and do not limit these rights."])
 
 
 _BY_COMMAND = {s["command"]: s["id"] for s in LG["documents"] if s["command"] and " " not in s["command"]}
@@ -118,6 +181,8 @@ def command(typed: str) -> str | None:
         return None
     cmd, _, arg = t[1:].partition(" ")
     cmd, words = cmd.lower(), arg.split()
+    if cmd in SRC["commands"] or (cmd == "legal" and words and words[0].lower() in SRC["commands"]):
+        return source_text()
     if cmd == "legal":
         if not words:
             return index()

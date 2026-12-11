@@ -1,11 +1,13 @@
 [build-system]
-requires = ["setuptools>=68"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "isekai"
 version = "0.1.0"
 requires-python = ">=3.12"
+license = "AGPL-3.0-only"
+license-files = ["LICENSE"]
 dependencies = ["zstandard", "cryptography", "jsonschema", "anthropic", "pyyaml", "rapidfuzz", "json-repair"]
 
 [project.scripts]

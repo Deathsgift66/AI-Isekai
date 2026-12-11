@@ -1,0 +1,23 @@
+# SPDX licensing by path (REUSE specification 3.3).
+# Source files carry no per-file headers: project.REPLAY_CODE hashes some of them into rules_version.
+# Declaration only: full `reuse lint` compliance would need a LICENSES/ folder, which collides with licenses/ on
+# case-insensitive file systems. The licence texts are LICENSE and licenses/third_party/.
+version = 1
+
+[[annotations]]
+path = "**"
+precedence = "closest"
+SPDX-FileCopyrightText = "2026 deathsgift66"
+SPDX-License-Identifier = "AGPL-3.0-only"
+
+[[annotations]]
+path = ["benchmarks/quality/slop_data/slop_list.json", "benchmarks/quality/slop_data/slop_list_trigrams.json"]
+precedence = "override"
+SPDX-FileCopyrightText = "2025 Sam Paech"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = "licenses/third_party/**"
+precedence = "override"
+SPDX-FileCopyrightText = "the respective third-party authors"
+SPDX-License-Identifier = "LicenseRef-Third-Party-License-Texts"

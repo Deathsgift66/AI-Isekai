@@ -49,4 +49,12 @@ python3 assets/npc_library/v1/npc_library.py validate
 python3 assets/npc_library/v1/npc_library.py manifest
 ```
 
-By contributing you agree that your contribution is licensed under the MIT License.
+## Licensing of contributions
+
+AI-Isekai is licensed under `AGPL-3.0-only` and is also offered under separate commercial licences. To keep both possible:
+
+- Sign off every commit (`git commit -s`), certifying the [Developer Certificate of Origin 1.1](https://developercertificate.org/).
+- Accept the contributor licence agreement before your first pull request is merged. It lets the owner license your contribution under the AGPL and under commercial licences, while you keep your copyright and your contribution stays available under the AGPL. Pull requests from external contributors are not merged until the agreement is published.
+- Say in the pull request if AI tools generated substantial parts of it.
+
+Contributions made while the project was MIT-licensed remain under the MIT License.

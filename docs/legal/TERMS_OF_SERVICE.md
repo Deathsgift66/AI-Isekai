@@ -1,4 +1,4 @@
-version: 2026.11.1 | effective: [EFFECTIVE DATE] | last updated: 2026-11-11
+version: 2026.12.1 | effective: [EFFECTIVE DATE] | last updated: 2026-12-11
 
 # Terms of Service
 
@@ -45,7 +45,9 @@ You are responsible for what happens under your account unless it was caused by 
 
 ## 5. Our licence to you
 
-Subject to these terms, we give you a personal, limited, non-exclusive, non-transferable, revocable licence to use the game and its software for your own non-commercial entertainment. You may not copy, resell, sublicense or redistribute the game, or offer it as a service to others, except where these terms or the law allow.
+The game's source code is free software licensed under the GNU Affero General Public License version 3 (see `LICENSE` in the source repository). Nothing in these terms limits your rights under that licence.
+
+Subject to these terms, we give you a personal, limited, non-exclusive, non-transferable, revocable licence to use the hosted service, and the content we provide through it that is not part of that source code, for your own non-commercial entertainment. You may not resell access to your account or the hosted service, except where these terms or the law allow.
 
 The game's code, rules, world-building systems, templates, word lists, names, interface and documentation belong to the operator or its licensors. Nothing in these terms transfers them to you.
 

@@ -9,7 +9,7 @@ commit, source and package scanned; the cleared-files record is kept privately).
 | Component | Version | License | Use | Text |
 |---|---|---|---|---|
 | python-zstandard | 0.25.0 | BSD-3-Clause | Compression of saved stories (runtime/storage.py) | `python-zstandard-0.25.0.LICENSE` |
-| Zstandard (zstd, bundled by python-zstandard) | 1.6.0 | BSD-3-Clause, **elected** from "BSD-3-Clause OR GPL-2.0-only"; the GPL option is not taken | Compression library | `zstd-1.6.0.LICENSE` |
+| Zstandard (zstd, bundled by python-zstandard) | 1.5.7 | BSD-3-Clause, **elected** from "BSD-3-Clause OR GPL-2.0-only"; the GPL option is not taken | Compression library | `zstd-1.6.0.LICENSE` |
 | SQLite (inside Python's `sqlite3`) | system | Public domain; no obligation, credit given with thanks | Campaign store, full-text index | `sqlite-3.LICENSE.md` |
 
 
@@ -24,6 +24,9 @@ commit, source and package scanned; the cleared-files record is kept privately).
 The model wheel came from the explosion/spacy-models GitHub release; SHA-256
 `1932429db727d4bff3deed6b34cfc05df17794f4a52eeb26cf8928f7c1a0fb85` (computed on download; no upstream digest could be
 fetched to compare it with). Install with `pip install -e .[nlp]` and the model wheel.
+
+python-zstandard 0.25.0 bundles zstd 1.5.7 (`ZSTD_VERSION_*` in its `zstd/zstd.h`; corrected 2026-12-11 from 1.6.0). The
+file `zstd-1.6.0.LICENSE` keeps its cleared name; its text is byte-identical to the zstd 1.5.7 `LICENSE`.
 
 Copyright notices are kept as their licenses require. The names of the zstd and python-zstandard authors and their
 contributors are not used to endorse or promote this game.
